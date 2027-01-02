@@ -36,20 +36,20 @@ cards h=200
 - @w3 ![uniform] An employee ;; __@w3b=yellow No__
 ```
 
-If you own a business, you may get a deduction just for [ti1] making a profit. [a] It can be as much as [a1] 20% of it. [b] It's called the QBI deduction, for [b1] qualified business income, [c] and you don't have to [c1b] spend anything to get it. [six] About [ti2] one return in six takes it. [x1] For 2023, that was about [x1b] 26.6 million returns, [x2] and [x2b] $215 billion. [who] It's for [ti3] owners who pay the tax on their own returns. [w1] That's [w1b] sole proprietors, [w2] and also [w2b] partners, [w4] and [w4b] the owners of S corporations. [w3] An employee [w3b] doesn't get it for wages. [title] In this video, we'll see [qbi] which income counts, [cap] and the limit that applies to everybody. Then two people have the same profit, [zones] but as their incomes rise, they end up far apart. We'll look at [wages] the limit on wages and property, [serv] and the businesses that lose it all, [mid] and work out the middle. Then come [more] two smaller rules.
+If you own a business, you may get a deduction just for [ti1] making a profit. [a] It can be as much as [a1] 20% of it. [b] It's called the QBI deduction, for [b1] qualified business income, [c] and you don't have to [c1b] spend anything to get it. [six] About [ti2] one return in six takes it. [x1] For 2023, that was about [x1b] 26.6 million returns, [x2] and together, they deducted about [x2b] $215 billion. [who] It's for [ti3] owners who pay the tax on their own returns. [w1] That's [w1b] sole proprietors, [w2] and also [w2b] partners, [w4] and [w4b] the owners of S corporations. [w3] An employee [w3b] doesn't get it for wages. [title] In this video, we'll see [qbi] which income counts, [cap] and the limit that applies to everybody. Then two people have the same profit, [zones] but as their incomes rise, they end up far apart. We'll look at [wages] the limit on wages and property, [serv] and the businesses that lose it all, [mid] and work out the middle. Then come [more] two smaller rules.
 
 ## Which income counts? (qbi)
 
 ```screen
 # Isla makes kayaks, and her __@ti1 QBI is $120,000__
 buckets h=200
-- @a1 ![kayak-shop] In
+- @a1 ![kayak-shop] Counts
   - @a2 __@a2b* The net profit__ of a business // in the United States
-- @b1 ![coins] Out
+- @b1 ![coins] Stays out
   - @b2 __@b2b Wages__
   - @b3 A partner's __@b3b guaranteed payments__
-  - @b4 __@b4b Capital gains, dividends__, // and most interest
-  - @b5 __@b5b Qualified tips__ deducted separately
+  - @b4 __@b4b Gains, dividends, and interest__
+  - @b5 __@b5b Tips__ with their own deduction
 --- @sc
 # What if it were __@ti2 an S corporation__?
 table For 2026 | | QBI?
@@ -66,7 +66,7 @@ bridge h=400 $
 text @l4 20% of it is __@l4b $18,000__
 ```
 
-This is Isla. She makes kayaks, she isn't married, and [ti1] her QBI is $120,000. [a1] [a2] It starts with [a2b] the net profit of a business in the United States. [b1] Some things stay out. [b2] [b2b] Wages do, [b3] and so do a partner's [b3b] guaranteed payments. [b4] Investments stay out, too, such as [b4b] capital gains and dividends. [b5] And any [b5b] qualified tips deducted separately stay out as well. [sc] So what if her business were [ti2] an S corporation? [s1] It has to pay her a fair salary, and [s1b] that isn't QBI. [s2] Her share of the profit [s2b] is. [s3] And the cash that she takes out [s3b] doesn't matter. [s4] The share counts [s4b] even if the company keeps the cash. [ls] What about a loss? If the business loses money, there's no deduction, and the loss [ti3] waits for the next year. [l1] Isla's QBI for 2026 is $120,000. [l2] What if she'd lost [l2b] $30,000 in 2025? [l3] Then only [l3b] $90,000 would be left, [l4] and 20% of that is [l4b] $18,000.
+This is Isla. She makes kayaks, she isn't married, and [ti1] her QBI is $120,000. [a1] [a2] It starts with [a2b] the net profit of a business in the United States. [b1] Some things stay out. [b2] [b2b] Wages do, [b3] and so do a partner's [b3b] guaranteed payments. [b4] What investments pay stays out, too, such as [b4b] capital gains, dividends, and interest. [b5] And so do [b5b] tips, if you take the separate deduction for them. [sc] So what if her business were [ti2] an S corporation? [s1] It has to pay her a fair salary for her work, say $70,000, and [s1b] that isn't QBI. [s2] The $50,000 of profit that's left is her share, and [s2b] that is. [s3] She takes out $30,000 of cash, but [s3b] that doesn't matter. [s4] Her share counts [s4b] even if the company keeps the cash. [ls] What about a loss? If the business loses money, there's no deduction, and the loss [ti3] waits for the next year. [l1] Isla's QBI for 2026 is $120,000. [l2] What if she'd lost [l2b] $30,000 in 2025? [l3] Then only [l3b] $90,000 would be left, [l4] and 20% of that is [l4b] $18,000.
 
 ## The limit for everybody (cap)
 
@@ -122,7 +122,7 @@ chart h=460 x=140..340 y=0..30000:10000 $ xt="170 Below, 239.25 In the range, 31
 - @z3 line green 140,24000 201.75,24000 dur=1.2
 - @z3b (ring@z3b) dot green 170,24000 at=163,18500 ;; $24,000
 text @z6 Here, what they do and what they pay in wages __@z6b* do not matter__
-small For 2026, single. The question should give the threshold.
+small For 2026, single.
 --- @ch
 # Above it, __@ti2 what they do__ matters
 chart h=500 x=140..340 y=0..30000:10000 $ xt="170 Below, 239.25 In the range, 310 Above"
@@ -133,15 +133,19 @@ chart h=500 x=140..340 y=0..30000:10000 $ xt="170 Below, 239.25 In the range, 31
 - @z5 line gray 201.75,24000 216.75,17760 231.75,12240 246.75,7440 261.75,3360 276.75,0 340,0 at=292,5000 dur=1.8 ;; Jonas
 --- @jt
 # On a joint return, __@ti3* both numbers double__
-table For 2026 | Single | Joint
-- @t1 The limits start above | $201,750 | __@t1b $403,500__
+table Taxable income | Single | Joint
+- @t1 For 2026, they start above | $201,750 | __@t1b $403,500__
 - @t2 The range | 75,000 | __@t2b 150,000__
 - @t3 They apply in full above | $276,750 | __@t3b $553,500__
-text @t4 A couple with $478,500 is __@t4a $75,000 over the line__, // so they are __@t4b* half of the way__ into the range
-small @t5 For 2027, the limits start above $208,300 single and $416,600 joint.
+- @t5 For 2027, they start above | __@t5a $208,300__ | __@t5b* $416,600__
+--- @jc
+# So this couple is only __@t4b* half of the way__
+stack @t4 max=150000 A couple with taxable income of $478,500
+- @t4a green 75000 __@t4a+0.3 $75,000__ ;; Over $403,500
+- @t4c (hatch) 75000 __@t4c+0.3 $75,000__ ;; Still to go
 ```
 
-Here's what makes this topic hard. [jo] This is Jonas, a doctor with an office of his own. [j1] He does [j1b] something else, but [ti1] his numbers are the same. [j2] He has the same QBI, [j3] pays the same wages to his workers, [j4] and has the same amount of property. [lo] Now watch their taxable income, and say that other income takes it to at least $140,000. [z1] In 2026, for a single person, the limits start above $201,750. [z3] Below that, [ti4] both of them get [z3b] $24,000, the full 20%. [z6] What they do [z6b] doesn't matter, and neither do the wages. [ch] But as their income keeps going up, [ti2] what they do starts to matter. [z2] Above $276,750, the limits apply in full. [z4] There, Isla still gets a part of her deduction, [z5] and Jonas gets nothing. Between the two lines, it changes a little at a time. [jt] For a married couple who file together, [ti3] both numbers double. [t1] The limits start above [t1b] $403,500, [t2] the range is [t2b] $150,000 wide, [t3] and it ends at [t3b] $553,500. [t4] So a couple with taxable income of $478,500 is [t4a] $75,000 over the line. For a single person, that's the end of the range. For them, it's only [t4b] half of the way. [t5] For 2027, those starting thresholds rise to $208,300 single and $416,600 joint.
+Here's what makes this topic hard. [jo] This is Jonas, a doctor with an office of his own. [j1] He does [j1b] something else, but [ti1] his numbers are the same. [j2] He has the same QBI, [j3] pays the same wages to his workers, [j4] and has the same amount of property. [lo] Now watch their taxable income, and say that other income takes it to at least $140,000. [z1] In 2026, for a single person, the limits start above $201,750. [z3] Below that, [ti4] both of them get [z3b] $24,000, the full 20%. [z6] What they do [z6b] doesn't matter, and neither do the wages. [ch] But as their income keeps going up, [ti2] what they do starts to matter. [z2] Above $276,750, the limits apply in full. [z4] There, Isla still gets a part of her deduction, [z5] and Jonas gets nothing. Between the two lines, it changes a little at a time. [jt] For a married couple who file together, [ti3] both numbers double. [t1] The limits start above [t1b] $403,500, [t2] the range is [t2b] $150,000 wide, [t3] and it ends at [t3b] $553,500. [t5] And for 2027, they start a little higher, [t5a] above $208,300 for a single person, and [t5b] $416,600 for a couple. [jc] Here's what that does. [t4] Say a couple has taxable income of $478,500 in 2026. [t4a] They're $75,000 over the line, and for a single person, that's the end of the range. [t4c] But they have another $75,000 to go, so they're only [t4b] half of the way.
 
 ## Wages and property (wages)
 

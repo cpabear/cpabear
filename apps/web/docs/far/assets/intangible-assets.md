@@ -381,7 +381,7 @@ table End of | Carrying amount
 
 ## Indefinite-Lived Intangibles and Goodwill {/* #indefinite-lived-intangibles-and-goodwill */}
 
-An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
+An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value. The entity may first make a **qualitative assessment**: it looks for signs of trouble, such as falling sales, higher costs, or a new competitor. Only if they make it more likely than not (a chance of more than 50%) that the asset is impaired does it have to measure fair value. Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
 
 <RealExample logos="disney" title="Characters that are amortized, trademarks that are not">
 
@@ -786,6 +786,15 @@ Dr. Discount on note payable[cl]       6,879
 
 Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). The \$6,879 discount is recognized as interest expense over the four years of the note.
 
+The interest gets smaller each year, because it is 8% of what Bear still owes, and every payment brings that down:
+
+| The note | Year 1 | Year 2 | Year 3 | Year 4 |
+|---|---:|---:|---:|---:|
+| Owed on January 1 | \$33,121 | \$25,771 | \$17,833 | \$9,259 |
+| Interest at 8%, rounded to add up | 2,650 | 2,062 | 1,426 | 741 |
+| Payment on December 31 | (10,000) | (10,000) | (10,000) | (10,000) |
+| Owed on December 31 | \$25,771 | \$17,833 | \$9,259 | \$0 |
+
 ```drawing
 id: FIG-FAR-00139
 # The $50,000 fee is part franchise and part interest
@@ -796,6 +805,14 @@ stack max=50000 The $50,000 initial fee
 - green 33121 $33,121 ;; Present value of // the next four payments
 - (hatch) 6879 $6,879 ;; Interest
 ```
+
+Most franchisees also pay a **continuing fee**, usually a percentage of their sales. It is never part of the franchise's cost. The initial payments buy the right to the name for the whole term, but a continuing fee pays only for the period in which the sales happen, so it is an **expense as the sales occur**. If Bear's fee is 4% of sales and its first-year sales are \$500,000, it has \$20,000 of franchise fee expense that year, next to the \$2,156 of amortization and the \$2,650 of interest.
+
+<RealExample logos="dominos" title="No sales, no franchise fee">
+
+Domino's Pizza charges its franchisees by their sales. In the United States, they generally pay 5.5% of sales for the use of the name, and each store also has to pay 6% of its sales [toward advertising](https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/R13.htm) (fiscal 2025). A store with no sales owes neither fee. So there is nothing for a franchisee to put on its balance sheet ahead of time.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00302">
 
@@ -846,7 +863,7 @@ Two categories of cost look like they create long-term benefits but are expensed
 
 **Start-up and organization costs**, such as the costs of opening a new facility or forming a new entity, are expensed as incurred for financial reporting, even though tax law allows part of them to be amortized.
 
-**Research and development costs** are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
+**Research and development costs** are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Suppose a restaurant tests new recipes. The cook's pay and the food are R&D expense. A \$9,000 mixer that it will use in its own kitchen after the tests is equipment, and its depreciation during the tests is R&D expense. A \$9,000 machine that can do nothing but this one test is an expense on the day it is bought. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
 
 <MultipleChoice id="MCQ-FAR-00303">
 
@@ -897,6 +914,8 @@ Advertising builds brands and customer lists, but those are internally developed
 The costs of **producing** advertising, such as filming a television commercial or designing a print campaign, are expensed either **as incurred** or **the first time the advertising takes place**. The company chooses one of the two policies and applies it consistently to similar advertising. Under either policy, the costs are not spread over the months the advertising runs or the years it is expected to raise sales. The costs of **communicating** advertising, such as television airtime or magazine space, are expensed when the advertising runs, not when they are paid, so airtime paid for in advance is prepaid advertising, an asset, until it is used.
 
 Polar Co. expenses production costs the first time the advertising takes place. In November, Year 1, it pays \$45,000 to produce a commercial and \$60,000 for airtime: \$20,000 for December, Year 1, and \$40,000 for January and February, Year 2. The commercial first airs in December. Polar's Year 1 advertising expense is \$65,000: the \$45,000 of production costs, because the commercial first ran in December, and the \$20,000 of airtime used. The \$40,000 of airtime for January and February is prepaid advertising at December 31, Year 1.
+
+The choice of policy matters when the filming and the first airing fall in different years. Had the commercial first aired on February 1, Year 2, Polar's policy would move all \$45,000 of production costs to Year 2. A company that expenses production costs as incurred would have them all in Year 1, when the commercial was filmed.
 
 ```drawing
 id: FIG-FAR-00140
@@ -992,11 +1011,21 @@ Dr. Crypto assets[a] 25,000
     Cr. Unrealized gain on crypto assets[g] 25,000
 ```
 
+The next change counts from the last fair value, not from the cost. If each bitcoin is worth \$32,000 at the end of the next year, Bear has an unrealized loss of \$15,000 (5 × \$3,000), although the bitcoin is still worth more than the \$150,000 it cost. A sale works the same way. If Bear then sells two bitcoin for \$34,000 each, its gain is \$4,000 (2 × \$2,000), because the earlier gain and loss are in net income already:
+
+| For each bitcoin | Fair value | Change, in net income |
+|---|---:|---:|
+| Bought | \$30,000 | |
+| First year-end | 35,000 | \$5,000 |
+| Second year-end | 32,000 | (3,000) |
+| Sold | 34,000 | 2,000 |
+| **From purchase to sale** | | **\$4,000** |
+
 Before FASB's crypto asset guidance, a crypto asset was carried at cost less impairment, so its carrying amount could go down but not up. Strategy, the company formerly named MicroStrategy, shows the difference. At December 31, 2024, its bitcoin was on the balance sheet at about \$23.9 billion. When it [adopted the new standard](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/R12.htm) the next day, the same bitcoin went to its fair value, about \$41.8 billion, and the increase, net of tax, went to opening equity rather than income. When the price fell in 2025, an unrealized loss of about \$5.4 billion went through net income.
 
 <Picture name="digital-art" />
 
-Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
+Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions follows the general intangible asset guidance: it is carried at cost less impairment. One failed condition is enough. A non-fungible token (NFT) is one of a kind, so it is not fungible. A token that its holder can trade in for gold gives a right to another asset. And a token that the company or its related party created fails the last condition, whatever it trades for.
 
 **Statement of cash flows classification.** Cash paid to buy crypto assets and cash received from selling them are normally **investing** cash flows, like other intangible assets. Under GAAP for crypto assets, however, if an entity receives crypto assets as **noncash consideration in the ordinary course of business** (for example, from customers for goods or services, or as a contribution for a not-for-profit entity) and converts them **nearly immediately into cash** (within hours or days rather than weeks), the cash received from the sale is classified as an **operating** cash flow.
 

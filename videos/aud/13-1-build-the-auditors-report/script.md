@@ -30,7 +30,7 @@ doc Independent Auditor's Report
 - @when October 5, 2026
 [right]
 note @np __@np+0.7 The nonprofit__ behind Wikipedia ;; Its auditor is BDO
-note @two __@two+0.2 Two pages__ ;; For the year ended June 30, 2026
+note @two __@two+0.2 Two pages__ in all
 small @bdo Wikimedia Foundation, financial statements for the year ended June 30, 2026
 --- @heads
 # The same parts, __@ti3 in the same order__
@@ -47,7 +47,7 @@ list numbers
 - @h5 __@h5+0.3 Auditor's Responsibilities__...
 ```
 
-An auditor's report is a page or two [ti1] at the front of a company's financial statements. [says] In it, an auditor says whether those [fr] statements are fair. [use] So when a bank or an investor opens them, this is what they [frs] read first. [wiki] Even Wikipedia [ti2] has one. [np] The Wikimedia Foundation is the nonprofit that runs it, and its report for 2026 is [two] just two pages long. [bdo] The auditor, {BDO|B D O}, says that the statements, quote, "present fairly, in all [qq] material respects." [when] It's dated October 5. [heads] And these are its headings. [h1] Opinion. [h2] Basis for opinion. [h3] Other matter. [h4] Management's responsibilities. [h5] And the auditor's responsibilities. Reports like this one have the same parts, [ti3] in the same order. [title] In this video, we'll build one, a part at a time. First, [opinion basis] what we concluded, and why anybody should believe us. Then [gap] the sections that only show up sometimes, [mgmt auditor both] who's responsible for what, and [date] the date at the bottom.
+An auditor's report is a page or two [ti1] at the front of a company's financial statements. [says] In it, an auditor says whether those [fr] statements are fair. [use] So when a bank or an investor opens them, this is what they [frs] read first. [wiki] Even Wikipedia [ti2] has one. [np] The Wikimedia Foundation is the nonprofit that runs it, and its auditor's report for 2026 is [two] just two pages long. [bdo] The auditor, {BDO|B D O}, says that the statements, quote, "present fairly, in all [qq] material respects." [when] It's dated October 5. [heads] And these are its headings. [h1] Opinion. [h2] Basis for opinion. [h3] Other matter. [h4] Management's responsibilities. [h5] And the auditor's responsibilities. Reports like this one have the same parts, [ti3] in the same order. [title] In this video, we'll build one, a part at a time. First, [opinion basis] what we concluded, and why anybody should believe us. Then [gap] the sections that only show up sometimes, [mgmt auditor both] who's responsible for what, and [date] the date at the bottom.
 
 ## Meet Bear Co. (client)
 
@@ -95,7 +95,7 @@ svg h=744
 [right]
 big @name The title says __@ind* "independent"__
 text @addr It is addressed to __@who the board // and the shareholders__
-text @p1 Then __@fou four parts__ that are always there
+text @fou Then __@fou+0.2 four parts__ that are always there
 text @sign And at the bottom, __@sgn who signed, and when__
 ```
 
@@ -138,6 +138,24 @@ table | What the opinion covers
 - @is __@is+0.2 Income, equity, and cash flows__ | For __@is2* the year__ that ended that day
 - @nt __@nt+0.1 The notes__ | They are __@nt2 part of the statements__
 --- @sen
+# The sentence that __@ti4 the whole audit was for__
+svg h=560
+<g style="font-family:'Source Serif 4',serif">
+<rect x="0" y="0" width="900" height="550" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="50" y="74" font-weight="500">Opinion</text>
+<text x="50" y="156" data-at="s1">In our opinion, the financial statements</text>
+<text x="50" y="226" data-at="s2" line="s2+0.1">present fairly, in all material respects,</text>
+<text x="50" y="296" data-at="s4" line="s4+0.1">the financial position of Bear Co....</text>
+<text x="50" y="366" data-at="s5" line="s5+0.3">and the results of its operations</text>
+<text x="50" y="436" data-at="s6" line="s6+0.1">and its cash flows...</text>
+<text x="50" y="506" data-at="s7" line="s7+0.1">in accordance with... (U.S. GAAP)</text>
+</g>
+<pointer from="1000 284" to="650 284" class="green" data-at="bsh" bend="0.15" />
+<text x="1020" y="296" data-at="bsh" hl="bsh">The balance sheet</text>
+<pointer from="1000 390" to="600 356" class="green" data-at="s5+1.2" bend="0.15" />
+<pointer from="1000 394" to="420 428" class="green" data-at="s6+0.5" bend="-0.1" />
+<text x="1020" y="404" data-at="s5+1.2" hl="s5+1.4">The other statements</text>
+--- @wds
 # One sentence, and __@ti2 every piece matters__
 table The words | What they tell the bank
 - @fair __@fair+0.1=line "...present fairly,__ | @nc It does __@nc+0.2=yellow* not say "correct"__
@@ -151,7 +169,7 @@ cards h=210
 - @cln ![report] __@cln+0.6* Clean__ ;; Everybody's word
 ```
 
-Picture the banker with Bear's report. Their first question is, [ti1] what did you conclude? [op] So the opinion goes first. It names [co] the company. It names [st] every statement that we audited, and [dt] the dates that they cover. [each] Now, each statement [tj] has its own. [bs] The balance sheet is for [bs2] one day, December 31. [is] The others, like the income statement, are for [is2] the whole year. [nt] And the notes count, too. They're [nt2] part of the statements. [sen] Then comes one long sentence, and [ti2] every piece of it matters. [fair] "Present fairly." [nc] That isn't the same as "correct." [mat] "In all material respects." [sm] So there may be some small mistakes in there, and that's fine. [acc] And "in accordance with." Fair by whose rules? [full] The report has to name them. For Bear, that's [us] U.S. GAAP, written out in full. [names] An opinion like this one [ti3] has three names. The AICPA calls it [unm] unmodified. The PCAOB calls it [unq] unqualified. And everybody else just calls it [cln] clean. They all mean the same thing.
+Picture the banker with Bear's report. Their first question is, [ti1] what did you conclude? [op] So the opinion goes first. It names [co] the company. It names [st] every statement that we audited, and [dt] the dates that they cover. [each] Now, each statement [tj] has its own. [bs] The balance sheet is for [bs2] one day, December 31. [is] The others, like the income statement, are for [is2] the whole year. [nt] And the notes count, too. They're [nt2] part of the statements. [sen] Then comes the sentence that [ti4] the whole audit was for. [s1] In our opinion, the statements [s2] present fairly, in all material respects, [s4] the company's financial position. That's [bsh] the balance sheet. [s5] Then the results of its operations, [s6] and its cash flows, [s7] and all of it in accordance with U.S. GAAP. [wds] It's one long sentence, and [ti2] every piece of it matters. [fair] "Present fairly." [nc] That isn't the same as "correct." [mat] "In all material respects." [sm] So there may be some small mistakes in there, and that's fine. [acc] And "in accordance with." Fair by whose rules? [full] The report has to name them. For Bear, that's [us] U.S. GAAP, written out in full. [names] An opinion like this one [ti3] has three names. The AICPA calls it [unm] unmodified. The PCAOB calls it [unq] unqualified. And everybody else just calls it [cln] clean. They all mean the same thing.
 
 ## Why should I believe you? (basis)
 
@@ -236,7 +254,7 @@ list plain
 text @none Bear Co. __@nn=yellow* needs none of these__
 ```
 
-What comes next depends on the client. [gp] Right after the basis, there's a place for sections that [ti1] only show up sometimes. [wo] That's where Wikipedia's report had [om] "Other Matter." [gc] Here's what else can go there. If there's [las] substantial doubt that the company can stay in business, that's a going concern section. [kam] Key audit matters are the things that mattered most in the audit. For a nonissuer, they're [opt] optional. You'll only see them if the client hired us to report them, or if a law says so. [eom] And an emphasis of matter points readers to something [nte] in the notes that they shouldn't miss. [ti2] So each one needs a reason to be there. [later] A few others come [tk] near the end, after our own section. [sup] One reports on supplementary information, like an extra schedule. [oth] And one reports on other information, like the rest of an annual report. [none] Bear [nn] doesn't need any of these, so we go on.
+What comes next depends on the client. [gp] Right after the basis, there's a place for sections that [ti1] only show up sometimes. [wo] That's where Wikipedia's report had [om] "Other Matter." [gc] Here's what else can go there. If there's [las] substantial doubt that the company can stay in business, that's a going concern section. [kam] Key audit matters are the things that mattered most in the audit. For a nonissuer, they're [opt] optional. You'll only see them if the client hired us to report them. [eom] And an emphasis of matter points readers to something [nte] in the notes that they shouldn't miss. [ti2] So each one needs a reason to be there. [later] A few others come [tk] near the end, after our own section. [sup] One reports on supplementary information, like an extra schedule. [oth] And one reports on other information, like the rest of an annual report. [none] Bear [nn] doesn't need any of these, so we go on.
 
 ## Whose numbers are these? (mgmt)
 
@@ -350,9 +368,10 @@ table From the report | Where it belongs
 - @l1 "...required to be __@l1+0.6=line independent__..." | @a1 __@a1+0.1 Basis for Opinion__
 - @l3 "...__@l3+0.1=line maintenance__ of internal control..." | @a3 __@a3+0.1 Management's section__
 - @l4 "...__@l4+0.2=line no such opinion__ is expressed." | @a4 __@a4+0.1* The auditor's section__
+text @icx That is, no opinion on __@icx+0.1 internal control__
 ```
 
-[ti1] Two topics show up in both of those sections, so look at who's doing what. [icm] Management runs internal control. [ica] We study it, so we know what to test, and we say that we [nop] don't give an opinion on it. [gcm] And management evaluates going concern first. [gca] Then we reach our own conclusion. [try] So say that you're given one line from Bear's report, and you have to [ti2] name the section. [l1] "Required to be independent." That's a reason to believe us, so it's in [a1] the basis for opinion. [l3] "Maintenance of internal control." That's a job, and it's [a3] management's. [l4] And, "no such opinion is expressed." This one fools people. The opinion that we don't give is the one on internal control. So it's in [a4] our section, and not in the opinion.
+[ti1] Two topics show up in both of those sections, so look at who's doing what. [icm] Management runs internal control. [ica] We study it, so we know what to test, and we say that we [nop] don't give an opinion on it. [gcm] And management evaluates going concern first. [gca] Then we reach our own conclusion. [try] So say that you're given one line from Bear's report, and you have to [ti2] name the section. [l1] "Required to be independent." That's a reason to believe us, so it's in [a1] the basis for opinion. [l3] "Maintenance of internal control." That's a job, and it's [a3] management's. [l4] And, "no such opinion is expressed." This one fools people. The opinion that we don't give is [icx] the one on internal control. So it's in [a4] our section, and not in the opinion.
 
 ## The date at the bottom (date)
 
@@ -384,17 +403,23 @@ list tight
 - @sig __@fir* The firm__ signs, not one partner
 - @cit Then __@cit+0.3 the city and state__
 - @dat And __@dat+0.2 the date__
+--- @wait
+# The date waits for __@ti5 three things__
+cards h=210
+- @w1 ![workpaper-review-notes] __@w1+0.4 The files__ ;; Somebody has // __@w1b* reviewed them__
+- @w2 ![notes] __@w2+0.3 The statements__ ;; They are finished, // __@w2b* notes included__
+- @w3 ![signing] __@w3+0.3 Management__ ;; It __@w3b* takes // responsibility__ // for them
 --- @tl
 # Which day __@ti2 goes on Bear Co.'s report__?
 timeline -1.6..11.6 pad=0
 - year gray -1.6..0 Year 2
 - year gray 0..11.6 Year 3
 - 0 w=300 December 31 ;; Year-end
-- @m2 3.2 w=300 __@m2+0.1 March 2__ ;; Our files are reviewed
-- @m5 6.4 w=380 __@m5+0.1 March 5__ ;; Statements done, // and management takes // responsibility for them
+- @m2 3.2 w=300 __@m2+0.1 March 2__ ;; The files are reviewed
+- @m5 6.4 w=380 __@m5+0.1 March 5__ ;; Statements done, // and management // takes responsibility
 - @m12 10 w=330 __@m12+0.2 March 12__ ;; The board gets the report
 big @ans The report is dated __@d5* March 5__
-text @all No earlier than the day we have __@alh* all of our evidence__
+text @all No earlier than the day we have // __@alh* sufficient appropriate evidence__
 --- @reach
 # What the date __@tm tells the reader__
 timeline -1.6..11.6 pad=0
@@ -416,7 +441,7 @@ big @dd "March 5, except for Note 15, as to // which the date is __@dd2=line Mar
 text @dn We checked __@dn3 that one note__ later, // and __@nel* nothing else__
 ```
 
-[en] Only the bottom is left. [sig] The [fir] firm signs it, not one partner. [cit] Then come the city and state, [dat] and the date. And that date answers the last question: [ti1] when did you stop looking? [tl] So [ti2] which day goes on Bear's report? [m2] On March 2, all of our files had been reviewed. [m5] On March 5, the statements were done, and management told us in writing that they're its responsibility. [m12] And on March 12, the board got the report. [ans] The date is [d5] March 5. [all] It can't be any earlier than the day when we have [alh] all of our evidence. The day we hand it over isn't the one to use. [reach] So here's what the date [tm] tells the reader. [stp] Up to March 5, we were looking for things that happened after year-end. [sto] After that, we stopped. So if there's a flood on [m9] March 9, this report [cov] doesn't cover it. [two] Unless you see [ti3] two dates. [dd] Say that Bear adds a note about the flood before the report goes out. We can keep March 5, and put [dd2] March 10 on that one note. [dn] It tells the reader that we checked [dn3] that note later, and [nel] nothing else.
+[en] Only the bottom is left. [sig] The [fir] firm signs it, not one partner. [cit] Then come the city and state, [dat] and the date. And that date answers the last question: [ti1] when did you stop looking? We stop when our evidence is complete, and [wait] for that, [ti5] three things have to be done. [w1] Somebody has [w1b] reviewed our files. [w2] The statements are finished, [w2b] and that includes the notes. [w3] And management has told us that it [w3b] takes responsibility for them. [tl] So [ti2] which day goes on Bear's report? [m2] On March 2, all of our files had been reviewed. [m5] On March 5, the statements were done, and management took responsibility for them. [m12] And on March 12, the board got the report. [ans] The date is [d5] March 5, when the last of the three was done. [all] The rule is that it can't be any earlier than the day when we have [alh] sufficient appropriate evidence. The day we hand it over isn't the one to use. [reach] So here's what the date [tm] tells the reader. [stp] Up to March 5, we were looking for things that happened after year-end. [sto] After that, we stopped. So if there's a flood on [m9] March 9, this report [cov] doesn't cover it. [two] Unless you see [ti3] two dates. [dd] Say that Bear adds a note about the flood before the report goes out. We can keep March 5, and put [dd2] March 10 on that one note. [dn] It tells the reader that we checked [dn3] that note later, and [nel] nothing else.
 
 ## A date that came too soon (soon)
 
@@ -425,7 +450,7 @@ text @dn We checked __@dn3 that one note__ later, // and __@nel* nothing else__
 [left 38]
 image rushed-report 1:1 w=500
 [right]
-big __@ny A college__ in New York
+big __@ny A college__ in New York, // November 30, 2015
 list plain
 - @opn The auditors __@opn+0.4=yellow still had questions__
 - @out The report went out __@aft2 that afternoon__
@@ -433,7 +458,7 @@ list plain
 --- @sec
 # What the SEC found __@ti2 in the files__
 [left 38]
-image old-folder 1:1 w=440
+image no-review 1:1 w=440
 [right]
 list plain
 - @thr About __@thr+0.2 a third of the audit files__ showed // no sign of being prepared or reviewed

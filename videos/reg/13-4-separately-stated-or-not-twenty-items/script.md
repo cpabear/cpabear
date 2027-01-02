@@ -14,9 +14,9 @@ links: The chapter on reviewing these forms, with exercises, and a simulation
 ```screen
 # Every item has __@ti1 three places to go__
 cards h=220
-- @a1 ![jar-plain] __@a1b* Page 1__ ;; In one total, with // the everyday business
+- @a1 ![jar-plain] __@a1b* Page 1__ ;; In one total // for the business
 - @a2 ![sorting] __@a2b* A line of its own__ ;; On Schedule K, // for the owners
-- @a3 ![fine-notice] __@a3b=yellow* Not deducted__ ;; Listed on Schedule K, // and that is all
+- @a3 ![fine-notice] __@a3b=yellow* Not deducted__ ;; Only listed // on Schedule K
 --- @tw
 # Twenty items, and __@ti2 two forms__
 [left 40]
@@ -80,6 +80,10 @@ table Schedule K | Form 1120-S | Form 1065
 - @m1 5. Interest from the bank | Line 4 | Line 5
 - @m2 6. Qualified dividends | Line 5b | Line 6b
 - @m3 7. Long-term gain on shares | Line 8a | Line 9a
+--- @six
+# And __@six2 three more__
+strip 2
+table Schedule K | Form 1120-S | Form 1065
 - @m4 8. Section 179, for a van | Line 11 | Line 12
 - @m5 9. Cash gift to a food bank | Line 12a | Line 13a
 - @m6 10. Interest on a city's bonds | Line 16a | Line 18a
@@ -120,7 +124,7 @@ list plain
 - @k3 It raises __@k3b the limit__ on an owner's // investment interest deduction
 ```
 
-The next six get [ti1] a line of their own. [m1] Interest from the bank. [m2] Qualified dividends, [m3] and a gain on shares that the shop held for years. [m4] A van, deducted under Section 179. [m5] A gift to a food bank. [m6] And interest on a city's bonds. [y0] What do they have in common? [ti2] Something is waiting for them on the owner's own return. [r] For some, it's a rate. [r1] Dividends [r2] and long-term gains have rates of their own. [l] For others, it's a limit. [l1] Section 179 has one for each owner, [l2] and so do gifts. [l3] Bank interest counts for a limit, too. [x] And the last one has no tax at all, [x1] but the owners still need to see it, [x2] because it [x2b] raises basis. [vn] Look at that van again. [ti4] The same $25,000 can go in either place. [va] Under Section 179, it gets [va2] a line of its own. [vb] With bonus depreciation, it's part of [vb2] page 1, because no owner has a limit on that. [bk] The one that people miss is the bank's interest. [k1] The shop earned it on its own cash, so it looks like [ti3] business income. [k2] But it's [k2b] investment income. [k3] And that raises [k3b] the limit on how much investment interest an owner can deduct.
+The next six get [ti1] a line of their own. [m1] Interest that the bank pays the shop. [m2] Qualified dividends, [m3] and a gain on shares that the shop held for years. [six] And there are [six2] three more. [m4] A van, deducted all at once under Section 179. [m5] A gift of cash to a food bank. [m6] And interest on a city's bonds. [y0] What do they have in common? [ti2] Something is waiting for them on the owner's own return. [r] For some, it's a rate. [r1] Dividends [r2] and long-term gains have rates of their own. [l] For others, it's a limit. [l1] Section 179 has one for each owner, [l2] and so do gifts. [l3] Bank interest counts for a limit, too. [x] And the last one has no tax at all, [x1] but the owners still need to see it, [x2] because it [x2b] raises basis. [vn] Look at that van again. [ti4] The same $25,000 can go in either place. [va] Under Section 179, it gets [va2] a line of its own. [vb] With bonus depreciation, it's part of [vb2] page 1, because no owner has a limit on that. [bk] The one that people miss is the bank's interest. [k1] The shop earned it on its own cash, so it looks like [ti3] business income. [k2] But it's [k2b] investment income. [k3] And that raises [k3b] the limit on how much investment interest an owner can deduct.
 
 ## Three that nobody deducts (nobody)
 
@@ -162,7 +166,7 @@ columns h=300 lines=2
 small Rounded, from IRS Publication 5108, estimates for tax year 2023
 ```
 
-Then there are [ti1] three that nobody deducts. [f1] [f1b] A fine from the city. [f2] [f2b] Tickets to a game, even with customers along. [f3] And [f3b] cash paid out to the owners, which isn't a cost at all. [wy] Then why does Schedule K [ti2] list them? [g1] The fine [g2] and the tickets share one line, [g3] and the cash has its own. [g4] In all three cases, the money's gone, so [g4b] the owners' basis goes down. [st] Now go back to the lunches, and change one fact. What if they [ti3] were for the staff? [st1] Say that the shop buys them lunch, so that nobody has to leave at noon. [st2] From 2026, [st2b] none of that is deducted. [irs] And you'll see these lines [ti4] on real returns, too. The IRS looked at S corporations for 2023. [i1] About [i1b] 96 out of 100 returns had a total from page 1. [i2] More than half, [i2b] 54, had costs that nobody deducts. [i3] About [i3b] 22 had gifts, [i4] [i4b] 21 had interest, [i5] and [i5b] 11 had Section 179.
+Then there are [ti1] three that nobody deducts. [f1] [f1b] A fine from the city. [f2] [f2b] Tickets to a game, even with customers along. [f3] And [f3b] cash paid out to the owners, which isn't a cost at all. [wy] Then why does Schedule K [ti2] list them? [g1] The fine [g2] and the tickets share one line, for nondeductible expenses, [g3] and the cash has its own, for distributions. [g4] In all three cases, the money's gone, so [g4b] the owners' basis goes down. [st] Now go back to the lunches, and change one fact. What if they [ti3] were for the staff? [st1] Say that the shop buys them lunch, so that nobody has to leave at noon. [st2] From 2026, [st2b] none of that is deducted. [irs] And you'll see these lines [ti4] on real returns, too. The IRS looked at S corporations for 2023. [i1] About [i1b] 96 out of 100 returns had a total from page 1. [i2] More than half, [i2b] 54, had costs that nobody deducts. [i3] About [i3b] 22 had gifts, [i4] [i4b] 21 had interest, [i5] and [i5b] 11 had Section 179.
 
 ## Follow the money (loan)
 
@@ -200,7 +204,7 @@ table Item 15: a tea boiler |
 # One gain, __@ti4 in two places__
 strip 4
 stack max=15000 A gain of $15,000
-- @w1 dark 12000 __@w1b=yellow $12,000__ ;; Page 1, as __@w1c recapture__
+- @w1 dark 12000 __@w1b=yellow $12,000__ ;; Page 1: __@w1c Section 1245 recapture__
 - @w2 green 3000 __@w2b $3,000__ ;; Schedule K, // Section 1231
 text @w3 What if it sold for __@w3b $5,000__? // A loss of $3,000, __@w4* all of it on Schedule K__
 ```
@@ -333,7 +337,7 @@ Now the first one that changes page 1. [d0] In December 2026, each shop sets [ti
 strip 5
 table Page 1, before payroll taxes | Panda Tea Inc. | Panda Tea Partners
 - @l1 Sales, less the tea | $380,000 | $380,000
-- @l2 Wages, oven, lunches, interest | (185,000) | (185,000)
+- @l2 The costs they share | (185,000) | (185,000)
 - @l3 Recapture on the boiler | 12,000 | 12,000
 - @l4 Clara's pay and insurance | (69,000) | (69,000)
 - @l5 __@l7 Clara's bonus__ | ((@l5b=black 0)) | ((@l5c (10,000)))

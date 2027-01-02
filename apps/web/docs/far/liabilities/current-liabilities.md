@@ -139,6 +139,8 @@ A liability is **current** if the entity expects to settle it within **one year*
 
 Two classification rules come up often. The first lets a short-term obligation be classified as non-current when it will be **refinanced**. The company must intend to refinance on a long-term basis and show the **ability** to do so before the statements are issued (or available to be issued), either by actually refinancing or by entering into a qualifying financing agreement. The second rule works in the other direction: a debt covenant violation that makes long-term debt callable moves the debt into current liabilities. That rule and its exceptions are covered with debt covenants in [Long-Term Liabilities and Bonds](./long-term-liabilities-and-bonds.md).
 
+A **demand note**, which the lender can call at any time, is always current. It makes no difference that the lender says it does not expect to call the note this year, because the borrower could not refuse if it did.
+
 <Picture name="note-swap" />
 
 Two details of the refinancing rule are tested often. First, the amount excluded from current liabilities cannot exceed the amount actually refinanced: the proceeds of the new long-term debt or equity, or the amount available under the financing agreement. Any excess stays current. Second, the refinancing must replace the short-term obligation. If the company pays the obligation with current assets and only afterward borrows long-term to rebuild its cash, the obligation stays current, because it was settled with current assets.
@@ -624,6 +626,8 @@ The part of a long-term obligation that is due within the next 12 months is clas
 | Current portion of long-term debt | \$60,000 |
 | Long-term debt (net of current portion) | \$240,000 |
 
+Only principal counts. Interest that has accrued by year-end is current too, but it is reported as interest payable. When a loan is repaid in equal payments with the interest inside, the current portion is the principal in next year's payments. If next year's payment is \$30,000 and \$24,000 of it repays principal, the current portion is \$24,000. The other \$6,000 is interest for next year, which the company does not owe yet.
+
 <MultipleChoice id="MCQ-FAR-00325">
 
 At December 31, Year 1, Bear Co.'s long-term debt consisted of the following:
@@ -647,6 +651,40 @@ Interest on the term loan, at 8%, is paid with each installment, and \$20,000 of
 The current portion of long-term debt is the principal due within one year (or the operating cycle, if longer) of the balance sheet date: the \$100,000 installment due June 30, Year 2. Bear reports \$650,000 as long-term debt, net of current portion: the remaining \$400,000 of the term loan and the \$250,000 note. The \$20,000 of accrued interest is a separate current liability, interest payable.
 
 </MultipleChoice>
+
+#### Sorting Several Debts at Once {/* #sorting-several-debts-at-once */}
+
+A company usually has several debts, and each one has to be sorted by its own rule. Kodiak Hotels Corp. owes \$2,200,000 at December 31, Year 2, and issues its statements on March 15, Year 3:
+
+- **Term loan, \$400,000:** repaid in four yearly installments of \$100,000, so \$100,000 is current.
+- **Bank note, \$500,000, due February 20, Year 3:** on February 10, Kodiak sells \$300,000 of five-year bonds, and it pays the note with that money and \$200,000 of its own cash. Only the \$300,000 is refinanced, so \$200,000 is current.
+- **Second note, \$400,000, due April 1, Year 3:** in February, Kodiak signs a qualifying three-year agreement under which it can count on borrowing at least \$280,000, so \$120,000 is current.
+- **Mortgage, \$600,000, due in Year 7:** Kodiak had broken a [covenant](./long-term-liabilities-and-bonds.md#debt-covenants) at year-end. The lender has waived its right to demand payment until March 31, Year 4, more than a year after the balance sheet date, and Kodiak will probably meet the covenant from now on, so the mortgage stays noncurrent.
+- **Demand note, \$300,000:** always current.
+
+| Debt | Current | Noncurrent |
+|---|---:|---:|
+| Term loan | \$100,000 | \$300,000 |
+| Bank note | 200,000 | 300,000 |
+| Second note | 120,000 | 280,000 |
+| Mortgage | - | 600,000 |
+| Demand note | 300,000 | - |
+| **Total** | **\$720,000** | **\$1,480,000** |
+
+Suppose that Kodiak has current assets of \$1,120,000 and that, with accrued interest and its other bills, its current liabilities are \$800,000. Had the waiver ended on October 1, Year 3, the whole mortgage would be current, and current liabilities would be \$1,400,000. Kodiak would owe the same amount in total, but its current ratio would fall from 1.4 to 0.8.
+
+```drawing
+id: FIG-FAR-01701
+# One short waiver, and the current ratio falls to 0.8
+text: Columns for Kodiak Hotels Corp. Current assets are $1,120,000 either way. With the long waiver, current liabilities are $800,000, for a current ratio of 1.4. With a waiver of less than a year, the $600,000 mortgage is current too, so current liabilities are $1,400,000, for a ratio of 0.8.
+slide: far/7.11/sheet/2
+columns h=340 $
+- (legend) gray Current assets
+- (legend) green Current liabilities
+- With the long waiver | 1120 | 800
+- With a short one | 1120 | 1400
+small In thousands of dollars
+```
 
 ---
 
@@ -863,6 +901,14 @@ Dr. Property tax expense[x] 2,000
 
 The fiscal year that counts is the **taxing authority's**: the tax is expensed month by month over the period for which it is levied, whenever the bill is paid. A payment made before those months pass is a prepaid asset, and months that pass before payment are accrued. When a company's own fiscal year differs from the tax year, its expense for the year combines parts of two tax bills.
 
+Grizzly Retail Inc. has a December 31 year-end, and its county's tax year runs from July 1 to June 30. The bill for the tax year that ends on June 30, Year 1, is \$24,000, and the next one is \$30,000:
+
+- **January to June, Year 1:** \$24,000 × 6/12 = \$12,000
+- **July to December, Year 1:** \$30,000 × 6/12 = \$15,000
+- **Property tax expense for Year 1:** \$12,000 + \$15,000 = **\$27,000**
+
+The December 31 balance sheet depends on when Grizzly pays the \$30,000 bill. If it is due in January, Year 2, Grizzly has a liability of \$15,000 for the six months that have passed. If Grizzly paid the whole bill in November, it has a prepaid expense of \$15,000 for the six months to come. The expense is \$27,000 either way.
+
 <MultipleChoice id="MCQ-FAR-00329">
 
 Panda Industries' fiscal year ends June 30. Grizzly County levies property taxes for each calendar year and bills them in a single installment due March 1 of that year. Panda's property taxes were \$30,000 for calendar Year 1 and \$36,000 for calendar Year 2, and Panda paid each bill on its due date. What amount should Panda report as property tax expense for its fiscal year ended June 30, Year 2?
@@ -902,6 +948,21 @@ Dr. Cash[a] 5,300
     Cr. Sales revenue[r] 5,000
     Cr. Sales taxes payable[l] 300
 ```
+
+Often, only the total is known. The tax is a percentage of the price, and the receipts are the price and the tax together, so divide them by one plus the rate. Grizzly Retail Inc. takes in \$210,000 in December, including 5% sales tax:
+
+- **Sales revenue:** \$210,000 ÷ 1.05 = \$200,000
+- **Sales tax:** \$210,000 - \$200,000 = **\$10,000**
+
+Taking 5% of the receipts would give \$10,500, which is too much. If the bookkeeper had credited all \$210,000 to sales, this entry would correct the books:
+
+```journal
+Dec 31
+Dr. Sales revenue[r] 10,000
+    Cr. Sales taxes payable[l] 10,000
+```
+
+Only tax that has not been sent to the state is still a liability. If November's tax was paid in December, just December's \$10,000 is owed at year-end.
 
 <MultipleChoice id="MCQ-FAR-00330">
 
@@ -995,7 +1056,35 @@ stack max=200000 Payroll tax expense: $20,500
 - green 20500 $20,500 ;; The employer's own taxes
 ```
 
+When Sloth sends the money to the government, it debits these liabilities and credits cash. There is no new expense, because the wages and the employer's taxes were expensed when the employees earned their pay.
+
 Most payroll taxes stop for the year once an employee's wages pass a **wage base**. FUTA applies only to the first \$7,000 of each employee's annual wages, and each state sets its own SUTA base, so by late in the year most employers owe little or no unemployment tax. Social Security has a much higher base that is adjusted each year, and Medicare has none.
+
+An employee of Grizzly Retail Inc. earns \$4,000 a month. FUTA counts all \$4,000 in January, \$3,000 in February, which brings the total to \$7,000, and nothing after that. Grizzly's FUTA for this employee is \$7,000 × 0.6% = \$42 for the whole year.
+
+```drawing
+id: FIG-FAR-01702
+# For this employee, FUTA is over in February
+text: Columns of the wages that FUTA counts for an employee who earns $4,000 a month: $4,000 in January, $3,000 in February, and nothing in March or April, because the wage base is $7,000 a year. The tax is 0.6% of $7,000, or $42.
+slide: far/7.10/caps/3
+columns h=300 max=4400 $
+- green January | 4000
+- green February | 3000
+- green March | 0
+- green April | 0
+small The wages that FUTA counts, with pay of $4,000 a month
+```
+
+So the same payroll costs less late in the year. Grizzly pays \$100,000 of wages every month. In January, no employee has reached a wage base. By December, all of them have passed the ones for FUTA and SUTA, and none has reached the one for Social Security:
+
+| Payroll tax expense | January | December |
+|---|---:|---:|
+| Employer FICA (7.65%) | \$7,650 | \$7,650 |
+| FUTA (0.6%) | 600 | 0 |
+| SUTA (2.0%) | 2,000 | 0 |
+| **Total** | **\$10,250** | **\$7,650** |
+
+An employee who earns enough to pass the Social Security base stops paying the 6.2% for the rest of the year, and so does the employer. Both go on paying the 1.45% for Medicare on every dollar of wages.
 
 <MultipleChoice id="MCQ-FAR-00331">
 
@@ -1261,6 +1350,12 @@ Exit or disposal cost rules cover only involuntary **one-time** termination bene
 - **Ongoing benefit plans or established practices:** severance paid under an ongoing plan or an established practice is accrued when payment is probable and the amount can be reasonably estimated, even before specific employees are notified.
 - **Voluntary (special) termination benefits:** benefits offered for a short window to encourage voluntary departures (such as an early-retirement offer) are recognized only when the employee **accepts** the offer and the amount can be reasonably estimated, not when management announces the offer.
 
+<RealExample logos="microsoft" title="Severance recorded before the news">
+
+On January 18, 2023, Microsoft [told its employees](https://www.sec.gov/Archives/edgar/data/789019/000119312523009934/d447690d8k.htm) that it would cut about 10,000 jobs. It recorded the severance, \$800 million, in the [quarter that had ended on December 31, 2022](https://www.sec.gov/Archives/edgar/data/789019/000119312523014230/d406070dex991.htm), more than two weeks before the news. Microsoft's filings do not say which rule it applied, but that is how severance under an ongoing plan or an established practice works: it is accrued once payment is probable and the amount can be estimated. A one-time benefit would have had to wait for the day the employees were told.
+
+</RealExample>
+
 Grizzly Inc. announces a plant closure on November 15 and communicates a one-time termination package of \$500,000 to affected employees. They will be terminated on December 31, which is within the minimum retention period, so the full cost is recognized when the plan is communicated:
 
 ```journal
@@ -1275,7 +1370,7 @@ Change one fact: suppose the employees must keep working until March 15 of the n
 id: FIG-FAR-00146
 # The cost builds up while the employees keep working
 text: A timeline. The employees are told on November 15. The minimum retention period of 60 days ends in mid-January, but they have to work until March 15, so the $500,000 is recorded over four months. On December 31, after a month and a half, the liability is $187,500. On March 15 it is $500,000.
-slide: far/7.2/told/3
+slide: far/7.2/told/4
 timeline pad=0 -1..5
 - year gray -1..1.5 This year
 - year gray 1.5..5 Next year
@@ -1495,6 +1590,23 @@ buckets h=220
   - Part of the old layer comes off
   - __The original rate__
 ```
+
+<RealExample logos="duke-energy" title="Work that is years away, and already a debt">
+
+Duke Energy makes electricity, and at December 31, 2025, it had [about \$9.6 billion of asset retirement obligations](https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/R148.htm). Nearly half was for taking apart nuclear plants, and nearly half was for closing basins of coal ash, which is what is left when coal burns. Most of that work is years away, but the legal duty to do it exists now. The estimates move, too: in 2024, Duke Energy raised them by about \$1 billion, mainly because of a new federal rule on coal ash.
+
+```drawing
+id: FIG-FAR-01703
+# What Duke Energy owes for work still to come
+text: A bar of Duke Energy's asset retirement obligations at December 31, 2025, $9,625 million in all: $4,668 million for taking apart nuclear plants, $4,607 million for closing basins of coal ash, and $350 million of other obligations.
+slide: far/7.3/hook
+stack max=9625 December 31, 2025, in millions: $9,625
+- gray 4668 $4,668 ;; Taking apart nuclear plants
+- green 4607 $4,607 ;; Closing basins of coal ash
+- gray 350 $350 ;; Other
+```
+
+</RealExample>
 
 <RealExample logos="chevron" title="One year of a retirement obligation">
 

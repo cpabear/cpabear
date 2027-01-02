@@ -1,217 +1,329 @@
 ---
 number: 8.6
 title: Cloud, IoT, and phones: // model the threats
-subtitle: Three surfaces beyond the office, and how to map them
+subtitle: Three ways in, and a plan to close them
 bear: globe
 voice: Tegan
 spoken: shine
-strip: Cloud | IoT | Phones | Model
-links: Threats and Attacks: the chapter, practice questions, and a simulation
+strip: Cloud | IoT | Phones | The plan
 ---
 
-## Three surfaces beyond the office (hook)
+## Three good ideas (hook)
 
 ```screen
-# Your attack surface __@ti1 no longer stops at the door__
-[left 38]
-image soc-trust-boundary 1:1 w=460
+# Threats __@ti0 outside your own building__
+cards h=230
+- @i1 ![cloud-desk] __@i1b The cloud__ ;; Somebody else's computers
+- @i2 ![guard-dog-and-camera] __@i2b Connected devices__ ;; Cameras and sensors
+- @i3 ![smartphone] __@i3b Phones__ ;; They go home with people
+text @i4 Then we'll plan for them: __@i4b threat modeling__
+--- @k0
+# Kingfisher Industries had __@ti1 three good ideas__
+[left 42]
+image ice-cream 1:1 w=480
 [right]
-big Beyond the office walls
 list plain
-- @move Data now lives in __@b1* the cloud__, // on __@b2* sensors__, and on __@b3* phones__
-- @shift Every surface opens __@b4 new paths__ // and shifts __@b5 who controls what__
-- @job A CPA maps risks before // picking __@b6* the right controls__
---- @three
-# __@ti2 Three environments__, and one way to map them
-cards h=210
-- @c1 ![cloud-desk] __@c1+0.2 Cloud services__ ;; Shared hardware, // customer settings
-- @c2 ![factory-machine] __@c2+0.2 IoT devices__ ;; Internet of Things // sensors and cameras
-- @c3 ![phonecall] __@c3+0.2 Mobile & BYOD__ ;; Bring your own device, // outside the office
-text @mod End with __@mod+0.3* threat modeling__: a structured plan for what can go wrong
+- @k1 It moved __@k1b its orders to the cloud__
+- @k2 It hung __@k2b 600 sensors__ in its freezers
+- @k3 It put __@k3b work email on personal phones__
+- @k4 And each one was __@k5=yellow a new way in__
 ```
 
-Most companies once kept every system inside one locked building. Today, [ti1] the attack surface no longer stops at the front door. [move] Company data lives in [b1] the cloud, flows through [b2] connected sensors on the factory floor, and leaves the building on [b3] personal phones. [shift] Each surface opens [b4] new entry points and shifts [b5] who controls what. [job] As a CPA, you map those risks first so you pick [b6] the right controls. [three] We are examining [ti2] three surfaces. [c1] First, cloud environments, where one missed setting can expose every customer record. [c2] Second, the Internet of Things, or {IoT|I oh T}, where tiny cameras and sensors plug into your network. [c3] Third, mobile devices and bring your own device, or {BYOD|B Y O D}, where work email enters coffee shops and airports. [mod] Then we tie all three together with threat modeling, a structured way to spot what can go wrong before launch. [title] In this video, we cover [cloud] cloud risks, [iot] {IoT|I oh T} weaknesses, and [mobile] mobile and {BYOD|B Y O D} threats. Then we walk through [model] four threat modeling questions, [stride] three structured methods, and [ai] how AI reshapes the threat landscape.
+This video is about threats [ti0] outside your own building: [i1] in [i1b] the cloud, [i2] in [i2b] connected devices, [i3] and on [i3b] phones. [i4] Then we'll plan for them, and that's called [i4b] threat modeling. [pause 0.8] [k0] Kingfisher Industries makes ice cream. Last year, it had [ti1] three good ideas. [k1] It moved [k1b] its orders to the cloud. [k2] It hung [k2b] 600 little sensors in its freezers, to watch the temperature. [k3] And it let its sales people read [k3b] work email on their own phones. [k4] And each one [k5] gave somebody a new way in. [title] In this video, we'll close all three. Then we'll do it the better way, before there's any damage, with four plain questions.
 
-## Cloud risks and shared gaps (cloud)
+## Somebody else's computers (cloud)
 
 ```screen
 strip 1
-# Cloud failures start with __@ti1 shared responsibility gaps__
-[left 42]
-image cloud-shared-layers 3:2 w=520
+# In the cloud, __@ti1 who looks after what__?
+buckets h=230
+- @a1 ![cloud-hosts-duties] The provider
+  - @a1b The building
+  - @a1c The machines
+- @a2 ![laptops] The customer
+  - @a2b Its own data
+  - @a2c Who can sign in
+  - @a2d The settings
+text @a3 This split is called __@a3b shared responsibility__
+--- @g0
+# Somebody deletes __@g0b=yellow the order database__
+[left 38]
+image database 1:1 w=440
 [right]
-doc Kingfisher Industries ;; Cloud setup
-- @gap Model | Infrastructure as a service
-- @bk (hl@bk) Server backups | None: assumed provider did it
-- @mis (hl@mis) Customer bucket | Publicly readable online
-text @own Under shared responsibility, __@own+0.2* Kingfisher Industries__ owns its data and settings
---- @more
-strip done 1 @ctl Monitor configs
-# __@ti2 Five more cloud risks__ the exam tests
-table tight Cloud risk | What goes wrong | Key control
-- @r1 __@r1+0.2 Insecure APIs__ | Weak interfaces or __@k1 API keys__ | Strong auth & API tests
-- @r2 __@r2+0.2 Multi-tenancy__ | Isolation fails on __@k2 shared gear__ | Review __@s2* SOC 2 report__
-- @r3 __@r3+0.2 Account hijacking__ | Stolen admin takes __@k3 everything__ | __@mfa* MFA__ & least privilege
-- @r4 __@r4+0.2 Shadow IT__ | Apps used __@k4=yellow outside IT's view__ | Discovery & governance
-- @r5 __@r5+0.2 Insiders & location__ | Provider staff; __@k5 foreign laws__ | Encryption & contracts
+list plain
+- @g1 So they ask for __@g1b the backup__
+- @g1c __@g1d=yellow There isn't one__
+--- @g2
+# The backup that __@ti2=yellow nobody made__
+buckets h=230
+- @g2 ![ice-cream] Kingfisher Industries
+  - @g2b "The provider makes the backups"
+- @g3 ![cloud-hosts-duties] The provider
+  - @g3b "The customer makes the backups"
+text @g4 The contract: it was __@g4b Kingfisher Industries' job__
+--- @g5
+# A __@ti3* shared responsibility gap__
+[left 38]
+image half-a-key 1:1 w=440
+[right]
+list plain
+- @g5b Each side thinks that // __@g5c=yellow the other one has it__
+- @g6 Before you move, write down // __@g6b who does each job__
+--- @m0
+strip done 1 @m4 Write down who does what
+# __@ti4* A misconfiguration__ is a wrong setting
+[left 38]
+image open-door 1:1 w=440
+[right]
+list plain
+- @m1 Anyone online can read // __@m1b=yellow the customer list__
+- @m2 It's the customer's setting, // so it's __@m2b the customer's mistake__
+- @m3 Check the settings __@m3b all the time__
 ```
 
-Follow one company across all three surfaces: Kingfisher Industries, which moves its customer portal to a public cloud. [ti1] Cloud failures usually start with [gap] shared responsibility gaps, where each side assumes the other secured a task. [bk] Kingfisher assumed its infrastructure as a service provider backed up its virtual servers, but the contract left backups to Kingfisher. When an admin deletes the order database, no backup exists. [mis] Even more common is misconfiguration: Kingfisher leaves its customer storage bucket readable by anyone on the internet. [own] The provider secures the data center and supplies the switches, but configuring access and backups for your own data belongs to Kingfisher. [more] The exam tests [ti2] five more cloud risks. [r1] First, insecure application programming interfaces, or {APIs|A P I's}: leaked [k1] {API|A P I} keys or weak management interfaces hand attackers automated control. [r2] Second, multi-tenancy: customers run on [k2] shared hardware, so an isolation flaw could leak data across tenants. Verify provider isolation through the provider's [s2] SOC 2 report. [r3] Third, account hijacking: one stolen cloud admin login compromises [k3] the whole account, which makes [mfa] multi-factor authentication, or MFA, essential. [r4] Fourth, shadow IT: departments adopt cloud tools [k4] outside IT's view, leaving unmonitored data. [r5] Fifth, provider insiders and data location: provider staff may see unencrypted files, and data stored abroad faces [k5] foreign laws. [ctl] Continuous configuration monitoring, MFA, and reading the contract close these gaps.
+Let's start with the cloud, where you rent space on somebody else's computers. So [ti1] who looks after what? [a1] The provider looks after [a1b] the building [a1c] and the machines. [a2] You look after [a2b] your own data, [a2c] who can sign in, [a2d] and the settings. [a3] That split is called [a3b] shared responsibility, and the contract says where the line is. [g0] Here's how it goes wrong. One afternoon, somebody at Kingfisher deletes [g0b] the order database by mistake. [g1] They call the provider, and ask for [g1b] the backup. [g1c] [g1d] There isn't one. [g2] Kingfisher thought that [g2b] the provider made [ti2] backups. [g3] The provider thought that [g3b] Kingfisher did. [g4] And in the contract, it was [g4b] Kingfisher's job. [g5] That's called [ti3] a shared responsibility gap. [g5b] Each side thinks that [g5c] the other one has it. [g6] So before you move, write down [g6b] who does each job. [m0] The second problem is simpler. [m1] One wrong setting, and anyone online can read [m1b] the customer list. It's called [ti4] a misconfiguration. [m2] And it's the customer's setting, so it's [m2b] the customer's mistake, not the provider's. [m3] So use a tool that checks the settings [m3b] all the time. [m4]
 
-## IoT devices and flat networks (iot)
+## Five more cloud risks (risks)
+
+```screen
+# __@ti1* Multi-tenancy__: many customers, one building
+[left 42]
+image apartments 1:1 w=480
+[right]
+list plain
+- @n1 You __@n1b share the machines__
+- @n2 If the wall fails, a neighbor // could __@n2b=yellow see your data__
+- @n3 You can't check the wall, // so read the provider's __@n3b SOC 2 report__
+--- @t0
+# __@ti2 Three more__, and what helps
+table Cloud risk | <What goes wrong | <What helps
+- @t1 __@t1b Account hijacking__ | <An administrator's sign-in is stolen | @t1c! __@t1d A second factor__
+- @t2 __@t2b Insecure API__ | <A door for other programs is weak | @t2c! __@t2d Programs sign in, too__
+- @t3 __@t3b Shadow IT__ | <A team signs up, and never tells IT | @t3c! __@t3d Look at expense reports__
+--- @u0
+# __@ti3 Where is the file__, and who can open it?
+buckets h=230
+- @u1 ![it-auditor-at-rack] The provider's own people
+  - @u1b Some may __@u1c=yellow see your files__
+  - @u1d So __@u1e encrypt them__
+- @u2 ![passport] Another country
+  - @u2b Your files may be __@u2c under its laws__
+  - @u2d So __@u2e put the place in the contract__
+```
+
+There are five more cloud risks to know. [n1] You [n1b] share the provider's machines with other customers, like tenants in one building. That's [ti1] multi-tenancy. [n2] If the wall between you fails, a neighbor could [n2b] see your data. [n3] You can't check that wall yourself. So read the provider's [n3b] SOC 2 report, where an independent CPA has examined its controls. [t0] Here are [ti2] three more. [t1] [t1b] Account hijacking. Somebody steals one cloud administrator's sign-in, and now they control everything. [t1c] [t1d] A second factor helps. [t2] Next, [t2b] an insecure {API|A P I}. That's an application programming interface, a door for other programs. [t2c] So make [t2d] every program prove who it is. [t3] And then there's [t3b] shadow IT. A team signs up for an app, and never tells the IT department. [t3c] One place to find it is [t3d] the expense reports. [u0] And last, [ti3] where are your files, and who can open them? [u1] Some of the provider's own people [u1b] may be able to [u1c] see them. [u1d] So [u1e] encrypt them. [u2] And if they're kept in another country, [u2b] they may be [u2c] under its laws. [u2d] So [u2e] put the place in the contract.
+
+## Six hundred sensors (iot)
 
 ```screen
 strip 2
-# Why __@ti1 IoT devices__ cannot protect themselves
+# __@ti1* The Internet of Things__, or IoT
 [left 38]
-image alarm-install 1:1 w=460
+image chip 1:1 w=440
 [right]
-big Internet of Things (IoT)
 list plain
-- @def __@def+0.2* Default credentials__: factory passwords left on
-- @pat __@pat+0.2* Unpatchable firmware__: rare vendor updates
-- @pwr __@pwr+0.2 Low power__: no __@edr=yellow EDR or encryption__
-- @bot __@bot+0.2* Botnets__: 2016 Mirai hijacked cameras for __@ddos DDoS__
---- @seg
-strip done 2 @iso Isolate on VLAN
-# Put the control __@ti2 around the sensors__, not on them
-svg h=420
-<text x="0" y="32" font-weight="500" data-at="flat">Flat network: one hacked sensor pivots to finance</text>
-<g data-at="flat" data-fx="fade"><icon name="cpu" x="95" y="66" size="56" /><text x="95" y="156" text-anchor="middle" class="sm">600 IoT sensors</text></g>
-<road y="94" from="210" to="760" data-at="piv" />
-<g data-at="piv" data-fx="fade"><icon name="server" x="880" y="66" size="56" /><text x="880" y="156" text-anchor="middle" class="sm">Monitor server</text></g>
-<road y="94" from="990" to="1380" data-at="corp" />
-<g data-at="corp" data-fx="fade"><icon name="database" x="1475" y="66" size="56" /><text x="1475" y="156" text-anchor="middle" class="sm" hl="corp">Finance ERP</text></g>
-<wave y="210" data-at="iso" />
-<text x="0" y="266" font-weight="500" data-at="iso">Isolated IoT VLAN: sensor talks only to its monitor</text>
-<g data-at="iso" data-fx="fade"><icon name="cpu" x="95" y="300" size="56" class="green" /><text x="95" y="390" text-anchor="middle" class="sm">IoT VLAN</text></g>
-<road y="328" from="210" to="760" class="green" data-at="only" />
-<g data-at="only" data-fx="fade"><icon name="server" x="880" y="300" size="56" class="green" /><text x="880" y="390" text-anchor="middle" class="sm">Monitor server</text></g>
-<g data-at="blk" data-fx="fade"><icon name="ban" x="1185" y="300" size="56" /><text x="1185" y="390" text-anchor="middle" class="sm" hl="blk">Blocked</text></g>
-<g data-at="blk" data-fx="fade"><icon name="database" x="1475" y="300" size="56" class="gray" /><text x="1475" y="390" text-anchor="middle" class="sm">Finance ERP</text></g>
+- @s1 Has a __@s1b=yellow factory password__
+- @s2 __@s2b Firmware__, the program inside, // may never get an update
+- @s3 Too small to run __@s3b security software__
+- @s4 Hangs where __@s4b anybody can touch it__
+--- @r0
+# Mirai, 2016: __@ti2=yellow 62 passwords__ were enough
+[left 42]
+image army-of-cameras 1:1 w=480
+[right]
+list plain
+- @r1 It tried __@r1b 62 common factory // names and passwords__
+- @r2 It took over __@r2b cameras, recorders, // and home routers__
+- @r3 It aimed them __@r3b at one target__
+- @r4 So __@r4b change the password__ first
+--- @f0
+# On __@ti3=yellow* a flat network__, one sensor opens everything
+svg h=380
+<picture name="chip" x="150" y="220" width="190" height="200" /><text x="150" y="292" text-anchor="middle" font-weight="500" style="font-size:42px">One sensor</text>
+<road y="130" from="290" to="640" data-at="f2b" />
+
+<g data-at="f2c" data-fx="fade"><picture name="servers" x="790" y="220" width="220" height="200" /></g><text data-at="f2c" x="790" y="292" text-anchor="middle" font-weight="500" style="font-size:42px">The same network</text>
+<road y="130" from="940" to="1270" data-at="f3" />
+<g data-at="f3" data-fx="fade"><picture name="bills" x="1410" y="220" width="210" height="200" /></g><text data-at="f3" x="1410" y="292" text-anchor="middle" font-weight="500" style="font-size:42px" hl="f3b=yellow">Accounting</text>
+--- @v0
+strip done 2 @v4 A network of their own
+# Put the control __@ti4 around the sensors__
+svg h=380
+<rect x="0" y="0" width="920" height="372" rx="18" fill="none" stroke="var(--green)" stroke-width="5" data-at="v1" data-fx="draw" />
+<picture name="chip" x="190" y="226" width="180" height="200" /><text x="190" y="298" text-anchor="middle" font-weight="500" style="font-size:42px">600 sensors</text>
+<road y="130" from="320" to="580" data-at="v2" />
+<g data-at="v2" data-fx="fade"><picture name="servers" x="730" y="226" width="210" height="200" /></g><text data-at="v2" x="730" y="298" text-anchor="middle" font-weight="500" style="font-size:42px">Freezer monitor</text>
+<g data-at="v3" data-fx="fade"><picture name="closed-door" x="1075" y="226" width="150" height="200" /></g><text data-at="v3" x="1075" y="298" text-anchor="middle" font-weight="500" style="font-size:42px" hl="v3b">Blocked</text>
+<picture name="bills" x="1410" y="226" width="210" height="200" /><text x="1410" y="298" text-anchor="middle" font-weight="500" style="font-size:42px">Accounting</text>
+text @v1b A virtual local area network, or __@v1c VLAN__
 ```
 
-Next, step onto Kingfisher's factory floor, where 600 wireless temperature sensors and cameras sit on the network. [ti1] Devices in the Internet of Things usually cannot defend themselves. [def] Many ship with factory-default passwords nobody changes. [pat] Vendors rarely ship firmware updates, leaving old flaws open for years. [pwr] Tiny processors lack the memory to run [edr] endpoint detection and response, or {EDR|E D R}, or encrypt traffic, and devices in public hallways can be tampered with physically. [bot] In 2016, the Mirai botnet showed the scale risk: it seized cameras and routers still using factory passwords and launched massive [ddos] DDoS floods. [seg] Now spot the network trap. [flat] On a flat corporate network, [piv] one hacked sensor does more than corrupt temperature readings on the monitor server. [corp] An attacker pivots straight across the flat network to reach Kingfisher's finance ERP. Asking those tiny sensors to run security software or encryption will not work, and scanning them cannot fix firmware the vendor never wrote. [iso] So put the control [ti2] around the sensors: change default passwords before launch, apply firmware patches when available, and place all sensors on an isolated {IoT|I oh T} VLAN [only] allowed to reach only the monitoring server, [blk] blocking every route to finance.
+Now, those sensors. Ordinary things that connect to a network are called [ti1] the Internet of Things, or {IoT|I oh T}. And they're hard to protect. [s1] Each one came with [s1b] a factory password, and nobody changed it. [s2] The program inside it is called [s2b] firmware, and some makers never update it. [s3] It's too small to run [s3b] security software. [s4] And it may hang where [s4b] anybody can touch it. [r0] In 2016, malware called Mirai went looking for devices like these. [r1] It tried a list of [ti2] just [r1b] 62 common factory names and passwords. [r2] That was enough to take over [r2b] cameras, video recorders, and home routers, by the thousands. [r3] Then it aimed them all [r3b] at one target, in some of the biggest floods of traffic that anybody had seen. [r4] So first of all, [r4b] change the password. [f0] Now, back to Kingfisher. Somebody gets into one freezer sensor. [f2b] It's [f2c] on the same network as everything else, [f3] so they go on from there, [f3b] into the accounting system. That's called [ti3] a flat network. [v0] You can't make a sensor any smarter. So put the control [ti4] around it. [v1] Give the sensors a network of their own. [v1b] It's called a virtual local area network, or [v1c] VLAN. [v2] They can talk to the computer that watches the freezers, [v3] and [v3b] to nothing else. So if somebody gets into a sensor now, that's as far as they go. [v4]
 
-## Phones, BYOD, and evil twins (mobile)
+## The office in a pocket (mobile)
 
 ```screen
 strip 3
-# Mobile devices carry data __@ti1 outside the perimeter__
+# __@ti1* Bring your own device__, or BYOD
 [left 38]
-image phone-tower 1:1 w=460
+image smartphone 1:1 w=440
 [right]
-big Mobile and BYOD risks
 list plain
-- @byod __@byod+0.2* BYOD__: personal phones lack office controls
-- @jail __@jail+0.2* Jailbreaking or rooting__: // disables __@j2=yellow built-in protections__
-- @lost __@lost+0.2 Loss, theft, and skipped updates__
-- @leak __@leak+0.2 Data leakage__: personal cloud or screenshots
---- @twin
-strip done 3 @ctrl MDM + VPN
-# __@ti2 Evil twin Wi-Fi__ and the controls that stop it
-buckets h=180
-- @ev ![cafe] __@ev+0.2 The evil twin attack__
-  - @ev1 Copies the __@ev1+0.3 same SSID__ as a // cafe or office network
-  - @ev2 A shared password // __@ev2+0.3=yellow does not stop it__
-  - @ev3 Captures logins in a // __@ev3+0.3* man-in-the-middle__ trap
-- @ctrl ![zero-trust-keycard] __@ctrl+0.2 Controls that work__
-  - @c1 __@c1+0.2* Always-on VPN__: encrypts traffic // on any public Wi-Fi
-  - @c2 __@c2+0.2* MDM__: passcodes, encryption, // and __@wipe selective wipe__
-  - @c3 __@c3+0.2* 802.1X certificates__: verifies // the real office network
+- @p1 The company __@p1b didn't set it up__
+- @p2 __@p2j Jailbreaking__ an iPhone, // or __@p2r rooting__ an Android phone
+- @p2b It takes away __@p2c=yellow the phone's protection__
+- @p3 Phones __@p3b get lost__
+- @p4 Data leakage: work files end up // in __@p4b personal apps__
+--- @d0
+# __@ti2* Mobile device management__, or MDM
+[left 38]
+image control-panel 1:1 w=440
+[right]
+list numbers
+- @d1 It requires __@d1b a passcode, // encryption, and updates__
+- @d2 It turns away __@d2b a jailbroken phone__
+- @d3 A selective wipe erases // __@d3b the work__, and not the photos
+--- @e0
+# __@ti3=yellow* An evil twin__ has the same name
+svg h=380
+<picture name="smartphone" x="150" y="226" width="170" height="200" /><text x="150" y="298" text-anchor="middle" font-weight="500" style="font-size:42px">The phone</text>
+<road y="130" from="270" to="590" data-at="e1" />
+<g data-at="e2" data-fx="fade"><picture name="laptop-thief" x="740" y="226" width="230" height="200" /></g><text data-at="e2" x="740" y="298" text-anchor="middle" font-weight="500" style="font-size:42px" hl="e2b=yellow">The evil twin</text><text data-at="e2" x="740" y="348" text-anchor="middle" class="ax">Same name as the cafe</text>
+<road y="130" from="890" to="1210" data-at="e3" />
+<picture name="globe" x="1370" y="226" width="190" height="200" /><text x="1370" y="298" text-anchor="middle" font-weight="500" style="font-size:42px">The internet</text>
+text @e4 A virtual private network, or VPN: // __@e4b they only get scrambled data__
+--- @o0
+strip done 3 @o4 MDM, VPN, certificates
+# Your own Wi-Fi can __@ti4=yellow have a twin__, too
+[left 38]
+image left-but-still-has-keys 1:1 w=440
+[right]
+list plain
+- @o1 Everybody shares one password, // and __@o1b=yellow somebody left in May__
+- @o2 They can make a twin // with __@o2b that same password__
+- @o3 __@o3b A certificate__ proves which one is real ;; The standard is called 802.1X
 ```
 
-Third, follow Kingfisher's sales reps out the door. [ti1] Phones carry company email and price lists far outside the building. [byod] Under bring your own device, or {BYOD|B Y O D}, personal phones lack enterprise security controls. [jail] Even on a company phone, removing manufacturer restrictions, called jailbreaking on iPhones or rooting on Android, disables [j2] built-in app review and app separation so a sketchy app can steal company data. [lost] Lost or stolen phones and skipped operating system updates add exposure, [leak] while data leakage moves work files into personal cloud folders, messaging apps, or screenshots. [twin] Public Wi-Fi brings a sharper attack: [ti2] the evil twin access point. [ev] At a coffee shop or outside an office, [ev1] an attacker broadcasts the exact same network name, or {SSID|S S I D}. [ev2] If an office uses one shared password that a former employee knows, the attacker sets up a twin with that same password, and hiding the {SSID|S S I D} stops nothing. [ev3] Any phone that connects sends all traffic through the attacker in a man-in-the-middle trap. [ctrl] Three controls answer these risks. [c1] An always-on VPN encrypts traffic before it leaves the device, leaving an airport evil twin with scrambled noise. [c2] Mobile device management, or {MDM|M D M}, enforces passcodes, encryption, updates, blocks jailbroken devices, and uses containerization for [wipe] selective wipe of work data alone. [c3] On office Wi-Fi, {802.1X|eight oh two dot one X} certificates let devices verify the real network.
+Next, the phones. Kingfisher lets people use their own, and that's called [ti1] bring your own device, or {BYOD|B Y O D}. [p1] The company [p1b] didn't set that phone up, so it doesn't know what's on it. [p2] The owner might have removed the maker's limits. [p2j] On an iPhone, that's jailbreaking. [p2r] On Android, it's rooting. [p2b] It takes away [p2c] the phone's own protection. [p3] Phones [p3b] get lost. [p4] And work files end up [p4b] in personal apps, which is called data leakage. [d0] So before a phone gets any work email, it goes into [ti2] mobile device management, or {MDM|M D M}. [d1] That requires [d1b] a passcode, encryption, and updates. [d2] It turns away [d2b] a jailbroken phone. [d3] And if the phone's lost, the company can erase [d3b] the work, and leave the family photos alone. That's a selective wipe. [e0] Now, the Wi-Fi. A sales rep sits down in a cafe, [e1] and the phone joins the cafe's network. Or at least, one with [ti3] the same name. [e2] Somebody at the next table [e2b] set it up. It's an evil twin, [e3] and everything that the phone sends goes through them. [e4] The answer is a virtual private network, or VPN. It encrypts everything before it leaves the phone, [e4b] so all they get is scrambled. [o0] Could that happen [ti4] at your own office? [o1] If everybody shares one Wi-Fi password, then [o1b] somebody who left in May still has it. [o2] They can make a twin with the same name, and [o2b] the same password. [o3] So what proves that a network's real? [o3b] A certificate. With a standard called {802.1X|eight oh two dot one X}, each phone checks it before it joins, and the twin hasn't got one. [o4]
 
-## Four questions of threat modeling (model)
+## Before it's built (model)
 
 ```screen
 strip 4
-# Threat modeling starts __@ti1 while designing the system__
-[left 38]
-image plan 1:1 w=460
+# __@ti1* Threat modeling__: think before you build
+[left 42]
+image plan 1:1 w=480
 [right]
-big Four questions in order
-list numbers
-- @q1 __@q1+0.2* What are we working on?__ ;; Assets & entry points
-- @q2 __@q2+0.2* What can go wrong?__ ;; Threat agents & paths
-- @q3 __@q3+0.2* What will we do?__ ;; Pick mitigations
-- @q4 __@q4+0.2* Good enough?__ ;; Test & revisit
---- @map
-# Applying the four questions to __@ti2 Kingfisher Industries__
-svg h=420
-<trail y="98" stops="a1 180, a2 580, a3 980, a4 1380" />
-<g data-at="a1" data-fx="fade"><icon name="database" x="180" y="14" size="54" class="green" /><text x="180" y="160" text-anchor="middle" font-weight="500">1. Assets</text><text x="180" y="212" text-anchor="middle" class="sm">Customer orders</text><text x="180" y="252" text-anchor="middle" class="sm">and bank details</text></g>
-<g data-at="a2" data-fx="fade"><icon name="network" x="580" y="14" size="54" /><text x="580" y="160" text-anchor="middle" font-weight="500">2. Entry points</text><text x="580" y="212" text-anchor="middle" class="sm">Cloud API, vendor</text><text x="580" y="252" text-anchor="middle" class="sm">link, mobile app</text></g>
-<g data-at="a3" data-fx="fade"><icon name="alert-triangle" x="980" y="14" size="54" /><text x="980" y="160" text-anchor="middle" font-weight="500">3. Threat agents</text><text x="980" y="212" text-anchor="middle" class="sm">Criminals, hacked</text><text x="980" y="252" text-anchor="middle" class="sm">vendor, insider</text></g>
-<g data-at="a4" data-fx="fade"><icon name="shield" x="1380" y="14" size="54" class="green" /><text x="1380" y="160" text-anchor="middle" font-weight="500">4. Mitigations</text><text x="1380" y="212" text-anchor="middle" class="sm">MFA, API auth,</text><text x="1380" y="252" text-anchor="middle" class="sm">MDM, VPN</text></g>
-<arrow x="40" y="318" width="1500" height="78" class="green" data-at="rev" text="Repeat regularly ;; Every new cloud tool, sensor, or vendor redraws the map" />
+list plain
+- @q0 Look for the threats // while it's __@q0b still a design__
+- @q0c The new app: shops order // __@q0d ice cream from a phone__
+--- @q1
+# __@ti2 Four questions__ about the new app
+table The question | <The answer
+- @q1 __@q1b What are we working on?__ | @q1c! Orders and __@q1d bank details__
+- @q2 __@q2b What can go wrong?__ | @q2c! Stolen passwords, or __@q2d a way in through a vendor__
+- @q3 __@q3b What will we do about it?__ | @q3c! A second factor, and __@q3d less access for the vendor__
+- @q4 __@q4b Did we do a good enough job?__ | @q4c! Test it, and __@q4d ask again after a change__
 ```
 
-Instead of patching gaps after a breach, organizations run structured threat modeling, ideally [ti1] while designing a system. It follows four plain questions. [q1] First, what are we working on? Identify valuable assets, data flows, and entry points. [q2] Second, what can go wrong? Place internal and external threat agents at each entry point. [q3] Third, what are we going to do about it? Match each threat to preventive, detective, or corrective mitigations. [q4] Fourth, did we do a good enough job? Test the controls and revisit the model as the system evolves. [map] Apply all four to [ti2] Kingfisher's new cloud-and-mobile customer portal. [a1] Assets: customer orders and saved bank details. [a2] Entry points: the cloud {API|A P I}, the payment vendor integration, and the mobile app. [a3] Threat agents: organized criminals stuffing stolen passwords, a compromised vendor sending bad commands, or a careless insider leaking a key. [a4] Mitigations: MFA on every login, {API|A P I} authentication and least-privilege segmentation on the vendor link, plus {MDM|M D M} and an always-on VPN on phones. [rev] Then repeat whenever a new cloud tool, sensor, or vendor changes the map.
+So far, we've been repairing things. It's cheaper to think first. [ti1] Threat modeling means that you look for the threats to a system [q0] while it's [q0b] still a design. [q0c] Say that Kingfisher wants an app, so that shops can [q0d] order ice cream from a phone. [q1] Before anybody builds it, they ask [ti2] four questions. [q1b] What are we working on? [q1c] An app that holds orders, and the shops' [q1d] bank details. [q2] [q2b] What can go wrong? [q2c] Somebody could try stolen passwords, [q2d] or get in through the vendor that takes the payments. [q3] [q3b] What are we going to do about it? [q3c] Ask for a second factor, and [q3d] let that vendor reach the payments, and nothing else. [q4] And [q4b] did we do a good enough job? [q4c] Test it. And [q4d] ask all four again whenever something changes.
 
-## STRIDE, PASTA, and attack trees (stride)
+## Six letters for question two (stride)
 
 ```screen
-# __@ti1 STRIDE__ pairs each threat with the property it defeats
-table tight STRIDE threat | Property defeated | Example control
-- @s1 __@s1b* Spoofing__ | Authentication | MFA & certificates
-- @s2 __@s2b* Tampering__ | Integrity | Hashing & access limits
-- @s3 __@s3b* Repudiation__ | Non-repudiation | Audit logs & signatures
-- @s4 __@s4b* Information disclosure__ | Confidentiality | Encryption & DLP
-- @s5 __@s5b* Denial of service__ | Availability | Rate limits & backups
-- @s6 __@s6b* Elevation of privilege__ | Authorization | Least privilege & RBAC
---- @meth
-strip done 4 @st3 Three methods
-# __@ti2 Three ways__ to structure a threat model
-cards h=190
-- @m1 ![checklist] __@m1+0.2* STRIDE__ ;; Six threat types tied // to security properties
-- @m2 ![search] __@m2+0.2* PASTA__ ;; Seven stages tying // threats to business risk
-- @m3 ![signpost] __@m3+0.2* Attack trees__ ;; Goal at the root, // paths as branches
-text @ex Manager denies approving a payment with no log? That is __@ex+0.3* repudiation__
+# __@ti1* STRIDE__: what can go wrong, in six words
+table The threat | <In the new app | <It breaks
+- @a1 __@a1b Spoofing__ | @a1c! Somebody signs in as a shop | @a1d! __@a1e Authentication__
+- @a2 __@a2b Tampering__ | @a2c! Somebody changes an order | @a2d! __@a2e Integrity__
+- @a3 __@a3b Repudiation__ | @a3c! "I never approved that" | @a3d! __@a3e Non-repudiation__
+--- @b1
+# STRIDE: __@ti2 the other three__
+table The threat | <In the new app | <It breaks
+- @b1 __@b1b Information disclosure__ | @b1c! A stranger reads the bank details | @b1d! __@b1e Confidentiality__
+- @b2 __@b2b Denial of service__ | @b2c! A flood, and nobody can order | @b2d! __@b2e Availability__
+- @b3 __@b3b Elevation of privilege__ | @b3c! A shop can change the prices | @b3d! __@b3e Authorization__
+--- @c0
+# "I never approved that." __@ti3 Which one is it__?
+[left 38]
+image boss 1:1 w=440
+[right]
+list plain
+- @c1 Their own sign-in: __@c1b=yellow not spoofing__
+- @c2 No record was changed: __@c2b=yellow not tampering__
+- @c3 Nobody can prove it: __@c3b repudiation__
+- @c4 What helps is __@c4b a log__, or a digital signature
 ```
 
-To answer "what can go wrong" systematically, know [ti1] {STRIDE|stride}. Each letter stands for a threat that defeats one core security property. [s1] [s1b] Spoofing pretends to be another user or system, defeating authentication. [s2] [s2b] Tampering alters data or code without authorization, defeating integrity. [s3] [s3b] Repudiation denies an action when the system cannot prove otherwise, defeating non-repudiation. [s4] [s4b] Information disclosure exposes data, defeating confidentiality. [s5] [s5b] Denial of service blocks legitimate users, defeating availability. [s6] [s6b] Elevation of privilege gains rights never granted, defeating authorization. [meth] Compare [ti2] all three threat modeling methods in the chapter. [m1] {STRIDE|stride} sorts technical threats into those six categories. [m2] {PASTA|pasta}, the Process for Attack Simulation and Threat Analysis, runs seven stages that tie threats directly to business risk. [m3] Attack trees put the attacker's goal at the root and draw every way to reach it as branches. [st3] Watch one classic exam question on {STRIDE|stride}: [ex] a manager uses his own login to approve a fake payment, then denies doing it because the system kept no approval log. He did not impersonate anyone or edit a record; without an audit log or digital signature, that threat is repudiation.
+For the second question, there's a checklist, and it's called [ti1] {STRIDE|stride}. Each letter is a threat, and each threat breaks something that you want. [a1] S is for [a1b] spoofing. [a1c] Somebody signs in as a shop, and it isn't them. [a1d] That breaks [a1e] authentication, which is knowing who somebody is. [a2] T is for [a2b] tampering. [a2c] Somebody changes an order, [a2d] so it breaks [a2e] integrity. [a3] R is for [a3b] repudiation. [a3c] A manager approves a payment, and then says, I never approved that. [a3d] It breaks [a3e] non-repudiation, which is being able to prove who did it. [b1] Here are [ti2] the other three. [b1b] Information disclosure. [b1c] A stranger reads the bank details, [b1d] so that's [b1e] confidentiality. [b2] [b2b] Denial of service. [b2c] The app's flooded, and nobody can order. [b2d] That's [b2e] availability. [b3] And [b3b] elevation of privilege. [b3c] A shop's account can suddenly change the prices. [b3d] That breaks [b3e] authorization, which is what each person's allowed to do. [c0] Go back to that manager. [ti3] It's easy to mix these up. [c1] They used their own sign-in, so it's [c1b] not spoofing. [c2] They didn't change a record, so it's [c2b] not tampering. [c3] What's missing is the proof, so it's [c3b] repudiation. [c4] And what helps is [c4b] a log that nobody can edit, or a digital signature.
 
-## The shifting AI threat landscape (ai)
+## Two more ways to plan (methods)
+
+```screen
+# __@ti1* PASTA__ ties each threat to the business
+[left 38]
+image cash 1:1 w=440
+[right]
+list plain
+- @x1 Process for __@x1b Attack Simulation // and Threat Analysis__
+- @x2 It has __@x2b seven stages__
+- @x3 It asks what each threat // __@x3b would do to the business__
+--- @y1
+strip done 4 @y5 Four questions
+# __@ti2* An attack tree__ starts from the goal
+tree
+- @y1 The shops' bank details ;; __@y1b What they want__
+  - @y2 Steal a password
+  - @y3 Get in through the vendor
+  - @y4 Pay an employee
+```
+
+There are two more methods to know. [ti1] {PASTA|pasta} stands for the [x1] Process for [x1b] Attack Simulation and Threat Analysis. [x2] It has [x2b] seven stages, [x3] and it ties each threat to [x3b] what it would do to the business. [y1] And [ti2] an attack tree is a drawing. At the top is [y1b] what the attacker wants. Each branch is a way to get there. [y2] They could steal a password, [y3] get in through the vendor, [y4] or pay an employee. [y5]
+
+## The list keeps changing (ai)
 
 ```screen
 strip off
-# Your __@ti1 threat landscape__ depends on your business
-[left 38]
-image dark-office 1:1 w=460
+# __@ti1* The threat landscape__ is every threat you face now
+cards h=230
+- @l1 ![factory-machine] Your industry ;; __@l1b A factory__ isn't a bank
+- @l2 ![government] The law ;; It __@l2b depends on the place__
+- @l3 ![robot-test] New tools ;; __@l3b Artificial intelligence__
+--- @w0
+# __@ti2=yellow* A deepfake__ copies a face and a voice
+[left 42]
+image deepfake-call 1:1 w=480
 [right]
-big Fit threats to the organization
 list plain
-- @fac Shaped by __@f1 industry__, __@f2 laws__, // __@f3 attack surface__, and __@f4 trends__
-- @ind Hospital: __@h1 ransomware & health records__ // Bank: __@h2 wire fraud & takeover__
-- @mfg Manufacturer: __@h3 stolen designs__ // and __@h4 sabotaged lines__
---- @ai2
-# __@ti2 Artificial intelligence__ changes both sides
-cards h=190
-- @a1 ![phonecall] __@a1+0.2* Deepfakes & phishing__ ;; Fluent lures, cloned // CFO voice or video
-- @a2 ![typing] __@a2+0.2* Prompt injection__ ;; Hidden commands // inside AI inputs
-- @a3 ![servers] __@a3+0.2* Data poisoning__ ;; Corrupting data // a model learns from
-text @def Defend with __@def+0.3* out-of-band call-backs__ and strict limits on AI actions
+- @w1 "Send __@w1b=yellow $2,000,000__ today"
+- @w2 Have __@w2b a second person__ approve it
+- @w3 Call back on a number // that you __@w3b already had__
+--- @z0
+# Your own AI can be __@ti3=yellow a target__, too
+buckets h=230
+- @z1 ![robot-matches-invoices] __@z1b* Prompt injection__
+  - @z1c Hidden words in an email // __@z1d=yellow give it orders__
+- @z2 ![dirty-water] __@z2b* Data poisoning__
+  - @z2c Bad examples in the data // that __@z2d=yellow it learns from__
+text @z3 Limit __@z3b what it can change by itself__
 ```
 
-A threat model never stays finished, because [ti1] the threat landscape is the full set of threats facing an organization right now. [fac] It shifts with your [f1] industry, [f2] laws, [f3] attack surface, and [f4] current attack trends. [ind] A hospital focuses on [h1] ransomware halting care and stolen health records, while a bank focuses on [h2] wire fraud and account takeover. [mfg] A manufacturer like Kingfisher guards against [h3] stolen designs and [h4] sabotaged production lines. [ai2] Today, [ti2] artificial intelligence reshapes that landscape in two ways. [a1] First, attackers use generative AI for fluent phishing at scale and deepfake voice or video calls posing as a CFO to rush a $2 million wire transfer. [a2] Second, adopting AI tools creates new internal targets. In prompt injection, hidden white-font text inside a routine vendor email tells an AI assistant to swap a vendor's bank account. [a3] In data poisoning, an attacker corrupts the training data a model learns from. [def] The controls stay grounded: require a second human approver and a call-back to a phone number already on file before changing payment details, treat AI drafts as unverified, and restrict what AI tools can change alone.
+All the threats that a company faces right now are called its [ti1] threat landscape. [l1] It depends on your industry, since [l1b] a factory isn't a bank. [l2] It depends on [l2b] where you are, and the law there. [l3] And it changes when the tools do. The newest one is [l3b] artificial intelligence. [w0] It can copy a face and a voice, and that's called [ti2] a deepfake. [w1] So the chief financial officer's on a video call, and wants [w1b] $2 million sent today. [w2] So have a rule. [w2b] A second person approves it, [w3] and you call back on a number that you [w3b] already had. [z0] And if your company uses AI, that's [ti3] a target, too. Say that Kingfisher has an assistant that reads the vendors' emails. [z1] [z1c] One email has a hidden line in it. It says, change our bank account to this one. If the assistant [z1d] obeys, that's [z1b] prompt injection. [z2] [z2c] Or somebody puts bad examples into the data [z2d] that it learns from. That's [z2b] data poisoning. [z3] So check what it writes, and limit [z3b] what it can change by itself.
 
-## The whole map on one screen (recap)
+## Close all three (recap)
 
 ```screen
-# Model every surface beyond the office
+# Three ways in, and __@ti1 how to close them__
 recap
-- @r1 :cloud: Cloud | @r1b Customer owns __@z1* data and settings__; check __@z1b SOC 2__
-- @r2 :cpu: IoT | @r2b Change __@z2* default passwords__; isolate on a __@z2b* VLAN__
-- @r3 :smartphone: Mobile & BYOD | @r3b __@z3* Always-on VPN__, __@z3b MDM__, and __@z3c 802.1X__
-- @r4 :list-checks: Threat model | @r4b Assets, entry points, __@z4* threats__, and __@z4b mitigations__
-- @r5 :shield: STRIDE & peers | @r5b Six properties, __@z5* PASTA__ business risk, __@z5b attack trees__
-- @r6 :alert-triangle: AI landscape | @r6b Deepfakes, __@z6* prompt injection__, __@z6b data poisoning__
+- @r1 :cloud: The cloud | @r1b __@r1c* Write down who does what__
+- @r2 :cpu: Connected devices | @r2b __@r2c* A new password, and their own network__
+- @r3 :smartphone: Phones | @r3b __@r3c* MDM, a VPN, and a certificate__
+- @r4 :list-checks: Whatever comes next | @r4b __@r4c* Four questions__
+- @r5 :shield: What can go wrong? | @r5b __@r5c* STRIDE__
+- @r6 :bot: An AI that acts for you | @r6b __@r6c* A person checks it__
 ```
 
-Here is the whole picture on one screen. [r1] In the cloud, [r1b] the customer owns [z1] its data, backups, and storage settings, and reviews [z1b] the provider's SOC 2 report for multi-tenancy. [r2] For {IoT|I oh T} devices, [r2b] change [z2] default passwords and isolate sensors on [z2b] a dedicated VLAN so they cannot pivot to finance. [r3] For mobile and {BYOD|B Y O D}, [r3b] combine [z3] an always-on VPN, [z3b] {MDM|M D M} with selective wipe, and [z3c] {802.1X|eight oh two dot one X} certificates on office Wi-Fi. [r4] Build threat models around four questions: [r4b] assets, entry points, [z4] threats, and [z4b] mitigations. [r5] Use {STRIDE|stride} for the six properties, [r5b] [z5] {PASTA|pasta} for business risk, and [z5b] attack trees for attack paths. [r6] And update for AI: [r6b] call-backs stop deepfakes, while human review and least privilege stop [z6] prompt injection and [z6b] data poisoning.
+So here's how to [ti1] close all three. [r1] In the cloud, [r1b] [r1c] write down who does what, and watch your settings. [r2] For the sensors, [r2b] [r2c] change the password, and give them a network of their own. [r3] For the phones, [r3b] [r3c] manage them, encrypt what they send, and make the Wi-Fi prove itself. [r4] For whatever comes next, [r4b] ask [r4c] the four questions, before it's built. [r5] When you ask what can go wrong, [r5b] use [r5c] {STRIDE|stride}. [r6] And when an AI does the work, [r6b] [r6c] a person checks it.
 
 ## Where to go next (outro)
 
-[links] That is how you model threats across cloud, {IoT|I oh T}, and mobile environments. [next] In the next video, we turn from threats to defenses and watch three requests meet a firewall's rules. [date] That's plenty for one sitting.
+[links] The next time that somebody at work wants to try a new app, ask them what could go wrong. [next] In the next video, we'll stand at the firewall, and watch three requests come in. It checks each one against a list of rules, and one of them gets through that shouldn't. [date] That's plenty for one sitting.

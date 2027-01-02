@@ -582,7 +582,6 @@ Never force one record to the other's total. Reconcile cost and accumulated depr
 id: FIG-FAR-00192
 # A net $8,000 hides two large differences
 text: Two bars. The ledger's cost is $65,000 higher than the register's, $25,000 for the forklift and $40,000 for the warehouse addition. Its accumulated depreciation is $57,000 higher, $25,000 for the forklift, $30,000 for the impairment, and $2,000 for the mixer. The ledger is wrong about the forklift and the mixer, and the register about the other two.
-slide: far/5.7/explain
 stack max=65000 Cost: the ledger is $65,000 higher
 - green 25000 $25,000 ;; Forklift
 - gray 40000 $40,000 ;; Warehouse addition
@@ -798,7 +797,7 @@ The additions line is where capitalization errors collect, so reviewers test it 
 id: FIG-FAR-00193
 # Test additions from both sides
 text: Two directions. Going from the additions to their invoices finds repairs recorded as assets. Going through repairs expense finds an asset's costs recorded as repairs.
-slide: far/5.7/adds
+slide: far/5.7/service/4
 buckets h=210
 - ![magnifier] From additions to invoices
   - Finds repairs // recorded as assets
@@ -890,7 +889,7 @@ If Bear pays the project's last invoice on December 15, the answer is the same, 
 id: FIG-FAR-00194
 # Depreciation starts when the line is in use
 text: A timeline from October to December. Bear Co.'s packing line is in use from October 1, so it has three months of depreciation, $2,250. The last invoice, paid on December 15, does not matter.
-slide: far/5.7/adds/4
+slide: far/5.7/floor/3
 timeline pad=0 8..12.6
 - 9 October 1 ;; The line is in use
 - 11.5 ^ December 15 ;; The last invoice is paid
@@ -926,6 +925,69 @@ Dr. Depreciation expense[x] 12,000
 ```
 
 </MultipleChoice>
+
+### A Bakery's Ledger and Register {/* #a-bakerys-ledger-and-register */}
+
+<Picture name="baking" />
+
+Polar Bakery Co. depreciates its machines over 10 years, straight-line, with no salvage value, from the month a machine is first used through the month it is sold. Its register computes the depreciation, and the ledger copies the total. At December 31, Year 2, the two look almost the same after depreciation, but each column on its own is far apart:
+
+| December 31, Year 2 | Ledger | Register | Apart |
+|---|---:|---:|---:|
+| Cost | \$850,000 | \$777,000 | \$73,000 |
+| Accumulated depreciation | (378,100) | (303,100) | 75,000 |
+| **Net** | **\$471,900** | **\$473,900** | **\$2,000** |
+
+The documents explain four differences:
+
+- **Oven, first used on April 1.** The invoice was \$100,000, delivery \$4,000, and installation \$16,000, so it cost \$120,000. The register has all of it. The ledger has only the invoice, and the other \$20,000 is in repairs expense.
+- **Servicing in July.** The bakery paid \$12,000 to oil its machines and change worn parts. The ledger has an expense, which is right. The register added a \$12,000 machine and depreciated it for six months, \$12,000 ÷ 10 × 6/12 = \$600, and the ledger copied that \$600.
+- **Mixer, sold on June 30 for \$35,000.** It had cost \$80,000, with \$46,000 of depreciation by January 1 and \$4,000 more through June, so its carrying amount was \$30,000 and the gain \$5,000. The register took the mixer out. The ledger debited cash, called all \$35,000 a gain, and left the mixer's cost and depreciation in place.
+- **Bag sealer, scrapped in November.** It had cost \$25,000 and was fully depreciated. The register took it out, and the ledger still has it. Its net amount is zero, so a comparison of net amounts never finds it.
+
+The ledger needs four entries:
+
+```journal
+Dec 31, Year 2
+Dr. Machines[a] 20,000
+    Cr. Repairs expense[x] 20,000
+```
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated depreciation[ca] 600
+    Cr. Depreciation expense[x] 600
+```
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated depreciation[ca] 50,000
+Dr. Gain on sale[g] 30,000
+    Cr. Machines[a] 80,000
+```
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated depreciation[ca] 25,000
+    Cr. Machines[a] 25,000
+```
+
+The register needs only one change: the \$12,000 of servicing comes out, with its \$600 of depreciation. Then both records have \$765,000 of cost and \$302,500 of accumulated depreciation, or \$462,500 net. Neither record was right before, so copying one to the other would have copied its mistakes.
+
+Writing off the \$2,000 would have been worse than doing nothing. The ledger was the lower of the two, so the write-off would add \$2,000 to income and leave all four mistakes in place. The entries lower income by \$9,400 (\$20,000 + \$600 - \$30,000).
+
+### What Neither Record Shows {/* #what-neither-record-shows */}
+
+A reconciliation finds the differences between two records. When both have the same mistake, there is no difference to find. Two mistakes of that kind are common: an asset that is in use but still in construction in progress in both records, and an asset that is gone but that nobody reported as sold, scrapped, or stolen.
+
+<Picture name="bread-line-quality-gate" />
+
+Finding them takes a walk through the building, in both directions:
+
+- **From the register to the floor.** Pick assets from the register, and look for each one. This finds assets that are gone.
+- **From the floor to the register.** Pick assets that you see, and look for each one in the register. This finds assets that were never added, and projects that are finished and in use.
+
+On such a walk, Polar Bakery Co. finds a \$60,000 line that checks its buns, running since September 1, although both records have it in construction in progress. It moves the \$60,000 to machines and records four months of depreciation, \$60,000 ÷ 10 × 4/12 = \$2,000.
 
 ### Cash Flows From the Rollforward {/* #cash-flows-from-the-rollforward */}
 

@@ -99,15 +99,15 @@ list
 - (x@p3) @p3 She does not __@p3b=yellow write a report__
 --- @leg
 # So __@ti2 every page__ has to say it
-doc Cub Entertainment ;; Income statement, May
-- @sa Tickets and snacks | $146,000
+doc Cub Entertainment ;; __@sa Income statement, May__
+- @pg Tickets and snacks | $146,000
 - Costs | (131,000)
 - (total) Net income | $15,000
 - @na __@na2=line No assurance is provided on these financial statements__
 text @els If the page can't say it: a disclaimer, __@els2 a compilation__, or withdraw
 ```
 
-The first one is easy. [ow] Every month, Cub's owner wants [ti1] to see how the theaters are doing. That's all. So this is [pr] a preparation. [p1] Nora takes Cub's records, and [p1b] puts them together into financial statements. [p2] She doesn't [p2b] check the numbers, [p3] and she doesn't [p3b] write a report. [leg] But what if this page ends up on somebody else's desk? That person might think that a CPA had checked it. So [ti2] every page has to say it. [sa] Here's the income statement for May. [na] And at the bottom, it says, [na2] "No assurance is provided on these financial statements." [els] And if there's no way to put that on the page, Nora writes a disclaimer, [els2] or does a compilation instead, or she withdraws.
+The first one is easy. [ow] Every month, Cub's owner wants [ti1] to see how the theaters are doing. That's all. So this is [pr] a preparation. [p1] Nora takes Cub's records, and [p1b] puts them together into financial statements. [p2] She doesn't [p2b] check the numbers, [p3] and she doesn't [p3b] write a report. [leg] But what if [pg] this page ends up on somebody else's desk? That person might think that a CPA had checked it. So [ti2] every page has to say it. [sa] Here's the income statement for May. [na] And at the bottom, it says, [na2] "No assurance is provided on these financial statements." [els] And if there's no way to put that on the page, Nora writes a disclaimer, [els2] or does a compilation instead, or she withdraws.
 
 ## A compilation, for the landlord (comp)
 
@@ -194,11 +194,11 @@ list
 # The company's own auditor __@ti5 follows other rules__
 table Who does the review | Whose company | The rules
 - @u1 A CPA who is not the auditor | Private | __@u1b SSARS__
-- @u2 The company's own auditor | @u3 Private | @u3 __@u3b* AICPA auditing standards__
-- @u4 The company's own auditor | @u4 Public, like Microsoft | @u4 __@u4b* PCAOB standards__
+- @u2 Its own auditor, for one quarter: // __@iv an interim review__ | @u3 Private | @u3 __@u3b* AICPA auditing standards__
+- @u4 The same, for a public company | @u4 Public, like Microsoft | @u4 __@u4b* PCAOB standards__
 ```
 
-Now the bank. For a line of credit, it doesn't need everything checked, but it wants somebody [ti1] to ask some questions. That's [re] a review, and it has two main parts. [q1] Nora [q1b] asks the managers about the numbers, which is called inquiry. [q2] And she [q2b] compares the numbers with each other, and with last year. Those are analytical procedures. [od] And something [ti2] looks odd. [sal] Tickets and snacks [sal2] went [sal3] up by 10%. [rpr] But repairs went up by [rpr2] 60%, [rpr3] from $20,000 to [rpr4] $32,000. [why] So she [ti3] asks the owner. [pi] It turns out that a pipe burst in one of the theaters, and it cost [pi2] $10,000 to fix. [wo] Take that out, and repairs are up [wo2] 10%, just like sales. [ok] Now it [ok2] makes sense. [say] So what can she say [ti4] at the end? [nw] She's not aware of any [nw2] material modifications that should be made. In plain words, she doesn't know of anything big that has to change. That's [li2] limited assurance. She asked, and she compared. But she didn't [n1] [n1b] test the controls, [n2] or [n2b] write to customers, [n3] or [n3b] count anything. [qt] Now here's a trap. [u1] Nora isn't Cub's auditor, so her review [u1b] follows SSARS. [u2] But when a company's own auditor reviews just one quarter, that's an interim review, and it [ti5] follows other rules. [u3] For a private company, that follows [u3b] AICPA auditing standards. [u4] And for a public one, like Microsoft, it follows [u4b] PCAOB standards.
+Now the bank. For a line of credit, it doesn't need everything checked, but it wants somebody [ti1] to ask some questions. That's [re] a review, and it has two main parts. [q1] Nora [q1b] asks the managers about the numbers, which is called inquiry. [q2] And she [q2b] compares the numbers with each other, and with last year. Those are analytical procedures. [od] And something [ti2] looks odd. [sal] Tickets and snacks [sal2] went [sal3] up by 10%. [rpr] But repairs went up by [rpr2] 60%, [rpr3] from $20,000 to [rpr4] $32,000. [why] So she [ti3] asks the owner. [pi] It turns out that a pipe burst in one of the theaters, and it cost [pi2] $10,000 to fix. [wo] Take that out, and repairs are up [wo2] 10%, just like sales. [ok] Now it [ok2] makes sense. [say] So what can she say [ti4] at the end? [nw] She's not aware of any [nw2] material modifications that should be made. In plain words, she doesn't know of anything big that has to change. That's [li2] limited assurance. She asked, and she compared. But she didn't [n1] [n1b] test the controls, [n2] or [n2b] write to customers, [n3] or [n3b] count anything. [qt] Now here's a trap. [u1] Nora isn't Cub's auditor, so her review [u1b] follows SSARS. [u2] But when a company's own auditor reviews just one quarter, that's called [iv] an interim review, and it [ti5] follows other rules. [u3] For a private company, that follows [u3b] AICPA auditing standards. [u4] And for a public one, like Microsoft, it follows [u4b] PCAOB standards.
 
 ## An audit, for the big loan (aud)
 
@@ -227,7 +227,7 @@ list plain
 - @op4 That is __@op5* reasonable assurance__
 ```
 
-Now it's two years later. Cub wants [bl] [bl2] to build a big new theater, [ti1] and it needs $3 million. [nx] The bank could lose a lot this time, so it wants [nx2] an audit. What's the difference? In a review, Nora asks. [sh] In an audit, she says, [ti2] show me. [a1] Why were repairs so high? [a2] Now she looks at [a2b] the plumber's bill, and at the payment. [a3] How many popcorn machines do you have? [a4] Now she goes to the theaters, and [a4b] counts them. [a5] Do people really owe you this money? [a6] Now she [a6b] writes to them, and asks. [op] It's a lot more work, so she can [ti3] promise a lot more. [op1] She gives an opinion. [op2] It says that the statements [op3] "present fairly, in all material respects." [op4] And that's [op5] reasonable assurance.
+Now it's two years later. Cub wants [bl] [bl2] to build a big new theater, [ti1] and it needs $3 million. [nx] The bank could lose a lot this time, so it wants [nx2] an audit. What's the difference? In a review, Nora asks. [sh] In an audit, she says, [ti2] show me. [a1] Why were repairs so high? [a2] Now she looks at [a2b] the plumber's bill, and at the payment. [a3] How many popcorn machines do you have? [a4] Now she goes to the theaters, and [a4b] counts them. [a5] Do people really owe you this money? [a6] Now she [a6b] writes to them, and asks. She wants proof, and not only an answer. [op] It's a lot more work, so she can [ti3] promise a lot more. [op1] She gives an opinion. [op2] It says that the statements [op3] "present fairly, in all material respects." [op4] And that's [op5] reasonable assurance.
 
 ## When the CPA is not independent (ind)
 
@@ -239,6 +239,7 @@ image couple 1:1 w=440 | @hu Husband | @nr Nora
 list plain
 - @in1 Her family now owns // __@in2 part of the client__
 - @in3 So Nora is __@in4=yellow* not independent__
+- @in5 If she says the numbers are good, // __@in6 who will believe her__?
 --- @can
 # Which jobs can she __@ti2 still do__?
 table The job | Can she do it? | Does she have to tell the reader?
@@ -258,7 +259,7 @@ big Can she say why?
 text @al Yes: __@al2 every reason__, // or none
 ```
 
-Now let's change one thing. [hu] [nr] Say that Nora's husband [ti1] buys 10% of Cub. [in1] Her family now owns [in2] part of the client, [in3] so Nora is [in4] not independent. [can] Which of the four can she [ti2] still do? Start at the bottom. [r4] In an audit, she tells you how far you can trust the numbers. If her family makes money from the company, that isn't worth much, [r4b] so it's [r4c] a no. [r3] It's the same for a review, [r3b] [r3c] no. [r2] In a compilation, she doesn't promise anything, [r2b] so [r2c] yes, she can. [r2d] But the reader has to [r2e] know. [r1] And a preparation? [r1b] That's [r1c] a yes, too. [r1d] And she doesn't have to tell anybody, because [r1e] there's no report to say it in. [rs] So in a compilation, the report [ti3] says it in one line. [rs1] "We are [rs2] not independent with respect to Cub Entertainment." She can also say why. [al] But then she has to give [al2] every reason, not just the ones that sound good.
+Now let's change one thing. [hu] [nr] Say that Nora's husband [ti1] buys 10% of Cub. [in1] Her family now owns [in2] part of the client, [in3] so Nora is [in4] not independent. When Cub makes money, so does she. [in5] So if she says that the numbers are good, [in6] who's going to believe her? [can] Which of the four jobs can she [ti2] still do? Start at the bottom. [r4] In an audit, she makes a big promise about the numbers, [r4b] so that's [r4c] a no. [r3] In a review, she makes a smaller one, [r3b] and that's [r3c] a no, too. [r2] In a compilation, she doesn't promise anything, [r2b] so [r2c] yes, she can. [r2d] But the reader has to [r2e] know. [r1] And a preparation? [r1b] That's [r1c] a yes, too. [r1d] And she doesn't have to tell anybody, because [r1e] there's no report to say it in. [rs] So in a compilation, the report [ti3] says it in one line. [rs1] "We are [rs2] not independent with respect to Cub Entertainment." She can also say why. [al] But then she has to give [al2] every reason, not just the ones that sound good.
 
 ## New York and its charities (ny)
 
@@ -304,6 +305,7 @@ image projector 1:1 w=480
 big __@ap* Agreed-upon procedures__
 list plain
 - @f1 The studio gets __@f1b a share__ // of every ticket
+- @f0 This is __@f0b=yellow not__ about the financial statements
 - @f2 They agree on __@f2b the steps__: compare // ten days of tickets with the bank deposits
 - @f3 Nora does them, and reports // __@f3b what she found__
 --- @tb
@@ -316,7 +318,7 @@ text @ae The AICPA's __@ae2* SSAEs__: Statements on Standards for Attestation En
 text @id Nora has to be __@id2* independent__ for all three
 ```
 
-One last case. A film studio wants to know about [ti1] Cub's ticket sales. [f1] It gets [f1b] a share of every ticket, so it wants somebody to look. But it isn't asking about the financial statements. [f2] So they all agree on [f2b] the steps: compare ten days of tickets with the bank deposits. [f3] Nora does exactly that, and reports [f3b] what she found. This is called [ap] agreed-upon procedures. [tb] It's one kind of [tb2] attestation, which means a CPA's report on some subject other than the financial statements. [ae] It has its own AICPA standards, [ae2] the SSAEs, and there are three kinds. [e1] An examination is like an audit, [e1b] so the assurance is [e1c] reasonable, [e1d] and there's an opinion. [e2] A review [e2b] is [e2c] limited again, [e2d] with a conclusion. [e3] And agreed-upon procedures [e3b] give [e3c] none. [e3d] You get the findings, and you decide what they mean. [id] And here, Nora has to be [id2] independent for all three, even the one with no assurance.
+One last case. A film studio wants to know about [ti1] Cub's ticket sales. [f1] It gets [f1b] a share of every ticket, so it wants somebody to look. [f0] But it [f0b] isn't asking about the financial statements. [f2] So they all agree on [f2b] the steps: compare ten days of tickets with the bank deposits. [f3] Nora does exactly that, and reports [f3b] what she found. This is called [ap] agreed-upon procedures. [tb] It's one kind of [tb2] attestation, which means a CPA's report on some subject other than the financial statements. [ae] It has its own AICPA standards, [ae2] the SSAEs, and there are three kinds. [e1] An examination is like an audit, [e1b] so the assurance is [e1c] reasonable, [e1d] and there's an opinion. [e2] A review [e2b] is [e2c] limited again, [e2d] with a conclusion. [e3] And agreed-upon procedures [e3b] give [e3c] none. [e3d] You get the findings, and you decide what they mean. [id] And here, Nora has to be [id2] independent for all three, even the one with no assurance.
 
 ## Which one do you need? (recap)
 

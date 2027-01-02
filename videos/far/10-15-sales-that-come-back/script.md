@@ -1,316 +1,284 @@
 ---
 number: 10.15
 title: Sales that come back
-subtitle: Buybacks, material rights, points, and gift cards
+subtitle: Buybacks, vouchers, points, and gift cards
 bear: balloons
 voice: Tegan
 spoken: shine
-strip: Buybacks | Put options | Options & points | Gift cards
 links: Revenue: Contract Costs and Special Arrangements: the chapter and practice questions
 ---
 
-## When a sale is not really finished (hook)
+## The cash is in, and the sale isn't over (hook)
 
 ```screen
-# Some sales stay open __@ti1 after cash arrives__
-[left 42]
-image gift-card-breakage-tray 4:3 w=540
+# The cash is in, but __@a0=yellow the sale isn't over__
+buckets h=200
+- @a1 ![bike-shop] The goods may be back
+  - @a2 The seller promised to __@a2b buy them back__
+- @a3 ![shopkeeper] The customer will be back
+  - @a4 With a voucher, or points
+  - @a5 Or with __@a5b a gift card__
+--- @bk
+# A hotel buys __@bk0 electric bikes__
+[left 38]
+image battery-bike 1:1 w=500
 [right]
-big @h1 Under ASC 606, cash in hand does not // guarantee revenue today
+big @b1 It pays Panda Retail Inc. // __@b1b $200,000__ today
 list plain
-- @h2 Goods may __@h2b come back__ under a buyback
-- @h3 Customers return with __@h3b* vouchers or points__
-- @h4 Prepaid __@h4b gift cards__ sit unused
---- @map
-# Four arrangements, __@ti2 one core question__
-cards h=190
-- @m1 ![bike-shop] __@m1b Buybacks__ ;; Forward or call
-- @m2 ![handover] __@m2b Put options__ ;; Buyer decides
-- @m3 ![customer-cards] __@m3b Material rights__ ;; Vouchers and points
-- @m4 ![gift-card] __@m4b Gift cards__ ;; Breakage rules
-text @m5 How much control transferred, and how much __@m5b* obligation stays__?
+- @b2 In two years, the bikes can go back
+- @b3 So what is this $200,000?
+--- @th
+# The same cash can be __@th0 three things__
+cards h=230
+- @c1 ![handshake] __@c1b* A sale__ ;; @c1c $200,000 of revenue now
+- @c2 ![rental] __@c2b* A lease__ ;; @c2c Rent, year by year
+- @c3 ![loan] __@c3b* A loan__ ;; @c3c No revenue at all
 ```
 
-Not every transaction ends when cash hits the register. [h1] Under ASC 606, collecting cash does not guarantee revenue today, because [ti1] some sales stay wide open. [h2] Sometimes the goods themselves may [h2b] come back under a repurchase agreement. [h3] Sometimes shoppers come back later with [h3b] discount vouchers or loyalty points. [h4] And prepaid [h4b] gift cards wait in drawers until someone spends them. [map] All four arrangements turn on [ti2] one core question: [m5] how much control transferred today, and how much [m5b] obligation stays on the balance sheet? [m1] We will examine seller [m1b] buybacks, [m2] customer [m2b] put options, [m3] vouchers and points that give [m3b] material rights, [m4] and [m4b] gift card breakage. [title] In this video, we'll trace Panda Retail through [buybacks] forwards and call options, [puts] all four put option rules, [points] vouchers and loyalty points, and [giftcards] two years of gift card breakage.
+This video is about sales that aren't over when the cash comes in. [a1] Sometimes [a0] the goods may come back, [a2] because the seller promised to [a2b] buy them back. [a3] And sometimes the customer comes back, [a4] with a voucher, or with points, [a5] or with [a5b] a gift card. [bk] Here's an example. Panda Retail sells [bk0] electric bikes to a hotel. [b1] The hotel pays [b1b] $200,000 today. [b2] But the contract says that in two years, the bikes can go back to Panda. [b3] So what is this $200,000? [th] It can be [th0] three things. [c1] It can be [c1b] a sale, [c1c] with $200,000 of revenue now. [c2] It can be [c2b] a lease, [c2c] and then it's rent, year by year. [c3] Or it can be [c3b] a loan, [c3c] with no revenue at all. [title] In this video, we'll see [must] what happens when the seller can take the bikes back. We'll record it [lease] as a lease, [loan] and as a loan. Then [put] the customer gets to choose. After that, we'll share a price with [voucher] a voucher, [points] and with points. And we'll follow [cards] gift cards for two years.
 
-## Forwards and call options (buybacks)
+## When the seller can take them back (must)
 
 ```screen
-strip 1
-# Seller buyback rights mean __@ti1=yellow no sale__
+# The hotel never __@d0=yellow controls the bikes__
 [left 38]
-image bike-shop 1:1 w=460
+image tagged-bikes 1:1 w=540
 [right]
-big @b0 Panda Retail Inc. transfers e-bikes for $200,000
+big In two years...
 list plain
-- @b1 Inventory cost: __@b1b $140,000__
-- @b2 Forward (must buy back) or // __@b2b call option__ (may buy back)
-- @b3 Customer __@b3b=yellow never gets control__
---- @pr
-# Compare repurchase price to __@ti2 original price__
-stack max=220500 Buyback at $160,000 (below $200,000): __@p1* a lease__
-- @p1a gray 160000 $160,000 ;; Paid back
-- @p1b green 40000 __@p1c $40,000__ ;; Two-year rent
-stack max=220500 Buyback at $220,500 (above $200,000): __@p2* a loan__
-- @p2a gray 200000 $200,000 ;; Borrowed
-- @p2b green 20500 __@p2c $20,500__ ;; Interest at 5%
---- @ls
-# Below original price means __@ti7 a lease__
-[left 38]
-image calendar 1:1 w=430
-[right]
-big @ls0 Repurchase price $160,000 < $200,000
-list plain
-- @ls1 Net $40,000 paid to __@ls1b use the e-bikes__
-- @ls2 Panda Retail Inc. is the __@ls2b* lessor__
-- @ls3 Spreads rent over __@ls3b two years__ ($20,000/yr)
---- @j1
-# Day one of financing: __@ti3 keep the inventory__
-[left 36]
-image loan 1:1 w=430
-[right]
-journal January 1, Year 1
-- @c1 Dr __@c1b Cash__ | 200,000
-- @c2 Cr __@c2b* Financing liability__ | 200,000
-text @c3 Revenue is __@c3b=yellow $0__; e-bikes stay in inventory at $140,000
---- @j1b
-# Year 1 accrues __@ti8 interest expense at 5%__
-journal December 31, Year 1
-- @i1 Dr __@i1b* Interest expense__ | 10,000
-- @i2 Cr __@i2b Financing liability__ | 10,000
-text @i3 Liability climbs from $200,000 to __@i3b $210,000__
---- @tc
-# Watch the __@ti4 financing liability__ grow
-tacct Financing liability (5% annual rate)
-- @t1 right Jan 1, Year 1 cash received | 200,000
-- @t2 right Year 1 interest (5%) | 10,000
-- @t3 right Year 2 interest (5% on $210,000) | 10,500
-- @t4 right (total) Dec 31, Year 2 payoff | ((@t4b 220,500))
---- @j2
-# Pay off the loan when __@ti5 bikes return__
-journal December 31, Year 2
-- @d1 Dr __@d1b Interest expense__ | 10,500
-- @d2 Cr __@d2b Financing liability__ | 10,500
-- @d3 Dr __@d3b Financing liability__ | 220,500
-- @d4 Cr __@d4b Cash__ | 220,500
---- @trp
-strip done 1 @x3 Loan or lease
-# Market value __@ti6=yellow does not matter__ here
-[left 38]
-image keys 1:1 w=440
-[right]
-big @x1 Expected Year 2 market value: $150,000
-list plain
-- @x2 Ignore it for a __@x2b forward or call__
-- @x3 Only __@x3b* repurchase vs. selling price__ // decides lease or financing
+- @d1 Panda Retail Inc. __@d1b must__ buy them back: // __@d1c* a forward__
+- @d2 Or it __@d2b may__ buy them back: // __@d2c* a call option__
+- @d3 Either way, this is __@d3b=yellow not a sale__
+--- @cp
+# Back for less than $200,000: __@cp0* a lease__
+stack max=220500 Paid now: $200,000
+- @e1 gray 160000 __@e1b $160,000__ ;; Goes back in two years
+- @e2 green 40000 __@e2b $40,000__ ;; The price of using the bikes
+text @e2c The hotel pays to use them __@e2d for two years__
+--- @ln
+# Back for $200,000 or more: __@ln0* a loan__
+stack max=220500 Paid in two years: $220,500
+- @e3 gray 200000 __@e3b $200,000__ ;; Borrowed
+- @e4 green 20500 __@e4b $20,500__ ;; Interest
+text @e5 What the bikes will be worth __@e5b=yellow doesn't matter__ here
 ```
 
-Start with repurchase agreements where the seller calls the shots. [b0] On January 1, Year 1, Panda Retail transfers commercial e-bikes to a resort for $200,000. [b1] The bikes cost [b1b] $140,000. [b2] If Panda must buy them back under a forward, or may buy them back under a [b2b] call option, [b3] the resort [b3b] never gains control. That means [ti1] no sale occurs. [pr] Instead, compare the repurchase price against [ti2] the original selling price. [p1a] Buying the bikes back in two years for $160,000 means [p1b] the resort paid [p1c] $40,000 to use them, [p1] making it a lease. [p2a] Buying them back for $220,500 means [p2b] Panda borrowed cash and pays [p2c] $20,500 of interest at 5%, [p2] making it a loan. [ls] When the buyback sits [ti7] below the original price, [ls0] the economics are pure rent: [ls1] the resort pays to [ls1b] use the bikes, [ls2] Panda accounts for it as a [ls2b] lessor, [ls3] and recognizes rent over [ls3b] two years. [j1] Now trace financing day one. [c1] Debit [c1b] cash [c2] and credit [c2b] financing liability. [c3] Revenue stays [c3b] zero, and Panda [ti3] keeps the e-bikes on its books in inventory. [j1b] At Year 1 end, [i1] debit [i1b] interest expense for $10,000 [i2] and credit [i2b] financing liability, [i3] lifting the debt to [i3b] $210,000 for [ti8] Year 1. [tc] Watch [ti4] the T account grow: [t1] start with cash, [t2] add Year 1 interest, [t3] add Year 2 interest at 5%, [t4] reaching [t4b] $220,500. [j2] On December 31, Year 2, [d1] record Year 2 [d1b] interest [d2] into [d2b] the liability, then when [ti5] the bikes return, [d3] clear [d3b] the liability [d4] and credit [d4b] cash. [trp] Watch one classic distractor. [x1] Suppose the question gives an expected Year 2 market value of $150,000. [x2] Ignore it for a [x2b] forward or call; market value [ti6] does not matter there. [x3] Only [x3b] repurchase price against selling price decides lease or financing.
+Start with what happens in two years. [d1] Say that Panda [d1b] must buy the bikes back. The exam calls that [d1c] a forward. [d2] Or Panda [d2b] may buy them back, if it wants to. That's [d2c] a call option. In both cases, the hotel can't count on keeping the bikes. So it never really [d0] controls them, [d3] and this is [d3b] not a sale. Then what is it? Compare the two prices. [cp] The hotel pays $200,000 now. [e1] Say that Panda buys the bikes back for [e1b] $160,000. [e2] Then the other [e2b] $40,000 is gone. [e2c] It's what the hotel pays to use the bikes [e2d] for two years. So this is [cp0] a lease. [ln] Now say that Panda buys them back for $220,500. [e3] Then it borrowed [e3b] $200,000, [e4] and the extra [e4b] $20,500 is interest. So this is [ln0] a loan. [e5] And what will the bikes be worth by then? Here, that [e5b] doesn't matter. Only the two prices do.
 
-## Customer put options (puts)
+## Bought back for less: a lease (lease)
 
 ```screen
-strip 2
-# With a put option, __@ti1 the buyer decides__
+# What does Panda Retail Inc. __@f0 record today__?
+journal The hotel pays
+- @f1 Dr Cash | 200,000
+- @f2 Cr Owed back to the hotel | __@f2b 160,000__
+- @f3 Cr Rent received in advance | __@f3b* 40,000__
+text @f4 The bikes __@f4b stay on its books__
+--- @ly
+# Then it earns rent, __@ly0 year by year__
 [left 38]
-image handover 1:1 w=470
+image calendar 1:1 w=460
 [right]
-big @u0 The resort holds the right // to force a buyback
+table Rent revenue | Amount
+- @g1 Year 1 | __@g1b $20,000__
+- @g2 Year 2 | __@g2b 20,000__
+- @g3 (total) Both years | ((@g3b $40,000))
 list plain
-- @u1 Now __@u1b* expected market value__ matters
-- @u2 Ask whether the buyer has a // __@u2b* significant economic incentive__ // to exercise
+- @g4 It __@g4b depreciates__ the bikes
+- @g5 In the end, it pays back $160,000, // and __@g5b the bikes come home__
+```
+
+Take the lease first. Panda gets $200,000 in cash. [f1] So debit cash. [f2] Of that, [f2b] $160,000 goes back to the hotel in two years. That's a liability. [f3] And $40,000 is [f3b] rent, paid in advance. So [f0] today, there's no revenue yet. [f4] The bikes still belong to Panda, so they [f4b] stay on its books. [ly] Then it earns the rent [ly0] year by year. [g1] That's [g1b] $20,000 in Year 1, [g2] and [g2b] $20,000 in Year 2. [g3] Over the two years, it's [g3b] $40,000. [g4] And because Panda still owns the bikes, it [g4b] depreciates them. [g5] At the end of Year 2, it pays the $160,000, [g5b] and the bikes come home.
+
+## Bought back for more: a loan (loan)
+
+```screen
+# As a loan, there is __@h0=yellow no revenue__
+[left 38]
+image loan 1:1 w=460
+[right]
+journal The hotel pays
+- @h1 Dr Cash | 200,000
+- @h2 Cr Financing liability | __@h2b* 200,000__
+text @h3 The bikes stay in inventory, // at their cost of __@h3b $140,000__
+--- @li
+# The debt __@li0 grows by 5% a year__
+table What it owes | Start | Interest, 5% | End
+- @i1 Year 1 | $200,000 | @i1b __@i1b+0.2 $10,000__ | @i1c $210,000
+- @i2 Year 2 | 210,000 | @i2b __@i2b+0.2 10,500__ | @i2c ((@i2c+0.3 $220,500))
+text @i3 Then it pays the $220,500, and __@i3b the loan is over__
+--- @la
+# What if it __@la0 never buys them back__?
+[left 38]
+image battery-bike 1:1 w=500
+[right]
+big @j1 The call option runs out
+list plain
+- @j2 Now the hotel __@j2b controls the bikes__
+- @j3 The liability becomes __@j3b* revenue__
+- @j4 And the bikes leave inventory
+```
+
+Now say that Panda buys the bikes back for $220,500. That's a loan. [h1] Debit cash, [h2] and credit [h2b] a financing liability, for the whole $200,000. So there's [h0] no revenue. [h3] And the bikes stay in inventory, at what they cost Panda, [h3b] $140,000. [li] Each year, the debt [li0] grows by 5%. [i1] In Year 1, [i1b] the interest expense is $10,000, [i1c] so Panda owes $210,000. [i2] In Year 2, [i2b] it's $10,500, [i2c] and that brings it to $220,500. [i3] Panda pays that, it gets its bikes, and [i3b] the loan is over. [la] But what if Panda only had the option, and [la0] never uses it? [j1] Then the option runs out. [j2] Now the hotel [j2b] controls the bikes. So that's the day of the sale. [j3] The liability becomes [j3b] revenue, [j4] and the bikes leave inventory.
+
+## When the customer can choose (put)
+
+```screen
+# With a put option, __@k0 the customer decides__
+[left 38]
+image mountain-hotel 1:1 w=500
+[right]
+big @k1 The hotel may send the bikes back
+list plain
+- @k2 So ask what __@k2b* it will probably do__
+- @k3 Compare the buyback price // with __@k3b what the bikes will be worth__
+- @k4 A good reason to send them back: // __@k4b* a significant economic incentive__
 --- @lo
-# Put price __@ti2 below $200,000__ (at $160,000)
-buckets h=190
-- @l1 ![coins-down] Market value is $110,000
-  - @l1b Buyer gains $50,000 by returning
-  - @l1c Strong incentive: __@l1d* a lease__
-- @l2 ![coins] Market value is $180,000
-  - @l2b Better to keep or resell
-  - @l2c No incentive: __@l2d* sale with return__
+# It can send them back __@lo0 for $160,000__
+buckets h=180
+- @l1 ![trend] They'll be worth $110,000
+  - @l2 It will send them back, // and get __@l2b $50,000 more__
+  - @l3 That is __@l3b* a lease__
+- @l4 ![bar-chart] They'll be worth $180,000
+  - @l5 It will __@l5b keep them__
+  - @l6 That is __@l6b* a sale__
+text @l7 Record it like any sale __@l7b with a right of return__
 --- @hi
-# Put price __@ti3 at or above $200,000__ (at $220,500)
-buckets h=190
-- @r1 ![coins-down] Market value is $170,000
-  - @r1b Put price beats market value
-  - @r1c Buyer exercises: __@r1d* financing__
-- @r2 ![coins] Market value is $250,000
-  - @r2b Market beats the put price
-  - @r2c Buyer keeps: __@r2d* sale with return__
---- @mat
-strip done 2 @a4 Incentive decides
-# All repurchase rules __@ti4 in one table__
-table Type and price | Condition | Result
-- @a1 Forward / call < orig. | Always | __@a1b Lease__
-- @a2 Forward / call >= orig. | Always | __@a2b Financing__
-- @a3 Put < original | Incentive / none | @a3b __@a3c* Lease__ / return
-- @a4 Put >= original | > mkt / <= mkt | @a4b __@a4c* Loan__ / return
---- @fs
-# How day one looks __@ti5 on the books__
-table Day-one treatment ($200,000 cash) | Revenue | Inventory | Liability
-- @f1 Financing arrangement | $0 | Stays ($140,000) | __@f1b Financing__
-- @f2 Lease | $0 | Stays ($140,000) | __@f2b Lease__
-- @f3 Sale with right of return | __@f3b* Expected kept__ | Moves to COGS/asset | __@f3c Refund__
-```
-
-Now hand the option to the customer. [u0] Under a put option, [ti1] the buyer holds the right to force Panda Retail to buy the bikes back. [u1] Now [u1b] expected market value matters, because [u2] you must decide whether the buyer has a [u2b] significant economic incentive to exercise. [lo] First, test a put price [ti2] below the original selling price, at $160,000. [l1] If expected market value is $110,000, [l1b] sending the bikes back beats the market by $50,000. [l1c] That strong incentive makes it [l1d] a lease. [l2] If expected market value is $180,000, [l2b] the resort is better off keeping or reselling them. [l2c] Without incentive, book a [l2d] sale with a right of return. [hi] Next, test a put price [ti3] at or above original price, at $220,500. [r1] If expected market value is $170,000, [r1b] the put exceeds market value, [r1c] so the resort will exercise: [r1d] financing arrangement. [r2] If market value is $250,000, [r2b] the open market beats the put, [r2c] so it is again a [r2d] sale with a right of return. [mat] Lock in [ti4] all four rules. [a1] Forward or call below original is always a [a1b] lease. [a2] At or above is always [a2b] financing. [a3] Put below original splits on incentive: [a3b] [a3c] lease or sale with return. [a4] Put at or above splits against market value: [a4b] [a4c] loan or sale with return. [fs] Compare day one [ti5] across all three outcomes: [f1] financing keeps inventory and records a [f1b] financing liability; [f2] a lease keeps the asset and records a [f2b] lease obligation; [f3] only a sale with return books [f3b] revenue expected to be kept plus a [f3c] refund liability.
-
-## Options to buy more and loyalty points (points)
-
-```screen
-strip 3
-# An option is a promise only if it is __@ti1 a material right__
+# It can send them back __@hi0 for $220,500__
 [left 38]
-image customer-cards 1:1 w=460
+image bike-lift 1:1 w=460
 [right]
-big @o0 Benefit earned only because // of this contract
-list plain
-- @o1 10% coupon given to every shopper: // __@o1b=yellow not a material right__
-- @o2 35% voucher when others get 10%: // __@o2b* 25% incremental right__
---- @vc1
-# Compute the voucher's __@ti2 incremental SSP__
-big @v0 $360 helmet + __@v0b 35% voucher__ // on a $200 purchase (others get 10%)
-eq @v1 Incremental discount: 35% - 10% | @v1a = ((@v1b=black 25%))
-eq @v1c $200 × 25% × 80% redeem | @v1d = ((@v1e **$40 SSP**))
-text @v1f Only the __@v1g* extra discount__ above normal offers counts
---- @vc2
-# Allocate the $360 between __@ti7 helmet and voucher__
-stack max=400 Relative SSP split ($360 + $40 = $400)
-- @v2 green 360 __@v2b 90% ($324)__ ;; Helmet: revenue now
-- @v3 gray 40 __@v3b* 10% ($36)__ ;; Voucher: contract liability
-text @v4 Voucher stays a liability until __@v4b redeemed or expired__
---- @lp
-# Now scale up to __@ti3 loyalty points__
-[left 36]
-image gift 1:1 w=430
-[right]
-big @q0 Panda Retail Inc. sells $90,000 of gear
-list plain
-- @q1 Awards __@q1b 12,500 points__ ($1 value each)
-- @q2 Expects __@q2b* 80% redeemed__ (10,000 points)
-- @q3 Points SSP: 10,000 × $1 = __@q3b $10,000__
+table They'll be worth | The hotel will | It is
+- @w1 $170,000 | @w2 __@w2b Send them back__ | @w3 __@w3b* A loan__
+- @w4 $250,000 | @w5 __@w5b Keep them__ | @w6 __@w6b* A sale__
 --- @al
-# Allocate the $90,000 __@ti4 by relative SSP__
-table | SSP | Share | Allocated
-- @k1 Gear sold today | $90,000 | @k3 90% | ((@k4 $81,000))
-- @k2 Loyalty points | 10,000 | @k3 10% | ((@k5=black $9,000))
-- (total) @k3 Total | $100,000 | 100% | $90,000
---- @jl1
-# Defer the points __@ti5 on the day of sale__
-journal Year 1 gear sales with points
-- @g1 Dr __@g1b Cash__ | 90,000
-- @g2 Cr __@g2b Sales revenue__ | 81,000
-- @g3 Cr __@g3b* Contract liability__ | 9,000
---- @rd
-# Measure Year 1 __@ti6 points redeemed__
-[left 36]
-image shopkeeper 1:1 w=430
-[right]
-big @y0 Customers redeem __@y0b 4,000 points__ in Year 1
-eq @y1 4,000 ÷ 10,000 expected | @y1b = ((@y1c **40%**))
-eq @y2 40% × $9,000 | @y2b = ((@y2c **$3,600 rev**))
-text @y5 Never divide by all __@y5b=yellow 12,500 issued__
---- @rdj
-strip done 3 @y4 $5,400 left
-# Record points revenue __@ti8 and update the balance__
-journal Year 1 loyalty point redemptions
-- @h1 Dr __@h1b Contract liability__ | 3,600
-- @h2 Cr __@h2b* Sales revenue__ | 3,600
-text @y3 Contract liability drops from $9,000 to __@y4* $5,400__
+# So there are __@al0 only three answers__
+table Who decides? | Back for less | For the same, or more
+- @m1 The seller must, or may | @m1b A lease | @m1c A loan
+- @m2 The customer, and it probably will | @m2b A lease | @m2c A loan
+- @m3 The customer, and it probably won't | @m3b __@m3b+0.3* A sale__ | @m3c __@m3c+0.3* A sale__
 ```
 
-Next, what if the customer comes back with an option to buy more? [o0] An option like a discount voucher or loyalty points is a separate performance obligation only when it gives [ti1] a material right, meaning a benefit the shopper would not get without this purchase. [o1] A 10% coupon available to every shopper is [o1b] not a material right. [o2] A 35% voucher when everyone else gets 10% creates a [o2b] 25% incremental right. [vc1] Compute its [ti2] standalone selling price, or {SSP|S S P}. [v0] Panda Retail sells a $360 helmet with a [v0b] 35% voucher on a future $200 purchase while regular shoppers get 10%. [v1] Subtract the normal offer [v1a] to isolate the [v1b] 25% incremental discount. [v1c] Multiply by the $200 purchase and an 80% redemption rate, [v1d] giving a [v1e] $40 {SSP|S S P}, because [v1f] only the [v1g] extra discount counts. [vc2] Now [ti7] split the $360 cash received over the $400 combined {SSP|S S P}: [v2] the helmet takes [v2b] 90%, or $324 today; [v3] the voucher defers [v3b] 10%, or $36, [v4] until [v4b] redeemed or expired. [lp] Scale that up to [ti3] loyalty points. [q0] Panda sells $90,000 of gear [q1] and awards [q1b] 12,500 points worth $1 each. [q2] It expects [q2b] 80%, or 10,000 points, to be redeemed, [q3] giving a points {SSP|S S P} of [q3b] $10,000. [al] Split the sale [ti4] by relative {SSP|S S P}: [k1] gear is 90% and [k2] points are 10% of the [k3] $100,000 total, allocating [k4] $81,000 to gear [k5] and $9,000 to points. [jl1] Record the sale [ti5] and defer the points: [g1] debit [g1b] cash, [g2] credit [g2b] sales revenue for $81,000, [g3] and credit [g3b] contract liability for $9,000. [rd] Now track [ti6] redemptions: [y0] shoppers use [y0b] 4,000 points in Year 1. [y1] Divide by the 10,000 expected redemptions [y1b] for [y1c] 40%. [y2] Forty percent of the liability [y2b] earns [y2c] $3,600. [y5] Never divide by all [y5b] 12,500 issued. [rdj] Book [ti8] that redemption: [h1] debit [h1b] contract liability [h2] and credit [h2b] sales revenue for $3,600, [y3] leaving [y4] $5,400 deferred at year-end.
+Now change who gets to choose. [k1] This time, the hotel may send the bikes back, and Panda has to take them. That's a put option, and [k0] the customer decides. [k2] So ask what [k2b] the hotel will probably do. [k3] Compare the price it would get with [k3b] what the bikes will be worth. [k4] If it has a good reason to send them back, the exam calls that [k4b] a significant economic incentive. [lo] Say that it can send them back [lo0] for $160,000. [l1] If they'll be worth only $110,000, [l2] of course it will send them back. It gets [l2b] $50,000 more that way. [l3] So it's [l3b] a lease. [l4] But if they'll be worth $180,000, [l5] the hotel will [l5b] keep them, or sell them to somebody else. [l6] So it's [l6b] a sale. [l7] The hotel could still change its mind, so record it like any sale [l7b] with a right of return. [hi] Now say that the price is higher, [hi0] $220,500. [w1] If the bikes will be worth $170,000, [w2] the hotel [w2b] sends them back. It gets more than it paid, [w3] so it's [w3b] a loan. [w4] If they'll be worth $250,000, [w5] it [w5b] keeps them, [w6] and it's [w6b] a sale again. [al] Put it all together, and there are [al0] only three answers. [m1] If the seller must or may buy back, [m1b] for less, it's a lease. [m1c] For the same price or more, it's a loan. [m2] If the customer decides, and it probably will send the goods back, [m2b] [m2c] the answers are the same. [m3] And if it probably won't, [m3b] [m3c] it's a sale.
 
-## Gift cards and breakage (giftcards)
+## A voucher with the sale (voucher)
 
 ```screen
-strip 4
-# Selling gift cards creates __@ti1 a contract liability__
-[left 42]
-image gift-card-breakage-tray 4:3 w=540
+# A helmet comes with __@n0 a voucher__
+[left 38]
+image shopkeeper 1:1 w=520
 [right]
-big @c0 Panda Retail Inc. sells $200,000 // of gift cards on January 1, Year 1
+big @n1 A helmet, for __@n1b $360__
 list plain
-- @c3 __@c3b=yellow No revenue__ on day one
-- @c4 Panda Retail Inc. still owes __@c4b* future goods__
---- @jgc
-# Record the __@ti9 day-one gift card sale__
-journal January 1, Year 1
-- @c1 Dr __@c1b Cash__ | 200,000
-- @c2 Cr __@c2b* Contract liability__ | 200,000
-text @c5 Every dollar sits in __@c5b unearned revenue__ until used
---- @br
-# Split $200,000 into __@ti2 redeemed and breakage__
-stack max=200000 Panda Retail Inc.'s historical estimate
-- @s1 green 180000 __@s1b $180,000 (90%)__ ;; Expected to be redeemed
-- @s2 gray 20000 __@s2b* $20,000 (10%)__ ;; Expected breakage
-text @s3 No state unclaimed property claim applies
---- @y1
-strip done 4 @w4 $80,000 rev
-# Year 1 breakage follows __@ti3 actual redemptions__
-big @w0 Year 1 redemptions: __@w0b $72,000__
-eq @w1 $72,000 ÷ $180,000 | @w1b = ((@w1c **40%**))
-eq @w2 Breakage: 40% × $20,000 | @w2b = ((@w2c **$8,000**))
-eq @w3 Revenue: $72,000 + $8,000 | @w3b = ((@w4 **$80,000**))
---- @jg
-# Record Year 1 redemptions __@ti4 and breakage together__
-journal Year 1 gift card activity
-- @j1 Dr __@j1b Contract liability__ | 80,000
-- @j2 Cr __@j2b* Sales revenue__ | 80,000
-text @j3 Year 1 ending contract liability: __@j3b $120,000__
---- @dn
-# The denominator trap: __@ti5=yellow $200,000 vs. $180,000__
-[left 36]
-image scale 1:1 w=430
+- @n2 The voucher: __@n2b 35%__ off the next purchase
+- @n3 Everybody else gets __@n3b 10%__ off
+--- @mr
+# The extra is __@mr0 a material right__
+stack max=35 The voucher: 35% off
+- @n4 gray 10 10% ;; What everybody gets
+- @n5 green 25 __@n5b* 25%__ ;; Only with this helmet
+list plain
+- @n6 A benefit that you get __@n6b only because you bought this__
+- @n7 So it is a promise of its own, // and it gets __@n7b* a part of the price__
+--- @vv
+# What is __@vv0 the voucher worth__?
+[left 38]
+image bike-shop 1:1 w=480
 [right]
-table Year 1 breakage on $72,000 used | Share | Breakage
-- @n1 Wrong: ÷ $200,000 sold | 36% | __@n1b=yellow $7,200__
-- @n2 Right: ÷ $180,000 expected | 40% | ((@n2b $8,000))
-text @n3 Dividing by total sold misses __@n3b=yellow $800__ of revenue
---- @y2
-# Track Year 1 and Year 2 __@ti6 in one rollforward__
-table | Redeemed | Share | Breakage | Revenue | Ending liab.
-- @e1 Year 1 | $72,000 | 40% | $8,000 | $80,000 | $120,000
-- @e2 Year 2 | ((@e2b=black 63,000)) | ((@e2c 35%)) | ((@e2d 7,000)) | ((@e2e 70,000)) | ((@e2f $50,000))
-text @e3 Final 25% ($5,000 breakage) arrives with the last $45,000 used
---- @es
-# Three paths when cards __@ti7 go unused__
-stairs
-- @p1 Free of state // unclaimed laws? | @p1+1.2 No > Owed to state (never revenue)
-- @p2 Expect to keep // predictable breakage? | @p2+1.2 No > Wait until remote
-- @p3 (end) Recognize proportionally // with redemptions
---- @st
-# Compare Year 1 if __@ti8 a state claims unused cards__
-[left 34]
-image statehouse 1:1 w=400
-[right]
-columns h=280 $
-- (legend) green Year 1 revenue
-- (legend) gray Ending Year 1 liability
-- @z1 Entitled | ((@z1b 80000)) | 120000
-- @z2 State law | ((@z2b=black 72000)) | ((@z2c 128000))
-[full]
-text @z3 Unused money owed to a state is __@z3b=yellow never revenue__
+eq @o3 25% | @o4 × $200 | @o5 × 80% | @o6 = ((@o6+0.3 $40))
+list plain
+- @o4 The next purchase is about __@o4b $200__
+- @o5 And about __@o5b 80%__ of the vouchers get used
+--- @vs
+# Now __@vs0 share the $360__
+stack max=400 On their own: $360 + $40 = $400
+- @p1 green 360 __@p1b* $324__ ;; The helmet, 90%: revenue now
+- @p2 gray 40 __@p2b $36__ ;; The voucher, 10%: a contract liability
+text @p3 It is revenue when the voucher is used, or __@p3b when it runs out__
 ```
 
-Finally, gift cards. [c0] On January 1, Year 1, Panda Retail sells $200,000 of gift cards at the counter. [c3] Selling a card creates [ti1] a contract liability with [c3b] zero revenue on day one, [c4] because Panda still owes [c4b] future merchandise. [jgc] Record [ti9] the sale: [c1] debit [c1b] cash [c2] and credit [c2b] contract liability for the full amount, [c5] parking every dollar in [c5b] unearned revenue. [br] Next, split the cards into [ti2] redeemed and breakage. [s1] From history, Panda expects [s1b] 90%, or $180,000, to be redeemed. [s2] The unused [s2b] 10%, or $20,000, is expected breakage, [s3] and no state law claims it. [y1] Breakage is recognized [ti3] proportionally as shoppers redeem cards. [w0] In Year 1, shoppers redeem [w0b] $72,000. [w1] Divide by expected redemptions [w1b] for [w1c] 40%. [w2] Forty percent of expected breakage [w2b] equals [w2c] $8,000. [w3] Add both pieces [w3b] for [w4] $80,000 of Year 1 revenue. [jg] Record both [ti4] together: [j1] debit [j1b] contract liability [j2] and credit [j2b] sales revenue for $80,000, [j3] leaving [j3b] $120,000 owed. [dn] Watch [ti5] the denominator trap. [n1] Dividing by all $200,000 sold gives 36% and [n1b] $7,200. [n2] Always divide by expected redemptions for 40% and [n2b] $8,000; [n3] the wrong denominator understates revenue by [n3b] $800. [y2] Carry it into [ti6] Year 2. [e1] Year 1 ended at $120,000 owed. [e2] In Year 2, shoppers redeem [e2b] $63,000, which is [e2c] 35% of $180,000, unlocking [e2d] $7,000 of breakage for [e2e] $70,000 of revenue and [e2f] $50,000 remaining. [e3] The final 25% arrives with the remaining redemptions. [es] Know all [ti7] three breakage paths. [p1] First, is it free of state unclaimed property laws? If not, remit unused cash to the state and never record revenue. [p2] Second, does the seller expect predictable breakage? If not, wait until redemption becomes remote. [p3] With two yeses, recognize breakage proportionally. [st] Compare Year 1 if [ti8] state law applies: [z1] entitled breakage earns [z1b] $80,000 with $120,000 owed, while [z2] state law limits revenue to [z2b] $72,000 and leaves [z2c] $128,000 owed, because [z3] unclaimed property owed to a state is [z3b] never revenue.
+So much for goods that come back. Now the customer comes back. [n1] Panda sells a bike helmet for [n1b] $360, and with it comes [n0] a voucher. [n2] It gives [n2b] 35% off the next purchase. [n3] But right now, everybody gets [n3b] 10% off. [mr] [n4] So 10% of that voucher is nothing special. [n5] But the other [n5b] 25% comes only with this helmet. The exam calls that [mr0] a material right. [n6] It means a benefit that you get [n6b] only because you bought this. [n7] So it's a promise of its own, and it gets [n7b] a part of the price. [vv] What is [vv0] the voucher worth? [o3] Take the extra 25% [o4] of the next purchase, which is about [o4b] $200. [o5] And only about [o5b] 80% of the vouchers get used, so multiply by that, too. [o6] The voucher is worth $40. [vs] Now [vs0] share the $360 that the customer paid. On their own, the two are worth $400. [p1] The helmet is 90% of that, so [p1b] $324 is revenue now. [p2] The voucher is 10%, and its [p2b] $36 is a contract liability. [p3] It turns into revenue when the voucher is used, [p3b] or when it runs out.
 
-## Every rule on one screen (recap)
+## Points for everybody who buys (points)
 
 ```screen
-strip off
-# Buybacks, rights, and gift cards __@ti1 on one screen__
-recap
-- @r1 :undo-2: Forward or call < original | @r1b Always __@r1c* a lease__
-- @r2 :banknote: Forward or call >= original | @r2b Always __@r2c* financing__
-- @r3 :handshake: Customer put option | @r3b Check __@r3c* economic incentive__ vs. market
-- @r4 :tag: Material right option | @r4b Allocate __@r4c* incremental SSP__; defer until used
-- @r5 :gift: Gift card breakage | @r5b Recognize __@r5c* proportionally__ to expected redemptions
-- @r6 :landmark: State unclaimed law | @r6b Stays a __@r6c* liability__; never revenue
+# Points work __@q0 the same way__
+table This year's sales | On their own | Share | Of the $90,000
+- @q1 The goods | $90,000 | @q1b 90% | @q1c __@q1c+0.2* $81,000__
+- @q2 12,500 points, // and 80% get used | @q2b 10,000 | @q2c 10% | @q2d __@q2d+0.2 9,000__
+text @q3 One point buys __@q3b $1__ of goods
+--- @pj
+# The points' part __@pj0=yellow waits__
+journal The sales of the year
+- @q4 Dr Cash | 90,000
+- @q5 Cr Revenue | 81,000
+- @q6 Cr Contract liability | __@q6b* 9,000__
+--- @pu
+# Customers use __@pu0 4,000 points__
+eq @s1 4,000 | @s2 ÷ 10,000 | @s3 = ((@s3+0.3=black 40%))
+eq @s4 40% | @s5 × $9,000 | @s6 = ((@s6+0.3 $3,600)) | @s6+0.6 of revenue
+journal When the points are used
+- @s7 Dr Contract liability | 3,600
+- @s8 Cr Revenue | 3,600
+text @s9 Still owed: $9,000 - $3,600 = __@s9b $5,400__
 ```
 
-Here is the whole playbook [ti1] on one screen. [r1] A forward or call below the original price is always [r1b] [r1c] a lease. [r2] At or above the original price, it is always [r2b] [r2c] financing. [r3] For a customer put option, test [r3b] [r3c] economic incentive against expected market value; without it, record a sale with a right of return. [r4] An option or loyalty program giving a material right allocates [r4b] [r4c] incremental standalone selling price to a contract liability. [r5] Predictable gift card breakage is recognized [r5b] [r5c] proportionally over expected redemptions, not total cards sold. [r6] And unredeemed cards claimed by state law stay a [r6b] [r6c] liability forever.
+Points work [q0] the same way. [q1] This year, Panda sells $90,000 of goods. [q2] And with them, it gives its customers 12,500 points. [q3] Each one buys [q3b] $1 of goods. But Panda expects only 80% of them to be used, [q2b] so they're worth $10,000. [q1b] So the goods get 90% of the price, [q1c] or $81,000. [q2c] And the points get 10%, [q2d] or $9,000. [pj] Here's the entry. [q4] Debit cash for all $90,000. [q5] Credit revenue for the goods. [q6] And credit a contract liability [q6b] for the $9,000, because the points' part [pj0] waits. [pu] Then customers use [pu0] 4,000 points. [s1] Take those 4,000, [s2] and divide by the 10,000 that Panda expects to be used, not by all 12,500. [s3] That's 40%. [s4] And 40% [s5] of the $9,000 [s6] is $3,600 of revenue. [s7] Debit the contract liability, [s8] and credit revenue. [s9] The other [s9b] $5,400 still waits.
+
+## Gift cards, for two years (cards)
+
+```screen
+# Some of the money will __@t0 never be used__
+[left 42]
+image gift-card-breakage-tray 4:3 w=560
+[right]
+big @t1 Gift cards sold: __@t1b $200,000__
+list plain
+- @t2 All of it is __@t2b a contract liability__
+- @t3 Customers will use $160,000
+- @t4 The other $40,000 is __@t4b* breakage__
+--- @y1
+# Breakage follows __@y10 what customers use__
+list plain
+- @u1 Cards used in Year 1: __@u1b $48,000__
+eq @u2 $48,000 | @u2a ÷ $160,000 | @u2b = ((@u2b+0.3=black 30%)) | @u2c of what will be used
+eq @u3 30% | @u3a × $40,000 | @u3b = ((@u3b+0.3 $12,000)) | @u3c of breakage
+text @u4a Dividing by all $200,000 is __@u4c=yellow the usual mistake__
+--- @yy
+# Used cards, plus __@yy0 their share of breakage__
+table  | Year 1 | Year 2
+- Cards used | $48,000 | @u5 $80,000
+- Share of the $160,000 | 30% | @u5b __@u5b+0.3 50%__
+- Breakage, from the $40,000 | 12,000 | @u5c 20,000
+- @u4 (total) Revenue | ((@u4b $60,000)) | ((@u6 $100,000))
+- @u7 Still owed | @u7b $140,000 | @u7c $40,000
+--- @st
+# What if the state gets __@st0=yellow the unused money__?
+[left 38]
+image statehouse 1:1 w=520
+[right]
+table Year 1 | Yours to keep | The state's
+- @v1 Revenue | $60,000 | __@v1b $48,000__
+- @v2 Still owed | 140,000 | __@v2b 152,000__
+text @v3 The state's part is __@v3b=yellow never revenue__
+```
+
+Last, gift cards. [t1] On January 1 of Year 1, Panda sells [t1b] $200,000 of them. [t2] All of that is [t2b] a contract liability, because Panda still owes the goods. [t3] From experience, customers will use $160,000. [t4] The other $40,000 will [t0] never be used, and the exam calls it [t4b] breakage. [y1] Breakage becomes revenue as [y10] customers use the other cards. [u1] In Year 1, they use [u1b] $48,000. [u2] Take that, [u2a] and divide by the $160,000 that will be used. [u2b] It's 30%. [u2c] [u3] So take 30% [u3a] of the $40,000, too. [u3b] That's $12,000 [u3c] of breakage. [u4a] Don't divide by all $200,000. That's [u4c] the usual mistake. [yy] Now add the two. The cards used, and [yy0] their share of breakage, [u4] [u4b] make $60,000 of revenue. [u5] In Year 2, they use $80,000. [u5b] That's 50%, [u5c] so the breakage is $20,000, [u6] and revenue is $100,000. [u7] What does Panda still owe? [u7b] $140,000 after Year 1, [u7c] and $40,000 after Year 2. [st] But in some places, [st0] the unused money goes to the state. Then there's no breakage revenue. [v1] So Year 1's revenue is only [v1b] $48,000, [v2] and Panda still owes [v2b] $152,000. [v3] The state's part stays a liability until Panda pays it over. It's [v3b] never revenue.
+
+## All of it on one screen (recap)
+
+```screen
+# What is __@re0 the cash__, really?
+recap
+- @re1 :undo-2: Bought back for less | @re1b __@re1c* A lease__
+- @re2 :banknote: For the same, or more | @re2b __@re2c* A loan__
+- @re3 :user-check: The customer decides | @re3b Ask what __@re3c* it will probably do__
+- @re4 :tag: A voucher, or points | @re4b A part of the price __@re4c* waits__
+- @re5 :gift: Unused gift cards | @re5b Revenue __@re5c* as the others are used__
+```
+
+So when the cash comes in, ask what [re0] it really is. [re1] If the seller can buy the goods back for less, [re1b] then you really have [re1c] a lease. [re2] For the same price or more, [re2b] what you have is [re2c] a loan. [re3] If the customer decides, [re3b] ask what [re3c] it will probably do. [re4] With a voucher or points, [re4b] a part of the price [re4c] waits. [re5] And for gift cards that nobody uses, [re5b] the revenue comes [re5c] as the others are used.
 
 ## Where to go next (outro)
 
-[links] Whenever goods or customers can come back after cash changes hands, track who holds control and what obligation remains. [next] In the next video, One hard contract, all five steps, we'll run a complete multi-element deal from day one through year-end. [date] That's plenty for one sitting.
+[links] So a sale isn't over until nobody can send it back, and nothing is left to give. [next] In the next video, one contract brings a bit of everything: a license, a year's work, support, and a bonus. We'll take it through all five steps. [date] Be careful on your bike.

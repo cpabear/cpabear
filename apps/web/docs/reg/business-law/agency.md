@@ -112,7 +112,19 @@ svg h=750
 
 <Picture name="railcars" />
 
-What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card.
+What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card. At most, things like these show where someone works, and not what that person may sign.
+
+</RealExample>
+
+The belief also has to be **reasonable**. A third party who knows about a limit on the agent's authority, because the principal told it or for any other reason, has not been misled, so there is no apparent authority beyond the limit. The same is true when the contract is far outside what an agent in that position usually does. A vendor may believe that a sales manager can order supplies. It may not simply believe that the same manager can sell the company's factory, and it should ask the principal first.
+
+<Picture name="singer" />
+
+The agent's position matters because a third party may count on the usual authority of someone who holds it. The Edison company once put on recitals to sell its phonographs, and it put one man in charge of booking the singers. He hired a singer for a whole tour. The company later said that he could promise her only the recitals that record dealers would book and pay for. In 1917, a [federal court in New York](https://static.case.law/f/239/html/0405-01.html) and then an [appeals court](https://static.case.law/f/242/html/0923-01.html) sided with the singer, and her verdict of \$6,885.45 stood. Nothing about the recitals had hinted at such a limit, and a limit that the company kept to itself did not bind her.
+
+<RealExample logos="mcdonalds" title="The signs said McDonald's, and the contract did not">
+
+How things look to the customer can matter more than what two companies wrote to each other. A customer in Oregon bit into a sapphire in a Big Mac. A separate company ran the restaurant, and its franchise agreement with McDonald's said that it was not McDonald's agent. But the signs, the uniforms, and the menu all said McDonald's. In 1997, the [Oregon Court of Appeals](https://static.case.law/or-app/150/html/0274-01.html) let the customer's claim against McDonald's go to a jury, which could find that McDonald's had held the restaurant out as its own. The court did not decide that McDonald's was liable.
 
 </RealExample>
 
@@ -507,7 +519,7 @@ Bear is an undisclosed principal, and Ivy had actual authority to buy the cocoa.
 
 <Picture name="chair-shop" />
 
-An agent who signs without authority is usually liable for breaching the implied promise that it had authority. That promise protects a third party who was misled. A third party who **knows** that the agent lacks authority was not misled, so the agent is not liable to it (a [Wisconsin court](https://static.case.law/wis/255/html/0634-01.html) quotes this rule from the Restatement of Agency). For the same reason the agent has no apparent authority. Unless the principal ratifies, neither the principal nor the agent is bound.
+An agent who signs without authority is usually liable for breaching the implied promise that it had authority, which is called the **implied warranty of authority**. That promise protects a third party who was misled. A third party who **knows** that the agent lacks authority was not misled, so the agent is not liable to it (a [Wisconsin court](https://static.case.law/wis/255/html/0634-01.html) quotes this rule from the Restatement of Agency). For the same reason the agent has no apparent authority. Unless the principal ratifies, neither the principal nor the agent is bound.
 
 > **Example:** Grizzly Inc. sends Ida to buy chairs for its new hotel and tells the chair shop in writing that she may spend no more than \$5,000. The shop sells her \$9,000 of chairs anyway, and she signs for Grizzly. Ida had no actual authority for this order, and the shop knew it, so neither Grizzly nor Ida owes the \$9,000. If the shop had never heard of the limit, it could have relied on the authority that Grizzly gave her the appearance of having, and Grizzly alone would have owed the price.
 
@@ -843,7 +855,16 @@ A principal is generally not liable for the torts of an independent contractor. 
 
 <Picture name="hourglass" />
 
-An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
+An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages. When the contract sets no term, either party may end the agency at any time, and neither owes damages for that alone.
+
+> **Example:** On February 1, Bear Co. hires Dana as the buyer for its bakeries, for two years at \$5,000 a month, and the contract allows neither side to end it early without cause. On August 1, Bear fires Dana without cause, with 18 months left.
+>
+> - **Authority:** Dana's actual authority ends on August 1, because Bear always has the power to revoke it.
+> - **Pay for the rest of the term:** 18 × \$5,000 = \$90,000
+> - **Less what Dana earns instead:** Dana must make a reasonable effort to find similar work, and after six months finds a job at the same pay: 12 × \$5,000 = \$60,000
+> - **Damages:** \$90,000 - \$60,000 = **\$30,000**
+>
+> If Dana had quit without cause instead, the agency would have ended too, and Dana would owe the damages. A court will not order anyone to keep working for someone else.
 
 <MultipleChoice id="MCQ-REG-00110">
 
@@ -879,6 +900,14 @@ timeline 0..24
 An agency ends automatically on the **death** or **incapacity** of either party, the **bankruptcy** of the principal, the **destruction** of the subject matter, or a change in law that makes the agency **illegal**.
 
 An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is an exception. The principal cannot revoke it, and it survives the principal's death or incapacity. A **durable power of attorney** also survives the principal's incapacity, but not the principal's death.
+
+A **commission** is not an interest in this sense. A lender with a security interest has a right in the property itself, and the power to sell protects that right. An agent who is promised 6% of the price if the property sells has only a right to be paid, so the principal can still revoke the authority.
+
+| Does the agency go on when the principal... | Ordinary agency | Durable power of attorney | Coupled with an interest |
+|---|---|---|---|
+| Revokes it | No | No, while the principal has capacity to revoke | Yes |
+| Loses capacity | No | Yes | Yes |
+| Dies | No | No | Yes |
 
 <MultipleChoice id="MCQ-REG-00111">
 
@@ -924,7 +953,7 @@ Suppose Bear Co. fires its buyer on August 1, but a supplier that has dealt with
 id: FIG-REG-00040
 # Firing the buyer ends only the actual authority
 text: A timeline of August. Bear Co. fires its buyer on August 1, which ends the actual authority. The apparent authority lasts until August 20, when the supplier gets actual notice, so the order that the buyer signs on August 10 binds Bear Co.
-slide: reg/3.1/notice
+slide: reg/3.1/notice/2
 timeline 0..10
 - 2.6 August 1 ;; Bear Co. fires the buyer
 - 5.4 August 10 ;; The buyer signs an order
@@ -934,6 +963,8 @@ timeline 0..10
 ```
 
 When an agency ends by operation of law, such as the principal's death, authority ends immediately and no notice is required. That is the traditional rule. Under the Restatement (Third) of Agency, a principal's death ends the agent's actual authority only once the agent has notice of it.
+
+> **Example:** Abe asks Ruby to sell his shares in a family business. Abe dies in the morning, and that afternoon Ruby, who has not heard, sells the shares to a buyer who has not heard either. Under the traditional rule, Ruby's authority ended when Abe died, so the sale does not bind his estate. Under the Restatement (Third), Ruby still had actual authority, so it does.
 
 :::tip[Exam Tip]
 
@@ -967,6 +998,36 @@ fork
 ```
 
 </MultipleChoice>
+
+#### When the Third Party Was Never Told {/* #when-the-third-party-was-never-told */}
+
+A principal that forgets to give notice can be bound long after the agency ends. A doctor in Nebraska had bought malpractice insurance from Aetna through a local agency. In August 1970, Aetna's contract with the agency was canceled, apparently without anyone telling the doctor. A year later, a patient made a claim against him. He called the agency that had sold him the policy and sent it the papers, and it passed them to the wrong insurance company. Aetna refused to defend him, since his policy required him to notify Aetna immediately. In 1975, [Nebraska's highest court](https://static.case.law/neb/195/html/0059-01.html) held that his notice to the former agency was notice to Aetna. Ending an agent's authority has no effect on third persons "until they receive notice of the termination."
+
+<Picture name="newspaper" />
+
+The kind of notice follows from what the principal can know. It knows who has dealt with its agent, so it must reach each of them, by a call, a letter, or an email. It cannot know everyone who has heard of the agent, so for them it only has to publish, and the notice works even if they never read it. A third party who had never heard of the agency needs no notice, because the principal never led that party to believe anything.
+
+> **Example:** Bear Co. fires Dana, its buyer, on August 1. On August 3, it publishes a notice in the bakers' newspaper, which none of Dana's suppliers reads, and it tells no one directly. On August 10, Dana places three orders in Bear's name:
+>
+> | Supplier | Before August 1 | Notice it needed | Is Bear bound? |
+> |---|---|---|---|
+> | Kodiak Corp., \$14,000 | Had sold to Dana since February | Actual | Yes |
+> | Panda Industries, \$8,000 | Saw Dana's name in an ad | Constructive | No |
+> | Koala Inc., \$5,000 | Had never heard of Dana | None | No |
+>
+> Bear must pay Kodiak the \$14,000, and it can recover its loss from Dana, who had no actual authority to order. Dana is liable to Panda and Koala for \$8,000 + \$5,000 = \$13,000, for breaching the [implied warranty of authority](#when-nobody-is-bound). A supplier that knew Dana had been fired could hold neither of them liable.
+
+```drawing
+id: FIG-REG-01393
+# One email would have saved Bear Co. $14,000
+text: Two bars of the same length for the three orders, $27,000 in all. With the newspaper alone, Bear Co. pays $14,000, to Kodiak Corp., and nothing on the other $13,000. With an email to Kodiak Corp. on August 5 as well, Bear Co. pays nothing on all $27,000.
+slide: reg/3.14/suppliers/5
+stack max=27000 With the newspaper alone
+- green 14000 __Bear Co. pays $14,000__ ;; Kodiak Corp.
+- gray 13000 $13,000 ;; The other two
+stack max=27000 With an email to Kodiak Corp. on August 5
+- gray 27000 Bear Co. pays nothing ;; $27,000 of orders
+```
 
 ---
 

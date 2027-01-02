@@ -27,15 +27,9 @@ columns h=300 $
 - @m2 green Paid out past zero | ((@m2b 35))
 text @m3 Many families are __@m3b in both columns__
 small Rounded, from IRS Publication 4801, tax year 2023
---- @e0
-# Other credits are __@ti3 for workers__, or for care
-cards h=280
-- @e1 ![pay-stubs] __@e1c Earned income credit__ ;; __@e1b $66 billion__, on 24 million returns
-- @e2 ![childcare] __@e2c Credit for care__ ;; __@e2b $3.5 billion__, on 6 million returns
-small Rounded, from IRS Publication 4801, tax year 2023
 ```
 
-A tax credit comes off [ti1] the tax itself. [h1] A deduction only lowers [h1b] the income that you're taxed on. [h2] A credit takes away [h2b] tax, dollar for dollar. [h3] And some credits don't stop when the tax is gone. They [h3b] pay out the rest. [real] [m1] On returns for 2023, the credits for children and other dependents took [m1b] $84 billion off people's tax. [m2] Then the child tax credit [ti2] paid out [m2b] $35 billion more, past zero. [m3] Many families are [m3b] in both columns. [e0] Other credits are [ti3] for people who work. [e1] The [e1c] earned income credit came to [e1b] $66 billion. [e2] And [e2c] the credit for care was only [e2b] $3.5 billion. That one stops at zero. [title] In this video, we'll [kinds] tell the two kinds of credit apart. Then we'll follow one family through [child] the credits for children, [shrink] how those shrink, [care] the credit for care, [college] the two for college, and [zero] what they get back. And we'll see [others] which other credits to know.
+A tax credit comes off [ti1] the tax itself. [h1] A deduction only lowers [h1b] the income that you're taxed on. [h2] A credit takes away [h2b] tax, dollar for dollar. [h3] And some credits don't stop when the tax is gone. They [h3b] pay out the rest. [real] [m1] On returns for 2023, the credits for children and other dependents took [m1b] $84 billion off people's tax. [m2] Then the child tax credit [ti2] paid out [m2b] $35 billion more, past zero. [m3] Many families are [m3b] in both columns. [title] In this video, we'll [kinds] tell the two kinds of credit apart. Then we'll follow one family through [child] the credits for children, [shrink] how those shrink, [care] the credit for care, [college] the two for college, and [zero] what they get back. And we'll see [others] which other credits to know.
 
 ## Two kinds of credit (kinds)
 
@@ -115,13 +109,13 @@ table | Credit | Can come back
 --- @low
 # A parent who earns little may __@ti4 get less__
 table One child, and no tax to pay | Amount
-- @lo2 Wages | ((@lo2b=black $12,500))
-- @lo3 What is over $2,500 | ((@lo3b=black 10,000))
-- (total) @lo4 __@lo1 15%__ of that comes back | ((@lo4b $1,500))
+- @lo2 Wages | ((@lo2b=black $10,500))
+- @lo3 What is over $2,500 | ((@lo3b=black 8,000))
+- (total) @lo4 __@lo1 15%__ of that comes back | ((@lo4b $1,200))
 text @lo5 Irma and Harry earn enough for __@lo5b the whole $1,700__
 ```
 
-Now meet our family. [ir] This is Irma, [ha] and Harry, and they have [ti1] three children. [co] This one is Cody. [jn] They file [jnb] a joint return for 2026. [ag] Their adjusted gross income is [agb] $73,000, [tx] and before any credits, their tax is [txb] $4,400. [kids] Start with the children, and ask how old each one is [ti2] on December 31. [c2] The [c2b] child tax credit [c9] is for a child [c9b] under 17, and Cody's 9. [c4] He and one of his parents need [c4b] a Social Security number. [c3] For 2026, it's [c3b] $2,200. [tw] The twins are 19, so they're [ti5] too old for it. [t2] But there's a smaller one, the [t2b] credit for other dependents. [t4] The twins are [t4b] still dependents, [t3] so it's [t3b] $500 for each of them. [bk] Now ask how much [ti3] can come back. [b1] For Cody, it's [b1b] up to $1,700. [b2] For the twins, it's [b2b] nothing. [b3] So they have [b3b] $3,200 of credits, and part of that is refundable. [low] A parent who earns very little may [ti4] get less. What comes back can't be more than [lo1] 15% of the earned income over $2,500. [lo2] Say that a parent with one child earned [lo2b] $12,500, and has no tax to pay. [lo3] That's [lo3b] $10,000 above $2,500, [lo4] so [lo4b] $1,500 comes back, not $1,700. [lo5] Irma and Harry earn enough to get [lo5b] all of it.
+Now meet our family. [ir] This is Irma, [ha] and Harry, and they have [ti1] three children. [co] This one is Cody. [jn] They file [jnb] a joint return for 2026. [ag] Their adjusted gross income is [agb] $73,000, [tx] and before any credits, their tax is [txb] $4,400. [kids] Start with the children, and ask how old each one is [ti2] on December 31. [c2] The [c2b] child tax credit [c9] is for a child [c9b] under 17, and Cody's 9. [c4] He and one of his parents need [c4b] a Social Security number. [c3] For 2026, it's [c3b] $2,200. [tw] The twins are 19, so they're [ti5] too old for it. [t2] But there's a smaller one, the [t2b] credit for other dependents. [t4] The twins are [t4b] still dependents, [t3] so it's [t3b] $500 for each of them. [bk] Now ask how much [ti3] can come back. [b1] For Cody, it's [b1b] up to $1,700. [b2] For the twins, it's [b2b] nothing. [b3] So they have [b3b] $3,200 of credits, and part of that is refundable. [low] A parent who earns very little may [ti4] get less. What comes back can't be more than [lo1] 15% of the earned income over $2,500. [lo2] Say that a parent with one child earned [lo2b] $10,500, and has no tax to pay. [lo3] That's [lo3b] $8,000 above $2,500, [lo4] so [lo4b] $1,200 comes back, not $1,700. [lo5] Irma and Harry earn enough to get [lo5b] all of it.
 
 ## A high income shrinks it (shrink)
 
@@ -140,10 +134,11 @@ blocks 4 ;; $1,000 | $1,000 | $1,000 | $200
 - @s1 gray 3
 - @s4 green 1
 eq @cut 4 steps of $50 | **= ((@cutb $200)) less credit**
+text @wr $160 is wrong: it counts only __@wrb=yellow part of the last step__
 text @oth If it is not a joint return, the line is __@othb $200,000__
 ```
 
-What if they made a lot more? Then the credits for children and dependents would shrink, [ti1] one step at a time. [in1] Take a couple whose joint income is [in1b] $403,200. [in2] On a joint return, the line is [in2b] $400,000, [in3] so they're [in3b] $3,200 over it. [st] For each $1,000 over the line, or part of $1,000, they lose $50. [s1] The first $3,000 is three steps. [s4] And the last $200 is [ti2] a whole step, too. [cut] That's four steps, and [cutb] $200 less credit. If you got $160, you didn't round up. [oth] On any other return, the line is [othb] $200,000.
+What if they made a lot more? Then the credits for children and dependents would shrink, [ti1] one step at a time. [in1] Take a couple whose joint income is [in1b] $403,200. [in2] On a joint return, the line is [in2b] $400,000, [in3] so they're [in3b] $3,200 over it. [st] For each $1,000 over the line, or part of $1,000, they lose $50. [s1] The first $3,000 is three steps. [s4] And the last $200 is [ti2] a whole step, too. [cut] That's four steps, and [cutb] $200 less credit. [wr] If you got $160, you counted only [wrb] a part of the last step. [oth] On any other return, the line is [othb] $200,000.
 
 ## Care, so that parents can work (care)
 
@@ -171,7 +166,7 @@ buckets h=230
 # The rate __@ti3 depends on income__
 chart h=390 left=110 x=0..240 y=20..50:15 % xt="0 $0, 73 $73, 150 $150, 206 $206"
 - @line line gray 0,50 15,50 43,35 150,35 206,20 240,20
-- @them at=80,44 dot green 73,35 ;; Irma and Harry: 35%
+- @them at=77,40 dot green 73,35 ;; Irma and Harry: 35%
 small Joint income in 2026, in thousands
 --- @am
 # Their credit for care is __@ti4 $1,050__
@@ -188,13 +183,14 @@ columns h=340 $
 text @pc Their $3,000 of costs is __@pcb well under $28,000__
 --- @hh
 # What if Harry __@ti5 had no pay__?
-table Harry's year | Counts as earning | Credit
+table Harry's year | Counts as earning | Credit, at 35%
 - @g1 He worked | __@g1b $28,000__ | $1,050
 - @g2 No pay | __@g2b=yellow $0__ | __@g2c=yellow 0__
-- @g3 Full-time student, ten months | __@g3b $2,500__ | ((@g3c 875))
+- @g3 Student, ten months at __@g3a $250__ | __@g3b $2,500__ | ((@g3c 875))
+text @g4 With two or more children, it is __@g4b $500 a month__
 ```
 
-Next, [a0] the [a0b] child and dependent care credit. It's for care that [ti1] lets the parents work. [a1] It covers a child [a1b] under 13, so Cody counts, and the twins don't. [a2] It also covers a husband, a wife, or a dependent who's [a2b] disabled. [a3] And as a rule, both parents have to [a3b] work, or look for work. [wh] But what [ti2] counts as care? [y1] Cody's [y1b] after-school program does, and so does [y2] a day camp. [y3] So does paying his grandmother, [y3b] as long as she isn't their dependent. [n1] But a camp where he [n1b] sleeps over doesn't count. [n2] Neither does [n2b] school, from kindergarten up. [n3] And paying the twins doesn't count, because [n3b] they're dependents. [rt] The rate [ti3] depends on income. [line] It starts at 50%, and it ends at 20%. In between, there's a long flat part, at 35%, [them] and that's where Irma and Harry are. [am] So work out [ti4] their credit. [am1] They paid [am1b] $4,000 for the after-school program, [am2] but for one child, the limit is [am2b] $3,000. [am3] 35% of that is [am3b] $1,050. [am4] For two or more children, the limit would be [am4b] $6,000. [pp] And the costs can't be more than what's earned by [ti6] the parent who earns less. [pa] Irma earned [pab] $45,000, [pb] and Harry earned [pbb] $28,000, [pc] so their costs are [pcb] well under it. [hh] But what if Harry [ti5] had no pay? [g1] With [g1b] $28,000, they get $1,050. [g2] With [g2b] nothing, there's [g2c] no credit. [g3] But a full-time student counts as earning $250 a month, with one child. Ten months is [g3b] $2,500, and 35% of that is [g3c] $875.
+Next, [a0] the [a0b] child and dependent care credit. It's for care that [ti1] lets the parents work. [a1] It covers a child [a1b] under 13, so Cody counts, and the twins don't. [a2] It also covers a husband, a wife, or a dependent who's [a2b] disabled. [a3] And as a rule, both parents have to [a3b] work, or look for work. [wh] But what [ti2] counts as care? [y1] Cody's [y1b] after-school program does, and so does [y2] a day camp. [y3] So does paying his grandmother, [y3b] as long as she isn't their dependent. [n1] But a camp where he [n1b] sleeps over doesn't count. [n2] Neither does [n2b] school, from kindergarten up. [n3] And paying the twins doesn't count, because [n3b] they're dependents. [rt] How much of the cost do you get back? That rate [ti3] depends on income. [line] It starts at 50%, and it ends at 20%. In between, there's a long flat part, at 35%, [them] and that's where Irma and Harry are, with their $73,000. [am] So work out [ti4] their credit. [am1] They paid [am1b] $4,000 for the after-school program, [am2] but for one child, the limit is [am2b] $3,000. [am3] 35% of that is [am3b] $1,050. [am4] For two or more children, the limit would be [am4b] $6,000. [pp] And the costs can't be more than what's earned by [ti6] the parent who earns less. [pa] Irma earned [pab] $45,000, [pb] and Harry earned [pbb] $28,000, [pc] so their costs are [pcb] well under it. [hh] But what if Harry [ti5] had no pay? [g1] With [g1b] $28,000, they get $1,050. [g2] With [g2b] nothing, there's [g2c] no credit. [g3] But say he was a full-time student. Then he counts as earning [g3a] $250 a month, with one child. Ten months is [g3b] $2,500, and 35% of that is [g3c] $875. [g4] With two or more children, it would be [g4b] $500 a month.
 
 ## Two credits for college (college)
 
@@ -226,6 +222,7 @@ buckets h=230
 # There is __@ti4 a second college credit__
 table | American opportunity | __@llb* Lifetime learning__
 - @q1 The most | __@q1b $2,500 a student__ | __@q1c $2,000 a return__
+- @q7 How it adds up | 100% of $2,000, // then 25% of $2,000 | __@q7b 20% of up to $10,000__
 - @q2 Years | __@q2b The first four__ | __@q2c Any year__
 --- @cl
 # Only one of them __@ti7 can come back__
@@ -238,16 +235,26 @@ buckets h=230
   - @q6 __@q6b=yellow Nothing__ comes back
 --- @ph
 # Both of them __@ti6 phase out as income goes up__
-chart h=340 left=130 x=140..200 y=0..100:50 % xt="140 $140, 160 $160, 170 $170, 180 $180, 200 $200"
+chart h=340 left=130 x=140..200 y=0..100:50 %
 - @ph1 line gray 140,100 160,100 180,0 200,0
-- @ph3 at=166,112 dot gray 160,100 ;; Starts here
-- @ph4 at=186,20 dot gray 180,0 ;; Nothing is left
-- @ph2 at=177,64 dot green 170,50 ;; Half is left
-text @ph5 Single: __@ph5b $80,000 to $90,000__. From 2026, both require __@ph5c Social Security numbers__.
-small How much of the credit is left, by joint income in thousands
+- @ph3 at=163,112 dot gray 160,100 ;; Starts at $160,000
+- @ph4 at=184,20 dot gray 180,0 ;; Gone at $180,000
+- @ph2 at=174,64 dot green 170,50 ;; Half at $170,000
+small How much of the credit is left, on a joint return
+text @ph5 On a single return: from $80,000 __@ph5b to $90,000__
+--- @who
+# Who __@ti8 claims a college credit__?
+[left 38]
+image twins 1:1 w=470
+[right]
+big @wo1 The twins are dependents
+list plain
+- @wo2 So __@wo2b* their parents claim it__
+- @wo3 Even if __@wo3b a twin pays the tuition__
+- @wo4 From 2026, a __@wo4b Social Security number__ // for the parent and the student
 ```
 
-Now the twins. They're in [ti1] their first year of college, so they get [ao] the [aob] American opportunity credit. [f1] For each student, it covers all of [f1b] the first $2,000 of tuition and books, [f2] and 25% of [f2b] the next $2,000. [f3] So $4,000 of costs brings [f3b] $2,500, and that's the most for one student. [sp] For both twins, that's $5,000, and this credit [ti2] is split, too. [sp1] 40% of it can come back, which is [sp1b] $2,000. [sp2] The other [sp2b] $3,000 stops at zero. [wt] Be careful with which costs [ti3] count. [w1] [w1b] Tuition does, and [w1c] books do. [w2] So does tuition paid with [w2b] a student loan. [w3] [w3b] Room and board don't, [w4] and neither does anything that a tax-free [w4b] scholarship paid for. [two] There's also [ti4] a second college credit, called [llb] lifetime learning. [q1] The first one has a limit for [q1b] each student. This one has a limit for [q1c] the whole return: 20% of up to $10,000. [q2] The first one is for [q2b] the first four years, and this one is for [q2c] any year. [cl] And only one of them [ti7] can come back. [q3] The first one needs a student who's working on a degree, at least [q3b] half time, [q4] and [q4b] 40% of it can come back. [q5] This one works for [q5b] even one class to help you in your job, [q6] but [q6b] nothing comes back. [ph] Both of them [ti6] phase out as income goes up. [ph1] On a joint return, that starts [ph3] at $160,000. [ph4] At $180,000, nothing is left. [ph2] So a couple with $170,000 gets half. [ph5] For a single filer, the phase-out is [ph5b] $80,000 to $90,000, and starting in 2026 both credits require valid [ph5c] Social Security numbers for the taxpayer and student.
+Now the twins. They're in [ti1] their first year of college, so they get [ao] the [aob] American opportunity credit. [f1] For each student, it covers all of [f1b] the first $2,000 of tuition and books, [f2] and 25% of [f2b] the next $2,000. [f3] So $4,000 of costs brings [f3b] $2,500, and that's the most for one student. [sp] For both twins, that's $5,000, and this credit [ti2] is split, too. [sp1] 40% of it can come back, which is [sp1b] $2,000. [sp2] The other [sp2b] $3,000 stops at zero. [wt] Be careful with which costs [ti3] count. [w1] [w1b] Tuition does, and [w1c] books do. [w2] So does tuition paid with [w2b] a student loan. [w3] [w3b] Room and board don't, [w4] and neither does anything that a tax-free [w4b] scholarship paid for. [two] There's also [ti4] a second college credit, called [llb] lifetime learning. [q1] The first one has a limit for [q1b] each student. This one has a limit for [q1c] the whole return. [q7] It's [q7b] 20% of up to $10,000 of costs. [q2] The first one is for [q2b] the first four years, and this one is for [q2c] any year. [cl] And only one of them [ti7] can come back. [q3] The first one needs a student who's working on a degree, at least [q3b] half time, [q4] and [q4b] 40% of it can come back. [q5] This one works for [q5b] even one class to help you in your job, [q6] but [q6b] nothing comes back. [ph] Both of them [ti6] phase out as income goes up. [ph1] On a joint return, that starts [ph3] at $160,000. [ph4] At $180,000, nothing is left. [ph2] So a couple with $170,000 gets half. [ph5] On a single return, it goes from $80,000 [ph5b] to $90,000. So check the income before you claim either one. [who] And who [ti8] claims the credit? [wo1] The twins are dependents, [wo2] so [wo2b] their parents claim it. [wo3] That's true even if [wo3b] a twin pays the tuition. [wo4] From 2026 on, both credits also need [wo4b] a Social Security number, for the parent and for the student.
 
 ## Down to zero, and past it (zero)
 
@@ -288,7 +295,7 @@ image evening-class 1:1 w=500
 [right]
 list plain
 - @l1 Harry's class for his job: __@l1b $3,000__
-- @l2 Lifetime learning credit: __@l2b $600__
+- @l2 Lifetime learning credit, at 20%: __@l2b $600__
 - @l3! They get back __@l3b=yellow* nothing more__
 ```
 
@@ -299,17 +306,25 @@ So what do they get back? First, split the credits [ti1] into two parts. [z1] Al
 ```screen
 # Two more credits __@ti1 can pay out__
 cards h=280
-- @v1 ![pay-stubs] __@v1b* Earned income credit__ ;; All of it __@v2 can come back__, // but not with too much // __@v3=yellow investment income__
-- @u1 ![adopted] __@u1b* Adoption credit__ ;; __@u2 Up to $5,120__ comes back (no carryover), // rest carries forward __@u3 up to five years__
+- @v1 ![waiter] __@v1b* Earned income credit__ ;; All of it __@v2 can come back__, // but not with too much // __@v3=yellow investment income__
+- @u1 ![adopted] __@u1b* Adoption credit__ ;; __@u2 Up to $5,120__ comes back in 2026. // The rest carries forward, // __@u3 up to five years__
 --- @ftc
-# Foreign taxes: __@ti4 credit or deduction__
-buckets h=210
-- @ft1 ![globe] Foreign tax credit
-  - @ft1 Usually beats a __@ft1b* Schedule A__ deduction
-  - @ft2 Excess carries __@ft2b 1 year back__, // __@ft2c 10 years forward__
-- @ft3 ![tax-return] Limits and Form 1116
-  - @ft3 Capped at __@ft3b foreign share__ of U.S. tax
-  - @ft4 Skip Form 1116 if passive taxes are // __@ft4b $300 or less__ ($600 joint)
+# Another country may __@ti4 tax you, too__
+[left 36]
+image foreign-tax-baskets 1:1 w=480
+[right]
+big @ft0 __@ft0b* Foreign tax credit__
+list plain
+- @ft1 It takes the foreign tax // __@ft1b off your U.S. tax__
+- @ft2 Or you can __@ft2b=yellow deduct it__, // which usually saves less
+--- @lim
+# The credit __@ti6 has a limit__
+table Say that 10% of your income is from abroad | Amount
+- @lm1 Your U.S. tax | ((@lm1b=black $8,000))
+- @lm2 The limit: 10% of that tax | ((@lm2b $800))
+- @lm3 Tax that you paid abroad | ((@lm3b=black 900))
+- (total) @lm4 Left over | ((@lm4b $100))
+text @lm5 Carry it back __@lm5b one year__, then forward __@lm5c up to ten__
 --- @xx
 # The energy credits __@ti2=yellow have ended__
 [left 36]
@@ -336,7 +351,7 @@ buckets
   - @i8 Foreign tax credit
 ```
 
-Two more credits [ti1] can pay out, too. [v1] The [v1b] earned income credit is for lower-income workers, and all of it [v2] can come back, unless [v3] investment income is too high. [u1] The [u1b] adoption credit is split. [u2] Up to $5,120 comes back in 2026 with no carryover; the rest carries forward [u3] up to five years. [ftc] Paid foreign tax on overseas dividends or interest? Choose a [ti4] credit or deduction. [ft1] The credit usually beats a [ft1b] Schedule A deduction. [ft2] Excess carries [ft2b] one year back, [ft2c] ten forward. [ft3] It caps at the [ft3b] foreign share of U.S. tax, [ft4] and you skip Form 1116 at [ft4b] $300 or less, or $600 joint. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for home work, like solar panels, ended after [x4b] 2025. [x5] Clean vehicles ended [x5b] September 30, 2025. [x6] Home chargers ended [x6b] June 30, 2026. [x7] For solar panels, the day they were [x7b] installed counts. [so] So sort them by [ti3] what can come back. [i1] [i1b] All of the earned income credit. [i2] [i2b] Part of the child tax credit, [i3] American opportunity, [i4] and adoption. [i5] And [i5b] none of other dependents, [i6] care, [i7] lifetime learning, [i8] or the foreign tax credit.
+Two more credits [ti1] can pay out, too. [v1] The [v1b] earned income credit is for workers with a low income, and all of it [v2] can come back. But with too much [v3] investment income, you lose all of it. [u1] The [u1b] adoption credit is split. [u2] In 2026, up to $5,120 comes back, and the rest can carry forward, [u3] for up to five years. [ftc] Next, say that you own shares in a company abroad. That country may [ti4] tax your dividends, and the United States taxes them, too. [ft0] The [ft0b] foreign tax credit fixes that. [ft1] It takes the foreign tax [ft1b] off your U.S. tax. [ft2] You could [ft2b] deduct it instead, but that usually saves less. [lim] The credit [ti6] has a limit. [lm1] Say that your U.S. tax is [lm1b] $8,000, and 10% of your income is from abroad. [lm2] Then the credit can't be more than 10% of that tax, [lm2b] $800. [lm3] If you paid [lm3b] $900 abroad, [lm4] then [lm4b] $100 is left over. [lm5] You carry it back [lm5b] one year, and then forward, for [lm5c] up to ten. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for home work, like solar panels, ended after [x4b] 2025. [x5] Clean vehicles ended [x5b] September 30, 2025. [x6] Home chargers ended [x6b] June 30, 2026. [x7] For solar panels, the day they were [x7b] installed counts. [so] So sort them by [ti3] what can come back. [i1] With the earned income credit, [i1b] all of it can. [i2] With the child tax credit, [i2b] part of it can, [i3] and it's the same for the American opportunity credit, [i4] and for adoption. [i5] With the rest, [i5b] nothing comes back. That's the credit for other dependents, [i6] the one for care, [i7] lifetime learning, [i8] and foreign tax.
 
 ## The credits on one screen (recap)
 

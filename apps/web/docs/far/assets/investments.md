@@ -13,6 +13,29 @@ Companies invest surplus cash in other entities' bonds and stock, and some buy l
 
 A **financial instrument** is cash, an ownership interest in an entity, or a contract that creates a financial asset for one party and a financial liability (or equity instrument) for the other. Receivables, debt securities, and equity securities are financial assets; accounts payable, notes payable, and bonds payable are financial liabilities. This chapter is about the investor's side: debt and equity securities held as assets.
 
+Three questions pick the method. Is the investment a loan (debt) or a share of a company (equity)? For debt, what does the investor plan to do with it? For equity, how much say does it bring? A large investor can have every answer at once, and then each kind has a line of its own.
+
+<RealExample logos="berkshire-hathaway" title="Four kinds of investments on four lines">
+
+At December 31, 2025, the insurance part of Berkshire Hathaway's [balance sheet](https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/R2.htm) had these investments:
+
+```statement
+Berkshire Hathaway
+Balance Sheet, Insurance and Other (in part)
+December 31, 2025
+(In billions, rounded)
+
+| 2025
+Short-term investments in U.S. Treasury Bills | $321
+Investments in fixed maturity securities | 18
+Investments in equity securities | 298
+Equity method investments | 20
+```
+
+Fixed maturity securities are bonds. The equity securities are smaller stakes, at fair value, and the equity method line is for companies that Berkshire influences but does not control: it owned 27.5% of Kraft Heinz and 26.9% of Occidental Petroleum. A company that Berkshire controls has no investment line at all, because it is consolidated.
+
+</RealExample>
+
 ## Debt Securities {/* #debt-securities */}
 
 A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under U.S. GAAP (**ASC 320**), a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
@@ -316,7 +339,15 @@ The allowance covers expected credit losses only, not a drop in the bond's marke
 
 </RealExample>
 
+<RealExample logos="bank-of-america" title="A $109 billion gap that shrinks as it waits">
+
+Bank of America had the same kind of gap, and went on holding most of its bonds. At the end of 2022, its HTM securities were on the books at \$632.8 billion, and their [fair value](https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/R80.htm) was about \$109 billion less. By the [end of 2025](https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/R5.htm), it had \$522.7 billion, and the gap was about \$80 billion. Part of the change came from interest rates, and part from bonds that were paid off. None of it was in net income or OCI.
+
+</RealExample>
+
 Because the HTM category depends on intent, selling or transferring an HTM security before maturity is a serious matter. Outside narrow exceptions (such as a significant deterioration in the issuer's credit), a sale calls into question the entity's intent to hold its other HTM securities, which can "taint" the entire portfolio and force it into AFS.
+
+Two kinds of sale count as holding the security to maturity, so they taint nothing. One is a sale so close to maturity (within about three months) that a change in interest rates would hardly change the price. The other is a sale after the investor has already collected at least 85% of the principal, through scheduled payments or prepayments. So if Grizzly sells its five-year bond in the last two months of Year 5, its other HTM bonds stay at amortized cost. If it sells the bond in Year 3 because it needs the cash, they may not.
 
 <MultipleChoice id="MCQ-FAR-00266">
 
@@ -818,6 +849,12 @@ Dr. Interest income[r]                          763
 
 Net Year 2 interest income is \$6,000 (\$6,763 - \$763), matching the bond's original 6% yield. Over the four remaining years, the HTM carrying amount rises from \$96,613 to \$100,000 while the AOCI balance moves in lockstep from (\$3,387) back to \$0 at maturity.
 
+<RealExample logos="charles-schwab" title="$18.2 billion of losses that stayed in AOCI">
+
+In 2022, Charles Schwab [moved \$188.6 billion of mortgage-backed securities](https://www.sec.gov/Archives/edgar/data/316709/000031670923000009/R17.htm) from AFS to HTM, in January and November. They were worth \$18.2 billion less than their amortized cost on the days they moved. The move did not erase that loss, and it did not send it to net income. It stayed in AOCI, to be amortized from there over the years that the securities have left. What changed was the future: a further fall in their price would no longer go to OCI.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00269">
 
 On January 1, Year 1, Bear Co. bought corporate bonds for \$410,000 and classified them as held-to-maturity. On December 31, Year 2, when the bonds' amortized cost was \$420,000 and their fair value was \$435,000, Bear transferred them to available-for-sale. It expects no credit losses. What amounts should Bear report in its Year 2 net income and other comprehensive income as a result of the transfer, respectively?
@@ -1027,6 +1064,12 @@ chart h=500 x=0..4 y=0..40000:10000 $ xt="1 Year 1, 2 Year 2, 3 Year 3"
 - note 1.65,36000 ;; New shares sell
 - note 2.55,8500 ;; Impaired
 ```
+
+<RealExample logos="amazon" title="Two quiet years, and then one new price">
+
+Amazon uses the measurement alternative for its stakes in private companies, "at cost, with adjustments for observable changes in prices or impairments." Its [upward adjustments](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/R41.htm) were \$40 million in 2023 and \$49 million in 2024. In 2025, they were \$7.7 billion, most of it from its preferred stock in one private AI company. Such a stake can stay at the same amount for years and then jump, because the books wait for a price that somebody really paid.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00272">
 
@@ -1775,6 +1818,45 @@ Ownership of 20% to 50% creates a rebuttable presumption of significant influenc
 
 </MultipleChoice>
 
+#### One Purchase, Four Results {/* #one-purchase-four-results */}
+
+The same \$200,000 can look quite different a year later, depending on the method. Suppose Panda Industries pays \$200,000 at the start of Year 1, either for a five-year, 6% bond of Grizzly Foods at its face amount, or for 25% of Grizzly Foods' stock. By the end of Year 1, the bond is worth \$184,000, because market interest rates went up (there is no credit loss). Grizzly Foods earned \$100,000 and paid \$40,000 of dividends.
+
+| Method | Balance sheet | Net income | OCI |
+|---|---:|---:|---:|
+| Trading | \$184,000 | (\$4,000) | \$0 |
+| AFS | 184,000 | 12,000 | (16,000) |
+| HTM | 200,000 | 12,000 | 0 |
+| Equity method | 215,000 | 25,000 | 0 |
+
+- **Trading:** \$12,000 of interest less the \$16,000 drop is a loss of **\$4,000**.
+- **AFS and HTM:** net income is the **\$12,000** of interest. Under AFS, the drop waits in OCI, and under HTM, it is not recorded.
+- **Equity method:** the price plays no part. The account is \$200,000 + 25% of the \$100,000 profit - 25% of the \$40,000 of dividends = **\$215,000**.
+
+You can also read the table backward, from the numbers to the method. If the asset follows the price and the change is in net income, it is trading; if the change is in OCI, it is AFS. If only a discount or premium moves the asset, it is HTM. And if profits raise it and dividends lower it, it is the equity method.
+
+The three labels for the bond do not change how much it earns, only when the income counts. If Panda keeps the bond to the end, Grizzly Foods pays back the \$200,000, so the \$16,000 drop comes back by itself:
+
+| Net income | Year 1 | Years 2 to 5 | All five years |
+|---|---:|---:|---:|
+| Trading | (\$4,000) | \$64,000 | \$60,000 |
+| AFS | 12,000 | 48,000 | 60,000 |
+| HTM | 12,000 | 48,000 | 60,000 |
+
+```drawing
+id: FIG-FAR-01696
+# The three labels meet on the last day
+text: The bond on the balance sheet over five years. As a held-to-maturity bond, it stays at $200,000. As a trading or an available-for-sale bond, it follows the price, down to $184,000 at the end of Year 1, and is back at $200,000 when it is paid at the end of Year 5.
+slide: far/6.10/life
+chart h=500 x=0..5 y=170000..210000:10000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- line dark 0,200000 5,200000 at=2.5,206000 ;; HTM
+- line green 0,200000 1,184000 2,191000 3,187000 4,196000 5,200000 at=3.3,177500 ;; Trading and AFS
+[phone]
+chart h=560 x=0..5 y=170000..210000:10000 $ xt="1 Year 1, 3 Year 3, 5 Year 5" right=60
+- line dark 0,200000 5,200000 at=2.5,206500 ;; HTM
+- line green 0,200000 1,184000 2,191000 3,187000 4,196000 5,200000 at=2.2,176000 ;; Trading and AFS
+```
+
 ### Equity Method Impairment and the Fair Value Option {/* #equity-method-impairment-and-the-fair-value-option */}
 
 <Picture name="four-investment-folders" />
@@ -1785,6 +1867,12 @@ Ownership of 20% to 50% creates a rebuttable presumption of significant influenc
 Dr. Impairment loss on equity method investment[lo]  120,000
     Cr. Investment in Kodiak Corp.[a]                    120,000
 ```
+
+<RealExample logos="berkshire-hathaway" title="Two stakes written down in one year">
+
+In 2025, Berkshire Hathaway [decided that two declines were other than temporary](https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/R16.htm), and wrote down two of its equity method investments. Its stake in Kraft Heinz lost about \$5.0 billion in the second quarter, and its stake in Occidental Petroleum about \$5.7 billion in the fourth, both before tax. If their share prices go up again, the equity method will not bring those amounts back.
+
+</RealExample>
 
 **Fair value option.** Even when an investor holds significant influence (such as a 20% to 50% voting stake), it may elect the **fair value option** on an investment-by-investment basis when the investment is first acquired (or when an existing investment first qualifies for the equity method). Once elected, the choice is **irrevocable**. Under the fair value option, the equity method is not applied: the investor reports the investment at **fair value** at each reporting date, recognizes every change in fair value in **net income**, does not record its share of the investee's net income or amortize basis differences, and recognizes **dividends received as dividend income** in net income.
 

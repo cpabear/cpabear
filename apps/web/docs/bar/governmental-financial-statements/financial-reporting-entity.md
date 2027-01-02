@@ -86,6 +86,14 @@ A legally separate organization is a **component unit** of a primary government 
 
 **3. Misleading to exclude.** The nature and significance of the relationship is such that leaving the organization out would make the reporting entity's statements **misleading**. GASB 39 applies this idea to legally separate, tax-exempt organizations such as foundations. Such an organization is a discretely presented component unit if all three of these are true: its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents; the primary government or its component units are entitled to, or can otherwise access, a majority of those resources; and those resources are significant to the primary government.
 
+For example, the Polar City Library Foundation is a separate charity that picks its own board. Take the three tests in turn:
+
+- **For the city:** it spent \$4.0 million last year, and \$3.8 million of that, or 95%, went to the city's libraries.
+- **Within the city's reach:** its bylaws give the city a right to most of its money.
+- **Significant:** the amount is large for a city of Polar City's size.
+
+All three are met, so the foundation is a component unit, although the city picks none of its board. If the foundation could give its money to any library in the state, it would fail the first two tests and stay out.
+
 ```mermaid
 %% FIG-BAR-00210
 flowchart TD
@@ -282,6 +290,8 @@ GASB Statement No. 103, effective for fiscal years beginning after June 15, 2025
 - If separate columns would reduce readability, **combining statements** of the major component units are presented after the fund financial statements.
 
 Nonmajor component units are aggregated in a single column. Whether a component unit is major is a judgment about the nature and significance of its relationship to the primary government, not a size test like the 10% and 5% tests for major funds. A component unit is generally major if its services to citizens are essential for readers to see separately, if it has significant transactions with the primary government, or if there is a significant financial benefit or burden relationship.
+
+New York City shows how this looks at a large scale. In its [statements at June 30, 2025](https://comptroller.nyc.gov/wp-content/uploads/2025/11/4-Government-Wide-and-Fund-Financial-Statements-FY25.pdf), one column for all of its component units stands to the right of the primary government's total. Combining statements then give a column each to five of them, among them the city's public hospitals, its public housing, and its water and sewer system, and one more column to the nonmajor units together. Keeping them apart matters to the reader: the component units had a net position of about \$10.6 billion, and the city itself a deficit of about \$195.0 billion.
 
 | Statement | Presentation of Discretely Presented Component Units |
 |---|---|
@@ -550,6 +560,15 @@ cards h=200
 - ![donation-jar] Arts Foundation ;; Only a note
 - ![new-library] Library District ;; Left out
 ```
+
+Questions on this topic often start from one set of facts and change one of them. Take the Transit Authority, which is discretely presented, and change one fact at a time:
+
+| If | Then the authority is | Why |
+|---|---|---|
+| It could not own property or sue in its own name | Part of the city, in the city's own funds | It would not be legally separate, so no other test applies |
+| The city gave up its guarantee and had no control | A related organization, in a note only | The city would pick most of the board and nothing more |
+| City taxes were expected to repay almost all of its debt | Blended | That alone meets one of the four blending criteria |
+| The city appointed none of its board, had no financial tie, and approved nothing | Left out | None of the three ways in would apply |
 
 :::tip[Exam Tip]
 

@@ -1,340 +1,312 @@
 ---
 number: 16.9
 title: Diluted earnings per share, // all at once
-subtitle: Options, preferred stock, and bonds in one company, in the right order, and a year with a loss
+subtitle: Options, bonds, and preferred stock in one company, in the right order
 bear: calculator
 voice: Brendon
 spoken: shine
-strip: Basic EPS | Incremental rank | Step-by-step | Mid-year & loss
 links: Public Company Reporting: the chapter, practice questions, and a simulation
 ---
 
-## One company, every dilutive security (hook)
+## Three numbers for one year (hook)
 
 ```screen
-# Order decides __@ti1 which securities enter diluted EPS__
-[left 38]
-image diluted-eps-pecking-order 1:1 w=490
-[right]
-big @h1 Under __@h1b ASC 260__, complex structures
-list plain
-- @h2 Report __@h2b* basic and diluted__ earnings per share (EPS)
-- @h3 Rank securities from __@h3b* lowest to highest__ // incremental EPS
-- @h4 Stop the moment EPS __@h4b=yellow* would go up__
---- @tr
-# Why testing against __@ti2=yellow basic EPS alone__ fails
-[left 38]
-image servers 1:1 w=460
-[right]
-big @t1 Meet Panda Tech Inc., Year 1
-list plain
-- @t2 Holds __@t2b options, warrants, convertible bonds__, // and __@t2c convertible preferred stock__
-- @t3 A security below basic EPS can still // be __@t3b=yellow* antidilutive__ later in line
---- @ls
-# And what if Year 2 has __@ti3=yellow a loss__?
-[left 38]
-image share-drop 1:1 w=460
-[right]
-list plain
-- @l1 __@l1b* Continuing operations__ is the control number
-- @l2 A continuing loss makes every potential // share __@l2b=yellow antidilutive__ on every line
+# Earnings per share (EPS) __@ti1 comes in two kinds__
+buckets h=200
+- @a1 ![shareholders] Basic EPS
+  - @a1b __@a1b+0.2 Common shares__ that people own
+- @a2 ![waiting-line] Diluted EPS
+  - @a2b Also __@a2b+0.2* shares that people // could still get__
+--- @pt
+# At Panda Tech Inc., __@ti2 three groups__ could get shares
+cards h=240
+- @p1 ![option-shares] __@p1b Employees__ ;; Hold stock options
+- @p2 ![bond] __@p2b Bondholders__ ;; Can trade their bonds
+- @p3 ![shares] __@p3b Preferred shareholders__ ;; Can trade their stock
+--- @nm
+# Which one __@ti3 is diluted EPS__?
+columns h=400 $ lines=1
+- @n1 gray Basic | ((@n1b=black $4.80))
+- @n2 gray With all three groups | ((@n2b=black $3.57))
+- @n3 green With two of them | ((@n3b $3.50))
 ```
 
-When a public company has options, convertible bonds, and convertible preferred stock all at once, [ti1] the order you test them changes the final answer. [h1] Under [h1b] ASC 260, a company with a complex capital structure [h2] reports both [h2b] basic and diluted earnings per share, or EPS. [h3] Rank every potential common share from [h3b] lowest to highest incremental EPS, add them one at a time, [h4] and stop the moment diluted EPS [h4b] would go up. [tr] Why? Testing against [ti2] basic EPS alone traps candidates. [t1] Meet Panda Tech Inc. in Year 1. [t2] It has [t2b] options, warrants, convertible bonds, and [t2c] convertible preferred stock. [t3] We'll see a security below basic EPS turn [t3b] antidilutive once earlier securities pull EPS down. [ls] Then in Year 2, [ti3] we'll add a loss: [l1] [l1b] continuing operations is always the control number, [l2] making every extra share [l2b] antidilutive even with positive net income. [title] In this video, we'll [basic] compute basic earnings per share, [pieces] measure options, bonds, and preferred stock, [rank] line them up in pecking order, [midyear] handle mid-year conversions and exercises, [loss] and solve a year with a continuing loss.
+Basic earnings per share, or EPS, is what a company earned [a1] for each of [a1b] the common shares that people own. [a2] Diluted EPS counts more. It adds [a2b] the shares that people could still get. So a company with both shows [ti1] two numbers. [pt] Panda Tech Inc. makes computers, and [ti2] three groups could get new shares. [p1] Its [p1b] employees hold stock options. [p2] Its [p2b] bondholders can trade their bonds for common stock. [p3] And so can [p3b] the preferred shareholders, with their preferred stock. [nm] For Year 1, [n1] basic EPS is [n1b] $4.80. [n2] Put all three groups in, and you get [n2b] $3.57. But that isn't [ti3] diluted EPS. [n3] The right number is [n3b] $3.50, with one group left out. Which one, and why? [title] In this video, we'll find out. We'll start with [basic] basic EPS. Then we'll see what [options] the options, [bonds] the bonds, and the preferred stock bring, [rank] add them one at a time, and see [report] what investors get. After that, we'll change the story: [midyear] a trade during the year, [promise] a promise, and [loss] a loss.
 
-## Basic EPS for Panda Tech Inc. (basic)
+## Basic EPS comes first (basic)
 
 ```screen
-strip 1
-# Basic EPS: subtract __@ti1 preferred dividends__
-bridge h=330 max=1300000 $
-- @n1 (start) Net // income | ((@n1a=black 1160000))
-- @n2 Preferred // dividends | ((@n2a -200000))
-- @n3 (total) Available // to common | ((@n3a* 960000))
-text @n4 25,000 shares, 8%, $100 par cumulative preferred: __@n4b* $200,000__
---- @pd
-# Preferred dividend rules: __@ti4 cumulative vs. noncumulative__
-buckets h=170
-- @p1 ![shares] __@p1b* Cumulative preferred__
-  - @p2 Subtract current year // __@p2b whether declared or not__
-  - @p3 Prior arrears: __@p3b=yellow never subtracted again__
-- @p4 ![check] __@p4b Noncumulative preferred__
-  - @p5 Subtract __@p5b* only if declared__
---- @dn
-# Denominator: __@ti2 weighted average common shares__
-timeline 0..12 pad=0
-- @d0 year gray 0..12 Year 1
-- @d1 span gray 0..12 180,000 shares all year (12/12): __@d1b 180,000__
-- @d2 span row=2 green 6..12 40,000 issued July 1 (6/12): __@d2b +20,000__
-- @d2 6 w=320 __@d2c July 1__ ;; Issued 40,000 shares
-text @d3 Weighted average common shares outstanding: __@d3b* 200,000__
---- @bs
-strip done 1 @b3 $4.80
-# Panda Tech Inc.'s __@ti3 basic EPS is $4.80__
+# What is left __@ti1 for the common shareholders__?
+stack max=1160 Net income: __@b1 $1,160,000__
+- @b2 gray 200 __@b3b $200,000__ ;; Preferred
+- @b4 green 960 __@b4b* $960,000__ ;; Common
+eq @b3 25,000 preferred shares × $8 | @b3b = $200,000
+--- @nd
+# What if the dividend __@ti2 was never declared__?
+buckets h=60
+- @c1 Cumulative preferred stock
+  - @c2 The dividend is __@c2b still owed__
+  - @c3 Take off __@c3b* this year's__, declared or not
+  - @c4 Never __@c4b=yellow last year's__ again
+- @c5 Noncumulative preferred stock
+  - @c6 A skipped dividend is __@c6b gone__
+  - @c7 Take it off __@c7b* only if declared__
+--- @sh
+# Each share counts __@ti3 for the months it was there__
+svg h=450
+<g data-at="sh"><path class="gr" d="M0 56H960M0 44V68M80 50V62M160 50V62M240 50V62M320 50V62M400 50V62M480 44V68M560 50V62M640 50V62M720 50V62M800 50V62M880 50V62M960 44V68" /><text class="ax" x="0" y="26">January 1</text><text class="ax" x="480" y="26">July 1</text><text class="ax" x="1150" y="26" text-anchor="middle">Months</text><text class="ax" x="1500" y="26" text-anchor="end">Counts as</text></g>
+<g data-at="s1"><text x="0" y="130">180,000 shares</text></g><g data-at="s1" data-fx="sweep"><bar x="0" y="150" width="960" height="52" class="gray" /></g>
+<g data-at="s1"><text x="1150" y="192" text-anchor="middle">12 of 12</text></g><g data-at="s1b"><text x="1500" y="192" text-anchor="end" ring="s1b=black">180,000</text></g>
+<g data-at="s2"><text x="480" y="272">40,000 new shares</text></g><g data-at="s2" data-fx="sweep"><bar x="480" y="292" width="480" height="52" class="green" /></g>
+<g data-at="s2a"><text x="1150" y="334" text-anchor="middle">6 of 12</text></g><g data-at="s2b"><text x="1500" y="334" text-anchor="end" ring="s2b=black">20,000</text></g>
+<g data-at="s3"><path class="gr" d="M1060 374H1510" /><text x="960" y="430" text-anchor="end" font-weight="500">On average, this year</text><text x="1500" y="430" text-anchor="end" font-weight="500" ring="s3b">200,000</text></g>
+--- @be
+# Basic EPS is __@ti4 where you start__
 [left 38]
-image shareholders 1:1 w=450
+image laptops 1:1 w=520
 [right]
-eq @b1 $960,000 ÷ 200,000 shares
-eq @b2 = ((@b3* $4.80))
-text @b4 Our starting benchmark for __@b4b Year 1__
+eq @e1 $960,000 ÷ 200,000 shares
+eq @e2 = ((@e2+0.3 $4.80))
+text @e3 Let a group in only if // it brings this number __@e3b* down__
 ```
 
-Start with basic EPS for Year 1. [n1] Panda Tech Inc. earns [n1a] $1.16 million in net income. [n2] Because preferred shareholders have first claim, subtract [n2a] preferred dividends for [ti1] the year, [n4] on 25,000 cumulative preferred shares, or [n4b] $200,000. [n3] Income available to common shareholders is [n3a] $960,000. [pd] Watch [ti4] the preferred dividend rule. [p1] For [p1b] cumulative preferred, [p2] subtract the current year's dividend [p2b] whether declared or not, [p3] and [p3b] never subtract prior-year arrears again. [p4] For [p4b] noncumulative preferred, [p5] subtract dividends [p5b] only if declared. [dn] Now the denominator: [ti2] weighted average common shares outstanding, weighted by time. [d0] On January 1, [d1] 180,000 common shares are outstanding all year, so all of them [d1b] count in full. [d2] On [d2c] July 1, the company issues 40,000 new shares for six months, adding [d2b] 20,000 weighted shares. [d3] That makes [d3b] 200,000 weighted average common shares. [bs] Divide [b1] $960,000 by 200,000 shares, [b2] and [ti3] basic EPS is [b3] $4.80, [b4] our starting benchmark for [b4b] Year 1.
+Start with the top. In Year 1, Panda Tech earned [b1] $1,160,000. How much of that is left [ti1] for the common shareholders? [b2] The preferred shareholders come first. [b3] They have 25,000 shares, and each one gets $8 a year. That's [b3b] $200,000. [b4] So [b4b] $960,000 is left. [nd] But what if the board [ti2] never declared that dividend? [c1] Panda Tech's stock is cumulative. So if it skips a dividend, [c2] that dividend is [c2b] still owed. [c3] Take off [c3b] this year's, declared or not. [c4] But never take off [c4b] last year's again. It already came off last year's income. [c5] With noncumulative stock, [c6] a dividend that's skipped is [c6b] gone. [c7] So take it off [c7b] only if the board declared it. [sh] Now the bottom. [s1] Panda Tech had 180,000 common shares all year, so [s1b] they all count. [s2] On July 1, it sold 40,000 new ones. [s2a] They were there [ti3] for six months of the twelve, so they count as [s2b] 20,000. [s3] On average, that's [s3b] 200,000 shares. [be] So [e1] divide $960,000 by 200,000, and basic EPS is [e2] $4.80. That's [ti4] where you start. [e3] From here, you let a group in only if it brings that number [e3b] down.
 
-## Measure each potential share (pieces)
+## Options and warrants (options)
 
 ```screen
-strip 2
-# Security 1: __@ti1 options and warrants__
+# Ask each group __@ti0 two questions__
 [left 38]
-image option-shares 1:1 w=460
+image waiting-line 1:1 w=500
 [right]
-big @o1 Average stock price: __@o1b* $50__ (year-end: $60)
-list plain
-- @o2 __@o2b 80,000 options__ at $25 exercise: // in the money
-- @o3 __@o3b=yellow 10,000 warrants__ at $55 exercise: // out of the money
---- @ts
-# Treasury stock method: __@ti2 40,000 net new shares__
-stack max=80000 80,000 options exercised at $25 ($2,000,000 proceeds)
-- @t1 gray 40000 __@t1b 40,000__ ;; Bought back at $50 avg.
-- @t2 green 40000 __@t2b* 40,000__ ;; Net new shares added
-eq @t3 Numerator: $0; | @t4 incremental EPS: __@t4b* $0.00__
---- @wr
-# Leave __@ti3=yellow out-of-the-money warrants__ out
+list numbers
+- @w01 What does it bring // __@w01b* to the top__?
+- @w02 How many shares does it add // __@w02b* to the bottom__?
+--- @em
+# Employees can buy __@ti1 80,000 shares__
 [left 38]
-image buy-back 1:1 w=450
+image option-shares 1:1 w=500
 [right]
 list plain
-- @w1 Exercise price ($55) exceeds // __@w1b* $50 average market price__
-- @w2 Ignore the __@w2b=yellow $60 year-end price__
-- @w3 Excluded as __@w3b=yellow* antidilutive__ (disclosed in notes)
---- @bd
-# Security 2: __@ti4 convertible bonds__ issued at a discount
+- @o1 They pay __@o1b $25__ for each one
+- @o2 On average this year, // a share sold for __@o2b $50__
+- @o3 So assume that __@o3b* they all buy__
+--- @tm
+# Pretend that the money __@ti2 buys shares back__
+eq @t1 80,000 × $25 = __@t1b $2,000,000__
+eq @t2 $2,000,000 ÷ $50 | @t2b = __@t2b+0.3 40,000 shares__
+stack max=80000 80,000 shares go out
+- @t3 gray 40000 40,000 ;; __@t3b Bought back__
+- @t4 green 40000 40,000 ;; __@t4b* New shares__
+text @t5 Treasury stock method: each new share brings __@t5b* $0.00__
+--- @wa
+# Would anybody use __@ti3 these 10,000 warrants__?
+columns h=380 $ lines=1
+- @w1 green A share with a warrant | ((@w1b=black $55))
+- @w2 gray Price on December 31 | ((@w2b=black $60))
+- @w3 gray Average price this year | ((@w3b $50))
+text @w4 The average is below $55, so __@w4b=yellow* leave them out__
+```
+
+So three groups want to come in, and you ask each of them [ti0] the same two questions. [w01] What do you bring [w01b] to the top? [w02] And how many shares do you add [w02b] to the bottom? [em] First, the employees. Their options let them buy [ti1] 80,000 shares, [o1] for [o1b] $25 each. [o2] This year, a share sold for [o2b] $50, on average. That's a good deal, [o3] so assume that [o3b] they all buy. [tm] [t1] Then Panda Tech gets [t1b] $2,000,000. Now pretend that this money [ti2] buys shares back, [t2] at the average price of $50. [t2b] That's 40,000 shares. [t3] So 80,000 go out, 40,000 [t3b] come back, [t4] and [t4b] 40,000 are new. [t5] This is called the treasury stock method. And what do these shares bring to the top? Nothing. That's [t5b] $0.00 each. [wa] Some investors also hold 10,000 [ti3] warrants. They work like options, but with these, [w1] a share costs [w1b] $55. [w2] On December 31, the price was [w2b] $60, so they look useful. But the rule doesn't use that price. [w3] It uses the average, [w3b] $50. [w4] Nobody pays $55 for a $50 share, so [w4b] leave them out.
+
+## Bonds and preferred stock (bonds)
+
+```screen
+# The bonds could become __@ti1 60,000 shares__
 [left 38]
-image bond 1:1 w=450
+image bond 1:1 w=480
 [right]
-big @c1 $2,000,000 face, 5% stated, // converts to __@c1b 60,000 shares__
 list plain
-- @c2 Cash coupon: $100,000
-- @c3 Discount amortized: __@c3b +$20,000__
-- @c4 Interest expense: __@c4b* $120,000__ (tax rate: 25%)
---- @bt
-# If-converted bonds: add back __@ti5 after-tax interest expense__
-stack max=120000 Year 1 bond interest expense: $120,000
-- @k1 gray 30000 $30,000 ;; Tax shield lost (25%)
-- @k2 green 90000 __@k2b* $90,000__ ;; Added back to numerator
-eq @k3 $90,000 ÷ 60,000 shares | @k4 = __@k4b* $1.50__ per share
+- @d1 Panda Tech Inc. owes __@d1b $2,000,000__
+- @d2 As if traded on January 1: // __@d2b* no bonds, so no interest__
+- @d3 This is __@d3b the if-converted method__
+--- @in
+# How much interest __@ti2 was there__?
+table The bonds in Year 1 | Amount
+- @i1 Cash interest, at 5% | ((@i1b=black $100,000))
+- @i2 Part of the discount | ((@i2b=black 20,000))
+- (total) @i3 Interest expense | ((@i3b $120,000))
+--- @tx
+# Without interest, __@ti4 there is more tax__
+stack max=120 Interest expense: $120,000
+- @i4 gray 30 $30,000 ;; __@i4b=yellow More tax__, at 25%
+- @i5 green 90 __@i5b $90,000__ ;; Comes back to the top
+eq @i6 $90,000 ÷ 60,000 shares | @i6a = ((@i6b $1.50)) each
+--- @pf
+# Preferred stock: __@ti3 two common shares for one__
+[left 38]
+image shares 1:1 w=480
+[right]
+list plain
+- @f1 25,000 × 2 = __@f1b 50,000 new shares__
+- @f2 The dividend comes back: __@f2b $200,000__
+- @f3 There is __@f3b=yellow* no tax__ on it
+- @f4 $200,000 ÷ 50,000 shares = __@f4b* $4.00__ each
+```
+
+Next, the bonds. [d1] Panda Tech owes [d1b] $2,000,000 on them, and the holders can trade them for [ti1] 60,000 common shares. [d2] Act as if they did that on January 1. Then [d2b] there are no bonds this year, and no interest. [d3] That's called [d3b] the if-converted method. [in] So how much interest [ti2] was there? [i1] In cash, it was [i1b] $100,000. [i2] But the bonds were sold at a discount, and [i2b] $20,000 of that became interest this year, too. [i3] So the expense is [i3b] $120,000. [tx] Does all of that come back to the top? No. Interest lowers a company's tax. So without the interest, [ti4] there's more tax. [i4] At 25%, that's [i4b] $30,000 more, [i5] and [i5b] $90,000 comes back. [i6] Over 60,000 shares, [i6a] it's [i6b] $1.50 each. [pf] Last, the preferred stock. [ti3] Each share could become two common shares, [f1] so that's [f1b] 50,000. [f2] Then there's no preferred dividend to pay, and all [f2b] $200,000 comes back. [f3] Do you take off tax here, too? [f3b] No. Interest lowers a company's tax, but a dividend doesn't. [f4] So each new share brings [f4b] $4.
+
+## One group at a time (rank)
+
+```screen
+# The lowest amount __@ti1* goes first__
+table | New shares | Each one brings
+- @r1 1. Options | 40,000 | ((@r1b=black $0.00))
+- @r2 2. Bonds | 60,000 | ((@r2b=black $1.50))
+- @r3 3. Preferred stock | 50,000 | ((@r3b=black $4.00))
+text @r4 All three are __@r4b=yellow below $4.80__
+--- @ad
+# Add one group, then __@ti2 look at EPS__
+table | The top | Shares | EPS
+- @g0 Basic | $960,000 | 200,000 | ((@g0b=black $4.80))
+- @g1 With the options | 960,000 | __@g1a 240,000__ | ((@g1b=black $4.00))
+- @g2 With the bonds, + $90,000 | __@g2a 1,050,000__ | __@g2c 300,000__ | ((@g2b $3.50))
+text @g3 EPS went down both times, so __@g3b* both groups stay in__
 --- @pr
-# Security 3: __@ti6 convertible preferred stock__
+# Does the preferred stock __@ti3 belong in__?
+table | The top | Shares | EPS
+- @h0 After the bonds | $1,050,000 | 300,000 | ((@h0b=black $3.50))
+- @h1 The preferred stock | @h1 + 200,000 | @h2 + 50,000 |
+- (total) @h3 With all three | __@h1b $1,250,000__ | __@h2b 350,000__ | ((@h3b=yellow $3.57))
+text @h4 EPS __@h4b=yellow went up__
+text @h5 This group is __@h5b* antidilutive__: leave it out
+--- @pa
+# Diluted EPS is __@ti4* the lowest that it gets__
+columns h=380 $ lines=1
+- @m1 gray Basic | $4.80
+- @m2 gray + Options | $4.00
+- @m3 green + Bonds | ((@m3b $3.50))
+- @m4 gray + Preferred stock | __@m4b=yellow $3.57__
+--- @wy
+# Compare $4.00 __@ti5* with the last step__
+table Is the preferred stock's $4.00 less than... | EPS | Answer
+- @y1 Basic EPS? | $4.80 | @y1b __@y1b+0.2=yellow Yes__, so it looks fine
+- @y2 EPS after the bonds? | $3.50 | @y2b __@y2b+0.2* No__, so it stays out
+```
+
+Now you can line them up. The group that brings [ti1] the least for each share goes first. [r1] The options bring [r1b] nothing, [r2] the bonds bring [r2b] $1.50, [r3] and the preferred stock brings [r3b] $4. [r4] All of them are [r4b] below $4.80, so it looks as if all three belong in. Let's see. [ad] Add one group, then [ti2] look at EPS. [g0] You start at [g0b] $4.80. [g1] With the options, the top stays the same, and there are [g1a] 240,000 shares. EPS goes down to [g1b] $4. [g2] The bonds bring $90,000, so the top is now [g2a] $1,050,000, and there are [g2c] 300,000 shares. EPS goes down to [g2b] $3.50. [g3] So [g3b] both groups stay in. [pr] [h0] So EPS is [h0b] $3.50 now. What about the preferred stock? [ti3] Does it belong in? [h1] Its $200,000 takes the top to [h1b] $1,250,000. [h2] Its shares take the bottom to [h2b] 350,000. [h3] That's [h3b] $3.57. [h4] So EPS [h4b] went up! [h5] The word for that is [h5b] antidilutive, and you leave it out. [pa] Here are all the steps. [m1] Basic EPS, [m2] then the options, [m3] and then the bonds. [m4] The preferred stock would [m4b] turn it around. So diluted EPS is [m3b] $3.50, [ti4] the lowest that it gets. [wy] Here's the mistake that many people make. Each preferred share brings $4. [y1] They compare that with basic EPS, [y1b] and yes, it's lower, so they let it in. [y2] But it joins after the bonds, and by then, EPS is $3.50. [y2b] So no, it isn't lower. Always compare [ti5] with the last step.
+
+## What investors see (report)
+
+```screen
+# Both numbers go __@ti1 on the income statement__
+statement Panda Tech Inc. ;; Earnings per common share | Year 1
+- @j1 Basic | ((@j1b=black $4.80))
+- @j2 Diluted | ((@j2b $3.50))
+text @j3 They get __@j3b* equal prominence__
+--- @no
+# A note shows __@ti2 how you got there__
+table | The top | Shares
+- @k1 Basic | $960,000 | 200,000
+- @k2 Options | 0 | 40,000
+- @k3 Bonds | 90,000 | 60,000
+- (total) @k4 Diluted | __@k4b $1,050,000__ | __@k4b 300,000__
+text @k5 Left out: __@k5b=yellow the warrants and the preferred stock__
+```
+
+What do investors see? Both numbers, [ti1] on the income statement: [j1] [j1b] $4.80, [j2] and [j2b] $3.50. [j3] They get [j3b] equal prominence, so the company can't put the lower one in small print. [no] Then a note shows [ti2] how you got there. [k1] You start with basic, [k2] add the options, [k3] add the bonds, [k4] and there's [k4b] diluted. [k5] The note also says what you left out, [k5b] the warrants and the preferred stock. They could still bring EPS down in another year.
+
+## When something happens during the year (midyear)
+
+```screen
+# What if the bonds were traded __@ti1 on July 1__?
+svg h=450
+<g data-at="v0"><path class="gr" d="M0 56H960M0 44V68M80 50V62M160 50V62M240 50V62M320 50V62M400 50V62M480 44V68M560 50V62M640 50V62M720 50V62M800 50V62M880 50V62M960 44V68" /><text class="ax" x="0" y="26">January 1</text><text class="ax" x="480" y="26">July 1</text><text class="ax" x="1150" y="26" text-anchor="middle">Months</text><text class="ax" x="1500" y="26" text-anchor="end">Counts as</text></g>
+<g data-at="v1"><text x="480" y="130" hl="v1a">Real shares: basic EPS</text></g><g data-at="v1" data-fx="sweep"><bar x="480" y="150" width="480" height="52" class="gray" /></g>
+<g data-at="v1"><text x="1150" y="192" text-anchor="middle">6 of 12</text></g><g data-at="v1b"><text x="1500" y="192" text-anchor="end" ring="v1b=black">30,000</text></g>
+<g data-at="v2"><text x="0" y="272" hl="v2a">Still bonds: diluted EPS adds them</text></g><g data-at="v2" data-fx="sweep"><bar x="0" y="292" width="480" height="52" class="green" /></g>
+<g data-at="v2"><text x="1150" y="334" text-anchor="middle">6 of 12</text></g><g data-at="v2b"><text x="1500" y="334" text-anchor="end" ring="v2b=black">30,000</text></g>
+<g data-at="v4"><path class="gr" d="M1060 374H1510" /><text x="960" y="430" text-anchor="end" font-weight="500">Together</text><text x="1500" y="430" text-anchor="end" font-weight="500" ring="v4b">60,000</text></g>
+text @v3 With six months of interest, after tax: __@v3b $45,000__
+--- @op
+# What if employees really bought __@ti2 on April 1__?
 [left 38]
-image shares 1:1 w=450
+image calendar 1:1 w=460
 [right]
-big @p1 25,000 shares, 8%, $100 par
 list plain
-- @p2 Dividend added back: __@p2b* $200,000__ // (__@p2c=yellow no tax adjustment__)
-- @p3 Converts 2-for-1 into __@p3b 50,000 shares__
---- @pr2
-# Preferred incremental EPS: __@ti8 $4.00 per share__
-eq @q1 $200,000 preferred dividend ÷ 50,000 shares
-eq @q2 = ((@q2b* $4.00)) per share
-text @q3 Still below __@q3b $4.80 basic EPS__, so it enters the ranking
---- @cp
-strip done 2 @x4 Ranked next
-# Bonds vs. preferred stock: __@ti7 the tax difference__
-buckets h=170
-- @x1 ![bond] Convertible bonds
-  - @x2 Add back interest __@x2b* after tax__
-  - @x3 Use __@x3b expense__, not cash coupon
-- @x4 ![shares] Convertible preferred
-  - @x5 Add back full dividend, __@x5b=yellow* zero tax__
-  - @x6 Dividends are __@x6b not tax-deductible__
+- @x1 Basic EPS: 80,000 × 9/12 // = __@x1b 60,000 shares__
+- @x2 Diluted EPS also adds // __@x2b January to March__
+- @x3 Use the average price // __@x3b=yellow* of those three months__: __@x3c $40__
+--- @op2
+# Before April 1, __@ti3 they were still options__
+eq @y1 $2,000,000 ÷ $40 | @y1b = __@y1b+0.3 50,000 shares__
+stack max=80000 80,000 shares go out
+- @y2 gray 50000 50,000 ;; __@y2b Bought back__
+- @y3 green 30000 30,000 ;; __@y3b New shares__
+eq @y4 30,000 × 3/12 | @y4b = __@y4b+0.3* 7,500 shares__ for diluted EPS
 ```
 
-Now measure every potential common share, starting with [ti1] options and warrants. [o1] Panda Tech Inc.'s stock averaged [o1b] $50 during Year 1 and closed at $60. [o2] Employees hold [o2b] 80,000 options at $25, well in the money. [o3] Investors also hold [o3b] 10,000 warrants at $55. [ts] Apply the treasury stock method to the options. Assumed exercise brings in $2 million of cash proceeds. [t1] At the $50 average market price, the company repurchases [t1b] 40,000 shares, [t2] leaving [ti2] [t2b] 40,000 net new shares. [t3] Options add zero to income, [t4] so incremental EPS is [t4b] $0.00. [wr] What about [ti3] the 10,000 warrants? [w1] Their $55 exercise price beats the [w1b] $50 average market price. [w2] Always ignore the [w2b] $60 year-end price. [w3] Those warrants are [w3b] antidilutive and excluded. [bd] Security two is [ti4] $2 million of 5% convertible bonds [c1] converting into [c1b] 60,000 shares. [c2] Cash interest is $100,000, [c3] plus [c3b] $20,000 of discount amortization, [c4] making interest expense [c4b] $120,000 at a 25% tax rate. [bt] Under the if-converted method, assume conversion on January 1 and add back [ti5] after-tax interest expense, not the coupon. [k1] Losing the tax shield costs $30,000, [k2] so add [k2b] $90,000 to income. [k3] Divide that by those 60,000 shares: [k4] [k4b] $1.50 per share. [pr] Security three is [ti6] the convertible preferred stock. [p1] If converted on January 1, [p2] add back the full [p2b] $200,000 dividend with [p2c] no tax adjustment, [p3] and add [p3b] 50,000 shares. [pr2] Divide [q1] the dividend by those new shares: [q2] [ti8] [q2b] $4.00 per share, [q3] still below [q3b] $4.80 basic EPS. [cp] Remember [ti7] the tax contrast: [x1] for bonds, add back [x2] [x2b] after-tax [x3] interest [x3b] expense. [x4] For preferred stock, add back full dividends with [x5] [x5b] zero tax, [x6] since dividends are [x6b] not tax-deductible.
+[v0] So far, nobody has really traded anything. But what if the bondholders did, [ti1] on July 1? [v1] From that day, they have [v1a] real shares, so basic EPS counts them, for six months. That's [v1b] 30,000. [v2] Before that, they [v2a] still had bonds. So diluted EPS adds the other [v2b] 30,000, [v3] and [v3b] six months of interest, after tax. [v4] Together, that's [v4b] 60,000 shares, and none of them counts twice. [op] Or what if the employees really bought their shares, [ti2] on April 1? [x1] Basic EPS counts all 80,000, for nine months. That's [x1b] 60,000. [x2] Diluted EPS also adds [x2b] January to March. But be careful with the price. [x3] Use the average [x3b] of those three months, not of the whole year. Say that it was [x3c] $40. [op2] In those months, [ti3] they were still options. [y1] So the same $2,000,000 buys back [y1b] 50,000 shares, [y2] [y2b] at $40 each, [y3] and [y3b] 30,000 are new. [y4] They count for three months of the twelve, so diluted EPS adds [y4b] 7,500.
 
-## Line them up in pecking order (rank)
+## Shares that are only a promise (promise)
 
 ```screen
-strip 3
-# Rank from __@ti1* lowest to highest__ incremental EPS
-[left 36]
-image diluted-eps-pecking-order 1:1 w=440
+# Will a manager get __@ti1 10,000 free shares__?
+[left 38]
+image promise-to-customers 1:1 w=500
 [right]
-table Rank | Security | Incremental EPS
-- @r1 1 | Stock options | ((@r1b* $0.00))
-- @r2 2 | Convertible bonds | ((@r2b=black $1.50))
-- @r3 3 | Convertible preferred | ((@r3b=black $4.00))
-text @r4 Notice all three sit below __@r4b $4.80 basic EPS__
---- @s1
-# Step 1: add __@ti2 stock options__ ($0.00 < $4.80)
-table Running diluted EPS | Numerator | Shares | EPS
-- @a0 Basic EPS | $960,000 | 200,000 | $4.80
-- @a1 + Stock options | 0 | 40,000 |
-- @a2 (total) After options | $960,000 | 240,000 | ((@a2b* $4.00))
-text @a3 Drops from $4.80 to $4.00: __@a3b* dilutive, keep it__
---- @s2
-# Step 2: add __@ti3 convertible bonds__ ($1.50 < $4.00)
-table Running diluted EPS | Numerator | Shares | EPS
-- @b0 After options | $960,000 | 240,000 | $4.00
-- @b1 + Convertible bonds | 90,000 | 60,000 |
-- @b2 (total) After bonds | $1,050,000 | 300,000 | ((@b2b* $3.50))
-text @b3 Drops from $4.00 to $3.50: __@b3b* dilutive, keep it__
---- @s3
-# Step 3: test __@ti4=yellow convertible preferred__ ($4.00 vs. $3.50)
-table Running diluted EPS | Numerator | Shares | EPS
-- @c0 After bonds | $1,050,000 | 300,000 | $3.50
-- @c1 + Convertible preferred | 200,000 | 50,000 |
-- @c2 (total) If included | $1,250,000 | 350,000 | ((@c2b=yellow* $3.57))
-text @c3 $4.00 exceeds running $3.50: __@c3b=yellow* antidilutive, STOP!__
---- @ch
-strip done 3 @m3 $3.50 diluted
-# Watch EPS step down, then __@ti5 bounce back up__
-columns h=340 max=5.4 $
-- (legend) green Diluted EPS path
-- @m1 Basic | ((@m1b=black 4.80))
-- @m2 + Options | ((@m2b=black 4.00))
-- @m3 + Bonds // (Diluted EPS) | ((@m3b* 3.50))
-- @m4 + Preferred // (Excluded) | ((@m4b=yellow* 3.57))
-text @m5 Never compare only to __@m5b=yellow basic EPS__: always test against the __@m5c* running total__
---- @nt
-# Disclose __@ti6 the reconciliation__ and excluded securities
-[left 36]
-image notes 1:1 w=430
-[right]
-list ticks
-- @n1 Reconcile basic to diluted // __@n1b* numerators and denominators__
-- @n2 Disclose __@n2b* antidilutive securities__ left out: // 10,000 warrants and 25,000 preferred shares
+big @z1 Yes, if Years 1 and 2 together // earn __@z1b $1,000,000__
+list plain
+- @z2 Year 1 alone: __@z2b $1,160,000__
+- @z3 But Year 2 __@z3b=yellow could have a loss__
+--- @to
+# What if the two years __@ti2 ended today__?
+table Shares to count for Year 1 | Basic EPS | Diluted EPS
+- @q1 It earned $1,160,000 | ((@q1b=black 0)) | ((@q1c 10,000))
+- @q2 What if it earned only $800,000? | ((@q2b=black 0)) | ((@q2c=black 0))
 ```
 
-Now line them up in pecking order, from [ti1] lowest to highest incremental EPS. [r1] First, stock options at [r1b] $0.00. [r2] Second, convertible bonds at [r2b] $1.50. [r3] Third, convertible preferred at [r3b] $4.00. [r4] Notice all three sit below [r4b] $4.80 basic EPS. Add them one by one. [s1] Step one: add [ti2] stock options. [a0] Starting from basic EPS, [a1] add zero income and 40,000 shares. [a2] That gives 240,000 shares, dropping EPS to [a2b] $4.00. [a3] EPS fell, so options are [a3b] dilutive. [s2] Step two: add [ti3] convertible bonds, since $1.50 is below $4.00. [b0] From that running base, [b1] add $90,000 and 60,000 shares. [b2] $1.05 million over 300,000 shares equals [b2b] $3.50. [b3] EPS fell again, so bonds are [b3b] dilutive. [s3] Step three: test [ti4] convertible preferred stock. [c0] Running diluted EPS is $3.50. [c1] Adding the preferred dividend and shares [c2] pushes EPS up to [c2b] $3.57. [c3] Even though $4.00 beat $4.80 basic EPS, it exceeds $3.50, so it is [c3b] antidilutive: stop here and leave out anything further down the line. [ch] See the path: [m1] [m1b] $4.80 basic, [m2] [m2b] $4.00 with options, [m3] [m3b] $3.50 with bonds, [m4] then [ti5] bouncing up to [m4b] $3.57 if preferred entered. [m5] Always test against the [m5c] running total, never only [m5b] basic EPS. [nt] In the notes, disclose [ti6] two items: [n1] a reconciliation of basic to diluted [n1b] numerators and denominators, [n2] and every [n2b] antidilutive security left out: the warrants and preferred stock.
+Some shares are only a promise. Say that on January 1, Panda Tech promised a manager [ti1] 10,000 free shares, [z1] if Years 1 and 2 together earn [z1b] $1,000,000. [z2] Year 1 alone earned [z2b] $1,160,000. So has the manager earned them? Not yet, [z3] because Year 2 [z3b] could have a loss. [to] [q1] So for Year 1, basic EPS counts [q1b] none of them. But diluted EPS asks another question. What if the two years [ti2] ended today? Then the goal is met, so it counts [q1c] all 10,000. [q2] And what if Year 1 had earned only $800,000? Then the goal isn't met, so both of them count [q2b] [q2c] zero.
 
-## Converted or exercised mid-year (midyear)
+## A year with a loss (loss)
 
 ```screen
-strip 4
-# Mid-year events split the year into __@ti1 two pieces__
-[left 36]
-image calendar 1:1 w=430
-[right]
-list plain
-- @m1 __@m1b After conversion or exercise__: real shares // are already in __@m1c basic EPS__
-- @m2 __@m2b* Before the date__: diluted EPS adds // only the __@m2c pre-event fraction__
-- @m3 Goal: count shares for __@m3b 12 of 12 months__, // __@m3c=yellow never double-counted__
---- @bc
-# Variation 1: $2 million 5% par bonds convert __@ti2 July 1__
-blocks 12 ;; Jan 1 (Bonds) | Dec 31 (Shares)
-- @b1 green 6
-- @b2 gray 6
-text @b2c Real shares July-Dec: __@b2d 30,000__ already in basic EPS
-text @b1c Still bonds Jan-June: diluted adds __@b1d* 30,000 shares__ + __@b1e* $37,500 interest__
---- @bt2
-# Check the __@ti5 full-year bond conversion__ totals
-table July 1 bond conversion | Months | Shares | Interest
-- @b3 In basic EPS (July-Dec) | 6 of 12 | 30,000 | $0
-- @b4 Added for diluted (Jan-June) | 6 of 12 | __@b4b* +30,000__ | __@b4c* +$37,500__
-- @b5 (total) Full-year total | 12 of 12 | ((@b5b* 60,000)) | $37,500
---- @ox
-# Variation 2: 20,000 options exercised __@ti3 on April 1__
-blocks 12 ;; Jan 1 (Options) | Dec 31 (Shares)
-- @x1 green 3
-- @x2 gray 9
-eq @x3 Basic EPS (Apr-Dec): 20,000 × 9/12 | @x4 = __@x4b 15,000 shares__
-text @x5 Jan-Mar average market price: __@x5b* $40__ (exercise price: $30)
---- @ox2
-# Add only __@ti4 three months__ of option dilution
-eq @y1 (20,000 - 15,000 bought back) = 5,000 | @y2 × 3/12 = __@y2b* +1,250 shares__
-bridge h=290 max=19000
-- @y3 (start) Basic // (Apr-Dec) | ((@y3b=black 15000))
-- @y4 Diluted // (Jan-Mar) | ((@y4b +1250))
-- @y5 (total) Total in // diluted EPS | ((@y5b* 16250))
---- @cg
-# Variation 3: __@ti6 contingently issuable shares__
-[left 36]
-image plan 1:1 w=430
-[right]
-big @g1 10,000 bonus shares if 2-year // income hits __@g1b $1,000,000__
-list plain
-- @g2 Year 1 income ($1.16M) meets // target on Dec 31
-- @g3 Basic EPS: __@g3b=yellow* 0 shares__ // (Year 2 loss could undo it)
---- @cg2
-# Treat Dec 31 as __@ti7 the end of the contingency period__
-buckets h=170
-- @g4 Target met on Dec 31 ($1.16M)
-  - @g5 Diluted EPS: // __@g5b* +10,000 shares__ (if dilutive)
-- @g6 Target not met yet ($800k)
-  - @g7 Both basic & diluted: // __@g7b=yellow 0 shares__
+# Year 2 has __@ti1 a loss and a gain__
+cards h=250
+- @l1 ![laptops] Computers ;; Continuing operations // __@l1b=yellow A loss of $350,000__
+- @l2 ![smartphone] Phones ;; Discontinued operations // __@l2b A gain of $990,000__
+text @l3 Net income is __@l3b $640,000__
+--- @ln
+# Work out basic EPS __@ti2 line by line__
+table Year 2, with 220,000 shares | For common stock | Basic EPS
+- @u1 Continuing operations | __@u1a (550,000)__ | ((@u1b=black ($2.50)))
+- @u2 Discontinued operations | 990,000 | ((@u2b=black 4.50))
+- (total) @u3 Net income | $440,000 | ((@u3b=black $2.00))
+text @u4 $350,000 + the $200,000 preferred dividend = __@u4b=yellow a bigger loss__
+--- @ct
+# Do the options __@ti3 count this time__?
+columns h=380 $ lines=1
+- (legend) gray Loss per share
+- @x1 gray Without them: // 220,000 shares | ((@x1b=black $2.50))
+- @x2 green With 40,000 more: // 260,000 shares | ((@x2b=black $2.12))
+text @x3 The loss looks smaller, so they are __@x3b* antidilutive__
+--- @ev
+# Continuing operations __@ti4* decide for every line__
+statement Panda Tech Inc. ;; Earnings per common share, Year 2 | Basic | Diluted
+- @y1 Continuing operations | ($2.50) | ((@y1b ($2.50)))
+- @y2 Discontinued operations | 4.50 | ((@y2b 4.50))
+- (double) @y3 Net income | $2.00 | ((@y3b $2.00))
+text @y4 Not $440,000 ÷ 260,000 = __@y4b=yellow $1.69__
 ```
 
-Now handle three timing variations. First, when a security converts or exercises mid-year, [m1] [ti1] split the year into two pieces. [m1b] After the event, the new shares are already in [m1c] basic EPS. [m2] For months [m2b] before the event, diluted EPS adds only the [m2c] pre-event fraction, [m3] counting [m3b] twelve months total, [m3c] never double-counted. [bc] Variation one: $2 million of 5% par bonds converting into 60,000 shares convert [ti2] July 1. [b2] For July through December, [b2c] [b2d] 30,000 weighted shares are already in basic EPS. [b1] For January through June, [b1c] diluted EPS adds [b1d] 30,000 shares and six months of after-tax interest: $50,000 times 75%, or [b1e] $37,500. [bt2] Check [ti5] the full-year table: [b3] half the shares sit in basic, [b4] plus [b4b] the pre-conversion half and [b4c] six months of after-tax interest, [b5] totaling [b5b] 60,000 shares, never 90,000. [ox] Variation two: 20,000 options at $30 are exercised [ti3] on April 1. [x2] For April through December, [x3] basic EPS counts nine twelfths of those options, [x4] or [x4b] 15,000 shares. [x1] For January through March, [x5] use the pre-exercise [x5b] $40 average price, not the full-year average. [ox2] At $40, the proceeds buy back 15,000 shares, [y1] leaving 5,000 net shares. [y2] Weight for [ti4] three months: [y2b] 1,250 diluted shares. [y3] Combine [y3b] the basic shares [y4] with [y4b] that diluted slice [y5] for [y5b] 16,250 total shares. [cg] Variation three: [ti6] contingently issuable shares. [g1] Panda Tech Inc. promises 10,000 shares if cumulative Years 1 and 2 income reaches [g1b] $1 million. [g2] Year 1 earns $1.16 million. [g3] Basic EPS includes [g3b] zero shares, because a Year 2 loss could still undo it. [cg2] Diluted EPS treats December 31 as [ti7] the end of the contingency period: [g4] with the target met, [g5] add [g5b] 10,000 shares if dilutive; [g6] if income were still short, [g7] include [g7b] zero shares in both.
-
-## A year with a continuing loss (loss)
-
-```screen
-# Year 2: a continuing loss, yet __@ti1 positive net income__
-[left 36]
-image share-drop 1:1 w=440
-[right]
-big @h0 Panda Tech Inc., Year 2 (200,000 shares)
-list plain
-- @h1 Continuing operations: __@h1b=yellow ($300,000) loss__
-- @h2 Discontinued operations: __@h2b +$900,000 gain__
-- @h3 Net income: __@h3b $600,000__
-- @h4 Cumulative preferred dividend: __@h4b $200,000__
---- @bs2
-# Compute Year 2 __@ti5 basic EPS__ line by line
-table Line item (200,000 shares) | For common | Basic EPS
-- @l1 Continuing operations | ($500,000) | ((@l1b=yellow* ($2.50)))
-- @l2 Discontinued operations | $900,000 | $4.50
-- @l3 (total) Net income | $400,000 | ((@l3b=black $2.00))
-text @l4 Preferred dividends ($200,000) make a continuing loss __@l4b* larger__
---- @cn
-# Continuing operations is __@ti2* the control number__
-table Testing 40,000 in-the-money option shares | Per share
-- @u1 Basic continuing loss (200,000 shares) | ((@u1b=black ($2.50)))
-- @u2 With options (240,000 shares) | ((@u2b=yellow* ($2.08)))
-text @u3 Shrinks the loss per share: __@u3b=yellow* antidilutive on EVERY line__
---- @fn
-# Diluted EPS equals basic __@ti3 on every single line__
-statement Panda Tech Inc., Year 2 ;; Face of the income statement | Basic | Diluted
-- @f1 Continuing operations | ($2.50) | ((@f1b* ($2.50)))
-- @f2 Discontinued operations | $4.50 | $4.50
-- @f3 (double) Net income | $2.00 | ((@f3b* $2.00))
---- @tp
-strip done 4 @t2 Same as basic
-# Avoid the __@ti6=yellow $1.67 net income trap__
-buckets h=170
-- @t1 Wrong: include options on net income
-  - @t1b $400,000 ÷ 240,000 = // __@t1c=yellow* $1.67__ (violates control number)
-- @t2 Right: exclude options everywhere
-  - @t2b Diluted = basic = // __@t2c* $2.00__ on net income
---- @rp
-# Present both numbers with __@ti4 equal prominence__
-[left 36]
-image report 1:1 w=440
-[right]
-list ticks
-- @p1 Face of income statement: __@p1b* continuing // operations__ and __@p1c* net income__
-- @p2 Discontinued EPS: __@p2b face or notes__
-- @p3 Basic and diluted shown with // __@p3b* equal prominence__
-```
-
-Finish with Year 2, the exam's favorite antidilution trap: a continuing loss alongside [ti1] positive net income. [h0] With 200,000 common shares, [h1] Panda Tech Inc. reports a [h1b] $300,000 loss from continuing operations, [h2] a [h2b] $900,000 discontinued gain, [h3] and [h3b] $600,000 net income, [h4] plus the [h4b] $200,000 cumulative preferred dividend. [bs2] Compute [ti5] basic EPS line by line: [l1] adding the preferred dividend makes the continuing loss $500,000, or [l1b] negative $2.50 per share. [l2] Discontinued operations add $4.50, [l3] leaving $400,000 for common, or [l3b] $2.00 basic EPS. [l4] Preferred dividends always make a loss [l4b] larger. [cn] Should 40,000 option shares enter because net income is positive? No! [ti2] Continuing operations is always the control number. [u1] Basic continuing loss is [u1b] $2.50. [u2] Adding 40,000 shares shrinks it to [u2b] $2.08. [u3] Shrinking a loss per share is [u3b] antidilutive on every single line. [fn] So on the income statement, [ti3] diluted equals basic on every single line using only the basic share count: [f1] [f1b] negative $2.50, [f2] $4.50 discontinued, [f3] and [f3b] $2.00 net income. [tp] Watch [ti6] the $1.67 trap: [t1] never divide net income for common by the higher share count for [t1b] [t1c] $1.67, because [t2] the continuing loss keeps options out of every line, leaving diluted net income at [t2b] [t2c] $2.00. [rp] Finally, check presentation: [p1] show basic and diluted EPS on the face for [p1b] continuing operations and [p1c] net income, [p2] show discontinued EPS on the [p2b] face or notes, [p3] and always give both [ti4] [p3b] equal prominence.
+Year 2 is different. It has [ti1] a loss and a gain. [l1] The computers, which carry on, had [l1b] a loss of $350,000. [l2] But Panda Tech sold its phone business, and that brought [l2b] a gain of $990,000. That's a discontinued operation. [l3] So net income is [l3b] $640,000. [ln] There are 220,000 common shares now. So work out basic EPS [ti2] line by line. [u1] Start with continuing operations. [u4] To the $350,000, add the preferred dividend. It makes [u4b] the loss bigger for the common shareholders. That's [u1a] $550,000, or a loss of [u1b] $2.50 a share. [u2] The phones add [u2b] $4.50. [u3] And for net income, it's [u3b] $2. [ct] Now, [ti3] do the options count this time? Say that they'd add 40,000 shares again. [x1] Without them, the loss is [x1b] $2.50 a share. [x2] With them, it's [x2b] $2.12. [x3] So they make the loss look smaller, and that's [x3b] antidilutive. Leave them out. [ev] But the company has net income. Do the options count on that line? No. [ti4] Continuing operations decide for every line, so they're called the control number. [y1] So diluted is the same as basic for [y1b] continuing operations, [y2] for [y2b] the phones, [y3] and for [y3b] net income. [y4] If you get [y4b] $1.69 on the last line, you've let the options in.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Solve every diluted EPS problem __@ti1 in order__
+# Lowest first, and __@ti1 stop when EPS goes up__
 recap
-- @r1 :key-round: Options & warrants | @r1b Average price; __@r1c* skip out-of-the-money__
-- @r2 :scroll-text: Convertible bonds | @r2b Add __@r2c* after-tax interest expense__
-- @r3 :award: Convertible preferred | @r3b Add full dividend, __@r3c=yellow* zero tax__
-- @r4 :list-ordered: Pecking order | @r4b Lowest first; __@r4c* test vs. running EPS__
-- @r5 :clock: Mid-year events | @r5b Diluted adds __@r5c* pre-event fraction__ only
-- @r6 :trending-down: Continuing loss | @r6b Control number: __@r6c* diluted = basic__
+- @rr1 :key-round: Options, warrants | @rr1b Use __@rr1c* the average price__
+- @rr2 :scroll-text: Convertible bonds | @rr2b Interest expense, __@rr2c* after tax__
+- @rr3 :badge-check: Convertible preferred | @rr3b The dividend, __@rr3c* with no tax__
+- @rr4 :list-ordered: Each group | @rr4b Compare it __@rr4c* with the last step__
+- @rr5 :calendar: During the year | @rr5b Diluted adds __@rr5c* the months before__
+- @rr6 :trending-down: Continuing loss | @rr6b Diluted __@rr6c* is the same as basic__
 ```
 
-Here it is on one screen to solve every diluted EPS problem [ti1] in order. [r1] Use the average market price for options and [r1b] [r1c] exclude out-of-the-money warrants. [r2] For convertible bonds, add back [r2b] [r2c] after-tax interest expense, not the cash coupon. [r3] For convertible preferred, add back the full dividend with [r3b] [r3c] zero tax. [r4] Rank from lowest incremental EPS up and [r4b] [r4c] test each against the running EPS. [r5] For mid-year conversions or exercises, [r5b] [r5c] add only the pre-event fraction in diluted EPS. [r6] And with a loss from continuing operations, [r6b] [r6c] diluted equals basic on every line.
+Here's the whole thing. [rr1] For options and warrants, [rr1b] use [rr1c] the average price. [rr2] For convertible bonds, [rr2b] bring back the interest expense, [rr2c] after tax. [rr3] For convertible preferred stock, [rr3b] bring back the dividend, [rr3c] with no tax. [rr4] Take the lowest first, [rr4b] compare each group [rr4c] with the last step, and [ti1] stop when EPS goes up. [rr5] If somebody trades or buys during the year, [rr5b] diluted EPS adds [rr5c] the months before. [rr6] And with a loss from continuing operations, [rr6b] diluted [rr6c] is the same as basic.
 
 ## Where to go next (outro)
 
-[links] Rank from most dilutive to least, test every security against the running total, and never let a discontinued gain override a continuing loss. [next] In the next video, we'll switch to cash-basis records and turn a full year of cash receipts and payments into accrual financial statements. [date] Bye for now.
+[links] So at Panda Tech, the preferred stock stays out. It was below basic EPS, but it came after the bonds, and by then, its $4 was too much. [next] In the next video, we'll take a plumbing company that only writes down its cash, and turn its year into accrual statements.

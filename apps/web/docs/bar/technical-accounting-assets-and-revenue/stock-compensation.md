@@ -243,6 +243,8 @@ Dr. Compensation Expense[x] 20,000
 Cr. Additional Paid-In Capital (Stock Options)[e] 20,000
 ```
 
+The service period starts on the grant date, not at the start of a calendar year. If Bear Co. had granted the options on July 1, Year 1, Year 1 would get six months of cost, \$20,000 × 6/12 = \$10,000, and the last \$10,000 would fall in Year 5.
+
 After vesting, the employees exercise all 10,000 options and pay \$250,000 (10,000 × \$25). The option account is closed into common stock and APIC:
 
 ```journal
@@ -360,7 +362,6 @@ Both methods recognize \$180,000 in total; graded attribution simply front-loads
 id: FIG-BAR-00115
 # Graded vesting puts most of the cost up front
 text: A column chart of the yearly cost of $180,000 of RSUs that vest one-third each year. Straight-line recognizes $60,000 in each of the three years. Graded attribution recognizes $110,000 in Year 1, $50,000 in Year 2, and $20,000 in Year 3.
-slide: bar/8.9/graded
 columns h=400 $
 - (legend) gray Straight-line
 - (legend) green Graded
@@ -413,6 +414,22 @@ small In thousands.
 ```
 
 </MultipleChoice>
+
+#### When the Straight Line Falls Short {/* #when-the-straight-line-falls-short */}
+
+<Picture name="ladder" />
+
+With equal tranches, a straight line always covers what has vested. With a large first tranche, it may not. Suppose Grizzly Inc. grants 2,000 RSUs when its share price is \$30, for a total cost of \$60,000. Of these, 1,200 vest after Year 1, 400 after Year 2, and 400 after Year 3, if the employees stay. Grizzly elects the straight line, which gives \$20,000 a year.
+
+By the end of Year 1, though, 1,200 × \$30 = \$36,000 of the award has vested, and the cost recognized cannot be less than that. So at each year-end Grizzly compares the straight line with the vested amount and brings the cost to date up to the larger of the two:
+
+| Year | Straight line to date | Vested to date | Cost to date | Expense for the year |
+| --- | --: | --: | --: | --: |
+| 1 | \$20,000 | \$36,000 | \$36,000 | \$36,000 |
+| 2 | \$40,000 | \$48,000 | \$48,000 | \$12,000 |
+| 3 | \$60,000 | \$60,000 | \$60,000 | \$12,000 |
+
+Under graded attribution, the same award would cost \$46,000 in Year 1 (\$36,000 + \$12,000 / 2 + \$12,000 / 3), \$10,000 in Year 2, and \$4,000 in Year 3.
 
 ### Income Tax Effects {/* #income-tax-effects */}
 
@@ -474,6 +491,40 @@ On January 1, Year 1, Grizzly Inc. grants an executive 3,000 restricted stock un
 Total cost was 3,000 × \$40 = \$120,000, and Grizzly recognized a deferred tax asset of \$120,000 × 25% = \$30,000 as the cost was recognized. At vesting, the deduction is 3,000 × \$50 = \$150,000, a tax benefit of \$37,500. The \$7,500 by which it exceeds the deferred tax asset is an excess tax benefit, recognized as a reduction of income tax expense in Year 3; nothing goes to additional paid-in capital.
 
 </MultipleChoice>
+
+#### Example: RSUs Vest After the Share Price Falls {/* #example-rsus-vest-after-the-share-price-falls */}
+
+Go back to the 1,200 RSUs of Grizzly Inc. that vest after Year 1, and assume a tax rate of 25%. Grizzly recognized \$36,000 of cost for them (1,200 × \$30), and with it a deferred tax asset of \$9,000. The tax deduction depends on the share price on the day the shares are delivered.
+
+**If the share price is \$10,** Grizzly deducts \$12,000, which saves \$3,000 of tax. The other \$6,000 of the deferred tax asset will never be used. It is a tax deficiency, and it increases income tax expense:
+
+```journal
+At vesting, share price of $10
+Dr. Income Taxes Payable[l] 3,000
+Dr. Income Tax Expense[x] 6,000
+Cr. Deferred Tax Asset[a] 9,000
+```
+
+**If the share price is \$45,** Grizzly deducts \$54,000, which saves \$13,500. That is \$4,500 more than the deferred tax asset, an excess tax benefit that reduces income tax expense:
+
+```journal
+At vesting, share price of $45
+Dr. Income Taxes Payable[l] 13,500
+Cr. Deferred Tax Asset[a] 9,000
+Cr. Income Tax Expense[x] 4,500
+```
+
+```drawing
+id: FIG-BAR-01513
+# The price on the vesting day decides the real saving
+text: Grizzly Inc. recorded a $9,000 deferred tax asset. At a share price of $10, the real tax saving is $3,000, and the other $6,000 increases income tax expense. At $45, the real saving is $13,500, which uses up the $9,000 and leaves $4,500 that reduces income tax expense.
+stack max=13500 Share price of $10
+- gray 3000 $3,000 ;; Real saving
+- (hatch) 6000 $6,000 ;; More tax expense
+stack max=13500 Share price of $45
+- gray 9000 $9,000 ;; Uses up the deferred tax asset
+- green 4500 $4,500 ;; Less tax expense
+```
 
 ---
 
@@ -606,6 +657,14 @@ Cr. SAR Liability[l] 18,000
 Some awards can be settled either in shares or in cash, and their classification depends on who makes the choice. If the **employee** can demand cash, the employer cannot avoid paying it, so the award is a liability. If the **employer** chooses, the award is equity, unless the employer's practice makes cash the real substance: an employer that nominally may settle in shares but usually settles in cash, or that settles in cash whenever an employee asks, has a substantive liability and classifies the award as one.
 
 A related rule covers taxes. When an award vests or is exercised, the employer must withhold the employee's income tax, and many plans let it keep some of the shares (net share settlement) and pay the tax in cash. Withholding does not make an award a liability as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's applicable jurisdictions. If the plan allows withholding above that amount, the whole award is a liability. In the statement of cash flows, the cash the employer remits to the tax authority for withheld shares is a **financing** outflow, because it is in substance a repurchase of the employer's own shares.
+
+Suppose 100 of an employee's RSUs vest when the share price is \$50, and the highest tax rate that could apply to the employee is 40%. The employer holds back 40 shares, worth \$2,000, hands over the other 60, and sends the tax authority \$2,000 in cash. The award stays equity. The cash reduces additional paid-in capital, as a purchase of 40 of its own shares would:
+
+```journal
+Tax paid for the shares held back
+Dr. Additional Paid-In Capital[e] 2,000
+Cr. Cash[a] 2,000
+```
 
 <Picture name="pay-window" />
 
@@ -825,6 +884,24 @@ When an entity estimates forfeitures, a change in the estimate is recognized thr
 
 </MultipleChoice>
 
+### Example: The Two Methods Side by Side {/* #example-the-two-methods-side-by-side */}
+
+<Picture name="leaving" />
+
+Koala Inc. grants managers 12,000 options with a grant-date fair value of \$5 and a three-year cliff. Managers who hold 1,200 of the options leave in Year 2, and no one else leaves. Under the estimate method, Koala expected from the start that 600 would be forfeited, and it raises its estimate to 1,200 in Year 2.
+
+| | As they occur | Estimated up front |
+| --- | --: | --: |
+| Year 1 | 12,000 × \$5 × 1/3 = \$20,000 | 11,400 × \$5 × 1/3 = \$19,000 |
+| Cost to date, Year 2 | 10,800 × \$5 × 2/3 = \$36,000 | 10,800 × \$5 × 2/3 = \$36,000 |
+| Year 2 | \$16,000 | \$17,000 |
+| Year 3 | \$18,000 | \$18,000 |
+| **Total** | **\$54,000** | **\$54,000** |
+
+Both methods end at 10,800 × \$5 = \$54,000, the cost of the options that vested. They differ only in when the cost of the leavers comes out. If a company accounts for forfeitures as they occur, ignore any forfeiture rate that the facts give, because that company does not estimate.
+
+A forfeiture is also not the same as an expiration. Options that are forfeited never vested, so their cost is reversed. Options that vested and then expired unused were earned, so their cost stays.
+
 ---
 
 ## Modifications {/* #modifications */}
@@ -968,6 +1045,20 @@ Partnerships and LLCs often pay employees with a **profits interest**: a right t
 | Phantom units that pay 1% of the prior year's net income and share in no sale proceeds | No (ASC 710) | The payout is based on an operating metric, not on the price of equity, and can never be settled in equity |
 
 Being in scope settles only which Topic applies. An in-scope award must still be classified as equity or a liability, measured, and recognized under the rules earlier in this chapter. A sale of the company that an award needs in order to vest or pay out is a performance condition, so cost is recognized only once the sale is probable. A sale, like an IPO, is generally not considered probable until it happens, so an award that vests or pays only on a sale usually has no cost recognized before then.
+
+<Picture name="handover" />
+
+For example, an LLC is worth \$10 million when it grants a manager a 2% profits interest that pays only if the company is sold. Four years later, it is sold for \$15 million. The manager has no claim on the \$10 million that was there at the grant and shares only in the \$5 million of growth, so the payment is \$5,000,000 × 2% = \$100,000. The LLC recognizes no cost in the four years before the sale. When the sale happens, it recognizes the award's full cost at once, which for an equity-classified award is its grant-date fair value and not the \$100,000.
+
+```drawing
+id: FIG-BAR-01514
+# A profits interest shares in the growth alone
+text: A company worth $10 million at the grant is sold for $15 million. The holder of a 2% profits interest gets nothing of the first $10 million and 2% of the $5 million of growth, or $100,000.
+slide: bar/8.9/profits/2
+stack max=15 The company is sold for $15 million
+- gray 10 $10 million ;; Worth at the grant: // no share
+- green 5 $5 million ;; Growth: // the holder gets 2%
+```
 
 <MultipleChoice id="MCQ-BAR-00564">
 

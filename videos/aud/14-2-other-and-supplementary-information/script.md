@@ -61,17 +61,17 @@ Let's take [ti1] the whole report. It has 60 pages. [p1] The [p1a] first 30 are 
 # Ask __@ti1 two questions__ about a page
 flow
 - @f1 Does a standard setter, // such as the FASB or the GASB, __@f1a require it__? | @y1 Yes > __@y1a* Required supplementary__ // information (RSI)
-- @f2 Were we __@f2a hired to report__ on it? | @y2 Yes > __@y2a* Supplementary__ // information
+- @f2 Were we __@f2a engaged__ (hired) // to report on it? | @y2 Yes > __@y2a* Supplementary__ // information
 - @f3 (end) __@f3a Other information__
 --- @nam
 # The names __@ti2 sound alike__, but the work is different
 table  | What we do | Assurance
 - @w1 Other information | __@w1a Read it__, and consider it | None
-- @w2 Supplementary | __@w2a Tie it__ to the records | An opinion, "in relation to"
+- @w2 Supplementary | __@w2a Tie it__ to the records | __@w2b* An opinion__
 - @w3 Required supplementary | __@w3a Limited procedures__ | None
 ```
 
-You can sort them with [ti1] two questions. [f1] First, does an accounting standard setter [f1a] require it, like the FASB, or for state and local governments, the GASB? [y1] If so, it's [y1a] required supplementary information. [f2] If not, were we [f2a] hired to report on it? [y2] Then it's [y2a] supplementary information, without the word "required." [f3] And if it's neither of those, and it's in the annual report, it's [f3a] other information. [nam] Those names [ti2] sound alike, but the work is different. [w1] We [w1a] read other information, and consider it. [w2] We [w2a] tie supplementary information to the records, and give an opinion. [w3] And we do [w3a] limited procedures on the required kind.
+You can sort them with [ti1] two questions. [f1] First, does an accounting standard setter [f1a] require it, like the FASB, or for state and local governments, the GASB? [y1] If so, it's [y1a] required supplementary information. [f2] If not, were we [f2a] engaged, which means hired, to report on it? [y2] Then it's [y2a] supplementary information, without the word "required." [f3] And if it's neither of those, and it's in the annual report, it's [f3a] other information. [nam] Those names [ti2] sound alike, but the work is different. [w1] We [w1a] read other information, and consider it. [w2] We [w2a] tie supplementary information to the records, and give [w2b] an opinion on it. It's the only one of the three that gets one. [w3] And we do [w3a] limited procedures on the required kind.
 
 ## Where the job stops (annual)
 
@@ -101,9 +101,9 @@ small Lyft, Forms 8-K and 8-K/A, February 2024
 # Did its auditor have to __@ti3 read it__?
 logo lyft
 cards h=230
-- @duty ![newspaper] A press release, alone ;; It is not in the annual report // __@dt2=yellow* No duty to read it__
+- @duty ![newspaper] A press release, alone ;; __@dt2=yellow* No duty to read it__
 - @ten ![notes] The annual report ;; A forecast printed in there is // other information: __@tn2* read it__
-small Lyft is an issuer. PCAOB rules apply, and they say much the same here.
+small Lyft is an issuer, so PCAOB rules apply.
 ```
 
 So what counts as [ti1] an annual report? [c1] It's prepared [c1a] every year. [c2] It tells [c2a] the owners how the year went. [c3] And it comes with [c3a] the audited statements, and the auditor's report on them. [ttl] The title [ttl2] doesn't decide it. [lyft] Now here's something that wasn't an annual report. In February 2024, Lyft put out a press release [pr] with its results. It said that a profit margin would grow by about [b500] 500 basis points. That's [b5a] 5 percentage points. [b50] The right number was 50, which is [b5b] half a point. So there was [ti2] an extra zero. [cl] Lyft corrected it, and called it [cl2] a clerical error. [duty] Did its auditor have to [ti3] read that release first? No. A press release that goes out by itself isn't part of the annual report, so there's [dt2] no duty to read it. [ten] If the same forecast is printed inside the annual report, it's other information, and the auditor [tn2] reads it.
@@ -154,7 +154,7 @@ text @g3 The letter's 15% is right for __@g3a bikes__, and __@g3b=yellow* wrong 
 # If the letter is wrong, __@ti2 go one step at a time__
 cards h=210
 - @s1 ![ceo-bike] __@s1a Management__ ;; Ask it to fix the letter
-- @s2 ![board] __@s2a Governance__ ;; Tell those in charge
+- @s2 ![board] __@s2a Governance__ ;; Then tell // the board
 - @s3 ![report] __@s3a Our report__ ;; Describe the error
 - @s4 ![signing-no] __@s4a Or stop__ ;; Hold it back, // or withdraw
 --- @if
@@ -173,7 +173,7 @@ list numbers
 - @a2 If it refuses, make sure that __@a2a* the readers find out__
 ```
 
-Page 3 says 15%, and page 31 says 8%. First, we find out [ti1] which page is wrong. [g1] In our audit, sales went from $50 million to $54 million, and that's [g1a] 8%. So the statements are right. [g2] But Grizzly sold 23,000 bikes, up from 20,000, and that's [g2a] 15%. [g3] So the CEO's number is right for [g3a] bikes, [g3b] and wrong for sales. [s1] Now we go [ti2] one step at a time. We ask [s1a] management to fix the letter. [s2] If it won't, we tell [s2a] those charged with governance. [s3] If it's still wrong, we describe it in [s3a] our report. [s4] And if it's serious, we can [s4a] hold back the report, or withdraw. [if] What about [ti3] our opinion? [o1] It [o1a] doesn't change, because the statements are right. [o2] But what if the statements were wrong instead? That's a misstatement like any other. If it's material, and nobody fixes it, [o2a] our opinion is modified. [late] And what if the letter only comes [ti4] after the date of our report? [lt3] We still read it. [a1] If it's wrong, we [a1a] ask management to fix it, [a2] and if it refuses, we take steps so that [a2a] the readers find out.
+Page 3 says 15%, and page 31 says 8%. First, we find out [ti1] which page is wrong. [g1] In our audit, sales went from $50 million to $54 million, and that's [g1a] 8%. So the statements are right. [g2] But Grizzly sold 23,000 bikes, up from 20,000, and that's [g2a] 15%. [g3] So the CEO's number is right for [g3a] bikes, [g3b] and wrong for sales. [s1] Now we go [ti2] one step at a time. We ask [s1a] management to fix the letter. [s2] If it won't, we tell [s2a] those charged with governance, which is often the board. [s3] If it's still wrong, we describe it in [s3a] our report. [s4] And if it's serious, we can [s4a] hold back the report, or withdraw. [if] What about [ti3] our opinion? [o1] It [o1a] doesn't change, because the statements are right. [o2] But what if the statements were wrong instead? That's a misstatement like any other. If it's material, and nobody fixes it, [o2a] our opinion is modified. [late] And what if the letter only comes [ti4] after the date of our report? [lt3] We still read it, even though our report is already out. [a1] If it's wrong, we [a1a] ask management to fix it, [a2] and if it refuses, we take steps so that [a2a] the readers find out.
 
 ## What the report says about it (says)
 
@@ -193,11 +193,11 @@ note @wh Page 3 is still wrong? ;; We say so __@wh2* here__
 # Does every report have __@ti2 this section__?
 table  | Nonissuer (AICPA) | Issuer (PCAOB)
 - @q1 We read the other pages | Yes | Yes
-- @q2 Our report has a section on them | __@non2* Yes__ ;; If we had any by the report date | __@iss2=yellow* Not required__
+- @q2 Our report has a section on them | __@non2* Yes__ ;; If we had all of them by the report date | __@iss2=yellow* Not required__
 - @q3 An error is still there | Describe it in that section | Consider adding a paragraph
 ```
 
-So what does our report say about page 3? Grizzly isn't a public company, so the report has [ti1] a section for it. [d1] It says that [d1a] management is responsible for the other information, and it lists what we read. [d3] Then it says that our opinion, quote, [d3a] "does not cover the other information, and we [d3b] do not express an opinion or any form [d3c] of assurance thereon." [wh] And if page 3 is still wrong, [wh2] this is where we say so. [non] Does every report have [ti2] this section? [q1] The duty to read is the same under both sets of rules. [q2] For a company that isn't public, the section is there [non2] whenever we had some of the other information by the report date. For a public company, it [iss2] isn't required. [q3] There, if an error isn't fixed, the auditor thinks about adding a paragraph that describes it.
+So what does our report say about page 3? Grizzly isn't a public company, so the report has [ti1] a section for it. [d1] It says that [d1a] management is responsible for the other information, and it lists what we read. [d3] Then it says that our opinion, quote, [d3a] "does not cover the other information, and we [d3b] do not express an opinion or any form [d3c] of assurance thereon." [wh] And if page 3 is still wrong, [wh2] this is where we say so. [non] Does every report have [ti2] this section? [q1] The duty to read is the same under both sets of rules. [q2] For a company that isn't public, the section is there [non2] if we had all of the other information by the report date. For a public company, it [iss2] isn't required. [q3] There, if an error isn't fixed, the auditor thinks about adding a paragraph that describes it.
 
 ## The schedule that the bank wants (supp)
 
@@ -269,7 +269,7 @@ list
 text @same Our opinion on the statements: __@same2* no change__
 ```
 
-The last kind is [ti1] required, and you'll mostly see it with governments. Say that we audit [bc] Bear County. [gb] The GASB wants some pages to come with its statements. [r1] There's [r1a] management's discussion and analysis. [r2] There's a schedule that puts [r2a] the budget next to the actual results. [r3] And there are [r3a] schedules about pensions. [lim] We don't audit those. We do [ti2] limited procedures. [n1] We [n1a] ask management how it prepared them. [n2] We [n2a] compare them with its answers, with the statements, and with what we know. [n3] And we get it [n3a] in writing. [noa] Our report has a section for them, with [noa2] no opinion, and no assurance. [four] In four cases, that section [ti3] says more. Take a pension schedule. [x1] It's [x1a] missing, [x2] or it [x2a] doesn't follow the guidelines, [x3] or we [x3a] couldn't finish our procedures, [x4] or we [x4a] still have doubts. But [same] our opinion on the statements [same2] doesn't change, because these pages aren't part of them.
+The last kind is [ti1] required, and you'll mostly see it with governments. Say that we audit [bc] Bear County. [gb] The GASB wants some pages to come with its statements. [r1] There's [r1a] management's discussion and analysis. [r2] There's a schedule that puts [r2a] the budget next to the actual results. [r3] And there are [r3a] schedules about pensions. [lim] We don't audit those. We do [ti2] limited procedures. [n1] We [n1a] ask management how it prepared them. [n2] We [n2a] compare them with its answers, with the statements, and with what we know. [n3] And we get it [n3a] in writing. [noa] Our report has a section for them, with [noa2] no opinion, and no assurance. [four] In four cases, that section [ti3] says more. Take a pension schedule. [x1] Maybe it's [x1a] missing. [x2] Maybe it's there, but it [x2a] doesn't follow the GASB's guidelines. [x3] Maybe nobody would answer our questions, so we [x3a] couldn't finish our procedures. [x4] Or maybe we did finish, and we [x4a] still have doubts. But [same] our opinion on the statements [same2] doesn't change, because these pages aren't part of them.
 
 ## New York City sorts every page (city)
 
@@ -283,16 +283,21 @@ table New York City | Its auditor gives
 - @c1 Management's discussion ;; And the pension schedules | __@c1a=yellow* No opinion__, or // any assurance
 small Annual Comprehensive Financial Report, fiscal year 2026
 --- @c2
-# And the __@ti3 other two sections__
+# One is for __@ti3 the smaller funds__
 [left 60]
 doc Supplementary information ;; From New York City's audit report
 - @c2 ...fairly stated, in all material respects,
 - @c2 __@c2a=line in relation to__ the basic financial
 - @c2 statements as a whole.
 [right]
-note @c2 Smaller funds ;; Supplementary
-note @c3 Introduction, statistics ;; Other: it __@c3a* reads them__
-small Annual Comprehensive Financial Report, fiscal year 2026
+note @smf The smaller funds ;; __@smg Supplementary__
+--- @c3
+# One report, and __@al2* four kinds of pages__
+table New York City | Its auditor gives
+- The basic statements | An opinion
+- Management's discussion, pensions | No opinion
+- The smaller funds | An opinion, "in relation to"
+- @c3b Introduction and statistics | __@c3a It reads them__, no opinion
 --- @mda
 # __@ti2=yellow The same title__, and a different duty
 table Management's discussion (MD&A) | What it is | The auditor
@@ -301,7 +306,7 @@ table Management's discussion (MD&A) | What it is | The auditor
 text @who So look at __@who2* who is reporting__ before you look at the title
 ```
 
-Here's a real report that [ti1] does all of this in one place. In New York City's annual report, [c0] the auditor gives [c0a] an opinion on the basic statements. Then its report has three more sections. [c1] One is for management's discussion and the pension schedules. Those are required, and it gives [c1a] no opinion, or any assurance. [c2] The [ti3] other two are easy now. One is for the statements that show the smaller funds, one by one. Those are supplementary, so it uses the words [c2a] "in relation to." [c3] And the last is for the introduction and the statistics. That's other information, and [c3a] the auditor reads it. [mda] Now, look at {MD&A|M D and A}, management's discussion and analysis. [m1] In [m1a] a company's annual report, it's other information, and [m1b] we read it. [m2] In [m2a] a city's, the GASB requires it, so [m2b] we do limited procedures. It has [ti2] the same title, but not the same duty. [who] So look at [who2] who is reporting, before you look at the title.
+Here's a real report that [ti1] does all of this in one place. In New York City's annual report, [c0] the auditor gives [c0a] an opinion on the basic statements. Then its report has three more sections. [c1] One is for management's discussion and the pension schedules. Those are required, and it gives [c1a] no opinion, or any assurance. [c2] One is for the statements that show [ti3] the city's smaller funds, one by one. [smf] No rule requires those, and the auditor was hired to report on them, so they're [smg] supplementary. That's why it uses the words [c2a] "in relation to." [c3] And the last section is for [c3b] the introduction and the statistics. That's other information. The auditor [c3a] reads it, and gives no opinion, or any assurance. So this one book has [al2] all four kinds of pages. [mda] Now, look at {MD&A|M D and A}, management's discussion and analysis. [m1] In [m1a] a company's annual report, it's other information, and [m1b] we read it. [m2] In [m2a] a city's, the GASB requires it, so [m2b] we do limited procedures. It has [ti2] the same title, but not the same duty. [who] So look at [who2] who is reporting, before you look at the title.
 
 ## The pages around the statements (recap)
 

@@ -40,17 +40,10 @@ On the site, many questions' explanations end with a drawing (see Drawings in ex
 2. In `apps/mobile/src/components/rich`, show the block in a web view of its own, as tall as its content, with the drawings' stylesheet and Inter, in the phone's color mode and text size.
 3. Take out `withoutDrawings`, and the notes in `AGENTS.md` and `apps/mobile/README.md` that the app leaves the drawings out.
 
-## Make the video series longer
+## Voice the videos
 
-The series is about 76 hours of lessons, and the project's owner wants more: 27 to 30 hours for each of FAR and AUD, and 22 to 25 for REG, with the new time given to what the exam weighs most. The plan is written, and all 246 of the 246 expansion lessons are done: all 84 in AUD, all 62 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. One more, ISC 4.5, teaches SQL from the beginning.
+All 810 scripts are written and proofread, the 246 lessons that [the plan](reports/CPA%20Bear%20video%20plan.md) asked for among them ([the list](research_notes/CPA%20Bear%20video%20plan/video_list.md) has the number that each one got). Most have no voice yet, and the ones that were voiced first need some passages again.
 
-- **[The plan](reports/CPA%20Bear%20video%20plan.md)** says how long each section would be, how the time is shared, what not to add, and the order to work in.
-- **[The video list](research_notes/CPA%20Bear%20video%20plan/video_list.md)** has all 246 lessons to add: a working title, the contents, the parts of the book each rests on, the video it goes on from, and a Yes beside the 61 to make first, which are written. The lessons that are written have their number after the title.
-
-For the next step:
-
-1. **Ask the owner before the next step.** All 246 expansion lessons across all six sections (84 AUD, 62 FAR, 47 REG, 20 BAR, 13 ISC, and 20 TCP) are now written in the modern Rob format; next are rewriting the original BAR, TCP, and ISC lessons in the longer format and voicing the scripts once the owner says so.
-2. **Write the textbook's part first.** The owner wants the textbook to be the more complete of the two, so what a new lesson teaches or shows goes into its chapter too, with its questions and flashcards (see The textbook and the videos in `AGENTS.md`).
-3. **Write the scripts** as `videos/WRITING.md` says, in the format that FAR, AUD, and REG have, with a second reader for each. A new lesson needs a place in its section's `list.json`, a row in its `plan.md`, and a folder. Where it goes between two videos, the ones after it in the chapter take new numbers, as AUD 1.4 did when the two videos on assertions came in.
-4. **Mark each lesson that is done** by putting its number after its title in the video list, such as "Cash receipts (AUD 4.7)", so that the next person sees where to go on.
-5. **Do not record any voice** until the owner says so. `videos/PROGRESS.md` has what waits for a voice already, what it costs, and how to do it.
+1. **Do not record any voice** until the project's owner says so.
+2. `videos/PROGRESS.md` lists what waits, which passages to record again, what it costs, which real cases to look up once more, and how to do it.
+3. What the chapters have and the videos do not, such as learning curves, decision trees, and Monte Carlo simulation in BAR, could be new lessons. Ask the owner first. A new one is written as `videos/WRITING.md` says, with a second reader, a place in its section's `list.json`, and a row in its `plan.md`.

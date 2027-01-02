@@ -125,6 +125,8 @@ $$
 
 $R_f$ is the risk-free rate, $\beta$ (beta) measures the stock's systematic risk relative to the market, and $R_m - R_f$ is the market risk premium.
 
+A stock with a beta of 1.0 tends to rise and fall with the market as a whole. One with a beta of 1.5 tends to move one and a half times as much, in both directions, so its owners ask for a larger premium. One with a beta of 0.5 tends to move half as much, so they accept a smaller one.
+
 **Example (Bear Co.):** The risk-free rate is 3%, Bear Co.'s beta is 1.2, and the market risk premium is 7%.
 
 $$
@@ -246,7 +248,7 @@ $$
 \text{WACC} = w_d \times k_d + w_p \times k_p + w_e \times k_e
 $$
 
-$w_d$, $w_p$, and $w_e$ are the weights of debt, preferred stock, and common equity. Use **market value** weights unless the question says to use book values, because market values reflect what investors currently require.
+$w_d$, $w_p$, and $w_e$ are the weights of debt, preferred stock, and common equity. Use **market value** weights unless the question says to use book values, because market values reflect what investors currently require. The balance sheet records what a company received for its stock years ago and the earnings it has kept since, which is often well below what the stock is worth now. Book values therefore tend to give common equity, the costliest source, too small a weight, and the average comes out too low.
 
 **Example: Grizzly Industries**
 
@@ -263,16 +265,29 @@ $$
 
 Grizzly must earn at least **8.7%** on new investments of similar risk to create value for its shareholders. WACC is the discount rate used in the net present value analysis covered in [Investment Alternatives](investment-alternatives.md).
 
+In dollars, a \$1,000,000 project paid for in these proportions has to earn \$87,000 a year after tax: \$20,000 to cover the lenders (\$400,000 × 5%), \$7,000 for the preferred stockholders (\$100,000 × 7%), and \$60,000 for the common stockholders (\$500,000 × 12%). A project that earns \$80,000 pays the lenders and the preferred stockholders in full and leaves \$53,000 for the common stockholders, \$7,000 less than they require.
+
 ```drawing
 id: FIG-BAR-00057
 # Half of Grizzly's capital is its costliest kind
 text: Grizzly Industries' $10,000,000 of capital at market value. Debt is $4,000,000 and costs 5.0% after tax. Preferred stock is $1,000,000 and costs 7.0%. Common equity is $5,000,000 and costs 12.0%. Weighted together, they cost 8.7%.
-slide: bar/5.1/stack
+slide: bar/5.1/groups
 stack max=10000000 Capital at market value: $10,000,000
 - gray 4000000 $4,000,000 ;; Debt, at 5.0% // after tax
 - green 5000000 $5,000,000 ;; Common equity, // at 12.0%
 - dark 1000000 $1,000,000 ;; Preferred stock, // at 7.0%
 ```
+
+**Why the average, and not the cost of the money at hand.** Suppose that Grizzly could pay for a new warehouse entirely with debt that costs 5.0% after tax, and that the warehouse would return 8%. It looks like a good project, but it is not. Borrowing for this project uses up part of what lenders are willing to lend, so a later project will have to be paid for with stock. If each project were judged by the cost of its own financing, the decision would depend on which project came first, not on which one was better:
+
+| Project | Expected Return | Judged by Its Own Financing | Judged at the 8.7% WACC |
+|---|--:|---|---|
+| Warehouse this year, paid for with debt | 8% | 5.0%, so accept | Reject |
+| Packing line next year, paid for with stock | 11% | 12.0%, so reject | Accept |
+
+Over time, a company raises its money from all of its sources, so every project of similar risk is judged at the same rate: the average.
+
+**What moves WACC.** A question may change one input and ask what happens to the average. A higher tax rate makes interest save more tax, so the after-tax cost of debt falls, and WACC falls with it. Higher market interest rates raise the yield that lenders require, and so does anything that makes the company riskier to lend to. A higher beta or a larger market risk premium raises the cost of common equity. The change in WACC is the change in that one cost times its weight. If Grizzly's cost of common equity rose from 12.0% to 13.0%, WACC would rise by 0.50 × 1.0% = 0.5 percentage points, to 9.2%.
 
 <MultipleChoice id="MCQ-BAR-00274">
 
@@ -321,6 +336,12 @@ chart h=560 left=120 x=0..5 y=7..7.4:0.2 % xt="0 $0, 1 $1, 2 $2, 3 $3, 4 $4, 5 $
 - note 3.6,7.31 ;; 7.36%
 small Cost of capital, by millions raised. The scale starts at 7%.
 ```
+
+Retained earnings available are what is left of the year's net income after dividends, not the balance on the balance sheet. Polar's \$1,800,000 is its expected net income of \$3,000,000 less \$1,200,000 of dividends.
+
+**What the last project has to earn.** Averaged over all \$5,000,000, Polar's capital costs (\$3,000,000 × 7.20% + \$2,000,000 × 7.36%) ÷ \$5,000,000 = 7.26%. That average is the wrong test for the last project. One that is expected to earn 7.30% looks good beside 7.26%, but the dollars that would pay for it cost 7.36%, so Polar should turn it down.
+
+**When cheap debt runs out.** The same division finds a break point for debt. Suppose that Polar's bank would lend only the first \$1,600,000 at this rate. Each dollar of new capital is 40% debt, so that loan would last for \$1,600,000 ÷ 0.40 = \$4,000,000 of new capital, and WACC would step up again there.
 
 <MultipleChoice id="MCQ-BAR-00275">
 
@@ -467,6 +488,12 @@ $$
 | DTL | \$600,000 ÷ \$150,000 | 4.0x |
 
 A DTL of 4.0x means a 1% increase in sales produces roughly a 4% increase in EPS. Leverage works in both directions, so a 10% drop in sales would cut EPS by roughly 40%.
+
+Three points decide most questions on leverage:
+
+- **Use the amounts from before the change.** DOL and DFL are measured at a starting level of sales. At another level, they are different numbers.
+- **Stop where the question stops.** A question about EBIT, or about interest coverage, which is computed from EBIT, needs DOL alone. Only one about net income or EPS needs DTL.
+- **Compare the fixed costs.** Two companies can have the same sales and the same EBIT and react very differently. If another company earned the same \$200,000 of EBIT with a contribution margin of only \$300,000, because it had \$100,000 of fixed costs where Cub has \$400,000, its DOL would be 1.5. A 10% drop in sales would cut its EBIT by 15%, against 30% for Cub.
 
 ```drawing
 id: FIG-BAR-00060
@@ -647,6 +674,20 @@ All-debt financing leaves debt-to-equity right at the limit and pushes interest 
 
 Breaking a covenant is a **technical default**, even if every payment has been made on time. The lender may then accelerate the loan (make the full balance due at once), charge a penalty rate, or freeze credit lines.
 
+**How much room is left?** Operating leverage also shows how far sales can fall before a covenant breaks. Work backward from the limit: find the least EBIT that still meets the ratio, subtract it from the expected EBIT, and divide the difference by the contribution margin ratio, because each dollar of lost sales costs the company that much contribution margin.
+
+**Example (Sloth Security):** Sloth Security expects sales of \$3,000,000, a contribution margin ratio of 40%, and fixed operating costs of \$750,000. Its interest is \$150,000 a year, and its loan requires times interest earned of at least 2.0.
+
+| Step | Calculation | Result |
+|---|---|--:|
+| Expected EBIT | \$3,000,000 × 40% - \$750,000 | \$450,000 |
+| Least EBIT allowed | \$150,000 × 2.0 | \$300,000 |
+| EBIT it can lose | \$450,000 - \$300,000 | \$150,000 |
+| Sales it can lose | \$150,000 ÷ 40% | \$375,000 |
+| As a share of expected sales | \$375,000 ÷ \$3,000,000 | **12.5%** |
+
+Sloth covers its interest 3.0 times, which looks like a wide margin, but a 12.5% drop in sales would use all of it. When a loan has more than one covenant, do the same for each. The one with the least room is the one that matters, because breaking any of them is a default.
+
 :::warning[Financial Statement Impact]
 
 If a covenant violation at the balance sheet date makes long-term debt callable by the lender, GAAP requires the debt to be classified as **current**. The exception is when, before the statements are issued, the lender waives or loses the right to demand repayment for more than one year from the balance sheet date, or the loan has a grace period during which the violation will probably be cured. Reclassification can sharply reduce the current ratio and working capital.
@@ -755,7 +796,15 @@ $$
 
 Above \$720,000 of EBIT, debt gives higher EPS. Below it, equity does. Management has to weigh that higher expected EPS against the added risk, the lower interest coverage, and any covenant limits.
 
-If the company already has debt, subtract its interest on both sides of the equation, because it is paid under either plan. Only the new debt's interest belongs to the debt plan alone.
+The answer flips because the lender's pay is fixed and the new shareholders' is not. At \$800,000 of EBIT, each \$20 borrowed costs \$0.90 a year after tax, and each \$20 raised by selling a share costs the \$1.00 that goes to that share. Suppose instead that EBIT fell to \$400,000. The debt plan would earn \$210,000, or \$0.42 a share, and the stock plan \$300,000, or \$0.50 a share. The \$20 borrowed would still cost \$0.90, while the new share would take only \$0.50. So a company whose EBIT swings from year to year should look at how far its expected EBIT is above the indifference point, and not only at which side it is on. Sloth's \$800,000 would have to fall by only 10% to reach \$720,000.
+
+If the company already has debt, subtract its interest on both sides of the equation, because it is paid under either plan. Only the new debt's interest belongs to the debt plan alone. Suppose that Sloth already owed \$1,000,000 at 6%, with \$60,000 of interest a year. Interest would be \$180,000 under the debt plan and \$60,000 under the stock plan, and the indifference point would rise by exactly the old interest, to \$780,000:
+
+$$
+\frac{(\text{EBIT} - 180{,}000)(1 - 0.25)}{500{,}000} = \frac{(\text{EBIT} - 60{,}000)(1 - 0.25)}{600{,}000}
+$$
+
+The tax rate is the same on both sides, so it cancels, and a quick way to solve the equation is to cross-multiply the income before tax by the shares in their simplest ratio. Here 500,000 to 600,000 is 5 to 6, so 6 × (EBIT - \$180,000) = 5 × (EBIT - \$60,000).
 
 ```drawing
 id: FIG-BAR-00061
@@ -898,7 +947,22 @@ The Modigliani-Miller (M&M) propositions are the theoretical starting point for 
 | **Without taxes** | Perfect capital markets, no taxes, no bankruptcy costs | Capital structure is **irrelevant**; firm value does not depend on the debt-equity mix |
 | **With taxes** | Corporate taxes exist | Debt adds value through the **interest tax shield**; in theory the optimal structure is all debt |
 
+**Without taxes.** Debt is cheaper than stock, so it may seem that more of it must lower the average cost. But lenders are paid first, and the more a company borrows, the riskier the stockholders' share of its earnings becomes. They ask for a higher return, and that exactly cancels what the cheaper debt saves. Cutting a pizza into more slices does not make more pizza.
+
+**With taxes.** Interest is deductible and dividends are not. A company that borrows \$1,000,000 at 6% pays \$60,000 of interest a year, and at a 25% tax rate that deduction saves it \$15,000 of tax every year. This saving is the interest tax shield, and it is why a 6% loan costs the company only 4.5% after tax.
+
 Real companies do not borrow without limit, and the **trade-off theory** explains why. The tax benefit of debt must be weighed against the rising expected costs of **financial distress**: bankruptcy costs, conflicts between lenders and owners, and lost flexibility. The optimal structure is where the marginal benefit of the tax shield equals the marginal cost of distress. The exam tests this intuition, not M&M calculations.
+
+**Example (Polar Inc.):** The best mix is also the one with the lowest WACC, and a question may give the costs at several mixes and ask for it. Polar's advisers estimate what lenders (after tax) and stockholders would require at four mixes:
+
+| Debt | Equity | Cost of Debt | Cost of Equity | WACC |
+|--:|--:|--:|--:|--:|
+| 0% | 100% | | 8.0% | 8.00% |
+| 20% | 80% | 4.2% | 8.3% | 7.48% |
+| **40%** | **60%** | **4.5%** | **9.0%** | **7.20%** |
+| 60% | 40% | 6.0% | 11.0% | 8.00% |
+
+Going from no debt to 40%, the cheaper source and its tax saving win. At 60%, lenders and stockholders both worry about distress, and both ask for so much more that WACC is back where it started. Polar's **optimal capital structure** is 40% debt, which is the target used in [The Marginal Cost of Capital](#the-marginal-cost-of-capital).
 
 ```drawing
 id: FIG-BAR-00062
@@ -967,6 +1031,33 @@ small For one more dollar of debt
 The trade-off theory predicts that each company aims at a target mix of debt and equity. The **pecking order theory** offers a different account of how companies actually raise money, starting from the fact that managers know more about the company's prospects than outside investors do. Investors know this too, so they read a new stock issue as a sign that managers think the shares are overpriced, and the stock price tends to fall when an issue is announced. Borrowing sends a much weaker signal, and spending retained earnings sends none.
 
 To avoid that cost, companies finance new investment in an order of preference: retained earnings first, then debt, and new common stock only as a last resort. Under this view there is no target capital structure. A company's debt ratio is simply the result of how much outside money it has needed in the past. That explains a pattern the trade-off theory struggles with: the most profitable companies, which could most easily carry debt and use its tax shield, often borrow the least, because their own earnings pay for their investments.
+
+**Example (Polar Inc.):** Polar needs \$5,000,000 and has \$1,800,000 of retained earnings. To keep its target of 40% debt, it would borrow \$2,000,000 and sell \$1,200,000 of new stock. Under the pecking order, it would borrow the whole \$3,200,000 that its own earnings do not cover, and sell no stock, whatever that does to its debt ratio.
+
+```drawing
+id: FIG-BAR-01507
+# The same $5,000,000, raised in two ways
+text: How Polar Inc. would raise $5,000,000. To keep its target mix, $1,800,000 of retained earnings, $2,000,000 of debt, and $1,200,000 of new stock. Under the pecking order, $1,800,000 of retained earnings and $3,200,000 of debt, with no new stock.
+stack max=5000000 To keep 40% debt
+- gray 1800000 $1,800,000 ;; Retained earnings
+- dark 2000000 $2,000,000 ;; Debt
+- green 1200000 $1,200,000 ;; New stock
+stack max=5000000 Under the pecking order
+- gray 1800000 $1,800,000 ;; Retained earnings
+- dark 3200000 $3,200,000 ;; Debt
+```
+
+| | Trade-Off Theory | Pecking Order Theory |
+|---|---|---|
+| Is there a target mix? | Yes, where the tax saving equals the cost of distress | No, the mix is the result of past needs |
+| What drives the choice? | Taxes and financial distress | What managers know that investors do not |
+| What do very profitable companies do? | Borrow more, to save tax | Borrow less, because they need less outside money |
+
+<RealExample logos="meta" title="Its own money first, and then $10 billion of debt">
+
+Meta Platforms, which owns Facebook, earned \$39.4 billion in 2021 and had no long-term debt at the end of that year. In 2022, it spent \$31.4 billion on property and equipment, and in August it borrowed \$10.0 billion by issuing notes ([Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm)). It was not selling stock to raise money. It bought back \$28.0 billion of its own shares that year. Meta did not say that it was following a theory, but its own earnings first, then debt, and no new stock is the order that the pecking order theory expects.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-BAR-00289">
 

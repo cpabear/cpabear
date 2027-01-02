@@ -25,6 +25,17 @@ PP&E is recorded at the **total cost to acquire the asset and prepare it for its
 | Asset retirement obligations (AROs) | Present value (PV) of legally required future removal or restoration costs (debit the asset, credit a liability) |
 | Interest during construction | Capitalized for qualifying assets (see below) |
 
+Polar Co. buys a machine that fills tubs with ice cream. The invoice is \$100,000, less a \$2,000 discount for paying early. Polar also pays \$3,000 of freight, \$5,000 for installation, and \$2,000 for test runs, all of it needed before the machine can work, so the machine costs \$108,000. Two other payments stay out. Polar's own workers dropped the machine, and the \$4,000 repair is an expense, because no machine needs an accident to get ready. A \$1,200 service contract for the next year is a prepaid expense, because it covers a time when the machine is already running:
+
+```journal
+Dr. Equipment[a]                         108,000
+Dr. Repairs and maintenance expense[x]     4,000
+Dr. Prepaid expenses[a]                    1,200
+    Cr. Cash[a]                              113,200
+```
+
+It matters where a cost goes, because one mistake changes two statements. Suppose that Polar pays \$100,000 for something that will last four years. As an asset, it takes \$25,000 out of income in Year 1, as depreciation, and leaves \$75,000 on the balance sheet. As an expense, it takes out all \$100,000 and leaves nothing. So recording an expense as an asset makes this year's income too high and the assets too high, by the same amount. Later years' income is then too low, because they get the depreciation.
+
 <RealExample logos="worldcom" title="Network fees recorded as assets">
 
 WorldCom, a large long-distance phone company, broke this rule on a grand scale. In June 2002, it announced that it had moved about \$3.9 billion of fees out of expense and into capital assets in 2001 and early 2002. The fees paid other phone companies for the use of their networks. Using a network for a month buys nothing that lasts beyond the month, so they were expenses, and without the transfers WorldCom would have reported a loss for 2001 rather than a profit ([announcement](https://www.sec.gov/Archives/edgar/data/0000723527/000091205702025338/a2083227zex-99_1.txt)).
@@ -185,6 +196,8 @@ Dr. Equipment[a]                  90,000
     Cr. Cash[a]                      900,000
 ```
 
+Costs of the whole deal go in before the split. If Polar also pays \$30,000 of closing costs, it splits \$930,000 by the same shares: \$372,000 to the land, \$465,000 to the building, and \$93,000 to the equipment. What the assets were on the seller's books does not matter.
+
 <MultipleChoice id="MCQ-FAR-00234">
 
 Polar Co. bought land, a building, and equipment from Grizzly Inc. for a single price of \$1,200,000 and paid \$60,000 of closing costs on the whole purchase. Amounts at the purchase date were:
@@ -233,6 +246,10 @@ Dr. Building[a]                   500,000
     Cr. Contribution revenue[r]       500,000
 ```
 
+The building's amount on the foundation's books does not matter, and neither does its value for property taxes. The gift is income rather than paid-in capital, because the foundation is not an owner. A building that one of Bear's own shareholders gave it would be paid-in capital.
+
+From then on, it is a building like any other. Over 40 years, with no salvage value, Bear depreciates it at \$12,500 a year. If the building needs work before Bear can use it, the cost of that work goes into the asset too.
+
 This rule comes from U.S. GAAP for contributions received, which covers business entities as well as not-for-profit entities. Grants from governments to business entities will get their own model under a 2025 FASB update on government grants, which is not eligible for testing until January 1, 2029.
 
 <MultipleChoice id="MCQ-FAR-00235">
@@ -262,7 +279,7 @@ The foundation's \$300,000 carrying amount and the \$420,000 assessed value are 
 
 ### Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
 
-<Picture name="cruise-yard" />
+<Picture name="bean-warehouse" />
 
 When a company builds an asset for its own use, or builds a discrete project for sale or lease (such as a ship or a real estate development), the interest it incurs during construction is part of the asset's cost. Such an asset is a **qualifying asset**. Interest is not capitalized on inventory that is routinely produced in large quantities, or on assets that are already in use or ready for use.
 
@@ -302,6 +319,8 @@ $$
 \text{Avoidable interest} = (\$250{,}000 \times 10\%) + (\$125{,}000 \times 8\%) = \$25{,}000 + \$10{,}000 = \$35{,}000
 $$
 
+Three mistakes give other amounts. Using the full \$600,000 of payments in place of the average gives \$53,000. Putting the construction loan's 10% on all \$375,000 gives \$37,500. And if the other debt is a \$600,000 note at 6% and \$400,000 of bonds at 11%, the simple average of the two rates, 8.5%, gives \$35,625. The right rate is weighted by the size of each debt: (\$36,000 + \$44,000) ÷ \$1,000,000 = 8%.
+
 Actual interest incurred is \$105,000 (\$25,000 on the construction loan plus \$80,000 on other debt). Avoidable interest is below that cap, so all \$35,000 is capitalized and the remaining \$70,000 is expensed:
 
 ```journal
@@ -309,6 +328,18 @@ Dr. Building under construction[a] 35,000
 Dr. Interest expense[x]            70,000
     Cr. Interest payable[l]           105,000
 ```
+
+The cap matters when a company spends much more than it borrows. If Kodiak had spent so much that its avoidable interest came to \$120,000, it could still capitalize only the \$105,000 that it incurred.
+
+Capitalized interest is not avoided, only moved. The finished warehouse is on the balance sheet at \$635,000, and if it lasts 25 years with no salvage value, the \$35,000 reaches the income statement as \$1,400 of extra depreciation a year. If Kodiak expensed all of its interest in Year 1 by mistake, that year's income and the warehouse would both be \$35,000 too low.
+
+<RealExample logos="royal-caribbean-group" title="Interest that goes into a cruise ship">
+
+<Picture name="cruise-yard" />
+
+A cruise ship takes years to build, and Royal Caribbean Group pays the shipyard as the work goes on. While a ship is under construction, the interest on that money goes into the cost of the ship: \$85 million in 2025, \$63 million in 2024, and \$99 million in 2023. So its income statement has a line called "Interest expense, net of interest capitalized". The ships last 30 to 35 years, and the interest comes back over that time as depreciation ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/R14.htm)).
+
+</RealExample>
 
 When construction spans more than one year, **prior-year capitalized interest becomes part of the next year's beginning accumulated expenditures**, just like compounding interest. If Kodiak continues building the warehouse throughout Year 2, its January 1, Year 2, accumulated expenditures are **\$635,000**: the \$600,000 of Year 1 construction payments plus the \$35,000 of interest capitalized in Year 1. That full \$635,000 carries a 12/12 weight in Year 2. If Kodiak makes one additional \$200,000 expenditure on July 1, Year 2 (weighted at 6/12, or \$100,000), Year 2 WAAE is \$735,000 (\$635,000 + \$100,000).
 
@@ -367,7 +398,7 @@ fork
 
 #### When Capitalization Begins and Ends {/* #when-capitalization-begins-and-ends */}
 
-Interest is capitalized only during the **capitalization period**. It begins when three conditions are all present: expenditures for the asset have been made, activities to get the asset ready for its intended use are in progress, and interest cost is being incurred. It ends when the asset is **substantially complete and ready for its intended use**, even if the company starts using it later. If the company deliberately suspends substantially all work, capitalization stops until work resumes. Brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process do not stop it.
+Interest is capitalized only during the **capitalization period**. It begins when three conditions are all present: expenditures for the asset have been made, activities to get the asset ready for its intended use are in progress, and interest cost is being incurred. It ends when the asset is **substantially complete and ready for its intended use**, even if the company starts using it later. If the company deliberately suspends substantially all work, capitalization stops until work resumes. Brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process do not stop it. So a two-week strike, a wait for a city inspector, and the days that concrete needs to dry all leave the interest in the asset's cost.
 
 Polar Co. starts to build a warehouse on January 1. It is ready to use on October 31, and Polar moves in on December 1. The interest from January through October goes into the warehouse, and the interest for November and December is expensed.
 
@@ -483,6 +514,23 @@ stack max=120000 What Bear Co. pays: $120,000
 eq $20,000 + $85,734 | = $105,734, the equipment's cost
 ```
 
+**Payments over several years.** A note may also be paid in equal installments, and then the factor for an annuity gives its present value. On January 1, Year 1, Panda Builders Inc. buys a concrete mixing machine for \$40,000 down and \$60,000 at the end of each of the next three years, with no stated interest. At 8%, the present value of an ordinary annuity of \$1 for three periods is 2.577097:
+
+- **The note:** \$60,000 × 2.577097 = \$154,626.
+- **The machine:** \$40,000 + \$154,626 = **\$194,626**.
+- **The discount:** \$220,000 paid in all - \$194,626 = \$25,374, which is interest.
+
+Each year's interest is 8% of what Panda Builders still owes, so it falls as the note is paid:
+
+| Year | Owed on January 1 | Interest, 8% | Payment | Owed on December 31 |
+|---|---:|---:|---:|---:|
+| Year 1 | \$154,626 | \$12,370 | \$60,000 | \$106,996 |
+| Year 2 | 106,996 | 8,560 | 60,000 | 55,556 |
+| Year 3 | 55,556 | 4,444 | 60,000 | 0 |
+| **Total** | | **\$25,374** | **\$180,000** | |
+
+The payments come at the end of each year, so this is an ordinary annuity. The factor for an annuity due, whose first payment comes on the day of the purchase, would make the machine cost too much.
+
 <MultipleChoice id="MCQ-FAR-00240">
 
 On January 1, Year 2, Grizzly Inc. bought a machine with no established cash price for \$50,000 in cash and a noninterest-bearing note payable in installments of \$50,000 each December 31 for three years. The market rate for a similar loan is 10%. Present value factors at 10% for three periods are 2.486852 for an ordinary annuity and 2.735537 for an annuity due. What amount should Grizzly record as the machine's cost?
@@ -543,6 +591,8 @@ Dr. Accumulated depreciation[ca]   60,000
     Cr. Cash[a]                         8,000
 ```
 
+Why does the gain wait? If every such trade made income, two companies could swap trucks with each other whenever they wanted a gain. The gain is not lost, either. Over five years, with no salvage value, Bear depreciates \$9,600 a year on a cost of \$48,000, where a cost of \$60,000 would be \$12,000 a year. That is \$2,400 less expense each year, and \$12,000 in all.
+
 If the old equipment's fair value had been below its \$40,000 book value (say \$34,000), Bear would recognize the full \$6,000 loss immediately even without commercial substance, because assets are not carried above fair value.
 
 **Lacks commercial substance (gain, boot received < 25%).** When a company receives boot in an exchange lacking commercial substance, it has effectively sold a fraction of its asset for cash and recognizes that same fraction of the gain:
@@ -566,11 +616,23 @@ Dr. Accumulated depreciation[ca]   70,000
     Cr. Gain on exchange[g]             3,750
 ```
 
-Had the cash boot been \$20,000 or more (at least 25% of the \$80,000 total consideration), U.S. GAAP would treat the entire deal as a **monetary transaction** for both the payer and the receiver of boot, requiring both parties to measure the new asset at fair value and recognize the full gain or loss immediately.
+Had the cash boot been \$20,000 or more (at least 25% of the \$80,000 total consideration), U.S. GAAP would treat the entire deal as a **monetary transaction** for both the payer and the receiver of boot, requiring both parties to measure the new asset at fair value and recognize the full gain or loss immediately. With \$20,000 in cash and a machine worth \$60,000, for example, Grizzly would recognize the whole \$30,000 gain and record the new machine at \$60,000.
+
+```drawing
+id: FIG-FAR-01694
+# Does the gain on a trade have to wait?
+text: Four questions in order about any trade. If cash is 25% or more of the deal, all of the gain or loss counts now. If not, and the trade changes the company's future cash, all of it counts too. If not, a loss counts in full. If there is a gain and the company got some cash, that part of the gain counts. If the answer is no every time, the gain waits.
+fork
+- Is cash 25% or more of the deal? | Yes > All of the gain or loss, now
+- Will future cash change a lot? | Yes > All of the gain or loss, now
+- Is there a loss? | Yes > All of the loss, now
+- Did the company get some cash? | Yes > __That part of the gain__, now
+- (end) The gain waits
+```
 
 ## Costs After Acquisition {/* #costs-after-acquisition */}
 
-<Picture name="track-work" />
+<Picture name="warranty-fix" />
 
 Once an asset is in service, the question for each new cost is whether it merely keeps the asset working or makes it better. **Ordinary repairs and maintenance** keep the asset in normal operating condition and are expensed as incurred. **Improvements and extraordinary repairs** extend the useful life or increase capacity or efficiency, and they are capitalized.
 
@@ -587,6 +649,16 @@ Dr. Equipment[a]                      15,000
 ```
 
 Many textbooks debit accumulated depreciation instead of the asset when a cost extends useful life, on the theory that the overhaul restores past wear. Either way, book value rises by \$15,000.
+
+Repairing damage is an expense too, however large the bill. Fixing a loading dock that a truck ran into only puts back what was there. A new wing on a factory adds capacity, so it is an asset.
+
+<RealExample logos="union-pacific" title="Repairs and improvements on a railroad">
+
+<Picture name="track-work" />
+
+Union Pacific draws this line on its own track. Normal repairs are an expense, about \$2.3 billion in 2025. Work that extends an asset's life, or that makes the railroad safer or more efficient, goes into the cost of the asset. So do the materials, the labor, and the work equipment for new track that the company builds itself ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/R21.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00241">
 
@@ -624,11 +696,31 @@ $$
 \text{Depreciable base} = \text{Cost} - \text{Salvage value}
 $$
 
+Two of the numbers in that process are estimates: the useful life and the salvage value. A longer life and a higher salvage value both make each year's expense smaller and each year's income larger, so an estimate has to rest on evidence, and a change in one needs a reason.
+
+<RealExample logos="wm" title="A salvage value that doubled, the SEC said">
+
+<Picture name="garbage-truck" />
+
+In the 1990s, the SEC said, top officers of Waste Management gave its garbage trucks longer lives and higher salvage values, with nothing to support either. In 1993, its complaint says, "they doubled the salvage value of all trucks from \$15,000 to \$30,000." To see what that can do, suppose that a truck costs \$150,000 (our own number), and that its life goes from eight years to ten at the same time. Straight-line depreciation falls from \$16,875 a year (\$135,000 ÷ 8) to \$12,000 (\$120,000 ÷ 10), for the same truck. In 1998, the company restated its earnings by about \$1.7 billion, for this and other things ([SEC complaint, March 2002](https://www.sec.gov/litigation/complaints/complr17435.htm)).
+
+</RealExample>
+
 **Straight-line (SL)** spreads the depreciable base evenly:
 
 $$
 \text{Annual depreciation} = \frac{\text{Cost} - \text{Salvage value}}{\text{Useful life}}
 $$
+
+Whatever the method, the year's entry debits depreciation expense and credits **accumulated depreciation**, a contra-asset, and the asset's own account stays at cost:
+
+```journal
+Dec 31, Year 1
+Dr. Depreciation expense[x]      18,000
+    Cr. Accumulated depreciation[ca]     18,000
+```
+
+Cost less accumulated depreciation is the asset's **book value**. It is the part of the cost that has not been used up yet, and not the price that someone would pay for the asset.
 
 **Sum-of-the-years'-digits (SYD)** is an accelerated method. For an asset with a life of $n$ years, the denominator is the sum of the digits 1 through $n$, and year $k$ gets a fraction with the remaining life in the numerator:
 
@@ -653,6 +745,8 @@ The most common multiplier is 2, which gives the **double-declining-balance (DDB
 $$
 \text{Depreciation} = \frac{\text{Cost} - \text{Salvage value}}{\text{Total estimated units}} \times \text{Units produced}
 $$
+
+It suits an asset that wears out from work rather than from age. Say that Panda Industries' printing press costs \$100,000, has a salvage value of \$10,000, and will print 300,000 books in its life. Each book then carries \$0.30 of depreciation (\$90,000 ÷ 300,000). A busy year of 70,000 books has \$21,000 of depreciation, and a slow one of 40,000 books has \$12,000.
 
 <MultipleChoice id="MCQ-FAR-00242">
 
@@ -708,6 +802,8 @@ Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value
 | **Total** | **\$90,000** | **\$90,000** | **\$90,000** |
 
 SYD uses a denominator of 15 (5 × 6 ÷ 2), so Year 1 is 5/15 of \$90,000. DDB uses a 40% rate (2 × 1/5) applied to beginning book value: \$100,000 in Year 1, \$60,000 in Year 2, and so on. Book value at the start of Year 5 is \$12,960, so Year 5 DDB depreciation is limited to \$2,960, which brings book value down to the \$10,000 salvage value and no lower. Every method depreciates the same \$90,000 in total; only the timing differs.
+
+The timing moves income between years. If Panda earns \$60,000 a year before depreciation, its Year 1 income is \$42,000 with straight-line and only \$20,000 with double-declining-balance. In Year 5, it is \$42,000 and \$57,040. Nothing about the equipment is different: the method decides which year gets the expense.
 
 ```drawing
 id: FIG-FAR-00110
@@ -771,7 +867,31 @@ table | Year 1 | Year 2
 
 **Component depreciation** depreciates each significant part of an asset separately, such as an aircraft's engines and its airframe. U.S. GAAP permits it but does not require it.
 
-**Composite (or group) depreciation** goes the other way, depreciating a group of similar assets with a single rate:
+Kodiak Mining Co. buys a warehouse for \$1,000,000. Its roof lasts 10 years and the rest of the building 40, and nothing has a salvage value:
+
+| Part | Cost | Life | Depreciation a year |
+|---|---:|---:|---:|
+| Roof | \$200,000 | 10 years | \$20,000 |
+| Everything else | 800,000 | 40 years | 20,000 |
+| **In two parts** | **\$1,000,000** | | **\$40,000** |
+| As one asset | \$1,000,000 | 40 years | \$25,000 |
+
+<Picture name="new-roof" />
+
+The parts matter most when one of them is replaced. At the start of Year 9, a storm destroys the roof, which is not insured. Eight years of depreciation have used up \$160,000 of its cost, so the other \$40,000 is a loss:
+
+```journal
+Jan 1, Year 9
+Dr. Accumulated depreciation[ca]     160,000
+Dr. Loss on disposal[lo]              40,000
+    Cr. Building (old roof)[a]           200,000
+```
+
+The new roof is a new asset. If it costs \$240,000 and lasts 10 years, depreciation in Year 9 is \$44,000: \$24,000 for the roof and \$20,000 for everything else.
+
+Had Kodiak carried the warehouse as one asset, its records would not show what the old roof cost. A company that cannot work that out still capitalizes the new roof, by debiting either the building or its accumulated depreciation, and it recognizes no separate loss on the old one.
+
+**Composite (or group) depreciation** goes the other way, depreciating many assets with a single rate and one accumulated depreciation account. It is usually called group depreciation when the assets are alike, such as a row of matching vans, and composite depreciation when they are not:
 
 $$
 \text{Composite rate} = \frac{\text{Total annual depreciation}}{\text{Total cost}}
@@ -782,6 +902,33 @@ $$
 $$
 
 Under composite depreciation, **no gain or loss** is recognized when an individual asset is retired. The asset's cost is removed, the proceeds are recorded, and the difference goes to accumulated depreciation.
+
+Panda Industries depreciates its vans and forklifts together:
+
+| Assets | Cost | Cost less salvage value | Life | Depreciation a year |
+|---|---:|---:|---:|---:|
+| Vans | \$120,000 | \$108,000 | 4 years | \$27,000 |
+| Forklifts | 80,000 | 72,000 | 8 years | 9,000 |
+| **Total** | **\$200,000** | **\$180,000** | | **\$36,000** |
+
+- **Composite rate:** \$36,000 ÷ \$200,000 = **18%** of cost. Dividing by the \$180,000 instead would be a mistake, because the salvage value is already out of the \$36,000.
+- **Composite life:** \$180,000 ÷ \$36,000 = **5 years**.
+
+After two years, when accumulated depreciation is \$72,000, Panda sells a van that cost \$30,000 for \$8,000:
+
+```journal
+Dr. Cash[a]                            8,000
+Dr. Accumulated depreciation[ca]      22,000
+    Cr. Vehicles[a]                       30,000
+```
+
+Nobody followed the depreciation of that one van, so there is no book value to compare with the price. The rate is an average, which expects some assets to leave early and others to last longer than planned, and over the whole group the two even out. The account now holds \$50,000 (\$72,000 - \$22,000). The rate stays at 18%, but it applies only to the cost that is left: \$170,000 × 18% = \$30,600 in Year 3.
+
+<RealExample logos="union-pacific" title="Rails and ties, too many to follow one by one">
+
+Union Pacific depreciates its track in groups. Its rail has an estimated useful life of 45 years, its ties 34, and its locomotives 18. When it retires a piece in the ordinary course of business, "no gain or loss is recognized", and the cost comes out of accumulated depreciation. On its busiest lines, where rail wears out with use, it depreciates the rail by the tons that roll over it, which is the units-of-production method ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/R21.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00244">
 
@@ -830,6 +977,27 @@ Dr. Inventory (ore)[a]           725,000
     Cr. Accumulated depletion[ca]    725,000
 ```
 
+If Bear sells 200,000 of the 250,000 tons in Year 1, \$580,000 of the depletion (200,000 × \$2.90) is in cost of goods sold. The other \$145,000 stays in inventory with the 50,000 tons in the yard.
+
+Two of the amounts in the formula are easy to get wrong:
+
+- **Restoration goes in at its present value,** not at what the work will cost one day. The difference becomes an expense a little each year, as the obligation grows, and is never part of depletion.
+- **The land's value afterward comes off,** like a salvage value. If Bear could sell the restored land for \$200,000, the rate would be (\$5,800,000 - \$200,000) ÷ 2,000,000 = \$2.80 a ton. The mine's cost on the balance sheet would still be \$5,800,000, since the land's value only limits how much is depleted.
+
+**A new count of the ore.** Nobody can count what is still under the ground, so the number of tons is an estimate, and it changes. A change is handled like a new useful life: what is left to deplete is spread over the tons that are left, and earlier years stay as they were. Say that a survey at the start of Year 2 finds 2,030,000 tons still in Bear's mine, more than the 1,750,000 that it expected:
+
+$$
+\text{New rate} = \frac{\$5{,}800{,}000 - \$725{,}000}{2{,}030{,}000} = \$2.50
+$$
+
+<RealExample logos="conocophillips" title="Where depletion shows on an income statement">
+
+<Picture name="oil-pump" />
+
+ConocoPhillips pumps oil and gas, and it depletes the cost of its producing leases by the unit-of-production method, based on its estimate of the oil and gas that is left. Its income statement has one line for depreciation, depletion, and amortization, with \$11.5 billion in 2025 for all three together ([income statement](https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/R3.htm) and [accounting policies](https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/R11.htm), Form 10-K for 2025).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00245">
 
 In Year 1, Kodiak Corp. paid \$4,800,000 for a mine, spent \$600,000 to develop it, and recorded a \$400,000 asset retirement obligation, the present value of \$1,000,000 of restoration costs. The restored land will be worth \$300,000. Of an estimated 2,500,000 tons of ore, Kodiak extracted 300,000 tons and sold 240,000 tons in Year 1. What amount of depletion should Kodiak include in its Year 1 cost of goods sold?
@@ -871,7 +1039,7 @@ graph TD
     D --> E[Impairment loss =<br/>carrying amount minus fair value]
 ```
 
-In **Step 1**, compare the asset's carrying amount with the sum of its **undiscounted** expected future cash flows. If the cash flows are lower, the carrying amount is not recoverable. In **Step 2**, write the asset down to **fair value**. The loss is the carrying amount minus fair value. Notice that the two steps use different yardsticks: undiscounted cash flows decide whether there is an impairment, and fair value decides how much. An asset that does not produce cash flows on its own, such as one machine on a production line, is tested as part of an **asset group**: the lowest level at which its cash flows are largely independent of other assets' cash flows, such as the whole plant.
+In **Step 1**, compare the asset's carrying amount with the sum of its **undiscounted** expected future cash flows, from using the asset and from selling it at the end. If the cash flows are lower, the carrying amount is not recoverable. If they are the same or higher, the test stops there, and there is no loss. In **Step 2**, write the asset down to **fair value**. The loss is the carrying amount minus fair value. Notice that the two steps use different yardsticks: undiscounted cash flows decide whether there is an impairment, and fair value decides how much. An asset that does not produce cash flows on its own, such as one machine on a production line, is tested as part of an **asset group**: the lowest level at which its cash flows are largely independent of other assets' cash flows, such as the whole plant.
 
 Cub Entertainment owns a theme park ride with a carrying amount of \$800,000. Because attendance has declined, it estimates undiscounted future cash flows of \$600,000 and a fair value of \$500,000. The ride fails the recoverability test (\$600,000 is less than \$800,000), so Cub recognizes a loss of \$300,000 (\$800,000 - \$500,000):
 
@@ -879,6 +1047,8 @@ Cub Entertainment owns a theme park ride with a carrying amount of \$800,000. Be
 Dr. Impairment loss[lo]          300,000
     Cr. Accumulated depreciation[ca] 300,000
 ```
+
+Cub tests its carousel in the same year. Its carrying amount is also \$800,000, but it should bring in \$170,000 a year for five more years, or \$850,000. It passes Step 1, so Cub records nothing, even if a buyer would pay only \$600,000 for the carousel today. A low fair value alone is not an impairment.
 
 ```drawing
 id: FIG-FAR-00112
@@ -897,13 +1067,17 @@ columns h=400 $
 small The cash flows are undiscounted
 ```
 
-The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. Impairment losses on assets held for use are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal on its income statement. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
+The steps need different numbers because of time. The ride's \$600,000 comes in slowly, \$150,000 a year for four years, and a buyer pays less today for cash that comes later, so its fair value is only \$500,000. Step 1 ignores the wait, which makes it easier to pass: an asset has to be in real trouble to fail it. Mixing the numbers up is the most common mistake. Measuring the ride's loss with the undiscounted cash flows would give \$200,000, which is wrong. Two more amounts to leave out are the costs to sell, which a company that keeps the asset will not pay, and the asset's original cost, since the loss starts from the carrying amount.
+
+The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. With four years left and no salvage value, the ride's depreciation falls from \$200,000 a year to \$125,000. Over all the years, the same \$800,000 becomes an expense: the loss only brings \$300,000 of it forward. Impairment losses on assets held for use are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal on its income statement. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers. If the riders come back and the ride is worth \$550,000 a year later, it stays on the books at \$375,000 (\$500,000 - \$125,000).
 
 <RealExample logos="kroger" title="Automated warehouses written down to fair value">
 
 <Picture name="robot-warehouse" />
 
 Kroger went through the same steps in 2025, when it decided to close three automated warehouses for online grocery orders and to cancel a fourth. Each warehouse was its own asset group. For each, the carrying amount was more than all the cash that Kroger expected from using and selling the assets, so it wrote the assets down to fair value. Its impairment and related charges came to \$2.5 billion, including a payment of about \$350 million to its partner to end their arrangement ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/R28.htm)).
+
+In the same year, Kroger wrote down other long-lived assets, including those of stores that it planned to close. For these, its filing gives every number of the second step: a carrying amount of \$212 million, less a fair value of \$75 million, is a loss of \$137 million ([Note 7](https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/R16.htm)).
 
 </RealExample>
 
@@ -1273,6 +1447,8 @@ An asset (or group of assets) that a company plans to sell is classified as **he
 
 If any criterion is not met, the asset continues to be classified as held for use, depreciated, and tested for impairment under the held-for-use model.
 
+The second criterion is easy to miss. A seller that needs a few weeks to move out of a building can still classify it as held for sale, because any buyer would expect that. A seller that will not leave until its own new building is finished cannot: the delay is its own choice, and a buyer could not have the building now.
+
 ```drawing
 id: FIG-FAR-00115
 # Held for sale: all six must be true
@@ -1332,7 +1508,13 @@ small In thousands of dollars
 
 <Picture name="electric-lot" />
 
-The loss does not wait for the sale. In December 2023, Hertz decided to sell [about 20,000](https://sec.gov/Archives/edgar/data/47129/000165785324000010/htz-20240111.htm) of its electric cars. It had more of them than customers wanted, and their resale values had fallen. It classified them as held for sale and wrote them down at once by \$245 million, to fair value less costs to sell ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1657853/000165785324000022/R18.htm)).
+The loss does not wait for the sale. In December 2023, Hertz decided to sell [about 20,000](https://sec.gov/Archives/edgar/data/47129/000165785324000010/htz-20240111.htm) of its electric cars. It had more of them than customers wanted, and their resale values had fallen. It classified them as held for sale and wrote them down at once by \$245 million, to fair value less costs to sell ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1657853/000165785324000022/R18.htm)). That left them on the books at \$542 million.
+
+</RealExample>
+
+<RealExample logos="intel" title="A factory that kept working without depreciation">
+
+In October 2020, Intel agreed to sell its NAND memory chip business, with a factory in China. At the end of that year, its [balance sheet](https://www.sec.gov/Archives/edgar/data/50863/000005086321000010/R4.htm) had a new line, "Assets held for sale", for \$5.4 billion, most of it that business. Intel still planned to make memory chips at the factory until the sale closed, but it had "ceased recording depreciation" on the property, plant, and equipment from the day that they met the held for sale criteria ([Form 10-K for 2020, Note 10](https://www.sec.gov/Archives/edgar/data/50863/000005086321000010/R18.htm)).
 
 </RealExample>
 
@@ -1408,6 +1590,12 @@ Sometimes a company classifies an asset as held for sale and later decides to ke
 Any adjustment to the carrying amount is included in income from continuing operations in the period of the decision. The first amount keeps a company from skipping depreciation through a temporary reclassification; the second keeps the asset from returning at more than it is worth.
 
 Return to Sloth's office building, which had a carrying amount of \$410,000 when it was classified as held for sale on June 30 and was written down to \$375,000. Suppose Sloth decides at December 31 to keep the building. Six more months of depreciation would have been \$20,000, and the building's fair value is \$430,000. The building returns to held for use at \$390,000 (\$410,000 - \$20,000), the lower amount, and Sloth increases its carrying amount by \$15,000, reported in income from continuing operations. Depreciation resumes from the \$390,000.
+
+<RealExample logos="newell-brands" title="The depreciation that Newell Brands had skipped">
+
+Newell Brands, which owns Rubbermaid and Sharpie, put its commercial products business up for sale in 2018, and stopped its depreciation. In 2019, it decided to keep the business. So it recorded \$49.2 million, the depreciation that it would have recorded "had the Commercial Business been continuously classified as held and used" ([Form 10-K for 2019](https://www.sec.gov/Archives/edgar/data/814453/000081445320000078/R14.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00251">
 
@@ -1569,7 +1757,7 @@ table | Building | Machines
 
 To record a disposal, first record depreciation up to the disposal date. Then remove the asset's cost and accumulated depreciation, and recognize a gain or loss for the difference between any proceeds and book value.
 
-Sloth Security sells equipment with a cost of \$50,000 and accumulated depreciation of \$35,000 for \$20,000. Book value is \$15,000, so the gain is \$5,000:
+Sloth Security sells equipment with a cost of \$50,000 for \$20,000 on June 30. Its accumulated depreciation was \$32,500 on January 1, and half a year at \$5,000 a year adds \$2,500, for \$35,000. (Leaving that step out is a common mistake, and it makes the gain wrong.) Book value is \$15,000, so the gain is \$5,000. At a price of \$12,000, there would be a loss of \$3,000 instead:
 
 ```journal
 Dr. Cash[a]                       20,000

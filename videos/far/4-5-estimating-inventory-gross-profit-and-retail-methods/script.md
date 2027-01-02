@@ -180,11 +180,11 @@ table Another store | At cost | At retail
 - @r3 __@r3c Net markups__ | | __@r3b 20,000__
 - @r4 (total) Goods available for sale | ((@r4b $240,000)) | ((@r4c $400,000))
 --- @rat
-# So 60 cents of each dollar on a tag __@ti4 is cost__
-stack @rat max=400000 Goods available, at retail: $400,000
-- @rat green 240000 $240,000 ;; What they cost
-- @rat gray 160000
-eq @rat $240,000 ÷ $400,000 | @rat2 = ((@rat3 60%))
+# 60 cents of each dollar on a tag __@ti4 is cost__
+stack @ra0 max=400000 The price tags add up to __@ra0+0.4 $400,000__
+- @ra1 green 240000 __@ra1b $240,000__ ;; What the goods cost
+- @ra1 gray 160000
+eq @rat1 $240,000 ÷ $400,000 | @rat2 = ((@rat3 60%))
 --- @down
 # At retail, __@ti3 $50,000 of goods__ is left
 bridge h=420 $
@@ -195,7 +195,7 @@ bridge h=420 $
 eq @d5 $50,000 × 60% | @d6 = ((@d7 $30,000 at cost))
 ```
 
-Now the second way, [rnm] the retail inventory method. [ti1] It uses the price tags. [adp] You add up the prices of the goods that [adp2] should be left, [trn] and then turn that into cost with [trn2] a cost-to-retail ratio. [two] So keep [ti2] two columns. [r1] Another store started with goods that cost [r1b] $40,000, and were priced at [r1c] $70,000. [r2] It bought goods for [r2b] $200,000, and priced them at [r2c] $310,000. [r3] Later, it raised some prices, by [r3b] $20,000. That's [r3c] a net markup, and it changes only the retail column. [r4] So the goods available cost [r4b] $240,000, and were priced at [r4c] $400,000. [rat] Divide cost by retail, [rat2] and you get [rat3] 60%. So of each dollar on a price tag, [ti4] 60 cents is cost. [down] Now stay in the retail column. [d1] Start with [d1b] $400,000. [d2] The store cut some prices, so take off [d2b] $25,000 of markdowns. [d3] Then take off [d3b] the $325,000 it sold, [d4] and [ti3] $50,000 is left. [d5] That's at retail. Multiply it by 60%, [d6] and it's [d7] $30,000 at cost.
+Now the second way, [rnm] the retail inventory method. [ti1] It uses the price tags. [adp] You add up the prices of the goods that [adp2] should be left, [trn] and then turn that into cost with [trn2] a cost-to-retail ratio. [two] So keep [ti2] two columns. [r1] Another store started with goods that cost [r1b] $40,000, and were priced at [r1c] $70,000. [r2] It bought goods for [r2b] $200,000, and priced them at [r2c] $310,000. [r3] Later, it raised some prices, by [r3b] $20,000. That's [r3c] a net markup, and it changes only the retail column. [r4] So the goods available cost [r4b] $240,000, and were priced at [r4c] $400,000. [rat] Now you can get the ratio. [ra0] The price tags add up to $400,000, [ra1] and the goods cost [ra1b] $240,000. [rat1] Divide cost by retail, [rat2] and it's [rat3] 60%. So of each dollar on a price tag, [ti4] 60 cents is cost. [down] Now stay in the retail column. [d1] Start with [d1b] $400,000. [d2] The store cut some prices, so take off [d2b] $25,000 of markdowns. [d3] Then take off [d3b] the $325,000 it sold, [d4] and [ti3] $50,000 is left. [d5] That's at retail. Multiply it by 60%, [d6] and it's [d7] $30,000 at cost.
 
 ## Where do markdowns go? (markdown)
 
@@ -302,8 +302,8 @@ list numbers
 --- @quo
 # Target calls it __@ti3 practical__
 logo target
-big @tq "RIM is __@q1=line an averaging method__ that has been // widely used in the retail industry // due to __@q2=line its practicality__."
-text RIM is the retail inventory method
+text @tq0 The retail inventory method is
+big @tq "__@q1=line an averaging method__ that has been // widely used in the retail industry // due to __@q2=line its practicality__."
 small Target's Form 10-K for 2025, Inventory note
 --- @mac
 # An average can __@ti4 hide things__
@@ -318,7 +318,7 @@ list plain
 small Macy's Form 10-K for 2025, Note 1
 ```
 
-So are these estimates good enough for year-end? [u1] For a quarterly report, [ti1] you can use either one. [u2] [u2b] An insurance claim, or a quick check of the records, is fine, too. [u3] But for annual statements, GAAP doesn't allow [u3b] the gross profit method, [u4] and it does allow [u4b] the retail method. [pas] The gross profit rate [ti5] is an old one, from [pas2] past years. [cut] What if the store cut its prices this year? [les] Then it [les2] earned less on each sale, more of each dollar was cost, and the estimate of what's left is [les3] too high. [cou] The retail method can use [ti2] a real count. [n1] The store counts what's on the shelves, [n1b] at the prices on the tags. [n2] Then it multiplies by the ratio, [n3] and that's the cost. [quo] [tq] Target says that it's, quote, [q1] "an averaging method that has been widely used in the retail industry due to [q2] its practicality." [ti3] It's practical. [mac] But an average can [ti4] hide things. [mc1] For years, Macy's used [mc1b] one average ratio for each department. [mc2] [mc2y] In 2024, it changed to a method that gives [mc2b] each item its own cost, [mc3] and it said that this was [mc3b] more accurate.
+So are these estimates good enough for year-end? [u1] For a quarterly report, [ti1] you can use either one. [u2] [u2b] An insurance claim, or a quick check of the records, is fine, too. [u3] But for annual statements, GAAP doesn't allow [u3b] the gross profit method, [u4] and it does allow [u4b] the retail method. [pas] The gross profit rate [ti5] is an old one, from [pas2] past years. [cut] What if the store cut its prices this year? [les] Then it [les2] earned less on each sale, more of each dollar was cost, and the estimate of what's left is [les3] too high. [cou] The retail method can use [ti2] a real count. [n1] The store counts what's on the shelves, [n1b] at the prices on the tags. [n2] Then it multiplies by the ratio, [n3] and that's the cost. [quo] So why do stores use it? [tq0] In its annual report, Target calls it, quote, [tq] [q1] "an averaging method that has been widely used in the retail industry due to [q2] its practicality." [ti3] In other words, it's practical. [mac] But an average can [ti4] hide things. [mc1] For years, Macy's used [mc1b] one average ratio for each department. [mc2] [mc2y] In 2024, it changed to a method that gives [mc2b] each item its own cost, [mc3] and it said that this was [mc3b] more accurate.
 
 ## The whole thing on one screen (recap)
 
@@ -337,4 +337,4 @@ Here it is on one screen. [z1] Goods available, less the goods that were sold, i
 
 ## Where to go next (outro)
 
-[links] So when a question gives you a percentage, find its base before you do anything else. [next] In the next video, we'll count everything, and see what to do when the count and the records disagree. [date] Have something to write on.
+[links] So when a question gives you a percentage, find its base before you do anything else. [next] In the next video, we'll count everything, and see what to do when the count and the records disagree.

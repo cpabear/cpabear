@@ -284,6 +284,12 @@ An entity must watch for events and circumstances that suggest an asset may be i
 
 An indicator does not mean the asset is impaired. It means the entity has to look harder. And the absence of indicators never excuses the **annual** test.
 
+<RealExample logos="kraft-heinz" title="Two write-downs in one quarter">
+
+Goodwill and a famous trademark can lose value together. In the fourth quarter of 2018, Kraft Heinz recorded impairment losses of about \$7.1 billion on goodwill, mostly in its U.S. Refrigerated and Canada Retail units, and about \$8.3 billion on other intangible assets, primarily the Kraft and Oscar Mayer trademarks ([earnings release, February 2019](https://www.sec.gov/Archives/edgar/data/1637459/000163745919000010/ex991-erq42018.htm)). Together, they came to \$15.4 billion. Neither kind of asset is amortized, so nothing had lowered these amounts a little each year before the tests found the loss.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-BAR-00455">
 
 Panda Industries, a public business entity, has goodwill in one of its reporting units. Throughout Year 2, the unit's revenue and cash flows met plan, its industry was stable, and Panda's share price rose. Panda's annual goodwill impairment test date is October 1. Which of the following does U.S. GAAP require for this goodwill in Year 2?
@@ -558,6 +564,26 @@ stack max=600000 Polar Inc., with $300,000 of goodwill
 - (hatch) 200000 $200,000 ;; Not recognized
 ```
 
+### The Order of the Tests {/* #the-order-of-the-tests */}
+
+Why does the order matter so much? Because a loss on another asset of the unit also lowers the carrying amount that the goodwill test starts from. Suppose Polar Inc.'s frozen dinner business, one reporting unit, has a trade name of \$200,000, goodwill of \$300,000, and other net assets of \$600,000, for a carrying amount of \$1,100,000. The trade name's fair value is now \$140,000, and the fair value of the whole unit is \$900,000.
+
+- **The right order.** The trade name is tested first, and its loss is \$200,000 - \$140,000 = \$60,000. The unit's carrying amount is now \$1,040,000, so the goodwill loss is \$1,040,000 - \$900,000 = \$140,000. The losses come to \$200,000, and the unit ends at \$900,000, its fair value.
+- **The wrong order.** If goodwill went first, its loss would be \$1,100,000 - \$900,000 = \$200,000. The trade name would then lose its \$60,000 as well, for \$260,000 in all, and the unit would end at \$840,000, which is \$60,000 less than it is worth.
+
+In the wrong order, goodwill has already paid for the drop in the trade name, and then the trade name pays for it again. So the other assets come first, whether their test is the indefinite-lived one or the one for long-lived assets, and goodwill is always last.
+
+```drawing
+id: FIG-BAR-01511
+# The wrong order counts $60,000 twice
+text: Polar Inc.'s frozen dinner unit is worth $900,000. In the right order, the trade name first and then goodwill, the unit is carried at $900,000 after the tests. With goodwill first, it would be carried at $840,000, which is $60,000 too low.
+stack max=900000 Trade name first: $900,000 left
+- green 900000 $900,000 ;; What the unit is worth
+stack max=900000 Goodwill first: $840,000 left
+- gray 840000 $840,000
+- (hatch) 60000 $60,000 ;; Too low
+```
+
 ### Market Capitalization and the Control Premium {/* #market-capitalization-and-the-control-premium */}
 
 <Picture name="share-price" />
@@ -622,6 +648,8 @@ Cr. Goodwill[a] 100,000
 ```
 
 A private company that elects the goodwill alternative may also elect not to recognize certain intangibles separately in a business combination, subsuming them into goodwill instead: customer-related intangibles that cannot be sold or licensed apart from the business, and noncompetition agreements. The link runs one way. A company that makes this intangibles election must also amortize goodwill, but a company that amortizes goodwill need not make the intangibles election.
+
+Suppose Grizzly Inc. pays \$1,100,000 for a business with \$400,000 of equipment and other net assets, a customer list worth \$100,000 that could be sold by itself, customer contracts worth \$90,000 that could not, and a noncompetition agreement worth \$30,000. Recognizing every asset leaves goodwill of \$480,000. With the intangibles election, the contracts and the agreement go into goodwill, which becomes \$480,000 + \$90,000 + \$30,000 = \$600,000, to be amortized over 10 years or less. The customer list stays apart, because Grizzly could sell or license it.
 
 <MultipleChoice id="MCQ-BAR-00461">
 

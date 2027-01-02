@@ -352,6 +352,26 @@ Cr. Sales Revenue[r] 43,500
 Cr. Refund Liability[l] 6,500
 ```
 
+If Polar then buys 400 units in the third quarter and 350 in the fourth, Bear recognizes \$90 for each of them and adds \$10 a unit to the refund liability. The year comes out this way:
+
+| Quarter | Units | Invoiced | Revenue | Added to the refund liability |
+| --- | --: | --: | --: | --: |
+| First | 150 | \$15,000 | \$15,000 | \$0 |
+| Second | 500 | 50,000 | 43,500 | 6,500 |
+| Third | 400 | 40,000 | 36,000 | 4,000 |
+| Fourth | 350 | 35,000 | 31,500 | 3,500 |
+| **Year** | **1,400** | **\$140,000** | **\$126,000** | **\$14,000** |
+
+The total is a good check: 1,400 units at the \$90 that Bear really keeps is \$126,000. When Bear pays the rebate, it uses up the liability. The payment is not an expense, and it does not reduce revenue a second time:
+
+```journal
+After year-end
+Dr. Refund Liability[l] 14,000
+Cr. Cash[a] 14,000
+```
+
+The catch-up can also go the other way. If a seller has been recording the lower price and then stops expecting the customer to earn the rebate, the refund liability for the units already sold goes back into revenue in that quarter.
+
 <MultipleChoice id="MCQ-BAR-00510">
 
 Kodiak Corp. sells Grizzly Inc. a part for \$200 a unit, or \$180 for every unit bought in the calendar year if Grizzly buys more than 5,000. In the first quarter, Grizzly bought 1,000 units, and Kodiak, expecting it to pass 5,000, recognized revenue at \$180 a unit and a refund liability. In the second quarter, Grizzly bought 2,000. Kodiak now expects only 4,000 for the year, and it is probable that a significant reversal will not occur at \$200 a unit. What amount of revenue should Kodiak recognize for the second quarter?
@@ -383,6 +403,18 @@ table Units | Before | Second quarter
 ```
 
 </MultipleChoice>
+
+#### Other Promises That Change the Price {/* #other-promises-that-change-the-price */}
+
+A contract rarely uses the words "variable consideration". Look for any promise that could leave the seller with less, or more, than the invoice says:
+
+| Promise in the contract | What the seller does |
+| --- | --- |
+| A penalty for late delivery, or a credit for poor service | Takes the amount it expects to give up off the transaction price. It is less revenue, not an expense |
+| A price match: if the price falls soon after the sale, the customer gets the difference back | Takes the expected refunds off revenue and records a refund liability |
+| A right to return the goods | Recognizes revenue only for the goods it expects the customer to keep, and records a refund liability for the rest |
+
+Suppose Kodiak Corp. agrees to build a cooler for Grizzly Inc. for \$50,000, less \$1,000 for each day that it is late. Kodiak expects to be four days late, and the constraint does not reduce the amount further. The transaction price is \$50,000 - \$4,000 = \$46,000. If Kodiak then finishes on time, the other \$4,000 becomes revenue when the estimate changes, like any other update.
 
 ### Example: Bear Co. Performance Bonus {/* #example-bear-co-performance-bonus */}
 
@@ -985,6 +1017,33 @@ small The change raises the price from $3,000,000 to $3,900,000.
 
 </MultipleChoice>
 
+#### Example: Grizzly Inc. Adds a Cold Room {/* #example-grizzly-inc-adds-a-cold-room */}
+
+<Picture name="ice-cream" />
+
+In Year 1, Grizzly Inc. starts to build an ice cream factory for a customer, at a fixed price of \$500,000 and an expected cost of \$400,000. The factory is one performance obligation, satisfied over time, and Grizzly measures its progress by cost. By the end of Year 1, it has spent \$200,000, so it has recognized 50% of the price, or \$250,000.
+
+Early in Year 2, the customer adds a cold room, which raises the price to \$660,000 and the expected cost to \$500,000. The cold room is part of the same building, so the work that is left is not distinct from the work already done, and the change belongs to the existing contract. On that day, before any more work is done, Grizzly measures its progress again:
+
+| | Before the change | After the change |
+| --- | --: | --: |
+| Price | \$500,000 | \$660,000 |
+| Expected total cost | \$400,000 | \$500,000 |
+| Cost to date | \$200,000 | \$200,000 |
+| Progress | 50% | 40% |
+| **Revenue to date** | **\$250,000** | **\$264,000** |
+
+- **Catch-up:** \$264,000 - \$250,000 = **\$14,000**, recognized on the date of the change.
+- **Year 2 in all:** by December 31, Year 2, cost to date is \$350,000, or 70% of the job. Revenue to date is 70% × \$660,000 = \$462,000, so Year 2 revenue is \$462,000 - \$250,000 = **\$212,000**, which includes the catch-up.
+
+```journal
+Date of the change
+Dr. Contract Asset[a] 14,000
+Cr. Construction Revenue[r] 14,000
+```
+
+The same work is now a smaller part of a bigger job, yet revenue to date rises, because the price grew by 32% and the expected cost by only 25%. If the cost had grown faster than the price, the catch-up would have reduced revenue. Either way, Grizzly does not go back and change Year 1.
+
 ### Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
 
 <Picture name="projector" />
@@ -1317,6 +1376,84 @@ small In thousands. The contract liability fell from $4,800 to $4,250.
 
 </MultipleChoice>
 
+### Every Sale Leaves a Second Mark {/* #every-sale-leaves-a-second-mark */}
+
+<Picture name="statement-detective" />
+
+Revenue never moves alone. A sale also changes receivables, cash, or a contract liability, so once you know how a company bills its customers, you know where the second mark should be, and what it looks like when something is wrong:
+
+| How the company bills | A sale moves | A warning sign |
+| --- | --- | --- |
+| When it ships | Receivables up | Receivables and DSO rise, and orders do not |
+| In advance, for a period of service | Contract liability down | The contract liability falls, and billings stay flat |
+
+Suppose that two companies both report fourth-quarter revenue of \$540,000, up from \$405,000 in the third quarter, and that both are wrong.
+
+**Kodiak Corp. bills when it ships.** It shipped 41 orders, one more than the quarter before, but its receivables rose from \$178,000 to \$313,000 and its DSO from 40 days to 53. Two invoices from the last week of December explain all of it. One is for \$75,000 of goods that shipped on January 4, which is a cutoff error. The other is for \$60,000 of goods that the customer never ordered, so there is no contract. All of these goods, which cost 60% of their price, still belong to Kodiak on December 31, so the correction needs a second entry to bring them back:
+
+```journal
+To reverse the two sales
+Dr. Sales Revenue[r] 135,000
+Cr. Accounts Receivable[a] 135,000
+```
+
+```journal
+To bring back the goods
+Dr. Inventory[a] 81,000
+Cr. Cost of Goods Sold[x] 81,000
+```
+
+Income before tax falls by \$135,000 - \$81,000 = \$54,000, not by the whole \$135,000. With revenue of \$405,000 and receivables of \$178,000, DSO is back to 40 days.
+
+**Grizzly Inc. bills a year ahead.** Its billings stayed at \$410,000 and its receivables did not move, so DSO shows nothing. The contract liability does: \$805,000 + \$410,000 of billings - \$540,000 of revenue = \$675,000, a fall of \$130,000. The contracts show why. On October 1, Grizzly sold one-year plans for \$180,000 and recorded the whole amount as revenue, although it had earned only three months of it by year-end:
+
+```journal
+To defer nine months of service
+Dr. Service Revenue[r] 135,000
+Cr. Contract Liability[l] 135,000
+```
+
+Corrected, revenue is \$405,000, and the contract liability is \$810,000, close to where it started.
+
+```drawing
+id: FIG-BAR-01503
+# Three months are earned, and nine are still owed
+text: Plans sold on October 1 for $180,000. By December 31, $45,000 is earned, for three months. The other $135,000, for nine months, is a contract liability.
+stack max=180000 One-year plans sold on October 1 for $180,000
+- green 45000 $45,000 ;; Earned by December 31
+- (hatch) 135000 __$135,000__ ;; Contract liability
+```
+
+A rise in DSO does not say which error it is, or that there is one. Goods may have been billed too early. Distributors may have been sent more than they can sell soon (**channel stuffing**). A **side agreement** may let the customer pay later or send the goods back. Or a good December may have brought real sales that nobody has had time to collect. The documents decide.
+
+<RealExample logos="under-armour" title="Growth taken from the next quarter">
+
+Sales can also move from one quarter to another without any entry being wrong. In 2021, the [SEC found](https://www.sec.gov/newsroom/press-releases/2021-78) that Under Armour had asked customers to take orders early that they had wanted in the next quarter. It did this for six quarters in a row, from the third quarter of 2015 through the end of 2016, for about \$408 million of orders in all. Each order that moved up was missing from the quarter after, and investors were not told. The [SEC's order](https://www.sec.gov/files/litigation/admin/2021/33-10940.pdf) made no finding that the revenue was recorded wrongly. Under Armour paid \$9 million without admitting or denying the findings. One test that looks for this compares the delivery date the customer first asked for with the date the goods shipped.
+
+```drawing
+id: FIG-BAR-01504
+# The last quarter moved up the most
+text: Orders that Under Armour moved up, in millions of dollars. 2015: $45 in the third quarter and $99 in the fourth. 2016: $17.5 in the first, $10 in the second, $65 in the third, and $172 in the fourth.
+columns h=340 $
+- gray Q3 2015 | 45
+- gray Q4 2015 | 99
+- gray Q1 2016 | 17.5
+- gray Q2 2016 | 10
+- gray Q3 2016 | 65
+- green Q4 2016 | 172
+small Orders moved up, in millions
+[phone]
+table Quarter | Orders moved up, in millions
+- Q3 2015 | $45
+- Q4 2015 | 99
+- Q1 2016 | 17.5
+- Q2 2016 | 10
+- Q3 2016 | 65
+- Q4 2016 | __172__
+```
+
+</RealExample>
+
 ### Reading Credit Memos After Year-End {/* #reading-credit-memos-after-year-end */}
 
 <Picture name="january-returns" />
@@ -1351,6 +1488,70 @@ By what amount is Polar's Year 1 revenue overstated?
 The January credit memos are evidence about December. The \$120,000 of goods shipped without an order never had a contract, so that revenue is reversed. The side letter gave the distributor a right to return unsold goods, which makes the consideration variable, and because Polar has no basis for estimating such returns, the constraint excludes the \$80,000 of revenue. The \$40,000 of standard returns fell within Polar's year-end estimate, so they need no adjustment. Revenue is overstated by \$120,000 + \$80,000 = \$200,000.
 
 </MultipleChoice>
+
+### Example: Five Sales That the Data Flagged {/* #example-five-sales-that-the-data-flagged */}
+
+A flag says where to look. Only the contract says how much of the sale is revenue. Black Bear Inc. makes camping gear. Its fourth-quarter revenue was \$2,500,000, up 25% from \$2,000,000, while its orders went from 500 to 503. The data flagged five sales, recorded at \$600,000 in all. For each one, open the contract and ask two things: did the customer control the goods on December 31, and how much of the price had Black Bear earned by then?
+
+**Canoes: \$100,000, billed and not shipped.** Goods in the seller's own warehouse can already be sold. This is a **bill-and-hold** arrangement, and it is a sale only if all four of these are true:
+
+1. There is a real reason for it, such as a request from the customer.
+2. The goods are set apart as the customer's.
+3. They are ready to ship.
+4. The seller cannot use them or send them to anyone else.
+
+A summer camp asked Black Bear to keep 50 canoes, at \$2,000 each, until its boathouse is ready. Each canoe has the camp's name on it and could ship today, and nobody else can have it. All \$100,000 is revenue. (If part of the price pays for storing the canoes, that part is a second promise, recognized over the months of storage.)
+
+**Tents: \$80,000, billed and not shipped.** A chain of stores asked Black Bear to hold 400 tents until spring. These tents are on a shelf with all the others, with no names on them, and Black Bear has been sending some to other customers. The second and fourth tests fail, and one failure is enough. Revenue is \$0.
+
+```drawing
+id: FIG-BAR-01505
+# Both are billed, and only one is sold
+text: Two sales that are billed and still in the warehouse. The 50 canoes are set apart for the camp, and nobody else can have them, so they are sold. The 400 tents have no names on them, and some went to other customers, so they are not sold.
+buckets h=230
+- ![canoe-rack] 50 canoes
+  - Set apart for the camp
+  - Nobody else can have them
+  - __Sold__
+- ![tent-count] 400 tents
+  - No names on them
+  - Some went to other customers
+  - __=yellow Not sold__
+```
+
+**Sleeping bags: \$100,000, shipped and not paid for.** Black Bear sent 800 bags, at \$125 each, to a store that pays only after it sells a bag and can send back the rest. That is a **consignment**: the store holds the goods, but Black Bear still controls them. The store had sold 320 by December 31, so revenue is 320 × \$125 = \$40,000, and the other 480 bags are still in Black Bear's inventory.
+
+**Water slide: \$200,000, the largest sale by far.** A campground received it on December 12, but the contract lets it reject the slide unless 200 people an hour can use it on the campground's own hill. Black Bear could not run that test in its factory, so acceptance is not a formality. The campground accepted on January 9. Revenue this year is \$0, and all \$200,000 belongs to next year.
+
+**The company's name: \$120,000, and no goods at all.** On September 1, a clothing company paid for the right to put Black Bear's name on its jackets for two years. A name is symbolic IP, so its revenue comes in over time: \$120,000 ÷ 24 = \$5,000 a month, or \$20,000 for four months. The cash has arrived, so the other \$100,000 is a contract liability.
+
+| Sale | Recorded | Revenue this year | Comes out |
+| --- | --: | --: | --: |
+| Canoes | \$100,000 | \$100,000 | \$0 |
+| Tents | 80,000 | 0 | 80,000 |
+| Sleeping bags | 100,000 | 40,000 | 60,000 |
+| Water slide | 200,000 | 0 | 200,000 |
+| The company's name | 120,000 | 20,000 | 100,000 |
+| **Total** | **\$600,000** | **\$160,000** | **\$440,000** |
+
+Only the license was paid for, so the \$340,000 for the tents, the sleeping bags, and the slide comes out of receivables, and the \$100,000 for the license goes to a contract liability. The goods cost 60% of their price, and 60% of \$340,000 is \$204,000:
+
+```journal
+To correct revenue
+Dr. Revenue[r] 440,000
+Cr. Accounts Receivable[a] 340,000
+Cr. Contract Liability[l] 100,000
+```
+
+```journal
+To bring back the goods
+Dr. Inventory[a] 204,000
+Cr. Cost of Goods Sold[x] 204,000
+```
+
+Income before tax falls by \$440,000 - \$204,000 = \$236,000. The quarter's revenue is now \$2,500,000 - \$440,000 = \$2,060,000, which is 3% more than the third quarter's and in line with its orders. That last look back at the data is worth the time: if the corrected figure still did not fit, something else would be wrong.
+
+People slip here in three ways. They take out every sale that was flagged, although the canoes were fine. They take out a whole sale when part of it was earned, as with the sleeping bags and the license. Or they correct revenue and forget the inventory and the cost of goods sold.
 
 ---
 
@@ -1426,6 +1627,105 @@ stack max=900000 Step 5: the equipment is 40% complete
 ```
 
 </MultipleChoice>
+
+### What One Clause Can Change {/* #what-one-clause-can-change */}
+
+Each line of a contract answers one question of the model, so read it with the questions in mind:
+
+| What to read | What it decides |
+| --- | --- |
+| The list of promises, and how they depend on each other | How many performance obligations there are |
+| The fixed price, bonuses, penalties, and rebates | The transaction price |
+| What the seller charges when it sells each item alone (from its price lists and invoices, not the contract) | How the price is divided |
+| What the customer owes if it cancels | Whether custom work is recognized over time |
+| The dates, and the progress so far | How much belongs in this period |
+| When each payment is due, and on what conditions | Whether the seller reports a receivable, a contract asset, or a contract liability |
+
+The line about canceling is easy to skip, and it can move the most revenue. Go back to Bear's contract with Polar, and suppose that Polar could cancel and owe nothing until the equipment is delivered. The equipment still has no alternative use to Bear, but Bear no longer has a right to payment for its work to date. No over-time criterion is met, so the whole \$412,000 waits for delivery, and at 50% complete Bear has recognized nothing instead of \$206,000.
+
+The amount matters, too. A right to payment counts only if it would pay Bear for the work done so far at something close to its selling price, which means its costs plus a reasonable profit. A contract that gives back only Bear's costs does not meet the criterion.
+
+```drawing
+id: FIG-BAR-01506
+# The same work, and one clause that is different
+text: The equipment is half finished, and its price is $412,000. If Polar has to pay for work to date, $206,000 is revenue now and $206,000 comes later. If Polar owes nothing until delivery, all $412,000 waits for delivery.
+stack max=412000 Polar pays for work to date
+- green 206000 $206,000 ;; Revenue now
+- (hatch) 206000 $206,000 ;; Later
+stack max=412000 Polar owes nothing until delivery
+- (hatch) 412000 __=yellow $412,000__ ;; All of it waits for delivery
+```
+
+The payment line decides where the other side of the entry goes. Under the original contract, Bear recorded a contract asset of \$206,000, because it had earned that amount and could not bill it yet. Suppose the contract also lets Bear bill half of the fixed price, \$310,000, once the equipment is half complete, and that nothing else has to happen before the payment is due. The bill is a receivable. It first uses up the contract asset, and the rest is a contract liability, because Bear has billed more than it has earned:
+
+```journal
+Bill for half of the fixed price
+Dr. Accounts Receivable[a] 310,000
+Cr. Contract Asset[a] 206,000
+Cr. Contract Liability[l] 104,000
+```
+
+The bill adds no revenue. Revenue came from the work, and the bill only changes what Polar owes.
+
+### Example: Machines, Software, and a Name in One Contract {/* #example-machines-software-and-a-name-in-one-contract */}
+
+<Picture name="ice-cream-machine" />
+
+Bear Co. makes ice cream, and Panda Industries wants to open shops that sell it. On January 1, Year 1, they sign one contract at \$216,000 plus 5% of the shops' sales. Panda gets 60 ice cream machines, delivered during Year 1, a four-year license to the software that runs the shops, and the right to put the Bear Co. name on them for four years. Panda could use each of the three without the others, so there are three performance obligations.
+
+The standalone selling prices add up to \$240,000, so Panda pays 90% of them, and every promise takes its share of the 10% discount. The royalty stays out of that computation. It relates to the name alone, and Bear charges any other shop \$80,000 plus the same 5% for the name.
+
+| Promise | SSP | Allocated price | When it is earned |
+| --- | --: | --: | --- |
+| 60 machines | \$120,000 | \$108,000 | \$1,800 as each one is delivered |
+| Software license (functional IP) | \$40,000 | \$36,000 | At once, when Panda can first use it |
+| The name (symbolic IP) | \$80,000 | \$72,000 | \$18,000 a year for four years |
+| **Total** | **\$240,000** | **\$216,000** | |
+
+Panda can use the software on January 1, so Bear recognizes its \$36,000 that day, even though the license lasts four years. Under the contract, though, Panda owes nothing for the software until 30 machines have arrived. Bear's right to the money depends on its own next delivery, and not only on time, so it is a contract asset rather than a receivable:
+
+```journal
+Jan 1, Year 1
+Dr. Contract Asset[a] 36,000
+Cr. License Revenue[r] 36,000
+```
+
+On March 31, Bear delivers the first 30 machines, and Panda now owes for them and for the software. The contract asset becomes a receivable, and the machines are 30 × \$1,800 = \$54,000 of revenue:
+
+```journal
+Mar 31, Year 1
+Dr. Accounts Receivable[a] 90,000
+Cr. Contract Asset[a] 36,000
+Cr. Sales Revenue[r] 54,000
+```
+
+By December 31, all 60 machines have been delivered, and the shops have sold \$300,000 of ice cream. Year 1 revenue is:
+
+- **Machines:** 60 × \$1,800 = \$108,000
+- **Software:** \$36,000
+- **The name:** \$72,000 / 4 = \$18,000
+- **Royalty:** \$300,000 × 5% = \$15,000
+- **Total:** **\$177,000**
+
+Each later year gets \$18,000 for the name and 5% of that year's sales, recorded as the sales happen.
+
+```drawing
+id: FIG-BAR-01512
+# Three-quarters of the price is earned in Year 1
+text: The $216,000 that Bear Co. earns on its contract with Panda Industries, by year and without the royalty. Year 1 has $108,000 for the machines, $36,000 for the software, and $18,000 for the name, or $162,000. Years 2, 3, and 4 have $18,000 each, for the name.
+columns h=360 $
+- Year 1: machines, // software, and name | 162000
+- green Year 2: // name | 18000
+- green Year 3: // name | 18000
+- green Year 4: // name | 18000
+[phone]
+columns h=340 $
+- Year 1 | 162000
+- green Year 2 | 18000
+- green Year 3 | 18000
+- green Year 4 | 18000
+small After Year 1, only the name is left
+```
 
 ---
 

@@ -26,13 +26,13 @@ cards h=250
 [left 34]
 image truck-sale 1:1 w=450
 [right]
-table Kodiak Corp. | Answer 1 | Answer 2
+table __@tr0 Kodiak Corp.__ | Without the gain | With it
 - @tr1 From the shops | $95,000 | $95,000
 - @tr2 From the truck | @q1! | @q2! 20,000
 - (double) @q1! Operating income | @q1! ((@q1+0.5=black $95,000)) | @q2! ((@q2+0.5=black $115,000))
 ```
 
-An income statement shows [ti1] what a company earned in a year, and there are two ways to lay it out. [one] Single-step has one subtraction. [many] Multiple-step stops on the way, to show you more. [al] GAAP allows both, and the exam can ask about either one. [real] Real companies use both, too. [xo] ExxonMobil puts everything in, and takes everything out, [xo2] with one subtraction. [lu] lululemon, which sells sports clothes, stops at [lu2] gross profit, [ti2] and again at [lu3] operating income. [tr] That second stop is where people lose points. Say that Kodiak Corp. sells bicycles. [tr1] After all the costs of running its shops, it has $95,000 left. [tr2] It also sold an old truck, at a gain of $20,000. So what's its [ti3] operating income? [q1] $95,000, [q2] or $115,000? [title] In this video, we'll look at [four net] what goes on the statement, and how. We'll build it [single multi] both ways from the same numbers, and find out [place] where that gain belongs. Then come [sales] net sales and shipping, [rare] a loss that hardly ever happens, and [inside] a new note that opens up the expenses.
+An income statement shows [ti1] what a company earned in a year, and there are two ways to lay it out. [one] Single-step has one subtraction. [many] Multiple-step stops on the way, to show you more. [al] GAAP allows both, and the exam can ask about either one. [real] Real companies use both, too. [xo] ExxonMobil puts everything in, and takes everything out, [xo2] with one subtraction. [lu] lululemon, which sells sports clothes, stops at [lu2] gross profit, [ti2] and again at [lu3] operating income. [tr] That second stop, [ti3] operating income, is what the company earned by running its business. It's also where people lose points. Say that [tr0] Kodiak Corp. sells bicycles. [tr1] After all the costs of running its shops, it has $95,000 left. [tr2] It also sold an old truck, at a gain of $20,000. So is its operating income [q1] $95,000, [q2] or $115,000? [title] In this video, we'll look at [four net] what goes on the statement, and how. We'll build it [single multi] both ways from the same numbers, and find out [place] where that gain belongs. Then come [sales] net sales and shipping, [rare] a loss that hardly ever happens, and [inside] a new note that opens up the expenses.
 
 ## Four kinds of items (four)
 
@@ -62,15 +62,15 @@ table tight Credits |
 table tight Debits |
 - @d1 Cost of goods sold | $360,000
 - @d2 Selling expenses | 85,000
-- @d2 Administrative expenses | 60,000
+- @d2b Administrative expenses | 60,000
 - @d3 Interest expense | 12,000
-- @d3 Loss on investments | 8,000
+- @d3b Loss on investments | 8,000
 - @d4 Income tax expense | 25,000
 [full]
-eq @ni $625,000 - $550,000 | = ((@ni+1.6 $75,000)) of net income
+eq @ni __@ni+0.3 $625,000__ - __@nib $550,000__ | = ((@nic $75,000)) of net income
 ```
 
-Everything on the statement is [ti1] one of four things. [f1] Revenues, which for Kodiak means selling bicycles, [f2] and expenses, which is what it costs to do that. [f3] Gains, such as selling a truck for more than it's carried at, [f4] and losses, such as settling a lawsuit. [f5] The first two come from the main business, [f6] and the other two happen on the side. [xc] When does a cost become an expense? When it's [ti3] used up. Until then, it's an asset. [xc1] Insurance that's paid in advance becomes insurance expense, a month at a time. [xc2] A bicycle is inventory until somebody buys it, and then it's cost of goods sold. [xc3] And a truck wears out a little every year, which is depreciation. [xc4] The day that you paid doesn't matter. [tb] Now, here's the part of Kodiak's trial balance that we need [ti2] for this year's statement. [cr] There are its sales, [cr2] a little interest, [cr3] and the gain on the truck. [d1] Then what the bicycles cost, [d2] the costs of selling them and running the company, [d3] interest, a loss on some investments, [d4] and income tax. [ni] Take one from the other, and Kodiak earned $75,000. Both ways have to end there.
+Everything on the statement is [ti1] one of four things. [f1] Revenues, which for Kodiak means selling bicycles, [f2] and expenses, which is what it costs to do that. [f3] Gains, such as selling a truck for more than its value on the books, [f4] and losses, such as settling a lawsuit. [f5] The first two come from the main business, [f6] and the other two happen on the side. [xc] When does a cost become an expense? When it's [ti3] used up. Until then, it's an asset. [xc1] Insurance that's paid in advance becomes insurance expense, a month at a time. [xc2] A bicycle is inventory until somebody buys it, and then it's cost of goods sold. [xc3] And a truck wears out a little every year, which is depreciation. [xc4] The day that you paid doesn't matter. [tb] Now, here's the part of Kodiak's trial balance that we need [ti2] for this year's statement. [cr] There are its sales, [cr2] a little interest, [cr3] and the gain on the truck. [d1] Then what the bicycles cost, [d2] the costs of selling them [d2b] and of running the company, [d3] interest, [d3b] a loss on some investments, [d4] and income tax. [ni] The credits come to $625,000, [nib] and the debits come to $550,000. Take one from the other, and Kodiak earned [nic] $75,000. Both ways have to end there.
 
 ## Two lines, or one (net)
 
@@ -82,8 +82,8 @@ table tight Selling bicycles |
 - @b2 Cost of goods sold | (360,000)
 text @b3 That is __@b3+0.3* gross__
 [right]
-stack max=35 Selling the truck for $35,000
-- @t1 gray 15 $15,000 ;; Carrying amount
+stack max=35 Selling the truck for __@t0 $35,000__
+- @t1 gray 15 __@t1+0.4 $15,000__ ;; Carrying amount
 - @t2 green 20 __@t2+0.6 $20,000__ ;; Gain
 text @t3 One line: that is __@t3+0.8* net__
 --- @en
@@ -104,7 +104,7 @@ list plain
 - @pr3 What counts is the gain, __@pr3+0.8* $20,000__
 ```
 
-Those pairs also look different on the page. [b1] When Kodiak sells bicycles, it shows the whole sale, [b2] and the whole cost. [b3] That's gross. [t1] But it sold the truck for $35,000, and the books carried it at 15. [t2] That's a gain of $20,000, [ti1] and it's all you'll see. [t3] One line, and that's net. [en] In the entry, [e1] debit cash. [e2] Take off the truck's depreciation, [e3] and take off its cost. [e4] The gain is [ti2] what's left. There's no revenue, and no cost of trucks sold. [pr] So watch out for this one on the exam. [pr1] A list says "proceeds from selling equipment," and asks for total revenues and gains. [pr2] Proceeds are just cash, [ti3] and they aren't income. [pr3] Only the gain counts.
+The main business and the side items also look different on the page. [b1] When Kodiak sells bicycles, it shows the whole sale, [b2] and the whole cost. [b3] That's gross. But it sold the truck [t0] for $35,000, and its carrying amount, the value on the books, [t1] was $15,000. [t2] That's a gain of $20,000, [ti1] and it's all you'll see. [t3] One line, and that's net. [en] In the entry, [e1] debit cash for the $35,000. [e2] Take off the truck's depreciation, $45,000, [e3] and take off its cost, $60,000. [e4] The gain is [ti2] what's left, $20,000. There's no revenue, and no cost of trucks sold. [pr] So watch out for this one on the exam. [pr1] A list says "proceeds from selling equipment," and asks for total revenues and gains. [pr2] Proceeds are just cash, [ti3] and they aren't income. [pr3] Only the gain counts.
 
 ## Single-step (single)
 
@@ -113,16 +113,16 @@ Those pairs also look different on the page. [b1] When Kodiak sells bicycles, it
 [left 47]
 table tight Revenues and gains |
 - @s1 Sales revenue | $600,000
-- @s1 Interest revenue | 5,000
-- @s1 Gain on sale of truck | 20,000
+- @s1b Interest revenue | 5,000
+- @s1c Gain on sale of truck | 20,000
 - (total) @t1 Total | __@t1+0.4 $625,000__
 [right]
 table tight Expenses and losses |
 - @s2 Cost of goods sold | $360,000
-- @s2 Selling expenses | 85,000
-- @s2 Administrative expenses | 60,000
-- @s2 Interest expense | 12,000
-- @s2 Loss on investments | 8,000
+- @s2b Selling expenses | 85,000
+- @s2c Administrative expenses | 60,000
+- @s2d Interest expense | 12,000
+- @s2e Loss on investments | 8,000
 - (total) @t2 Total | __@t2+0.4 $525,000__
 --- @pre
 # Then __@ti3 one subtraction__, and tax
@@ -143,7 +143,7 @@ text @x4 There is __@x4+0.4=yellow* no gross profit__, and __@x5=yellow* no oper
 small Rounded, from ExxonMobil's Form 10-K for 2025
 ```
 
-Now build it the short way. [s1] Put all the revenues and gains together. [t1] That's $625,000. [s2] Put all the expenses and losses together, except for income tax. [t2] That's $525,000. So there are [ti1] two totals. [pre] Then you [ti3] subtract once, [pb] and that's $100,000 before tax. That one subtraction is the single step. [tax] Income tax gets a line of its own, $25,000, [nt] and there's our $75,000. [ex] ExxonMobil's statement [ti2] works like that. [x1] In 2025, everything that came in was $332 billion. [x2] Everything that it took out, from crude oil to interest, was 291. [x3] That leaves [x3b] $41 billion, before income taxes. It's quick to read. [x4] But there's no gross profit, [x5] and no operating income, so you can't see at a glance what the main business made.
+Now build it the short way. Put all the revenues and gains together: [s1] the bicycles, [s1b] the interest, [s1c] and the truck. [t1] That's $625,000. Then put all the expenses and losses together, except for income tax: [s2] what the bicycles cost, [s2b] selling, [s2c] administration, [s2d] interest, [s2e] and the loss on investments. [t2] That's $525,000. So there are [ti1] two totals. [pre] Then you [ti3] subtract once, [pb] and that's $100,000 before tax. That one subtraction is the single step. [tax] Income tax gets a line of its own, $25,000, [nt] and there's our $75,000. [ex] ExxonMobil's statement [ti2] works like that. [x1] In 2025, everything that came in was $332 billion. [x2] Everything that it took out, from crude oil to interest, was $291 billion. [x3] That leaves [x3b] $41 billion, before income taxes. It's quick to read. [x4] But there's no gross profit, [x5] and no operating income, so you can't see at a glance what the main business made.
 
 ## Multiple-step (multi)
 
@@ -181,23 +181,30 @@ bridge h=430 $
 small In billions, rounded, from lululemon's Form 10-K for fiscal 2025
 ```
 
-Now the long way, which the exam asks about more often. [m1] Start with sales, [m2] and take off only what the bicycles cost. [gp] That's gross profit, $240,000. [m3] Then take off selling [m4] and administrative expenses. [m5] And here's the truck. The gain goes in this part, and I'll show you why in a minute. [oi] So [ti1] operating income is $115,000. [ha] From there on, it's [ti2] everything else. [o1] Interest that Kodiak earned, [o2] interest that it paid, [o3] and the loss on its investments. [pt] That brings us to $100,000 before tax, the same as before. [tx] Take off the tax, [nn] and it's $75,000 again. Only the stops are different. [ll] lululemon's statement shows what [ti3] those stops are for. In fiscal 2025, it sold $11.1 billion. [l1] The clothes cost 4.8, [l2] so it kept 6.3, or 57 cents of every dollar. That's what it makes on the clothes. [l3] Running the business took 4.1, [l4] and left 2.2. That's what it makes as a business. [l5] Then came tax and a few other items, [l6] and net income was $1.6 billion.
+Now the long way, which the exam asks about more often. [m1] Start with sales, [m2] and take off only what the bicycles cost. [gp] That's gross profit, $240,000. [m3] Then take off selling [m4] and administrative expenses. [m5] And here's the truck. The gain goes in this part, and I'll show you why in a minute. [oi] So [ti1] operating income is $115,000. [ha] From there on, it's [ti2] everything else. [o1] Interest that Kodiak earned, [o2] interest that it paid, [o3] and the loss on its investments. [pt] That brings us to $100,000 before tax, the same as before. [tx] Take off the tax, [nn] and it's $75,000 again. Only the stops are different. [ll] lululemon's statement shows what [ti3] those stops are for. In fiscal 2025, it sold $11.1 billion. [l1] The clothes cost $4.8 billion, [l2] so it kept $6.3 billion, more than half. That's what it makes on the clothes. [l3] Running the business took $4.1 billion, [l4] and left $2.2 billion. That's what it makes as a business. [l5] Then came tax and a few other items, [l6] and net income was $1.6 billion.
 
 ## Where the gain goes (place)
 
 ```screen
 # Equipment gains are __@ti1 operating__
-buckets
-- @up __@up+0.3* In operating income__ ;; Whenever it is shown
+buckets h=180
+- @up ![truck-sale] __@up+0.3* In operating income__ ;; Whenever it is shown
   - @u1 Selling __@u1+0.8 property, plant, // and equipment__, at a gain or loss
   - @u2 Impairment of an asset // that it __@u2+0.8 still uses__
-- @dn __@dn+0.3=yellow* Below it__ ;; The usual other items
+- @dn ![shares] __@dn+0.3=yellow* Below it__ ;; The usual other items
   - @n1 __@n1+0.2 Interest__ and dividends
   - @n2 Gains and losses on __@n2+0.6 investments__
+--- @why
+# The gain __@w4 corrects old depreciation__
+stack max=45 Depreciation of the truck, over the years
+- @w1 gray 45 __@w1+0.6 $45,000__ ;; Operating expense
+stack max=45 What it really lost: __@w2 $60,000 - $35,000__
+- @w2b gray 25 __@w2b+0.4 $25,000__ ;; Cost, less the sale price
+- @w3 green 20 __@w3+0.6* $20,000__ ;; The gain
 --- @an
 # Leave it out, and __@ti2=yellow only one line looks wrong__
 table Kodiak Corp., Year 2 | Gain below | Gain inside
-- @a1 Operating income | $95,000 | ((@a1+1.4 $115,000))
+- @a1 Operating income | ((@a1b=black $95,000)) | ((@a1+1.4 $115,000))
 - @a2 Income before income taxes | $100,000 | $100,000
 - @a3 Net income | $75,000 | $75,000
 text @a4 Net income __@a4+0.4=yellow* will not show you the mistake__
@@ -210,7 +217,7 @@ table | It takes you to
 - @od4 __@od4+0.3 Discontinued operations__, net of tax | @o4b! __@o4b+0.2* Net income__
 ```
 
-Why was the truck up there? Because GAAP says so. [up] If a statement shows operating income, two things have to be inside it. [u1] One is [ti1] a gain or loss on selling property, plant, and equipment. [u2] The other is an impairment loss on something that the company still uses. [dn] What usually goes below [n1] is interest and dividends, [n2] and gains and losses on investments. [an] So here's the answer from the start of this video. [a1] It's $115,000. If you said 95, you left out the gain, and you're not alone. [a2] Look at what the mistake does. Income before tax is the same either way, [a3] and so is net income. [ti2] [a4] The bottom of the statement won't tell you that something's wrong. [od] For the exam, know [ti3] the order. [od1] Net sales, less cost of goods sold, gives you [o1b] gross profit. [od2] Then operating expenses, [od2c] and any gain or loss on equipment, take you to [o2b] operating income. [od3] Next come interest, investments, and income tax, and that's [o3b] income from continuing operations. [od4] If there are any discontinued operations, they're last, [o4b] just before net income.
+Why was the truck up there? Because GAAP says so. [up] If a statement shows operating income, two things have to be inside it. [u1] One is [ti1] a gain or loss on selling property, plant, and equipment. [u2] The other is an impairment loss, which is a write-down, on something that the company still uses. [dn] What usually goes below [n1] is interest and dividends, [n2] and gains and losses on investments. [why] The truck's place makes sense, too. [w1] Over the years, Kodiak took $45,000 of depreciation on it, and that was an operating expense. [w2] But the truck cost $60,000, and it sold for $35,000. [w2b] So it really lost only $25,000. [w3] The gain is the other $20,000. [w4] It corrects the old depreciation, so it goes in the same part. [an] So here's the answer from the start of this video. [a1] It's $115,000. If you said [a1b] $95,000, you left out the gain, and you're not alone. [a2] Look at what the mistake does. Income before tax is the same either way, [a3] and so is net income. [ti2] [a4] The bottom of the statement won't tell you that something's wrong. [od] For the exam, know [ti3] the order. [od1] Net sales, less cost of goods sold, gives you [o1b] gross profit. [od2] Then operating expenses, [od2c] and any gain or loss on equipment, take you to [o2b] operating income. [od3] Next come interest, investments, and income tax, and that's [o3b] income from continuing operations. [od4] And if the company let go of a whole business, there are discontinued operations. They're last, [o4b] just before net income.
 
 ## Net sales and shipping (sales)
 
@@ -234,9 +241,9 @@ svg h=400
 <g data-at="fo2"><text x="1105" y="270" text-anchor="middle" hl="fo2+0.3">Selling expense</text></g>
 </svg>
 --- @mx
-# Freight-out __@ti4=yellow in the wrong place__
+# __@mx1=yellow $9,000__ of freight-out __@ti4=yellow in the wrong place__
 table Kodiak Corp., Year 2 | Right | Wrong
-- @mx1 Cost of goods sold | $360,000 | @mx1b! $369,000
+- @mx1b Cost of goods sold | $360,000 | @mx1b! $369,000
 - @mx2 Gross profit | $240,000 | ((@mx2+0.8=black $231,000))
 - @mx3 Operating income | $115,000 | $115,000
 text @mx4 One subtotal is wrong, and __@mx4+0.4=yellow* the rest look fine__
@@ -250,7 +257,7 @@ table Cost of goods sold |
 - (total) @c5 Cost of goods sold | ((@c5+0.8 $360,000))
 ```
 
-Now back to the top of the statement. [g1] Kodiak's customers bought $615,000 of bicycles. [g2] But some came back, [g3] and some customers got a discount for paying early. [g4] So the statement [ti1] starts from net sales, $600,000. [g5] Returns and discounts reduce revenue. They aren't expenses. [sh] Then there's shipping, which Kodiak pays for [ti2] twice. [fi] Freight-in brings the bicycles from the supplier. [fi2] That's part of what they cost. [fo] Freight-out takes them to customers, [fo2] and that's a selling expense. [mx] What if you [ti4] mix them up? [mx1] Say that $9,000 of freight-out [mx1b] ends up in cost of goods sold. [mx2] Then gross profit is $9,000 too low. [mx3] Operating income is right, because the selling expenses are too low by the same amount. [mx4] That makes it an easy mistake to miss. [co] And where did that [ti3] $360,000 come from? [c1] Start with the inventory that Kodiak had, [c2] add what it bought, [c3] and the freight-in, [c4] and take away what's still in the shop. [c5] What's gone is the cost of goods sold.
+Now back to the top of the statement. [g1] Kodiak's customers bought $615,000 of bicycles. [g2] But some came back, [g3] and some customers got a discount for paying early. [g4] So the statement [ti1] starts from net sales, $600,000. [g5] Returns and discounts reduce revenue. They aren't expenses. [sh] Then there's shipping, which Kodiak pays for [ti2] twice. [fi] Freight-in brings the bicycles from the supplier. [fi2] That's part of what they cost, so it ends up in cost of goods sold. [fo] Freight-out takes them to customers, [fo2] and that's a selling expense. [mx] What if you mix them up? Say that [mx1] $9,000 of freight-out [ti4] ends up in cost of goods sold. [mx1b] That line goes up to $369,000.  [mx2] Then gross profit is $231,000, which is $9,000 too low. [mx3] Operating income is right, because the selling expenses are too low by the same amount. [mx4] That makes it an easy mistake to miss. [co] And where did that [ti3] $360,000 come from? [c1] Start with the inventory that Kodiak had, [c2] add what it bought, [c3] and the freight-in, [c4] and take away what's still in the shop. [c5] What's gone is the cost of goods sold.
 
 ## A loss that hardly ever happens (rare)
 
@@ -279,7 +286,7 @@ text @w2 GAAP __@w2+0.4=yellow* no longer has that section__
 text @w3 Only __@w3+0.4* discontinued operations__ are shown net of tax
 ```
 
-What if something happens that almost never does? [fl1] Say a flood costs Kodiak $40,000, in a town that [ti1] never floods. [fl2] It can have its own line, or a note. [fl3] But it stays with everything else, [st] and [ti2] it's shown before tax. [r1] So take off the whole $40,000. [r2] Income before taxes is 60, [r3] and the tax on that is 15. [r4] What's left is called income from continuing operations. [xt] Years ago, there was a section at the bottom for this. [w1] You'd have seen an extraordinary loss, net of tax, of $30,000. [w2] GAAP doesn't have that anymore, [ti3] but wrong answers still do. [w3] The only thing on this statement that's net of tax is discontinued operations.
+What if something happens that almost never does? [fl1] Say a flood costs Kodiak $40,000, in a town that [ti1] never floods. [fl2] It can have its own line, or a note. [fl3] But it stays with everything else, [st] and [ti2] it's shown before tax. [r1] So take off the whole $40,000. [r2] Income before taxes is $60,000, [r3] and the tax on that, at 25%, is $15,000. [r4] What's left, $45,000, is called income from continuing operations. [xt] Years ago, there was a section at the bottom for this. [w1] You'd have seen an extraordinary loss, net of tax, of $30,000. [w2] GAAP doesn't have that anymore, [ti3] but wrong answers still do. [w3] The only thing on this statement that's net of tax is discontinued operations.
 
 ## What is inside an expense (inside)
 
@@ -292,7 +299,7 @@ cards h=165
 - @k4 ![software-box] Amortization
 - @k5 ![oil-pump] Depletion
 --- @pu
-# One line on the statement, __@ti2 three in the note__
+# __@ti4 One line__ on the statement, __@ti2 three in the note__
 table If Kodiak Corp. were public |
 - @p1 __@p1+0.3 Employee compensation__ | $50,000
 - @p2 __@p2+0.3 Depreciation__ | 10,000
@@ -310,7 +317,7 @@ list plain
 - @wh4 __@wh4+0.3 Total selling expenses__ go in, too
 ```
 
-One more thing, and it's new. A line like selling expenses [ti1] doesn't say what's inside it. So now a note has to. It breaks out five things: [k1] inventory that the company bought, [k2] what it paid its employees, [k3] depreciation, [k4] amortization, [k5] and, for oil and gas mostly, depletion. [pu] Say that Kodiak were a public company. Its $85,000 of selling expenses would still be one line on the statement, but [ti2] the note would split it. [p1] So much was pay for the people in the shops, [p2] so much was depreciation, [p3] and the rest is described in words. [p5] It all adds up to the same line. [wh] And who has to do it? [wh1] Only public companies, or public business entities, as the rule calls them. [wh2] If the year ends in December, it [ti3] starts with the statements for 2027. [wh3] The statement itself doesn't change. It's all in the notes, [wh4] along with total selling expenses.
+One more thing, and it's new. A line like selling expenses [ti1] doesn't say what's inside it. So now a note has to. It breaks out five things: [k1] inventory that the company bought, [k2] what it paid its employees, [k3] depreciation, [k4] amortization, [k5] and, for oil and gas mostly, depletion. [pu] Say that Kodiak were a public company. Its $85,000 of selling expenses would [ti4] still be one line on the statement, but [ti2] the note would split it. [p1] $50,000 was pay for the people in the shops, [p2] $10,000 was depreciation, [p3] and the other $25,000 is described in words. [p5] It all adds up to the same $85,000. [wh] And who has to do it? [wh1] Only public companies, or public business entities, as the rule calls them. [wh2] If the year ends in December, it [ti3] starts with the statements for 2027. [wh3] The statement itself doesn't change. It's all in the notes, [wh4] along with total selling expenses.
 
 ## The whole thing on one screen (recap)
 

@@ -97,7 +97,7 @@ timeline 0..12 pad=30
 text @t3 If the gift is large, she may have to file __@t3b a gift tax return__
 ```
 
-What about income that nobody works for, like interest? Then ask who owns the tree. [f1] Say that Ella tells her bank to send her interest to her brother. She still owns the savings, so [f1b] she's taxed. [f2] Or she lets him have a dividend, and keeps the shares. She's [f2b] taxed on that, too. [ti1] She only gave away the fruit, [f3] and [f3b] the tree's still hers. [tr] But what if she gives him [ti2] the tree? [t1] In May, before any dividend's declared, she gives him the shares themselves. That's [t1b] a gift, so nobody has income yet. [t2] In August, the shares pay $600. Now it's his tree, so [t2b] he's taxed on it. [mv] So the tax does move, but only [ti3] with the tree. Until May, the dividends are [mv1] hers, and after that, they're [mv2] his. [t3] If the gift is large, she may have to file [t3b] a gift tax return.
+What about income that nobody works for, like interest? Then ask who owns the tree. [f1] Say that Ella tells her bank to send her interest to her brother. She still owns the savings, so [f1b] she's taxed. [f2] Or she lets him have a dividend, and keeps the shares. She's [f2b] taxed on that, too. [ti1] She only gave away the fruit, [f3] and [f3b] the tree's still hers. [tr] But what if she gives him [ti2] the tree? [t1] In May, before any dividend's declared, she gives him the shares themselves. That's [t1b] a gift, so nobody has income yet. [t2] In August, the shares pay $600. Now it's his tree, so [t2b] he's taxed on it. [mv] So the tax does move, but only [ti3] with the tree. Look at the year as a line. Until May, any dividends are [mv1] hers, and after that, they're [mv2] his. [t3] The gift isn't income for either of them. But if it's large, she may have to file [t3b] a gift tax return.
 
 ## Whose? Half each, in nine states (half)
 
@@ -148,7 +148,7 @@ image car-showroom 1:1 w=480
 [right]
 big @h1 Paul Hornung, a football player
 list plain
-- @h2 __@h2b December 31, 1961__: // he plays in a championship game
+- @h2 __@h2b December 31, 1961__: he scores // 19 points in a championship game
 - @h4 That afternoon, he hears // that he has __@h4b won a car__
 - @h3 The car is at a dealership in New York, // and it is __@h3b=yellow* closed__
 --- @yr
@@ -172,7 +172,7 @@ list plain
 small Hornung v. Commissioner, U.S. Tax Court, 1967
 ```
 
-So far, the question was whose. Now ask [ti1] when. [h1] Paul Hornung was a football star. [h2] On [h2b] December 31, 1961, he scored 19 points in a championship game. [h4] That afternoon, a magazine told him that he'd also [h4b] won a car. [h3] But he was in Wisconsin. The car was at a dealership in New York, and it was [h3b] closed. [yr] So was it income [ti2] for 1961? [y1] He won it in December, [y2] and he got it in January. [y5] He argued for [y5b] 1961. [tc] The Tax Court said [y3b] 1962. [y4] What counts, it said, is whether he had [y4b] control over when to take it. [y6] On New Year's Eve, [y6b] he didn't have any. [y7] So the car's value, [y7b] $3,331.04, was income for 1962.
+So far, the question was whose. Now ask [ti1] when. [h1] Paul Hornung was a football star. [h2] On [h2b] December 31, 1961, he scored 19 points in a championship game. [h4] That afternoon, a magazine told him that he'd also [h4b] won a car. [h3] But he was in Wisconsin. The car was at a dealership in New York, and it was [h3b] closed. [yr] So was it income [ti2] for 1961? [y1] He heard that he'd won on the last day of December, [y2] and he got the car three days later, in January. [y5] He argued for [y5b] 1961, because that's when he won it. [tc] The Tax Court said [y3b] 1962. [y4] What counts, it said, is whether he had [y4b] control over when to take it. [y6] On New Year's Eve, [y6b] he didn't have any. [y7] So the car's value, [y7b] $3,331.04, was income for 1962.
 
 ## When? Once she could have it (ready)
 

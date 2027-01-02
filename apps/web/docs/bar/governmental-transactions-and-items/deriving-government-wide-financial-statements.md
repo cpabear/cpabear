@@ -253,6 +253,8 @@ The logic is simple: items that make fund balance **smaller** than net position 
 
 Check the math: fund balances of \$12,400,000, plus \$57,190,000 of additions, less \$43,590,000 of subtractions, equals \$26,000,000.
 
+Capital assets get a line only when they are used in **governmental activities**. If the county also runs a water system in an enterprise fund, that fund reports its pipes and its bonds already, and they go to the business-type activities column. They are never added here.
+
 ```drawing
 id: FIG-BAR-00217
 # Net position is about twice the fund balances
@@ -371,6 +373,24 @@ small Pensions: liability of $7,000,000, plus deferred inflows of $2,000,000, le
 
 </MultipleChoice>
 
+### Reading a Real Reconciliation {/* #reading-a-real-reconciliation */}
+
+A large city's page works the same way as Grizzly County's. At June 30, 2025, New York City's governmental funds had [total fund balances of about \$5.9 billion](https://comptroller.nyc.gov/wp-content/uploads/2025/11/4-Government-Wide-and-Fund-Financial-Statements-FY25.pdf), while its governmental activities had a net position of about **negative \$196.1 billion**. Nobody made a mistake. One page of the report explains the difference of about \$202 billion, and four lines explain most of it:
+
+| New York City, June 30, 2025 | Billions |
+|---|---:|
+| Total fund balances, governmental funds | \$5.9 |
+| Capital assets | 88.9 |
+| Bonds and notes payable | (121.0) |
+| Net OPEB liability (mostly retiree health care) | (96.4) |
+| Net pension liability | (27.1) |
+| Thirteen other lines, net | (46.4) |
+| **Net position of governmental activities** | **(\$196.1)** |
+
+The funds were not hiding the debt. They answer a different question: what the city has to spend in the near term.
+
+The page also explains why **repaying bond principal** lowers fund balance and leaves net position where it was. Suppose a county has \$9,000,000 of fund balances and \$20,000,000 of bonds, and nothing else to reconcile, so its net position is a deficit of \$11,000,000. It then repays \$3,000,000 of principal. Fund balances fall to \$6,000,000 and the bonds to \$17,000,000, and net position is still a deficit of \$11,000,000. The reconciliation starts from a lower number and subtracts less.
+
 ### Deferred Inflows That Are Not Reconciling Items {/* #deferred-inflows-that-are-not-reconciling-items */}
 
 Not every deferred inflow in a governmental fund's balance sheet belongs in the reconciliation. The test is whether the government-wide statements report the item differently.
@@ -380,6 +400,8 @@ Not every deferred inflow in a governmental fund's balance sheet belongs in the 
 <Picture name="calendar" />
 
 Deferred inflows that arise because a **time requirement** has not been met are deferred on both bases. Property taxes are the usual case. GASB 33 recognizes property tax revenue in the period for which the taxes are levied, so taxes levied for next year and collected in advance are a deferred inflow in the fund and in the statement of net position alike. An item reported the same way on both sides needs no reconciling line.
+
+Two other facts often come with the data and need no line. A bill that is **due now** is already a liability in the funds. A **loan between two governmental funds** is a receivable in one and a payable in the other, so it cancels out within governmental activities.
 
 For example, at June 30 Kodiak County's general fund reports \$300,000 of deferred inflows for current-year taxes it does not expect to collect within the availability period, and \$500,000 for next year's taxes collected in advance. The reconciliation adds the \$300,000. The \$500,000 stays a deferred inflow in the statement of net position, so it is not a reconciling item.
 
@@ -469,6 +491,19 @@ table Grizzly County's year | In thousands
 - Other, net | (510)
 - (total) Change in net position | $2,890
 ```
+
+Three kinds of items are easy to get wrong:
+
+- **A sale for cash.** When a capital asset is sold, the line is minus its book value, whether the sale was at a gain or at a loss. The line takes out the proceeds, which the funds recorded, and puts in the gain or loss, which they did not. Say that Polar County sells an old road grader with a book value of \$70,000:
+
+  | | Sold for \$55,000 | Sold for \$90,000 |
+  |---|---:|---:|
+  | Increase in fund balance: the proceeds | \$55,000 | \$90,000 |
+  | Change in net position: gain (loss) | (15,000) | 20,000 |
+  | **Line in the reconciliation** | **\$(70,000)** | **\$(70,000)** |
+
+- **Balances that carry over.** Use the change for the year, not the year-end balance, because net position at the beginning of the year already includes last year's. If accrued interest went from \$200,000 to \$250,000, the line is minus \$50,000. The sign can also turn around. If property taxes that were earned but not yet available fell from \$310,000 to \$170,000, the funds reported \$140,000 of revenue that the government-wide statements counted in an earlier year, so the line is minus \$140,000.
+- **Items with no line.** An item that changes fund balance and net position by the same amount needs no adjustment: debt issuance costs (an expenditure in the funds and an expense government-wide), and taxes collected early for next year, which are revenue this year in neither. A transfer between two governmental funds has no line either, since it nets to zero in the total of the funds.
 
 :::tip[Exam Tip]
 
@@ -707,6 +742,16 @@ svg h=480 w=760
 <arrow x="0" y="280" width="760" height="86" class="gray" text="Payments for services" />
 <arrow x="0" y="386" width="760" height="86" class="green" way="back" text="Any profit, by share of the bills" />
 ```
+
+For example, Polar County's repair garage is an internal service fund. In its first year, it billed the county's departments \$500,000 for repairs that cost it \$450,000, a profit of \$50,000. The profit goes back to the departments by their share of the bills:
+
+| Department | Billed | Share | Profit returned | Actual cost of the repairs |
+|---|---:|---:|---:|---:|
+| Police | \$400,000 | 80% | \$(40,000) | \$360,000 |
+| Parks | 100,000 | 20% | (10,000) | 90,000 |
+| **Total** | **\$500,000** | **100%** | **\$(50,000)** | **\$450,000** |
+
+If the police department's expenditures in the funds were \$3,000,000, including the garage's bills, the government-wide amount is \$3,000,000 - \$40,000 = \$2,960,000, before any other adjustments. Had the repairs cost the garage \$530,000, its \$30,000 loss would be added to the departments' expenses instead: \$24,000 to police and \$6,000 to parks.
 
 <MultipleChoice id="MCQ-BAR-01055">
 

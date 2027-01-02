@@ -41,14 +41,14 @@ image courthouse 1:1 w=480
 [right]
 table tight 1937 |
 - @p4 A lawsuit pays her | __@p4b $12,500__
-- @p5 She claims the rest | 19,940
+- @p5 She claims the rest | __@p5b 19,940__
 - @p6 The answer | __@p6b=yellow Not that year, either__
 text @p7 It was worth nothing __@p7b before 1937__
 [full]
 small Boehm v. Commissioner, U.S. Supreme Court, 1945
 ```
 
-When you lose more than you gain, [c1] only [c1b] $3,000 of what's left counts against your wages this year. [c2] The rest [c2b] goes on to next year. So a big loss takes [ti1] more than one year to use. [c3] But each loss still belongs to [c3b] one year, and you don't get to choose which. [ten] Say that you lose $30,000, [t1] and deduct $3,000 a year. [t2] If you never have [t2b] a gain, that takes [ti4] 10 years. [inv] And the right year can be [ti5] hard to see. [p1] In 1929, an investor paid [p1b] $32,440 for stock in a furniture company. [p2] In 1933, the company closed. [p3] She claimed the loss for 1934, and the IRS said that it [p3b] wasn't that year. [law] [p4] In 1937, a lawsuit paid her [p4b] $12,500, [p5] and she claimed the rest for that year. [p6] The IRS said that it [p6b] wasn't that year, either. In 1945, the Supreme Court agreed. [p7] The stock was already worth nothing [p7b] before 1937, so she'd picked [ti2] the wrong year. [title] In this video, we'll follow one person for three years. We'll see [loan] a bad loan, [stock] a stock that's worth nothing, [one] what counts in the first year, [two] a gain in the second, [three] a better kind of loss in the third, [check] how to check it all, and [who] who gets what's left.
+When you lose more than you gain, [c1] only [c1b] $3,000 of what's left counts against your wages this year. [c2] The rest [c2b] goes on to next year. So a big loss takes [ti1] more than one year to use. [c3] But each loss still belongs to [c3b] one year, and you don't get to choose which. [ten] Say that you lose $30,000, [t1] and deduct $3,000 a year. [t2] If you never have [t2b] a gain, that takes [ti4] 10 years. [inv] And the right year can be [ti5] hard to see. [p1] In 1929, an investor paid [p1b] $32,440 for stock in a furniture company. [p2] In 1933, the company closed. [p3] She claimed the loss for 1934, and the IRS said that it [p3b] wasn't that year. [law] [p4] In 1937, a lawsuit paid her [p4b] $12,500, [p5] and she claimed the rest of her money, [p5b] $19,940, for that year. [p6] The IRS said that it [p6b] wasn't that year, either. In 1945, the Supreme Court agreed. [p7] The stock was already worth nothing [p7b] before 1937, so she'd picked [ti2] the wrong year. [title] In this video, we'll follow one person for three years. We'll see [loan] a bad loan, [stock] a stock that's worth nothing, [one] what counts in the first year, [two] a gain in the second, [three] a better kind of loss in the third, [check] how to check it all, and [who] who gets what's left.
 
 ## Was it really a loan? (loan)
 
@@ -74,8 +74,8 @@ table tight Thea's 2025 |
 --- @real
 # Does the __@ti2 bad loan__ count?
 fork
-- @q1 Did both of them expect it // to be paid back? ;; A signed note, with interest | No > A gift
-- @q2 Is all of it gone? ;; He is bankrupt, and will pay nothing | No > Not yet
+- @q1 Did both of them expect it // to be paid back? ;; __@q1b A signed note__, with interest | No > A gift
+- @q2 Is all of it gone? ;; He is __@q2b bankrupt__, and will pay nothing | No > __@q2c=yellow Not yet__
 - @q3 (end) A short-term capital loss
 --- @form
 # How the loan goes __@ti5 on her return__
@@ -108,7 +108,7 @@ text @f4 A transfer between family is // "__@f4b=line presumed for tax purposes 
 small Boneparte v. Commissioner, U.S. Tax Court, 2015
 ```
 
-[ti0] We'll follow [th] Thea. [i1] She's [i1b] single, [i2] and she earns [i2b] $90,000 a year. [i3] She also buys and sells stock [i3b] for herself. [buy] In 2025, she sells two of them. [a1] She makes [a1b] $2,000 on Polar, after 6 months, [a2] and [a2b] $1,000 on Bear Co., after four years. But she also [ti1] loses money on two things. [a3] She lent [fr] a friend [a3b] $9,000, and he can't pay it back. [a4] And she paid [a4b] $7,000 for stock in Kodiak, which went out of business. [real] Does [ti2] the bad loan count? [q1] First, on the day that she lent it, did both of them expect it to be paid back? She has a signed note, with interest, so yes. [q2] Is all of it gone? He's bankrupt in 2025, and she'll get nothing. If he could still pay a third of it, she'd have to wait. [q3] So it's a short-term capital loss, no matter how long he had the money. [form] [ti5] On her return, it goes on Form 8949. [o1] She writes his name, [o2] $0 for what she got, [o3] and $9,000 for what she lent, [o4] so [o4b] $9,000 is the loss. [o5] And she attaches a statement that says who owed it, [o5b] how she tried to collect it, and why it's gone. [biz] What if Thea had [ti6] another reason to lend money? The main reason decides. [j1] Say that she has a shop, and lends to a supplier, to keep her own business going. [j1b] That's [j1c] an ordinary loss. [j2] If she owns stock in a company, and lends it money to protect that investment, [j2b] it's still [j2c] a short-term capital loss. [j3] And if she lends money to her employer, mostly to keep her job, [j3b] there's [j3c] no deduction. Employees can't take that one anymore. [fam] And some loans don't count at all. In 2010, one worker deducted loans [f1] to two children and a brother, [f1b] $11,000, [f2] and to two friends, [f2b] $9,900. There were no loan papers for the family, and no letters asking for the money. [f4] The Tax Court said that money between family members is [f4b] presumed to be a gift. [f3] It allowed [f3b] none of the five, so for tax, [ti3] those loans weren't loans.
+[ti0] We'll follow [th] Thea. [i1] She's [i1b] single, [i2] and she earns [i2b] $90,000 a year. [i3] She also buys and sells stock [i3b] for herself. [buy] In 2025, she sells two of them. [a1] She makes [a1b] $2,000 on Polar, after 6 months, [a2] and [a2b] $1,000 on Bear Co., after four years. But she also [ti1] loses money on two things. [a3] She lent [fr] a friend [a3b] $9,000, and he can't pay it back. [a4] And she paid [a4b] $7,000 for stock in Kodiak, which went out of business. [real] Does [ti2] the bad loan count? [q1] First, on the day that she lent it, did both of them expect it to be paid back? She has [q1b] a signed note, with interest, so yes. [q2] Is all of it gone? He's [q2b] bankrupt, and she'll get nothing. If he could still pay a third of it, she'd have to [q2c] wait. [q3] So it's a short-term capital loss, no matter how long he had the money. [form] [ti5] On her return, it goes on Form 8949. [o1] She writes his name, [o2] $0 for what she got, [o3] and $9,000 for what she lent, [o4] so [o4b] $9,000 is the loss. [o5] And she attaches a statement that says who owed it, [o5b] how she tried to collect it, and why it's gone. [biz] What if Thea had [ti6] another reason to lend money? The main reason decides. [j1] Say that she has a shop, and lends to a supplier, to keep her own business going. [j1b] That's [j1c] an ordinary loss. [j2] If she owns stock in a company, and lends it money to protect that investment, [j2b] it's still [j2c] a short-term capital loss. [j3] And if she lends money to her employer, mostly to keep her job, [j3b] there's [j3c] no deduction. Employees can't take that one anymore. [fam] And some loans don't count at all. In 2010, one worker deducted loans [f1] to two children and a brother, [f1b] $11,000, [f2] and to two friends, [f2b] $9,900. There were no loan papers for the family, and no letters asking for the money. [f4] The Tax Court said that money between family members is [f4b] presumed to be a gift. [f3] It allowed [f3b] none of the five, so for tax, [ti3] those loans weren't loans.
 
 ## A stock that's worth nothing (stock)
 
@@ -127,7 +127,7 @@ list plain
 image worthless 1:1 w=480
 [right]
 list ticks
-- @w2 Kodiak Corp. closes for good
+- @w2 Kodiak Corp. closes for good, in 2025
 - @w3 It owes far __@w3b more than it owns__
 - @w4 __@w4b* Nothing is left__ for the people // who own its stock
 --- @dec
@@ -180,7 +180,7 @@ doc Capital Loss Carryover Worksheet ;; From 2025 to 2026
 - @w2 (hl@w2b) Line 13: long-term, for Schedule D, line 14 | $6,000
 ```
 
-Now put each one [ti1] in its column. [a] Polar is short-term, [a1] up $2,000. [b] The loan is short-term too, [b1] down $9,000. [c] Bear Co. is long-term, [c1] up $1,000, [d] and so is Kodiak, [d1] down $7,000. [t] So the short-term column is down [t1] $7,000, and the long-term column is down [t2] $6,000. [left] They're both losses, so nothing cancels. And there's only [ti2] one deduction of $3,000, not one for each column. It comes out of the short-term loss first. [s1] So [s1b] $3,000 comes off her wages. [s2] That leaves [s2b] $4,000 of the short-term loss, [s3] and all [s3b] $6,000 of the long-term one. [ws] The instructions for Schedule D have a worksheet for this. [w1] Line 8 is what's left of the short-term loss, [w1b] $4,000. It goes on line 6 of her next Schedule D. [w2] Line 13 is the long-term loss, [w2b] $6,000, and it goes on line 14. So write down [ti3] two amounts, not one $10,000.
+Now put each one [ti1] in its column. [a] Polar is short-term, [a1] up $2,000. [b] The loan is short-term too, [b1] down $9,000. [c] Bear Co. is long-term, [c1] up $1,000, [d] and so is Kodiak, [d1] down $7,000. [t] So the short-term column is down [t1] $7,000, and the long-term column is down [t2] $6,000. [left] They're both losses, so nothing cancels. And there's only [ti2] one deduction of $3,000, not one for each column. It comes out of the short-term loss first. [s1] So [s1b] $3,000 comes off her wages. [s2] That leaves [s2b] $4,000 of the short-term loss, [s3] and all [s3b] $6,000 of the long-term one. [ws] The instructions for Schedule D have a worksheet for this. [w1] Line 8 is what's left of the short-term loss, [w1b] $4,000. It goes on line 6 of her next Schedule D. [w2] Line 13 is the long-term loss, [w2b] $6,000, and it goes on line 14. So write down [ti3] two amounts, and never one total.
 
 ## 2026: one gain meets both losses (two)
 
@@ -265,32 +265,33 @@ columns h=300 $
 --- @chg
 # Change __@ti4 one fact__ about the shares
 strip 3
-table | Ordinary loss | Carried to 2028
-- @j1 Single, from the company | $50,000 | $5,000
-- @j2 Married, on a joint return | ((@j2b $60,000)) | __@j2c $0__
-- @j3 From another owner | ((@j3b=black $0)) | __@j3c=yellow $55,000__
+table | Ordinary, up to | Ordinary loss | Carried to 2028
+- @j1 Single, from the company | $50,000 | $50,000 | $5,000
+- @j2 Married, on a joint return | __@j2a $100,000__ | ((@j2b $60,000)) | __@j2c $0__
+- @j3 From another owner | $0 | ((@j3b=black $0)) | __@j3c=yellow $55,000__
 ```
 
-In 2022, Thea bought [ti1] new shares in a small company that makes canoes. [p1] She paid the company [p1b] $65,000. [p2] In 2027, she sells them for [p2b] $5,000. [p3] So her loss is [p3b] $60,000. [ok] Some shares in a small company are called [ti6] Section 1244 stock. [o1] Are these? [o1b] She bought them [o1c] from the company itself. [o2] It had raised [o2b] no more than $1 million for all of its stock. [o3] And its money comes from [o3b] a real business, not from investments. So yes. [o4] And Kodiak? [o4b] She bought that stock from [o4c] another investor, so all of that loss was capital. [split] Here, most of the loss is [ti2] an ordinary loss. [s1] On a single return, that's up to [s1b] $50,000 a year. It goes on Form 4797, [s3] and it comes off her wages with [s3b] no $3,000 limit. [s2] The other [s2b] $10,000 is a capital loss. [tb] She had the shares for years, so it goes [ti3] in the long-term column. [a] Start with the [a1] $2,000 that she carried in. [b] Add [b1] $10,000 for the canoes. [c] And she makes [c1] $4,000 on Koala, after three years. [t] So she's down [t1] $8,000. [y1] She deducts [y1b] $3,000, [y2] and carries [y2b] $5,000. [wg] So how much came off her wages [ti5] each year? [h1] It was [h1b] $3,000 in 2025, [h2] and [h2b] $3,000 in 2026. [h3] In 2027, it's [h3b] $53,000, because $50,000 of it is ordinary. [chg] [j1] Now change [ti4] one fact. [j2] On a joint return, the limit is $100,000, so [j2b] all $60,000 is ordinary, and [j2c] nothing goes on to 2028. [j3] But if she'd bought the shares from another owner, [j3b] none of it would be ordinary, and she'd carry [j3c] $55,000.
+In 2022, Thea bought [ti1] new shares in a small company that makes canoes. [p1] She paid the company [p1b] $65,000. [p2] In 2027, she sells them for [p2b] $5,000. [p3] So her loss is [p3b] $60,000. [ok] Some shares in a small company are called [ti6] Section 1244 stock. [o1] Are these? [o1b] She bought them [o1c] from the company itself. [o2] It had raised [o2b] no more than $1 million for all of its stock. [o3] And its money comes from [o3b] a real business, not from investments. So yes. [o4] And Kodiak? [o4b] She bought that stock from [o4c] another investor, so all of that loss was capital. [split] Here, most of the loss is [ti2] an ordinary loss. [s1] On a single return, that's up to [s1b] $50,000 a year. It goes on Form 4797, [s3] and it comes off her wages with [s3b] no $3,000 limit. [s2] The other [s2b] $10,000 is a capital loss. [tb] She had the shares for years, so it goes [ti3] in the long-term column. [a] Start with the [a1] $2,000 that she carried in. [b] Add [b1] $10,000 for the canoes. [c] And she makes [c1] $4,000 on Koala, after three years. [t] So she's down [t1] $8,000. [y1] She deducts [y1b] $3,000, [y2] and carries [y2b] $5,000. [wg] So how much came off her wages [ti5] each year? [h1] It was [h1b] $3,000 in 2025, [h2] and [h2b] $3,000 in 2026. [h3] In 2027, it's [h3b] $53,000, because most of that loss is ordinary. [chg] [j1] Now change [ti4] one fact. [j2] On a joint return, the limit is [j2a] $100,000, so [j2b] all $60,000 is ordinary, and [j2c] nothing goes on to 2028. [j3] But if she'd bought the shares from another owner, [j3b] none of it would be ordinary, and she'd carry [j3c] $55,000.
 
 ## Check all three years (check)
 
 ```screen
 # Do the three years __@ti1 add up__?
-bridge h=440 $
-- @b1 (start) Her capital losses | ((@b1b=black 26000))
+eq @b1 $9,000 + $7,000 + $10,000 | @b1a = $26,000
+bridge h=360 $
+- @b1a (start) Her capital losses | ((@b1b=black 26000))
 - @b2 Canceled by gains | ((@b2b=black -12000))
-- @b3 Three deductions | ((@b3b=black -9000))
+- @b3 Three deductions // of $3,000 | ((@b3b=black -9000))
 - @b4 (total) Carried to 2028 | ((@b4b 5000))
 --- @bad
 # What if it is __@ti2=yellow not $5,000__?
 strip 3
 table What went wrong in 2027 | Carried to 2028
-- @s1 She forgets what came in | ((@s1b=black $3,000))
+- @s1 She forgets the __@s1a $2,000__ that came in | ((@s1b=black $3,000))
 - @s2 She forgets the deduction | ((@s2b=black $8,000))
 ```
 
-Here's a quick check. [ti1] Add up the three years. [b1] Her capital losses were $9,000, $7,000, and $10,000. That's [b1b] $26,000. [b2] Her gains canceled [b2b] $12,000 of them. [b3] And she deducted $3,000 three times, so that's [b3b] $9,000. [b4] What's left has to be [b4b] $5,000, and it is. [bad] What if you get [ti2] something else? [s1] If you forget the $2,000 that came into 2027, you carry only [s1b] $3,000, and a loss is gone. [s2] If you forget to take off that year's deduction, you carry [s2b] $8,000, and you'd use the same loss twice.
+Here's a quick check. [ti1] Add up the three years. [b1] Her capital losses were $9,000, $7,000, and $10,000. [b1a] That's [b1b] $26,000. [b2] Her gains canceled [b2b] $12,000 of them. [b3] And she deducted $3,000 three times, so that's [b3b] $9,000. [b4] What's left has to be [b4b] $5,000, and it is. [bad] What if you get [ti2] something else? [s1] If you forget [s1a] the $2,000 that came into 2027, you carry only [s1b] $3,000, and a loss is gone. [s2] If you forget to take off that year's deduction, you carry [s2b] $8,000, and you'd use the same loss twice.
 
 ## Who gets what's left? (who)
 
@@ -317,7 +318,7 @@ table Her last return |
 text @e4 Her estate and her family get __@e4b=yellow none of it__
 ```
 
-What about that last $5,000? It belongs to [ti1] the person who had the loss. [m1] If Thea marries and files a joint return, their losses are added together, [m1b] but they still get [m1c] one $3,000 a year. [m2] If they file separately later, each one takes back [m2b] their own, [m2c] so it's [m2d] not split in half. [dies] And a loss ends with its owner. Say that Thea dies [ti2] in 2028, still single, with nothing sold that year. [e1] Her last return starts with [e1b] $5,000. [e2] It deducts [e2b] $3,000. [e3] The other [e3b] $2,000 is lost. [e4] Her estate and her family get [e4b] none of it.
+What about the loss that's left at the end? It belongs to [ti1] the person who had the loss. [m1] If Thea marries and files a joint return, their losses are added together, [m1b] but they still get [m1c] one $3,000 a year. [m2] If they file separately later, each one takes back [m2b] their own, [m2c] so it's [m2d] not split in half. [dies] And a loss ends with its owner. Say that Thea dies [ti2] in 2028, still single, with nothing sold that year. [e1] Her last return starts with [e1b] $5,000. [e2] It deducts [e2b] $3,000. [e3] The other [e3b] $2,000 is lost. [e4] Her estate and her family get [e4b] none of it.
 
 ## All of it on one screen (recap)
 

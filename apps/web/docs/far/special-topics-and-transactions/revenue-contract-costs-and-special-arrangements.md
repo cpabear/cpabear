@@ -68,6 +68,47 @@ timeline 0..4 pad=0
 
 </MultipleChoice>
 
+### Which Costs, and for How Many Years {/* #which-costs-and-for-how-many-years */}
+
+<Picture name="lost-bid" />
+
+To sort the costs of winning a contract, ask one question: what if the company had lost? If it would have spent the money anyway, the cost is an expense. That covers the lawyers who drafted the bid, the flights to the meeting, and the salesperson's salary, which is paid win or lose. Only a cost that exists because the company won, such as the commission, can be an asset.
+
+Polar Co. runs payroll for other companies. Early in Year 1, it wins a customer for three years, and it expects the customer to renew for three more. It spends \$108,000:
+
+| Cost | Amount | Accounting |
+|---|---:|---|
+| Lawyers and flights for the bid | \$12,000 | Expense: Polar would have spent it even if it had lost |
+| Salesperson's commission | \$36,000 | Asset: a cost to obtain the contract |
+| Loading the customer's employee records | \$60,000 | Asset: a cost to fulfill the contract, which passes all three tests |
+
+Polar will pay no new commission on the renewal, and it will not have to load the records again. So both assets help for six years, not three, and the yearly expense is (\$36,000 + \$60,000) ÷ 6 = **\$16,000**. Year 1's expense is \$28,000, and the other \$80,000 is still an asset:
+
+```drawing
+id: FIG-FAR-01677
+# Most of the money is still waiting to be an expense
+text: A bar of the $108,000 that Polar spent. After Year 1, $28,000 is on the income statement, the $12,000 bid and $16,000 for one year of the assets. The other $80,000 is on the balance sheet.
+slide: far/10.9/books/3
+stack max=108000 The $108,000, after Year 1
+- dark 12000 $12,000 ;; The bid
+- green 16000 $16,000 ;; One year
+- (hatch) 80000 $80,000 ;; Still an asset
+```
+
+Two facts would change the answer. If Polar paid the same commission again on the renewal, the first one would cover only the first three years, at \$12,000 a year. And once the cost of running January's payroll is spent, that work is done and helps with nothing in the future, so it is an expense in January, although it relates directly to the contract.
+
+The one-year expedient goes by how long the **asset** lasts, not the contract. Say that Polar pays a \$900 commission on a 12-month contract. If it expects no renewal, it may expense the \$900 at once. If it expects four more years of renewals with no new commission, the \$900 covers five years, and it has to be an asset.
+
+These assets are not **contract assets**. A contract asset is work that the company has done and cannot bill for yet, so it turns into cash. The costs of a contract are money that is already spent, so they turn into an expense.
+
+<RealExample logos="salesforce, adp" title="Commissions that last longer than the contract">
+
+Salesforce records the commission for a new customer as an asset and [spreads it over four years](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R27.htm). For the commission on a renewal, it uses two. In its 2026 fiscal year, it [added](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R9.htm) about \$2.8 billion to the asset, and \$2.2 billion of the asset became an expense.
+
+ADP, which runs payroll for other companies, [shows both kinds of cost](https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/R12.htm) in one note. At June 30, 2026, it had \$1.5 billion of costs to obtain contracts and \$1.7 billion of costs to fulfill them, such as the work of bringing a new client on. It [spreads them](https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/R30.htm) over three to eight years, the time it expects clients to stay.
+
+</RealExample>
+
 ### Impairment of Capitalized Contract Costs {/* #impairment-of-capitalized-contract-costs */}
 
 Under U.S. GAAP, capitalized costs to obtain or fulfill a contract are impaired when their carrying amount exceeds the net cash flows the entity still expects to earn from the related goods or services:
@@ -108,6 +149,22 @@ Cub Entertainment operates a ticket marketplace. For standard listings, Cub neve
 <Picture name="coupon-meal" />
 
 The answer can cut a company's revenue by more than half. When Groupon filed to go public in June 2011, it [reported](https://www.sec.gov/Archives/edgar/data/0001490281/000104746911005613/a2203913zs-1.htm) revenue of about \$713 million for 2010, everything customers had paid for its coupons. In September, it [restated](https://www.sec.gov/Archives/edgar/data/1490281/000104746911008207/a2205238zs-1a.htm) that to about \$313 million, only the part it kept, "because we are acting as an agent of the merchant in the transaction." The restaurants and shops provided the meals and services, and Groupon only arranged the sales. The current revenue recognition standard came later, but the question was the same.
+
+</RealExample>
+
+One company can be both, so the question goes to each kind of sale and not to the company. Polar Co.'s website sells two bikes for \$1,000 each. One belongs to another shop, which set the price and will ship it, and Polar keeps a 20% commission. Polar bought the other for \$700, set its price, and bears the loss if nobody wants it:
+
+| | The other shop's bike | Polar's own bike |
+|---|---:|---:|
+| The customer pays | \$1,000 | \$1,000 |
+| Polar is the | Agent | Principal |
+| Revenue | **\$200** | **\$1,000** |
+| Cost of goods sold | None | \$700 |
+| Gross profit | \$200 | \$300 |
+
+<RealExample logos="uber" title="$193.5 billion booked, $52 billion of revenue">
+
+In 2025, customers [booked](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000011/uberq425earningspressrelea.htm) about \$193.5 billion of rides, meals, and freight on Uber, by the company's own measure, which is not a GAAP one. Its revenue was about \$52.0 billion. For most trips, Uber says in its [Form 10-K](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/R32.htm), it does not control the ride and is an agent, so its revenue is only what it keeps. In some markets it agrees to provide the ride itself, and there the whole fare is revenue.
 
 </RealExample>
 
@@ -170,6 +227,52 @@ stack max=55000 Bought back for $55,000: a financing arrangement
 - green 5000 $5,000 ;; Interest
 ```
 
+**If it is a lease,** Grizzly is the lessor. It keeps the bikes among its assets and depreciates them. On the first day, it owes the \$40,000 that it will pay back, and the other \$10,000 is rent received in advance, which becomes revenue over the year:
+
+```journal
+The first day
+Dr. Cash[a] 50,000
+    Cr. Repurchase liability[l] 40,000
+    Cr. Unearned rent[l] 10,000
+```
+
+**If it is a financing arrangement,** the bikes stay in Grizzly's inventory at cost. The cash is a loan, and interest brings it up to the buyback price. Over more than one year, each year's interest is the same rate on a growing balance, as on any loan.
+
+```journal
+The first day
+Dr. Cash[a] 50,000
+    Cr. Financing liability[l] 50,000
+```
+
+```journal
+During the year
+Dr. Interest expense[x] 5,000
+    Cr. Financing liability[l] 5,000
+```
+
+```journal
+The buyback
+Dr. Financing liability[l] 55,000
+    Cr. Cash[a] 55,000
+```
+
+A call option is a right, so Grizzly may let it run out. Then the dealer keeps the bikes, and the sale happens on that day: the \$55,000 liability becomes revenue, and the cost of the bikes moves from inventory to cost of goods sold.
+
+With a put option, the customer decides, so you also have to ask whether the customer has a good reason to use it. Say that the dealer paid \$50,000 and may make Grizzly buy the bikes back in a year, if the dealer wants:
+
+| Grizzly has to pay | Expected market value then | What the dealer will do | Accounting |
+|---:|---:|---|---|
+| \$40,000 | \$25,000 | Send them back | Lease |
+| \$40,000 | \$45,000 | Keep them | Sale with a right of return |
+| \$55,000 | \$45,000 | Send them back | Financing arrangement |
+| \$55,000 | \$60,000 | Keep them | Sale with a right of return |
+
+<RealExample logos="ford" title="Cars that Ford sells and still counts as its own">
+
+Ford sells cars to daily rental companies and agrees to buy them back at a set price, "exercisable at the option of the customer," as its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R14.htm) puts it. That is a put option. Ford records no sale: it accounts for these deals as operating leases. The difference between what the rental company pays and what Ford will pay back becomes revenue evenly over the lease.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00528">
 
 On January 1, Year 1, Polar Co. sells a machine from its inventory to Bear Co. for \$500,000. Polar has the right to buy it back for \$540,000 on December 31, Year 2, when its expected market value is \$450,000. How should Polar account for the transaction on January 1, Year 1?
@@ -216,6 +319,8 @@ In a **bill-and-hold** arrangement, the entity bills the customer but keeps phys
 
 Grizzly Inc. manufactures specialized equipment for Bear Co. The equipment is complete and Bear Co. has been billed \$200,000, but Bear Co.'s facility is not yet ready to receive it. Grizzly holds the equipment in its warehouse. If all four criteria are met, Grizzly recognizes revenue at the billing date.
 
+Storing the goods can be a second promise. Say that \$1,000 of a \$20,000 price is for four months of storage, based on standalone selling prices. Then \$19,000 is revenue when the goods pass the four tests, and the storage is revenue at \$250 a month.
+
 <MultipleChoice id="MCQ-FAR-00529">
 
 In December, Year 1, Grizzly Inc. finished specialized equipment for Bear Co. and billed Bear \$200,000. At the request of Bear, whose new plant will not be ready until Year 2, Grizzly is holding the equipment, tagged as Bear's and ready to ship. Which of the following, by itself, would prevent Grizzly from recognizing revenue in Year 1?
@@ -248,6 +353,29 @@ fork
 ### Consignment Arrangements {/* #consignment-arrangements */}
 
 In a **consignment**, an entity (the consignor) delivers a product to a dealer (the consignee) to hold until a third-party customer buys it. The consignor keeps control until the ultimate sale, so delivery to the consignee is not a sale. The consignor recognizes revenue when the consignee sells to the end customer (or when a defined holding period expires). Indicators of a consignment are that the consignor controls the product until a specified event, can require its return or transfer it to another dealer, and the consignee has no unconditional obligation to pay for it.
+
+Grizzly Inc. sends 10 bikes, which cost \$600 each, to a shop on consignment. In January, the shop sells 6 of them for \$1,000 each, and it keeps a 10% commission. Nothing is recorded as a sale when the bikes leave. In January, Grizzly records the 6 bikes that were sold:
+
+```journal
+January, Year 1
+Dr. Accounts receivable[a] 5,400
+Dr. Commission expense[x] 600
+    Cr. Sales revenue[r] 6,000
+```
+
+```journal
+January, Year 1
+Dr. Cost of goods sold[x] 3,600
+    Cr. Inventory[a] 3,600
+```
+
+Revenue is the full \$6,000 that the customers paid, and not the \$5,400 that the shop will send. The other 4 bikes are still Grizzly's, so they stay in its inventory at \$2,400, although they stand in somebody else's shop. Had Grizzly recorded all 10 as sold on the day they left, revenue would be \$4,000 too high and inventory \$2,400 too low.
+
+<RealExample logos="bristol-myers-squibb" title="Sales that the SEC compared to consignment">
+
+What the invoice says does not matter if the seller still bears the risk. In 2000 and 2001, [the SEC said](https://www.sec.gov/news/press/2004-105.htm), Bristol-Myers Squibb shipped medicine to its two largest wholesalers ahead of demand, near the end of each quarter. To get them to take it, the company covered their cost of holding it and guaranteed them a return until they sold it. The SEC said that these were like consignment sales, and that \$1.5 billion of revenue was recorded improperly. The company restated its results in 2003. In 2004, it agreed to pay \$150 million, without admitting or denying the allegations. The rules were older than today's standard, but the answer is the same.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00530">
 
@@ -344,6 +472,14 @@ Dr. Right of return asset[a]    15,000
 
 Total cost is \$500,000 × 60% = \$300,000. The cost of the expected returns is \$25,000 × 60% = \$15,000, which becomes the right of return asset.
 
+Do not net the two. The refund liability is at the selling price, the asset is at cost, and each has its own line on the balance sheet.
+
+<RealExample logos="nike" title="The shoes that are coming back">
+
+Nike knows that some of what it sells will come back. At May 31, 2026, [its notes](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/R23.htm) show about \$1.1 billion for sales returns, as a liability. They also show about \$0.5 billion, as an asset, for the cost of the goods it expects to get back.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00532">
 
 In December, Year 1, Grizzly Inc. sold \$800,000 of merchandise on account. Customers may return the merchandise for a full refund within 60 days, and from experience Grizzly expects 4% to be returned. Its cost is 70% of the selling price, and returned goods can be resold at a profit. No goods had been returned by December 31, Year 1. What amount should Grizzly report as sales revenue from these sales for Year 1?
@@ -381,6 +517,15 @@ An option to buy more goods or services later, such as loyalty points or a disco
 
 Bear Co. sells \$9,000 of goods and awards loyalty points. Taking into account the points it expects customers never to redeem, Bear estimates the SSP of the points at \$1,000. It allocates \$8,100 to the goods (\$9,000 × \$9,000 ÷ \$10,000), recognized now, and \$900 to the points, recorded as a contract liability. When customers have redeemed half of the points Bear expects to be redeemed, Bear recognizes \$450 of the \$900 as revenue.
 
+A voucher works the same way, but only the part of the discount that other customers do not get counts. Panda Retail Inc. sells a bike helmet for \$360, its usual price, with a voucher for 35% off the next purchase. Anybody can get 10% off at the time, so the voucher is worth an **extra 25%**. Panda expects customers to use 80% of these vouchers, for purchases of about \$200:
+
+- **SSP of the voucher:** 25% × \$200 × 80% = \$40.
+- **Together:** \$360 + \$40 = \$400, so the helmet is 90% of the total and the voucher 10%.
+- **The helmet:** \$360 × 90% = **\$324** of revenue now.
+- **The voucher:** \$360 × 10% = **\$36**, a contract liability until the customer uses the voucher or it expires.
+
+Had the voucher given the same 10% that anybody gets, it would be only an offer, and all \$360 would be revenue now.
+
 A **gift card** is a prepayment for future goods or services, so the cash received is a contract liability. Some cards are never redeemed, and the unredeemed amount is called **breakage**. If the entity expects to be entitled to breakage, it recognizes the expected breakage as revenue in proportion to the pattern of redemptions. If it does not, it recognizes breakage only when the chance of redemption becomes remote. Amounts the entity must remit to a state under unclaimed property laws are a liability, never revenue.
 
 Cub Entertainment sells \$10,000 of gift cards and expects \$1,000 (10%) never to be redeemed. During the year, customers redeem \$4,500 of cards, half of the \$9,000 Cub expects to be redeemed, so Cub also recognizes half of the expected breakage (\$500):
@@ -402,6 +547,8 @@ stack max=10000 After $4,500 is redeemed (half of $9,000)
 - (hatch) 5000 $5,000 ;; Contract liability left
 - green 500 $500 ;; Breakage recognized
 ```
+
+In the second year, measure again from the start. Customers redeem another \$3,600, so \$8,100 of the \$9,000 has now been used, or 90%. Breakage to date is 90% of \$1,000, or \$900, and \$500 of it was recognized in the first year. So the second year has \$3,600 + \$400 = \$4,000 of revenue, and the liability falls to \$1,000.
 
 <RealExample logos="starbucks" title="Gift cards that nobody will use">
 
@@ -474,6 +621,12 @@ stack max=100000 Logo
 - gray 80000 $80,000 ;; Years 2 to 5: $20,000 a year
 ```
 
+<RealExample logos="disney" title="A movie on one day, a mouse as the toys sell">
+
+Disney licenses its films and shows to other broadcasters and streaming services. When the fee is fixed, it is revenue "when the content is available for use by the licensee," says its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R31.htm). Disney also licenses its characters to companies that make toys and clothes. Those royalties become revenue as the companies sell their products.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00534">
 
 On January 1, Year 1, Polar Co. granted a customer two four-year licenses, each a separate performance obligation, for fees paid that day. One, for \$240,000, lets the customer use Polar's brand name, which Polar continues to promote and protect. The other, for \$160,000, lets it use a patented manufacturing process, which Polar has no plans to update. What amount of license revenue should Polar recognize for Year 1?
@@ -530,6 +683,12 @@ Instead, a nonrefundable upfront fee is treated as an **advance payment for the 
 
 Polar Co. sells a one-year payroll processing service for \$100 a month plus a nonrefundable setup fee of \$600. A customer that renews pays the setup fee again. Polar recognizes the \$600 over the 12 months of service, \$50 a month, so each month's revenue is \$150. Recognizing the \$600 when the account is set up would report revenue before Polar has delivered any payroll service.
 
+<RealExample logos="planet-fitness" title="A joining fee that takes two years to earn">
+
+At the clubs it owns, Planet Fitness does not count the fee for joining as revenue on the day that somebody joins. Its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1637207/000163720726000011/R33.htm) says that it spreads the fee evenly over the time it expects a member to stay, "which is generally two years."
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00536">
 
 On October 1, Year 1, Cub Entertainment opened a new fitness club and enrolled 400 members in one-year memberships. Each member paid a nonrefundable enrollment fee of \$120 and pays dues of \$40 a month. A member who renews pays the enrollment fee again. Cub expects members to stay for three years on average, and it spent \$20,000 on enrollment activities. What amount of revenue should Cub recognize from the memberships for Year 1?
@@ -558,6 +717,50 @@ timeline 0..12 pad=60
 ```
 
 </MultipleChoice>
+
+### One Contract With Many Parts {/* #one-contract-with-many-parts */}
+
+Contracts with several of these features at once are where the five steps pay off. On July 1, Year 1, Polar Ovens Inc. signs a contract with a bakery. It delivers ovens, with a standard one-year warranty, and software that the bakery installs and uses as it is, both on that day, and it gives two years of support. The bakery pays \$380,000 and a nonrefundable setup fee of \$20,000 at once. It will pay a \$50,000 bonus if nothing breaks down by December 31.
+
+<Picture name="bakery" />
+
+1. **Contract.** Both sides agreed, the terms are clear, and the cash is in.
+2. **Promises.** Three: the ovens, the software, and the support. The warranty only says that the ovens work, so it is a cost to accrue. Setting up the account gives the bakery nothing it can use, so that is not a promise either, and the fee is a part of the price. (If the bakery renews the support, it pays the fee again.)
+3. **Price.** \$380,000 + \$20,000 = **\$400,000**. The bonus will be \$50,000 or nothing. The ovens are a new model with no record, so Polar cannot say that it would probably avoid a significant reversal, and it leaves the bonus out for now. Interest on the support paid in advance is too small to matter.
+4. **Shares.** Sold alone, the three cost \$250,000, \$150,000, and \$100,000, or 50%, 30%, and 20% of the total. So they get \$200,000, \$120,000, and \$80,000. The setup fee is spread over all three, and so is the discount.
+5. **Revenue.** The ovens and the software are revenue on July 1, \$320,000 in all. The support is revenue over 24 months, \$20,000 of it by December 31.
+
+On December 31, nothing has broken down, and the bonus is earned. It goes to the three promises in the **same shares as at the start**, even if prices have changed since. What is already delivered is revenue at once:
+
+| The bonus | Share | Amount | Revenue now | Later |
+|---|---:|---:|---:|---:|
+| Ovens | 50% | \$25,000 | \$25,000 | - |
+| Software | 30% | 15,000 | 15,000 | - |
+| Support, 6 of 24 months | 20% | 10,000 | 2,500 | \$7,500 |
+| **Total** | **100%** | **\$50,000** | **\$42,500** | **\$7,500** |
+
+```journal
+December 31, Year 1
+Dr. Accounts receivable[a] 50,000
+    Cr. Revenue[r] 42,500
+    Cr. Contract liability[l] 7,500
+```
+
+The whole contract brings in \$450,000, and 85% of it is revenue in the first six months:
+
+| Revenue | Year 1 | Year 2 | Year 3 |
+|---|---:|---:|---:|
+| Ovens | \$225,000 | - | - |
+| Software | 135,000 | - | - |
+| Support | 22,500 | \$45,000 | \$22,500 |
+| **Total** | **\$382,500** | **\$45,000** | **\$22,500** |
+
+The contract liability on December 31, Year 1, proves the work: \$80,000 - \$20,000 + \$7,500 = \$67,500, which is 18 more months of support at \$3,750.
+
+Two facts would change the answer:
+
+- **Software that the bakery only uses online,** and never gets, is a service over the 24 months. Year 1 would have 6/24 of its \$135,000, or \$33,750, and total revenue of \$281,250.
+- **Support that the bakery can renew without a new setup fee** may be a material right. That would be a fourth promise, and a part of the price would wait for it.
 
 ---
 

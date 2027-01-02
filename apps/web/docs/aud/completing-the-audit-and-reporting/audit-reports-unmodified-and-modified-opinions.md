@@ -59,7 +59,7 @@ Bear Co., a nonissuer, receives an unmodified opinion. In which of the following
 - Opinion
   > The Opinion section identifies the entity, the statements, and the periods, and states the opinion under the named framework. It does not describe the audit work.
 - Basis for Opinion
-  > This section states that the audit followed GAAS, that the auditor is independent, and that the evidence is sufficient and appropriate. It refers to the auditor's responsibilities section for the description of the audit.
+  > This section states that the audit followed GAAS, that the auditor is required to be independent, and that the evidence is sufficient and appropriate. It refers to the auditor's responsibilities section for the description of the audit.
 - Responsibilities of Management
   > This section describes management's responsibility for designing, implementing, and maintaining internal control relevant to the statements. The auditor's own consideration of internal control is described elsewhere.
 - [o] Auditor's Responsibilities
@@ -172,7 +172,7 @@ The report is dated **no earlier than the date on which the auditor has obtained
 id: FIG-AUD-00361
 # Bear Co.'s report has the date of the last evidence
 text: A timeline for Bear Co.'s Year 1 audit. The year ends on December 31, Year 1. The auditor has sufficient appropriate evidence on March 5, Year 2, which is the date of the report. The report is delivered to the board on March 15.
-slide: aud/13.1/date/2
+slide: aud/13.1/date/3
 timeline -2.4..11.6 pad=0
 - year gray -2.4..0 Year 1
 - year gray 0..11.6 Year 2
@@ -275,7 +275,7 @@ For each CAM, the report must:
 - **Describe how** the CAM was addressed in the audit
 - **Refer to** the relevant accounts or disclosures
 
-If the auditor determines there are no CAMs, the report says so. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in a separate paragraph right after the opinion. A qualified report still includes the CAM section, but under PCAOB standards the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
+If the auditor determines there are no CAMs, the report says so. Only the audit of the current period has to be searched for CAMs: when the report also covers earlier years, the auditor may include their CAMs, but does not have to. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in a separate paragraph right after the opinion. A qualified report still includes the CAM section, but under PCAOB standards the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
@@ -354,6 +354,12 @@ Two rules keep CAMs in their place, one in the report and one in the audit file.
 
 In the report, the CAM section opens with standard language. It defines critical audit matters and then states that communicating them does not alter in any way the opinion on the financial statements, taken as a whole, and that the auditor is not, by communicating them, providing separate opinions on the CAMs or on the accounts or disclosures to which they relate. A reader should not take a CAM as a sign that something is wrong, or as a second, narrower opinion.
 
+<RealExample logos="apple" title="$22.5 billion that is not a tax bill">
+
+Apple's report shows why that language is there. For fiscal 2026, [its auditor, EY](https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf), named one CAM: uncertain tax positions, with \$22.5 billion of gross unrecognized tax benefits, and it refers to Note 8. A quick reader could take that for a tax bill, or for a doubt about the statements. It is neither. The amount is tax savings that Apple might not get to keep, and the report says that the CAM "does not alter in any way our opinion on the financial statements, taken as a whole." That opinion is clean.
+
+</RealExample>
+
 <Picture name="filing-cabinet" />
 
 In the audit file, every matter that was communicated or required to be communicated to the audit committee and that relates to accounts or disclosures material to the financial statements is a CAM candidate. For each of those matters, the auditor documents whether or not it determined the matter to be a CAM, that is, whether it involved especially challenging, subjective, or complex auditor judgment, and the basis for that determination. Matters that relate only to immaterial accounts cannot be CAMs, so they need no such documentation.
@@ -412,9 +418,18 @@ For each matter that was communicated or required to be communicated to the audi
 
 <Picture name="magnifier" />
 
-**Key audit matters (KAMs)**, governed by AICPA auditing standards (GAAS), are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so, or when law or regulation requires it.
+**Key audit matters (KAMs)**, governed by AICPA auditing standards (GAAS), are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so.
 
 For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. Two kinds of matters are KAMs by their nature but are not described in the KAM section: a matter that causes a qualified opinion, and substantial doubt about going concern. Each is reported in its own section (Basis for Qualified Opinion, or the going concern section), and the KAM section refers to it. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
+
+| | KAMs | CAMs |
+|---|---|---|
+| **Whose report** | A nonissuer's | An issuer's |
+| **Required?** | Only when the auditor is engaged to report them | Yes, at most issuers |
+| **Chosen from** | Matters communicated with those charged with governance | Matters communicated, or required to be, to the audit committee |
+| **Which matters** | Those of most significance in the audit | Those that involved especially challenging, subjective, or complex judgment |
+
+**Example.** Cub Cabins Corp., a nonissuer, rents out cabins. Its bank wants more than an opinion, so Cub Cabins engages its auditor to report KAMs. During the year, Cub Cabins bought a ferry company and recorded \$3,000,000 of goodwill. Of everything the auditor discussed with the board, this mattered most. The KAM section says why (the value of the goodwill rests on a forecast of how many people will ride the ferry), how the audit addressed it (the auditor compared management's past forecasts with what really happened and tested the assumptions in the new one), and where to read more (Note 6).
 
 <MultipleChoice id="MCQ-AUD-00893">
 
@@ -620,6 +635,8 @@ A **qualified opinion** says the statements are fairly presented **except for** 
 
 An **adverse opinion** says the statements are **not** fairly presented. It is reserved for misstatements so material and widespread that the statements as a whole are misleading. If Cub Entertainment fails to consolidate a material subsidiary, omits significant liabilities, and overstates revenue across its segments, an adverse opinion is appropriate.
 
+An adverse opinion does not always mean that something went wrong at the entity. Atlantic City's 2024 statements follow the accounting rules that New Jersey sets for its cities, which differ from U.S. GAAP. So [its auditor's report](https://www.acnj.gov/_Content/pdf/budgets/Audit-2024.pdf) gives two opinions on the same statements. They "do not present fairly, in accordance with accounting principles generally accepted in the United States of America," and they do present fairly under the state's rules. Many towns in New Jersey get the same two opinions (see [Special-Purpose Frameworks](./special-purpose-frameworks.md)).
+
 <MultipleChoice id="MCQ-AUD-00895">
 
 Polar Inc., a nonissuer, refuses to consolidate a material subsidiary, record significant liabilities, or correct revenue overstated in every segment. The auditor has sufficient appropriate evidence that the misstatements affect most major captions in the statements. What type of opinion should the auditor express?
@@ -808,12 +825,20 @@ Even when the auditor expresses an adverse opinion or disclaims an opinion, the 
 id: FIG-AUD-00366
 # Where the $500,000 goes
 text: A bar for the $500,000 by which Grizzly Industries' inventory is too high, in two parts: $125,000 of income tax, at 25%, and $375,000 of net income and equity.
-slide: aud/13.4/asset/2
+slide: aud/13.4/asset/3
 stack max=500 Inventory is too high by $500,000
 - gray 125 $125,000 ;; Income tax expense // is too high, at 25%
 - green 375 $375,000 ;; Net income and equity // are too high
 eq $500,000 | - $125,000 | = $375,000
 ```
+
+**Example over several years.** Panda Lodge Inc., a nonissuer, bought cabins for \$6,000,000, without the land, at the start of Year 1. They should last 30 years, with no salvage value, but its books have no depreciation on them. The auditor reports on Year 3 alone. Depreciation is \$200,000 a year, Panda Lodge deducted it on its tax returns, and the tax rate is 25%.
+
+- **Balance sheet, three years:** The cabins are too high by 3 x \$200,000 = \$600,000. The deferred tax liability is too high by 25% of that, \$150,000, and stockholders' equity by the rest, **\$450,000**.
+- **Income statement, Year 3 only:** Depreciation expense is too low by \$200,000. Income tax expense is too high by \$50,000, and net income by the rest, **\$150,000**.
+- **Check:** Net income was too high by \$150,000 in each of three years, which adds up to the \$450,000 in equity.
+
+The basis section gives all six amounts. The \$400,000 of depreciation that belongs to Year 1 and Year 2 is part of the effect on the cabins and on equity, never of the effect on Year 3 income.
 
 <MultipleChoice id="MCQ-AUD-00899">
 
@@ -928,7 +953,7 @@ fork
 |---|---|
 | **Nonissuer vs. issuer report** | Both put Opinion first, then Basis for Opinion. Nonissuer reports (GAAS) have separate sections for Management's Responsibilities and Auditor's Responsibilities; issuer reports (PCAOB) fold responsibilities into Basis for Opinion and add PCAOB registration, **CAMs**, and **auditor tenure** |
 | **Report date** | No earlier than the date the auditor obtains sufficient appropriate evidence (including documentation review, complete statements with notes, and management taking responsibility); marks the end of the search for subsequent events |
-| **CAMs (issuers) and KAMs (nonissuers)** | **CAMs** (required for most issuers, except EGCs, broker-dealers, etc.) relate to material accounts/disclosures communicated to the audit committee involving especially challenging, subjective, or complex judgment; **KAMs** are optional unless engaged or required. Neither is reported with an adverse opinion or disclaimer |
+| **CAMs (issuers) and KAMs (nonissuers)** | **CAMs** (required for most issuers, except EGCs, broker-dealers, etc.) relate to material accounts/disclosures communicated to the audit committee involving especially challenging, subjective, or complex judgment; **KAMs** are reported only when the auditor is engaged to report them. Neither is reported with an adverse opinion or disclaimer |
 | **Modified opinions matrix** | Material misstatement: **qualified** (material, not pervasive) or **adverse** (material and pervasive). Scope limitation: **qualified** (material, not pervasive) or **disclaimer** (material and pervasive) |
 | **Pre-acceptance scope limitation** | If management imposes a limitation before acceptance expected to force a disclaimer, decline the audit unless law or regulation requires it |
 | **Disclaimer report changes** | States the auditor was "engaged to audit," omits the sufficient-appropriate-evidence statement, revises auditor responsibilities, and omits CAMs/KAMs |
@@ -960,18 +985,18 @@ Both report models put the opinion first and follow it with the basis for the op
 
 <MultipleChoice id="MCQ-AUD-00904">
 
-Grizzly Industries is an emerging growth company that files with the SEC. Kodiak Partners is a nonissuer whose auditor is neither engaged nor legally required to report key audit matters. Which of the two auditors' reports must include a section on critical or key audit matters?
+Grizzly Industries is an emerging growth company that files with the SEC. Kodiak Partners is a nonissuer whose auditor is not engaged to report key audit matters. Which of the two auditors' reports must include a section on critical or key audit matters?
 
 - [o] Neither report
-  > Audits of emerging growth companies are exempt from the CAM requirements, and key audit matters are reported only when the auditor is engaged to report them or law or regulation requires them.
+  > Audits of emerging growth companies are exempt from the CAM requirements, and key audit matters are reported only when the auditor is engaged to report them.
 - Grizzly's report only
   > Grizzly is an issuer, but audits of emerging growth companies are exempt from the CAM requirements. The auditor may include CAMs voluntarily but need not.
 - Kodiak's report only
-  > Key audit matters are optional for nonissuers: the auditor reports them only when engaged to, or when law or regulation requires it.
+  > Key audit matters are optional for nonissuers: the auditor reports them only when engaged to.
 - Both reports
   > Neither requirement applies: Grizzly's audit is exempt from CAMs, and Kodiak has not engaged its auditor to report key audit matters.
 
-CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. Key audit matters, the nonissuer counterpart, are reported only when the auditor is engaged to report them or law or regulation requires it. So neither report needs the section, although Grizzly's auditor could include CAMs voluntarily and Kodiak could engage its auditor to report key audit matters.
+CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. Key audit matters, the nonissuer counterpart, are reported only when the auditor is engaged to report them. So neither report needs the section, although Grizzly's auditor could include CAMs voluntarily and Kodiak could engage its auditor to report key audit matters.
 
 </MultipleChoice>
 

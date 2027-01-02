@@ -1,348 +1,342 @@
 ---
 number: 12.9
 title: Which line gets the tax
-subtitle: Tax on continuing and discontinued operations, OCI, and an investee's earnings
+subtitle: Splitting a year's tax, and tax on an investee's earnings
 bear: idea
 voice: Gillian
 spoken: shine
-strip: Continuing first | OCI and equity | Rate change trap | Investee earnings
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---
 
-## Why one tax bill splits across lines (hook)
+## One tax bill, several lines (hook)
 
 ```screen
-# Tax follows __@ti1 the item that caused it__
+# __@ye One year's tax__ __@sp* is split__ between several lines
+[left 38]
+image sorting 1:1 w=500
+[right]
+big @ip It is called __@ip1* intraperiod tax allocation__
+list plain
+- @in "Intra" means __@in1 within__
+- @in2 One year's tax, shared out // __@in3 within that same year__
+--- @pl
+# The tax can go to __@pl1 four places__
+table Where | What belongs there
+- @p1 __@p1+0.2 Continuing operations__ | The business that __@p1b carries on__
+- @p2 __@p2+0.2 Discontinued operations__ | A business that was __@p2b sold or closed__
+- @p3 __@p3+0.2 Other comprehensive income (OCI)__ | Gains that __@p3b skip net income__
+- @p4 __@p4+0.2 Equity__ | Changes made __@p4b in retained earnings__
+--- @ru
+# One rule sorts __@ru0 all four__
+big @ru1 The tax follows __@ru2* whatever caused it__
+buckets h=230
+- @g1 ![coins] A gain
+  - @g2 Takes __@g2b its tax__ along
+- @l1 ![share-drop] A loss
+  - @l2 Takes __@l2b its tax saving__ along
+```
+
+A company gets one income tax bill [ye] for the year. But its statements don't show all of that tax on one line. [sp] They split it between several lines. [ip] That's called [ip1] intraperiod tax allocation. [in] "Intra" means [in1] within. [in2] So you're sharing out one year's tax [in3] within that same year. [pl] There are [pl1] four places it can go. [p1] Most of it goes to continuing operations, the business that [p1b] carries on. [p2] Some can go to discontinued operations, a business that was [p2b] sold or closed. [p3] Some can go to other comprehensive income, or OCI, for gains that [p3b] skip net income. [p4] And some can go straight to equity, [p4b] in retained earnings. [ru] One rule sorts [ru0] all four. [ru1] The tax follows [ru2] whatever caused it. [g1] So a gain [g2] takes [g2b] its tax along, [l1] and a loss [l2] takes [l2b] its tax saving. [title] In this video, we'll split one company's tax, line by line. We'll do [order] the business that carries on, [disc] the one that was sold, [oci] a gain in OCI, and [equity] an old mistake. Then we'll see [noback] what a new tax rate does, and finish with [investee drd foreign] the tax on another company's profit.
+
+## Continuing operations go first (order)
+
+```screen
+# Panda Manufacturing Corp. __@a1 makes skis__
+[left 38]
+image ski-factory 1:1 w=500
+[right]
+big @a2 It used to make __@a2b snowmobiles__, too
+list plain
+- @a3 In Year 1, it __@a3b sold that whole business__
+- @a4 Its tax rate is __@a4b 21%__
+--- @fa
+# This is Year 1, __@fa1 before any tax__
+cards h=230
+- @f1 ![skis] __@f1+0.2 Skis__ ;; A profit of ((@f1b=black $800,000))
+- @f2 ![city-bond] __@f2+0.2 City bonds__ ;; __@f2b $40,000__ of that profit // is __@f2c never taxed__
+- @f3 ![snowmobile] __@f3+0.2 Snowmobiles__ ;; A loss of ((@f3b=black $150,000))
+--- @al
+# The tax is split __@al1 in this order__
+list numbers
+- @o1 Work out the tax on continuing operations __@o1b* alone__ ;; @o1c As if nothing else had happened this year
+- @o2 Then look at each other item ;; @o2b Give it __@o2c* the tax that it adds, or saves__
+--- @ct
+# So, for now, __@ct1 forget the snowmobiles__
+[left 38]
+image ski-maker 1:1 w=480
+[right]
+eq @c1 $800,000 | @c2 - $40,000 | @c3 = __@c3+0.3 $760,000__
+eq @c4 $760,000 | @c4+0.4 × 21% | @c5 = ((@c5+0.3 $159,600))
+text @c6 This is the tax on __@c6b continuing operations__
+```
+
+Panda Manufacturing Corp. [a1] makes skis. [a2] It used to make [a2b] snowmobiles, too, [a3] but in Year 1, it [a3b] sold that whole business. [a4] Its tax rate is [a4b] 21%. [fa] Here's Year 1, [fa1] before any tax. [f1] The skis, which carry on, made a profit of [f1b] $800,000. [f2] And [f2b] $40,000 of that is interest on some city bonds, which is [f2c] never taxed. [f3] The snowmobiles had a loss of [f3b] $150,000, counting the sale. [al] Now, [al1] the order matters. [o1] First, you work out the tax on continuing operations [o1b] alone, [o1c] as if nothing else had happened this year. [o2] Only then do you look at each of the other items, [o2b] and give it [o2c] the tax that it adds, or saves. [ct] So, for now, [ct1] forget the snowmobiles. [c1] Start with the $800,000, [c2] and take out the $40,000 of bond interest. [c3] That leaves $760,000. [c4] At 21%, [c5] the tax is $159,600. [c6] That's the whole tax on [c6b] continuing operations.
+
+## The business it sold (disc)
+
+```screen
+# The loss __@d0 cuts the tax bill__
+[left 34]
+image snowmobile 1:1 w=440
+[right]
+eq @d1 $150,000 | @d2 × 21% | @d3 = ((@d3+0.3 $31,500))
+stack max=150000 The loss on the snowmobiles
+- @s1 green 31500 __@s1b $31,500__ ;; Tax saved
+- @s2 gray 118500 __@s2b $118,500__ ;; Loss that is left
+text @nt "Net of tax" means __@nt1* after its own tax__
+--- @is
+# The snowmobiles get __@is1 a line of their own__
+statement Panda Manufacturing Corp. ;; Income Statement, Year 1 | Amount
+- @i1 Income before income taxes | $800,000
+- @i2 Income tax expense | ((@i2b=black (159,600)))
+- @i3 (total) __@i3b Income from continuing operations__ | 640,400
+- @i4 Loss from discontinued operations, __@i4b* net of tax__ | ((@i4c=black (118,500)))
+- @i5 (double) __@i5b=arrow Net income__ | ((@i5c $521,900))
+--- @tr
+# The tax return __@tr1=yellow does not show the split__
 [left 38]
 image tax-return 1:1 w=460
 [right]
-big @h1 Under ASC 740, // __@h1b* one year's tax__ rarely sits on one line
+eq @t1 $159,600 | @t2 - $31,500 | @t3 = ((@t3+0.3=black $128,100))
 list plain
-- @h2 Split tax across __@h2b the right lines__
-- @h3 Watch the __@h3b* no-backward-tracing__ trap
-- @h4 Tax an investee's __@h4b* undistributed earnings__
---- @homes
-# Four homes for __@ti2 one year's tax__
-cards h=165
-- @c1 ![factory] __@c1b Continuing ops__ ;; Income tax // expense line
-- @c2 ![handover] __@c2b Discontinued__ ;; Shown // net of tax
-- @c3 ![four-investment-folders] __@c3b OCI__ ;; Other comprehensive // income
-- @c4 ![error-correction-eraser] __@c4b Equity__ ;; Prior-period // fixes
+- @t4 This is __@t4b the tax for the whole year__
+- @t5 It is __@t5b=yellow not__ the tax on continuing operations
+--- @cmp
+# What if you use __@k0=yellow the wrong figure__?
+table Year 1 | Split | Not split
+- @k1 Income tax expense | $159,600 | @k1b __@k1b+0.2=yellow $128,100__
+- @k2 Income from continuing operations | 640,400 | @k2b __@k2b+0.2=yellow 671,900__
+- @k3 Loss from discontinued operations | (118,500) | @k3b __@k3b+0.2=yellow (150,000)__
+- @k4 (double) Net income | $521,900 | @k4b ((@k4b+0.2=black $521,900))
+text @k5 Net income is right both times, __@k5b* so it can't warn you__
+--- @ga
+# What if the sale had made __@ga1 a gain__?
+[left 38]
+image company-handover-deal 1:1 w=480
+[right]
+eq @g3 $100,000 | @g3+0.4 × 21% | @g4 = __@g4+0.3 $21,000__
+eq @g5 $100,000 | @g5+0.3 - $21,000 | @g6 = ((@g6+0.3 $79,000))
+text @g7 A gain brings __@g7b* its own tax__
 ```
 
-When a firm files one tax return for the year, you might think it puts just one tax line on its statements. [h1] Under ASC 740, [h1b] one year's tax splits up so that tax [ti1] follows the exact item that made it. [h2] That puts tax right on [h2b] each line where a gain or loss sits. [h3] It also sets up a classic rate trap called [h3b] no backward tracing. [h4] And when you own part of another firm, its [h4b] kept earnings add a tax layer of their own. [homes] Here are [ti2] the four homes for one year's tax: [c1] [c1b] the core business, [c2] [c2b] a sold or closed unit, [c3] [c3b] other comprehensive income, or OCI, [c4] and [c4b] direct fixes to equity. [title] In this video, we'll see [order] why the core business goes first, split tax with [disc] a closed unit, send tax to [oci] OCI and equity, beat [noback] the rate-change trap, tax [investee] kept earnings at an investee, apply [drd] the dividend break, and check [foreign] the foreign rule.
+Now the snowmobiles. [d0] Their loss lowers the income on Panda's tax return, so it cuts the tax bill. [d1] The loss was $150,000. [d2] At 21%, [d3] that saves $31,500. [s1] So part of the loss [s1b] comes back as a tax saving, [s2] and $118,500 is [s2b] the loss that's left. [nt] That's what "net of tax" means. It's the amount [nt1] after its own tax. [is] On the income statement, [is1] it gets a line of its own. [i1] Start with the $800,000 before tax. [i2] Take off [i2b] the $159,600, [i3] and you have [i3b] income from continuing operations, $640,400. [i4] Under it goes the loss from discontinued operations, [i4b] net of tax, [i4c] $118,500. [i5] And [i5b] net income is [i5c] $521,900. [tr] Here's the trap. Panda's tax return [tr1] doesn't show this split. [t1] It has the $159,600, [t2] less the $31,500 saving, [t3] so all it shows is $128,100. [t4] That's the tax [t4b] for the whole year. [t5] It's [t5b] not the tax on continuing operations. [cmp] So what if you put [k0] that figure in by mistake? [k1] The tax expense [k1b] is too low. [k2] Income from continuing operations comes out [k2b] too high, at $671,900. [k3] And the loss [k3b] shows at its full $150,000. [k4] But net income [k4b] is the same both ways, [k5] [k5b] so it can't warn you. [ga] And what if the snowmobiles had been sold at [ga1] a gain? [g3] Say it's $100,000. [g4] The tax on that is $21,000, [g5] so the line shows the gain [g6] at $79,000. [g7] A gain brings [g7b] its own tax.
 
-## Always tax continuing operations first (order)
+## A gain that skips net income (oci)
 
 ```screen
-strip 1
-# Interperiod versus __@ti1 intraperiod__
-buckets h=175
-- @b1 ![two-forms] Interperiod allocation
-  - @b1b Spreads tax across // __@b1c* different years__
-  - @b1d Creates deferred // tax assets and liabilities
-- @b2 ![tax-return] Intraperiod allocation
-  - @b2b Splits __@b2c* one year's tax__ // across statement lines
-  - @b2d Tax follows the item
---- @rule
-# The ordering rule: __@ti2 continuing operations go first__
-list numbers
-- @r1 Tax continuing operations alone ;; __@r1b* Include__ its permanent items
-- @r2 Report that amount ;; As __@r2b Income tax expense__
-- @r3 Allocate the remaining tax ;; To __@r3b discontinued ops, OCI, and equity__
---- @facts
-# __@ti3 Panda Manufacturing Corp.__ in Year 1
+# Panda Manufacturing Corp. __@b0 owns some bonds__
 [left 38]
-image city-bond 1:1 w=460
+image bond 1:1 w=480
 [right]
-big @f1 Enacted tax rate: __@f1b 21%__
+big @b1 They are __@b1b* available for sale__
 list plain
-- @f2 Pretax continuing income: __@f2b $800,000__ // (includes $40,000 muni bond interest)
-- @f3 Pretax discontinued loss: __@f3b ($150,000)__
-- @f4 No temporary differences here
---- @cmath
-# Step 1: continuing operations __@ti4 standing alone__
-bridge h=330 $
-- @cm1 (start) Pretax // continuing | 800000
-- @cm2 Municipal // bond interest | -40000
-- @cm3 (total) Taxable // continuing | ((@cm3b=black 760000))
-eq @cm4 $760,000 × 21% = | @cm5 ((@cm5b* $159,600))
-strip done 1 @cm5 $159,600
-```
-
-First, split two close terms. [b1] Interperiod work spreads tax over [b1b] [b1c] many years, [b1d] making deferred tax lines. [b2] [ti1] Intraperiod work splits [b2b] [b2c] one year's tax over the lines on that year's page, [b2d] so tax follows each item. [rule] One rule sets the order: [ti2] the ongoing core goes first. [r1] Find tax on what stays by itself, [r1b] with its own tax-free items in. [r2] Put that sum on [r2b] the tax expense line. [r3] Then give what's left to [r3b] closed units, OCI, and equity. [facts] Let's walk through [ti3] Panda Manufacturing Corp. in Year 1 [f1] at a [f1b] 21% rate. [f2] Its ongoing shops made [f2b] $800,000 before tax, with $40,000 of tax-free city bond interest inside. [f3] A closed unit lost [f3b] $150,000 before tax, [f4] and there are no timing gaps here. [cmath] Start with what stays, [ti4] all on its own. [cm1] Take $800,000, [cm2] pull out the $40,000 of tax-free bond interest, [cm3] and taxable pay is [cm3b] $760,000. [cm4] At 21%, [cm5] tax expense is [cm5b] $159,600.
-
-## Splitting tax with discontinued operations (disc)
-
-```screen
-# Step 2: the loss carries __@ti1 its own tax benefit__
+- @b2 In Year 1, their value __@b2b rises by $90,000__
+- @b3 It has __@b3b not sold them__
+- @b4 So the gain goes __@b4b* in OCI__
+--- @dt
+# The tax comes __@dt1 when it sells them__
 [left 38]
-image handover 1:1 w=460
+image calendar 1:1 w=460
 [right]
-table Discontinued division | Amount
-- @d1 Pretax loss | ($150,000)
-- @d2 Tax benefit (21%) | __@d2b* 31,500__
-- @d3 (total) Loss, net of tax | ((@d3b* ($118,500)))
---- @stmt
-# How the statement __@ti2 keeps both halves clean__
-statement Panda Manufacturing Corp. ;; Income statement, Year 1 | Year 1
-- @s1 Income from continuing ops before tax | $800,000
-- @s2 __@s2b Income tax expense__ | (159,600)
-- @s3 (total) Income from continuing operations | 640,400
-- @s4 __@s4b Loss from discontinued ops__, net of $31,500 tax | (118,500)
-- @s5 (double) __@s5b=arrow Net income__ | $521,900
---- @chk
-# Both pieces still match __@ti3 the Year 1 tax return__
-bridge h=340 $
-- @k1 (start) Continuing // ops tax | 159600
-- @k2 Discontinued // tax benefit | -31500
-- @k3 (total) Year 1 // tax return | ((@k3b* 128100))
-small @k4 Check: ($760,000 - $150,000) × 21% = $610,000 × 21% = $128,100.
---- @why
-# Mixing them __@ti4=yellow hides the real tax rate__
-stack max=159600 Continuing operations tax ($800,000 pretax)
-- @w1 gray 159600 $159,600 ;; True continuing tax: __@w1b 20%__
-stack max=159600
-- @w2 green 128100 $128,100 ;; Mixed with loss: __@w2b=yellow* looks like 16%__
-- @w3 (hatch) 31500 $31,500 ;; Discontinued benefit
---- @gain
-# What if the closed division had __@ti5 a gain instead__?
-bridge h=340 $
-- @g1 (start) Pretax // gain | 100000
-- @g2 Tax expense // at 21% | -21000
-- @g3 (total) Gain, net // of tax | ((@g3b* 79000))
-text @g4 Continuing tax expense stays at __@g4b $159,600__ either way
-```
-
-Next comes the closed unit. [d1] Its loss cuts Panda's tax bill by 21%, [d2] making [ti1] [d2b] a $31,500 tax break. [d3] After tax, that loss costs Panda [d3b] $118,500. [stmt] Look at how the page [ti2] keeps both halves clean. [s1] Core income is on top, [s2] [s2b] its own tax sits right under it, [s3] leaving $640,400 from the part that stays. [s4] Below that, [s4b] the closed unit sits net of its tax break, [s5] [s5b] taking net income to $521,900. [chk] Do both halves still foot to [ti3] the tax return? Yes. [k1] Tax on the core [k2] less the closed unit's tax break [k3] lands on [k3b] $128,100, [k4] the exact 21% owed on $610,000 of net taxable pay. [why] Why keep them apart? [w1] On its own, the core pays [w1b] 20% of pretax income. [w2] Dumping the whole bill up top makes the core [w2b] look like it pays 16%, [w3] [ti4] hiding a one-time tax break from a unit that's gone. [gain] What if that closed unit had [ti5] a gain instead? [g1] On a $100,000 gain, [g2] 21% tax takes off $21,000, [g3] so you show [g3b] $79,000 net below, [g4] and core tax expense stays [g4b] untouched on top.
-
-## Tax inside OCI and direct equity (oci)
-
-```screen
-strip 2
-# An AFS bond gain lands in __@ti1 other comprehensive income__
-[left 38]
-image four-investment-folders 1:1 w=460
-[right]
-big @o1 Available-for-sale (AFS) // debt securities
+eq @u1 $90,000 | @u2 × 21% | @u3 = ((@u3+0.3 $18,900))
 list plain
-- @o2 Fair value rises __@o2b $60,000__ in Year 1
-- @o3 Taxed when sold: __@o3b* $12,600__ // deferred tax liability (DTL)
-- @o4 Charged to __@o4b* OCI__, never // __@o4c=yellow income tax expense__
---- @oje
-# Recording __@ti2 the AFS gain and its deferred tax__
+- @u4 There is __@u4b nothing to pay this year__
+- @u5 It is a __@u5b* deferred tax liability__
+--- @en
+# The gain and its tax __@en1 go in together__
 journal December 31, Year 1
-- @j1 Dr __@j1b Fair value adjustment, AFS securities__ | 60,000
-- @j2 Cr __@j2b Deferred tax liability__ | 12,600
-- @j3 Cr __@j3b Unrealized holding gain, net of tax (OCI)__ | 47,400
-strip done 2 @j3 $47,400 OCI
+- @j1 Dr __@j1b Fair value adjustment__ | 90,000
+- @j2 Cr __@j2b* Deferred tax liability__ | 18,900
+- @j3 Cr __@j3b Unrealized gain on bonds (OCI)__ | 71,100
+text @j4 Income tax expense __@j4b=yellow is not in this entry__
 --- @ci
-# On the statement of __@ti3 comprehensive income__
-statement Panda Manufacturing Corp. ;; Comprehensive income, Year 1 | Year 1
-- @c1 Net income | $521,900
-- @c2 __@c2b AFS holding gain__, net of $12,600 tax (OCI) | 47,400
-- @c3 (double) __@c3b=arrow Comprehensive income__ | $569,300
-text @c4 Income tax expense stays __@c4b* untouched__ at $159,600
---- @opt
-# Two ways to show __@ti4 tax inside OCI__
-buckets h=175
-- @p1 ![report] Net of tax
-  - @p1b Show __@p1c $47,400__ on the line
-  - @p1d Disclose $12,600 tax in // parentheses or notes
-- @p2 ![ledger] Gross with tax line
-  - @p2b Show $60,000 gain, then // __@p2c ($12,600)__ tax inside OCI
-  - @p2d Same net __@p2e $47,400__ total
---- @eq
-# Prior-period fixes carry tax __@ti5 straight to equity__
-[left 38]
-image error-correction-eraser 1:1 w=460
-[right]
-big @q1 Prior-period error: // __@q1b $50,000__ before tax
-list plain
-- @q2 Tax effect at 21%: __@q2b $10,500__
-- @q3 Retained earnings moves // __@q3b* $39,500__ net of tax
-- @q4 Year 1 tax expense // __@q4b=yellow never moves__
---- @eqbr
-# How the error fix lands __@ti6 in retained earnings__
-bridge h=340 $
-- @e1 (start) Pretax prior // error fix | 50000
-- @e2 Tax effect // at 21% | -10500
-- @e3 (total) Net adjustment // to equity | ((@e3b* 39500))
-text @e4 Tax follows the fix straight into __@e4b* retained earnings__
+# The statement goes on, __@ci1 below net income__
+statement Panda Manufacturing Corp. ;; Statement of Comprehensive Income, Year 1 | Amount
+- @v1 Net income | $521,900
+- @v2 Unrealized gain on bonds, __@v2b* net of tax__ | ((@v2c=black 71,100))
+- @v3 (double) __@v3b=arrow Comprehensive income__ | ((@v3c $593,000))
 ```
 
-Now add [ti1] other comprehensive income, or OCI. [o1] Panda owns available-for-sale, or AFS, bonds. [o2] Their value goes up [o2b] $60,000 in Year 1. [o3] That gain gets taxed when sold, making [o3b] a $12,600 deferred tax liability, or DTL, at 21%. [o4] Since the gain sits in [o4b] OCI, its tax goes to OCI too, never [o4c] regular tax expense. [oje] Here's the entry for [ti2] the gain and its tax: [j1] debit [j1b] fair value adjustment $60,000, [j2] credit [j2b] deferred tax liability $12,600, [j3] credit [j3b] OCI gain for $47,400. [ci] On the [ti3] full statement, [c1] net income [c2] plus [c2b] the net AFS gain [c3] [c3b] reaches $569,300. [c4] Regular tax expense stays [c4b] untouched up top. [opt] GAAP lets you show [ti4] OCI tax two ways: [p1] put each line [p1b] [p1c] net of tax and [p1d] note the tax beside it, [p2] or list the full gain [p2b] with [p2c] a tax line right in OCI, [p2d] giving the same [p2e] net sum. [eq] Old error fixes work the same way. [q1] If Panda fixes a [q1b] $50,000 old error, [q2] its [q2b] $10,500 tax goes [ti5] straight to equity, [q3] shifting retained earnings by [q3b] $39,500 net, [q4] while this year's tax line [q4b] never moves. [eqbr] See how that lands [ti6] in equity: [e1] $50,000 pretax [e2] less $10,500 of tax [e3] leaves [e3b] $39,500, [e4] sent right into [e4b] retained earnings.
+The third place is OCI. [b0] Panda also owns some bonds. [b1] It may sell them before they're due, so they're called [b1b] available for sale. [b2] In Year 1, their value [b2b] rises by $90,000. [b3] Panda [b3b] hasn't sold them, [b4] so the gain skips net income, and goes [b4b] in OCI. [dt] Does that gain have any tax? It does, [dt1] but only when Panda sells the bonds. [u1] The gain is $90,000. [u2] At 21%, [u3] the tax will be $18,900. [u4] There's [u4b] nothing to pay this year, [u5] so it's [u5b] a deferred tax liability. [en] In the entry, [en1] the gain and its tax go in together. [j1] Debit [j1b] the fair value adjustment for $90,000, because the bonds are worth more. [j2] Credit [j2b] the deferred tax liability for $18,900. [j3] And credit [j3b] the gain in OCI for what's left, $71,100. [j4] Income tax expense [j4b] isn't in this entry at all, because the tax went where the gain went. [ci] The statement goes on [ci1] below net income. [v1] You have the $521,900. [v2] Add the gain, [v2b] net of tax, [v2c] $71,100. [v3] And you get [v3b] comprehensive income, [v3c] $593,000.
 
-## The rate-change trap: no backward tracing (noback)
+## An old mistake (equity)
 
 ```screen
-strip 3
-# Year 2 brings __@ti1 a higher enacted tax rate__
+# Panda Manufacturing Corp. finds __@e0 an old mistake__
 [left 38]
-image deferred-tax-rate-staircase 1:1 w=460
+image old-folder 1:1 w=480
 [right]
-big @n1 New law enacted in Year 2: // __@n1b 21% to 25%__
+big @e1 Year 0 __@e1b left out $20,000 of repairs__
 list plain
-- @n2 The $60,000 AFS gain still sits // in accumulated OCI (__@n2b AOCI__)
-- @n3 Its DTL must climb from // $12,600 to __@n3b $15,000__
---- @nbm
-# Remeasuring the DTL adds __@ti2 $2,400__
-columns h=340 $
-- @m1 gray At 21% // (Year 1) | ((@m1b=black 12600))
-- @m2 green At 25% // (Year 2) | ((@m2b 15000))
-eq @m3 $60,000 × (25% - 21%) = | @m4 ((@m4b* +$2,400))
---- @nbr
-# GAAP prohibits __@ti3=yellow backward tracing__
-buckets h=175
-- @b1 ![four-investment-folders] Year 1 initial DTL ($12,600)
-  - @b1b Recorded in __@b1c* OCI__ // with the AFS gain
-- @b2 ![deferred-tax-rate-staircase] Year 2 rate change (+$2,400)
-  - @b2b Recorded in __@b2c* continuing ops__ // income tax expense
-  - @b2d __@b2e=yellow* Never__ traced back to OCI
-strip done 3 @b2c Continuing ops
---- @nbje
-# The Year 2 __@ti4 rate-change entry__
-journal Year 2, date of enactment
-- @j1 Dr __@j1b Income tax expense__ (continuing ops) | 2,400
-- @j2 Cr __@j2b Deferred tax liability__ | 2,400
-text @j3 Every enacted rate change hits __@j3b* continuing operations__
+- @e2 So Year 0's profit was __@e2b too high__
+- @e3 That is __@e3b=yellow not__ an expense of Year 1
+- @e4 It comes out of __@e4b* retained earnings__
+- @e5 This is __@e5b a prior period adjustment__
+--- @ta
+# Its tax saving goes __@ta1 to the same place__
+tacct Retained earnings
+- @x1 left Repairs left out | ((@x1b=black 20,000))
+- @x2 right __@x2b* Tax saved__, at 21% | ((@x2c=black 4,200))
+- @x3 left (total) Net decrease | ((@x3b 15,800))
+--- @al4
+# Here is all of Year 1's tax, __@al5 piece by piece__
+table What caused it | Tax | Where it goes
+- @q1 The skis | $159,600 | __@q1b Continuing operations__
+- @q2 The snowmobiles | (31,500) | __@q2b Discontinued operations__
+- @q3 The bonds | 18,900 | __@q3b OCI__
+- @q4 The old mistake | (4,200) | __@q4b Retained earnings__
 ```
 
-Now watch the exam's favorite twist on OCI tax. [n1] In Year 2, a new law lifts the rate from [n1b] [ti1] 21% to 25%. [n2] Panda still holds those AFS bonds, so the gain sits in accumulated OCI, or [n2b] AOCI. [n3] Now that DTL must grow to [n3b] $15,000. [nbm] See the size of the jump: [m1] [m1b] $12,600 at the old rate, [m2] [m2b] $15,000 at the new one. [m3] That four-point jump adds [m4] [m4b] [ti2] $2,400 to the DTL. [nbr] Where does the debit go? Not to OCI. Under GAAP, [ti3] backward tracing is banned. [b1] The first DTL went to [b1b] [b1c] OCI when the gain happened. [b2] Yet when a new law shifts the rate, the whole extra hit goes to [b2b] [b2c] core tax expense, [b2d] [b2e] never back into OCI. [nbje] Book [ti4] the entry on the day the law passes: [j1] debit [j1b] core income tax expense $2,400, [j2] credit [j2b] deferred tax liability $2,400. [j3] Every new tax law hits [j3b] the ongoing line.
+The last place is equity. [e0] Panda looks at its old files, and finds a mistake. [e1] In Year 0, the year before, it [e1b] left out $20,000 of repairs. [e2] So that year's profit was [e2b] too high. [e3] You [e3b] don't charge those repairs to Year 1. [e4] You take them out of [e4b] the retained earnings that Year 1 started with. [e5] That's called [e5b] a prior period adjustment. [ta] And the tax goes [ta1] to the same place. [x1] The repairs take out [x1b] $20,000. [x2] They also [x2b] save tax, and 21% of $20,000 is [x2c] $4,200. That goes back in. [x3] So retained earnings fall by [x3b] $15,800. [al4] Now we've placed all of Year 1's tax, [al5] piece by piece. [q1] The tax on the skis is in [q1b] continuing operations. [q2] The snowmobiles' tax saving is in [q2b] discontinued operations. [q3] The tax on the bonds is in [q3b] OCI. [q4] And the old mistake's tax is in [q4b] retained earnings. Each piece sits with whatever caused it.
 
-## An investee's undistributed earnings (investee)
+## Then the tax rate changes (noback)
 
 ```screen
-strip 4
-# Now look at __@ti1 a 30% equity-method investee__
+# In Year 2, a new law __@n0 raises the rate__
+[left 38]
+image government 1:1 w=480
+[right]
+timeline 0..2 pad=0
+- @n1 year gray 0..1 Year 1: 21%
+- @n2 year green 1..2 Year 2: 25%
+list plain
+- @n3 The bonds still have __@n3b the same $90,000 gain__
+- @n4 But its tax __@n4b will now be 25%__
+--- @co
+# The liability __@co1 has to grow__
+[left 50]
+columns h=360 max=24000 $
+- @m1 At 21% | ((@m1b=black 18900))
+- @m2 green At 25% | ((@m2b=black 22500))
+[right]
+eq @m3 $22,500 - $18,900 | @m4 = ((@m4+0.3 $3,600))
+text @m5 That is __@m5b more tax, on the same gain__
+--- @wh
+# Who gets __@wh1 the extra $3,600__?
+buckets h=220
+- @w1 ![bond] OCI
+  - @w2 It took __@w2b the first $18,900__
+  - @w3 __@w3b=yellow But it gets none of this__
+- @w4 ![ski-maker] Continuing operations
+  - @w5 Takes __@w5b* all $3,600__
+  - @w6 __@w6b* The new law__ caused it, not the bonds
+--- @je
+# The rule is called __@je1* no backward tracing__
+journal Year 2, when the law is signed
+- @y1 Dr __@y1b* Income tax expense__ | 3,600
+- @y2 Cr __@y2b Deferred tax liability__ | 3,600
+list plain
+- @y3 You don't follow the tax __@y3b back to where it started__
+- @y4 A new gain in Year 2 still takes __@y4b its tax to OCI__
+```
+
+Now it's Year 2, and [n0] a new law raises the tax rate. [n1] It was 21%, [n2] and now it's 25%. [n3] The bonds still have [n3b] the same $90,000 gain. [n4] But when Panda sells them, its tax [n4b] will be 25%. [co] So the liability [co1] has to grow. [m1] It was [m1b] $18,900. [m2] At 25%, it's [m2b] $22,500. [m3] Take one from the other, [m4] and that's $3,600 [m5] [m5b] more tax, on the same gain. [wh] So who gets [wh1] the extra $3,600? [w1] You might say OCI, [w2] because it took [w2b] the first $18,900. [w3] But [w3b] it gets none of this. [w4] Continuing operations [w5] [w5b] takes all of it. [w6] Think about what caused it. [w6b] The bonds didn't do anything new. The law did. [je] This rule is called [je1] no backward tracing. [y1] You debit [y1b] income tax expense for $3,600, [y2] and credit [y2b] the deferred tax liability. [y3] You don't follow the tax [y3b] back to where it started. [y4] But if the bonds gain more in Year 2, that new gain still takes [y4b] its own tax to OCI.
+
+## Profit that hasn't been paid out (investee)
+
+```screen
+# In Year 3, it buys __@k00 30% of Koala Parts Inc.__
 [left 38]
 image stake 1:1 w=460
 [right]
-big @e1 Panda Manufacturing Corp. owns // __@e1b 30% of Koala Parts Inc.__
+big @h1 Koala Parts Inc. makes __@h1b ski boots__
 list plain
-- @e2 Domestic company, __@e2b equity method__
-- @e3 Year 1 net income: __@e3b $400,000__
-- @e4 Year 1 dividends paid: __@e4b $100,000__
---- @gap
-# Books count income; the return counts __@ti2 dividends__
-buckets h=175
-- @g1 ![ledger] On the books
-  - @g1b 30% of $400,000 = __@g1c* $120,000__
-  - @g1d Investment income now
-- @g2 ![check] On the tax return
-  - @g2b 30% of $100,000 = __@g2c* $30,000__
-  - @g2d Cash dividends received
---- @und
-# The $90,000 left inside is __@ti3 a temporary difference__
-bridge h=340 $
-- @u1 (start) Book share // of earnings | 120000
-- @u2 Dividends // received now | -30000
-- @u3 (total) Undistributed // earnings | ((@u3b* 90000))
---- @basis
-# Why it creates __@ti4 a deferred tax liability__
-[left 38]
-image ledger 1:1 w=450
-[right]
-big @bs1 Book basis grows __@bs1b $90,000__ // above tax basis
-list plain
-- @bs2 Will be taxed when paid out // as __@bs2b future dividends__
-- @bs3 Future taxable amount = // __@bs3b* a DTL__ under ASC 740
+- @h2 With 30%, Panda Manufacturing Corp. // has __@h2b a real say__
+- @h3 So it uses __@h3b* the equity method__
+- @h4 It books 30% of the profit, __@h4b paid out or not__
+--- @sh
+# Most of its share __@sh1 has not been paid out__
+eq @r1 $600,000 profit | @r1+0.5 × 30% | @r2 = ((@r2+0.3=black $180,000))
+stack max=180000 Panda Manufacturing Corp.'s share
+- @r3 gray 60000 __@r3b $60,000__ ;; Paid out
+- @r4 green 120000 __@r4b $120,000__ ;; Still at Koala Parts Inc.
+--- @br
+# The books and the tax return __@br1 don't agree__
+buckets h=210
+- @z1 ![ledger] The books
+  - @z1b Count __@z1c all $180,000__
+- @z2 ![tax-return] The tax return
+  - @z2b Counts only __@z2c the $60,000__ paid out
+text @z3 The other $120,000 will be taxed later: __@z3b* a temporary difference__
 ```
 
-Now look at one more tax line in the core business: [ti1] a firm you partly own. [e1] Say Panda Manufacturing Corp. owns [e1b] 30% of Koala Parts Inc., [e2] a U.S. firm under [e2b] the equity method. [e3] In Year 1, Koala earned [e3b] $400,000 [e4] and paid [e4b] $100,000 in cash payouts. [gap] Here the books and the return part ways. [g1] On the books, Panda takes 30% of earnings: [g1b] [g1c] $120,000 [g1d] of book profit now. [g2] On the tax return, Panda counts only [ti2] cash dividends: [g2b] 30% of what Koala paid, or [g2c] $30,000. [g2d] [und] Find the gap left behind. [u1] $120,000 on the books [u2] less $30,000 paid out [u3] leaves [u3b] $90,000 still inside Koala, [ti3] a timing gap. [basis] Why does that make [ti4] a DTL? [bs1] Keeping that $90,000 inside lifts Panda's book basis [bs1b] $90,000 over tax basis. [bs2] It gets taxed when paid out as [bs2b] later dividends, [bs3] making [bs3b] a DTL under ASC 740.
+That leaves tax on another company's profit. In Year 3, Panda buys [k00] 30% of Koala Parts Inc., [h1] which makes [h1b] ski boots. [h2] With 30%, Panda has [h2b] a real say in how Koala is run, [h3] so it uses [h3b] the equity method. [h4] That means it books 30% of Koala's profit, [h4b] whether that's paid out or not. [sh] [r1] In Year 3, Koala earns $600,000, [r2] so Panda books $180,000. [r3] Koala paid [r3b] $60,000 of that to Panda, as dividends. [r4] But [sh1] most of it, [r4b] $120,000, is still at Koala. [br] So the books and the tax return [br1] don't agree. [z1] The books [z1b] count [z1c] all $180,000. [z2] The tax return [z2b] counts only [z2c] the $60,000 that was paid out. [z3] The other $120,000 will be taxed later, when it's paid out. So it's [z3b] a temporary difference, and it needs a deferred tax liability.
 
-## Applying the dividends-received deduction (drd)
+## Part of a dividend is tax-free (drd)
 
 ```screen
-# Most domestic dividends get __@ti1 the DRD__
-table Corporate ownership | Dividends-received deduction (DRD) | Taxable share
-- @t1 Under 20% | 50% DRD | 50% taxable
-- @t2 20% to under 80% | __@t2b* 65% DRD__ | __@t2c* 35% taxable__
-- @t3 80% or more | 100% DRD | 0% taxable
-small @t4 Panda Manufacturing Corp. owns 30% of Koala Parts Inc., so the 65% DRD applies.
---- @bar
-# Only __@ti2 35% of the $90,000__ will ever be taxed
-stack max=90000 Undistributed earnings share: $90,000
-- @s1 gray 58500 $58,500 ;; 65% DRD: __@s1b never taxed__
-- @s2 green 31500 $31,500 ;; 35% taxable: __@s2b* $31,500__
-eq @s3 $31,500 × 21% = | @s4 ((@s4b* $6,615)) DTL
-strip done 4 @s4 $6,615 DTL
---- @cur
-# Current tax on __@ti3 the $30,000 dividends received__
+# A dividend from a U.S. company gets __@dr0 a tax break__
 [left 38]
-image check 1:1 w=450
+image twice-sliced-pie 1:1 w=460
 [right]
-big @c1 Cash dividends received: // __@c1b $30,000__
+big @dr1 The __@dr1b* dividends-received deduction__
 list plain
-- @c2 65% DRD ($19,500) is a // __@c2b permanent difference__
-- @c3 Taxable now: 35% = __@c3b $10,500__
-- @c4 Current tax at 21%: __@c4b* $2,205__
---- @ije
-# Recording Year 1 tax on __@ti4 Koala Parts Inc.__
-journal December 31, Year 1
-- @j1 Dr __@j1b Income tax expense__ | 8,820
-- @j2 Cr __@j2b Income taxes payable__ | 2,205
-- @j3 Cr __@j3b Deferred tax liability__ | 6,615
-text @j4 Check: $120,000 × 35% × 21% = __@j4b* $8,820__ total tax
---- @itrap1
-# Trap 1: __@ti5=yellow skipping the 65% DRD__
-columns h=340 $
-- @tr1 gray Without DRD // ($90,000 × 21%) | ((@tr1b=black 18900))
-- @tr2 green With 65% DRD // ($31,500 × 21%) | ((@tr2b* 6615))
-text @tr3 Only __@tr3b* 35%__ of future dividends will ever be taxed
---- @itrap2
-# Two more traps __@ti6=yellow to avoid__
-table Mistake | Wrong DTL | Why it fails
-- @w2 Forget dividends paid | $8,820 | __@w2b=yellow* $30,000 taxed__ this year
-- @w3 Use all $300,000 | $22,050 | __@w3b=yellow* Count only 30%__ share
+- @dr2 Koala Parts Inc. __@dr2b has already paid tax__ // on this profit
+- @dr3 So the law __@dr3b does not tax all of it__ again
+--- @ow
+# The break depends on __@ow0 how much you own__
+table You own | You deduct | That leaves taxed
+- @ow1 Less than 20% | 50% | 50%
+- @ow2 20% or more, but less than 80% | ((@ow2b=black 65%)) | @ow2c ((@ow2d 35%))
+- @ow3 80% or more | 100% | @ow3b Nothing
+--- @st
+# For Panda Manufacturing Corp., __@st0 only 35% is taxed__
+table Its share of the profit | Not paid out yet | Paid out
+- @st1 Dividends, before the deduction | ((@st1b=black $120,000)) | @pa1 ((@pa1b=black $60,000))
+- @st2 The 35% that is taxed | @st3 ((@st3+0.2=black $42,000)) | @pa3 ((@pa3+0.2=black $21,000))
+- @st5 (total) Tax, at 25% | @st6 ((@st6+0.2 $10,500)) | @pa6 ((@pa6+0.2 $5,250))
+- @st7 The kind of tax | @st7 __@st7b* Deferred__ | @pa7 __@pa7b* Current__
+--- @ke
+# The entry has __@ke0 both parts__
+journal December 31, Year 3
+- @ke1 Dr __@ke1b Income tax expense__ | 15,750
+- @ke2 Cr __@ke2b Income taxes payable__ | 5,250
+- @ke3 Cr __@ke3b* Deferred tax liability__ | 10,500
+--- @se
+# How will the money __@se0 come home__?
+buckets h=200
+- @se1 ![cash] As dividends
+  - @se2 65% is deducted
+  - @se3 The liability is __@se3b $10,500__
+- @se4 ![handshake] By selling the shares
+  - @se5 __@se5b=yellow Nothing is deducted__
+  - @se6 $120,000 × 25% = __@se6b=yellow $30,000__
 ```
 
-Don't just tax all $90,000 at 21%, though. [t1] U.S. corporate dividends get [ti1] the dividends-received deduction, or DRD: 50% if you own under 20%, [t2] [t2b] 65% from 20% up to 80%, leaving [t2c] 35% taxed, [t3] and 100% at 80% or more. [t4] At 30%, Panda gets the 65% DRD. [bar] Split the $90,000 gap. [s1] 65% of it is [s1b] never taxed. [s2] Only [ti2] 35%, or [s2b] $31,500, gets taxed later. [s3] Multiply that by 21%, [s4] and the DTL is [s4b] $6,615. [cur] Now check [ti3] the $30,000 cash received this year. [c1] Out of [c1b] that cash, [c2] 65% is [c2b] never taxed. [c3] The taxed 35% is [c3b] $10,500, [c4] so tax owed now is [c4b] $2,205. [ije] Book both in [ti4] one Year 1 entry: [j1] debit [j1b] tax expense $8,820, [j2] credit [j2b] taxes payable $2,205, [j3] credit [j3b] deferred tax liability $6,615. [j4] Quick check: 35% of $120,000 at 21% gives [j4b] that exact total. [itrap1] Watch Trap 1: [ti5] leaving out the DRD [tr1] gives [tr1b] $18,900, almost triple [tr2] the real [tr2b] $6,615 DTL, [tr3] since only [tr3b] 35% is taxed. [itrap2] Skip [ti6] two more traps too: [w2] forgetting paid cash gives $8,820, [w2b] taxing $30,000 twice; [w3] and using all $300,000 [w3b] forgets Panda's 30% share.
+But don't multiply by the tax rate yet. A dividend from another U.S. company gets [dr0] a tax break, [dr1] called [dr1b] the dividends-received deduction. [dr2] Here's why. Koala [dr2b] has already paid tax on this profit. [dr3] So when it passes some on to Panda, the law [dr3b] doesn't tax all of it again. [ow] The size of the break depends on [ow0] how much you own. [ow1] Under 20%, you deduct half of the dividend. [ow2] From 20% up to 80%, you deduct [ow2b] 65%, [ow2c] so only [ow2d] 35% is taxed. [ow3] From 80% up, you can deduct [ow3b] all of it. [st] Panda's stake is in the middle, so [st0] 35% is taxed. [st1] Start with the part that hasn't been paid out, [st1b] $120,000. [st2] 35% of that [st3] is $42,000. [st5] The tax rate is now 25%, [st6] so the tax is $10,500. [st7] That's for later, so it's [st7b] deferred. Then do the same with the part that was paid out, [pa1] [pa1b] $60,000. [pa3] 35% of that is $21,000, [pa6] and the tax is $5,250. [pa7] It's due now, so it's [pa7b] current. [ke] The entry has [ke0] both parts. [ke1] Debit [ke1b] income tax expense for $15,750. [ke2] Credit [ke2b] income taxes payable for the $5,250 that's due now. [ke3] And credit [ke3b] the deferred tax liability for the $10,500 that comes later. [se] One word of warning. Ask how the company expects the money [se0] to come home. [se1] [se2] We said dividends, [se3] so the liability was [se3b] $10,500. [se4] If Panda plans to sell its shares instead, [se5] there's [se5b] no deduction. [se6] Then it's 25% of the full $120,000, [se6b] or $30,000.
 
-## When can you skip the DTL? (foreign)
+## When no tax is recorded (foreign)
 
 ```screen
-# The __@ti1 indefinite reversal__ exception is narrow
+# A company abroad may be __@fo0 different__
 [left 38]
-image globe 1:1 w=460
+image parent-abroad 1:1 w=500
 [right]
-big @f1 Under ASC 740, skipping the DTL // applies __@f1b* only__ to:
+big @fo1 The parent plans to leave the profit there __@fo1b for good__
 list plain
-- @f2 __@f2b* Foreign subsidiaries__
-- @f3 __@f3b* Foreign corporate joint ventures__ // essentially permanent in duration
-- @f4 Never an ordinary __@f4b=yellow* domestic investee__
---- @noex
-# So Panda Manufacturing Corp. __@ti2=yellow must record $6,615__
-fork
-- @k1 Is Koala Parts Inc. a __@k1b foreign subsidiary__ // or foreign corporate joint venture? | @k1n No > __@k1x=yellow* Record the $6,615 DTL__
-- @k2 (end) May skip DTL if earnings are // __@k2b reinvested indefinitely__
---- @compf
-# Compare __@ti3 the two ownership cases__
-buckets h=175
-- @cf1 ![stake] Domestic 30% investee
-  - @cf1b Record DTL on // __@cf1c* undistributed share__
-  - @cf1d Apply any DRD
-- @cf2 ![foreign-tax-baskets] Foreign subsidiary
-  - @cf2b May skip DTL if // __@cf2c* reinvested indefinitely__
+- @fo2 Then it records __@fo2b* no deferred tax__ on it
+- @fo3 Allowed for __@fo3b a foreign subsidiary__
+- @fo4 And for __@fo4b a foreign joint venture__
+- @fo5 __@fo5b=yellow Not for a 30% stake__ in Koala Parts Inc.
 ```
 
-Can Panda skip that DTL if Koala plans to keep its cash forever? [ti1] [f1] Under ASC 740, the indefinite reversal rule fits [f1b] only [f2] [f2b] foreign subsidiaries [f3] and [f3b] long-term foreign corporate joint ventures. [f4] It never fits a [f4b] U.S. equity-method stake. [noex] Test Koala now. [k1] Is Koala Parts Inc. a [k1b] foreign subsidiary or foreign corporate joint venture? [k1n] No, it's a U.S. firm, so [k1x] Panda [ti2] must book that DTL. [k2] Only a foreign unit whose cash stays [k2b] abroad for good can skip it. [compf] Keep [ti3] both cases straight: [cf1] a U.S. 30% stake books a DTL on its [cf1b] [cf1c] kept share [cf1d] after the DRD; [cf2] only a foreign unit can skip it when profits stay [cf2b] [cf2c] reinvested for good.
+There's one exception. [fo0] Say a company owns a subsidiary abroad, [fo1] and plans to leave the profit there [fo1b] for good, to build up that business. [fo2] Then it can record [fo2b] no deferred tax on that profit. [fo3] This is allowed for [fo3b] a foreign subsidiary, [fo4] and for [fo4b] a foreign corporate joint venture. [fo5] It's [fo5b] not allowed for a 30% stake in a U.S. company like Koala.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Which line gets the tax, __@ti1 on one screen__
+# Which line gets the tax
 recap
-- @r1 :list-ordered: Continuing ops first | @r1b Measure its tax __@z1* standing alone__
-- @r2 :split: Discontinued ops | @r2b Reported below, __@z2* net of its own tax__
-- @r3 :layers: OCI and equity | @r3b Tax __@z3* follows the item__ into OCI or equity
-- @r4 :undo-2: Enacted rate change | @r4b __@z4=yellow* No backward tracing__: hits continuing ops
-- @r5 :percent: Investee earnings | @r5b DTL on __@z5* undistributed share__ after DRD
-- @r6 :globe: Indefinite reversal | @r6b __@z6* Foreign subs and JVs__ only, never domestic
+- @re1 :list-ordered: Continuing operations | @re1b Go __@re1c* first, and alone__
+- @re2 :store: Discontinued operations | @re2b One line, __@re2c* net of its own tax__
+- @re3 :chart-line: A gain in OCI | @re3b Its deferred tax __@re3c* goes to OCI, too__
+- @re4 :undo-2: An old mistake | @re4b Its tax goes to __@re4c* retained earnings__
+- @re5 :landmark: A new tax rate | @re5b The change goes to __@re5c* continuing operations__
+- @re6 :chart-pie: An investee's profit | @re6b Deferred tax __@re6c* after the dividend deduction__
 ```
 
-Here it is [ti1] on one screen. [r1] Always tax the ongoing core first, [r1b] [z1] standing alone. [r2] Show sold or closed units below, [r2b] [z2] net of their own tax. [r3] For OCI and old error fixes, [r3b] tax [z3] follows the item straight to OCI or equity. [r4] When a tax law shifts the rate, [r4b] there's [z4] no backward tracing: the whole hit goes to the core line. [r5] For a 30% investee, [r5b] book a DTL on your [z5] kept share after any DRD. [r6] And the foreign rule covers [r6b] only [z6] foreign subs and joint ventures, never a U.S. stake.
+Here's all of it on one screen. [re1] Continuing operations [re1b] go [re1c] first, and alone. [re2] Discontinued operations [re2b] get one line, [re2c] net of their own tax. [re3] A gain in OCI [re3b] takes its deferred tax [re3c] to OCI, too. [re4] The tax on an old mistake [re4b] goes to [re4c] retained earnings. [re5] When the tax rate changes, [re5b] the whole change goes to [re5c] continuing operations, even for a gain in OCI. [re6] And on an investee's profit that hasn't been paid out, [re6b] you record deferred tax [re6c] after the dividend deduction.
 
 ## Where to go next (outro)
 
-[links] Ask which line caused the tax, and never trace a rate hike back to OCI, and this topic stays clean. [next] In the next video, we'll schedule deferred taxes over three years when different enacted rates apply to each future year. [date] Try explaining today's idea to somebody before then.
+[links] So when you see a tax amount, ask what caused it, and you'll know which line it belongs on. [next] In the next video, we'll follow one company's deferred taxes for three years, with a different tax rate in each one. [date] Keep a calculator nearby.

@@ -1,47 +1,35 @@
 {
   "question": "MCQ-AUD-00675",
-  "hash": "0e4a99aaea2a",
+  "hash": "7ebeead9229d",
   "answers": [
     {
-      "id": "MCQ-AUD-00675.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00675.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. Because Grizzly does not intend to sell the bond and will not need to, only the credit loss goes to earnings. The credit loss is amortized cost less the present value of the expected cash flows, $500,000 - $470,000 = $30,000, which is within the $500,000 - $420,000 = $80,000 by which amortized cost exceeds fair value, so all of it is recognized, through an allowance.\n\n**$0.** This sends the whole decline to other comprehensive income because Grizzly will not sell. Not selling keeps only the noncredit part out of earnings. When the expected cash flows fall short of amortized cost, the credit loss goes to earnings whatever the entity's intent.\n\n**$30,000.** This is the answer, computed above.\n\n**$50,000.** This is the part of the decline not caused by credit, $470,000 - $420,000 = $50,000, which goes to other comprehensive income. The two pieces are reversed.\n\n**$80,000.** This puts the entire decline to fair value in earnings. That happens only if Grizzly intends to sell the bond or more likely than not will be required to sell it before it recovers its amortized cost. The evidence points the other way.",
+      "text": "The answer is to test the cash flow assumptions against credit data and review the debt covenants. Management's figure rests on two judgments: how much cash the bond will pay, and that Grizzly can hold it until it recovers. Only this choice tests both, and it uses evidence from outside management.\n\n**Obtain a written representation from management confirming the $30,000 estimate.** The auditor does need representations, including one about intent. But a representation is management repeating its own view. It supports other evidence and cannot replace it.\n\n**Test cash flow assumptions against credit data and review debt covenants.** This is the answer. The issuer's financial condition, credit ratings, and payment history show whether the expected cash flows are reasonable. Grizzly's own covenants show whether a lender could force it to sell. If a forced sale were more likely than not, the whole $80,000 decline would go to earnings, not just $30,000.\n\n**Recalculate the $80,000 total decline using amortized cost and fair value.** The subtraction is right: $500,000 - $420,000 = $80,000. Nobody doubts the total. The risk is in how management split it, $30,000 to earnings and $50,000 to other comprehensive income, and the recalculation does not touch that.\n\n**Confirm the bond's quantity and amortized cost with the brokerage custodian.** A custodian can confirm that the bond exists and belongs to Grizzly. It knows nothing about Grizzly's plans or its estimate of a credit loss.\n\nManagement has a reason to keep the credit loss low, since the rest of the decline stays out of net income. That is why outside evidence on the split matters most.",
       "followups": [
-        "What if Grizzly intended to sell the bond?",
-        "How does the auditor test the expected cash flows?",
-        "What would cap the credit loss below $30,000?"
+        "What if the covenants show that Grizzly may have to sell?",
+        "What evidence supports management's intent to hold the bond?",
+        "How could the auditor develop its own estimate of the credit loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-25"
+      "written": "2027-01-02"
     },
     {
-      "id": "MCQ-AUD-00675.mcq-concept.v3",
+      "id": "MCQ-AUD-00675.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When an available-for-sale debt security's fair value falls below its amortized cost, management decides how much of the decline belongs in earnings, and the auditor needs evidence for that decision. The answer turns on two things: the entity's intent, and what caused the decline.\n\nThe rule:\n\n- **Intends to sell, or more likely than not will be required to sell before recovery:** the entire decline to fair value goes to earnings.\n- **Otherwise:** only the credit loss goes to earnings, through an allowance. The credit loss is amortized cost less the present value of the cash flows expected to be collected, discounted at the security's effective interest rate, but never more than amortized cost less fair value. The rest of the decline goes to other comprehensive income.\n\nFor Grizzly:\n\n| Piece | Computation | Where it goes |\n|---|---|---|\n| Total decline | $500,000 - $420,000 = $80,000 | Split below |\n| Credit loss | $500,000 - $470,000 = $30,000 | Earnings |\n| Remainder | $80,000 - $30,000 = $50,000 | Other comprehensive income |\n\nThe auditor supports intent with investment committee minutes, inquiry, and a written representation, and checks for a forced sale in cash flow forecasts, debt maturities, and covenants. Here the evidence shows that Grizzly will hold the bond, so the auditor expects $30,000 of credit loss in earnings. See [Credit Losses on Debt Securities](/textbooks/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#credit-losses-on-debt-securities).",
+      "text": "This question tests how to match a procedure to the assertion at risk, here the valuation of an available-for-sale bond that has lost value.\n\nFirst, the accounting. Grizzly's bond has fallen by $500,000 - $420,000 = $80,000. Where that goes depends on two questions:\n\n- Does Grizzly intend to sell the bond, or is it more likely than not that it will be required to? If so, the whole $80,000 goes to earnings.\n- If not, how much of the decline is a **credit loss**, cash that the issuer is not expected to pay? Only that part goes to earnings, and the rest goes to other comprehensive income. Management says $30,000 and $50,000.\n\nBoth answers are judgments, so the auditor needs evidence on each:\n\n| Judgment | Evidence that tests it |\n|---|---|\n| The expected cash flows | The issuer's financial condition, credit ratings, and payment history |\n| No sale before recovery | Investment committee minutes, cash flow forecasts, debt maturities, and loan covenants |\n\nEvidence is more persuasive when it comes from independent sources and bears directly on the assertion. A written representation fails the first test, because it is management's own word. A confirmation from the custodian passes the first and fails the second, because it is about existence and rights. Recalculating the total checks arithmetic that is not in dispute.\n\nSo the best procedure tests the cash flow assumptions against credit data and looks at the covenants that could force a sale. See [Credit Losses on Debt Securities](/textbooks/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#credit-losses-on-debt-securities).",
       "followups": [
-        "What evidence suggests Grizzly may be forced to sell?",
-        "Why is the credit loss capped at the fair value decline?",
-        "How are expected cash flows tested as an estimate?"
+        "Why does a credit loss go to earnings when the rest does not?",
+        "What limits the size of the credit loss recorded?",
+        "Which assertions does a custodian's confirmation support?"
       ],
       "model": "claude-code",
-      "written": "2026-12-25"
-    },
-    {
-      "id": "MCQ-AUD-00675.mcq-steps.v3",
-      "preset": "mcq-steps",
-      "text": "1. **Measure the total decline.** Amortized cost less fair value: $500,000 - $420,000 = $80,000.\n2. **Check intent and a forced sale.** The evidence shows Grizzly neither intends to sell nor will need to. So only the credit loss goes to earnings.\n3. **Compute the credit loss.** Amortized cost less the present value of expected cash flows: $500,000 - $470,000 = $30,000.\n4. **Apply the limit.** The credit loss cannot exceed the $80,000 decline. $30,000 is less, so all of it is recognized.\n5. **Send the rest to OCI.** $80,000 - $30,000 = $50,000 goes to other comprehensive income.\n\nGrizzly recognizes a $30,000 credit loss in earnings for Year 1.\n\nOn the exam, settle intent first. If the entity intends to sell or likely must sell, stop at step 1: the whole decline goes to earnings. Only otherwise do you split it.",
-      "followups": [
-        "What if the expected cash flows were worth $400,000?",
-        "Why isn't the bond's coupon rate used in the computation?",
-        "What changes if Grizzly must sell to repay debt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-25"
+      "written": "2027-01-02"
     }
   ],
   "versions": {
-    "MCQ-AUD-00675.mcq-explain-choices": 3,
-    "MCQ-AUD-00675.mcq-concept": 3,
+    "MCQ-AUD-00675.mcq-explain-choices": 4,
+    "MCQ-AUD-00675.mcq-concept": 4,
     "MCQ-AUD-00675.mcq-steps": 3
   }
 }

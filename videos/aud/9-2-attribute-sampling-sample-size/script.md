@@ -33,12 +33,13 @@ small GAO-08-333, Governmentwide Purchase Cards, March 2008
 --- @one
 # Two groups, and __@prec* the same sample size__
 svg h=430
-<g data-at="one"><text x="0" y="36">All purchases over $50</text><bar x="0" y="62" width="1240" class="gray" /><text x="0" y="186" class="ax">Over 16 million</text></g><text data-at="n1!" x="1330" y="106" ring="n1">Tested: 96</text>
+<g data-at="one"><text x="0" y="36">All purchases over $50</text><bar x="0" y="62" width="1240" class="gray" /><text x="0" y="186" class="ax">Over 16 million</text></g><text data-at="big!" x="330" y="186" hl="big+0.2">More than 25 times as many</text><text data-at="n1!" x="1330" y="106" ring="n1">Tested: 96</text>
 <g data-at="two"><text x="0" y="278">Those over $2,500</text><bar x="0" y="304" width="46" class="gray" lines="4" /><text x="0" y="428" class="ax">Over 600,000</text></g><text data-at="n2!" x="1330" y="348" ring="n2">Tested: 96</text>
+text The size of the pile __@pil=yellow* does not decide it__
 small GAO was estimating a rate, so its 96 is not from the tables in this video
 ```
 
-[smp] When you want to rely on a control, you usually test a sample. [each] Each item is a yes or a no. The control happened, or it didn't. [oft] You ask how often it fails, and that's [att] attribute sampling. So the first question is, [ti1] how many do you test? [gao] Here's a real one. In 2008, the GAO, the government's own auditor, reported on [ti2] government credit cards. [buy] Workers use them to buy things for their offices. [app] Did somebody approve what they bought? [one] There were more than 16 million purchases, and [n1] the GAO tested 96. [two] Then it looked at the large ones alone. That was more than 600,000, and [n2] it tested 96 again. One group was more than 25 times as large, and [prec] the two answers were about equally precise. So it isn't the size of the pile that decides. [title] In this video, we'll see what does. [fail pile] First, what you test, [tolerate expect] and the three numbers that you choose. [read dials] Then how to find the size in a table, and which way each number moves it. [crowd several] And last, the size of the company, and one sample for several controls.
+[smp] When you want to rely on a control, you usually test a sample. [each] Each item is a yes or a no. The control happened, or it didn't. [oft] You ask how often it fails, and that's [att] attribute sampling. So the first question is, [ti1] how many do you test? [gao] Here's a real one. In 2008, the GAO, the government's own auditor, reported on [ti2] government credit cards. [buy] Workers use them to buy things for their offices. [app] Did somebody approve what they bought? [one] There were more than 16 million purchases, and [n1] the GAO tested 96. [two] Then it looked at the large ones alone. That was more than 600,000, and [n2] it tested 96 again. One group was [big] more than 25 times as large. But [prec] the samples were the same size, and the two answers were about equally precise. So it isn't the size of the pile [pil] that decides. [title] In this video, we'll see what does. [fail pile] First, what you test, [tolerate expect] and the three numbers that you choose. [read dials] Then how to find the size in a table, and which way each number moves it. [crowd several] And last, the size of the company, and one sample for several controls.
 
 ## What counts as a failure (fail)
 
@@ -63,11 +64,11 @@ doc Purchase order ;; Polar Inc.
 big @dev __@dev+0.3* A deviation__
 list plain
 - @dev2 The control did not happen
-- @once It counts __@once+0.4* once__
-- @dol $24 or $24,000: __@dol+1.8 it's the same__
+- @once It counts __@once+0.4* once__, // for $24 or __@dol for $24,000__
+- @nod We count failures, __@nod+0.9 and not dollars__
 ```
 
-[pol] Polar makes skis, [wood] and it buys a lot of wood and steel. [owen] Owen, the purchasing manager, has to [appr] approve [ti1] every purchase order. We're the auditors, and [def] we decide what a failure is before we open anything. [doc] Here's an order for some boards. The price is right, [cam] and the wood came in. [none] But nobody approved it. [ti2] That's a failure, and the exam calls it [dev] a deviation. [dev2] The control was supposed to happen, and it didn't. [once] It counts once. [dol] It doesn't matter if the order was for $24, or $24,000. We aren't adding up dollars.
+[pol] Polar makes skis, [wood] and it buys a lot of wood and steel. [owen] Owen, the purchasing manager, has to [appr] approve [ti1] every purchase order. We're the auditors, and [def] we decide what a failure is before we open anything. [doc] Here's an order for some boards. The price is right, [cam] and the wood came in. [none] But nobody approved it. [ti2] That's a failure, and the exam calls it [dev] a deviation. [dev2] The control was supposed to happen, and it didn't. [once] It counts once. It doesn't matter if the order was for $24, or [dol] for $24,000. [nod] We're counting failures, and not dollars.
 
 ## Which orders you pick from (pile)
 
@@ -89,10 +90,17 @@ timeline 0..12 pad=0
 - @may 4 May 1 ;; A new system
 - @sign span gray 0..4 Owen signs
 - @blk span green 4..12 The system blocks an order with no approval
-table tight Control | How we test it
-- @samp Owen's signature | __@samp+0.3 A sample__ of the orders that he signed
-- @auto The system | __@auto+0.5 Once, or a few times__, if the ITGCs work
-small @auto ITGCs: information technology general controls, over access and changes to programs
+text Two controls, and __@each2* each has its own months__
+--- @samp
+# So each control gets __@own2 its own test__
+[left 50]
+image owen 1:1 w=420
+cap @samp __@samp+0.4 Owen's signature__
+text @samp2 __@samp2* A sample__ of the orders // that he signed
+[right]
+image servers 1:1 w=420
+cap @auto __@auto+0.4 The system__
+text @auto2 __@auto2* Once, or a few times__, if the // __@gen general controls__ around it work
 --- @nos
 # Two controls that __@ti3=yellow you don't sample__
 cards h=230
@@ -100,7 +108,7 @@ cards h=230
 - @duty ![review-talk] __@duty+0.3 Nothing on paper__ ;; Such as two jobs, for two people ;; @wat __@wat* Watch, and ask__
 ```
 
-So which orders do you pick from? [all] From every one that Owen had to approve, for [ti1] the whole year. [unit] Each order is one sampling unit. [sep] Say that we only picked from January through September. [gap] Then we'd know nothing about the last three months. [ext] We'd have to test those too, or cover them another way. [chg] And sometimes a control changes. [sign] Through April, Owen signs each order. [may] On May 1, a new system takes over, and [blk] it blocks any order without an approval. Those are two different controls, so they're [ti2] two populations. [samp] We take a sample of the orders that Owen signed. [auto] And we test the system once, or a few times, if the general controls around it work. [nos] So [ti3] some controls don't get a sample. [prog] A program works the same way each time, [prog2] so a few tests are usually enough. [duty] And some controls leave nothing on paper, like giving two jobs to two different people. [wat] For those, you watch, and you ask.
+So which orders do you pick from? [all] From every one that Owen had to approve, for [ti1] the whole year. [unit] Each order is one sampling unit. [sep] Say that we only picked from January through September. [gap] Then we'd know nothing about the last three months. [ext] We'd have to test those too, or cover them another way. [chg] And sometimes a control changes. [sign] Through April, Owen signs each order. [may] On May 1, a new system takes over, and [blk] it blocks any order without an approval. Those are two different controls, so they're [ti2] two populations, and [each2] each one covers its own months. [samp] So each control gets [own2] its own test. For Owen's signature, [samp2] we take a sample of the orders that he signed. [auto] For the system, [auto2] we test it once, or a few times. That's enough if the [gen] general controls around it work, such as who can change the program. [nos] So [ti3] some controls don't get a sample. [prog] A program works the same way each time, [prog2] so a few tests are usually enough. [duty] And some controls leave nothing on paper, like giving two jobs to two different people. [wat] For those, you watch, and you ask.
 
 ## What you can tolerate (tolerate)
 
@@ -119,7 +127,7 @@ svg h=300
 <many name="file-text" count="100" across="25" x="0" y="10" size="44" step="62" green="7 28 51 74 90" data-at="fv" />
 list plain
 - @fv 5 orders out of every 100 with no approval, __@mor=yellow and no more__
-- @bef We choose it __@bef+0.6* before we open anything__
+- @bef We choose it __@bef+0.6* before we open anything__, // so the results __@mind can't change our minds__
 --- @depends
 # The more you rely on it, __@ti3 the less you tolerate__
 table You plan to rely on it | You can tolerate | Your sample
@@ -128,7 +136,7 @@ table You plan to rely on it | You can tolerate | Your sample
 - @c Not at all | @c1 | @c1 __@c1+0.2=yellow* No test__
 ```
 
-Now you choose three numbers. [ti1] No control is perfect. [perf] Owen gets sick, or goes on vacation, and an order gets through. [que] So how often could this control fail, and we'd still rely on it? [tdr] That's the tolerable deviation rate. [five] At Polar, we [ti2] can tolerate 5%. [fv] That's five orders out of every 100, [mor] and no more. [bef] We choose it now, before we open anything, so the results can't change our minds. How do you choose it? [depends] It depends on what you plan to do. [a] Say that you'll rely on this control a lot, and do much less work later. [a1] Then you can only tolerate a few failures, [a2] and you need a larger sample, to show that there aren't more. So [ti3] the more you rely on it, the less you tolerate. [b] If you rely on it a little, [b1] you can tolerate a few more, [b2] and a smaller sample will do. [c] And if you won't rely on it at all, [c1] don't test it.
+Now you choose three numbers. [ti1] No control is perfect. [perf] Owen gets sick, or goes on vacation, and an order gets through. [que] So how often could this control fail, and we'd still rely on it? [tdr] That's the tolerable deviation rate. [five] At Polar, we [ti2] can tolerate 5%. [fv] That's five orders out of every 100, [mor] and no more. [bef] We choose it now, before we open anything, so the results [mind] can't change our minds. How do you choose it? [depends] It depends on what you plan to do. [a] Say that you'll rely on this control a lot, and do much less work later. [a1] Then you can only tolerate a few failures, [a2] and you need a larger sample, to show that there aren't more. So [ti3] the more you rely on it, the less you tolerate. [b] If you rely on it a little, [b1] you can tolerate a few more, [b2] and a smaller sample will do. [c] And if you won't rely on it at all, [c1] don't test it.
 
 ## The other two numbers (expect)
 
@@ -182,7 +190,7 @@ small Part of the AICPA's table of sample sizes, // at 95% confidence
 text @mem Don't memorize the sizes. // Know __@mem+1.4* which way they move__.
 ```
 
-So those are the three. But before you look up a size, [ti1] make sure that you need one. [q1] Will you rely on this control? [q1n] If not, there's no need to test it. [q2] And do you expect fewer failures than you can tolerate? [q2n] Say that you can tolerate 5%, and you expect 6. Then this test can't help you. You skip it, and assess [max] control risk at the maximum. [fin] At Polar, it's yes to both. [tab] This is part of the table for 95% confidence. [row] Find the row for what you expect, none. [ti2] Then find the column for [col] what you can tolerate, 5%. [hit] They meet at 59, so we test 59 of Owen's orders. [mem] You don't have to memorize any of these. But you do need to know which way they move.
+So those are the three. But before you look up a size, [ti1] make sure that you need one. [q1] Will you rely on this control? [q1n] If not, there's no need to test it. [q2] And do you expect fewer failures than you can tolerate? [q2n] If you expect as many as you can tolerate, or more, this test can't help you. You skip it, and assess [max] control risk at the maximum. [fin] At Polar, it's yes to both. [tab] This is part of the table for 95% confidence. [row] Find the row for what you expect, none. [ti2] Then find the column for [col] what you can tolerate, 5%. [hit] They meet at 59, so we test 59 of Owen's orders. [mem] You don't have to memorize any of these. But you do need to know which way they move.
 
 ## Change one number at a time (dials)
 
@@ -214,21 +222,21 @@ svg h=440
 text @shp So it takes more orders __@shp+1 to be sure__
 --- @cf
 # If you want to be surer, you __@ti4 test more__
-stack max=59 At 90% confidence
+stack max=59 At 90% confidence, __@rk a 10% risk__
 - @c90 gray 45 __@c90+0.5 45__ ;; Orders
-stack max=59 At 95% confidence
+stack max=59 At 95% confidence, a 5% risk
 - @c59 green 59 __@c59+0.5 59__ ;; Orders
-text Tolerate 5%, and expect no failures
+text Accept more risk, and __@les+0.7* test less__
 --- @sum
 # Two go up together, and __@ti5=yellow two go the other way__
-table When this goes up | Your sample | Because
-- @s1 Confidence | __@s1+0.4* Goes up__ | You want to be surer
-- @s2 What you expect | __@s2+0.4* Goes up__ | You are closer to the limit
-- @s3 What you tolerate | __@s3b=yellow* Goes down__ | It is easier to pass
-- @s4 __@s4r The risk you accept__ | __@s4b=yellow* Goes down__ | It is confidence, turned around
+table When this goes up | Your sample
+- @s1 Confidence | __@s1b* Gets larger__
+- @s2 The failures that you expect | __@s2b* Gets larger__
+- @s3 The failures that you tolerate | __@s3b=yellow* Gets smaller__
+- @s4 __@s4r The risk of overreliance__ that you accept | __@s4b=yellow* Gets smaller__
 ```
 
-So let's move them, one at a time. [t5] We can tolerate 5%, and that's 59. [t10] If we could tolerate 10%, 29 would be enough. [t3] At 3%, it's 99, [t2] and at 2%, it's [t2n] 149. It's harder to show that hardly anything fails, so [ti1] you test more. [ex] Now go back to 5%, and change [ti2] what we expect. [e0] None is 59. [e1] If we expect 1%, it's 93. [e2] And at 2%, it's [e2n] 181. Why so many? [why] Look at the space that's left. [g0] If we expect none, there's a lot of room before we get to 5%. [g2] If we expect 2%, there's less. [ti3] We're closer to the limit, [shp] so it takes more orders to be sure which side we're on. [cf] And the last one is [ti4] confidence. [c59] At 95%, it's 59. [c90] At 90%, it's 45. If you accept a larger risk of being wrong, you can test less. [sum] So put them together. [s1] More confidence, a larger sample. [s2] More failures expected, a larger sample. [s3] But if you can tolerate more failures, [s3b] you need a smaller one. [s4] And careful: a question may not say confidence. It may say [s4r] the risk of overreliance that you accept. More risk is less confidence, so [s4b] the sample is smaller. [ti5] Those two go the other way.
+So let's move them, one at a time. [t5] We can tolerate 5%, and that's 59. [t10] If we could tolerate 10%, 29 would be enough. [t3] At 3%, it's 99, [t2] and at 2%, it's [t2n] 149. It's harder to show that hardly anything fails, so [ti1] you test more. [ex] Now go back to 5%, and change [ti2] what we expect. [e0] None is 59. [e1] If we expect 1%, it's 93. [e2] And at 2%, it's [e2n] 181. Why so many? [why] Look at the space that's left. [g0] If we expect none, there's a lot of room before we get to 5%. [g2] If we expect 2%, there's less. [ti3] We're closer to the limit, [shp] so it takes more orders to be sure which side we're on. [cf] And the last one is [ti4] confidence. [c59] At 95%, it's 59. [c90] At 90%, it's 45. That's [rk] a 10% risk of being wrong, in place of 5. If you accept [les] more risk, you can test less. [sum] So put them together. [s1] More confidence, [s1b] a larger sample. [s2] More failures expected, [s2b] a larger sample. [s3] But if you can tolerate more failures, [s3b] you need a smaller one. [s4] And careful: a question may not say confidence. It may say [s4r] the risk of overreliance that you accept. More risk is less confidence, so [s4b] the sample is smaller. [ti5] Those two go the other way.
 
 ## How big is the company? (crowd)
 
@@ -283,14 +291,13 @@ list plain
 # The sizes for __@ti3 discovery sampling__
 table Critical rate | 90% confidence | 95% confidence
 - 5% | 45 | 59
-- 3% | 76 | 99
 - @z2 __@z2+0.2 2%__ | 114 | ((@z149 149))
 list plain
-- @least If 2% or more were wrong, 149 transfers // would very likely show you __@least+2.2* at least one__
-- @nof None wrong? It is __@nof+3.4* below 2%__, at 95% confidence
+- @least If 2% or more were wrong, 149 transfers // would very likely show you __@lst* at least one__
+- @nof None wrong? At 95% confidence, // the rate is __@blw* below 2%__
 ```
 
-Pulling papers takes time, so auditors often test [ti1] several controls on the same ones. Say that we pick Grizzly's sales invoices, and check three things. [k1] Was the credit approved? That needs 29. [k2] Is there a shipping document? That needs 59. [k3] And did a clerk check the price? That needs 93. [one93] Take one sample, as large as the largest. 93 covers all three. [own] Then you judge each control by itself. [disc] And sometimes, even one failure would be [ti2] too many. [wire] Did anyone at Grizzly send money without permission? [dsc] For that, you use discovery sampling. [exp0] You expect none, and [crit] you choose a critical rate, the lowest rate that you want to be nearly sure to catch. [size] These sizes come from [ti3] the same kind of table. [z2] At 2%, with 95% confidence, you test [z149] 149 transfers. [least] If 2% or more of all the transfers were wrong, those 149 would very likely show you at least one. [nof] And if you find none, you can say, with 95% confidence, that the rate is below 2%.
+Pulling papers takes time, so auditors often test [ti1] several controls on the same ones. Say that we pick Grizzly's sales invoices, and check three things. [k1] Was the credit approved? That needs 29. [k2] Is there a shipping document? That needs 59. [k3] And did a clerk check the price? That needs 93. [one93] Take one sample, as large as the largest. 93 covers all three. [own] Then you judge each control by itself. [disc] And sometimes, even one failure would be [ti2] too many. [wire] Did anyone at Grizzly send money without permission? [dsc] For that, you use discovery sampling. [exp0] You expect none, and [crit] you choose a critical rate, the lowest rate that you want to be nearly sure to catch. [size] These sizes come from [ti3] the same kind of table. [z2] At 2%, with 95% confidence, you test [z149] 149 transfers. [least] If 2% or more of all the transfers were wrong, those 149 would very likely show you [lst] at least one. [nof] And if you find none, you can say, with 95% confidence, that the rate is [blw] below 2%.
 
 ## What moves the sample (recap)
 

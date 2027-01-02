@@ -169,7 +169,7 @@ timeline 0..4 pad=200
 
 Assigned fund balance reflects the government's **intent** to use resources for a specific purpose, where the intent falls short of a restriction or commitment. The intent can be expressed by the governing body itself or by a body or official it has delegated authority to, such as a finance committee or the finance director. No formal ordinance is needed. Two common sources of assigned fund balance:
 
-- **Fund balance appropriated in next year's budget.** If the next year's budget uses part of the existing fund balance to cover a projected deficit, that amount (up to the projected excess of expenditures over revenues) is assigned. An assignment can never push unassigned fund balance below zero.
+- **Fund balance appropriated in next year's budget.** If the next year's budget uses part of the existing fund balance to cover a projected deficit, that amount (up to the projected excess of expenditures over revenues) is assigned. An assignment can never push unassigned fund balance below zero. Suppose next year's budget spends \$500,000 more than it brings in, but only \$420,000 is left after the nonspendable, restricted, and committed amounts. The government assigns \$420,000, not \$500,000.
 - **Outstanding encumbrances.** Encumbered amounts are reported within whichever classification already applies to the resources; for ordinary General Fund money, that is usually assigned (see [Budgetary Accounting and Encumbrances](budgetary-accounting-and-encumbrances.md)). GASB 54 does not allow a separate "encumbrances" classification.
 
 In governmental funds other than the General Fund, assigned also serves as the residual: whatever is not nonspendable, restricted, or committed is assigned to the purpose of that fund.
@@ -276,6 +276,14 @@ When an expenditure qualifies for more than one classification, which resources 
 - **Within unrestricted amounts**, GASB 54 sets a default that applies when the government has no policy: **committed** amounts are spent first, then **assigned**, then **unassigned**. The more constrained money goes first.
 
 A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
+
+For example, Kodiak County has a \$550,000 bill for road repairs. For roads, its General Fund has \$300,000 restricted, \$200,000 committed, and \$100,000 assigned. The county's policy is to spend restricted amounts first, and it has no policy for the rest.
+
+- **Restricted:** all \$300,000 goes first, which leaves \$250,000 of the bill.
+- **Committed:** all \$200,000 goes next, which leaves \$50,000.
+- **Assigned:** the last \$50,000 comes from here, so **\$50,000** of the assigned amount is left.
+
+The bill never reaches the unassigned balance. Money that is free for any purpose stays free for as long as possible.
 
 ```drawing
 id: FIG-BAR-00225

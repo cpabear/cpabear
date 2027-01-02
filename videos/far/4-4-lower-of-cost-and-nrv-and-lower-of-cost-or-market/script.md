@@ -34,9 +34,9 @@ small @dem NVIDIA's Form 10-Q for the first quarter // of fiscal 2026
 --- @chg
 # A __@c45 $4.5 billion__ charge, in __@ti3 two parts__
 logo nvidia
-stack @chg max=4.5 In the quarter that ended in April 2025
-- @held green 1.9 __@c19 $1.9 billion__ ;; H20 chips that it __@hh already had__
-- @ord gray 2.6 __@c26 $2.6 billion__ ;; H20 chips that it had __@oo ordered from suppliers__
+stack @chg max=4.5 The H20 chips, quarter ended April 2025
+- @held green 1.9 __@c19 $1.9 billion__ ;; It __@hh already had them__
+- @ord gray 2.6 __@c26 $2.6 billion__ ;; It had __@oo only ordered them__
 small NVIDIA's Form 10-Q for the first quarter of fiscal 2026
 ```
 
@@ -54,8 +54,8 @@ table How cost is measured | The test it uses
 logo kroger
 stack max=100 Kroger's inventory, fiscal 2025
 - @big gray 91 __@n91 91%, at LIFO__ ;; Lower of __@mk2 cost or market__
-- @fif green 9 The rest, at FIFO
-text @fu __@fu2 Nearly all of its fuel__ is at FIFO: lower of cost and __@fn NRV__
+- @fif green 9 The rest, at FIFO ;; Lower of __@fn cost and NRV__
+text @fu __@fu2 Nearly all of its fuel__ is at FIFO
 small Kroger's Form 10-K for fiscal 2025, Note 1
 --- @exam
 # On the exam, __@ti3 look for the method first__
@@ -110,9 +110,7 @@ text @nso __@nso2=yellow Not the year__ when the speakers are sold
 # Watch for __@ti5 two extra numbers__
 buckets h=230
 - @rc ![price-list] __@rc2 Replacement cost__
-  - @rc What Cub Co. would pay // to buy the speakers again
 - @np ![coins] __@np2 Normal profit__
-  - @np What it usually makes on one
 text @nei With FIFO, __@nei2=yellow* you need neither one__
 ```
 
@@ -128,17 +126,18 @@ chart h=520 x=0..2 y=20..50:10 $ xt="0 Bought, 1 End of Year 1, 2 End of Year 2"
 - @w30! ring 1,30
 - @k2 (ring@n37) dot dark 2,37 at=1.92,40.6 ;; $37
 - @low (ring@low+0.6) dot green 2,30 at=1.92,26.6 ;; $30
-- @nope! note 0.4,24 ;; No write-up
+- @nope! note 1.5,42 ;; No write-up
 --- @sell
 # The $7 shows up __@ti2 when the speaker is sold__
 table One speaker | Year 1 | Year 2 | Year 3
-- @y1 What happens | It is __@y1b written down__ | __@y2 Nothing__ | It is __@y3 sold__
+- @y1 What happens | It is __@y1b written down__ | __@y2 Nothing__ | __@y3 Sold__ for $37
 - @l10 What Cub Co. reports | ((@l10+0.4 $10 loss)) | $0 | @g7 ((@g7+0.4 $7 profit))
 text @t3 It paid $40 and got $37, so it __@t3b* lost $3 in all__
 --- @quo
 # NVIDIA's note __@ti3 says the same thing__
 logo nvidia
-big @qt "Once inventory has been written-off or written-down, // it creates __@q1=line a new cost basis__ for the inventory // that is __@q2=line not subsequently written-up__."
+text @qt Once inventory is written down,
+big @qt+1.8 "it creates __@q1=line a new cost basis__ for the inventory // that is __@q2=line not subsequently written-up__."
 small NVIDIA's Form 10-K for fiscal 2026
 --- @lat
 # Some of the H20 chips __@ti4 were sold later__
@@ -157,8 +156,8 @@ small NVIDIA's results for the second quarter // of fiscal 2026
 timeline pad=0 0..15
 - @int year green 0..12 Year 1
 - @clo year gray 12..15 Year 2
-- @w1 3 w=360 __@w1b March 31__ ;; Written down, in // a quarterly report
-- @w2 9 w=360 __@w2b September 30__ ;; The price is back, so the // loss can be taken back
+- @w1 3 w=360 __@w1b March 31__ ;; Written down
+- @w2 9 w=360 __@w2b September 30__ ;; The price is back: // take the loss back
 - @clo 12 ^ w=400 __@clo2=yellow December 31__ ;; After this, it is too late
 ```
 
@@ -180,9 +179,15 @@ stack max=75000 Total NRV
 - @s2 gray 65000 __@s2b $75,000__
 - @s3 green 10000
 text @why The cameras' __@hap future profit__ __@cov=yellow* cannot cover__ the speakers' loss
+--- @lev
+# A company __@lv1 can choose the level__
+table Test lower of cost and NRV | Cub Co.'s inventory
+- @la __@la+0.2 Product by product__ | ((@lb $55,000))
+- @lc __@lc+0.2 On the total__ | ((@ld=black $65,000))
+text @le It uses __@le2* the same level__ every year
 ```
 
-Go back to the end of Year 1. Cub also sells cameras, and it tests [ti1] each product separately. [p1] [pn1] The speakers cost $40,000, and their NRV is [v1] $30,000, [q1] so use [z1] $30,000. [p2] [pn2] The cameras cost $25,000, and their NRV is [v2] $45,000. [q2] Those stay at cost, [z2] $25,000. [q3] So inventory is [z3] $55,000. [tot] Now watch what happens if you compare [ti2] only the totals. [s1] The cost is [s1b] $65,000. [s2] NRV is [s2b] $75,000, [s3] which is more, so everything looks fine. [why] But the cameras' profit [hap] hasn't happened yet. When you test each product, it [cov] can't cover the loss on the speakers.
+Go back to the end of Year 1. Cub also sells cameras, and it tests [ti1] each product separately. [p1] [pn1] The speakers cost $40,000, and their NRV is [v1] $30,000, [q1] so use [z1] $30,000. [p2] [pn2] The cameras cost $25,000, and their NRV is [v2] $45,000. [q2] Those stay at cost, [z2] $25,000. [q3] So inventory is [z3] $55,000. [tot] Now watch what happens if you compare [ti2] only the totals. [s1] The cost is [s1b] $65,000. [s2] NRV is [s2b] $75,000, [s3] which is more, so everything looks fine. [why] But the cameras' profit [hap] hasn't happened yet. When you test each product, it [cov] can't cover the loss on the speakers. [pause 0.8] [lev] A company [lv1] can choose the level. [la] Testing product by product always gives the lowest inventory. For Cub, that's [lb] $55,000. [lc] The rules also let a company test each category of goods, or the total, and the total here is [ld] $65,000. [le] Whatever it picks, it has to use [le2] the same level every year.
 
 ## A ceiling and a floor (market)
 
@@ -266,9 +271,10 @@ text @then __@then2* Then compare it__ with the $100 cost
 table If Cub Co. uses | Cost | Compare it with | Report
 - @fi __@fi1 FIFO__ | $100 | NRV, __@fi2 $120__ | @fi3 ((@fi3+0.3=black $100))
 - @li __@li1 LIFO__ | $100 | Market, __@li2 $90__ | @li3 ((@li3+0.3 $90))
+text @lis With LIFO, there is __@lis2* a $10 loss__
 ```
 
-Now see what happens as replacement cost moves. [zone] The limits stay at [z90] $90 and [z120] $120, [cst] and the cost is $100. [c1] Say that replacement cost is [r1] $125. That's above the ceiling, [c1m] so market stops at [k1] $120. [c1r] [ti1] Cost is lower, so Cub reports [x1] $100. [c2] At [r2] $105, it's between the limits, [c2m] so market is [k2] $105. [c2r] Cost is still lower, so it's [x2] $100 again. [c3] At [r3] $95, it's between them, too, [c3m] so market is [k3] $95. [c3r] This time, [ti2] market is lower, so report [x3] $95. [c4] And the real number, for Cub, is [r4] $85. That's below the floor, [c4m] so market comes up to [k4] $90, [c4r] and Cub reports [x4] $90. [mid] Here's a shortcut. Put the three numbers in order, [a1] $85, [a2] $90, [a3] and $120. Market is always [ti3] the one in the middle, [md] $90. [then] [then2] Then compare it with cost. [both] And here's why the cost method matters so much. [fi] With [fi1] FIFO, you'd compare $100 with NRV, [fi2] $120, [fi3] and there's no write-down. [li] With [li1] LIFO, you compare it with market, [li2] $90, [li3] and there's a $10 loss. They're [ti4] the same headphones, on the same day.
+Now see what happens as replacement cost moves. [zone] The limits stay at [z90] $90 and [z120] $120, [cst] and the cost is $100. [c1] Say that replacement cost is [r1] $125. That's above the ceiling, [c1m] so market stops at [k1] $120. [c1r] [ti1] Cost is lower, so Cub reports [x1] $100. [c2] At [r2] $105, it's between the limits, [c2m] so market is [k2] $105. [c2r] Cost is still lower, so it's [x2] $100 again. [c3] At [r3] $95, it's between them, too, [c3m] so market is [k3] $95. [c3r] This time, [ti2] market is lower, so report [x3] $95. [c4] And the real number, for Cub, is [r4] $85. That's below the floor, [c4m] so market comes up to [k4] $90, [c4r] and Cub reports [x4] $90. [mid] Here's a shortcut. Put the three numbers in order, [a1] $85, [a2] $90, [a3] and $120. Market is always [ti3] the one in the middle, [md] $90. [then] [then2] Then compare it with cost. [both] And here's why the cost method matters so much. [fi] With [fi1] FIFO, you'd compare $100 with NRV, [fi2] $120, [fi3] and there's no write-down. [li] With [li1] LIFO, you compare it with market, [li2] $90, [li3] and there's [lis] a [lis2] $10 loss. They're [ti4] the same headphones, on the same day.
 
 ## Goods you promised to buy (commit)
 
@@ -294,7 +300,7 @@ stack max=50000 What they are worth on December 31
 journal December 31, Year 1
 - @dr Dr __@dl Estimated loss on purchase commitment__ | 8,000
 - @cr Cr __@cl* Estimated liability on purchase commitment__ | 8,000
-text @chr __@chr2=yellow No chargers__ have arrived
+text @chr __@chr2=yellow No chargers__ yet
 --- @arr
 # In Year 2, __@ti3 the chargers arrive__
 journal February 10, Year 2

@@ -8,316 +8,324 @@ spoken: shine
 links: Sample Accountant's Reports: the chapter and practice questions
 ---
 
-## One claim, three levels of assurance (hook)
+## One number, three reports (hook)
 
 ```screen
-# Same claim, __@ti1 three different lenses__
-[left 40]
-image attestation-three-lenses 4:3 w=540
-[right]
-big Attestation under AICPA SSAEs
-list plain
-- @ex __@ex2* Examination__ // reasonable assurance
-- @rv __@rv2* Review__ // limited assurance
-- @au __@au2* Agreed-upon procedures (AUP)__ // no assurance
-small @std SSAEs: Statements on Standards for Attestation Engagements
---- @key
-# One sentence gives __@ti2 every report away__
-fork
-- @q1 Says __@q1a=line "in our opinion"__? | @y1 Yes > __@y1a* Examination__ ;; Reasonable assurance
-- @q2 Says __@q2a=line "not aware of any"__ // material modifications? | @y2 Yes > __@y2a* Review__ ;; Limited assurance
-- @q3 (end) __@q3a* Agreed-upon procedures__ // Procedures and findings, no assurance
---- @grz
-# Meet Grizzly Energy Co. and __@ti3 one claim__
+# Should anybody __@ti1 believe this number__?
 [left 38]
-image windmills 1:1 w=480
+image power-plant 1:1 w=480
 [right]
 big Grizzly Energy Co.
 list plain
-- @cl Year 2 emissions schedule: ((@cl2 42,000 tons))
-- @cr Measured against published // criteria in __@cr2 Note 1__
-- @cp Independent Certified Public Accountant // (CPA): __@cp2 Birch & Burrow CPAs__
-```
-
-When a client makes a claim outside its financial statements, a CPA can report on that exact same claim through [ti1] three lenses. [std] Under the AICPA's Statements on Standards for Attestation Engagements, or SSAEs, [ex] an [ex2] examination gives reasonable assurance, [rv] a [rv2] review gives limited assurance, [au] and [au2] agreed-upon procedures, or AUP, give no assurance. [key] [ti2] One sentence gives each report away. [q1] [q1a] "In our opinion" [y1] means an [y1a] examination. [q2] [q2a] "Not aware of any" material modifications [y2] means a [y2a] review. [q3] A list of procedures and findings means [q3a] agreed-upon procedures. [grz] We will write all three reports on [ti3] one claim. [cl] Grizzly Energy Co. publishes a Year 2 greenhouse gas emissions schedule of [cl2] 42,000 metric tons, [cr] measured against published criteria in [cr2] Note 1. [cp] Our Certified Public Accountant, or CPA, firm is [cp2] Birch & Burrow CPAs. [title] In this video, we'll inspect [blocks] the shared foundation, read [exam] an examination report and [exvar] its key variations, compare [rvw] an attestation review, draft [aup] an agreed-upon procedures report, check [auprules] its limits and users, and line up [compare] all three side by side.
-
-## The shared foundation of all three (blocks)
-
-```screen
-# Every SSAE report names __@ti1 three building blocks__
-cards h=220
-- @b1 ![power-plant] __@b1a* Subject matter__ ;; Year 2 emissions // schedule
-- @b2 ![checklist] __@b2a* Criteria__ ;; Published rules // in Note 1
-- @b3 ![boss] __@b3a* Responsible party__ ;; Grizzly Energy Co.'s // management
---- @sui
-# Criteria must be __@ti2 suitable__ and available
-list numbers
-- @s1 __@s1a Relevant__ ;; Fits the emissions schedule
-- @s2 __@s2a Objective__ ;; Free from bias
-- @s3 __@s3a Measurable__ ;; Consistent results across measurers
-- @s4 __@s4a Complete__ ;; Leaves out no relevant factor
-- @s5 __@s5a* Available__ ;; Intended users can see them
---- @fal
-# Missing a key factor fails __@ti4 completeness__
+- @a1 Greenhouse gases in Year 2
+- @a2 ((@a2a 42,000 tons))
+--- @ways
+# A CPA can report on it __@ti2 in three ways__
 [left 38]
-image tilted-scale 1:1 w=460
+image attestation-three-lenses 4:3 w=500
 [right]
-big What if Note 1 ignores natural gas?
 list plain
-- @f1 Gas makes up __@f1a 40% of energy used__
-- @f2 Criteria fail __@f2a=yellow* completeness__
-- @f3 CPA must __@f3a=yellow decline__ until Note 1 // includes gas or narrows the claim
---- @shr
-# What all three SSAE reports __@ti3 share__
-table tight Element | Exam | Review | AUP
-- @t1 Report title | "Independent // __@t1a* Accountant's Report"__ | Same | Same
-- @t2 Independence | __@t2a Required__ | __@t2b Required__ | __@t2c* Responsible party__
-- @t3 Ethical line | __@t3a Required__ | Required | Required
-- @t4 Assertion | Assertion-based | __@t4a Always__ | __@t4b=yellow Not required__
-```
-
-All three SSAE reports rest on [ti1] three building blocks. [b1] The [b1a] subject matter is the emissions schedule. [b2] The [b2a] criteria are in Note 1. [b3] The [b3a] responsible party is Grizzly Energy Co.'s management. [sui] A CPA accepts an examination or review only when criteria are [ti2] suitable and available: [s1] [s1a] relevant, [s2] [s2a] objective, [s3] [s3a] measurable, [s4] [s4a] complete, [s5] and [s5a] available to intended users. [fal] Test that rule. Suppose Note 1 measures electricity but ignores natural gas, [f1] [f1a] 40% of energy used. [f2] The criteria fail [ti4] [f2a] completeness, [f3] so the CPA must [f3a] decline until Note 1 covers gas or narrows the claim. [shr] Now look at what all three reports [ti3] share. [t1] Every one uses the title "Independent [t1a] Accountant's Report." [t2] Independence is [t2a] required in an exam, [t2b] required in a review, and required in AUP for the [t2c] responsible party, Grizzly Energy Co. [t3] Every report states we are [t3a] required to be independent. [t4] Where they split is the written assertion: a review [t4a] always needs one, while AUP [t4b] does not.
-
-## Report 1: the examination, line by line (exam)
-
-```screen
-# Opening paragraph names __@ti1 all three blocks__
-[left 60]
-doc Independent Accountant's Report ;; Opening
-- @e1 We have __@e1a=line examined__ the // Year 2 emissions schedule // of Grizzly Energy Co.
-- @e2 Management is responsible under __@e2a=line Note 1__.
-- @e3 Our job is to __@e3a=line express an opinion__.
-[right]
-note @e4 First lines ;; Subject, party, // criteria, and // __@e4a our role__
---- @scp
-# Scope paragraph: __@ti2 reasonable assurance__
-[left 60]
-doc Independent Accountant's Report ;; Scope
-- @p1 Conducted under __@p1a=line AICPA attestation standards__ // for __@p1b=line* reasonable assurance__.
-- @p2 We assess __@p2a=line risks of material misstatement__.
-- @p3 We obtain __@p3a=line sufficient appropriate evidence__.
-[right]
-note @p4 Highest level ;; Audit-grade work // under the __@p4a SSAEs__
---- @opi
-# Closing sentence: __@ti3 a positive opinion__
-[left 60]
-doc Independent Accountant's Report ;; Opinion
-- @o1 __@o1a=line* In our opinion__, the Year 2 schedule
-- @o2 is presented __@o2a=line in accordance with Note 1__,
-- @o2+0.1 __@o2b=line* in all material respects__.
-[right]
-note @o3 Compare to audit ;; __@o3a Note 1__ replaces // GAAP (Generally Accepted // Accounting Principles)
---- @two
-# Report on the schedule, or __@ti4 the assertion__
-buckets h=190
-- @a1 ![report] On the __@a1a* subject matter__
-  - @a2 "the schedule ... is // __@a2a presented in accordance__ // with the criteria"
-- @a3 ![stamp] On management's __@a3a* assertion__
-  - @a4 "management's assertion ... // is __@a4a* fairly stated__, // in all material respects"
-text @dir In a __@di2* direct examination__, the CPA measures it: __@di3 no assertion needed__
---- @mod
-# When something breaks in __@ti5 an examination__
-table Problem found | Opinion | Reported on
-- @m1 Material, not pervasive | __@m1a=yellow Qualified__ | __@m1b* Subject matter directly__
-- @m2 Material and pervasive | __@m2a=yellow Adverse__ | __@m2b* Subject matter directly__
-- @m3 Scope limitation | __@m3a=yellow Qualified or // disclaimer__ | Depends on pervasiveness
-```
-
-Read Report 1, the examination, paragraph by paragraph. [e1] Opening: we [e1a] examined Grizzly Energy Co.'s schedule, [e2] management is responsible under [e2a] Note 1, [e3] and our job is to [e3a] express an opinion. [e4] That names [ti1] all three blocks and [e4a] our role. [scp] Next, the scope paragraph. [p1] We followed [p1a] AICPA attestation standards to obtain [p1b] [ti2] reasonable assurance, [p2] assessing [p2a] risks of material misstatement [p3] to gather [p3a] sufficient appropriate evidence. [p4] It is the highest level under the [p4a] SSAEs. [opi] After the independence line comes [ti3] a positive opinion. [o1] [o1a] "In our opinion," the schedule is [o2] presented [o2a] in accordance with Note 1, [o2b] in all material respects. [o3] [o3a] Note 1 sits right where GAAP, or Generally Accepted Accounting Principles, sits in an audit. [two] With no misstatements, an assertion-based exam gives a choice: [a1] report on the [a1a] subject matter, saying [a2] it is [a2a] presented in accordance with criteria, [a3] or report on [ti4] [a3a] management's assertion, saying [a4] it is [a4a] fairly stated. [dir] In a [di2] direct examination, our firm does the measuring, so [di3] no written assertion is needed, though management still owns the subject matter. [mod] What if something breaks in [ti5] an examination? [m1] A material, non-pervasive misstatement gives a [m1a] qualified opinion, [m2] and a pervasive one gives an [m2a] adverse opinion, both stated [m1b] [m2b] directly on the subject matter, never on the assertion. [m3] A scope limitation brings a [m3a] qualified opinion or disclaimer.
-
-## Criteria, limits, and who may read it (exvar)
-
-```screen
-# Measurement uncertainty gets __@ti1 its own paragraph__
-[left 38]
-image power-plant 1:1 w=460
-[right]
-big Significant inherent limitations
-list plain
-- @u1 Emissions factors rely on // __@u1a incomplete scientific data__
-- @u2 Other acceptable methods give // __@u2a materially different amounts__
-- @u3 Add an explanatory paragraph; // opinion stays __@u3a* unmodified__
---- @who
-# Criteria availability decides __@ti2 who may use it__
-buckets h=190
-- @c1 ![windmills] Criteria are __@c1a* public__
-  - @c2 Published in Note 1
-  - @c3 __@c3a* General-use__ report
-- @c4 ![locked-files] Criteria are __@c4a* confidential__
-  - @c5 Private contract between // Grizzly Energy Co. and Kodiak Bank
-  - @c6 Alert __@c6a=yellow* restricting use__ // to those specified parties
---- @oth
-# When a second firm helps: __@ti3 two terms__
-[left 38]
-image handover 4:3 w=500
-[right]
-big SSAEs replaced "other practitioner"
-list plain
-- @h1 __@h1a* Participating practitioner__ // works __@h1b on the engagement team__ // under the partner's direction
-- @h2 __@h2a* Referred-to practitioner__ // __@h2b outside the team__; separate // report you may refer to
-```
-
-Watch three details in an examination report. [u1] Emissions factors rely on [u1a] incomplete scientific estimates, [u2] so other acceptable methods could yield [u2a] materially different totals. [u3] Note 2 discloses that inherent limitation, so our report describes it in [ti1] its own paragraph while keeping the opinion [u3a] unmodified. [who] Second, criteria availability decides [ti2] who may read the report. [c1] Because Note 1 is [c1a] publicly available, [c2] any reader can inspect the rules, [c3] giving a [c3a] general-use report. [c4] If the criteria sit in a [c4a] confidential contract [c5] held only by Grizzly Energy Co. and Kodiak Bank, [c6] we add an alert [c6a] restricting use to those two parties. [oth] Third, when another firm assists on a subsidiary, know [ti3] two terms under current SSAEs. [h1] A [h1a] participating practitioner works [h1b] on your engagement team under the engagement partner's direction. [h2] A [h2a] referred-to practitioner works [h2b] outside your team and issues its own separate report that your report may refer to.
-
-## Report 2: the review, line by line (rvw)
-
-```screen
-# Three sentences change in __@ti1 an SSAE review__
-[left 60]
-doc Independent Accountant's Report ;; SSAE Review
-- @r1 Adds an __@r1a=line* informative summary__ of work done.
-- @r2 Less in extent than an __@r2a=line examination__; // __@r2b=line no opinion__ is expressed.
-- @r3 __@r3a=line* Not aware of any material modifications__ // needed for the schedule.
-[right]
-note @r4 Procedures ;; Mainly __@r4a inquiry__ // and __@r4b analytical // procedures__
---- @rul
-# Three strict rules for __@ti2 an SSAE review__
-cards h=200
-- @k1 ![magnifier] __@k1a* Assertion-based__ ;; No direct review
-- @k2 ![report] __@k2a* Qual or adverse__ ;; Directly on schedule
-- @k3 ![signing-no] __@k3a=yellow* Withdraw__ ;; No disclaimer
---- @ban
-# Three subjects a CPA may __@ti3=yellow never review__
+- @x1 __@x1h Examination__ // __@x1a* Reasonable__ assurance
+- @x2 __@x2h Review__ // __@x2a* Limited__ assurance
+- @x3 __@x3h Agreed-upon procedures__ // __@x3a=yellow* No__ assurance
+--- @names
+# The title __@ti3=yellow won't tell you__ which one it is
 cards h=210
-- @n1 ![telescope] __@n1a=yellow* Prospective info__ ;; Forecasts and projections
-- @n2 ![shield] __@n2a=yellow* Internal control__ ;; Controls over reporting
-- @n3 ![gavel] __@n3a=yellow* Compliance__ ;; Laws or loan covenants
-text @ok Emissions schedules and delivery stats __@ok2* can__ be reviewed
---- @vs
-# Spot the difference: __@ti4 SSAE vs SSARS review__
-table Feature | SSAE review | SSARS review
-- @v1 Subject | Emissions or stats | Historical __@v1a statements__
-- @v2 Title | "Independent // Accountant's Report" | "Independent Accountant's // __@v2a* Review Report"__
-- @v3 Compares to | __@v3a* An examination__ | __@v3b* An audit__
-- @v4 Work note | __@v4a* Informative summary__ | Inquiry and analytics
-small @sr SSARS: Statements on Standards for Accounting and Review Services
+- @n1 ![report] __@n1h Examination__ ;; "Independent // Accountant's Report"
+- @n2 ![report] __@n2h Agreed-upon // procedures__ ;; "Independent // __@n2a=yellow* Accountant's Report"__
+--- @key
+# One sentence __@ti4 gives it away__
+table The report says | So it is
+- @k1 "In our opinion..." | __@k1a* An examination__
+- @k2 "We are not aware of any // material modifications..." | __@k2a* A review__
+- @k3 "The procedures and the associated // findings are as follows" | __@k3a* Agreed-upon procedures__
 ```
 
-Now switch to Report 2: an SSAE review on that same emissions schedule. [r4] We rely mainly on [r4a] inquiry and [r4b] analytical procedures. Look at [ti1] the three sentences that change. [r1] First, an SSAE review adds an [r1a] informative summary of the work performed. [r2] Second, it states the work is substantially less in extent than an [r2a] examination and [r2b] no opinion is expressed. [r3] Third, it ends with negative assurance: [r3a] not aware of any material modifications. [rul] Remember [ti2] three strict review rules. [k1] Reviews are [k1a] assertion-based only: no direct review. [k2] Material uncorrected misstatements bring a [k2a] qualified or adverse conclusion directly on the schedule. [k3] A scope limitation requires you to [k3a] withdraw, never disclaim. [ban] And the SSAEs ban reviews of [ti3] three subjects: [n1] [n1a] prospective information, [n2] [n2a] internal control, [n3] and [n3a] compliance. [ok] Emissions are none of those, so a review [ok2] is allowed. [vs] Watch [ti4] SSAE versus SSARS on the exam. [sr] A SSARS review, under Statements on Standards for Accounting and Review Services, covers [v1] historical [v1a] statements, [v2] puts [v2a] "Review" in the title, [v3] and compares itself to [v3b] an audit. An SSAE review compares itself to [v3a] an examination and adds an [v4] [v4a] informative summary of work performed.
+Grizzly Energy Co. runs power plants. [a1] And it says that in Year 2, they put out [a2] [a2a] 42,000 tons of greenhouse gases. [ti1] Should anybody believe that number? [ways] A CPA can report on it [ti2] in three ways. [x1] An [x1h] examination gives [x1a] reasonable assurance, which is a high level. [x2] A [x2h] review gives [x2a] limited assurance, so that's less. [x3] And [x3h] agreed-upon procedures give [x3a] none at all. [names] So when you read a report, how do you know which one it is? The title [ti3] won't tell you. [n1] An [n1h] examination [n2] and [n2h] agreed-upon procedures can have [n2a] the same one, word for word. [key] But one sentence [ti4] gives it away. [k1] "In our opinion" means [k1a] an examination. [k2] "We are not aware of any material modifications" means [k2a] a review. [k3] And "the procedures and the associated findings are as follows" means [k3a] agreed-upon procedures. [title] In this video, we'll read all three reports about this one number. We'll look at [parts] the first paragraph, and read [exam] the examination and [review] the review. We'll tell [tworev] two kinds of review apart, and read [aup] the agreed-upon procedures. Then we'll see what each report does with [gap] the same mistake, and [readers] who can read it.
+
+## What the first paragraph names (parts)
+
+```screen
+# The first paragraph __@ti1 names three parts__
+cards h=210
+- @p1 ![power-plant] __@p1a* Subject matter__ ;; The schedule // of emissions
+- @p2 ![boss] __@p2a* Responsible party__ ;; Grizzly Energy Co.'s // management
+- @p3 ![checklist] __@p3a* Criteria__ ;; The rules // in Note 1
+--- @good
+# The criteria have to be __@ti2 suitable__
+[left 38]
+image scale 1:1 w=460
+[right]
+list
+- (v@c1) @c1 Relevant
+- (v@c2) @c2 Objective
+- (v@c3) @c3 Measurable
+- (v@c4) @c4 __@c4a* Complete__
+--- @gas
+# What if Note 1 __@ti3 leaves something out__?
+stack max=100
+- @g1 green 60 __@g1a Coal: 60%__ ;; Counted in Note 1
+- @g2 (hatch) 40 __@g2a Natural gas: 40%__ ;; Left out
+list plain
+- @g3 The criteria are __@g3a=yellow* not complete__
+- @g4 We __@g4a can't take the job__ until Note 1 is fixed
+```
+
+We're the CPA firm, Birch & Burrow CPAs. In an examination or a review, the first paragraph [ti1] names three parts. [p1] First, what the report is about. That's the [p1a] subject matter, and here, it's Grizzly's schedule of its emissions. [p2] Second, who's responsible for that schedule. That's [p2a] Grizzly's management, and not us. [p3] And third, what it's measured against. Those are the [p3a] criteria, and here, they're the rules in Note 1. [good] Those rules have to be good ones. The standards say [ti2] "suitable," and that means [c1] relevant, [c2] objective, [c3] measurable, [c4] and [c4a] complete. [gas] So what if Note 1 [ti3] leaves something out? [g1] Say that it only counts [g1a] coal. [g2] But Grizzly burns natural gas, too, and that's [g2a] 40% of its energy. [g3] Then the criteria are [g3a] not complete, and the total looks far too low. [g4] So we [g4a] can't take the job until somebody fixes Note 1. In our case, it counts both.
+
+## Report 1: the examination (exam)
+
+```screen
+# It starts with __@ti1 who does what__
+[left 60]
+doc Independent Accountant's Report
+- @d1 We have __@d1a=line* examined__ the schedule
+- @d1+0.1 of greenhouse gas emissions ...
+- @d2 Management is __@d2a=line responsible__ for it ...
+- @d3 Our responsibility is to
+- @d3+0.1 __@d3a=line* express an opinion__ ...
+[right]
+note @brd Who asked for it ;; The board of // Grizzly Energy Co. wants // __@bra the most assurance__
+--- @work
+# Then it says __@ti2 how we worked__
+[left 38]
+image notes-tieout-clipboard 1:1 w=480
+[right]
+list plain
+- @w1 The AICPA's __@w1a attestation standards__
+- @w2 __@w2a* Reasonable assurance__
+- @w3 Risks of misstatement, // from __@w3a fraud or error__
+- @w4 __@w4a Sufficient, appropriate__ evidence
+- @w5 About the same work as __@w5a* an audit__
+--- @lim
+# It may describe __@ti3 an inherent limitation__
+[left 38]
+image gauge 1:1 w=440
+[right]
+list plain
+- @l1 Nobody can weigh // what leaves a chimney
+- @l2 So the tons are worked out // __@l2a from the fuel__ that is burned
+- @l3 Another good method could give // __@l3a=yellow a different number__
+- @l4 The report says so, and // the opinion __@l4a* doesn't change__
+--- @op
+# The very last sentence is __@ti4 the opinion__
+[left 60]
+doc Independent Accountant's Report
+- @q1 __@q1a=line* In our opinion__, the schedule
+- @q1+0.1 ... is presented __@q2=line in accordance__
+- @q1+0.2 with the __@q2b=line criteria__ set forth
+- @q1+0.3 in Note 1, __@q3=line in all material__
+- @q1+0.4 __@q3b=line respects__.
+[right]
+note @q4 Not like an audit ;; An auditor's opinion // comes first. This one // comes __@q4a* last__.
+--- @alt
+# There is __@ti5 a second way__ to say it
+buckets h=190
+- @z1 ![power-plant] __@z1h On the schedule__
+  - @z1b It "is presented // __@z1a* in accordance with"__ // the criteria
+- @z2 ![signs-report] __@z2h On management's assertion__
+  - @z3 A written claim: // our schedule follows Note 1
+  - @z4 It "is __@z4a* fairly stated"__
+```
+
+[brd] Grizzly's board wants [bra] the most assurance that a CPA can give, so it asks for an examination. Here's how the report starts. [d1] [ti1] [d1a] "We have examined" the schedule. [d2] Management is [d2a] responsible for it. [d3] And our job is to [d3a] express an opinion on it. [work] The next paragraph says [ti2] how we worked. [w1] We followed the AICPA's [w1a] attestation standards. [w2] We planned the work to get [w2a] reasonable assurance. [w3] We looked at the risks of a material misstatement, whether it comes from [w3a] fraud or from error. [w4] And we got evidence that's [w4a] sufficient and appropriate. [w5] If that sounds like [w5a] an audit, it should. It's about the same amount of work. [lim] Now, this part isn't in every report. [l1] Nobody can weigh what leaves a chimney. [l2] So Grizzly works out its emissions [l2a] from the fuel that it burns. [l3] And another good method could give [l3a] quite a different number. That's called [ti3] an inherent limitation. [l4] When it's significant, the report says so. But it isn't a mistake, so our opinion [l4a] doesn't change. [op] And at the very end comes [ti4] the opinion. [q1] [q1a] "In our opinion, the schedule is presented [q2] in accordance with the [q2b] criteria set forth in Note 1, [q3] in all material [q3b] respects." [q4] An auditor's report puts its opinion first. This one puts it [q4a] last. [alt] And there's [ti5] a second way to say it. [z1] So far, our opinion is [z1h] on the schedule itself. [z1b] It's presented [z1a] in accordance with the criteria. [z2] But it can also be [z2h] on management's assertion. [z3] That's a written claim, and it says, "Our schedule follows Note 1." [z4] And then our opinion is that this claim is [z4a] "fairly stated."
+
+## Report 2: the review (review)
+
+```screen
+# A review __@ti1 says less__, and costs less
+[left 38]
+image phonecall 1:1 w=440
+[right]
+list plain
+- @s1 A customer just wants __@s1a some comfort__
+- @s2 So the company asks for __@s2a* a review__
+- @s3 __@s3a Three things__ in the report change
+--- @less
+# First, it says __@ti2 how much less we did__
+[left 60]
+doc Independent Accountant's Review Report
+- @a1 The procedures ... are __@a1a=line* substantially__
+- @a1+0.1 __@a1b=line* less in extent__ than an
+- @a1+0.2 examination ... Accordingly, we
+- @a2 __@a2a=line do not express__ such an opinion.
+[right]
+note @a3 Limited assurance ;; __@a3a Less work__, // so less certainty
+--- @sum
+# Second, it __@ti3 sums up what we did__
+[left 38]
+image review-talk 4:3 w=500
+[right]
+list plain
+- @b1 We __@b1a asked questions__
+- @b2 We did __@b2a* analytical procedures__: // do the numbers make sense together?
+- @b3 Less fuel should mean // __@b3a fewer tons__
+--- @fin
+# Third, it ends with __@ti4 "not aware"__
+[left 60]
+doc Independent Accountant's Review Report
+- @c1 Based on our review, we are __@c1a=line* not aware__
+- @c1+0.1 __@c1b=line* of any material modifications__
+- @c1+0.2 that should be made to the schedule.
+[right]
+note @c2 It does not say ;; __@c2a=yellow "The number is right"__
+note @c3 It says ;; "We didn't find // __@c3a anything big__ // that's wrong"
+--- @real
+# __@ti5 A real report__ on a packaging company
+[left 32]
+image packages 1:1 w=420
+[right]
+big Novolex, 2024: ((@e1a 28,481 tons))
+list plain
+- @e2 "__@e2a substantially less in extent"__
+- @e3 "__@e3a performed inquiries"__ and // "__@e3b performed analytical procedures"__
+- @e4 "__@e4a* not aware of any material modifications"__
+- @e5 So it is __@e5a* a review__
+small From the accountants' report of June 26, 2025
+```
+
+Next, one of Grizzly's customers asks about that number. [s1] It just wants [s1a] some comfort, [s2] so Grizzly asks us for [s2a] a review. It costs less, [ti1] and it says less. [s3] Most of the report stays the same, and [s3a] three things change. [less] First, it says [ti2] how much less we did. [a1] The procedures in a review are [a1a] "substantially [a1b] less in extent than an examination." [a2] So we [a2a] do not express an opinion. [a3] [a3a] Less work gives limited assurance. [sum] Second, the report [ti3] sums up what we did. An examination report doesn't have to. [b1] Mostly, we [b1a] asked questions. [b2] And we did [b2a] analytical procedures, which means that we checked if the numbers make sense together. [b3] If Grizzly burned less fuel, for example, it should have put out [b3a] fewer tons. [fin] And third, [ti4] the last sentence is different. [c1] "Based on our review, we are [c1a] not aware [c1b] of any material modifications that should be made to the schedule." [c2] That doesn't say that [c2a] the number is right. [c3] It says that we didn't find [c3a] anything big that's wrong. [real] Here's [ti5] a real one. Novolex makes packaging. In 2024, its own sites put out [e1a] 28,481 tons, by burning gas. [e2] The report says that the work was [e2a] "substantially less in extent." [e3] They [e3a] "performed inquiries," and they [e3b] "performed analytical procedures." [e4] And they are [e4a] "not aware of any material modifications." [e5] So now you know what it is. It's [e5a] a review.
+
+## Two kinds of review (tworev)
+
+```screen
+# Don't mix it up with __@ti1 the other review__
+buckets h=190
+- @u1 ![two-forms] __@u1a* Financial statements__
+  - @u2 The AICPA's __@u2a SSARSs__, // for accounting and // review services
+- @u3 ![power-plant] __@u3a* Almost anything else__
+  - @u4 The AICPA's __@u4a SSAEs__, // for attestation
+--- @cmp
+# __@ti2 The middle__ of the report tells them apart
+table | Statements | Emissions
+- @v0 Last sentence | __@v0a "Not aware..."__ | __@v0b "Not aware..."__
+- @v1 Less than | __@v1a* An audit__ | __@v2a* An examination__
+- @v3 Our work | What a review // __@v4a usually includes__ | A summary of // __@v3a* what we did__
+```
+
+Be careful here, because there's [ti1] another review that looks a lot like this one. [u1] That one covers [u1a] financial statements, like last year's balance sheet. [u2] It follows the [u2a] SSARSs, the AICPA's standards for accounting and review services. [u3] Ours covers [u3a] almost anything else, like these emissions. [u4] And it follows the [u4a] SSAEs, the standards for attestation. [cmp] [v0] Both reports [v0a] end with [v0b] "not aware." So look at [ti2] the middle. [v1] For statements, it says that a review is less than [v1a] an audit. For emissions, it's less than [v2a] an examination. [v3] And for emissions, the report has to sum up [v3a] what we did. For statements, it just says what a review [v4a] usually includes.
 
 ## Report 3: agreed-upon procedures (aup)
 
 ```screen
-# Kodiak Bank wants __@ti1 facts, not assurance__
+# The bank wants __@ti1 facts, not an opinion__
 [left 38]
 image bank 1:1 w=460
 [right]
-big Agreed-Upon Procedures (AUP)
+big Kodiak Bank
 list plain
-- @p1 __@p1a Engaging party__: Kodiak Bank // agrees to specific steps
-- @p2 __@p2a Responsible party__: Grizzly Energy Co. // CPA independent of it
-- @p3 Written assertion: __@p3a=yellow not required__
---- @ind
-# Modified independence in __@ti5 AUP__
-[left 38]
-image client-visit 4:3 w=500
-[right]
-big Independent of responsible party only
-list
-- (v@i1) @i1 CPA's spouse owns 5% of // Kodiak Bank: __@i1b allowed__
-- (x@i2) @i2 CPA's spouse owns 5% of // Grizzly Energy Co.: __@i2b=yellow* impaired__
---- @ack
-# Opening: __@ti2 users take responsibility__
+- @b1 May __@b1a lend money__ to Grizzly Energy Co.
+- @b2 Does the schedule match // __@b2a* the meters at the plants__?
+--- @top
+# It starts with __@ti2 whose steps these are__
 [left 60]
-doc Independent Accountant's Report ;; AUP
-- @d1 Performed __@d1a=line procedures enumerated below__.
-- @d2 Kodiak Bank __@d2a=line* agreed to and acknowledged__ // they suit its intended purpose.
-- @d3 __@d3a=line May not be suitable__ for other uses; // users decide if steps fit their needs.
+doc Independent Accountant's Report
+- @d1 We have performed the procedures
+- @d1+0.1 __@d1b=line enumerated below__ ...
+- @d2 Kodiak Bank has __@d2a=line* agreed to and__
+- @d2+0.1 __@d2b=line* acknowledged__ that they are
+- @d2+0.2 appropriate ... This report may
+- @d3 __@d3a=line not be suitable__ for any other purpose.
 [right]
-note @d4 Flexible ;; Steps added until // __@d4a before report issue__
+note @enu Enumerated ;; In __@enua a numbered list__
 --- @fnd
-# Procedures, findings, and __@ti3 no conclusion__
-[left 60]
-doc Procedures and Findings ;; AUP
-- @f1 1. Compared 20 meter logs to schedule.
-- @f2 __@f2a=line Two exceptions__: Plant 3 off __@f2b 410 tons__, // Plant 5 off __@f2c 95 tons__.
-- @f3 Express __@f3b=line* no opinion or conclusion__; // extra steps __@f4a=line might find more__.
-[right]
-note @f5 Users decide ;; Readers draw __@f5a their // own conclusions__
---- @bad
-# Cross out __@ti4=yellow judgment__, keep only facts
-table Bad draft wording | Proper AUP finding
-- @w1 ~~"Nothing came to our attention"~~ // (__@w1a=yellow review language__) | __@w1b* "We found no exceptions"__
-- @w2 ~~"Schedule appeared reasonable"~~ // (__@w2a=yellow vague judgment__) | __@w2b* Exact plant and ton // differences__
-- @w3 ~~"In our opinion, fairly stated"~~ // (__@w3a=yellow exam opinion__) | __@w3b=yellow* Delete completely__
-```
-
-Now read Report 3 on the same 42,000 tons. [p1] Kodiak Bank is the [p1a] engaging party wanting [ti1] facts for a credit line, so it hires Birch & Burrow CPAs for AUP. [p2] Grizzly Energy Co. is the [p2a] responsible party, [p3] and no written assertion is [p3a] required. [ind] Notice the modified independence rule in [ti5] AUP: you only need independence from the responsible party. [i1] If a CPA's spouse owns 5% of Kodiak Bank, the engaging party, that is [i1b] allowed. [i2] Owning 5% of Grizzly Energy Co. makes independence [i2b] impaired. [ack] Read the opening. [d1] We performed the [d1a] procedures enumerated below. [d2] Kodiak Bank [d2a] agreed to and acknowledged that the procedures suit its purpose. [d3] The report [d3a] may not be suitable for other purposes, and [ti2] users decide if the steps meet their needs. [d4] Steps can be added mid-job if acknowledged [d4a] before report issue. [fnd] Next come findings and the disclaimer. [f1] We compared 20 meter logs to the schedule. [f2] Finding: [f2a] two exceptions, [f2b] 410 tons at Plant 3 and [f2c] 95 tons at Plant 5. [f3] We did not perform an exam or review and express [f3b] [ti3] no opinion or conclusion; additional steps [f4a] might have found other matters. [f5] Readers draw [f5a] their own conclusions. [bad] Always [ti4] cross out judgment. [w1] Drop "nothing came to our attention," which is [w1a] review language; write [w1b] "we found no exceptions." [w2] Drop "appeared reasonable," a [w2a] vague judgment; give [w2b] exact differences. [w3] Drop "in our opinion," an [w3a] exam opinion; [w3b] delete it completely.
-
-## AUP thresholds and who may read it (auprules)
-
-```screen
-# AUP procedures must be __@ti3 specific__, never vague
+# Then come __@ti3 the steps, and what we found__
+table Step 1: compare 20 meter logs with the schedule | Difference
+- @f0 18 logs | __@f0a None__
+- @f1 Plant 3 | __@f1a=yellow* 410 tons__
+- @f2 Plant 5 | __@f2a=yellow* 95 tons__
+text @f3 No "small," and __@f3a no "the total is fine"__
+--- @not
+# At the end, it says __@ti4 what it isn't__
 [left 38]
-image strike-line 1:1 w=460
+image schema-inspection 4:3 w=500
 [right]
-big Would another CPA get the exact same fact?
 list
-- (x@g1) @g1 "Review meters for // __@g1a=yellow reasonableness"__
-- (v@g2) @g2 "Compare 20 meter logs // to __@g2a* schedule totals"__
---- @lim
-# Report __@ti1 every finding__, unless a limit is agreed
-stack max=450
-- (mark) @thr 100 100-ton agreed limit
-- @l1 green 410 __@l1a* 410 tons__ ;; Plant 3: reported (over limit)
-stack max=450
-- (mark) 100
-- @l2 gray 95 __@l2a=yellow 95 tons__ ;; Plant 5: left out only if limit agreed
-note @l3 Describe the limit ;; Only the __@l4a engaging party__ sets a limit, and the report __@l3a* must describe it__
---- @use
-# Is an AUP report __@ti2 automatically restricted__?
-fork
-- @u1 Did the CPA decide a // restriction alert is needed? | @u2 No > __@u3* General use__: // another bank may read it
-- @u4 (end) __@u5 Restricted__ to named parties
-text @u6 Older rules restricted every AUP; __@u7* current SSAEs do not__
+- (x@t1) @t1 It isn't __@t1a an examination // or a review__
+- (x@t2) @t2 There's __@t2a=yellow* no opinion__ // and no conclusion
+- (x@t3) @t3 We didn't look // __@t3a anywhere else__
 ```
 
-Three AUP rules trip up candidates constantly. First, every procedure must be [ti3] specific so another CPA would reach the exact same fact. [g1] "Review meters for [g1a] reasonableness" fails. [g2] "Compare 20 meter logs to [g2a] schedule totals" passes. [lim] Second, do we report a small 95-ton difference? Yes: by default, materiality does not apply, so we report [ti1] every exception. [thr] Only if Kodiak Bank agrees in advance to a 100-ton threshold [l1] do we report Plant 3's [l1a] 410 tons [l2] and leave out Plant 5's [l2a] 95 tons. [l3] Only the [l4a] engaging party can agree to a threshold, never the CPA alone, and the report [l3a] must describe that limit. [use] Third, is an AUP report [ti2] automatically restricted? [u1] Look at the fork. [u2] Without a CPA alert, [u3] it is general use, so another bank joining the loan may read it. [u4] Only when the CPA adds an alert is it [u5] restricted to named parties. [u6] Older rules restricted every AUP, [u7] but current SSAEs do not.
+Kodiak Bank may [b1] [b1a] lend money to Grizzly. And it wants [ti1] facts, not an opinion. [b2] Does the schedule match [b2a] the meters at the plants? So the bank hires us to check. [top] The report starts with [ti2] whose steps these are. [d1] "We have performed the procedures [d1b] enumerated below." [enu] Enumerated just means that they're in [enua] a numbered list. [d2] The bank "has [d2a] agreed to and [d2b] acknowledged" that they're right for its purpose. [d3] And the report [d3a] "may not be suitable for any other purpose." [fnd] Then come [ti3] the steps, and what we found. Step 1. We compared 20 meter logs with the schedule. [f0] 18 of them [f0a] match. And we found two exceptions. [f1] Plant 3 is off by [f1a] 410 tons. [f2] And Plant 5 is off by [f2a] 95. [f3] And that's all we say. We don't call it small, and we don't say that [f3a] the total is fine. [not] At the end, the report says [ti4] what it isn't. [t1] This isn't [t1a] an examination or a review. [t2] So there's [t2a] no opinion, and no conclusion. [t3] And if we'd done more steps, we might have found more. In plain words, we didn't look [t3a] anywhere else.
 
-## All three reports side by side (compare)
+## The same mistake, three reports (gap)
 
 ```screen
-# Three SSAE reports on __@ti1 the same claim__
-table tight Feature | Exam | Review | AUP
-- @c1 Assurance | __@c1a Reasonable__ | __@c1b Limited__ | __@c1c None__
-- @c2 Key phrase | __@c2a* "In our opinion"__ | __@c2b* "Not aware of"__ | __@c2c* Findings only__
-- @c3 Work shown | Risk-based | __@c3a Work summary__ | __@c3b Steps listed__
-- @c4 Scope limit | Qual / disclaim | __@c4a=yellow* Withdraw__ | N/A
-- @c5 Restricted? | If criteria limited | If criteria limited | __@c5a* Optional__
---- @all
-# Where all __@ti3 six non-audit services__ sit
-table tight Service | Standards | Assurance | Independence
-- @a1 Preparation | SSARSs | None | __@a1a Not required__
-- @a2 Compilation | SSARSs | None | __@a2a Disclose if lacking__
-- @a3 Review (statements) | SSARSs | Limited | Required
-- @a4 Exam / Review / AUP | SSAEs | High / Lim / None | __@a4a* Always required__
---- @six
-# Two quick checks on __@ti2 exam day__
+# A __@ti1 small__ mistake: 410 tons, or __@s0a about 1%__
+table Report | What it says
+- @s1 Examination | __@s1a Nothing__. The opinion is clean.
+- @s2 Review | __@s2a Nothing__. It's not a material modification.
+- @s3 Agreed-upon procedures | __@s3a* 410 tons at Plant 3__
+--- @big
+# A __@ti2=yellow big__ one: a whole plant is missing
+columns h=330 tons
+- @m1 gray The schedule | 42000
+- @m2 (now) With the plant | 47000
+text @m3 5,000 tons, and management __@m3a=yellow won't fix it__
+--- @wrong
+# Now the report __@ti3 has to say so__
+table Report | A material mistake | If it is pervasive
+- @r1 Examination | __@r1a=yellow Qualified opinion__ // __@r1c "except for..."__ | __@r1b=yellow Adverse opinion__
+- @r2 Review | __@r2a=yellow Qualified conclusion__ | __@r2b=yellow Adverse conclusion__
+text @r3 Our report is about __@r3a* the schedule itself__, never the assertion
+--- @gone
+# What if the records __@ti4 are gone__?
 [left 38]
-image exam-desk 1:1 w=460
+image scope-limitation-locked-door 1:1 w=480
 [right]
-list numbers
-- @x1 __@x1a* Match the assurance word__ ;; Opinion = exam or audit; // "not aware of" = review; // findings = AUP; // no assurance = compilation or prep
-- @x2 __@x2a* Check independence__ ;; Required for exams, reviews, AUP; // __@x2b=yellow* only prep and compilation__ // allow lacking it
+list plain
+- @e1 Examination: // __@e1a=yellow qualified, or a disclaimer__
+- @e2 Review: __@e2a=yellow* withdraw__, no report
+- @e3 Agreed-upon procedures: // say __@e3a which step we couldn't do__
 ```
 
-Line up all three reports on [ti1] Grizzly Energy Co.'s schedule. [c1] Assurance moves from [c1a] reasonable, to [c1b] limited, to [c1c] none. [c2] The key phrase moves from [c2a] "in our opinion," to [c2b] "not aware of," to [c2c] findings only. [c3] Review adds a [c3a] work summary; AUP [c3b] lists every step. [c4] On a scope limit, an exam qualifies or disclaims, while a review must [c4a] withdraw. [c5] Exam and review restrictions follow criteria availability; AUP restriction is [c5a] optional. [all] Zoom out across [ti3] all six non-audit services. [a1] Preparation under SSARSs gives no assurance and independence is [a1a] not required. [a2] Compilation gives no assurance and [a2a] discloses any lack of independence. [a3] A SSARS review gives limited assurance and requires independence. [a4] All three SSAE engagements [a4a] always require independence. [six] On [ti2] exam day, run two quick checks: [x1] [x1a] match the assurance word, [x2] and [x2a] check independence, remembering [x2b] only preparation and compilation allow a CPA who is not independent.
+Now take one mistake, and see what each report does with it. [ti1] Say that it's small, just those 410 tons at Plant 3. That's [s0a] about 1% of the total, so it's not material. [s1] What does the examination report say about it? [s1a] Nothing. The schedule is still right in all material respects. [s2] The review? [s2a] Nothing, either. [s3] But agreed-upon procedures list it, [s3a] to the ton. So the only report that mentions it is the one with no assurance. [big] Now make it [ti2] big. [m1] The schedule says 42,000. [m2] But it left out a whole plant, and with that, it's 47,000. [m3] So 5,000 tons are missing, and Grizzly [m3a] won't fix it. [wrong] That's material, so [ti3] we have to say so. [r1] The examination gets [r1a] a qualified opinion. It's right, [r1c] except for that plant. And if the mistake is pervasive, so the whole schedule misleads people, the opinion is [r1b] adverse. [r2] A review works the same way, with [r2a] a qualified or [r2b] an adverse conclusion. [r3] And either way, we report on [r3a] the schedule itself. We can't call management's claim fairly stated, because it's wrong. [gone] What if the meter records [ti4] are gone? [e1] In an examination, that's [e1a] a qualified opinion, or a disclaimer, which means no opinion at all. [e2] But a review has no disclaimer. So we [e2a] withdraw, and there's no report. [e3] And for agreed-upon procedures, we say [e3a] which step we couldn't do.
 
-## Three reports on one screen (recap)
+## Who can read it, and who can write it (readers)
 
 ```screen
-# Examination, review, and AUP
-recap
-- @r1 :layers: Shared base | Subject, criteria, __@z1* party, independence__
-- @r2 :award: Examination | __@z2* "In our opinion"__ (assertion or direct)
-- @r3 :search-check: SSAE review | __@z3* "Not aware of"__ + __@z3b* work summary__
-- @r4 :ban: Never review | __@z4=yellow* Future, controls, or compliance__
-- @r5 :list-checks: AUP findings | __@z5* Facts only__; state agreed limit
-- @r6 :globe: Report use | Criteria rules exam; AUP __@z6* general by default__
+# Who can __@ti1 read__ each report?
+fork
+- @h1 Can everybody see // the criteria? | @h1n No > __@h1b=yellow* Restricted use__ ;; They are in // __@h1c a private contract__
+- @h2 (end) __@h2a* Anybody__ can use the report
+small @h3 For an examination or a review
+--- @old
+# Agreed-upon procedures: __@ti2 the rule changed__
+buckets h=190
+- @o1 ![locked-files] Before
+  - @o1b __@o1a=yellow Always restricted__ // to the parties that agreed // to the steps
+- @o2 ![shareholders] __@o2a* Since July 2021__
+  - @o3 Anybody can use it, // unless we __@o3a add an alert__
+--- @ind
+# Who can __@ti3 write__ one?
+[left 38]
+image family-tree-independence 4:3 w=500
+[right]
+big We have to be independent
+list plain
+- @i1 Examination, review: __@i1a* yes__
+- @i2 Agreed-upon procedures: // yes, of __@i2a* the responsible party__
+- @i3 Shares in the lender, // Kodiak Bank: __@i3a fine__
+- @i4 Shares in Grizzly Energy Co.: __@i4a=yellow not__
 ```
 
-Here are all three reports on one screen. [r1] Every SSAE job shares a subject, suitable criteria, a responsible [z1] party, and independence. [r2] An examination gives [z2] "in our opinion," assertion-based or direct. [r3] An SSAE review gives [z3] "not aware of" plus an informative [z3b] work summary. [r4] Never review [z4] prospective info, internal control, or compliance. [r5] AUP reports [z5] facts only and describes any agreed threshold. [r6] And exam use follows criteria availability, while AUP is [z6] general use by default.
+So [ti1] who can read each report? [h3] For an examination or a review, [h1] it depends on the criteria. Can everybody see them? Grizzly's are in Note 1, so yes. [h2] [h2a] Anybody can use the report. [h1n] But if the rules were in [h1c] a private contract with a bank, nobody else could understand the number. So the report would have an alert that [h1b] restricts its use to Grizzly and the bank. [old] For agreed-upon procedures, [ti2] the rule changed. [o1] They used to be [o1b] [o1a] always restricted to the people who agreed to the steps. [o2] But [o2a] since July 2021, [o3] anybody can use one, unless we decide to [o3a] add an alert. [ind] And who can [ti3] write these reports? Only a CPA who's independent. [i1] That goes for [i1a] an examination and a review. [i2] And for agreed-upon procedures, we have to be independent of [i2a] the responsible party. [i3] So if I own shares in Kodiak Bank, [i3a] that's fine. [i4] But if I own shares in Grizzly, [i4a] we can't do the job.
+
+## Three reports on one page (recap)
+
+```screen
+# __@ti1 One sentence__ gives each report away
+recap
+- @r1 :layers: The first paragraph | Subject matter, __@z1* responsible party__, criteria
+- @r2 :award: Examination | __@z2* "In our opinion"__
+- @r3 :search-check: Review | __@z3* "Not aware of"__, and a summary of the work
+- @r4 :list-checks: Agreed-upon procedures | __@z4* Steps and findings__, however small
+- @r5 :triangle-alert: No evidence | Examination: disclaim. Review: __@z5=yellow* withdraw__
+- @r6 :users: Who can read it | Anybody, unless there is __@z6 an alert__
+```
+
+Here's all of that on one page. [ti1] One sentence gives each report away. [r1] The first paragraph names the subject matter, the [z1] responsible party, and the criteria. [r2] An examination says, [z2] "in our opinion." [r3] A review says, [z3] "we are not aware of," and it sums up the work. [r4] Agreed-upon procedures give you [z4] steps and findings, however small. [r5] If there's no evidence, an examination can disclaim, but a review has to [z5] withdraw. [r6] And anybody can read any of them, unless there's [z6] an alert.
 
 ## Where to go next (outro)
 
-[links] Read the assurance sentence first, and you will spot which report is on your screen right away. [next] In the next video, we stay with sample reports and see what missing notes, no independence, and going concern doubt do to a compilation report and to a review report. [date] Try explaining today's idea to somebody before then.
+[links] So when somebody hands you a report, look for that one sentence first. [next] In the next video, we stay with sample reports, and look at financial statements with no notes, a CPA who isn't independent, and a company that might not make it.

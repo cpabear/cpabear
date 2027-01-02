@@ -37,7 +37,7 @@ text @r4 In 2026, the SEC sanctioned the audit firm, // which settled __@r5b wit
 small @res SEC, order against EisnerAmper LLP, March 6, 2026
 ```
 
-How do you audit an investment when [ti1] nobody quotes a price for it? [h1] For shares on an exchange, you can [h1b] look it up. [h2] But for a swap, or a private company, somebody [h2b] has to work it out. [iq] The Infinity Q fund owned swaps like that. [i1] It told its investors, and its auditor, that a pricing service valued them [i1b] independently. [i2] But the SEC found that [ti2] they weren't independent at all. The manager's own investment chief had been putting [i2b] wrong numbers into the service's model. [res] [r1] In October 2020, the auditor gave the fund [r1b] a clean report. [ti3] [r2] Four months later, it stopped paying its investors out. [r3] It had been overvalued by [r3b] hundreds of millions of dollars. [r4] In 2026, the SEC sanctioned the audit firm, which settled [r5b] without admitting or denying it. [title] In this video, we'll audit three investments. First, we'll ask [exists] if they're really there. Then we'll put them into [levels] three levels. We'll look up [one] an easy price, check [two] a price that somebody sells, and take apart [three] one that comes from a model. We'll see what happens when you [rate] change one number. And at the end, we'll see [after] what you can learn by waiting.
+How do you audit an investment when [ti1] nobody quotes a price for it? [h1] For shares on an exchange, you can [h1b] look it up. [h2] But for a swap, or a private company, somebody [h2b] has to work it out. [iq] The Infinity Q fund owned swaps like that. [i1] It told its investors, and its auditor, that a pricing service valued them [i1b] independently. [i2] But the SEC found that [ti2] they weren't independent at all. The manager's own investment chief had been putting [i2b] wrong numbers into the service's model. [res] [r1] In October 2020, the auditor gave the fund [r1b] a clean report. [ti3] [r2] Four months later, it stopped paying its investors out. [r3] It had been overvalued by [r3b] hundreds of millions of dollars. [r4] In 2026, the SEC sanctioned the audit firm, which settled [r5b] without admitting or denying it. [title] In this video, we'll audit three investments. First, we'll ask [exists] if they're really there, and [plans] if the price even counts. Then we'll put them into [levels] three levels. We'll look up [one] an easy price, check [two] a price that somebody sells, and take apart [three] one that comes from a model. We'll see what happens when you [rate] change one number. And at the end, we'll see [after] what you can learn by waiting.
 
 ## First, is it really there? (exists)
 
@@ -69,6 +69,47 @@ small @md SEC Office of Inspector General, Report OIG-509, August 31, 2009
 
 [p0] Polar Inc. makes [p0b] soup, and it has [ti1] three investments. [p1] It owns 10,000 shares of a listed company, [p2] 1,000 corporate bonds, [p3] and 10% of Fern Farms, a private company that grows its tomatoes. That one's in the books for [p3b] $2,000,000. [ask] Before you ask what they're worth, ask if they're there. So you confirm them with [ti2] whoever holds them. [a1] For the shares and the bonds, that's [a1b] the broker. [a2] Ask what it holds, how many, and if any are [a2b] pledged to a lender. [a3] For the 10%, ask [a3b] Fern Farms. [a4] And if Polar keeps a certificate in its own safe, [a4b] go and look, [a5] on the day that you [a5b] count the cash, so that nothing can stand in for something else. [md] Is that [ti3] worth the trouble? Bernard Madoff's firm sent out statements for shares that it had never bought. [md1] In January 2005, one fund's statement showed about $2.5 billion of them. [md2] That same day, the firm's account at the depository, where shares are kept, had less than $18 million. [q] The SEC's own examiners missed it, and its inspector general said that [q1] "a simple inquiry" outside the firm could have shown it.
 
+## Does the price even count? (plans)
+
+```screen
+# Does the price __@ti1 even count__?
+[left 38]
+image bond 1:1 w=460
+[right]
+big @b0 Will Polar Inc. keep its bonds // until __@b0b they are paid back__?
+list plain
+- @b1 Yes: __@b1b held to maturity__, // in the books at __@b1c amortized cost__
+- @b2 No: in the books at __@b2b* fair value__
+--- @intent
+# Don't just __@ti2 take its word for it__
+[left 38]
+image board 1:1 w=490
+[right]
+big @c0 To use cost, it has to __@c0a want to__ hold them, // and __@c0b be able to__
+list
+- (v@c1) @c1 Read __@c1b the minutes__ of its // investment committee
+- (v@c2) @c2 Look at __@c2b what it sold before__
+- (v@c3) @c3 Get the answer __@c3b* in writing__
+--- @drop
+# What if its bonds __@ti3=yellow lose value__?
+table Bonds that it may sell one day | <The loss goes into
+- @d1 It will sell them now, or has to | <__@d1b Earnings__, all of it
+- @d2 It can wait: the cash it won't get back | <__@d2b Earnings__
+- @d3 It can wait: the rest of the drop | <__@d3b* Other comprehensive income__
+text @d4 So look for __@d4b a plan to sell__, or a need for cash
+--- @equity
+# What if it owned __@ti4 30% of Fern Farms__?
+[left 38]
+image stake 1:1 w=480
+[right]
+big @g1 Then it could __@g1b influence Fern Farms__
+list plain
+- @g2 In the books: __@g2b its share of the earnings__, // by the equity method
+- @g3 Your evidence: __@g3b* audited financial statements__ // of Fern Farms, and the auditor's report
+```
+
+Next, ask if the price [ti1] even counts. [b0] Say that Polar means to keep its bonds until [b0b] the borrower pays them back. [b1] Then they're [b1b] held to maturity, and they stay in the books at [b1c] amortized cost. That's what Polar paid, adjusted a little each year. [b2] If it may sell them, they're there at [b2b] fair value, and that's Polar's plan. [intent] But [ti2] don't just ask. [c0] To use cost, Polar has to [c0a] want to hold them, and [c0b] be able to. [c1] So read [c1b] the minutes of the meetings where it decides what to buy and sell. [c2] Look at [c2b] what it did with other bonds. [c3] And get its answer [c3b] in writing. [drop] What if the bonds [ti3] fall below what Polar paid? [d1] If it's going to sell them, or has to, the whole drop goes into [d1b] earnings. [d2] If it can wait, only the cash that it doesn't expect to get back goes into [d2b] earnings. [d3] The rest goes into [d3b] other comprehensive income. [d4] So here, too, you look for [d4b] a plan to sell. [equity] And what if Polar owned [ti4] 30% of Fern Farms? [g1] Then it could usually [g1b] influence how Fern is run. [g2] So it would book [g2b] its share of Fern's earnings, by the equity method. [g3] And your evidence wouldn't be a price. It'd be Fern's [g3b] audited financial statements, and the auditor's report on them.
+
 ## Three levels of price (levels)
 
 ```screen
@@ -77,9 +118,9 @@ small @md SEC Office of Inspector General, Report OIG-509, August 31, 2009
 image investment-fair-value-tiers 4:3 w=500
 [right]
 list plain
-- @s1 Level 1 ;; Quoted prices for the identical // item in an active market
-- @s2 Level 2 ;; Observable inputs other than // Level 1 quoted prices
-- @s3 Level 3 ;; @s4 Unobservable inputs // (management's own model)
+- @s1 Level 1 ;; Quoted prices for __@s1b the identical // item__ in an active market
+- @s2 Level 2 ;; __@s2b Other observable inputs__
+- @s3 Level 3 ;; __@s4* Unobservable inputs__: // management's own estimates
 --- @sort
 # Polar Inc. has __@ti2 one of each__
 cards h=250
@@ -101,7 +142,7 @@ table | <Somebody's judgment | <What the auditor does
 - @k3 Level 3 | <A lot | <Test __@k3b* the model__
 ```
 
-Now for the price. The first question is [ti1] where it comes from. [s1] Is this same thing quoted in an active market? If it is, that's level 1. [s2] If it isn't, is the price made from things that you can observe, like trades of something similar, or interest rates? Then it's level 2. [s3] And if somebody had to make their own estimate of what goes in, it's level 3. [s4] Those are called unobservable inputs. [sort] Polar has [ti2] one of each. [c1] The listed shares are [c1b] level 1. [c2] The bonds are priced from trades of similar bonds, so they're [c2b] level 2. [c3] And for Fern Farms, there's only a model, so it's [c3b] level 3. [more] Some aren't as easy to place. [o1] Dealers quote Treasury notes all day, in an active market, so they're [o1b] level 1, too. [o2] A simple swap may be priced from market interest rates, and that's [o2b] level 2. [o3] But if somebody adds [ti4] one important guess, the whole price is [o3b] level 3. [o4] The weakest input that matters [o4b] sets the level for all of it. [risk] Why do the levels matter? Because a higher level takes [ti3] more judgment, and that's where the risk is. [k1] For level 1, you can [k1b] look it up. [k2] For level 2, you ask [k2b] how the price was made. [k3] And for level 3, you test [k3b] the model.
+Now for the price. The first question is [ti1] where it comes from. [s1] Is [s1b] this same thing quoted in an active market? If it is, that's level 1. [s2] If it isn't, is the price made from things that [s2b] you can observe, like trades of something similar, or interest rates? Then it's level 2. [s3] And if somebody had to make their own estimate of what goes in, it's level 3. [s4] Those are called unobservable inputs. [sort] Polar has [ti2] one of each. [c1] The listed shares are [c1b] level 1. [c2] The bonds are priced from trades of similar bonds, so they're [c2b] level 2. [c3] And for Fern Farms, there's only a model, so it's [c3b] level 3. [more] Some aren't as easy to place. [o1] Dealers quote Treasury notes all day, in an active market, so they're [o1b] level 1, too. [o2] A simple swap may be priced from market interest rates, and that's [o2b] level 2. [o3] But if somebody adds [ti4] one important guess, the whole price is [o3b] level 3. [o4] The weakest input that matters [o4b] sets the level for all of it. [risk] Why do the levels matter? Because a higher level takes [ti3] more judgment, and that's where the risk is. [k1] For level 1, you can [k1b] look it up. [k2] For level 2, you ask [k2b] how the price was made. [k3] And for level 3, you test [k3b] the model.
 
 ## Level 1: look it up (one)
 
@@ -120,10 +161,10 @@ chart h=520 x=0..8 y=44..54:2 $ xt="0 December 31, 8 January 8"
 - @d1 line dark 0,48 2,48.4 5,50.2 6,50 7,50.8 8,51
 - @d1 (ring@d1b) dot green 0,48 at=0.25,46.9 ;; $48
 - @d2 (hl@d2b=yellow) dot dark 8,51 at=7.4,52.8 ;; $51
-text @d3 Use __@d3b* the measurement date__
+text @d2c That is __@d2c=yellow $30,000 too much__. Use __@d3b* the measurement date__
 ```
 
-So let's start with the easy one. [ti1] It takes about a minute. [e1] 10,000 shares at $48 is $480,000. [e2] Get the closing price from [e2b] an outside source, and not from Polar. [e3] And do [e3b] the multiplication yourself. [day] But check [ti2] the day. [d1] The shares closed at [d1b] $48 on December 31. [d2] If somebody printed the price on January 8, it'd say [d2b] $51, and that's $30,000 too much. It's a real price, from a good source, for the wrong day. [d3] You always want the price on [d3b] the measurement date.
+So let's start with the easy one. [ti1] It takes about a minute. [e1] 10,000 shares at $48 is $480,000. [e2] Get the closing price from [e2b] an outside source, and not from Polar. [e3] And do [e3b] the multiplication yourself. [day] But check [ti2] the day. [d1] The shares closed at [d1b] $48 on December 31. [d2] If somebody printed the price on January 8, it'd say [d2b] $51, and that's [d2c] $30,000 too much. It's a real price, from a good source, for the wrong day. You always want the price on [d3b] the measurement date.
 
 ## Level 2: a price that somebody sells (two)
 
@@ -230,7 +271,7 @@ chart h=560 x=7..14 y=0..3000000:1000000 $ xt="8 8%, 10 10%, 12.5 12.5%"
 - @v1 (ring@v1b) dot dark 10,2000000 at=10.2,2270000 ;; $2,000,000
 - @v2 (ring@v2b) dot green 12.5,1600000 at=11.2,1330000 ;; $1,600,000
 - @v3 (hl@v3b=yellow) dot dark 8,2500000 at=8.2,2760000 ;; $2,500,000
-text @v4 The discount rate moves, and __@v4b* the cash is the same__
+text @v2c At 12.5%, __@v2c $400,000 is gone__, and __@v4b* the cash is the same__
 --- @sens
 # Work on the one that __@ti3 moves it most__
 stack max=400000 With the lowest cash of the three years
@@ -250,7 +291,7 @@ table Polar Inc.'s choice | <Value goes
 text @x4 One is a choice. All of them // together are __@x4b=yellow* a sign of bias__
 ```
 
-So does that matter? Watch what [ti1] one small change does. [v1] At Polar's 10%, the stake is worth [v1b] $2,000,000. [v2] At 12.5%, it's worth [v2b] $1,600,000. That's $400,000 gone. [v3] And if somebody had picked 8%, it'd be [v3b] $2,500,000. [v4] And [v4b] the cash is the same in all three. [sens] So ask which assumption [ti3] moves the number most. [q1] If you use the lowest cash of the three years, the stake loses $120,000. [q2] If you use the rate that buyers want, it loses $400,000. [q3] So [q3b] the discount rate is where you spend your time. [bias] Then step back, and ask which way [ti2] every choice pushes. [x1] A low discount rate makes the value go [x1b] up. [x2] So does [x2b] a lot of cash in the future, [x3] and so does [x3b] a change to an outside price. [x4] Each one may have a good reason. But if they all go the same way, that's [x4b] a sign of bias.
+So does that matter? Watch what [ti1] one small change does. [v1] At Polar's 10%, the stake is worth [v1b] $2,000,000. [v2] At 12.5%, it's worth [v2b] $1,600,000. That's [v2c] $400,000 gone. [v3] And if somebody had picked 8%, it'd be [v3b] $2,500,000. And [v4b] the cash is the same in all three. [sens] So ask which assumption [ti3] moves the number most. [q1] If you use the lowest cash of the three years, the stake loses $120,000. [q2] If you use the rate that buyers want, it loses $400,000. [q3] So [q3b] the discount rate is where you spend your time. [bias] Then step back, and ask which way [ti2] every choice pushes. [x1] A low discount rate makes the value go [x1b] up. [x2] So does [x2b] a lot of cash in the future, [x3] and so does [x3b] a change to an outside price. [x4] Each one may have a good reason. But if they all go the same way, that's [x4b] a sign of bias.
 
 ## What you can learn by waiting (after)
 
@@ -286,10 +327,12 @@ table What the notes must show | <Level 1 | <Level 2 | <Level 3
 - @f1 The level | <Yes | <Yes | <Yes
 - @f2 How it was valued, and from what | < | <__@f2b Yes__ | <__@f2c Yes__
 - @f3 What changed during the year | < | < | <__@f3b* Yes__
-small @f4 Public business entities: full Level 3 reconciliation. Others: purchases, issues, and transfers in or out.
+list plain
+- @f4 Public company: __@f4b everything__, from opening to closing balance
+- @f5 Others: __@f5b purchases, issues, and transfers__ in or out
 ```
 
-So far, we've used the first of [ti1] three ways to test an estimate. [z1] You test [z1b] how management did it. [z2] You can also make [z2b] your own estimate, and compare. [z3] And you can wait, and see [z3b] what happens after year-end. [z4] It's the same three for a private company and for a public one. [jan] So let's wait. [y1] In January, a farm a lot like Fern is sold, and the price [y1b] fits a rate of 12.5%. That [ti2] tells you something about December, because it's what buyers were really paying. [y2] The books say $2,000,000. [y3] The evidence says $1,600,000. [y4] So you ask Polar to correct [y4b] $400,000. [feb] Then in February, the whole market falls. Is December's price wrong now? [ti3] No. [o1] That came later, so it doesn't change [o1b] December's price. [o2] If it's big enough, Polar may have to add [o2b] a disclosure. [o3] But you judge what it was worth on that day, and you don't have to [o3b] predict what comes next. [notes] Last, [ti4] read the notes. [f1] They give the level of each class of investments. [f2] For [f2b] levels 2 [f2c] and 3, they say how it was valued, and from what. [f3] And for [f3b] level 3, they show what changed during the year. [f4] Public business entities give a full opening-to-closing reconciliation, while other entities disclose purchases, issues, and transfers into and out of level 3.
+So far, we've used the first of [ti1] three ways to test an estimate. [z1] You test [z1b] how management did it. [z2] You can also make [z2b] your own estimate, and compare. [z3] And you can wait, and see [z3b] what happens after year-end. [z4] It's the same three for a private company and for a public one. [jan] So let's wait. [y1] In January, a farm a lot like Fern is sold, and the price [y1b] fits a rate of 12.5%. That [ti2] tells you something about December, because it's what buyers were really paying. [y2] The books say $2,000,000. [y3] The evidence says $1,600,000. [y4] So you ask Polar to correct [y4b] $400,000. [feb] Then in February, the whole market falls. Is December's price wrong now? [ti3] No. [o1] That came later, so it doesn't change [o1b] December's price. [o2] If it's big enough, Polar may have to add [o2b] a disclosure. [o3] But you judge what it was worth on that day, and you don't have to [o3b] predict what comes next. [notes] Last, [ti4] read the notes. [f1] They give the level of each class of investments. [f2] For [f2b] levels 2 [f2c] and 3, they say how it was valued, and from what. [f3] And for [f3b] level 3, they show what changed during the year. [f4] A public company shows [f4b] all of it, from the opening balance to the closing one. [f5] Others only show [f5b] what they bought or issued, and what moved into or out of level 3.
 
 ## Match the work to the price (recap)
 

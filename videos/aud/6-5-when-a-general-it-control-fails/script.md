@@ -26,7 +26,7 @@ logo foot-locker
 [left 38]
 image shoe-store 1:1 w=490
 [right]
-big @chn It bought WSS, a chain of shoe stores
+big @chn In 2021, it bought WSS, // a chain of shoe stores
 list
 - (x@w1) @w1 Who can __@w1+0.4=yellow get into the systems__
 - (x@w2) @w2 How __@w2+0.4=yellow the programs change__
@@ -227,7 +227,9 @@ table The guest in August | Amount
 - @k1 Billed, says the booking system | ((@k1+0.8=black $480))
 - @k2 Paid, says the card company | ((@k2+0.8 $480))
 - @k3 What it should have been | @k3b ((@k3b=yellow $360))
-text @k4 The two agree, and __@k4+0.5=yellow both are too high__
+list
+- (v@k4) @k4 It shows that __@k4+0.9 the money came in__
+- (x@k5) @k5 Not that __@k5+0.4=yellow the bill was right__
 --- @itm
 # What __@ti4 would have caught it__?
 [left 38]
@@ -241,7 +243,7 @@ list numbers
 text @m4 At Cave Bear Hotels, __@m4+0.4=yellow nobody does this__
 ```
 
-The next thing to ask is if another control covers the same risk. [q1] There are [ti1] two questions to ask about it. First, do its facts come from somewhere else? [q1n] If they don't, it's in doubt, too. [q2] And second, does it cover the same risk? [q2n] If it doesn't, it isn't enough. [q3] If it passes both, you test it, and you can rely on it. Let's try two. [dis] Each hotel's manager [d1] reads a list of large discounts, every day. That sounds good. But [d2] [ti2] the booking system prints that list. [d3] So it fails the first question. [crd] The head office also compares card payments with the card company's statement. That paper [ti3] comes from outside. But look at our guest in August. [k1] The system billed $480, [k2] and the guest paid $480. They agree. [k3] And the right bill was [k3b] $360. [k4] So this control shows that the money came in, not that the bill was right. It fails the second question. [itm] What [ti4] would've caught it? [m1] Somebody else in {IT|I T} who takes the log every month, [m2] looks for the signed request behind each change, [m3] and asks about the ones that have none. [m4] But nobody at Cave Bear does that.
+The next thing to ask is if another control covers the same risk. [q1] There are [ti1] two questions to ask about it. First, do its facts come from somewhere else? [q1n] If they don't, it's in doubt, too. [q2] And second, does it cover the same risk? [q2n] If it doesn't, it isn't enough. [q3] If it passes both, you test it, and you can rely on it. Let's try two. [dis] Each hotel's manager [d1] reads a list of large discounts, every day. That sounds good. But [d2] [ti2] the booking system prints that list. [d3] So it fails the first question. [crd] The head office also compares card payments with the card company's statement. That paper [ti3] comes from outside. But look at our guest in August. [k1] The system billed $480, [k2] and the guest paid $480. They agree. [k3] And the right bill was [k3b] $360. [k4] So this control shows that the money came in, [k5] and not that the bill was right. It fails the second question. [itm] What [ti4] would've caught it? [m1] Somebody else in {IT|I T} who takes the log every month, [m2] looks for the signed request behind each change, [m3] and asks about the ones that have none. [m4] But nobody at Cave Bear does that.
 
 ## Test the numbers themselves (numbers)
 
@@ -306,8 +308,8 @@ text @mw A big mistake is reasonably possible, so it is // __@mw+2.2=yellow* a m
 --- @tel
 # What comes next depends on __@ti3 the company__
 table | Cave Bear Hotels // (AICPA) | A public company // (PCAOB, integrated audit)
-- @w1 We tell them | __@w1+0.6 In writing__ | In writing
-- @w2 Opinion on controls | None | __@w2+1.2=yellow Adverse__
+- @w1 We tell them | __@w1+1.2 In writing__ | In writing
+- @w2 Opinion on controls | @w2 __@w2+0.4 None__ | @w2b __@w2c=yellow Adverse__
 - @w3 Opinion on the statements | __@w3+1.0 Can be clean__ | @w4 __@w4+1.2* Can be clean__
 --- @fix
 # A fix in October __@ti4=yellow does not reach back__
@@ -316,13 +318,13 @@ timeline 0..12 pad=0
 - @fix 6 July 1 ;; Nat's change
 - @fix 9 October 1 ;; Corrected, and __@f1 approval needed__
 - @fix span gray 0..6 The first version works
-- @f3 span gray 6..9 Still tested manually
+- @f3 span gray 6..9 Still extra work
 - @f2 span green 9..12 The fix helps
-text @f4 Public company ICFR opinion: a fix counts as of December 31 // only if it runs __@f5* long enough to test__
-small @f4 ICFR: internal control over financial reporting
+text @f4 A public company's opinion on controls // is __@asof as of year-end__, here December 31
+text @f6 So a fix can count, if it runs __@f5* long enough to test__
 ```
 
-Last question. How serious is this? [s1] We found $48,000, [s2] and our materiality is $200,000. So is it small? [ti1] No, not for that reason. [s3] You judge a weak control by what could happen, and not only by what did. [chn] So [ti2] follow it to the numbers. [v1] Nobody approves the changes. [v2] So the program that works out every bill could be wrong. [v3] And behind those bills is $9 million of revenue. [mw] A material misstatement is reasonably possible, and that makes this a material weakness. [tel] What comes next [ti3] depends on the company. [w1] We tell Cave Bear about it, in writing. [w2] There's no opinion on its controls. In an integrated audit of a public company, there is, and with a material weakness at year-end, it's adverse. [w3] The opinion on the statements can still be clean, once the mistakes are corrected, and we have enough evidence. [w4] That's how Foot Locker got one of each. [fix] And what if Cave Bear corrects the program on October 1, [f1] and from then on, every change needs approval? [f2] That helps from October on. [f3] But it [ti4] doesn't reach back. The bills from July through September still need the extra work. [f4] For a public company's opinion on internal control over financial reporting as of December 31, a fix by October can clear the material weakness, but only if the remediated control operates [f5] long enough before year-end for the auditor to test it.
+Last question. How serious is this? [s1] We found $48,000, [s2] and our materiality is $200,000. So is it small? [ti1] No, not for that reason. [s3] You judge a weak control by what could happen, and not only by what did. [chn] So [ti2] follow it to the numbers. [v1] Nobody approves the changes. [v2] So the program that works out every bill could be wrong. [v3] And behind those bills is $9 million of revenue. [mw] A material misstatement is reasonably possible, and that makes this a material weakness. [tel] What comes next [ti3] depends on the company. [w1] We tell Cave Bear about it, in writing. [w2] There's no opinion on its controls. [w2b] In an integrated audit of a public company, there is one. And with a material weakness at year-end, [w2c] it's adverse. [w3] The opinion on the statements can still be clean, once the mistakes are corrected, and we have enough evidence. [w4] That's how Foot Locker got one of each. [fix] And what if Cave Bear corrects the program on October 1, [f1] and from then on, every change needs approval? [f2] That helps from October on. [f3] But it [ti4] doesn't reach back. The bills from July through September still need the extra work. [f4] At a public company, the opinion on controls is [asof] as of year-end, here December 31. [f6] So a fix in October can count, if the new control runs [f5] long enough before then for the auditor to test it.
 
 ## Recap (recap)
 

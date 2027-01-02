@@ -101,6 +101,7 @@ svg h=478 w=810
 [right]
 note @wha What it is for ;; __@wha+0.4* Sales that are on one side__, and not on the other
 note @det What kind it is ;; __@det+0.3* Detective__: it finds // a mistake after it happens
+text @pvt Preventive: __@pvt+1 stops it first__
 --- @wlk
 # Does the design __@wlk+0.4 hold up__?
 table Seven things | What we found
@@ -110,11 +111,12 @@ table Seven things | What we found
 - @k4 Person | The controller __@k4+0.6* did not prepare it__
 - @k5 Information, and follow-up | From the ledger, and __@k5+1.4* every difference is explained__
 --- @sgn
-# Is __@sgn+0.3 a signature__ enough?
+# Control one: is it __@sgn+0.3 in use__?
 [left 38]
 image careless 1:1 w=500
 [right]
 list plain
+- @sg2 The controller signed it. __@sg2+0.9 Is that enough__?
 - @smp You can sign a page // __@smp+0.4=yellow* without reading it__
 - @wdy So ask, "What did you look at?"
 - @lst "Can you show me the __@lst+0.4* last difference__ you found?"
@@ -129,7 +131,7 @@ list plain
 - @vd3 So it is __@vd3+0.3* implemented__
 ```
 
-Now, three controls at one client, Bear Co. It sells [tnt] tents and sleeping bags. [prv] It's a private company, [six] it sells to about 600 stores, and [mtr] materiality is $400,000. Here's the first control. [evm] Every month, somebody adds up [g1] what all of the customers owe, and compares it with the ledger. [g2] For October, there's no difference. [g3] It was prepared on November 4, and the controller signed it on November 7. [wha] It's for sales that got onto one side, and not the other. [det] And it's a detective control. It finds a mistake after it happens. A preventive one stops it first. [wlk] So does the design hold up? [k1] It covers every customer. [k2] It shows any difference, even a small one. [k3] It's done four days after the month ends. [k4] The controller didn't prepare it, and [k5] every difference gets explained. That's a good design. Is it in use? We have October's, and it's signed. [sgn] But is a signature enough? [smp] You can sign a page without reading it. [wdy] So ask the controller, "What did you look at?" [lst] And, "Can you show me the last difference you found?" [ver] So control one is good. [vd1] It covers every customer, and [vd2] the controller showed us how it's done. [vd3] In the words of the rules, it's implemented.
+Now, three controls at one client, Bear Co. It sells [tnt] tents and sleeping bags. [prv] It's a private company, [six] it sells to about 600 stores, and [mtr] materiality is $400,000. Here's the first control. [evm] Every month, somebody adds up [g1] what all of the customers owe, and compares it with the ledger. [g2] For October, there's no difference. [g3] It was prepared on November 4, and the controller signed it on November 7. [wha] It's for sales that got onto one side, and not the other. [det] And it's a detective control. It finds a mistake after it happens. [pvt] A preventive one stops it first. [wlk] So does the design hold up? [k1] It covers every customer. [k2] It shows any difference, even a small one. [k3] It's done four days after the month ends. [k4] The controller didn't prepare it, and [k5] every difference gets explained. That's a good design. [sgn] So is it in use? We have October's, and it's signed. [sg2] But is a signature enough? [smp] You can sign a page without reading it. [wdy] So ask the controller, "What did you look at?" [lst] And, "Can you show me the last difference you found?" [ver] So control one is good. [vd1] It covers every customer, and [vd2] the controller showed us how it's done. [vd3] In the words of the rules, it's implemented.
 
 ## Control two: small credits (bad)
 
@@ -142,6 +144,7 @@ list plain
 - @ret A store sends back a tent, // and __@ret+1 a clerk gives it a credit__
 - @ovr Over $2,500, __@ovr+1.4* the sales manager__ has to approve it
 - @und For $2,500 or less, __@und+1.2=yellow* nobody does__
+- @stp It is in use: the system __@stp+0.8 stops every big one__
 - @gpt So __@gpt+0.3* what gets past it__?
 --- @add
 # Small credits __@add+0.5 add up__
@@ -187,7 +190,7 @@ note @nmm No past period was __@nmm+1.4* materially misstated__ ;; So you can ha
 small Macy's, Inc., Form 8-K, December 11, 2024
 ```
 
-Control two is about credits. [ret] When a store sends back a tent, a clerk gives it a credit, so [pls] it owes less. [ovr] If the credit is over $2,500, the sales manager has to approve it. [und] If it's $2,500 or less, nobody does. It's in use, because the system stops every big one. But the design comes first. [gpt] So what gets past it? [add] Look at how the small ones add up. [tot] Through October, the clerks gave $1,236,000 of credits. [bgr] The manager approved $393,700 of that. [sml] Nobody approved the other $842,300. [mat] And materiality is $400,000, so [dbl] that's more than twice as much. [sam] It gets worse. The same clerks can [adr] change a customer's address, and [lim] a customer's credit limit, and [log] nobody reads the list of changes. [ano] Before you decide, [ano2] ask if another control covers the same risk. [nto] Here, there isn't one. So control two is [bdd] a bad design. [rgt] Everybody followed the rules, and [cnt] the control still can't do its job. [mcy] This happens to big companies, too. In 2024, Macy's found that one employee had [mcy2] hidden [mil] about $151 million of delivery expenses, over [alm] almost three years. [wea] It said that it had a material weakness, because the design, [quo] quote, "did not consider the potential for employee circumvention." That means that somebody could go around it. [nmm] And Macy's said that no past period was materially misstated. [wmm] So you can have a material weakness without a material misstatement.
+Control two is about credits. [ret] When a store sends back a tent, a clerk gives it a credit, so [pls] it owes less. [ovr] If the credit is over $2,500, the sales manager has to approve it. [und] If it's $2,500 or less, nobody does. [stp] It's in use, because the system stops every big one. But the design comes first. [gpt] So what gets past it? [add] Look at how the small ones add up. [tot] Through October, the clerks gave $1,236,000 of credits. [bgr] The manager approved $393,700 of that. [sml] Nobody approved the other $842,300. [mat] And materiality is $400,000, so [dbl] that's more than twice as much. [sam] It gets worse. The same clerks can [adr] change a customer's address, and [lim] a customer's credit limit, and [log] nobody reads the list of changes. [ano] Before you decide, [ano2] ask if another control covers the same risk. [nto] Here, there isn't one. So control two is [bdd] a bad design. [rgt] Everybody followed the rules, and [cnt] the control still can't do its job. [mcy] This happens to big companies, too. In 2024, Macy's found that one employee had [mcy2] hidden [mil] about $151 million of delivery expenses, over [alm] almost three years. [wea] It said that it had a material weakness, because the design, [quo] quote, "did not consider the potential for employee circumvention." That means that somebody could go around it. [nmm] And Macy's said that no past period was materially misstated. [wmm] So you can have a material weakness without a material misstatement.
 
 ## Control three: the daily report (idle)
 
@@ -221,7 +224,8 @@ text @gdn A good design, and __@niu+0.2=yellow* nobody is doing it__
 logo unitedhealth-group
 note @pol What its parent's policy said ;; "policies __@pol+0.9=line require MFA__ on external-facing applications"
 note @por What Change Healthcare's system had ;; "The portal __@por+0.5=line* did not have multi-factor authentication__."
-text @seq Asking for the policy __@seq+0.6=yellow* would not have found it__. Look at the system
+text @seq Asking for the policy __@seq+0.6=yellow* would not have found it__
+text @lks You have to __@lks+0.6* look at the system__
 small UnitedHealth Group, testimony and written answers, U.S. Senate Committee on Finance, 2024
 --- @pvr
 # What tells you that it is __@pvr+0.4 in use__?
@@ -236,7 +240,7 @@ buckets h=190
   - @yep+1.4 (v) Do it again yourself
 ```
 
-Control three is a report. Every morning, it lists [rpt] what was shipped, and never billed. A supervisor clears every line, and initials it. [gdd] That's a good design. It covers every shipment, every day. So we ask to see the last few. [l1] There are initials on August 19, 20, and 21. [l2] On August 24, there's nothing. [l3] And there's been nothing since. The supervisor left, and nobody told the new one. [opn] When we run the report ourselves, there are [fsx] 46 shipments on it, [dlr] for $212,450. [gdn] So it's a good design, and it's [niu] not in use. [chc] Here's one from the news. In 2024, criminals broke into Change Healthcare, which handles medical claims. [pol] Its parent company said that its policy called for {MFA|M F A}, a second step when you sign in. [por] This system didn't have it. That's about security, not financial reporting, but it's the same lesson. [seq] If you'd asked for the policy, you would have seen a good control. You have to look at the system. [pvr] So how do you know that a control is in use? [nop] The policy manual isn't enough, and neither is "yes, we do that." [yep] Inspect the last one, watch somebody do it, or do it again yourself.
+Control three is a report. Every morning, it lists [rpt] what was shipped, and never billed. A supervisor clears every line, and initials it. [gdd] That's a good design. It covers every shipment, every day. So we ask to see the last few. [l1] There are initials on August 19, 20, and 21. [l2] On August 24, there's nothing. [l3] And there's been nothing since. The supervisor left, and nobody told the new one. [opn] When we run the report ourselves, there are [fsx] 46 shipments on it, [dlr] for $212,450. [gdn] So it's a good design, and it's [niu] not in use. [chc] Here's one from the news. In 2024, criminals broke into Change Healthcare, which handles medical claims. [pol] Its parent company said that its policy called for {MFA|M F A}, a second step when you sign in. [por] This system didn't have it. That's about security, not financial reporting, but the lesson's the same. [seq] If you'd asked for the policy, you would have seen a good control. [lks] You have to look at the system. [pvr] So how do you know that a control is in use? [nop] The policy manual isn't enough, and neither is "yes, we do that." [yep] Inspect the last one, watch somebody do it, or do it again yourself.
 
 ## What do you do when it fails? (fails)
 
@@ -268,12 +272,14 @@ So what do you do when a control fails? First, name it. There are two kinds of [
 # In use is not the same as __@wrk working all year__
 table | In use? | Working all year?
 - @c1 When | __@c1+0.4* Every audit__ | When you __@c2+0.3* rely on it__
-- @c3 How much | __@c3+0.2* One__ is usually enough | __@c4+0.2* A sample__, from the whole year
+- @c3 How much | __@c3+0.2* One__ is usually enough | If a person does it, __@c4+0.2* a sample__ from the whole year
 --- @eqx
 # Good, in use, and __@eqx+1.4=yellow it stopped working__
 logo equifax
-note @eq2 About __@eq2+0.2* 10 months__ ;; How long the certificate had been expired before the break-in
-text @eq3 "the expired certificate __@eq3+0.7=line* prevented that tool from performing its intended function__ of detecting malicious traffic"
+note @eq1 Before the break-in in 2017 ;; The tool was __@eq1+0.5* there, and turned on__
+note @eq2 A certificate that it needed ;; Expired for about __@eq2+1.4=yellow* 10 months__
+text @eq3 "the expired certificate __@eq3+0.7=line* prevented that tool from performing its intended function__"
+text @eq4 A deficiency __@eq4+0.4* in operation__
 small Cybersecurity case; U.S. GAO report GAO-18-559, August 2018
 --- @pbc
 # In a public company, look at __@lsd the last day__
@@ -293,7 +299,7 @@ text @cln The opinion on its controls can be __@cln+0.8* unqualified__
 text @jan But the audit of the numbers __@jan+0.8=yellow* still covers January to July__
 ```
 
-One more thing. A control that's in use today isn't the same as one that was [wrk] working all year. [c1] You check that it's in use in every audit, and [c3] looking at one is usually enough. [c2] You test if it worked all year when you want to rely on it, and [c4] that takes a sample from the whole year. [eqx] Before its break-in in 2017, Equifax had a tool that looked for attacks. It was there, and it was turned on. [eq2] But a certificate that it needed had expired, about 10 months before. [eq3] So the tool couldn't see what it was supposed to see. That was a cybersecurity failure illustrating weak implementation and operation rather than a financial-statement misstatement case, and it shows why a control has to keep working. [pbc] In a public company, the auditor may also give an opinion on the controls, and it's about [lsd] the last day of the year. [adv] If there's a material weakness on that day, the opinion is adverse. [unq] If there isn't one, it can be unqualified. [wkn] So say there's a material weakness from January to July, and [fxd] the company fixes it on August 1. [fxg] We test the new control, and it works. [ops] On December 31, the weakness is gone, so [cln] the opinion on controls can be unqualified. [jan] But the audit of the numbers still covers January to July.
+One more thing. A control that's in use today isn't the same as one that was [wrk] working all year. [c1] You check that it's in use in every audit, and [c3] looking at one is usually enough. [c2] You test if it worked all year when you want to rely on it. If a person does the control, [c4] that takes a sample from the whole year. [eqx] Before its break-in in 2017, Equifax had a tool that looked for attacks. [eq1] It was there, and it was turned on. [eq2] But a certificate that it needed had expired, about 10 months before. [eq3] So the tool couldn't see what it was supposed to see. That's about security again, but [eq4] it's a deficiency in operation. The design was good, and the control stopped working. [pbc] In a public company, the auditor may also give an opinion on the controls, and it's about [lsd] the last day of the year. [adv] If there's a material weakness on that day, the opinion is adverse. [unq] If there isn't one, it can be unqualified. [wkn] So say there's a material weakness from January to July, and [fxd] the company fixes it on August 1. [fxg] We test the new control, and it works. [ops] On December 31, the weakness is gone, so [cln] the opinion on controls can be unqualified. [jan] But the audit of the numbers still covers January to July.
 
 ## Write down why (write)
 

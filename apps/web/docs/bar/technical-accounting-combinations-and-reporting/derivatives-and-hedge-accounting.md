@@ -27,6 +27,8 @@ If any one is missing, the contract is not a derivative. A plain purchase of 1,0
 
 Some contracts meet the definition but are **excluded** from ASC 815. The most commonly tested exclusion is **normal purchases and normal sales**: a contract to buy or sell something the entity will take or make delivery of in the normal course of business, such as a manufacturer's fixed-price contract to buy raw materials it will use. Others include certain insurance contracts and contracts indexed to the entity's own stock and classified in equity.
 
+The normal purchases exclusion has to be earned. The entity must expect to take physical delivery, in amounts that it will use or sell in the normal course of business, and it must document why the contract qualifies. Suppose Kodiak Corp. agrees to buy copper in March at \$4.00 a pound twice: in a forward contract with a bank, which will be settled in cash, and in an order with a supplier, which will deliver 100,000 pounds to Kodiak's factory. Each contract is for 100,000 pounds. At December 31, copper sells for \$4.30. The forward is an asset of 100,000 × \$0.30 = \$30,000, with the gain in earnings. The documented order has the same price and the same quantity, but Kodiak records nothing until the copper arrives, and then records it at \$400,000, the price it pays.
+
 :::note[2027 update: ASU 2025-07 scope exception]
 
 ASU 2025-07 (eligible for testing starting January 1, 2027) adds a scope exception for contracts that are not exchange-traded and whose underlying is based on **operations or activities specific to one of the parties**. Examples are payments tied to a party's EBITDA or net income, or to an event such as obtaining regulatory approval, reaching a product development milestone, or meeting a greenhouse gas emissions target. The exception does **not** cover underlyings based on a market rate, price, or index; on the price or performance of a party's financial asset or liability; contracts on the entity's own equity; or call and put options on debt.
@@ -551,6 +553,36 @@ stack max=80000 Swap: a $58,000 rise
 
 </MultipleChoice>
 
+### Hedging a Firm Commitment {/* #hedging-a-firm-commitment */}
+
+<Picture name="handshake" />
+
+A **firm commitment** is a binding agreement with an unrelated party that fixes the quantity, the price, and the date, with a penalty large enough to make it probable that both sides will perform. An ordinary purchase or sales order like this is not on the books until somebody performs. In a fair value hedge, though, the hedged item's change in value is recognized, so part of the order goes on the balance sheet.
+
+On October 1, Year 1, Grizzly Inc. signs an order to sell boats to a customer in France next year, at a fixed price in euros that is worth \$1,000,000 at the forward rate. On the same day, it signs a forward contract to sell those euros to its bank and designates it as a fair value hedge of the order. By December 31, the euro has fallen. The forward has gained \$40,000, and the order is worth \$40,000 less in dollars:
+
+```journal
+Dec 31, Year 1
+Dr. Forward Contract[a] 40,000
+Cr. Gain on Forward Contract[g] 40,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Loss on Firm Commitment[lo] 40,000
+Cr. Firm Commitment[l] 40,000
+```
+
+The two cancel in earnings. If the euro does not move again, the boats bring in only \$960,000 in Year 2, but the \$40,000 liability is removed at the same time and added to sales, so Grizzly reports the \$1,000,000 that it planned for.
+
+What the forward protects, and whether Grizzly wrote it down, decides where the same \$40,000 gain goes:
+
+| The forward protects | Effect on Year 1 net income | Sales in Year 2 |
+| --- | ---: | ---: |
+| A signed order, documented (fair value hedge) | \$0 | \$1,000,000 |
+| Sales that are probable, documented (cash flow hedge) | \$0, with \$40,000 in OCI | \$1,000,000 |
+| Either one, with no documentation | \$40,000 | \$960,000 |
+
 ---
 
 ## Cash Flow Hedges {/* #cash-flow-hedges */}
@@ -704,6 +736,72 @@ stack max=180000 Year 2, SOFR at 5%
 
 </MultipleChoice>
 
+### Example: A Loan Hedged for Three Years {/* #example-a-loan-hedged-for-three-years */}
+
+<Picture name="floating-rate-buoy" />
+
+Over a longer hedge, the swap can change sides, and the order of the entries starts to matter. On January 1, Year 1, Bear Ferries Inc. borrows \$3,000,000 for 3 years at SOFR + 2%, with interest paid each December 31. It designates a swap on the same amount and dates as a cash flow hedge: it pays 3% fixed and receives SOFR. SOFR is set at the start of each year, at 3% for Year 1, 5% for Year 2, and 2% for Year 3. The swap's net settlements are therefore nothing in Year 1, \$3,000,000 × (5% - 3%) = \$60,000 received in Year 2, and \$3,000,000 × (3% - 2%) = \$30,000 paid in Year 3.
+
+At December 31, Year 1, with SOFR at 5%, the swap promises \$60,000 in each of the next two years, worth about \$112,000 today, so Bear Ferries records an asset and OCI of \$112,000. Year 2 then takes three entries, in this order:
+
+1. **The new value, before the cash.** SOFR drops to 2%. The swap is now worth the \$60,000 about to come in, less \$29,000 for the \$30,000 that Bear Ferries will pay in a year, or \$31,000. The fall from \$112,000 to \$31,000 is a loss of **\$81,000** in OCI.
+
+   ```journal
+   Dec 31, Year 2
+   Dr. Other Comprehensive Income[oci] 81,000
+   Cr. Interest Rate Swap[a] 81,000
+   ```
+
+2. **The cash, against the swap.** The \$60,000 was already part of the swap's value, so it is not a new gain. It leaves the swap at \$31,000 - \$60,000 = -\$29,000, a **liability**.
+
+   ```journal
+   Dec 31, Year 2
+   Dr. Cash[a] 60,000
+   Cr. Interest Rate Swap[a] 60,000
+   ```
+
+3. **The reclassification.** Year 2's interest is now an expense, so Year 2's part of the gain leaves AOCI.
+
+   ```journal
+   Dec 31, Year 2
+   Dr. Other Comprehensive Income[oci] 60,000
+   Cr. Interest Expense[x] 60,000
+   ```
+
+In Year 3, the swap loses its last \$1,000, Bear Ferries pays the \$30,000, and the loss is reclassified as an addition to interest expense:
+
+| | Year 1 | Year 2 | Year 3 |
+| --- | ---: | ---: | ---: |
+| Interest on the loan, at SOFR + 2% | \$150,000 | \$210,000 | \$120,000 |
+| Reclassified from AOCI | 0 | (60,000) | 30,000 |
+| **Interest expense** | **\$150,000** | **\$150,000** | **\$150,000** |
+| Change in the swap's value, to OCI | \$112,000 | (\$81,000) | (\$1,000) |
+| OCI for the year | \$112,000 | (\$141,000) | \$29,000 |
+| Swap and AOCI at year-end | \$112,000 | (\$29,000) | \$0 |
+
+Interest expense is 5% of the loan every year: the 3% that the swap fixes, plus the 2% that it does not touch. OCI is the year's change, and AOCI is the balance. In a hedge like this one, whose terms all match, AOCI equals the swap's fair value at every year-end, so a difference means that an entry is missing.
+
+Without hedge accounting, the changes in the swap's value would go straight to earnings. Year 1 would show a cost of \$150,000 - \$112,000 = \$38,000, Year 2 \$210,000 + \$81,000 = \$291,000, and Year 3 \$120,000 + \$1,000 = \$121,000. Both ways, the three years add up to \$450,000:
+
+```drawing
+id: FIG-BAR-01524
+# Hedge accounting moves the cost, not the total
+text: What the loan costs in earnings each year. Without hedge accounting, $38,000 in Year 1, $291,000 in Year 2, and $121,000 in Year 3. With it, $150,000 in each year. Both add up to $450,000.
+slide: bar/11.5/flat
+columns h=400 $
+- (legend) dark Without hedge accounting
+- (legend) green With it
+- Year 1 | 38000 | 150000
+- Year 2 | 291000 | 150000
+- Year 3 | 121000 | 150000
+[phone]
+table | Without | With
+- Year 1 | $38,000 | __$150,000__
+- Year 2 | 291,000 | __150,000__
+- Year 3 | 121,000 | __150,000__
+- (total) Total | $450,000 | $450,000
+```
+
 ### Comparing the Two Interest Rate Swap Hedges {/* #comparing-the-two-interest-rate-swap-hedges */}
 
 | Feature | Fair value hedge | Cash flow hedge |
@@ -721,7 +819,24 @@ stack max=180000 Year 2, SOFR at 5%
 
 Many cash flow hedges protect the price of something the entity has not bought yet, such as fuel, copper, or a machine priced in a foreign currency. The derivative's gains and losses wait in AOCI, as in any cash flow hedge, but buying the asset does not itself affect earnings. The asset affects earnings later, so that is when the amount in AOCI is reclassified: into cost of goods sold as the inventory made with the materials is sold, or into depreciation expense as a machine is depreciated. Under U.S. GAAP, the amount in AOCI does not adjust the asset's cost. The asset is recorded at the price actually paid.
 
-For example, Panda Industries expects to buy 500,000 pounds of copper in March, Year 2, and designates a forward contract to buy copper at \$4.00 a pound as a cash flow hedge. By the purchase date, copper costs \$4.20, so the forward has a \$100,000 gain in AOCI, which Panda receives in cash when it settles the forward. Panda records the copper at the \$2,100,000 it pays:
+For example, Panda Industries expects to buy 500,000 pounds of copper in March, Year 2, and designates a forward contract to buy copper at \$4.00 a pound as a cash flow hedge. At December 31, Year 1, copper costs \$4.10, and the forward is worth 500,000 × \$0.10 = \$50,000. Panda has not bought any copper, so the gain skips earnings:
+
+```journal
+Dec 31, Year 1
+Dr. Forward Contract[a] 50,000
+Cr. Other Comprehensive Income[oci] 50,000
+```
+
+By the purchase date, copper costs \$4.20. The forward has gained another \$50,000, and Panda settles it for \$100,000 in cash, which leaves a \$100,000 gain in AOCI:
+
+```journal
+Mar 15, Year 2
+Dr. Cash[a] 100,000
+Cr. Forward Contract[a] 50,000
+Cr. Other Comprehensive Income[oci] 50,000
+```
+
+Panda records the copper at the \$2,100,000 it pays:
 
 ```journal
 Mar 15, Year 2
@@ -743,11 +858,23 @@ The copper in cost of goods sold, \$1,260,000 less the \$60,000 reclassified, co
 id: FIG-BAR-00153
 # The gain waits until the copper is sold
 text: Panda Industries has a $100,000 gain on its forward contract. By the end of Year 2, it has sold the products that used 60% of the copper, so $60,000 lowers cost of goods sold. The other $40,000 waits in accumulated other comprehensive income.
-slide: bar/11.10/copper/3
+slide: bar/11.10/copper/4
 stack max=100000 The forward's gain: $100,000
 - green 60000 $60,000 ;; Lowers cost of // goods sold in Year 2
 - gray 40000 $40,000 ;; Waits in AOCI // with the unsold copper
 ```
+
+The hedge works the same way when the price falls. At \$3.90 a pound in March, Panda would pay only \$1,950,000 for the copper but lose \$50,000 on the forward. The loss would wait in AOCI and later raise cost of goods sold, so the copper would again cost \$2,000,000 in all, or \$4.00 a pound. Without hedge accounting, the changes in the forward's value would go straight to earnings: \$50,000 of gain in Year 1, before Panda had any copper, and \$50,000 more in Year 2, whether or not the copper was sold.
+
+A machine waits longer. Suppose Grizzly Inc. expects to buy a machine for €600,000 and designates a forward contract to buy euros at \$1.10 as a cash flow hedge. On January 1, Year 2, a euro costs \$1.16, so Grizzly records the machine at the €600,000 × \$1.16 = \$696,000 it pays and has a \$36,000 gain in AOCI. Over a 6-year life with no salvage value:
+
+| Year 2 | Machine | Gain in AOCI |
+| --- | ---: | ---: |
+| January 1 | \$696,000 | \$36,000 |
+| One year of 6 | (116,000) | (6,000) |
+| **December 31** | **\$580,000** | **\$30,000** |
+
+The \$6,000 is reclassified to depreciation expense, which comes to \$116,000 - \$6,000 = \$110,000. That is one sixth of €600,000 × \$1.10 = \$660,000, the price Grizzly locked in.
 
 <MultipleChoice id="MCQ-BAR-00718">
 
@@ -853,6 +980,16 @@ columns h=400 $ stacked
 - December 31, // wheat at $6.10 | 4000 | 10000
 ```
 
+Now suppose that an option is a hedge. On October 1, Year 1, Bear Co. pays \$18,000 for an option to buy 150,000 pounds of coffee at \$3.00, the current price, any time in the next 6 months. It designates the option's intrinsic value as a cash flow hedge of a purchase it expects to make in March. At December 31, coffee sells for \$3.20, and the option is worth \$38,000: \$30,000 of intrinsic value and \$8,000 of time value.
+
+| Change since October 1 | Amount | Goes to |
+| --- | ---: | --- |
+| Increase in intrinsic value | \$30,000 | OCI, until the coffee affects earnings |
+| Three of six months of the initial time value | (9,000) | Earnings |
+| The rest of the fall in time value, \$10,000 - \$9,000 | (1,000) | OCI |
+
+The \$18,000 is the cost of being protected for 6 months, so spreading it charges earnings \$3,000 a month, however the market values the option along the way.
+
 <MultipleChoice id="MCQ-BAR-00720">
 
 On October 1, Year 1, Panda Industries pays \$12,000 for a put option to sell 100,000 bushels of corn at \$4.50 a bushel on March 31, Year 2, when corn sells for \$4.50 a bushel. Panda does not designate the option as a hedge. At December 31, Year 1, corn sells for \$4.30 a bushel, and the option's fair value is \$26,000. What amount should Panda report as a gain on the option in its Year 1 income statement?
@@ -918,6 +1055,28 @@ Hedge accounting stops **prospectively** when the derivative expires or is sold 
 - **Cash flow hedge.** The amount in AOCI generally **stays there** and is reclassified when the forecasted transaction affects earnings. The exception: if it becomes **probable that the forecasted transaction will not occur** (by the end of the originally specified period or within two months after), the AOCI amount is reclassified to earnings **immediately**.
 
 A delay alone does not trigger that exception. If a forecasted purchase slips a month past the documented period but is still expected within the two months that follow, the gain or loss stays in AOCI until the purchase affects earnings. Removing the designation works the same way: hedge accounting stops, but the amount already in AOCI waits for the hedged transaction.
+
+Between "probable" and "probable not to occur" there is a middle ground. If the purchase is no longer probable but still might happen, hedge accounting stops, since a hedged forecasted transaction has to be probable, but the amount already in AOCI stays there. Only the last row of this table reaches earnings at once:
+
+| What happened to the purchase | Amount in AOCI |
+| --- | --- |
+| It is a month late | Stays |
+| The entity removes the designation and still expects to buy | Stays |
+| It is no longer probable, but it still might happen | Stays, though hedge accounting stops |
+| It is probable that it will not occur | To earnings immediately |
+
+For example, if Panda had dropped the product that needed the copper on December 31, Year 1, and no longer expected to buy any, the \$50,000 gain in AOCI would go to earnings that day, and later changes in the forward's value would go straight to earnings too. An entity that keeps predicting purchases that never happen also puts its future hedges in doubt, because its forecasts are what make the transactions probable.
+
+The same rules settle what happens when a borrower ends its swap. Both of these swaps end on December 31, Year 1:
+
+- **Bear Co.'s fair value hedge.** Bear pays the bank the swap's \$18,000 value. Its note stays at \$982,000, and the \$18,000 works like any other discount: it is amortized through interest expense over the two years that are left, about \$9,000 a year, until the note is back at \$1,000,000.
+- **Bear Ferries Inc.'s cash flow hedge.** Bear Ferries receives \$112,000, and the same amount stays in AOCI. As long as the loan is there, the interest will still come, so the gain reduces interest expense over Years 2 and 3. If Bear Ferries pays off the loan as well, that interest probably will not happen, and all \$112,000 goes to earnings at once.
+
+<RealExample logos="southwest-airlines" title="The contracts are gone, and the loss still waits">
+
+Southwest Airlines ended the last of its fuel hedges in the second quarter of 2025, but the hedges did not leave its books that day. At June 30, 2025, [its quarterly report](https://www.sec.gov/Archives/edgar/data/92380/000009238025000134/luv-20250630.htm) still had about \$209 million of losses from them in AOCI, before tax. Southwest still expected to buy the fuel that the contracts had been hedging, so the amount stays in equity and is moved into fuel expense as that fuel is bought, through 2027.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-BAR-00722">
 

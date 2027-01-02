@@ -172,7 +172,7 @@ journal End of Year 2
 text @o4 The loss changed what it pays, __@o4b* not its tax expense__
 ```
 
-In Year 2, the weather is good, and [ti1] the theaters are full. [m1] Grizzly earns [m1b] $200,000. [m2] It still has a loss of $400,000, but it can cover only 80% of the income. [m2b] That's $160,000. [m3] So $40,000 is still taxed, [m4] and the current tax is [m4b] $10,000. [ta] Next, take off [ti2] what it used. [n1] It started with $400,000 of loss. [n2] It used $160,000, and at 25%, that's [n2b] $40,000 off the asset. [n3] So $240,000 is left, and the asset is [n3b] $60,000. [tj] Now the entry. [o2] Credit income taxes payable for $10,000. [o3] Credit the asset for $40,000, because that part is used up. [o1] And debit income tax expense for both, $50,000. That's [ti3] 25% of $200,000, so using the loss [o4] changed what Grizzly pays this year, but [o4b] not its tax expense.
+In Year 2, the weather is good, and [ti1] the theaters are full. [m1] Grizzly earns [m1b] $200,000. [m2] The loss from Year 1 is twice that, but it can cover only 80% of the income. [m2b] That's $160,000. [m3] So $40,000 is still taxed, [m4] and the current tax is [m4b] $10,000. [ta] Next, take off [ti2] what it used. [n1] It started with $400,000 of loss. [n2] It used $160,000, and at 25%, that's [n2b] $40,000 off the asset. [n3] So $240,000 is left, and the asset is [n3b] $60,000. [tj] Now the entry. [o2] Credit income taxes payable for $10,000. [o3] Credit the asset for $40,000, because that part is used up. [o1] And debit income tax expense for both, $50,000. That's [ti3] 25% of $200,000, so using the loss [o4] changed what Grizzly pays this year, but [o4b] not its tax expense.
 
 ## Take the allowance back (release)
 

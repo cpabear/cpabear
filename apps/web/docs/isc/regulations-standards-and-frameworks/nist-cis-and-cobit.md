@@ -676,6 +676,8 @@ The controls fall into **20 families**:
 
 Each control has a base statement, optional **control enhancements** that strengthen it, a discussion, and a list of related controls. Controls can be implemented as **common controls** (provided once and inherited by many systems, such as a data center's physical security), **system-specific controls**, or **hybrid controls** that are partly each. Revision 5 also integrated privacy controls into the catalog and moved the control baselines to a separate publication (SP 800-53B).
 
+A **baseline** is a starting set of controls, so that an organization does not have to choose from the whole catalog. SP 800-53B has one security baseline for each level of harm that a failure of the system could cause (low, moderate, or high impact), and a privacy baseline for systems that process PII. An organization starts with the baseline that fits the system, then **tailors** it: it adds controls, takes out those that do not apply, and fills in the values that the catalog leaves open.
+
 <MultipleChoice id="MCQ-ISC-00398">
 
 Under NIST SP 800-53, Polar Inc.'s security operations center provides one incident response policy, a trained team, and monitoring tools for all of its systems. The owner of each system adds a written procedure for handling incidents on it. How is the incident response control implemented for each system?
@@ -877,7 +879,9 @@ A few Controls sit side by side and sound alike. Their overviews and "Why is thi
 
 **Network Infrastructure Management (Control 12) and Network Monitoring and Defense (Control 13).** Control 12 covers the network devices themselves, such as firewalls, routers, switches, wireless access points, and gateways: a secure network architecture, devices kept up to date, documentation of the architecture, and tracking of changes. Control 13 starts from the premise that those defenses will not be perfect, so it watches the network: analyzing traffic, centralizing security alerts, and detecting and blocking intrusions as they happen.
 
-In short, Control 5 asks whether the right accounts exist, Control 6 what each account may do, Control 12 whether the network is built and maintained securely, and Control 13 whether anyone would notice an attack crossing it.
+**Continuous Vulnerability Management (Control 7) and Penetration Testing (Control 18).** Control 7 looks for known weaknesses on a regular cycle, such as a monthly scan, and tracks each one until it is fixed. Control 18 goes a step further: testers act as attackers would and try to exploit weaknesses in people, processes, and technology, to see how far they could get. A scan reports that a door is unlocked, while a penetration test opens it and looks around.
+
+In short, Control 5 asks whether the right accounts exist, Control 6 what each account may do, Control 7 which known weaknesses are still open, Control 12 whether the network is built and maintained securely, Control 13 whether anyone would notice an attack crossing it, and Control 18 what an attacker could do with the weaknesses that are left.
 
 <MultipleChoice id="MCQ-ISC-00403">
 
@@ -1075,6 +1079,8 @@ COBIT's governance system principles describe what an enterprise's governance sy
 | **People, skills, and competencies** | The human capabilities needed to make good decisions and carry them out |
 | **Services, infrastructure, and applications** | The technology and services that support governance and management |
 
+One small job shows how the components work together. An analyst at Bear Co. keeps a list of every rule that applies to the company's systems and checks it once a month. The analyst needs a set way to do it (a process), a committee that decides what to do about the gaps (an organizational structure), rules for the work (policies and procedures), a report that reaches the committee (information), colleagues who admit to problems (culture), enough training to understand the rules (skills), and a tool to keep the list in (applications). If the gaps never close, ask which of the seven is missing, since the other six cannot make up for it.
+
 :::warning
 
 Do not confuse COBIT's **six governance system principles**, which describe what an enterprise's governance system should be, with its **three governance framework principles**, which describe how the COBIT framework itself is built.
@@ -1225,6 +1231,8 @@ svg h=548 w=760
 <text x="186" y="484" font-weight="500" fill="var(--green-text)"><tspan x="186">Managed Compliance With</tspan><tspan x="186" dy="44">External Requirements</tspan></text>
 <path d="M140 376V424H168" fill="none" stroke="var(--road)" stroke-width="4" />
 ```
+
+The cascade also works from the bottom up, as a test of what to do first. Suppose that Bear's IT department has time for one of two requests this month: a list of the new rules for the legal department, or a chatbot for marketing. The list serves MEA03, which serves the alignment goal, which serves the board's top enterprise goal. The chatbot may be a good idea, but it serves no goal that the board has put first, so it waits. If the board later makes growth a top goal, the order can change.
 
 <MultipleChoice id="MCQ-ISC-00414">
 

@@ -1484,6 +1484,44 @@ stack max=180000 Current liabilities
 
 </MultipleChoice>
 
+### What One Transaction Does to the Ratios {/* #what-one-transaction-does-to-the-ratios */}
+
+You do not need to memorize which way each ratio moves. Three steps give the answer every time. First, think of the entry: what does it debit and credit? Second, see which part of the ratio those accounts are in, the top or the bottom. Third, if both parts move, try it with simple numbers.
+
+Polar Outfitters Inc. sells tents and boots. It has \$300,000 of current assets (\$150,000 of cash and receivables and \$150,000 of inventory) and \$300,000 of other assets. It owes \$200,000 of current liabilities and \$100,000 of long-term debt, and its equity is \$300,000. Each row below starts again from those numbers:
+
+| Transaction | Current ratio | Quick ratio | Debt-to-equity |
+|---|---:|---:|---:|
+| **Before anything happens** | **1.50** | **0.75** | **1.00** |
+| Pays \$100,000 of accounts payable | 2.00 | 0.50 | 0.67 |
+| Borrows \$100,000, due in six months | 1.33 | 0.83 | 1.33 |
+| Borrows \$100,000, due in five years | 2.00 | 1.25 | 1.33 |
+| Collects a \$50,000 receivable | 1.50 | 0.75 | 1.00 |
+| Writes off a \$10,000 receivable against the allowance | 1.50 | 0.75 | 1.00 |
+| Sells \$50,000 of inventory for \$50,000 of cash | 1.50 | 1.00 | 1.00 |
+| Declares a \$50,000 cash dividend | 1.20 | 0.60 | 1.40 |
+| Buys back \$100,000 of its own shares for cash | 1.00 | 0.25 | 1.50 |
+| Signs a lease: a \$150,000 liability, \$25,000 of it current | 1.33 | 0.67 | 1.50 |
+
+The first payment shows why the third step matters. The same \$100,000 raises the current ratio, which was above 1.0, and lowers the quick ratio, which was below 1.0. In the quick ratio the top is the smaller number, so it loses the larger share:
+
+```drawing
+id: FIG-FAR-01707
+# The same payment lowers the quick ratio
+text: Two bars for Polar Outfitters Inc. Paying $100,000 takes quick assets from $150,000 to $50,000, a loss of two thirds, and current liabilities from $200,000 to $100,000, a loss of one half. The top shrinks more, so the quick ratio goes from 0.75 to 0.50.
+slide: far/16.12/bill/5
+stack max=200 Quick assets: from $150,000 to $50,000
+- green 50 $50,000 ;; Left
+- (hatch) 100 $100,000 ;; Paid: __two thirds__
+stack max=200 Current liabilities: from $200,000 to $100,000
+- gray 100 $100,000 ;; Left
+- (hatch) 100 $100,000 ;; Paid: one half
+```
+
+A dividend moves the ratios twice. The declaration adds a current liability and lowers equity. The payment is then like any other bill.
+
+The buyback makes the company look weaker to a lender, with less cash and the same debt on less equity. It makes the return to the owners look better, though. If Polar earns \$60,000 a year, its return on equity goes from \$60,000 ÷ \$300,000 = 20% to \$60,000 ÷ \$200,000 = 30% (using year-end equity to keep it simple), and its return on assets from 10% to 12%. It did not earn one dollar more. Only the bottom of each ratio is smaller.
+
 ---
 
 ## Variance Analysis (Actual vs. Plan) {/* #variance-analysis-actual-vs-plan */}
@@ -1556,6 +1594,29 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 
 </MultipleChoice>
 
+### Variances That Come with Volume {/* #variances-that-come-with-volume */}
+
+A company that sells more than it planned also pays more for the goods, so part of an unfavorable cost variance may be normal. Before you look for a problem, separate that part. Grizzly Inc. makes umbrellas and had a rainy year:
+
+| Line Item | Budget | Actual | Variance | F / U |
+|---|---:|---:|---:|:---:|
+| Sales revenue | \$1,000,000 | \$1,100,000 | \$100,000 | F |
+| Cost of goods sold | \$600,000 | \$715,000 | (\$115,000) | U |
+
+In the budget, the goods cost 60% of sales (\$600,000 ÷ \$1,000,000). So the extra \$100,000 of sales should bring \$100,000 × 60% = \$60,000 of extra cost. The other \$55,000 is not explained by volume. That is the part to look into: perhaps materials cost more, or more of them were wasted.
+
+```drawing
+id: FIG-FAR-01708
+# About half of the extra cost is normal
+text: A bar. Grizzly's cost of goods sold was $115,000 over the budget. $60,000 of that comes with the extra sales, and $55,000 is still to explain.
+slide: far/16.8/volume/3
+stack max=115 Cost of goods sold: $115,000 over the budget
+- gray 60 $60,000 ;; Comes with the // extra sales
+- green 55 $55,000 ;; __Still to explain__
+```
+
+The gross margin gives the same answer. The budget had 40%, and the actual margin was 35% (\$385,000 ÷ \$1,100,000). Five points less on \$1,100,000 of sales is \$55,000. It works the other way around as well: when sales fall short, a favorable cost variance may only mean that the company made and sold less.
+
 ### Reading Variances with Care {/* #reading-variances-with-care */}
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
@@ -1584,6 +1645,59 @@ Bear Co. budgeted \$100,000 of advertising expense for Year 2 and spent \$60,000
 A cost variance is favorable when actual cost is below budget, because it makes income higher than planned: \$100,000 - \$60,000 = \$40,000 favorable. But "favorable" describes the effect on income, not whether the result is good. Advertising well below plan, in a year when sales fell 15% short of budget, may signal underinvestment rather than better cost control. A variance tells you where to look; it does not explain why results differed from plan.
 
 </MultipleChoice>
+
+### Testing a Reason Against the Numbers {/* #testing-a-reason-against-the-numbers */}
+
+When a company misses its budget, its managers have reasons. An analyst checks each one against the numbers, and for that, dollars alone are not enough. You also need the number of units.
+
+Panda Roastery Co. roasts coffee and sells it in bags. It planned \$100,000 of operating income and earned \$80,000:
+
+| | Budget | Actual | Variance | F / U |
+|---|---:|---:|---:|:---:|
+| Bags sold | 50,000 | 45,000 | (5,000) | |
+| Sales, at \$20 and \$22 a bag | \$1,000,000 | \$990,000 | (\$10,000) | U |
+| Cost of goods sold, at \$12 and \$13 a bag | 600,000 | 585,000 | 15,000 | F |
+| Advertising | 80,000 | 50,000 | 30,000 | F |
+| Delivery, at \$2 and \$3 a bag | 100,000 | 135,000 | (35,000) | U |
+| Wages and other costs | 120,000 | 140,000 | (20,000) | U |
+| **Operating income** | **\$100,000** | **\$80,000** | **(\$20,000)** | **U** |
+
+The budget was made for 50,000 bags, so compare the costs with what 45,000 bags should have cost. A budget that is changed to the actual number of units is a **flexible budget**. It changes only the **variable costs**, which grow with each unit, such as the beans and the delivery. **Fixed costs**, such as rent, stay the same. Now each reason can be checked:
+
+- **"We bought cheaper beans."** The numbers reject it. At \$12 a bag, 45,000 bags should have cost \$540,000. They cost \$585,000, which is \$45,000 more. The variance is favorable only because the company sold 5,000 fewer bags, which saved 5,000 × \$12 = \$60,000.
+- **"The higher price made up for most of the lost bags."** The numbers support it. Selling 5,000 fewer bags at the budgeted \$20 took \$100,000 from sales. Charging \$2 more on 45,000 bags brought back \$90,000. The small \$10,000 variance hides two large ones.
+- **"We controlled our costs."** The numbers reject it. The \$30,000 cut in advertising covered part of \$55,000 of other costs over the budget (\$35,000 of delivery and \$20,000 of wages and other costs).
+- **"Delivery cost too much."** The numbers support it. At \$2 a bag, 45,000 bags should have cost \$90,000 to deliver. They cost \$135,000, so delivery was \$45,000 too high, not only the \$35,000 in the table.
+
+The same \$20,000 can now be sorted by reason. In the budget, each bag leaves \$20 - \$12 - \$2 = \$6, so 5,000 lost bags cost the company \$30,000 of income:
+
+```drawing
+id: FIG-FAR-01709
+# The beans and the delivery used up the higher price
+text: A running total of Panda Roastery's operating income, by reason. The budget is $100,000. Fewer bags take away $30,000. The higher price adds $90,000. The beans take away $45,000, and the delivery takes away another $45,000. The advertising cut adds $30,000, and wages and other costs take away $20,000. The actual result is $80,000.
+slide: far/16.13/reasons/2
+bridge h=430 $ min=0 max=170000
+- (start) Budget | 100000
+- Fewer // bags | -30000
+- Higher // price | +90000
+- Beans | -45000
+- Delivery | -45000
+- Ads | +30000
+- Wages, // other | -20000
+- (total) Actual | 80000
+[phone]
+table Operating income | Amount
+- Budget | $100,000
+- Fewer bags | (30,000)
+- Higher price | 90,000
+- Beans | (45,000)
+- Delivery | (45,000)
+- Advertising cut | 30,000
+- Wages and other | (20,000)
+- (total) Actual | $80,000
+```
+
+That is as far as the numbers go. They show that the beans and the delivery each cost \$1 more a bag, but not why. They also cannot show whether the 5,000 bags were lost because of the higher price or because of the missing advertising. Those are questions for the suppliers, the drivers, and the customers.
 
 ## Review Questions {/* #review-questions */}
 

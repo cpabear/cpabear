@@ -183,7 +183,7 @@ table Bear Co.'s cash, really |
 - @a3 Before the check | $80,000
 - @a4 After the check | __@a4b* $80,000__
 --- @see
-# For 5 days, __@ti2 both banks have it__
+# For 5 days, __@ti2 both banks have the $50,000__
 svg h=470
 <text x="492.5" y="76" text-anchor="middle" class="ax">29</text>
 <text x="617.5" y="76" text-anchor="middle" class="ax">30</text>
@@ -258,7 +258,7 @@ list numbers
 - @y3 Or to borrow from the banks, // __@y3b=yellow without asking__
 ```
 
-Now somebody wants that balance sheet to look better. So [ti1] they use two dates. [k1] They record the money going into Bank B on December 31. [k2] But they don't record it leaving Bank A until January 2. [k3] So at midnight on December 31, it's in both accounts. [cost] [r1] Bank A really has $20,000 left, but the books say [r1b] $70,000. [r2] Bank B has [r2b] $60,000, and that's right. [r3] So Bear Co. has [r3a] $80,000, and its balance sheet says [r3b] $130,000. [r4] [ti2] The same $50,000 is [r4b] in there twice. [why] Why would anybody [ti3] do that? [y1] They may want the company to [y1b] look richer at year-end. [y2] Or somebody has taken cash out of one account, and the extra $50,000 covers [y2b] what's gone. [y3] Or, like that payroll company, they do it for years, to borrow from the banks [y3b] without asking.
+Now somebody wants that balance sheet to look better. So [ti1] they use two dates. [k1] They record the money going into Bank B on December 31. [k2] But they don't record it leaving Bank A until January 2. [k3] So at midnight on December 31, it's in both accounts. [cost] [r1] Bank A really has $20,000 left, but the books say [r1b] $70,000. [r2] Bank B has [r2b] $60,000, and that's right. [r3] So Bear Co. has [r3a] $80,000, and its balance sheet says [r3b] $130,000. [r4] [ti2] The same $50,000 is [r4b] in there twice. [why] Why would anybody [ti3] do that? [y1] They may want the company to [y1b] look richer at year-end. [y2] Or somebody has taken cash out of one account, and the extra money covers [y2b] what's gone. [y3] Or, like that payroll company, they do it for years, to borrow from the banks [y3b] without asking.
 
 ## Four dates for every transfer (sched)
 
@@ -271,7 +271,7 @@ text @o3 A kite shows when you put __@o3b* all four side by side__
 --- @list
 # List every transfer __@ti1 around year-end__
 table tight Transfer | Amount | <Out of the // books of A | <Into the // books of B | <Added // by Bank B | <Paid // by Bank A
-- @n1 1 | $20,000 | <Dec. 30 | <Dec. 30 | <Dec. 31 | <Jan. 2
+- @n1 1 | $20,000 | <__@n0 Dec. 30__ | <__@n0+0.8 Dec. 30__ | <Dec. 31 | <Jan. 2
 - @n1+0.3 2 | 50,000 | <__@n2=yellow* Jan. 2__ | <__@n2b=yellow* Dec. 31__ | <Dec. 31 | <Jan. 5
 - @n1+0.6 3 | 9,000 | <__@n3 Dec. 31__ | <__@n3b Jan. 2__ | <Jan. 2 | <Jan. 6
 text @n4 This is __@n4b* a bank transfer schedule__
@@ -292,7 +292,7 @@ list plain
 - @z3 A check that Bank A paid in January, // dated in December: __@z3b* is it in the books?__
 ```
 
-So how do you catch a kite? Every transfer has [ti3] four dates. [o1] Our check went out of Bank A on [o1b] January 2 in the books, and [o1c] January 5 at the bank. [o2] And it went into Bank B on [o2b] December 31, [o2c] in both. [o3] So you put [o3b] all four side by side. [list] And you do that for [n1] every transfer [ti1] in the days around year-end. [n4] That's called [n4b] a bank transfer schedule. [n2] Transfer 2 is ours. It's out in January, [n2b] and in by December 31. [n3] Transfer 3 is the opposite. It's out in December, [n3b] but not in until January. [rule] So first, [ti2] compare the two dates in the books. [u1] If both sides were recorded by December 31, or neither was, cash is [u1b] right. [u2] If only the money going in was recorded, cash is [u2b] too high, [u2c] and that's the sign of kiting. [u3] And if only the money going out was recorded, that $9,000 isn't anywhere, so cash is [u3b] too low. [u3c] The company should correct it, but it isn't kiting. [src] And don't rely on [ti4] the books alone. [z1] The trouble with a kite is that one side is [z1b] missing, or late. [z2] So start at [z2b] the banks' statements. [z3] If Bank A paid a check in January, and it's dated in December, [z3b] was it in the books by year-end?
+So how do you catch a kite? Every transfer has [ti3] four dates. [o1] Our check went out of Bank A on [o1b] January 2 in the books, and [o1c] January 5 at the bank. [o2] And it went into Bank B on [o2b] December 31, [o2c] in both. [o3] So you put [o3b] all four side by side. [list] And you do that for [n1] every transfer [ti1] in the days around year-end. [n4] That's called [n4b] a bank transfer schedule. Transfer 1 is honest. [n0] Both sides are in the books on December 30. [n2] Transfer 2 is ours. It's out in January, [n2b] and in by December 31. [n3] Transfer 3 is the opposite. It's out in December, [n3b] but not in until January. [rule] So first, [ti2] compare the two dates in the books. [u1] If both sides were recorded by December 31, or neither was, cash is [u1b] right. [u2] If only the money going in was recorded, cash is [u2b] too high, [u2c] and that's the sign of kiting. [u3] And if only the money going out was recorded, as in transfer 3, the money isn't in either account, so cash is [u3b] too low. [u3c] The company should correct it, but it isn't kiting. [src] And don't rely on [ti4] the books alone. [z1] The trouble with a kite is that one side is [z1b] missing, or late. [z2] So start at [z2b] the banks' statements. [z3] If Bank A paid a check in January, and it's dated in December, [z3b] was it in the books by year-end?
 
 ## Checks that never left (held)
 
@@ -307,7 +307,7 @@ list
 - (x@h3) @h3 The checks are __@h3b=yellow* still in a drawer__
 --- @ratio
 # Why? __@ti2 The current ratio goes up__
-table At December 31 | In the books | Really
+table At December 31 | In the books | With __@g3a $100,000__ put back
 - @g1 Current assets | $900,000 | @g3 __@g3b $1,000,000__
 - @g2 Current liabilities | 500,000 | @g4 __@g4b 600,000__
 - (total) @g5 Current ratio | __@g5b=yellow 1.8__ | @g6 ((@g6b 1.67))
@@ -343,7 +343,7 @@ journal At December 31
 text @f4 The money is __@f4b* still here__, and so is the debt
 ```
 
-There's one more trick, and here nobody steals anything. [h1] On December 30, Bear Co. writes [h1b] $100,000 of checks to its suppliers. [h2] In the books, [h2b] they're paid. [h3] But really, [ti1] the checks never left. They're [h3b] in a drawer. [ratio] Why would you do that? [ti2] For the current ratio. [g1] With those checks taken out, the books have $900,000 of current assets, [g2] and $500,000 of current liabilities, [g5] so the ratio is [g5b] 1.8. [g3] Put the $100,000 back, and it's really [g3b] $1,000,000, [g4] and [g4b] $600,000. [g6] That's about [g6b] 1.67. [g10] When a ratio's above 1, taking the same amount off both sides makes it [g10b] go up. [loan] And that can matter, because a loan may [ti5] ask for a minimum. [g7] Say that Bear Co.'s loan asks for [g7b] 1.75. [g8] In the books, [g8b] it passes. [g9] Really, [g9b] it doesn't. [late] So look at [ti3] when the checks clear. [e0] [e1] They're dated December 30. [e2] If you mail checks [e2b] at once, most of them clear within a week or so. [e3] The bank sends the auditor [e3b] a cutoff bank statement, for the first days of January, and these checks aren't on it. [e4] They weren't mailed until [e4b] January 12, [e5] so they clear [e5b] much later. A lot of December checks that haven't cleared is a reason to ask. [fix] [f1] You can even ask the suppliers [f1b] when their checks arrived. And then [ti4] put both numbers back. [f2] Debit cash, [f3] and credit accounts payable, for $100,000. [f4] The money's [f4b] still here, and Bear Co. still owes it.
+There's one more trick, and here nobody steals anything. [h1] On December 30, Bear Co. writes [h1b] $100,000 of checks to its suppliers. [h2] In the books, [h2b] they're paid. [h3] But really, [ti1] the checks never left. They're [h3b] in a drawer. [ratio] Why would you do that? [ti2] For the current ratio. [g1] With those checks taken out, the books have $900,000 of current assets, [g2] and $500,000 of current liabilities, [g5] so the ratio is [g5b] 1.8. Put the [g3a] $100,000 back, [g3] and it's really [g3b] $1,000,000, [g4] and [g4b] $600,000. [g6] That's about [g6b] 1.67. [g10] When a ratio's above 1, taking the same amount off both sides makes it [g10b] go up. [loan] And that can matter, because a loan may [ti5] ask for a minimum. [g7] Say that Bear Co.'s loan asks for [g7b] 1.75. [g8] In the books, [g8b] it passes. [g9] Really, [g9b] it doesn't. [late] So look at [ti3] when the checks clear. [e0] [e1] They're dated December 30. [e2] If you mail checks [e2b] at once, most of them clear within a week or so. [e3] The bank sends the auditor [e3b] a cutoff bank statement, for the first days of January, and these checks aren't on it. [e4] They weren't mailed until [e4b] January 12, [e5] so they clear [e5b] much later. A lot of December checks that haven't cleared is a reason to ask. [fix] [f1] You can even ask the suppliers [f1b] when their checks arrived. And then [ti4] put both numbers back. [f2] Debit cash, [f3] and credit accounts payable, for $100,000. [f4] The money's [f4b] still here, and Bear Co. still owes it.
 
 ## How to catch both (recap)
 
@@ -362,4 +362,4 @@ So [ti1] follow the names and the dates. [x1] In lapping, the next payment [y1] 
 
 ## Where to go next (outro)
 
-[links] The same dollar can't be in two places, so somebody's date is wrong. [next] In the next video, we'll work a simulation, with a bank reconciliation and four transfers.
+[links] The same dollar can't be in two places, so somebody's date is wrong. [next] In the next video, we'll audit one company's bank reconciliation, line by line, and then its transfers.

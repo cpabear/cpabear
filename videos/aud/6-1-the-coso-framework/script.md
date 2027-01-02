@@ -23,11 +23,11 @@ list plain
 --- @coso
 # __@ti2 COSO__ breaks it into __@ti3 five parts__
 svg h=390
-<g data-at="ti3"><picture name="boss" x="120" y="230" width="210" height="200" /><text x="120" y="300" text-anchor="middle">Control</text><text x="120" y="354" text-anchor="middle">environment</text></g>
-<g data-at="ti3+0.2"><picture name="clear" x="440" y="230" width="210" height="200" /><text x="440" y="300" text-anchor="middle">Risk</text><text x="440" y="354" text-anchor="middle">assessment</text></g>
-<g data-at="ti3+0.4"><picture name="stamp" x="755" y="230" width="210" height="200" /><text x="755" y="300" text-anchor="middle">Control</text><text x="755" y="354" text-anchor="middle">activities</text></g>
-<g data-at="ti3+0.6"><picture name="megaphone" x="1090" y="230" width="210" height="200" /><text x="1090" y="300" text-anchor="middle">Information and</text><text x="1090" y="354" text-anchor="middle">communication</text></g>
-<g data-at="ti3+0.8"><picture name="magnifier" x="1430" y="230" width="210" height="200" /><text x="1430" y="300" text-anchor="middle">Monitoring</text><text x="1430" y="354" text-anchor="middle">activities</text></g>
+<g data-at="pa"><picture name="boss" x="120" y="230" width="210" height="200" /><text x="120" y="300" text-anchor="middle">Control</text><text x="120" y="354" text-anchor="middle">environment</text></g>
+<g data-at="pb"><picture name="clear" x="440" y="230" width="210" height="200" /><text x="440" y="300" text-anchor="middle">Risk</text><text x="440" y="354" text-anchor="middle">assessment</text></g>
+<g data-at="pc"><picture name="stamp" x="755" y="230" width="210" height="200" /><text x="755" y="300" text-anchor="middle">Control</text><text x="755" y="354" text-anchor="middle">activities</text></g>
+<g data-at="pd"><picture name="megaphone" x="1090" y="230" width="210" height="200" /><text x="1090" y="300" text-anchor="middle">Information and</text><text x="1090" y="354" text-anchor="middle">communication</text></g>
+<g data-at="pe"><picture name="magnifier" x="1430" y="230" width="210" height="200" /><text x="1430" y="300" text-anchor="middle">Monitoring</text><text x="1430" y="354" text-anchor="middle">activities</text></g>
 text @cname COSO: __@cname+0.3 Committee of Sponsoring // Organizations__ of the Treadway Commission
 --- @bk
 # A bank said its controls __@nef=yellow were not effective__
@@ -37,9 +37,9 @@ image apartments 1:1 w=470
 [right]
 big New York Community Bancorp
 list plain
-- @bk A __@reg big regional bank__
-- @bk Many of its loans were on // apartment buildings
-- @rep It said so in __@rep+0.3 its report for 2023__
+- @rep It said so in __@rep+0.2 March 2024__, // in its report for 2023
+- @reg A __@reg+0.3 big regional bank__
+- @reg+1.5 Many of its loans were on // apartment buildings
 --- @four
 # It found weaknesses in __@ti5 four of the five__
 logo new-york-community-bank
@@ -47,19 +47,20 @@ table COSO's five parts | The bank's report
 - @x1 Control environment | @x1 __@x1+0.3=yellow A weakness__
 - @x2 Risk assessment | @x2 __@x2+0.3=yellow A weakness__
 - @x3 Control activities | @x3 __@x3+0.3=yellow A weakness__
-- @four Information and communication | None reported
+- @x5 Information and communication | @x5 __@x5+0.5 None reported__
 - @x4 Monitoring activities | @x4 __@x4+0.3=yellow A weakness__
 small New York Community Bancorp's Form 10-K for 2023
 --- @stk
 # The next day, its stock __@ti6 fell 26%__
 logo new-york-community-bank
+text @stk The news came out on the evening of __@feb February 29, 2024__
 stack @stk max=100 h=100 The price of one share
 - @stk gray 74 What was left
 - @fell (hatch) 26 __@f26 Lost in one day__
-small Associated Press, March 1, 2024. There was other bad news, too.
+small Associated Press, March 1, 2024
 ```
 
-[ti1] Internal control is what a company does to keep [wk] its work, [nu] its numbers, [du] and its legal duties on track. [coso] And when people in the United States talk about it, they almost always mean a framework from [ti2] a group called COSO, [cname] which breaks it into [ti3] five parts. [bk] Those parts aren't only for exams. In March 2024, a [reg] big regional bank, New York Community Bancorp, told investors that its controls over financial reporting [nef] weren't effective, [rep] in its report for 2023. [four] And to say what was wrong, it used COSO's own list. [x1] Control environment. [x2] Risk assessment. [x3] Control activities. [x4] And monitoring. That's [ti5] four of the five. [stk] It had first given investors the news on the last evening of February, along with other bad news. [fell] And [ti6] the next day, its stock fell [f26] 26%. [title] In this video, we'll see [what] what internal control is, and go through [koala env risk acts info mon] all five parts in one small company. Then we'll read [bank] the bank's own words, and see [whole] when controls count as effective.
+[ti1] Internal control is what a company does to keep [wk] its work, [nu] its numbers, [du] and its legal duties on track. [coso] And when people in the United States talk about it, they almost always mean a framework from [ti2] a group called COSO, [cname] which breaks it into [ti3] five parts. [pa] The control environment, [pb] risk assessment, [pc] control activities, [pd] information and communication, [pe] and monitoring. [bk] Those parts aren't only for exams. [rep] In March 2024, a [reg] big regional bank, New York Community Bancorp, told investors that its controls over financial reporting [nef] weren't effective. [four] And to say what was wrong, it used COSO's own list. [x1] Control environment. [x2] Risk assessment. [x3] Control activities. [x4] And monitoring. That's [ti5] four of the five. [x5] Only information and communication came through without one. [stk] The news first came out on the evening of [feb] February 29, with other bad news. [fell] And [ti6] the next day, its stock fell [f26] 26%. [title] In this video, we'll see [what] what internal control is, and go through [koala env risk acts info mon] all five parts in one small company. Then we'll read [bank] the bank's own words, and see [whole] when controls count as effective.
 
 ## What internal control is (what)
 
@@ -272,7 +273,7 @@ table The Monday list of suppliers | Which part?
 text @wdo Ask __@wdo+0.3 what the person is doing__ with it
 ```
 
-It's six months later. Is anybody [ti1] still doing all this? That's monitoring. [on] Some of it is built into the work. [on2] In an emergency, a payment can [on3] skip the second approval, so every month, somebody [on4] counts how many did. If it's a lot, that control isn't working. [sep] And some of it is separate. [sep2] Once a year, an accountant [sep3] from outside the process tests 25 payments. [oft] You do that more often where [oft2] the risk is higher, or where [oft3] a lot has changed. [fix] And finding a problem [ti2] isn't the end of it. [d1] You report it, [d2] somebody fixes it, [d3] and later, somebody checks that it really got fixed. [same] Here's how the exam mixes these up. The same list can be in [ti3] three parts of COSO. [t1] On Monday, the system [t1s] sends it to the owner. [t1a] That's information. [t2] The owner [t2s] calls any supplier that looks wrong. That catches a mistake, so it's [t2a] a control activity. [t3] And in December, somebody else [t3s] checks that the owner really did that. That's checking on a control, so it's [t3a] monitoring. [wdo] So ask what the person is doing with it.
+It's six months later. Is anybody [ti1] still doing all this? That's monitoring. [on] Some of it is built into the work. [on2] In an emergency, a payment can [on3] skip the second approval, so every month, somebody [on4] counts how many did. If it's a lot, that control isn't working. [sep] And some of it is separate. [sep2] Once a year, an accountant [sep3] from outside the process tests 25 payments. [oft] You do that more often where [oft2] the risk is higher, or where [oft3] a lot has changed. [fix] And finding a problem [ti2] isn't the end of it. [d1] First, you report it to the people who can fix it. [d2] Then they have to fix it, and on time. [d3] And later, somebody checks that it really got fixed. [same] Here's how the exam mixes these up. The same list can be in [ti3] three parts of COSO. [t1] On Monday, the system [t1s] sends it to the owner. [t1a] That's information. [t2] The owner [t2s] calls any supplier that looks wrong. That catches a mistake, so it's [t2a] a control activity. [t3] And in December, somebody else [t3s] checks that the owner really did that. That's checking on a control, so it's [t3a] monitoring. [wdo] So ask what the person is doing with it.
 
 ## What the bank said (bank)
 
@@ -350,14 +351,14 @@ So look at Koala again. [lasty] Last year, it had [one] one good rule, on one fl
 ```screen
 # The letters spell __@ti1 CRIME__
 recap
-- @r1 :stamp: __@r1+0.1* C__ontrol activities | What do we do about it?
-- @r2 :triangle-alert: __@r2+0.1* R__isk assessment | What could go wrong?
-- @r3 :megaphone: __@r3+0.1* I__nformation and communication | Who needs to know?
-- @r4 :search-check: __@r4+0.1* M__onitoring activities | Is it still working?
-- @r5 :landmark: Control __@r5+0.6* e__nvironment | Do the leaders mean it?
+- @r1 :stamp: __@r1+0.1* C__ontrol activities | @r1b What do we do about it?
+- @r2 :triangle-alert: __@r2+0.1* R__isk assessment | @r2b What could go wrong?
+- @r3 :megaphone: __@r3+0.1* I__nformation and communication | @r3b Who needs to know?
+- @r4 :search-check: __@r4+0.1* M__onitoring activities | @r4b Is it still working?
+- @r5 :landmark: Control __@r5+0.6* e__nvironment | @r5b Do the leaders mean it?
 ```
 
-Here's how to remember the five. Their letters spell [ti1] crime. [r1] C is for control activities. What do we do about it? [r2] R, risk assessment. What could go wrong? [r3] I, information and communication. Who needs to know? [r4] M, monitoring. Is it still working? [r5] And E is the control environment. Do the leaders mean it? It's last in the word, and first in the building.
+Here's how to remember the five. Their letters spell [ti1] crime. [r1] C is for control activities. [r1b] What do we do about it? [r2] R, risk assessment. [r2b] What could go wrong? [r3] I, information and communication. [r3b] Who needs to know? [r4] M, monitoring. [r4b] Is it still working? [r5] And E is the control environment. [r5b] Do the leaders mean it? It's last in the word, and first in the building.
 
 ## Where to go next (outro)
 

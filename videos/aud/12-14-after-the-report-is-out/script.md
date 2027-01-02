@@ -1,330 +1,272 @@
 ---
 number: 12.14
 title: After the report // is out
-subtitle: Omitted procedures, issuer deficiencies, and 1933 Act stock offerings
+subtitle: A test nobody did, and a report used again to sell stock
 bear: star
 voice: Tegan
 spoken: shine
-strip: Omitted test | Issuer rules | 1933 Act | Consent & comfort
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---
 
-## Two reasons an auditor goes back (hook)
+## Two reasons to go back (hook)
 
 ```screen
-# The report is out. __@ti1 Are you really done__?
+# After our __@ti0 report__, __@ti1 we stop looking__
 [left 38]
 image report 1:1 w=480
 [right]
-big Usually, the search stops
+big @h1 No duty __@h1b* to search for new facts__
 list plain
-- @st After the report date, we have // __@st2 no duty to search__ for new facts
-- @tw Two situations pull the auditor // __@tw2* back into the file__
-- @ex Tested under both __@ai AICPA__ // and __@pc PCAOB__ standards
---- @two
-# __@ti2 Two very different__ reasons to return
-cards h=200
-- @c1 ![workpaper-review-notes] __@c1b* A test nobody did__ ;; Inspection spots an // __@c1c omitted procedure__
-- @c2 ![shareholders] __@c2b* A stock offering__ ;; Report reused in a // __@c2c 1933 Act__ registration
---- @dif
-# Notice how __@ti3 the first one__ differs
-buckets h=180
-- @d1 ![report] Subsequently discovered fact
-  - @d1 Problem in the __@d1b financial statements__
-  - @d1 New facts about the company
-- @d2 ![workpaper-review-notes] Omitted procedure
-  - @d2 Problem in the __@d2b* auditor's own work__
-  - @d2 Nothing yet suggests an error
+- @h2 But two things __@h2b=yellow can bring us back__
+--- @tw
+# __@tw0 Two reasons__ to go back
+buckets h=220
+- @a1 ![missing-invoice] A test that nobody did
+  - @a2 The problem is __@a2b=yellow in our own work__
+- @a3 ![shares] A sale of stock
+  - @a4 Our report __@a4b* is used again__
 ```
 
-Once your audit report is signed and released, [ti1] are you really done? [st] Normally, yes: after the report date, you have [st2] no duty to search for new events. [tw] Yet two high-stakes situations pull an auditor [tw2] back into the file, [ex] tested under [ai] American Institute of Certified Public Accountants, or AICPA, and [pc] Public Company Accounting Oversight Board, or PCAOB, standards. [two] Here are [ti2] the two triggers. [c1] First, [c1b] a test nobody did: a peer review or inspection spots an [c1c] omitted procedure. [c2] Second, [c2b] a stock offering: your client reuses your report in a [c2c] Securities Act of 1933 registration statement. [dif] Notice how [ti3] an omitted procedure differs from a subsequently discovered fact. [d1] A subsequently discovered fact is a problem in the [d1b] financial statements. [d2] An omitted procedure is a gap in the [d2b] auditor's own work, when nothing yet suggests an error. [title] Today we'll [omit] handle two missed tests for a private client, compare [issuer] public-company rules, extend [reg] our search for a stock offering, check [pred] the predecessor's narrow role, and unpack [consent] consents, awareness letters, and comfort letters.
+An auditor signs [ti0] the report, and hands it over. So is the job done after the report is out? Usually, yes. We [ti1] stop looking, and [h1] we have no duty [h1b] to search for new facts. [h2] But two things [h2b] can bring us back. [tw] Here are [tw0] the two. [a1] One is a test that nobody did. [a2] There's no bad news about the company. The problem is [a2b] in our own work. [a3] The other is a sale of stock. [a4] The company wants to [a4b] use our report again, to sell shares to the public. [title] In this video, we'll start with [skip] two tests that nobody did. We'll [now] do one of them, months late, and see [ends] three ways that it can end. Then comes [public] the rule for a public company. After that, [offer] the company sells stock. We'll see [look] what we check again, what happens after [fire] a fire, and [papers] who has to sign what.
 
-## A test nobody did at Polar Apparel Co. (omit)
+## Two tests that nobody did (skip)
 
 ```screen
-# August inspection at __@ti1 Polar Apparel Co.__
-strip 1
+# Our client is __@b0 Cub Jam Co.__
 [left 38]
-image warehouse 1:1 w=460
+image jam 1:1 w=500
 [right]
-big Polar Apparel Co. (AICPA / GAAS)
+big @b1 It is private, so we follow // __@b1b the AICPA's standards__
 list plain
-- @p1 Bear Partners LLP dated Year 1 // report __@p1b March 5__ (released March 12)
-- @p2 Polar Apparel Co.'s __@p2b bank relies__ // on that report
-- @p3 No duty to search old files, // but inspection flags __@p3b* two skipped tests__
---- @step
-# Under AICPA (GAAS): __@ti2 two gates decide__
-stairs
-- @q1 Does the omission impair // __@q1b* present support__? | @q1n No > __@q1x Other tests cover it__
-- @q2 Are users __@q2b* relying__ // (or likely to rely)? | @q2n No > __@q2x Stop here__
-- @q3 (end) __@q3b* Perform now__ // or alternative
-- @q4 (note) Do not wait for // next year's audit
---- @ca
-# Skipped test A: __@ti3 other work compensated__
-[left 38]
-image cash 1:1 w=460
-[right]
-big Unsent receivable confirmations
-list plain
-- @a1 Team never sent planned // __@a1b customer confirmations__
-- @a2 Team traced __@a2b* subsequent cash receipts__ // to every large balance (zero exceptions)
-- @a3 Opinion is __@a3b* still supported__: // __@a3c no further action__ needed
---- @cb
-# Skipped test B: __@ti4 support is impaired__
-[left 38]
-image audit 1:1 w=460
-[right]
-big Missing inventory valuation tests
-list plain
-- @b1 No test on __@b1b inventory valuation__, // and no other procedure covered it
-- @b2 Bank still relies on Bear Partners LLP: // __@b2b* promptly perform__ test or alternatives
-- @b3 Never __@b3b=yellow pull the report__ first // without checking the facts
---- @alt
-# What __@ti7 alternative procedures__ look like
-[left 38]
-image invoice 1:1 w=460
-[right]
-big Testing Year 1 inventory in August
-list plain
-- @al1 Inspect Year 1 __@al1b vendor invoices__ // to verify original cost
-- @al2 Check Year 2 __@al2b selling prices__ // for lower of cost and net realizable value
-- @al3 If current counts are used, // __@al3b roll back__ transactions to Year 1
---- @out1
-# If the added test __@ti5 finds a year-end error__
-svg h=340
-<trail y="106" stops="f1 150, f2 550, f3 950, f4 1390" />
-<icon name="search" x="150" y="16" size="60" /><text x="150" y="182" text-anchor="middle" font-weight="500" hl="f1b">Test done</text><text x="150" y="236" text-anchor="middle" class="ax">Finds error true<tspan x="150" dy="44">at report date</tspan></text>
-<icon name="message-circle" x="550" y="16" size="60" /><text x="550" y="182" text-anchor="middle" font-weight="500" hl="f2b">Discuss</text><text x="550" y="236" text-anchor="middle" class="ax">Management and<tspan x="550" dy="44">governance first</tspan></text>
-<icon name="file-pen" x="950" y="16" size="60" /><text x="950" y="182" text-anchor="middle" font-weight="500" hl="f3b">Revise</text><text x="950" y="236" text-anchor="middle" class="ax">New report with<tspan x="950" dy="44">emphasis paragraph</tspan></text>
-<icon name="shield-alert" x="1390" y="16" size="60" /><text x="1390" y="182" text-anchor="middle" font-weight="500" hl="f4b">If refused</text><text x="1390" y="236" text-anchor="middle" class="ax">Act to prevent<tspan x="1390" dy="44">future reliance</tspan></text>
---- @out2
-# Two other outcomes __@ti6 after the test__
-buckets h=180
-- @o1 ![checklist] Test finds no error
-  - @o1 Opinion stays __@o1b supported__
-  - @o1 __@o1c Document__ the added work
-- @o2 ![lawyer] __@o2b=yellow Cannot perform__ test
-  - @o2 Neither omitted nor alternative // procedures are possible
-  - @o2 __@o2c* Consult legal counsel__ on duties
+- @b2 Our report is dated __@b2b March 5, Year 2__
+- @b3 The company's bank __@b3b* relies on it__
+- @b4 In August, a partner reads our file, // and finds __@b4b=yellow two missing tests__
+--- @fk
+# Do we __@fk0 have to go back__?
+fork
+- @q1 Is our opinion __@q1b* weaker without the test__? | @q1n No > Other work covers it
+- @q2 Is anybody __@q2b* relying on our report__, or likely to? | @q2n No > We don't have to
+- @q3 (end) __@q3b Do it now__, or do another test
+--- @rb
+# We counted __@rb0* on January 10__ instead
+bridge h=400
+- @n0 (start) Counted // on January 10 | ((@n0b 190000))
+- @n1 Sold // since December | __@n1b +30000__
+- @n2 Made // since December | __@n2b -20000__
+- @n3 (total) On // December 31 | ((@n3b 200000))
+--- @tt
+# One test is covered, __@tt0=yellow and one isn't__
+table The test | Did other work cover it? | So
+- @t1 Count the jars __@t1b on December 31__ | @t2 Yes, __@t2b we worked back__ | @t3 __@t3b* Nothing more__
+- @t4 Check __@t4b what a jar costs__ | @t5 __@t5b=yellow No__ | @t6 __@t6b=yellow* Go back__
 ```
 
-Start with [ti1] Polar Apparel Co., a nonissuer under AICPA Generally Accepted Auditing Standards, or GAAS. [p1] Bear Partners LLP dated its Year 1 report [p1b] March 5, Year 2, and released it March 12. [p2] Polar's [p2b] bank relies on that report. [p3] You have no duty to hunt through old files, yet an August inspection flags [p3b] two skipped tests. [step] Under GAAS, [ti2] two gates decide if you go back. [q1] First, does the omission impair [q1b] present support for the opinion? [q1n] If other work covers it, [q1x] stop. [q2] Second, are users [q2b] relying or likely to rely? [q2n] If nobody relies, [q2x] stop. [q3] Pass both gates, and [q3b] perform the omitted or alternative procedure promptly. [q4] Never wait for next year's audit. [ca] Skipped test A: [ti3] unsent receivable confirmations. [a1] The team never mailed [a1b] confirmations. [a2] Yet it traced [a2b] subsequent cash receipts to every large account with zero exceptions. [a3] The opinion is [a3b] still supported, so [a3c] no further action is needed. [cb] Skipped test B: [ti4] missing inventory valuation testing. [b1] Nothing tested [b1b] valuation. [b2] Because the bank relies on Bear Partners LLP, we [b2b] promptly perform the test or alternatives. [b3] Never [b3b] pull the report first before checking facts. [alt] Here is what [ti7] alternative procedures look like in August. [al1] Inspect Year 1 [al1b] vendor invoices for cost, [al2] check Year 2 [al2b] selling prices for net realizable value, [al3] or count current stock and [al3b] roll back transactions to December 31. [out1] What if that work [ti5] finds a year-end error? [f1] Once you [f1b] uncover an error true at March 5, switch to subsequently discovered facts rules. [f2] [f2b] Discuss it with management and governance. [f3] If Polar [f3b] revises, issue a new report with an emphasis-of-matter paragraph. [f4] [f4b] If management refuses, notify governance and prevent reliance. [out2] Look at the [ti6] two other outcomes. [o1] No error means the opinion stays [o1b] supported; [o1c] document the work. [o2] If you [o2b] cannot perform any procedure, [o2c] consult legal counsel.
+Our client is [b0] Cub Jam Co. [b1] It's private, so we follow [b1b] the AICPA's standards. [b2] Our report on Year 1 is dated [b2b] March 5, Year 2, [b3] and Cub's bank [b3b] relies on it. [b4] In August, another partner at our firm reads the file, and finds [b4b] two tests that we planned and never did. [fk] So do we [fk0] have to go back? Ask two questions. [q1] First, is our opinion [q1b] weaker without the test? [q1n] If other work covers it, we're done. [q2] Second, is anybody [q2b] relying on our report, or likely to? [q2n] If nobody is, we don't have to go back. [q3] With two yeses, [q3b] we do the test now, or another one that tells us the same thing. [rb] Let's take the first test. Nobody counted the jars on December 31. But we did count them [rb0] on January 10. [n0] There were [n0b] 190,000. [n1] Add the [n1b] 30,000 that were sold since December, [n2] and take off the [n2b] 20,000 that were made. [n3] That's [n3b] 200,000 on December 31, just like the books. [tt] So [t1] the count is [t1b] covered, [t2] because [t2b] we worked back. [t3] And [t3b] there's nothing more to do. [t4] The second test was to check [t4b] what a jar costs to make. [t5] And [t5b] no other work covers [tt0] that one. The bank is relying on us, [t6] so we [t6b] go back.
 
-## How issuer rules go further (issuer)
+## Do it now (now)
 
 ```screen
-# For an issuer: __@ti1 PCAOB AS 2901__ goes wider
-strip 2
-strip done 1 @is0 Assess, then act promptly
+# It is August. __@c0 How do we test December__?
 [left 38]
-image pcaob-board 1:1 w=460
+image receipts 1:1 w=480
 [right]
-big Broader scope: engagement deficiencies
 list plain
-- @i1 Covers __@i1b omitted procedures__
-- @i2 Also covers __@i2b* insufficient evidence__ // or any __@i2c PCAOB standard failure__
-- @i3 Firm takes __@i3b* prompt remedial action__ // after report issuance
---- @exi
-# Beyond skipped tests: __@ti4 an example__
-[left 38]
-image workpaper-review-notes 1:1 w=460
-[right]
-big PCAOB AS 2901 applies even when a test ran
-list plain
-- @e1 Team tested revenue, so // __@e1b no procedure was skipped__
-- @e2 Inspection finds sample size // gave __@e2b=yellow insufficient evidence__
-- @e3 Still an __@e3b* engagement deficiency__: // firm must remediate and document
---- @ist
-# What PCAOB AS 2901 __@ti3 requires next__
-svg h=340
-<trail y="106" stops="s1 220, s2 790, s3 1360" />
-<icon name="clipboard-check" x="220" y="16" size="60" /><text x="220" y="182" text-anchor="middle" font-weight="500" hl="s1b">Assess &amp; test</text><text x="220" y="236" text-anchor="middle" class="ax">Check opinion support;<tspan x="220" dy="44">run added procedures</tspan></text>
-<icon name="file-text" x="790" y="16" size="60" /><text x="790" y="182" text-anchor="middle" font-weight="500" hl="s2b">Document</text><text x="790" y="236" text-anchor="middle" class="ax">Record evaluation<tspan x="790" dy="44">and remediation</tspan></text>
-<icon name="megaphone" x="1360" y="16" size="60" /><text x="1360" y="182" text-anchor="middle" font-weight="500" hl="s3b">If unsupported</text><text x="1360" y="236" text-anchor="middle" class="ax">Notify leadership &amp; SEC;<tspan x="1360" dy="44">prevent reliance</tspan></text>
---- @cmp
-# Nonissuer vs. issuer __@ti2 after release__
-table Feature | Nonissuer (AICPA / GAAS) | Issuer (PCAOB AS 2901)
-- @c1 Trigger | Omitted procedure // considered necessary | Any __@c1b* engagement deficiency__
-- @c2 Follow-up | Perform if impaired // and __@c2b users rely__ | __@c2c* Prompt remediation__ // and documentation
-- @c3 If unsupported | Post-issuance fact rules // or legal counsel | Notify management, audit // committee, and __@c3b* SEC__
+- @c1 __@c1b* Bills from Year 1__ // for the fruit, sugar, and glass
+- @c2 What the workers __@c2b were paid in Year 1__
+- @c3 What the jars __@c3b sold for in January__
+- @c4 Don't wait __@c4b=yellow for the next audit__
+--- @fd
+# The books __@fd0=yellow are $80,000 too high__
+table 200,000 jars of jam | Each | All
+- @d1 What the books say | @d1b __@d1c $3.00__ | @d1d __@d1e $600,000__
+- @d2 What they really cost | @d2b __@d2c 2.60__ | @d2d __@d2e 520,000__
+- @d3 (total) Too high by | @d3b $0.40 | @d3c ((@d3c+0.3 $80,000))
+text @d4 Materiality is $50,000, so __@d4b=yellow* this matters__
 ```
 
-[is0] What if the client were an issuer? [ti1] PCAOB AS 2901 goes much wider than omitted procedures. [i1] It covers [i1b] omitted procedures, [i2] plus [i2b] insufficient appropriate evidence or any [i2c] failure to follow PCAOB standards. [i3] Once spotted after issuance, the firm takes [i3b] prompt remedial action. [exi] Look at [ti4] an example beyond skipped tests. [e1] Suppose a team tested revenue, so [e1b] no procedure was skipped, [e2] yet a PCAOB inspection finds the sample provided [e2b] insufficient evidence. [e3] That is still an [e3b] engagement deficiency requiring remediation. [ist] Follow what AS 2901 [ti3] requires next. [s1] First, [s1b] assess opinion support and run added tests as needed. [s2] Second, [s2b] document both the evaluation and the remediation. [s3] Third, if the opinion cannot be supported or statements are misstated, [s3b] notify management, the audit committee, and the SEC, and prevent reliance. [cmp] Compare both rulebooks [ti2] side by side. [c1] AICPA GAAS covers omitted procedures; PCAOB AS 2901 covers any [c1b] engagement deficiency. [c2] GAAS checks support and [c2b] user reliance; AS 2901 mandates [c2c] prompt remediation and documentation. [c3] When unsupported, issuer firms notify leadership and the [c3b] SEC.
+It's August now. So [c0] how do we test December? The old papers are still there. [c1] We get [c1b] the bills from Year 1, for the fruit, the sugar, and the glass. [c2] We look at what the workers [c2b] were paid. [c3] And we check what the jars [c3b] sold for in January, in case they're worth less than they cost. [c4] And we do it now. We don't wait [c4b] for the next audit. [fd] So what do we find? At the end of Year 1, Cub had 200,000 jars. [d1] The books say that each one cost [d1b] [d1c] $3.00, [d1d] and that's [d1e] $600,000. [d2] But the bills say [d2b] [d2c] $2.60, [d2d] and that's [d2e] $520,000. [d3] So the jars are [d3b] [d3c] $80,000 too high. [fd0] [d4] Materiality for Cub is $50,000, so [d4b] this matters.
 
-## Reusing a report in a stock offering (reg)
-
-```screen
-# Part 2: __@ti1 Panda Foods Inc.__ goes public
-strip 3
-strip done 2 @rg0 AS 2901 wider scope
-[left 38]
-image shareholders 1:1 w=460
-[right]
-big Securities Act of 1933 (Form S-1)
-list plain
-- @r1 Panda Foods Inc. files a __@r1b Form S-1__ // for an initial public offering (IPO)
-- @r2 Includes Bear Partners LLP's // __@r2b March 5__ audit report on Year 1
-- @r3 Filing speaks as of its // __@r3b* effective date__, not report date
---- @cpy
-# Bank copy vs. __@ti7 1933 Act filing__
-buckets h=180
-- @cp1 ![report] Copy for a bank lender
-  - @cp1 Unchanged statements keep // __@cp1b original March 5__ date
-  - @cp1 __@cp1c No new search__ required
-- @cp2 ![shareholders] Reused in a Form S-1
-  - @cp2 Search __@cp2b* extends__ to effective date
-  - @cp2 Requires __@cp2c* written consent__
---- @tl
-# Watch the search extend to __@ti2 May 20__
-timeline 0..165 pad=0
-- @t1 0 w=270 Dec 31 ;; Balance sheet
-- @t2 55 w=260 __@t2b March 5__ ;; Report date
-- @t3 92 ^ w=240 __@t3b April 10__ ;; Filing date
-- @t4 130 w=260 __@t4b* May 20__ ;; Effective date
-- @t5 155 ^ w=230 __@t5b June 3__ ;; Closing
-- @s1 span green 0..55 Normal search
-- @s2 span gray 55..130 Added for __@s2b* 1933 Act__ (S-1 review)
---- @liab
-# Why __@ti3 May 20__ is the deadline
-[left 38]
-image law-scale 1:1 w=460
-[right]
-big Section 11 liability
-list plain
-- @l1 Auditor can be liable if statements // are misleading on the __@l1b* effective date__
-- @l2 Defense requires a // __@l2b* reasonable investigation__ to May 20
-- @l3 Filing date (April 10) and closing // (June 3) are __@l3b=yellow exam distractors__
---- @proc
-# What the __@ti4 S-1 review__ includes (part 1)
-[left 38]
-image magnifier 1:1 w=460
-[right]
-list ticks
-- @pr1 Usual subsequent events steps: // inquire of management, read minutes
-- @pr2 Read the latest __@pr2b interim statements__
-- @pr3 Read the __@pr3b* entire prospectus__ // and pertinent filing sections
---- @exp
-# S-1 review (part 2): __@ti6 experts and officer letter__
-[left 58]
-doc Officer Representation Letter ;; Near May 20
-- @e1 No events since March 5 have a // __@e1b=line material effect__ on the audited statements
-- @e2 Any required subsequent event // is already __@e2b=line reflected or disclosed__
-[right]
-list plain
-- @e3 Also read the __@e3b* "experts" section__ // to verify auditor wording
-- @e4 Statements remain // __@e4b management's__, not ours
---- @not
-# What an S-1 review does __@ti5=yellow not__ require
-list
-- (x@nt1) @nt1 __@nt1b=yellow Do not audit__ the first-quarter interim statements
-- (x@nt2) @nt2 __@nt2b=yellow Do not audit__ transactions between March 5 and May 20
-- (x@nt3) @nt3 __@nt3b=yellow Do not re-confirm__ Year 1 year-end receivable balances
-```
-
-[rg0] Now Part 2: reusing an audit report in a stock offering. [r1] [ti1] Panda Foods Inc. files a [r1b] {Form S-1|Form S one} under the Securities Act of 1933 for an initial public offering, or IPO. [r2] It includes Bear Partners LLP's [r2b] March 5 report on Year 1. [r3] A 1933 Act registration statement speaks as of its [r3b] effective date, not the report date. [cpy] Contrast a bank copy with a [ti7] 1933 Act filing. [cp1] Reissuing an unchanged report for a lender keeps the [cp1b] original March 5 date with [cp1c] no new search. [cp2] Dropping that same report into an {S-1|S one} [cp2b] extends your search and requires [cp2c] written consent. [tl] Track the dates. [t1] Year 1 ends December 31, [t2] normal search stops [t2b] March 5, [t3] Panda files [t3b] April 10, [t4] the filing turns effective [t4b] May 20, [t5] and the offering closes [t5b] June 3. [s1] Normally we stop at March 5. [s2] Under the [s2b] 1933 Act, we extend subsequent events procedures to [ti2] May 20. [liab] Why [ti3] May 20? [l1] Under Section 11, an auditor can be liable if statements are misleading on the [l1b] effective date. [l2] Your defense needs a [l2b] reasonable investigation through May 20. [l3] Filing and closing dates are [l3b] exam distractors. [proc] Part one of the [ti4] {S-1|S one} review: [pr1] inquire of management and read board minutes, [pr2] read latest [pr2b] interim statements, [pr3] and read the [pr3b] entire prospectus and pertinent filing sections. [exp] Part two covers [ti6] experts and an officer letter. [e1] Get written representations near May 20 confirming no unreflected events have a [e1b] material effect [e2] and required items are [e2b] reflected or disclosed. [e3] Also read the [e3b] "experts" section [e4] so statements clearly stay [e4b] management's. [not] Watch what it does [ti5] not require: [nt1] [nt1b] do not audit first-quarter statements, [nt2] [nt2b] do not audit later transactions, [nt3] and [nt3b] do not re-confirm Year 1 receivables.
-
-## What the predecessor auditor does (pred)
+## Three ways it can end (ends)
 
 ```screen
-# Earlier year audited by __@ti1 another firm__
-[left 38]
-image predecessor-auditor-handover 1:1 w=480
-[right]
-big Summit Audit LLP (predecessor)
-list plain
-- @pd1 Audited Panda Foods Inc.'s earlier // statements included in the Form S-1
-- @pd2 Has a __@pd2b* narrower duty__ than // the current auditor
-- @pd3 Does __@pd3b=yellow not__ run full subsequent // events tests or ask officers for a letter
---- @pdc
-# Predecessor vs. current auditor __@ti2 in an S-1__
-buckets h=180
-- @p1 ![predecessor-auditor-handover] Predecessor (Summit Audit LLP)
-  - @p1a Read __@p1b pertinent parts__ of prospectus
-  - @p1d Get __@p1c* rep letter from successor__ // (Bear Partners LLP)
-- @p2 ![audit] Current auditor (Bear Partners LLP)
-  - @p2a Read __@p2b entire prospectus__
-  - @p2d Full subsequent events search // plus __@p2c* officer rep letter__
-```
-
-What if the {Form S-1|Form S one} also includes an earlier year audited by [ti1] another firm, Summit Audit LLP? [pd1] Summit cannot do nothing once its report enters the filing. [pd2] Yet it has a [pd2b] narrower duty than Bear Partners LLP. [pd3] Summit does [pd3b] not run the full subsequent events search or ask Panda's officers for a letter. [pdc] Compare both firms [ti2] in an {S-1|S one}. [p1] Summit has two jobs: [p1a] read [p1b] pertinent parts of the prospectus, [p1d] and get a [p1c] representation letter from the successor, Bear Partners LLP, saying whether our audit found anything affecting the prior year. [p2] Bear Partners LLP does the full work: [p2a] read the [p2b] entire prospectus, [p2d] run full subsequent events tests to May 20, and get the [p2c] officer rep letter.
-
-## Consents, awareness, and comfort letters (consent)
-
-```screen
-# Audit report needs __@ti1 written consent__
-strip 4
-strip done 3 @cn0 Extended to May 20
-[left 58]
-doc Exhibit 23 ;; Consent of Independent Auditor
-- @c1 We __@c1b=line* consent to the use__ in this
-- @c1 Registration Statement on Form S-1 of
-- @c2 our report dated __@c2b=line March 5, Year 2__...
-[right]
-list plain
-- @c3 Required under the __@c3b 1933 Act__ // (even if incorporated by reference)
-- @c4 Triggers __@c4b Section 11__ liability // on the effective date
---- @awr
-# Interim review gets an __@ti4 awareness letter__
-[left 38]
-image letter 1:1 w=460
-[right]
-big Exhibit 15 (not a consent)
-list plain
-- @a1 Review report on interim numbers is // __@a1b not part__ of filing for Section 11
-- @a2 Needs __@a2b=yellow* no written consent__ // under the 1933 Act
-- @a3 Firm sends an __@a3b* awareness letter__ // acknowledging use of its review report
---- @wth
-# What if Panda Foods Inc. __@ti2 refuses to fix__ an error?
-[left 38]
-image signing-no 1:1 w=460
-[right]
+# The late test __@e0 can end three ways__
+table What happened | What we do
+- @e1 We find __@e1b* no mistake__ | @e2 Write down the work. __@e2b* The opinion stands__
+- @e3 We find __@e3b=yellow a mistake like the $80,000__ | @e4 It is now __@e4b a fact from before our report__
+- @e5 We __@e5b=yellow can't do any test__ | @e6 Ask __@e6b a lawyer__ what we owe to whom
+--- @fx
+# We found a mistake of $80,000. __@fx0 Now what__?
 list numbers
-- @w1 May 14: our S-1 review spots a // __@w1b material lawsuit__ filed in April
-- @w2 Panda Foods Inc. __@w2b=yellow refuses__ to add // the required disclosure
-- @w3 Consider __@w3b* withholding consent__ // (with legal counsel)
-- @w4 Without consent, Panda Foods Inc. // __@w4b cannot use our report__
---- @com1
-# The third letter: __@ti3 comfort letter__ to underwriters
-[left 38]
-image lawyer 1:1 w=460
-[right]
-big Not filed with the SEC
-list plain
-- @cm1 Addressed to the __@cm1b* underwriters__ // for their due-diligence defense
-- @cm2 Never given to the // __@cm2b=yellow general public__
-- @cm3 Covers independence, interim data, // and __@cm3b agreed financial figures__
---- @com2
-# What a comfort letter __@ti5 can and cannot__ say
-table Item in comfort letter | Assurance allowed
-- @k1 Independence and SEC rule // compliance of audited statements | __@k1b* Positive assurance__
-- @k2 Unaudited interim statements // or subsequent changes | __@k2b* Negative assurance__ // (only if reviewed or audited)
-- @k3 Unaudited figures or // internal control effectiveness | __@k3b=yellow* Never positive assurance__
---- @sum3
-# Three 1933 Act letters __@ti6 side by side__
-table Letter | Goes to | Key purpose
-- @s1 __@s1b Written consent__ | SEC (Exhibit 23) | Allows use of __@s1c audit report__
-- @s2 __@s2b Awareness letter__ | SEC (Exhibit 15) | Acknowledges __@s2c interim review__
-- @s3 __@s3b Comfort letter__ | Underwriters only | Supports __@s3c due-diligence__ defense
+- @f1 __@f1b Talk__ to management, and to the board
+- @f2 The company __@f2b* corrects its statements__, // and tells the bank
+- @f3 We test the correction, // and __@f3b* write a new report__
+- @f4 If it refuses, we warn its board, and then we // __@f4b=yellow stop people from relying on our old one__
 ```
 
-[cn0] Before Panda's filing goes live, three offering letters appear on the exam. First: an audit report needs [ti1] written consent. [c1] Exhibit 23 states we [c1b] consent to the use of our report [c2] dated [c2b] March 5, Year 2. [c3] The [c3b] 1933 Act requires it even when incorporated by reference, [c4] and consenting brings [c4b] Section 11 liability. [awr] Second: an interim review gets an [ti4] awareness letter instead. [a1] Under SEC rules, a review report is [a1b] not part of the filing for Section 11. [a2] So it needs [a2b] no statutory consent, [a3] only an [a3b] awareness letter, Exhibit 15. [wth] Flip one fact: what if Panda [ti2] refuses to fix a late discovery? [w1] Suppose on May 14 we spot an April [w1b] material lawsuit, [w2] and management [w2b] refuses to disclose it. [w3] With legal counsel, we consider [w3b] withholding consent. [w4] Without it, Panda [w4b] cannot use our report. [com1] Third is [ti3] the comfort letter. [cm1] It goes straight to the [cm1b] underwriters for due diligence, never filed with the SEC [cm2] or given to the [cm2b] general public. [cm3] It covers independence, interim numbers, and [cm3b] agreed financial figures. [com2] Know what it [ti5] can and cannot say. [k1] Independence and audited SEC rule compliance get [k1b] positive assurance. [k2] Unaudited interim statements or recent balance changes get [k2b] negative assurance, only if reviewed or audited. [k3] Unaudited figures and internal controls [k3b] never get positive assurance. [sum3] Lock all three letters [ti6] side by side. [s1] [s1b] Written consent goes to the SEC for an [s1c] audit report. [s2] An [s2b] awareness letter goes to the SEC for an [s2c] interim review. [s3] And a [s3b] comfort letter goes only to underwriters for [s3c] due diligence.
+A late test [e0] can end three ways. [e1] If we find [e1b] no mistake, [e2] we write down what we did, and [e2b] our opinion stands. [e3] If we find [e3b] a material mistake, like the $80,000, it was there before March 5. [e4] So it's [e4b] a fact from before our report, and there are rules for that. [e5] And what if we [e5b] can't do any test? Say that the old papers are gone. [e6] Then we ask [e6b] a lawyer what we have to do for the client, and for the bank. [fx] We did find $80,000. So [fx0] what happens next? [f1] We [f1b] talk to management, and to the board. [f2] Cub [f2b] corrects its statements, and tells the bank. [f3] We test the correction, and [f3b] write a new report. It has a paragraph that says what was corrected. [f4] And if Cub refuses, we warn its managers and its board, and then we [f4b] stop people from relying on our old report.
+
+## What if it were public? (public)
+
+```screen
+# For a public company, __@g0 the rule is wider__
+[left 38]
+image workpaper-review-notes 1:1 w=480
+[right]
+big @g1 AS 2901 covers any __@g1b* engagement deficiency__
+list plain
+- @g2 A test that __@g2b nobody did__
+- @g3 A test that was __@g3b=yellow too small__
+- @g4 __@g4b Any other PCAOB rule__ that we broke
+--- @sm
+# We tested 10 sales, __@sm0=yellow not the 60 that we needed__
+buckets h=200
+- @i1 ![missing-invoice] The AICPA's rule
+  - @i2 It is about __@i2b skipped tests__
+- @i3 ![magnifier] The PCAOB's rule
+  - @i4 Too little evidence __@i4b* counts, too__
+--- @dw
+# So what does __@dw0 the PCAOB ask for__?
+fork
+- @j1 Is it __@j1b probable that nobody relies__ on the report? | @j1n Yes > We can leave it
+- @j2 Do we have __@j2b enough evidence__ for our opinion? | @j2n No > __@j2c=yellow Get it__, or stop people from relying
+- @j3 (end) Fix the rest, __@j3b by how serious it is__
+text @j4 And __@j4b* write down__ what we decided, and what we did
+```
+
+What if Cub were a public company? Then [g0] the PCAOB's rule is wider. [g1] It's called AS 2901, and it covers any [g1b] engagement deficiency. That's anything in our audit that wasn't done the way it should've been. [g2] It can be a test that [g2b] nobody did. [g3] It can be a test that was [g3b] too small. [g4] Or it can be [g4b] any other PCAOB rule that we broke. [sm] Here's the difference. Say that we tested 10 sales, [sm0] and we needed 60. [i1] [i2] The AICPA's rule is about [i2b] skipped tests, and we didn't skip this one. [i3] [i4] But under the PCAOB's rule, too little evidence [i4b] counts, too. [dw] So what does [dw0] the PCAOB ask for? [j1] First, is it [j1b] probable that nobody relies on our report? [j1n] Then we can leave it. But if it's in the company's latest filing, somebody usually does. [j2] Next, do we have [j2b] enough evidence for our opinion? [j2n] If not, [j2c] we get it. If we can't, we stop people from relying on our report. [j3] And we fix the rest, [j3b] by how serious it is. [j4] And either way, we [j4b] write down what we decided, and what we did.
+
+## A report that's used again (offer)
+
+```screen
+# Cub Jam Co. wants to __@k0 sell stock to the public__
+[left 38]
+image stock-exchange-bell 1:1 w=500
+[right]
+big @k1 It files a __@k1b* registration statement__
+list plain
+- @k2 The law is __@k2b the Securities Act of 1933__
+- @k3 Our report on Year 2 __@k3b* is in it__, // and that audit followed the PCAOB's rules
+--- @tl
+# The search goes on __@tl0 to May 20__
+timeline 0..165 pad=0
+- @m1 64 w=300 __@m1b March 5__ ;; Our report
+- @m2 100 ^ w=300 __@m2b April 10__ ;; The company files
+- @m3 140 w=320 __@m3b* May 20__ ;; The filing takes effect
+- @m4 154 ^ w=300 __@m4b June 3__ ;; The sale closes
+- @m5 span gray 0..64 The usual search
+- @m6 span green 64..140 __@m6b* We search again__
+--- @wy
+# Why __@wy0 May 20__?
+[left 38]
+image law-scale 1:1 w=480
+[right]
+list plain
+- @v1 From that day, __@v1b investors can buy__
+- @v2 If our part is badly wrong that day, // they __@v2b=yellow can sue us__ under Section 11
+- @v3 Our defense: we __@v3b* looked carefully__, // right up to that day
+```
+
+Now the second reason to go back. A year later, Cub wants to [k0] sell stock to the public. [k1] Cub files a [k1b] registration statement with the SEC. [k2] The law behind it is [k2b] the Securities Act of 1933. [k3] And our report on Year 2 [k3b] is in it. Because of this sale, that audit followed the PCAOB's rules. [tl] So look at the dates. [m1] [m5] We looked for new events until [m1b] March 5, the date of our report. [m2] Cub files on [m2b] April 10. [m3] The filing takes effect on [m3b] May 20. [m4] And the sale closes on [m4b] June 3. So where does our work end? [m6] We [m6b] search again, and we go on [tl0] to May 20. [wy] Why [wy0] May 20, and not one of the others? [v1] Because from that day, [v1b] investors can buy the stock. [v2] If the statements that we audited are badly wrong on that day, investors [v2b] can sue us. That's Section 11 of the law. [v3] And our defense is that we [v3b] looked carefully, right up to that day.
+
+## What we check again (look)
+
+```screen
+# Before May 20, __@o0 we do four things__
+list numbers
+- @o1 __@o1b Ask__ management what has happened, // and read the minutes
+- @o2 Read the __@o2b newest monthly // or quarterly statements__
+- @o3 Read __@o3b the whole prospectus__, // and __@o3c* what it says about us__
+- @o4 Get __@o4b a new letter__ from the officers, // __@o4c* close to May 20__
+--- @nt
+# And __@nt0=yellow we don't do these__
+list
+- (x@p1) @p1 Audit __@p1b the first quarter__
+- (x@p2) @p2 Test __@p2b the sales since March__
+- (x@p3) @p3 Ask customers __@p3b about December again__
+--- @od
+# What if __@od0 another firm__ audited Year 1?
+[left 38]
+image predecessor-auditor-handover 1:1 w=500
+[right]
+big @r1 It has __@r1b two jobs__ of its own
+list plain
+- @r2 Read __@r2b* the parts of the filing // that matter for its year__
+- @r3 Get __@r3b* a letter from us__: did we find anything // that changes its year?
+```
+
+So what do we do before May 20? [o0] Four things. [o1] We [o1b] ask management what has happened, and we read the minutes. [o2] We read the [o2b] newest monthly or quarterly statements. [o3] We read [o3b] the whole prospectus, which is the part that investors get. And we check [o3c] what it says about us. It can't say that we prepared the statements, because management did. [o4] And we get [o4b] a new letter from Cub's officers, [o4c] close to May 20. It says whether anything has happened that changes the statements. [nt] And [nt0] we don't do these. [p1] We don't audit [p1b] the first quarter. [p2] We don't test [p2b] the sales since March. [p3] And we don't ask customers [p3b] about December again. [od] Now change one fact. Say that [od0] another firm audited Year 1, and its report is in the filing, too. [r1] That firm has [r1b] two jobs of its own. [r2] It reads [r2b] the parts that matter for its year. [r3] And it gets [r3b] a letter from us, which says whether we found anything that changes its year.
+
+## A fire in May (fire)
+
+```screen
+# On May 12, we read the minutes: __@s0=yellow a fire__
+[left 38]
+image burned 1:1 w=460
+[right]
+big @s1 On __@s1b May 2__, a fire burned // a lot of Cub Jam Co.'s stock of jars
+list plain
+- @s2 Did it exist __@s2b at year-end__? No
+- @s3 So __@s3b no number changes__
+- @s4 But investors __@s4b* need a note__
+--- @sg
+# The company adds the note, __@sg0=yellow or it refuses__
+buckets h=200
+- @u1 ![notes] It adds the note
+  - @u2 We __@u2b test it__
+  - @u3 Our report __@u3b* gets a new date__ for it
+- @u4 ![signing-no] It refuses
+  - @u5 We may __@u5b=yellow* hold back our consent__
+  - @u6 Then it __@u6b can't use our report__
+```
+
+On May 12, we read the minutes, and there was [s0] a fire. [s1] On [s1b] May 2, it burned a lot of Cub's jars. [s2] Did that exist [s2b] at the end of Year 2? No. [s3] So [s3b] no number changes. [s4] But the loss is material, so investors [s4b] need a note about it. [sg] And now it's up to Cub. [u1] Say that it adds the note. [u2] We [u2b] test it, [u3] and our report [u3b] gets a second date, for that note. [u4] But what if [sg0] it refuses? [u5] Then we may [u5b] hold back our consent, which is our permission to use the report. We'd ask a lawyer first. [u6] Without it, Cub [u6b] can't put our report in the filing.
+
+## Who has to sign what? (papers)
+
+```screen
+# An audit report __@w0 needs our consent__
+[left 38]
+image signing 1:1 w=480
+[right]
+list plain
+- @w1 It is __@w1b in writing__
+- @w2 The company __@w2b files it__, as Exhibit 23
+- @w3 It is needed even if the filing // only __@w3b* points to our report__
+--- @rv
+# And what about __@rv0 a review__?
+table What we did | What we sign | Section 11?
+- @x1 __@x1b An audit__ of the year | @x2 __@x2b* A consent__, Exhibit 23 | @x3 __@x3b=yellow Yes__
+- @x4 __@x4b A review__ of a quarter | @x5 __@x5b* We know it is used__, Exhibit 15 | @x6 __@x6b No__
+text @x0 A review is __@x0b much less work__ than an audit
+--- @cf
+# The bank that sells the stock __@cf0 wants a letter, too__
+[left 36]
+image banker 1:1 w=460
+[right]
+big @y1 The underwriter gets // __@y1b* a comfort letter__
+list plain
+- @y2 We are __@y2b independent__
+- @y3 The audited statements // __@y3b follow the SEC's rules for their form__
+- @y4 On a quarter that we reviewed: // __@y4b=yellow nothing came to our attention__
+```
+
+So let's look at that consent. An audit report [w0] always needs one. [w1] It's [w1b] in writing. [w2] Cub [w2b] files it with the registration statement, as Exhibit 23. [w3] And we have to give it even if the filing only [w3b] points to our report, say in an old annual report. [rv] And what about [rv0] a review? Say that we reviewed Cub's first quarter. [x0] A review is [x0b] much less work, so the law treats it differently. [x1] For [x1b] the audit, [x2] we sign [x2b] a consent, [x3] and [x3b] yes, Section 11 covers it. [x4] For [x4b] the review, [x5] there's no consent. We sign a letter that says [x5b] we know it's being used. [x6] And Section 11 [x6b] doesn't cover it. [cf] One more. The bank that sells the stock [cf0] wants a letter, too. [y1] That bank is called the underwriter, and it gets [y1b] a comfort letter. The letter doesn't go to the SEC. [y2] It says that we're [y2b] independent, [y3] and that the audited statements [y3b] follow the SEC's rules for their form. [y4] On the quarter, it only says that [y4b] nothing came to our attention.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# After the report is out __@ti1 in six lines__
-strip off
+# After the report is out
 recap
-- @r1 :search-check: Omitted test | Assess __@z1* present support__ under GAAS
-- @r2 :clock: Support impaired | Users rely? __@z2* Perform promptly__ or call counsel
-- @r3 :shield-alert: PCAOB AS 2901 | Remediate any __@z3* engagement deficiency__
-- @r4 :calendar-range: Form S-1 | Extend to __@z4* effective date__; read prospectus
-- @r5 :users: Predecessor | Read pertinent parts; get __@z5* successor letter__
-- @r6 :file-signature: Offering letters | __@z6* Consent__ (audit), __@z6b awareness__, __@z6c comfort__
+- @z1 :search: A skipped test | @z1b Is our opinion weaker? __@z1c* Is anybody relying on it?__
+- @z2 :hourglass: Two yeses | @z2b __@z2c* Do it now__, or another test
+- @z3 :landmark: Public company | @z3b Any deficiency, and __@z3c=yellow* too little evidence, too__
+- @z4 :calendar: A sale of stock | @z4b Search again, __@z4c* to the day it takes effect__
+- @z5 :users: The old auditor | @z5b Reads its parts, and __@z5c* gets a letter from us__
+- @z6 :pen-line: To use our report | @z6b An audit __@z6c* needs our consent__
 ```
 
-Here is everything after the report is out [ti1] in six lines. [r1] Under GAAS, an omitted test starts by assessing [z1] present support. [r2] If impaired and users rely, [z2] perform the test promptly or call counsel. [r3] Under PCAOB AS 2901, remediate and document any [z3] engagement deficiency. [r4] In a {Form S-1|Form S one}, extend your search to the [z4] effective date and read the entire prospectus. [r5] A predecessor reads pertinent parts and gets the [z5] successor's letter. [r6] And match the letters: [z6] consent for audits, [z6b] awareness for reviews, and [z6c] comfort for underwriters.
+So here's what can happen after the report is out. [z1] When we skipped a test, [z1b] we ask if our opinion is weaker, and [z1c] if anybody is relying on it. [z2] With two yeses, [z2b] [z2c] we do it now, or we do another test. [z3] At a public company, [z3b] the rule covers any deficiency, [z3c] even too little evidence. [z4] When the company sells stock, [z4b] we search again, [z4c] to the day that the filing takes effect. [z5] An earlier auditor [z5b] reads its own parts, and [z5c] gets a letter from us. [z6] And to use our report, [z6b] the company [z6c] needs our written consent.
 
 ## Where to go next (outro)
 
-[links] After the report leaves your desk, your duty restarts only when a gap surfaces in your own work or when your report enters a public offering. [next] In the next video, we start the reporting unit and build an auditor's report from scratch, section by section. [date] We'll see you there.
+[links] So when somebody asks about an old report, ask who is relying on it today. [next] In the next video, we'll build an auditor's report, one part at a time.

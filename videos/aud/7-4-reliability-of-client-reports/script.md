@@ -19,13 +19,13 @@ list plain
 - @o1 A client gives you __@o1b lists, schedules, and spreadsheets__
 - @o2 None of them is evidence // until you know that __@o2b* it is reliable__
 --- @jp
-# JPMorgan Chase was about to __@ti2 buy Frank__
+# In 2021, JPMorgan Chase wanted __@ti2 to buy Frank__
 logo jpmorgan-chase
 [left 38]
 image form 1:1 w=450
 [right]
 list plain
-- @j1 Frank was a startup that helped students // __@j1b fill in aid forms__
+- @j1 A startup that helped students // __@j1b with aid forms__
 - @j2 It said that it had // __@j2b more than 4 million customers__
 --- @cnt
 # An outside firm __@ti3 checked the list__
@@ -45,11 +45,11 @@ image same-faces 1:1 w=480
 [right]
 columns h=300
 - @f1 gray On the list | 4.3
-- @f2 green Real, at most | ((@f2b=black 0.3))
+- @f2 green Real: fewer // than 300,000 | ((@f2b=black 0.3))
 small @f1 In millions, rounded. SEC press release 2023-74, April 4, 2023; U.S. sentencing memorandum, September 15, 2025
 ```
 
-When a client gives you a report, you can't use it as evidence until [ti1] you've tested the report. [o1] It may be [o1b] a list, a schedule, or a spreadsheet. [o2] Before you rely on it, you have to know that [o2b] it's reliable. [jp] In 2021, JPMorgan Chase was about to [ti2] buy Frank, [j1] a startup that helped students [j1b] fill in aid forms. [j2] Frank said that it had [j2b] more than 4 million customers. [cnt] The bank wanted proof, so an outside firm [ti3] checked the customer list. [c1] It counted the rows, and there were [c1b] about 4.3 million. [c2] It checked that the boxes were [c2b] filled in, and they were. That's what it was asked to do. [c3] So the bank paid [c3b] $175 million. [fk] But were they [ti4] real people? [f1] The people on that list had been made up, with a computer. A jury found that it was fraud. [f2] The real number of customers, the SEC said, was [f2b] less than 300,000. So the count was right, and the list was still no good. [title] In this video, we'll ask [four] four questions about a report that an {AI|A I} tool made. We'll see [comp] if anything's missing, [acc] if anything's wrong, [auth] if it's really what the tool made, and [bias] if somebody pushed it one way. Then we'll look at [tool] the tool itself, [out] information from outside, and [query] what a filter can hide.
+When a client gives you a report, you can't use it as evidence until [ti1] you've tested the report. [o1] It may be [o1b] a list, a schedule, or a spreadsheet. [o2] Before you rely on it, you have to know that [o2b] it's reliable. [jp] In 2021, JPMorgan Chase wanted [ti2] to buy Frank, [j1] a startup that helped students [j1b] fill in aid forms. [j2] Frank said that it had [j2b] more than 4 million customers. [cnt] The bank wanted proof, so an outside firm [ti3] checked the customer list. [c1] It counted the rows, and there were [c1b] about 4.3 million. [c2] It checked that the boxes were [c2b] filled in, and they were. That's what it was asked to do. [c3] So the bank paid [c3b] $175 million. [fk] But were they [ti4] real people? [f1] Most of the people on that list had been made up, with a computer. A jury found that it was fraud. [f2] The real number of customers, the SEC said, was [f2b] fewer than 300,000. So the count was right, and the list was still no good. [title] In this video, we'll ask [four] four questions about a report that an {AI|A I} tool made. We'll see [comp] if anything's missing, [acc] if anything's wrong, [auth] if it's really what the tool made, and [bias] if somebody pushed it one way. Then we'll look at [tool] the tool itself, [out] information from outside, and [query] what a filter can hide.
 
 ## Four questions to ask (four)
 
@@ -65,7 +65,7 @@ text @q4c The exam's words for the last one: // __@q4d* susceptibility to manage
 # Which one did Frank's list __@ti4=yellow fail__?
 table The question | Frank's list
 - @u1 Complete? | __@u1b Yes__, the count agreed
-- @u2 Authentic? | __@u2b=yellow* No__, the people were made up
+- @u2 Authentic? | __@u2b=yellow* No__, most of the people // were made up
 --- @pan
 # Panda Industries __@ti2 runs 40 cafes__
 [left 38]
@@ -85,10 +85,10 @@ doc Lease schedule ;; Made by the AI tool
 doc General ledger ;; December 31, Year 2
 - (hl@g3b) @g3 Lease liability | $9,000,000
 [full]
-text @g4 The entry __@g4b=yellow was made from the schedule__, so of course they agree
+text @g4 The entry __@g4b=yellow was made from the schedule__
 ```
 
-It doesn't matter if a report comes from a person, a system, or an {AI|A I} tool. You ask [ti1] the same four questions. [q1] Is it [q1b] complete, or is something missing? [q2] Is it [q2b] accurate, or is something wrong? [q3] Is it [q3b] authentic, so is it really what it says it is? [q4] And is it [q4b] biased, so did somebody shape it? [q4c] The exam calls that one [q4d] susceptibility to management bias. [fr] So which one did Frank's list [ti4] fail? [u1] It was complete, [u1b] because the count agreed. [u2] It wasn't authentic, because [u2b] the people on it were made up. [pan] So let's try them on a company that we made up. Panda Industries [ti2] runs 40 cafes, [p1] and it [p1b] rents the space for all of them. [p2] An {AI|A I} tool [p2b] read the leases, and put them all in one schedule. [p3] And you want to use it [p3b] as evidence. [agr] It looks good. [g1] It has 40 leases, [g2] and a lease liability of [g2b] $9 million. [g3] The ledger says [g3b] $9 million, too. It agrees [ti3] to the dollar. [g4] But somebody made that entry [g4b] from this schedule. So of course they agree. You've only checked the schedule against itself.
+It doesn't matter if a report comes from a person, a system, or an {AI|A I} tool. You ask [ti1] the same four questions. [q1] Is it [q1b] complete, or is something missing? [q2] Is it [q2b] accurate, or is something wrong? [q3] Is it [q3b] authentic, so is it really what it says it is? [q4] And is it [q4b] biased, so did somebody shape it? [q4c] The exam calls that one [q4d] susceptibility to management bias. [fr] So which one did Frank's list [ti4] fail? [u1] It was complete, [u1b] because the count agreed. [u2] But it wasn't authentic, because [u2b] most of the people on it were made up. So one good answer isn't enough. You need all four. [pan] So let's try them on a company that we made up. Panda Industries [ti2] runs 40 cafes, [p1] and it [p1b] rents the space for all of them. [p2] An {AI|A I} tool [p2b] read the leases, and put them all in one schedule. [p3] And you want to use it [p3b] as evidence. [agr] It looks good. [g1] It has 40 leases, [g2] and a lease liability of [g2b] $9 million. [g3] The ledger says [g3b] $9 million, too. It agrees [ti3] to the dollar. [g4] But somebody made that entry [g4b] from this schedule. So of course they agree. You've only checked the schedule against itself.
 
 ## Is anything missing? (comp)
 
@@ -119,17 +119,16 @@ list
 - (v@n3) @n3 Panda Industries pays 40 landlords, // and __@n3b* all 40 are on the schedule__
 ```
 
-First, is anything missing? [s3] You count the signed contracts, and compare them with [s3b] the tool's own log. [s1] There are 40 on file, and the tool [ti1] read [s1b] 38 of them. [s2] So it skipped [s2b] 2. [why] An {AI|A I} tool can [ti2] skip a contract, and the schedule still looks finished. [w1] One of these was [w1b] a bad scan, [w2] and one had [w2b] changes written on it by hand. [w3] Here, somebody noticed, and typed them in, so [w3b] all 40 are there. [nev] But what about a lease that was [ti3] never on file? [n1] The tool [n1b] can't tell you about that one. [n2] But if there's a cafe, somebody [n2b] pays the rent. [n3] So you look at who Panda pays every month. You find 40 landlords, and [n3b] all 40 are on the schedule. So it's complete.
+First, is anything missing? [s3] You count the signed contracts, and compare them with [s3b] the tool's own log. A log is the tool's list of what it read, and what it couldn't. [s1] There are 40 on file, and the tool [ti1] read [s1b] 38 of them. [s2] So it skipped [s2b] 2. [why] An {AI|A I} tool can [ti2] skip a contract, and the schedule still looks finished. [w1] One of these was [w1b] a bad scan, [w2] and one had [w2b] changes written on it by hand. [w3] Here, somebody noticed, and typed them in, so [w3b] all 40 are there. [nev] But what about a lease that was [ti3] never on file? [n1] The tool [n1b] can't tell you about that one. [n2] But if there's a cafe, somebody [n2b] pays the rent. [n3] So you look at who Panda pays every month. You find 40 landlords, and [n3b] all 40 are on the schedule. So it's complete.
 
 ## Is anything wrong? (acc)
 
 ```screen
-# An AI tool can __@ti1=yellow be wrong, and look right__
+# It can look right, and __@ti1=yellow be wrong__
 [left 40]
-big @m0 What can it do?
 list plain
 - @m1 __@m1b Misread__ a number
-- @m2 __@m2b=yellow Make up__ a term that // is not in the contract
+- @m2 __@m2b=yellow Make up__ a term: // a __@m2c=yellow* hallucination__
 [right]
 svg h=330
 <many name="file-text" count="40" across="8" x="60" y="10" size="44" step="62" green="3 8 12 14 19 23 26 30 35 38" data-at="smp" />
@@ -151,7 +150,7 @@ doc The schedule ;; Store 14
 text @ten 10 leases checked, and __@ten2* all 10 agree__
 ```
 
-Next, is it accurate? [m0] An {AI|A I} tool can be [ti1] wrong, and still look right. [m1] It can [m1b] misread a number. [m2] It can even [m2b] make up a term that isn't in the contract at all. [smp] So you [smp2] pick a sample, and go back to the signed leases. [doc] Here's store 14. You go [ti2] line by line, through the terms that drive the liability. [r1] The rent is $100,000 a year, [r2] and [r2b] it agrees. [t1] The first term is 5 years, [t2] and [t2b] that agrees. [k1] And Panda can renew for 5 more years. [k2] [k2b] That agrees, too. [ten] You check 10 leases, and [ten2] all 10 are right. A lot of people would stop here.
+Next, is it accurate? An {AI|A I} tool's work can look right, and [ti1] be wrong. [m1] It can [m1b] misread a number. [m2] It can even [m2b] make up a term that isn't in the contract at all. People call that a [m2c] hallucination. [smp] So you [smp2] pick a sample, and go back to the signed leases. [doc] Here's store 14. You go [ti2] line by line, through the terms that drive the liability. [r1] The rent is $100,000 a year, [r2] and [r2b] it agrees. [t1] The first term is 5 years, [t2] and [t2b] that agrees. [k1] And Panda can renew for 5 more years. [k2] [k2b] That agrees, too. [ten] You check 10 leases, and [ten2] all 10 are right. A lot of people would stop here.
 
 ## Is it really what the tool made? (auth)
 
@@ -180,9 +179,10 @@ svg h=270
 <text x="0" y="238" data-at="dif2" hl="dif3*">12 of the 40 leases were changed</text>
 list plain
 - @d1 The file's history shows who did it: // __@d1b=yellow* the chief financial officer (CFO)__
+- @d2 Your sample missed it: // it checked the terms, __@d2b not the years counted__
 ```
 
-Third, is this [ti1] really what the tool made? Think about how it got to you. [t1] The tool wrote [t1w] its own log. [t2] The controller put that in [t2w] an Excel file. [t3] And you got [t3w] a copy of it. Anybody could have changed it on the way. [t4] So ask for [t4b] the tool's own log, and compare. [log] The tool counted the first term, and the option to renew, because Panda has always renewed. [l1] So for store 7, how many years [ti2] did it count? 10. [x1] But the schedule says [x1b] 5. [l2] Store 14, 10 years, [x2] and now [x2b] 5. The schedule still lists its option to renew, but it doesn't count it anymore. [l3] [x3] Store 22 is the same. [l4] And store 31 [x4] went from 10 [x4b] to 5. [dif] In all, [dif2] [dif3] 12 of the 40 leases were changed [ti3] after the tool was done. [d1] And the Excel file's history shows who changed them: [d1b] the {CFO|C F O}.
+Third, is this [ti1] really what the tool made? Think about how it got to you. [t1] The tool wrote [t1w] its own log. [t2] The controller put that in [t2w] an Excel file. [t3] And you got [t3w] a copy of it. Anybody could have changed it on the way. [t4] So ask for [t4b] the tool's own log, and compare. [log] The tool counted the first term, and the option to renew, because Panda has always renewed. [l1] So for store 7, how many years [ti2] did it count? 10. [x1] But the schedule says [x1b] 5. [l2] Store 14, 10 years, [x2] and now [x2b] 5. The schedule still lists its option to renew, but it doesn't count it anymore. [l3] [x3] Store 22 is the same. [l4] And store 31 [x4] went from 10 [x4b] to 5. [dif] In all, [dif2] [dif3] 12 of the 40 leases were changed [ti3] after the tool was done. [d1] And the Excel file's history shows who changed them: [d1b] the {CFO|C F O}. [d2] So why did your sample look fine? Because you checked the terms of each lease, and those were right. [d2b] The years that went into the liability were not.
 
 ## Which way do the changes go? (bias)
 
@@ -204,15 +204,16 @@ svg h=570
 <text x="690" y="498" text-anchor="middle">Options put back</text></g><text x="690" y="546" text-anchor="middle" font-weight="500" data-at="op" hl="op2=yellow">$12.8 million</text>
 <path d="M20 143H960" stroke="var(--text)" stroke-width="4" stroke-linecap="round" data-at="lim" data-fx="left" data-hide="1" />
 <text x="1000" y="137" data-at="lim">The bank's limit</text><text x="1000" y="187" font-weight="500" data-at="lim" hl="lim2=yellow*">$10 million</text>
-<text class="sm" x="1000" y="300" data-at="op">12 leases, each with<tspan x="1000" dy="42">$100,000 a year for</tspan><tspan x="1000" dy="42">5 more years, at 6%</tspan></text>
+<text class="sm" x="1000" y="290" data-at="op1">12 leases, and 5 more years</text><text class="sm" x="1000" y="340" data-at="op3">$100,000 a year each, at 6%</text><text class="sm" x="1000" y="390" data-at="op4" hl="op4b">Worth $3.8 million today</text>
 --- @mot
 # The CFO had __@ti3 a way, and a reason__
 [left 38]
 image crossed-out 1:1 w=490
 [right]
-note @z1 __@z1b Opportunity__ ;; The CFO can change the schedule
-note @z2 __@z2b Incentive__ ;; At $12.8 million, Panda Industries // is over the bank's limit
-text @z3 That __@z3b=yellow* does not prove__ // that anybody did anything wrong
+note @z1 __@z1b Opportunity__ ;; @z1c The CFO can change the schedule
+note @z2 __@z2b Incentive__ ;; @z2c The real amount is over // the bank's limit
+text @z3 That __@z3b=yellow does not prove__ // that anybody did anything wrong
+text @z4 But you __@z4b* can't rely on it__ yet
 --- @nxt
 # So what do you __@ti4 do now__?
 list numbers
@@ -221,7 +222,7 @@ list numbers
 - @a3 No proof? __@a3b* Ask for a correction__
 ```
 
-So the last question is about bias. [y1] A change like this [ti1] can be right. If Panda really [y1b] is leaving store 7, then it's 5 years. [y2] So don't look at one change. Look at [y2b] all 12, and ask which way they go. [y3] Every one of them [y3b] leaves out the option to renew. [lia] So what does that do [ti2] to the liability? [sc] On the schedule, it's [sc2] $9 million. [op] Put the options back, and that's 5 more years of rent for 12 leases, at $100,000 a year each. At 6%, it's worth about $3.8 million today, so the liability is really about [op2] $12.8 million. [lim] And Panda's bank says that it can't go over [lim2] $10 million. [mot] So the {CFO|C F O} had [ti3] a way to change it, and a reason. [z1] When you ask about bias, look for both: [z1b] opportunity, [z2] and [z2b] incentive. [z3] That [z3b] doesn't prove that anybody did anything wrong. But you can't rely on this schedule the way it is. [nxt] So what do you [ti4] do now? [a1] You take those 12 leases [a1b] one at a time. [a2] You ask what shows that Panda [a2b] is leaving. [a3] And if nothing does, [a3b] you ask Panda to put the option back.
+So the last question is about bias. [y1] A change like this [ti1] can be right. If Panda really [y1b] is leaving store 7, then it's 5 years. [y2] So don't look at one change. Look at [y2b] all 12, and ask which way they go. [y3] Every one of them [y3b] leaves out the option to renew. [lia] So what does that do [ti2] to the liability? [sc] On the schedule, it's [sc2] $9 million. [op] Put the options back, [op1] and that's 5 more years of rent for 12 leases, [op3] at $100,000 a year each. [op4] At 6%, all of that is worth about [op4b] $3.8 million today. So the liability is really about [op2] $12.8 million. [lim] And Panda's bank says that it can't go over [lim2] $10 million. [mot] So the {CFO|C F O} had [ti3] a way to change it, and a reason. When you ask about bias, look for both. [z1] The [z1b] opportunity is the way: [z1c] the {CFO|C F O} can open the file, and change it. [z2] The [z2b] incentive is the reason: [z2c] the real amount is over the bank's limit. [z3] That [z3b] doesn't prove that anybody did anything wrong. [z4] But you [z4b] can't rely on this schedule the way it is. [nxt] So what do you [ti4] do now? [a1] You take those 12 leases [a1b] one at a time. [a2] You ask what shows that Panda [a2b] is leaving, like a letter to the landlord. [a3] And if nothing does, [a3b] you ask Panda to put the option back.
 
 ## Can you trust the tool? (tool)
 
@@ -234,12 +235,13 @@ list numbers
 - @b1 Who can change __@b1b its prompts and settings__?
 - @b2 Was it tested after __@b2b the model changed__?
 - @b3 Does anybody __@b3b* check what it makes__?
+text @b4 The first two are // __@b4b* IT general controls__
 --- @wk
-# If the controls are weak, __@ti2 do more yourself__
+# Weak controls mean __@ti2 more work for you__
 table What you find | What you do
-- @g1 __@g1b Good controls__ over the tool | Test some of its output
-- @g2 __@g2b=yellow Weak controls__ | __@g2c Test a lot more__ of it
-- @g3 __@g3b=yellow Nobody can explain__ the output | Work from __@g3c* the signed leases__
+- @g1 __@g1b Good controls__ | @g1c Test some of its work
+- @g2 __@g2b=yellow Weak controls__ | @g2d __@g2c Test a lot more__
+- @g3 __@g3b=yellow Nobody can explain it__ | @g3d Use __@g3c* the signed leases__
 --- @own
 # Does this go for __@ti3 your own firm's AI__, too?
 [left 38]
@@ -249,7 +251,7 @@ big @y1 Yes, __@y1b* the same rules__
 text @y2 Your firm may have approved it. // You still __@y2b check it against the leases__.
 ```
 
-There's one more thing to ask about, and that's [ti1] the tool itself. [b1] Who can change [b1b] its prompts and its settings? [b2] Did the company test it again after [b2b] the model changed? [b3] And does anybody [b3b] check what it makes, before it goes in the ledger? [wk] [g1] If those controls [g1b] are good, you can test some of the output. [g2] If they're [g2b] weak, [ti2] you test [g2c] a lot more of it. [g3] And if [g3b] nobody can explain the output, you leave it alone, and work from [g3c] the signed leases. [own] What if [ti3] your own firm has an {AI|A I} tool, and it reads the leases for you? [y1] Then [y1b] the same rules go for you. [y2] The firm may have approved the tool, but you still [y2b] check it against the leases, like you'd check the work of a new staff member.
+There's one more thing to ask about, and that's [ti1] the tool itself. [b1] Who can change [b1b] its prompts and its settings? [b2] Did the company test it again after [b2b] the model changed? [b3] And does anybody [b3b] check what it makes, before it goes in the ledger? [b4] The first two are part of the [b4b] {IT|I T} general controls, and they matter for every system that makes a report, not only for {AI|A I}. [wk] So what you find decides [ti2] how much you do. [g1] If those controls [g1b] are good, [g1c] you can test some of the tool's work. [g2] If they're [g2b] weak, [g2d] you test [g2c] a lot more of it. [g3] And if [g3b] nobody can explain how the tool got its answer, [g3d] you leave it alone, and work from [g3c] the signed leases. [own] What if [ti3] your own firm has an {AI|A I} tool, and it reads the leases for you? [y1] Then [y1b] the same rules go for you. [y2] The firm may have approved the tool, but you still [y2b] check it against the leases, like you'd check the work of a new staff member.
 
 ## What about information from outside? (out)
 
@@ -270,7 +272,7 @@ image envelope 1:1 w=450
 list plain
 - @v1 A bank statement comes from outside, // but __@v1b=yellow the client sends it to you__
 - @v2 Ask how the company __@v2b got it, and kept it__
-- @v3 Test its controls over it, or test it: // __@v3b* compare it with the bank's own copy__
+- @v3 Test the controls over it, // or __@v3b* compare it with the bank's copy__
 small @v2 For public companies, under PCAOB standards
 ```
 
@@ -291,7 +293,7 @@ text @f0 A query has __@f0b a filter__, and somebody wrote it
 table The filter | What is missing
 - @h1 After January 1, Year 2 | @h1b __@h1c=yellow Old bills__ that nobody has paid
 - @h2 Active customers only | @h2b Customers __@h2c=yellow in a dispute__
-text @h3 Read the filter, test the dates at its edges, and __@h3b* run it yourself__
+text @h3 Read the filter, __@h4 test its edges__, and __@h3b* run it yourself__
 --- @xl
 # The total was __@ti3=yellow typed in__
 [left 52]
@@ -306,7 +308,7 @@ text @e6 It agrees with the ledger, // and is __@e6b=yellow $70,000 too low__
 big @e7 So __@e7b* add it up yourself__
 ```
 
-A lot of reports don't come from an {AI|A I} tool. They come from a query. [f0] A query has [f0b] a filter, and somebody wrote it. Panda also sells coffee to offices, on credit, so you ask for [ti1] what those customers owe. [i1] The query takes each customer and balance, [i2] from the receivables. [i3] It takes invoices [i3b] after January 1, [i4] and [i4b] active customers. So [hid] what did it [ti2] leave out? [h1] By date, it left out [h1b] [h1c] old bills that nobody has paid. [h2] And by status, it left out customers [h2b] [h2c] in a dispute. Those are the ones that may never pay, and they're gone. [h3] So read the filter, test what happens at its edges, and [h3b] run it yourself. [xl] And a spreadsheet can hide a mistake, too. [e1] [e2] [e3] Here are three lines of bonuses, [e4] and a total of [e4b] $840,000. [e5] But they add up to [e5b] $910,000. Somebody [ti3] typed in the total, so it never changed. [e6] It agrees with the ledger, and it's still [e6b] $70,000 too low. [e7] So [e7b] add it up yourself.
+A lot of reports don't come from an {AI|A I} tool. They come from a query. [f0] A query has [f0b] a filter, and somebody wrote it. Panda also sells coffee to offices, on credit, so you ask for [ti1] what those customers owe. [i1] The query takes each customer and balance, [i2] from the receivables. [i3] It takes invoices [i3b] after January 1, [i4] and [i4b] active customers. So [hid] what did it [ti2] leave out? [h1] By date, it left out [h1b] [h1c] old bills that nobody has paid. [h2] And by status, it left out customers [h2b] [h2c] in a dispute. Those are the ones that may never pay, and they're gone. [h3] So read the filter, and [h4] test what happens at its edges. This one starts after January 1, so a bill from January 1 is gone, too. Then [h3b] run it yourself. [xl] And a spreadsheet can hide a mistake, too. [e1] [e2] [e3] Here are three lines of bonuses, [e4] and a total of [e4b] $840,000. [e5] But they add up to [e5b] $910,000. Somebody [ti3] typed in the total, so it never changed. [e6] It agrees with the ledger, and it's still [e6b] $70,000 too low. [e7] So [e7b] add it up yourself.
 
 ## Four questions, and four checks (recap)
 

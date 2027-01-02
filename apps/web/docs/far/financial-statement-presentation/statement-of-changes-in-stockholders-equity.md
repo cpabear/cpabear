@@ -580,6 +580,96 @@ Large stock dividends are recorded at par value, not market value. A stock split
 
 ---
 
+## Building the Statement from a Year of Events {/* #building-the-statement-from-a-year-of-events */}
+
+<Picture name="wool-and-nylon" />
+
+When the year has more in it than profit, dividends, and one sale of stock, build the statement one event at a time. For each event, ask two questions: which columns change, and how many shares are there now? The answers are independent, so an event can change the share count and not total equity, or the other way around.
+
+Kodiak Apparel Inc. makes jackets. Its common stock has a par value of \$1, its preferred stock has a par value of \$100 and was issued at \$110, and it uses the cost method for treasury stock. On January 1, Year 2, it has 80,000 common shares issued, of which 5,000 are in treasury at a cost of \$12 each. These are the year's events:
+
+1. **March: shares sold.** Kodiak sells 15,000 new shares at \$14, for \$210,000. Common stock takes the \$15,000 of par and APIC the other \$195,000.
+2. **May: a 10% stock dividend.** The shares sell for \$16. Only the 90,000 shares outstanding receive it, so there are 9,000 new shares, not 9,500. It is a small stock dividend, so retained earnings falls by their fair value of \$144,000, and common stock rises by \$9,000 and APIC by \$135,000.
+3. **July: treasury shares sold.** Kodiak sells 1,000 treasury shares at \$17. Their \$12,000 cost leaves the treasury stock column, and the extra \$5,000 goes to APIC.
+4. **August: treasury shares retired.** Kodiak retires 2,000 treasury shares, which were first issued at \$10. What they brought in goes out again (\$2,000 of par and \$18,000 of APIC), and the last \$4,000 of their \$24,000 cost comes out of retained earnings.
+5. **October: preferred stock converted.** Holders of 500 preferred shares convert them into 4,000 common shares. The \$50,000 of par and \$5,000 of APIC become \$4,000 of common stock and \$51,000 of APIC, a net increase in APIC of \$46,000.
+6. **October: bonds converted.** Bonds with a face amount of \$200,000 and an unamortized discount of \$8,000 convert, on their original terms, into 10,000 common shares. Their \$192,000 carrying amount becomes \$10,000 of common stock and \$182,000 of APIC. The shares sell for \$22, but that price is not used, and there is no gain or loss.
+7. **Earnings and the cash dividend.** Net income is \$250,000, and OCI is \$9,000, net of tax. On December 20, the board declares a dividend of \$0.50 a share on the 114,000 shares outstanding, \$57,000 in all, to be paid in January.
+
+The retirement is the one that candidates most often get wrong, so here is its entry:
+
+```journal
+Aug, Year 2
+Dr. Common stock[e] 2,000
+Dr. Additional paid-in capital[e] 18,000
+Dr. Retained earnings[e] 4,000
+Cr. Treasury stock[ce] 24,000
+```
+
+Each event gets a row:
+
+```statement
+Kodiak Apparel Inc.
+Statement of Changes in Stockholders' Equity
+Year Ended December 31, Year 2
+(In thousands)
+
+| Preferred Stock | Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total
+Balance, Jan. 1 | $100 | $80 | $290 | $420 | $18 | $(60) | $848
+Shares sold | | 15 | 195 | | | | 210
+10% stock dividend | | 9 | 135 | (144) | | | -
+Treasury shares sold | | | 5 | | | 12 | 17
+Treasury shares retired | | (2) | (18) | (4) | | 24 | -
+Preferred stock converted | (50) | 4 | 46 | | | | -
+Bonds converted | | 10 | 182 | | | | 192
+Net income | | | | 250 | | | 250
+OCI, net of tax | | | | | 9 | | 9
+Cash dividend declared | | | | (57) | | | (57)
+| --- | --- | --- | --- | --- | --- | ---
+Balance, Dec. 31 | $50 | $116 | $835 | $465 | $27 | $(24) | $1,469
+===
+```
+
+The common share count goes beside it. Retiring shares lowers the shares issued and the shares in treasury by the same number, so the shares outstanding stay the same:
+
+| Event | Issued | In treasury | Outstanding |
+|---|---:|---:|---:|
+| January 1 | 80,000 | 5,000 | 75,000 |
+| Shares sold | 15,000 | | 15,000 |
+| 10% stock dividend | 9,000 | | 9,000 |
+| Treasury shares sold | | (1,000) | 1,000 |
+| Treasury shares retired | (2,000) | (2,000) | 0 |
+| Preferred stock converted | 4,000 | | 4,000 |
+| Bonds converted | 10,000 | | 10,000 |
+| **December 31** | **116,000** | **2,000** | **114,000** |
+
+The two tables check each other. The 116,000 shares issued, at \$1 par, match the \$116,000 of common stock, and the 2,000 treasury shares, at \$12, match the \$24,000 of treasury stock. Adding the grid across and down would not catch a stock issuance whose par value went to APIC by mistake, because every total would still agree. This check would.
+
+Outstanding shares rose by 39,000, but only 16,000 of them were sold for cash. Likewise, three of the events added nothing to total equity:
+
+```drawing
+id: FIG-FAR-01691
+# What raised Kodiak's equity
+text: A running total of Kodiak Apparel Inc.'s equity. It starts at $848,000. Shares sold for cash add $227,000, the converted bonds add $192,000, and earnings less the cash dividend add $202,000, which makes $1,469,000. The stock dividend, the retired shares, and the converted preferred stock add nothing.
+slide: far/2.20/check/3
+bridge h=420 min=700000 $
+- (start) January 1 | 848000
+- Shares sold // for cash | +227000
+- Bonds // converted | +192000
+- Earnings, less // the dividend | +202000
+- (total) December 31 | 1469000
+small The stock dividend, the retired shares, and the converted preferred stock add nothing.
+[phone]
+table Total equity | Amount
+- January 1 | $848,000
+- Shares sold for cash | +227,000
+- Bonds converted | +192,000
+- Earnings, less the dividend | +202,000
+- (total) December 31 | $1,469,000
+```
+
+---
+
 ## Checking a Draft Statement of Changes in Equity Against Its Support {/* #checking-a-draft-statement-of-changes-in-equity-against-its-support */}
 
 On the exam, you may be given a draft statement of changes in stockholders' equity alongside board minutes, share ledgers, and investment schedules and asked to identify errors, prepare correcting journal entries, and recompute the ending balances. Check three things for every transaction: whether it belongs in equity at all, which column it affects, and whether any required reclassification or declaration was omitted.

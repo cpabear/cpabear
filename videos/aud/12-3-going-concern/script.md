@@ -45,7 +45,7 @@ image coworking 5:4 w=500
 [right]
 list plain
 - @rent It rents out __@sho shared offices__
-- @forty SoftBank once valued it // at __@f2 $40 billion__
+- @forty SoftBank once valued it // at __@f2 $47 billion__
 --- @w1
 # __@ti3 One quarter__ lost more than all its cash
 logo wework
@@ -57,13 +57,13 @@ stack max=397
 # Three months later, it was bankrupt
 logo wework
 text @m3 "...__@m3=line substantial doubt__ exists about the Company's // ability to continue as a __@gcq=line going concern__."
-small @m3 WeWork's Form 10-Q for the second quarter of 2023, filed August 8, 2023
+small @m3 WeWork's Form 10-Q, August 8, 2023
 timeline 0..12
-- @w3 2 w=360 August 8, 2023 ;; It gives the warning
-- @w4 10 w=360 __@w4+0.2 November 6, 2023__ ;; It files for __@m4 bankruptcy__
+- @w3 2 w=360 August 8, 2023 ;; The warning
+- @w4 10 w=360 __@w4+0.2 November 6, 2023__ ;; It files for __@m4* bankruptcy__
 ```
 
-A going concern is [what] a company that can [b1] stay in business, [pays] and [b2] pay its debts as they come due. [assume] Financial statements [ti1] assume that. It's why [truck] a delivery truck is on the balance sheet at [cost] its cost, less depreciation, and [quick] not at what it would bring in a quick sale. [ask] But sometimes that isn't a safe assumption, so somebody has to [ahd] look ahead and check. [mg] Management does it first, [au] and then the auditor does. [we] Here's what it looks like when [ti2] the answer is bad. [rent] WeWork rents out [sho] shared offices, [forty] and SoftBank once valued it at [f2] $40 billion. [w1] In August 2023, it reported a loss of [m1] $397 million, for just [ti3] one quarter. [w2] It had [m2] $205 million in cash. [w3] And it said that, quote, [m3] "substantial doubt exists about the company's ability to continue as a [gcq] going concern." [w4] Three months later, it filed for [m4] bankruptcy. [title] In this video, we'll see [window] how far ahead you look, [signs] which signs matter, and [plans lift kodak] how you decide if a plan is good enough. Then we'll look at what goes in [notes] the notes, and in [report] the auditor's report.
+A going concern is [what] a company that can [b1] stay in business, [pays] and [b2] pay its debts as they come due. [assume] Financial statements [ti1] assume that. It's why [truck] a delivery truck is on the balance sheet at [cost] its cost, less depreciation, and [quick] not at what it would bring in a quick sale. [ask] But sometimes that isn't a safe assumption, so somebody has to [ahd] look ahead and check. [mg] Management does it first, [au] and then the auditor does. [we] Here's what it looks like when [ti2] the answer is bad. [rent] WeWork rents out [sho] shared offices, [forty] and SoftBank once valued it at [f2] $47 billion. [w1] In August 2023, it reported a loss of [m1] $397 million, for just [ti3] one quarter. [w2] It had [m2] $205 million in cash. [w3] And it said that, quote, [m3] "substantial doubt exists about the company's ability to continue as a [gcq] going concern." [w4] Three months later, it filed for [m4] bankruptcy. [title] In this video, we'll see [window] how far ahead you look, [signs] which signs matter, and [plans lift kodak] how you decide if a plan is good enough. Then we'll look at what goes in [notes] the notes, and in [report] the auditor's report.
 
 ## Meet Koala Inc. (koala)
 
@@ -154,7 +154,7 @@ How did we get worried about Koala? We didn't go looking. We were [ti1] just doi
 
 ```screen
 # The cash __@ti1=yellow runs out in November__
-chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
+chart h=580 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
 - @beg! hline gray 0
 - @l3+0.4 area gray 8,0 8,-60000 12,-340000 12,0
 - @l1 line dark 0,900000 8,340000 dur=2.4
@@ -168,8 +168,9 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @owes! span 8,322000 8,-42000 dx=-88 ;; $400,000 owed
 - @zero! ring 8,0
 - @short! (ring@amount) dot dark 12,-340000 at=8.9,-370000 ;; $340,000 short
-- @within! ring date 12
+- @within! ring date 8
 - @doubt! (hl@doubt+0.3) arrow 10.5,190000 10.5,-100000 over=1 bend=-0.1 gap=0 ;; Substantial doubt: // it probably can't pay
+text @within November is __@within+0.6* inside the period__, for us and under the PCAOB's rule
 ```
 
 So we draw it. [beg] Koala has [beg2] $900,000 on March 15, [l1] and it loses [rate] $70,000 a month. By [nov] November 15, eight months later, it's down to [bal] $340,000. [due] And that's the day that the loan comes due. [l2] Koala owes [owes] $400,000, and [ti1] it doesn't have it. [zero] The line goes through zero. [l3] Four months after that, at the end of our year, [short] it would be [amount] $340,000 short. That's well inside [within] the period, for us, and for the PCAOB. So the signs do raise [doubt] substantial doubt. But we aren't finished, because Koala's management has some plans.
@@ -188,7 +189,7 @@ list numbers
 # Koala Inc.'s management has __@ti2 three plans__
 cards h=220
 - @p1 ![bank] __@xl Extend the loan__ ;; The bank is __@y1 thinking it over__ ;; @a1 __@y6=yellow* It does not count__
-- @p2 ![sale] __@sst Sell a store__ ;; __@fyr For sale a year__, and __@y2 no offers__ ;; @a2 __@y7=yellow* It does not count__
+- @p2 ![sale] __@sst Sell a store__ ;; __@fyr For sale a year__ at $500,000, // and __@y2 no offers__ ;; @a2 __@y7=yellow* It does not count__
 - @p3 ![owner] __@opi The owner pays in__ ;; A signed letter for __@y8 $400,000__ ;; @a3 __@a3 It counts__
 --- @done
 # Does __@ti3 the owner's promise__ pass?
@@ -263,7 +264,7 @@ table | {kodak} | {wework}
 text @pred The warning is __@pred2=yellow not a prediction__ that a company will fail
 ```
 
-Here's how strict that word "probable" is, in real life. [ko] In August 2025, Kodak, the film and camera company, had [kc] $155 million in cash, [kd] and [ldb] a lot of debt to deal with. [k2] It had [ti1] a plan, too. There was [z1] extra money in its pension plan, and it would use that to [pof] pay off debt, and refinance the rest. [k3] But parts of that plan were up to [opl] other people. So Kodak said that [kq] its plans were, quote, [z2] "not solely within Kodak's control," and [np] that meant they weren't probable under U.S. GAAP. [k1] It had to report [z3] substantial doubt. [bel] Management believed in the plan, and it [sdc] still didn't count. [k4] And three months later, Kodak reported that the problem was [z4] fully resolved. [pred] So remember what [ti2] this warning is. It isn't [pred2] a prediction that the company will fail. [wb] WeWork ended up in bankruptcy, and Kodak didn't.
+Here's how strict that word "probable" is, in real life. [ko] In August 2025, Kodak, the film and camera company, reported [kc] $155 million in cash, [kd] and it had [ldb] a lot of debt to deal with. [k2] It had [ti1] a plan, too. There was [z1] extra money in its pension plan, and it would use that to [pof] pay off debt, and refinance the rest. [k3] But parts of that plan were up to [opl] other people. So Kodak said that [kq] its plans were, quote, [z2] "not solely within Kodak's control," and [np] that meant they weren't probable under U.S. GAAP. [k1] It had to report [z3] substantial doubt. [bel] Management believed in the plan, and it [sdc] still didn't count. [k4] And three months later, Kodak reported that the problem was [z4] fully resolved. [pred] So remember what [ti2] this warning is. It isn't [pred2] a prediction that the company will fail. [wb] WeWork ended up in bankruptcy, and Kodak didn't.
 
 ## What the notes have to say (notes)
 

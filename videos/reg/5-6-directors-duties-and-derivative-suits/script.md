@@ -38,7 +38,7 @@ table Who could get it | Do they?
 small Boeing, notice of settlement, December 2021
 ```
 
-The directors of a corporation decide what to do with [ti1] other people's money, [law] so the law gives them [law2] duties. [brk] If they break one, who can [brk2] make them pay? [get] And who [get2] gets the money? [boe] Look at [ti2] Boeing. [pf] Pension funds that owned its stock sued the directors [pf2] after the 737 {MAX|max} crashes. [set] In November 2021, they agreed to [set2] settle. [ins] The directors' insurers would pay [ins2] $237.5 million. [who] So who gets [ti3] that money? [zer] Is it the shareholders who sued? [zer2] No. [bo2] It goes to Boeing itself, [bo3] after the lawyers are paid. [title] In this video, we'll see [roles dividend] what a board can do, and [rule cases loyal] when the directors have to answer for it. Then we'll follow [suit steps] one lawsuit from start to finish. And at the end, [veil] we'll see when a court makes the owners pay.
+The directors of a corporation decide what to do with [ti1] other people's money, [law] so the law gives them [law2] duties. [brk] If they break one, who can [brk2] make them pay? [get] And who [get2] gets the money? [boe] Look at [ti2] Boeing. [pf] Pension funds that owned its stock sued the directors [pf2] after the 737 {MAX|max} crashes. [set] In November 2021, they agreed to [set2] settle. [ins] The directors' insurers would pay [ins2] $237.5 million. [who] So who gets [ti3] that money? [zer] Is it the shareholders who sued? [zer2] No. [bo2] It goes to Boeing itself, [bo3] after the lawyers are paid. That may sound strange, because Boeing isn't the one that sued. [title] In this video, we'll see [roles dividend] what a board can do, and [rule cases loyal] when the directors have to answer for it. Then we'll follow [suit steps] one lawsuit from start to finish. And at the end, [veil] we'll see when a court makes the owners pay.
 
 ## Who does what in a corporation (roles)
 
@@ -103,6 +103,7 @@ image bills 1:1 w=460
 big @bil4 After it pays the dividend
 list plain
 - @bil5 It still has to be able to // __@bil2* pay its bills__ when they are due
+- @bil6 Buildings are not enough: // __@bil7 it needs cash__
 --- @big
 # The board pays $260,000 __@ti2=yellow without checking__
 [left 38]
@@ -114,7 +115,7 @@ list plain
 - @rec They can get it back from shareholders // who __@rec2 knew it was unlawful__
 ```
 
-Start with dividends, because the board can't pay out as much as it likes. [ti1] There's a limit. It comes from [act] the Revised Model [act2] Business Corporation Act, [act3] which [act4] many states follow. [most] So [ti5] how much can Koala pay? [div] Koala owns [div2] $800,000 of assets. [d1] It owes [d1w] $500,000. [d2] And if it closed today, its preferred shareholders would get [d2w] $100,000 first. [eq1] So take the $800,000, [eq2] and subtract what it owes, [eq3] and the preferred stock. [d3] The most it can pay the common shareholders [eq4] is [d3w] $200,000. [bil] There's [bil3] a second limit, too. [bil4] After the dividend, [bil5] Koala still has to be able to [bil2] pay its bills when they're due. [big] Now say that the board pays $260,000, and [ti2] nobody checks. [ex] That's [ex2] $60,000 too much. [owe] The directors who carelessly voted for it [owe2] owe Koala that $60,000. [rec] They can get it back from any shareholder who took the money and [rec2] knew that it was unlawful.
+Start with dividends, because the board can't pay out as much as it likes. [ti1] There's a limit. It comes from [act] the Revised Model [act2] Business Corporation Act, [act3] which [act4] many states follow. [most] So [ti5] how much can Koala pay? [div] Koala owns [div2] $800,000 of assets. [d1] It owes [d1w] $500,000. [d2] And if it closed today, its preferred shareholders would get [d2w] $100,000 first. [eq1] So take the $800,000, [eq2] and subtract what it owes, [eq3] and the preferred stock. [d3] The most it can pay the common shareholders [eq4] is [d3w] $200,000. [bil] There's [bil3] a second limit, too. [bil4] After the dividend, [bil5] Koala still has to be able to [bil2] pay its bills when they're due. [bil6] If its money is all in buildings, [bil7] and it has no cash, it can't pay a dividend. [big] Now say that the board pays $260,000, and [ti2] nobody checks. [ex] That's [ex2] $60,000 too much. [owe] The directors who carelessly voted for it [owe2] owe Koala that $60,000. [rec] They can get it back from any shareholder who took the money and [rec2] knew that it was unlawful.
 
 ## The business judgment rule (rule)
 
@@ -167,7 +168,7 @@ logo disney
 [left 38]
 image leaving 1:1 w=480
 [right]
-big @ds1 After 14 months, he left with // __@ds2 about $130 million__
+big @ds1 In the 1990s, after 14 months, // he left with __@ds2 about $130 million__
 list plain
 - @ds3 Shareholders sued the directors
 - @ds4 The board fell short of "__@ds5=line best practices__"
@@ -335,20 +336,27 @@ list plain
 - @o4 So he __@o4w* had to pay Sea-Land himself__
 small Sea-Land Services v. Pepper Source, federal appeals court in Chicago, 1991 and 1993
 --- @whn
-# __@ti3 Piercing the corporate veil__
-buckets h=190
-- @whn ![courthouse] A court can do it
-  - @v0 It is the owner's __@v0w* alter ego__
-  - @v1 __@v1w Mixed money__, and no meetings
-  - @v2 Far __@v2w too little money__ at the start
-  - @v3 A corporation used for __@v3w fraud__
-- @not ![shield] These are not enough
-  - @n1 __@n1w Only one owner__
-  - @n2 __@n2w Losing money__
-  - @n3 __@n3w An unpaid bill__
+# It is called __@ti3* piercing the corporate veil__
+[left 38]
+image courthouse 1:1 w=470
+[right]
+big A court can do it when
+list ticks
+- (v@v0) The corporation is the owner's __@v0w* alter ego__
+- (v@v1) The owner __@v1w mixes the money__
+- (v@v2) It started with __@v2w too little money__
+- (v@v3) Somebody used it for __@v3w fraud__
+--- @not
+# These are __@not2=yellow not enough by themselves__
+cards h=230
+- @n1 ![boss] __@n1w Only one owner__
+- @n2 ![failed-store] __@n2w Losing money__
+- @n3 ![bills] __@n3w An unpaid bill__
+text @frd In Sea-Land's case, there also had to be // __@frd2* some fraud or injustice__
+text @sup When it only goes badly, a corporation __@sup2 protects its owners__
 ```
 
-Up to now, it was directors who had to pay. Do [ti4] the shareholders ever have to pay, too? [us1] Usually, [us2] no. [us3] They can only lose [us4] what they put in. [us5] But sometimes a court [us6] makes them pay. [sea] Here's a real one. A shipping company called Sea-Land carried [ti1] sweet peppers [se1] for a small corporation, [se2] the Pepper Source, and it never got paid. [se3] It won [se4] $86,767.70 in court. [se5] But the corporation [se6] didn't have any money. [own] So the court looked at [ti2] its owner. [o1] He had several corporations, and he ran them all from [o1w] one office. [o2] Most of them had [o2w] never held a meeting. [o3] And he used their money to pay his own bills, even [o3w] health care for his pet. [o4] In 1993, a federal appeals court agreed that he [o4w] had to pay Sea-Land himself. [whn] That's called [ti3] piercing the corporate veil. [v0] A court can do it when the corporation is just the owner by another name, or [v0w] an alter ego. [v1] That usually shows when the owner [v1w] mixes the money, and skips the meetings. [v2] It can do it when the corporation started with [v2w] too little money. [v3] And it can do it when somebody used the corporation for [v3w] fraud. [not] But some things aren't enough by themselves. [n1] One is having [n1w] only one owner. [n2] Another is [n2w] losing money. [n3] And the last one is [n3w] a bill that isn't paid. When a business goes badly, a corporation is supposed to protect its owners.
+Up to now, it was directors who had to pay. Do [ti4] the shareholders ever have to pay, too? [us1] Usually, [us2] no. [us3] They can only lose [us4] what they put in. [us5] But sometimes a court [us6] makes them pay. [sea] Here's a real one. A shipping company called Sea-Land carried [ti1] sweet peppers [se1] for a small corporation, [se2] the Pepper Source, and it never got paid. [se3] It won [se4] $86,767.70 in court. [se5] But the corporation [se6] didn't have any money. [own] So the court looked at [ti2] its owner. [o1] He had several corporations, and he ran them all from [o1w] one office. [o2] Most of them had [o2w] never held a meeting. [o3] And he used their money to pay his own bills, even [o3w] health care for his pet. [o4] In 1993, a federal appeals court agreed that he [o4w] had to pay Sea-Land himself. [whn] That's called [ti3] piercing the corporate veil. [v0] A court can do it when the corporation is really just the owner by another name, or [v0w] an alter ego. [v1] One sign of that is an owner who [v1w] mixes the money, and skips the meetings. [v2] It can do it when the corporation started with [v2w] far too little money. [v3] And it can do it when somebody used the corporation for [v3w] fraud. [not] But some things [not2] aren't enough by themselves. [n1] One is having [n1w] only one owner. [n2] Another is [n2w] losing money. [n3] And the last one is [n3w] a bill that isn't paid. [frd] In Sea-Land's case, the court wanted more than that, so there had to be [frd2] some fraud or injustice, too. [sup] When a business just goes badly, a corporation is supposed to [sup2] protect its owners.
 
 ## The whole thing on one screen (recap)
 
@@ -367,4 +375,4 @@ Here's the whole thing. [r1] If a director had a stake in the deal, it's about [
 
 ## Where to go next (outro)
 
-[links] So before anybody sues, ask who was hurt. That tells you whose suit it is, and who gets the money. [next] In the next video, we leave business law, and start on property, with what something cost you.
+[links] So before anybody sues, ask who was hurt. That tells you whose suit it is, and who gets the money. [next] In the next video, a company takes tax out of its people's paychecks and never sends it in, and we'll see who has to pay.

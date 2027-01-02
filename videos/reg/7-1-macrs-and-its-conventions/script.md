@@ -51,7 +51,7 @@ buckets h=220
   - @srv A computer: __@srv+0.7 5 years__, // for every company
 ```
 
-[ti1] MACRS is the tax law's system for depreciation. [name] The long name is Modified Accelerated Cost Recovery System. [paid] It takes what a business paid for a machine or a building, [yrs] and spreads the deduction over a set number of years. [acr] For equipment, more of it comes in the early years. [amz] In its books, a company has to estimate how long something will last. Take [ti2] Amazon's servers. [five] In 2023, it gave them five years. [six] In 2024, it made that six, [less] and that took $3.2 billion off the year's depreciation. [back] Then, in 2025, some of them went back to five, [more] and that added $1.4 billion. [q] Amazon said that [q1] technology was moving faster. [who] So who decides? [bks] In the books, [est] the company estimates it. [tax] But on the tax return, nobody estimates. [law] The law gives the years. [srv] For a computer, that's five, whoever owns it. [title] In this video, we'll find [class] the years, [rate] the speed, and [half test quarter] when the first year starts. Then we'll [sale] sell something, [month] buy a building, and [mixed] see what happens when a building has both a shop and apartments.
+[ti1] MACRS is the tax law's system for depreciation. [name] The long name is Modified Accelerated Cost Recovery System. [paid] It takes what a business paid for a machine or a building, [yrs] and spreads the deduction over a set number of years. [acr] For equipment, more of it comes in the early years. [amz] In its books, a company has to estimate how long something will last. Take [ti2] Amazon's servers. [five] In 2023, it gave them five years. [six] In 2024, it made that six, [less] and that took $3.2 billion off the year's depreciation. [back] Then, in 2025, some of them went back to five, [more] and that added $1.4 billion. [q] Amazon said that [q1] technology was moving faster. The servers were the same. Only the estimate changed. [who] So who decides? [bks] In the books, [est] the company estimates it. [tax] But on the tax return, nobody estimates. [law] The law gives the years. [srv] For a computer, that's five, for Amazon and for a small shop. [title] In this video, we'll find [class] the years, [rate] the speed, and [half test quarter] when the first year starts. Then we'll [sale] sell something, [month] buy a building, and [mixed] see what happens when a building has both a shop and apartments.
 
 ## How many years? (class)
 
@@ -84,6 +84,16 @@ table Property | Method
 - @m2 Most 15 and 20 years | __@m2+0.6* 150% declining balance__
 - @m3 Buildings | __@m3+0.5* Straight-line__
 text @twice 200% means __@twice+0.4 twice as fast__ as straight-line
+--- @qip
+# One exception: __@ti5 work on the inside__
+[left 38]
+image inside-walls 1:1 w=480
+[right]
+big @qn Qualified improvement property
+list plain
+- @qw New walls or lights __@qw+0.8 inside a store or an office__
+- @qy It is __@qy+0.2* 15-year property__
+- @qs But the method is __@qs+0.5* straight-line__
 --- @koa
 # Koala Inc. buys __@ti2 its first copier__
 [left 38]
@@ -104,7 +114,7 @@ stack @r3 max=100 What the copier cost
 text @r6 Always 40% of __@r6b* what is not deducted yet__
 ```
 
-Second, how fast? The class tells you [ti1] that, too. [m1] Most equipment uses the 200% declining balance method. [twice] That's twice as fast as straight-line. [m2] Most 15-year property uses 150%. [m3] And a building is straight-line, the same amount every year. [koa] Let's try it. Koala runs [run] a copy shop, and [ti2] it buys a copier [cp] for $60,000 in March 2026. [no] There are two ways to deduct much more of it at once, [s179] Section 179 and [bon] bonus depreciation. [nxt] They're in the next video, so in this one, Koala turns them both down. [r0] A copier is 5-year property. [r1] Straight-line would be 20% a year. [r2] Double that, and you get [r2b] 40%. [r3] So in a full year, [r4] 40% [pc] of the cost is gone, [r5] and 60% is left. [r6] The next year takes 40% again, but only of [r6b] what isn't deducted yet.
+Second, how fast? The class tells you [ti1] that, too. [m1] Most equipment uses the 200% declining balance method. [twice] That's twice as fast as straight-line. [m2] Most 15-year property uses 150%. [m3] And a building is straight-line, the same amount every year. [qip] There's one exception. A business improves [ti5] the inside of a store or an office that's already in use, [qw] with new walls or new lights. [qn] That's called qualified improvement property. [qy] It's 15-year property, [qs] but it's straight-line. [koa] Let's try it. Koala runs [run] a copy shop, and [ti2] it buys a copier [cp] for $60,000 in March 2026. [no] There are two ways to deduct much more of it at once, [s179] Section 179 and [bon] bonus depreciation. [nxt] They're in the next video, so in this one, Koala turns them both down. [r0] A copier is 5-year property. [r1] Straight-line would be 20% a year. [r2] Double that, and you get [r2b] 40%. [r3] So in a full year, [r4] 40% [pc] of the cost is gone, [r5] and 60% is left. [r6] The next year takes 40% again, but only of [r6b] what isn't deducted yet. That balance declines every year, and that's where the name comes from.
 
 ## When does the first year start? (half)
 
@@ -127,45 +137,38 @@ timeline pad=0 0..12
 text @any Bought in __@jan January__, or in __@dcm December__? The same six months
 eq @e1 $60,000 × 40% × 1/2 | @e2 = ((@e2+0.5 $12,000))
 --- @life
-# The copier's __@ti2 whole life__
-columns h=360 $ bare lines=2
-- @y1 green 2026 // __@y1+0.5 $12,000__ | 12000
-- @y2 gray 2027 // __@y2b $19,200__ | 19200
-- @y3 gray 2028 // __@y3+0.8 $11,520__ | 11520
-- @y4 gray 2029 // $6,912 | 6912
-- @y4+0.3 gray 2030 // $6,912 | 6912
-- @y4+0.6 gray 2031 // $3,456 | 3456
-text @sw MACRS switches to __@sw+0.2* straight-line__ // once it gives as much
---- @wsix
-# 5-year property takes __@stx* six tax years__
-timeline pad=0 0..6
-- @wsix year gray 0..1 2026
-- @wsix year gray 1..2 2027
-- @wsix year gray 2..3 2028
-- @wsix year gray 3..4 2029
-- @wsix year gray 4..5 2030
-- @wsix year gray 5..6 2031
-- @fv span green 0.5..5.5 __@fv+0.4 5 years__
-- @h1 0.5 ^ __@h1+0.4 Mid-2026__
-- @h2 5.5 ^ __@h2+0.4 Mid-2031__
-text @lst The last half-year is __@lst+0.3 a sixth tax return__
+# Each year, 40% of __@ti2 what is left__
+table Year | Not deducted yet | Rate | Deduction
+- @y1 2026 | $60,000 | 40% × 1/2 | $12,000
+- @y2 2027 | ((@y2a=black $48,000)) | @y2r __@y2r+0.1 40%__ | @y2b ((@y2b+0.2 19,200))
+- @y3 2028 | ((@y3a=black 28,800)) | @y3r __@y3r+0.1 40%__ | @y3b ((@y3b+0.2 11,520))
+--- @whole
+# Then MACRS __@sw switches to straight-line__
+eq @s1 $17,280 left | @s2 ÷ 2.5 years | @s3 = ((@s3+0.3 $6,912))
+columns h=290 $ bare lines=2
+- @whole gray 2026 // $12,000 | 12000
+- @whole gray 2027 // $19,200 | 19200
+- @whole gray 2028 // $11,520 | 11520
+- @y4 green 2029 // $6,912 | 6912
+- @y5 green 2030 // __@y5+0.3 $6,912__ | 6912
+- @y6 green 2031 // __@y6+0.5 $3,456__ | 3456
+text @stx 5-year property takes __@stx2* six tax years__
 --- @tbl
 # On the exam, you may get __@ti3 a table of rates__
 table Year | 1 | 2 | 3 | 4 | 5 | 6
 - @rt Rate | 20% | ((@rt2 32%)) | 19.20% | 11.52% | 11.52% | 5.76%
-- @dd __@fc* On $60,000__ | $12,000 | ((@dd+0.5 $19,200)) | $11,520 | $6,912 | $6,912 | $3,456
 small 5-year property, half-year convention
---- @w1
-# Do not __@ti4 mix the two up__
-table For 2027 | Rate | Amount | Deduction
-- @w1 Step by step | 40% | $48,000 left | $19,200
-- @w1+0.5 With the table | 32% | $60,000 cost | $19,200
-- @w3 Mixed up | 32% | __@w3+0.6=yellow* $48,000 left__ | @w3b __@w3b+0.3=yellow $15,360__
-text @shr The table's rates go on __@shr2* the full cost__, every year
-small @shr2 Less any Section 179 and bonus depreciation
+text @rt3 But Koala Inc. just used __@rt4=yellow 40%__ for the second year
+--- @w0
+# Both work, on __@ti4 different amounts__
+table For 2027 | Rate | Goes on | Deduction
+- @w1 Step by step | 40% | __@w1b $48,000 left__ | $19,200
+- @w2 With the table | 32% | __@w2b* $60,000 cost__ | ((@w2c $19,200))
+- @w3 Mixed up | 32% | __@w3b=yellow $48,000 left__ | @w3c __@w3c+0.3=yellow* $15,360__
+text @shr The table goes on __@shr2* the full cost__, // less any Section 179 and bonus depreciation
 ```
 
-Third, when does the first year start? [buy] Koala bought the copier in March, [ten] so you might expect ten months of depreciation. But MACRS doesn't count from [ti1] the day you buy. [con] It uses a convention, a rule that picks the starting date for you. [hyc] For equipment, it's usually [hyc2] the half-year convention. [mid] Everything starts in the middle of the year, [six] so everything gets six months, [any] whether you bought it in [jan] January or in [dcm] December. [e1] Take $60,000, times 40%, times a half, [e2] and the first year is $12,000. [life] Now look at [ti2] the copier's whole life. [y1] After that $12,000, there's $48,000 left. [y2] 40% of it is [y2b] $19,200, for 2027. [y3] Then 40% of what's left again. [y4] After that, [sw] straight-line on the rest gives just as much, so MACRS switches to it. [wsix] But why does 5-year property take [stx] six tax years? [h1] It started in the middle of 2026. [fv] Five years from there is [h2] the middle of 2031, [lst] so the last half-year goes on a sixth tax return. [tbl] On the exam, you may get [ti3] a table with the rates in it. [rt] The second year says [rt2] 32%, and we just used 40%. Is one of them wrong? No. The table's rate goes on [fc] the full $60,000, [dd] and that's the same $19,200. [w1] The mistake is to [ti4] mix the two up. [w3] Take 32% of the $48,000 that's left, [w3b] and you get $15,360. [shr] The table already did that step for you, [shr2] so always use the full cost, less any Section 179 and bonus.
+Third, when does the first year start? [buy] Koala bought the copier in March, [ten] so you might expect ten months of depreciation. But MACRS doesn't count from [ti1] the day you buy. [con] It uses a convention, a rule that picks the starting date for you. [hyc] For equipment, it's usually [hyc2] the half-year convention. [mid] Everything starts in the middle of the year, [six] so everything gets six months, [any] whether you bought it in [jan] January or in [dcm] December. [e1] Take $60,000, times 40%, times a half, [e2] and the first year is $12,000. [life] Now follow the copier through [ti2] the next two years. [y1] After that $12,000, [y2] there's [y2a] $48,000 left. [y2r] 40% of it is [y2b] $19,200, for 2027. [y3] That leaves [y3a] $28,800, [y3r] and 40% of it is [y3b] $11,520, for 2028. [whole] Then something changes. [s1] There's $17,280 left, [s2] and two and a half years to go. [s3] Divide it evenly, and that's $6,912 a year. [y4] The declining balance would give the same, so this is when MACRS [sw] switches to straight-line. [y5] The next year stays at $6,912, [y6] and the last half-year gets $3,456. [stx] So 5-year property takes [stx2] six tax years, because it started in the middle of the first one. [tbl] On the exam, you may get [ti3] a table with each year's rate in it. [rt] The second year says [rt2] 32%, [rt3] and we just used [rt4] 40%. Is one of them wrong? No. [w0] They go on [ti4] different amounts. [w1] Step by step, it's 40% of [w1b] the $48,000 that's left. [w2] The table's rate goes on [w2b] the full $60,000, and that's [w2c] the same $19,200. [w3] The mistake is to mix them up. Take 32% of [w3b] the $48,000, [w3c] and you get only $15,360. [shr] So always use the table on [shr2] the full cost, less any Section 179 and bonus.
 
 ## What if you buy late in the year? (test)
 
@@ -293,10 +296,10 @@ text @sm The __@sm+0.3 same middle__ as when you buy
 table The copier in 2028 | Months | Deduction
 - @f0 A full year: 40% of $23,400 left | 12 | ((@f1=black $9,360))
 - @f2 Mid-quarter, __@f2b* its convention__ | 7.5 | ((@f3 $5,850))
-- @f4 On half-year: half of __@f4c $11,520__ | 6 | ((@f4b=black $5,760))
+- @f4 If it were on half-year: half of __@f4c $11,520__ | 6 | ((@f4b=black $5,760))
 ```
 
-The convention comes back when you sell. Take the first story again, [back] where Koala is on mid-quarter. [when] In August 2028, it [ti1] sells the March copier. [keep] The copier keeps the convention that it started with. [s0] So the year of the sale is [ti2] a short year, too. [aug] August is in the third quarter, so the copier stops in the middle of that quarter. [mon] That's seven and a half months. [sm] It's the same middle, whether you buy or sell. [f0] For the third year, a full deduction would be 40% of what's left, or [f1] $9,360. [f2] Koala gets 7 and a half months of it, for [f2b] mid-quarter, [f3] and that's $5,850. [f4] If the copier had been on half-year from the start, a full 2028 would be [f4c] $11,520, and it'd get half of that, [f4b] or $5,760.
+The convention comes back when you sell. Take the first story again, [back] where Koala is on mid-quarter. [when] In August 2028, it [ti1] sells the March copier. [keep] The copier keeps the convention that it started with. [s0] So the year of the sale is [ti2] a short year, too. [aug] August is in the third quarter, so the copier stops in the middle of that quarter. [mon] That's seven and a half months. [sm] It's the same middle, whether you buy or sell. [f0] For the third year, a full deduction would be 40% of what's left, or [f1] $9,360. [f2] Koala gets 7 and a half months of it, for [f2b] mid-quarter, [f3] and that's $5,850. [f4] On the half-year convention, a sale in any month gets half of that year's amount. Half of [f4c] $11,520 [f4b] is $5,760.
 
 ## Buildings go by the month (month)
 
@@ -318,9 +321,15 @@ timeline pad=0 0..12
 eq @y1 $780,000 ÷ 39 = ((@y1+1 $20,000)) a year
 eq @y2 $20,000 × 7.5/12 | @y3 = ((@y3+0.3 $12,500)) for 2027
 text @slm The month of a sale is __@slm+0.8 half a month__, too
+--- @only
+# Only __@only+0.3 the building__ goes by the month
+cards h=240
+- @o1 ![shop] The building ;; __@o1+0.4* Mid-month__
+- @o2 ![parking-lot] Its parking lot ;; __@o4* Half-year__ // or mid-quarter
+- @o3 ![inside-walls] New inside walls ;; __@o4* Half-year__ // or mid-quarter
 ```
 
-Next, Koala buys [ti1] the building that its shop is in. [p] It pays $900,000, [lnd] and $120,000 of that is for the land. [b] So the building is $780,000. [mm] Buildings have a convention of their own, [ti2] mid-month. [mid] Whatever day in May Koala bought it, it starts in the middle of May. [sev] Half of May, then June through December, is seven and a half months. [y1] Over 39 years, a full year is $20,000, [y2] and the first year [y3] is $12,500. [slm] When Koala sells it, the month of the sale counts as half a month, too.
+Next, Koala buys [ti1] the building that its shop is in. [p] It pays $900,000, [lnd] and $120,000 of that is for the land. [b] So the building is $780,000. [mm] Buildings have a convention of their own, [ti2] mid-month. [mid] Whatever day in May Koala bought it, it starts in the middle of May. [sev] Half of May, then June through December, is seven and a half months. [y1] Over 39 years, a full year is $20,000, [y2] and the first year [y3] is $12,500. [slm] When Koala sells it, the month of the sale counts as half a month, too. [only] But only the building [o1] goes by the month. [o2] The parking lot next to it, [o3] or new walls on the inside, have classes of their own. So they [o4] go with the copiers, on half-year or mid-quarter.
 
 ## A shop below, apartments above (mixed)
 

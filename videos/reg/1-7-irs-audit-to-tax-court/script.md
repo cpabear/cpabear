@@ -26,10 +26,11 @@ timeline 2014.6..2027 pad=90 h=430
 - @k2 2020.5 w=330 2020 ;; __@k2w The court mostly // agrees with it__
 - @k3 2024.6 w=330 2024 ;; __@k3w Coca-Cola // appeals__
 - @k4 span green 2015.7..2026.5 __@k5* Still in court in June 2026__
+text @k6 It went to court __@k6w without paying first__
 small Coca-Cola, quarterly report (Form 10-Q), October 2026
 ```
 
-When the IRS says that you owe more tax, [ti1] you don't have to agree. [stp] There's [stp2] a path that you can follow, with a deadline at each step. [stp3] And if you miss a deadline, [stp4] you lose one of your choices. [ko] In 2015, the IRS sent Coca-Cola [k1] a notice. It said that the company owed about [ti2] $3.3 billion more, for three years of tax. Coca-Cola didn't agree, so it went to court, without paying first. [k2] In 2020, that court [k2w] mostly agreed with the IRS. [k3] In 2024, [k3w] Coca-Cola appealed. [k4] And in June 2026, almost eleven years after that notice, [k5] it was still in court. [title] In this video, we'll follow a smaller case down the same path. First, [pick] how the IRS picks a return. Then [math] a shortcut that it can take, [thirty ninety] two letters, and [courts] three courts. We'll [choose] choose a court for three taxpayers, and see [interest] what all that time costs.
+When the IRS says that you owe more tax, [ti1] you don't have to agree. [stp] There's [stp2] a path that you can follow, with a deadline at each step. [stp3] And if you miss a deadline, [stp4] you lose one of your choices. [ko] In 2015, the IRS sent Coca-Cola [k1] a notice. It said that the company owed about [ti2] $3.3 billion more, for three years of tax. Coca-Cola didn't agree, so [k6] it went to court, [k6w] without paying first. [k2] In 2020, that court [k2w] mostly agreed with the IRS. [k3] In 2024, [k3w] Coca-Cola appealed. [k4] And in June 2026, almost eleven years after that notice, [k5] it was still in court. [title] In this video, we'll follow a smaller case down the same path. First, [pick] how the IRS picks a return. Then [math] a shortcut that it can take, [thirty ninety] two letters, and [courts] three courts. We'll [choose] choose a court for three taxpayers, and see [interest] what all that time costs.
 
 ## How the IRS picks a return (pick)
 

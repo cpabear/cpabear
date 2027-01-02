@@ -105,22 +105,23 @@ Polar Inc. [sells] makes desk lamps, [we] and we're its auditors. We're looking 
 
 ```screen
 # Start with __@hun 100 companies__ like Polar Inc.
-bridge h=460
-- @b0 (start) Companies | 100
-- @b1 No mistake | -20
-- @b2 Controls // catch it | -40
-- @b3 Our tests // catch it | -36
-- @b4 (total) It gets // past us | 4
+stack max=100 Inherent risk is __@i8 80%__
+- @b0 green 80 __@b80 80__ ;; Have a mistake that matters
+- @b1 gray 20 __@b1+0.5 20__ ;; Do not
+stack max=100 Control risk is __@c5 50%__
+- @b2 green 40 __@b40 40__ ;; Their controls miss it
+- @b2c gray 40 __@b2c+0.3 40__ ;; They catch it
 --- @forty
 # We can miss __@ti1 4 out of 40__
+text @a0 We accept an audit risk of __@a4 4%__: 4 companies out of 100
 stack max=40 The 40 mistakes that reach us
 - @fnd gray 36 __@fnd+0.3 36__ ;; Our tests find them
 - @mis green 4 __@mis+0.3 4__ ;; They get past us
 eq @ten 4 ÷ 40 | @ten2 = ((@ten3 10%))
-text @ten2 That is our __@dr2* detection risk__
+text @ten2 Our __@dr2* detection risk__: the share that our tests can miss
 ```
 
-Before any formula, picture [hun] 100 companies, [b0] all of them just like Polar. Inherent risk is 80%, so 80 of them have a mistake that matters, [b1] and 20 don't. [b2] Their controls catch half of those 80, so 40 mistakes are still there. [b3] Now it's our turn. Our tests have to catch 36, because we accept 4%. [b4] Out of 100 companies, only 4 can get past us. [forty] So 40 mistakes reach us. [fnd] We have to find 36 of them, [mis] and we can miss 4. [ten] And [ti1] 4 out of 40 [ten2] is [ten3] 10%. There's our [dr2] detection risk.
+Before any formula, picture [hun] 100 companies, all of them just like Polar. Inherent risk is [i8] 80%, [b0] so [b80] 80 of them have a mistake that matters, [b1] and 20 don't. Control risk is [c5] 50%, [b2c] so their controls catch half of those 80. [b2] The other [b40] 40 mistakes are still there. [forty] Now it's our turn. Those 40 mistakes reach us, [a0] and we accept an audit risk of [a4] 4%. [mis] So only 4 of them can get past us, [fnd] and our tests have to find the other 36. [ten] Well, [ti1] 4 out of 40 [ten2] is [ten3] 10%. That's our [dr2] detection risk. It's the share of those mistakes that our tests can miss.
 
 ## Two are the company's, one is ours (whose)
 
@@ -141,7 +142,13 @@ table Polar Inc.'s inventory |
 - @cx Control risk | × 50%
 - @calc (total) __@rn Risk of material misstatement__ (RMM) | ((@m40 40%))
 text @bfr The risk that the statements are wrong __@bfr2* before the audit__
-small @sep AICPA rules: assess the two risks __@sp2 separately__
+--- @sep
+# Do you assess the two __@ti4 separately__?
+buckets h=210
+- @aic ![shopkeeper] A private company
+  - @sp1 AICPA rules: __@sp2* always separately__
+- @pca ![stock-exchange-bell] A public company
+  - @pc1 PCAOB rules: separately, // __@pc2* or together__
 --- @trap
 # Which risk can __@ti3 the auditor lower__?
 cards h=230
@@ -150,7 +157,7 @@ cards h=230
 - @t3 ![auditor-counts] Detection risk ;; @y3 __@y3* Yes__
 ```
 
-So [ti1] whose risks are these? [co] The first two are Polar's. [co1] Inherent risk [co2] and control risk are there, whether anybody audits the company or not. [ass] So all that we can do is assess them. [us] Detection risk is ours. It's about our own tests, [set] so we're the ones who set it. [rmm] Now put Polar's two risks [ti2] together. [cx] 80% times 50% [calc] is [m40] 40%. That's the [rn] risk of material misstatement, or RMM. [bfr] It's the risk that the statements are wrong [bfr2] before the audit even starts. [sep] And under the AICPA's rules, you assess the two [sp2] separately. You don't jump straight to one number. [trap] The exam tests this with a simple question. [ti3] Which risk can the auditor lower? [t1] Inherent risk? [n1] No. The lamps are as hard to count as they were. [t2] Control risk? [n2] No, those are Polar's controls. [t3] It's detection risk, [y3] because those are our own tests.
+So [ti1] whose risks are these? [co] The first two are Polar's. [co1] Inherent risk [co2] and control risk are there, whether anybody audits the company or not. [ass] So all that we can do is assess them. [us] Detection risk is ours. It's about our own tests, [set] so we're the ones who set it. [rmm] Now put Polar's two risks [ti2] together. [cx] 80% times 50% [calc] is [m40] 40%. That's the [rn] risk of material misstatement, or RMM. [bfr] It's the risk that the statements are wrong [bfr2] before the audit even starts. [sep] So do you assess those two [ti4] separately, or jump straight to one number? [aic] For a private company, [sp1] the AICPA's rules say [sp2] always separately. [pca] For a public company, [pc1] the PCAOB's rules let you assess them separately, [pc2] or together. [trap] Now, here's a point that the exam likes to check. [ti3] Which risk can the auditor lower? [t1] Inherent risk? [n1] No. The lamps are as hard to count as they were. [t2] Control risk? [n2] No, those are Polar's controls. [t3] It's detection risk, [y3] because those are our own tests.
 
 ## Solve for detection risk (solve)
 
@@ -168,15 +175,15 @@ buckets h=210
 - @hi ![report] __@hi+0.2 High__ detection risk
   - @hi2 Our tests can miss // __@hi2+0.6 more__
 --- @bad
-# Where __@ti3 the wrong choices__ come from
-table The wrong choice | The mistake
+# Three __@ti3 easy mistakes__ with this math
+table The wrong math | The mistake
 - @x1 4% × 80% × 50% = __@x1+0.6=yellow 1.6%__ | Multiplies __@y1* all three__
 - @x2 4% ÷ 80% = __@x2+0.6=yellow 5%__ | Leaves out __@y2* control risk__
 - @x3 4% ÷ 50% = __@x3+0.6=yellow 8%__ | Leaves out __@y3* inherent risk__
 text @fst __@fst+0.3 Get RMM first__, and then divide
 ```
 
-Now, [ti1] here's the model itself. [f1] Audit risk equals RMM, times [f1b] detection risk. [f2] We know the [k4] 4%, we know [k4b] the 40%, and [qq] this is the one we want. [f3] So divide. 4% divided by 40% [f4] is [k10] 10%, the same as our 100 companies. [f5] So it's always audit risk, divided by RMM. [lo] And be careful with what that means. A low detection risk sounds like less work, but [ti2] it's more. [mi] It says that your tests can miss very little, so they have to be better. [hi] A high detection risk [hi2] lets them miss more, so you can do less. [bad] On the exam, [ti3] the wrong choices often come from three mistakes. [x1] 1.6% comes from multiplying [y1] all three numbers. [x2] 5% comes from dividing by inherent risk alone, and [y2] leaving out control risk. [x3] And 8% leaves out [y3] inherent risk. So [fst] get RMM first, and then divide.
+Now, [ti1] here's the model itself. [f1] Audit risk equals RMM, times [f1b] detection risk. [f2] We know the [k4] 4%, we know [k4b] the 40%, and [qq] this is the one we want. [f3] So divide. 4% divided by 40% [f4] is [k10] 10%, the same as our 100 companies. [f5] So it's always audit risk, divided by RMM. [lo] And be careful with what that means. A low detection risk sounds like less work, but [ti2] it's more. [mi] It says that your tests can miss very little, so they have to be better. [hi] A high detection risk [hi2] lets them miss more, so you can do less. [bad] There are [ti3] three easy mistakes to make here. [x1] 1.6% comes from multiplying [y1] all three numbers. [x2] 5% comes from dividing by inherent risk alone, and [y2] leaving out control risk. [x3] And 8% leaves out [y3] inherent risk. So [fst] get RMM first, and then divide.
 
 ## The second count that nobody did (fail)
 
@@ -201,15 +208,15 @@ table tight Polar Inc.'s inventory | Risk
 --- @oft
 # Does a failed control mean __@ti3 100%__?
 [left 38]
-image three-gates 1:1 w=480
+image open-gate 1:1 w=500
 [right]
 list plain
-- @oft It __@oft+0.3* raises control risk__
+- @raz It __@raz+0.3* raises control risk__
 - @oft2 __@oft2+0.2* Often__ all the way to 100%, // the maximum
 - @here Here, it does: it is __@one* the only control__ // that Polar Inc. relied on
 ```
 
-It's November, and [ti1] we test the control. [sheet] This is one of Polar's count sheets, from the end of October. [s1] The first team counted [n240] 240 lamps in aisle 12. [s2] And the second count [bl] is blank. [all] We pull more sheets, and they're all like that. [nob] Nobody did [ti2] the second count. [inh] Inherent risk stays at 80%, because the lamps didn't change. [hun] But control risk goes from 50% to [h100] 100%. [rm] So RMM is now [r80] 80%. [oft] Does [ti3] every failed control mean 100%? No. It raises control risk, [oft2] and often it goes all the way to the maximum. [here] Here, it goes to 100%, because [one] it's the one control that Polar relied on.
+It's November, and [ti1] we test the control. [sheet] This is one of Polar's count sheets, from the end of October. [s1] The first team counted [n240] 240 lamps in aisle 12. [s2] And the second count [bl] is blank. [all] We pull more sheets, and they're all like that. [nob] Nobody did [ti2] the second count. [inh] Inherent risk stays at 80%, because the lamps didn't change. [hun] But control risk goes from 50% to [h100] 100%. [rm] So RMM is now [r80] 80%. [oft] Does [ti3] every failed control mean 100%? No. [raz] It raises control risk, [oft2] and often it goes all the way to the maximum. [here] Here, it goes to 100%, because [one] it's the one control that Polar relied on.
 
 ## Watch the numbers move (moves)
 
@@ -269,16 +276,16 @@ cards h=250
 - @ext ![lamp-crates] __@ext+0.1* Extent__ ;; __@n3 60 shelves__, // not 20
 --- @zero
 # It __@ti2=yellow never gets to zero__
-[left 38]
-image careless 1:1 w=480
-[right]
-list plain
-- @z1 We test __@z1+0.4* a sample__
-- @z2 We can choose __@z2+0.5* the wrong test__
-- @z3 And __@z3+0.3* people make mistakes__
+buckets h=210
+- @z1 ![lamp-crates] __@z0b* Sampling risk__
+  - @z1 We test some shelves, __@z1+1 not all__
+  - @z1c They may __@z1d not be like the rest__
+- @z2 ![careless] __@n0b* Nonsampling risk__
+  - @z2 We choose __@z2+0.9 the wrong test__
+  - @z3 Or we __@z3+0.3 misread what we find__
 ```
 
-So how do you get from 10% [ti1] to 5%? You change your own tests, in three ways. [nat] Nature is [n1] what kind of test you do. We count lamps ourselves, instead of only reading Polar's sheets. [tim] Timing is when you do it. We count [n2] on December 31, the balance sheet date, and not in November. [ext] And extent is how much you test. We count [n3] 60 shelves, not 20. [zero] Could we do so much that detection risk is zero? No, [ti2] it never gets there. [z1] We test a sample, not every shelf. [z2] We can choose the wrong test. [z3] And even with the right one, we can make a mistake.
+So how do you get from 10% [ti1] to 5%? You change your own tests, in three ways. [nat] Nature is [n1] what kind of test you do. We count lamps ourselves, instead of only reading Polar's sheets. [tim] Timing is when you do it. We count [n2] on December 31, the balance sheet date, and not in November. [ext] And extent is how much you test. We count [n3] 60 shelves, not 20. [zero] Could we do so much that detection risk is zero? No, [ti2] it never gets there. [z1] We test some of the shelves, not all of them, [z1c] and the ones we pick may [z1d] not be like the rest. That's called [z0b] sampling risk. [z2] We can also choose the wrong test, [z3] or misread what we find. That's [n0b] nonsampling risk, and it's there even if you test every shelf.
 
 ## What if you never test the control? (untested)
 
@@ -316,10 +323,10 @@ Next, look at what Polar's customers owe it. We [walk] take one sale, and follow
 ```screen
 # Start with __@ti1* risk assessment procedures__
 cards h=190
-- @a1 ![explains-books] __@a1+0.1 Ask__ ;; Management // and others
-- @a2 ![calculator-tape] __@a2+0.1 Analyze__ ;; Do the numbers // make sense?
-- @a3 ![magnifier] __@a3+0.1 Look__ ;; Observe, inspect
-- @a4 ![team] __@a4+0.1 Discuss__ ;; The audit team // meets
+- @a1 ![explains-books] __@a1b Inquiries__ ;; Ask people
+- @a2 ![calculator-tape] __@a2b Analytical // procedures__ ;; Do the // numbers fit?
+- @a3 ![magnifier] __@a3b Observation // and inspection__ ;; Watch, // and read
+- @a4 ![team] __@a4b Team // discussion__ ;; Where could // it be wrong?
 text @req Required in __@req+0.3* every audit__, and __@alone=yellow* never enough alone__
 --- @fin
 # The first assessment is __@ti2 not the last__
@@ -333,7 +340,7 @@ list numbers
 - @p4 __@p4+0.2* Before the audit ends__, // ask if it is still right
 ```
 
-In a real audit, nobody hands you these risks. They come from [ti1] risk assessment procedures. [a1] You ask people questions. [a2] You check if the numbers make sense. [a3] You watch, and you read documents. [a4] And the audit team talks about where the statements could be wrong. [req] Every audit needs them, but [alone] they're never enough evidence for an opinion on their own. [fin] And your first assessment is [ti2] a starting point. [p1] You plan your tests around it. [p2] Then something doesn't fit, like that blank column. [p3] So you change the assessment, and [p3b] you change the tests. [p4] And before the audit ends, you ask one more time if your assessments still make sense.
+In a real audit, nobody hands you these risks. They come from [ti1] risk assessment procedures. [a1] You make [a1b] inquiries, which means that you ask people questions. [a2] You do [a2b] analytical procedures, to see if the numbers make sense. [a3] There's [a3b] observation and inspection: you watch people work, and you read documents. [a4] And the audit team has [a4b] a discussion about where the statements could be wrong. [req] Every audit needs them, but [alone] they're never enough evidence for an opinion on their own. [fin] And your first assessment is [ti2] a starting point. [p1] You plan your tests around it. [p2] Then something doesn't fit, like that blank column. [p3] So you change the assessment, and [p3b] you change the tests. [p4] And before the audit ends, you ask one more time if your assessments still make sense.
 
 ## The whole model on one screen (recap)
 

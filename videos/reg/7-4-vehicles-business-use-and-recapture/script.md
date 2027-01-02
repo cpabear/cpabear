@@ -114,6 +114,7 @@ Now that 80% has to pass one test. Is it [ti1] more than 50%? [hi] If it's [hi2]
 image smallcar 1:1 w=480
 [right]
 list plain
+- @sam The same price: __@sa0 $50,000__
 - @ind The limits __@in2 change every year__, // so a question will give them
 - @say Say the first is __@sa2* $20,000__ with bonus, // and __@lo2=yellow* lower without it__
 - @ful It is for a car used __@fu2* 100%__ for business
@@ -121,7 +122,7 @@ list plain
 # So __@ti2 the limit shrinks__, too
 columns h=360 $ max=40000 lines=2
 - @bns gray Bonus on the // business part | ((@bnx=black 40000))
-- @lim gray The full limit | 20000
+- @lim gray The full limit | ((@lim+0.5=black 20000))
 - @cu2 green 80% of the limit | ((@cu3 16000))
 text @sml Take __@sm2* the smaller one__
 --- @rst
@@ -135,7 +136,7 @@ list plain
 - @shr And each limit __@sh2 shrinks to her // business part__, too
 ```
 
-Say that Rosa had bought a passenger car, for the same $50,000. A passenger car has [ti1] a limit on its depreciation, every year. [ind] The amounts [in2] change from year to year, so a question will give them to you. [say] Let's say that the first year's limit is [sa2] $20,000 with bonus depreciation. Without bonus, there's [lo2] a lower one, so check which one you need. [ful] That's for a car that's used [fu2] 100% for business. [cut] Rosa's at 80%, so [ti2] her limit shrinks. [bns] Bonus depreciation would be [bnx] $40,000, her whole business part. [lim] The limit is 20, [cu2] and 80% of that is [cu3] $16,000. [sml] She takes [sm2] the smaller one. [rst] So has she [ti3] lost the other $24,000? [no1] No. She gets it [no2] in later years. [ech] Each year has [ec2] its own limit, [shr] and you multiply each one by [sh2] that year's business use.
+Say that Rosa had bought a passenger car, [sam] for the same [sa0] $50,000. A passenger car has [ti1] a limit on its depreciation, every year. [ind] The amounts [in2] change from year to year, so a question will give them to you. [say] Let's say that the first year's limit is [sa2] $20,000 with bonus depreciation. Without bonus, there's [lo2] a lower one, so check which one you need. [ful] That's for a car that's used [fu2] 100% for business. [cut] Rosa's at 80%, so [ti2] her limit shrinks. [bns] Bonus depreciation would be [bnx] $40,000, her whole business part. [lim] The full limit is $20,000, [cu2] and 80% of that is [cu3] $16,000. [sml] She takes [sm2] the smaller one. [rst] So has she [ti3] lost the other $24,000? [no1] No. She gets it [no2] in later years. [ech] Each year has [ec2] its own limit, [shr] and you multiply each one by [sh2] that year's business use.
 
 ## Why a heavy SUV is different (suv)
 
@@ -154,7 +155,7 @@ small @gvw Gross vehicle weight rating: the most it may weigh, full
 image bigsuv 1:1 w=500
 [right]
 list ticks
-- (v@al3) Bonus on __@al4* the whole business part__
+- (v@al3) __@al0 100% bonus__ on // __@al4* the whole business part__
 - (x@al5) __@al6 No limit__ of $16,000
 - (v@stl) Still listed property, // so __@st2=yellow* the 50% test__ still counts
 --- @two
@@ -171,7 +172,7 @@ table A heavy SUV, bought in 2026 | The limit
 text @q4 A question will give you __@q5 the amount__
 ```
 
-But Rosa didn't buy a passenger car. Hers is heavier, and the number to look for is [ti1] 6,000 pounds. [gvw] It's the weight rating, which is the most that a car may weigh with everything in it. [lgt] At [lg2] 6,000 or less, it's a passenger car, with [lg3] those yearly limits. [hvy] An {SUV|S U V} rated at [hv2] more than that [hv3] doesn't have them. [r7] Rosa's is rated at [r7x] 7,000. [all] She bought it in May 2025, so her bonus depreciation is 100%. It covers [al3] [al4] her whole business part, [al2] all $40,000, [al5] and [al6] no limit cuts it down. [stl] It's still listed property, though, so [st2] the 50% test still counts. [two] Look at the two next to each other. They have the same price, and [tw2] the same 80% for business. In the first year, the car gets [tw3] $16,000, [hv4] and the {SUV|S U V} gets [tw4] $40,000. [lph] Just be careful with Section 179. [q1] The yearly limits for cars don't apply to a heavy {SUV|S U V}, [q2] and bonus depreciation has [q2x] no limit for it, either. [q3] But Section 179 [ti3] still does. In 2026, it's [q3x] $32,000. [q4] It changes every year, so a question will give you [q5] the amount.
+But Rosa didn't buy a passenger car. Hers is heavier, and the number to look for is [ti1] 6,000 pounds. [gvw] It's the weight rating, which is the most that a car may weigh with everything in it. [lgt] At [lg2] 6,000 or less, it's a passenger car, with [lg3] those yearly limits. [hvy] An {SUV|S U V} rated at [hv2] more than that [hv3] doesn't have them. [r7] Rosa's is rated at [r7x] 7,000. [all] She bought it in May 2025, so [al3] her bonus depreciation is [al0] 100%. It covers [al4] her whole business part, [al2] all $40,000, [al5] and [al6] no limit cuts it down. [stl] It's still listed property, though, so [st2] the 50% test still counts. [two] Look at the two next to each other. They have the same price, and [tw2] the same 80% for business. In the first year, the car gets [tw3] $16,000, [hv4] and the {SUV|S U V} gets [tw4] $40,000. [lph] Just be careful with Section 179. [q1] The yearly limits for cars don't apply to a heavy {SUV|S U V}, [q2] and bonus depreciation has [q2x] no limit for it, either. [q3] But Section 179 [ti3] still does. In 2026, it's [q3x] $32,000. [q4] It changes every year, so a question will give you [q5] the amount.
 
 ## The test comes back every year (years)
 
@@ -225,7 +226,7 @@ list ticks
 - (v@m3) It is always __@m3x* against ADS__
 ```
 
-The first one is called recapture. [ti1] Ask what {ADS|A D S} would have given her from the beginning. [hlf] Over five years, straight-line is 20% a year, but the first year counts as [hl2] half, so it's 10. [a25] For 2025, [a25r] 10% of $40,000 is [a25x] $4,000. [a26] For 2026, use that year's business part. She was at 70%, so it's [a26b] $35,000, [a26r] and 20% of that is [a26x] $7,000. [asm] Together, it's [asx] $11,000. [rec] [tk] But she'd already deducted [tkx] $40,000. It was all bonus depreciation, [s79] but Section 179 would count, too. [sb] Take away [sbx] the 11, [rc] and [rcx] $29,000 [ti2] goes back into her income. [ord] It's [or2] ordinary income, all of it [or3] in 2027. [mis] There are two easy mistakes here. [m1] One is to wait for a sale. She [m1x] sold nothing, and it's still income. [m2] The other is to use [m2x] the regular MACRS rates for the years before. [m3] You always compare [m3x] with {ADS|A D S}.
+The first one is called recapture. [ti1] Ask what {ADS|A D S} would have given her from the beginning. [hlf] Over five years, straight-line is 20% a year, but the first year counts as [hl2] half, so it's 10. [a25] For 2025, [a25r] 10% of $40,000 is [a25x] $4,000. [a26] For 2026, use that year's business part. She was at 70%, so it's [a26b] $35,000, [a26r] and 20% of that is [a26x] $7,000. [asm] Together, it's [asx] $11,000. [rec] [tk] But she'd already deducted [tkx] $40,000. It was all bonus depreciation, [s79] but Section 179 would count, too. [sb] Take away [sbx] the $11,000, [rc] and [rcx] $29,000 [ti2] goes back into her income. [ord] It's [or2] ordinary income, all of it [or3] in 2027. [mis] There are two easy mistakes here. [m1] One is to wait for a sale. She [m1x] sold nothing, and it's still income. [m2] The other is to use [m2x] the regular MACRS rates for the years before. [m3] You always compare [m3x] with {ADS|A D S}.
 
 ## Looking forward: straight-line (ads)
 
@@ -286,13 +287,14 @@ stairs
 [left 38]
 image theo 1:1 w=480
 [right]
-eq @dy1 $16,000 × 10% = ((@dy2 $1,600))
+eq @dy1 40% of $40,000 = ((@dy1x=black $16,000))
+eq @dy5 10% of $16,000 = ((@dy2 $1,600))
 list ticks
 - (x@nob) __@no3=yellow No bonus__, and no Section 179
 - (v@dy3) Later, __@dy4* nothing to recapture__
 ```
 
-Now [ti1] [nic] here's Nico, who trains dogs. [c40] In 2026, he buys a heavy {SUV|S U V} for [c4x] $40,000, [b60] and uses it [b6x] 60% for business. So he takes bonus depreciation on 60% of the cost, [b24] $24,000. [e50] In 2027, his business use is [e5x] exactly 50%. Is he safe? [wrk] No. He needs more than half, so he [ti2] doesn't pass. [w1] He deducted 24. [w2] {ADS|A D S} would have given him 10% of that, [w2x] $2,400, [w3] so [w3x] $21,600 goes back into his income. [w4] For 2027, he gets 20% of half the cost, [w4x] $4,000. [day] And what if he'd been at [ti3] 40% from the very first day? [s1] It's still [s1x] over 6,000 pounds, so there's no yearly limit. [s2] But he isn't [s2x] over 50%, so it's [s2y] {ADS|A D S} from the start. [dy1] His business part is $16,000, and 10% of that is [dy2] $1,600. [nob] He gets [no3] no bonus [ti4] in the first year, or in any other. [dy3] But he never got ahead, so later, there's [dy4] nothing to give back.
+Now [ti1] [nic] here's Nico, who trains dogs. [c40] In 2026, he buys a heavy {SUV|S U V} for [c4x] $40,000, [b60] and uses it [b6x] 60% for business. So he takes bonus depreciation on 60% of the cost, [b24] $24,000. [e50] In 2027, his business use is [e5x] exactly 50%. Is he safe? [wrk] No. He needs more than half, so he [ti2] doesn't pass. [w1] He deducted $24,000. [w2] {ADS|A D S} would have given him 10% of that, [w2x] $2,400, [w3] so [w3x] $21,600 goes back into his income. [w4] For 2027, he gets 20% of half the cost, [w4x] $4,000. [day] And what if he'd been at [ti3] 40% from the very first day? [s1] It's still [s1x] over 6,000 pounds, so there's no yearly limit. [s2] But he isn't [s2x] over 50%, so it's [s2y] {ADS|A D S} from the start. [dy1] His business part is 40% of $40,000, which is [dy1x] $16,000, [dy5] and 10% of that is [dy2] $1,600. [nob] He gets [no3] no bonus [ti4] in the first year, or in any other. [dy3] But he never got ahead, so later, there's [dy4] nothing to give back.
 
 ## The whole thing on one screen (recap)
 

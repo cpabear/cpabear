@@ -54,7 +54,7 @@ The amounts behind these policies go in later notes, such as the inventory and p
 id: FIG-FAR-00077
 # Note 1 says how, and a later note says how much
 text: Two groups. Note 1 gives the methods: inventory by FIFO, at the lower of cost and net realizable value, and property by the straight-line method over 5 to 30 years. Notes 3 and 4 give the amounts: finished goods of $195,000 and depreciation expense of $155,000.
-slide: far/2.17/inventory/3
+slide: far/2.17/inven/3
 buckets h=190
 - ![signpost] Note 1: the methods
   - Inventory: FIFO, at the lower of cost // and net realizable value
@@ -190,7 +190,7 @@ Suppose that Polar's truck lease calls for \$100,000 of payments over the next f
 id: FIG-FAR-00078
 # The lease payments add up to more than the liability
 text: A bar of Polar Co.'s $100,000 of undiscounted lease payments. The lease liability on the balance sheet is $87,000 of it, and the other $13,000 is interest still to be recognized.
-slide: far/2.15/accts/4
+slide: far/2.15/accts/5
 stack max=100000 Undiscounted payments: $100,000
 - green 87000 $87,000 ;; Lease liability, on the balance sheet
 - (hatch) 13000 $13,000 ;; Interest
@@ -524,11 +524,15 @@ Public entities report information about their **operating segments**: component
 
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. GAAP (**ASC 850**) requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
+The amounts are those of the transactions, not of the payments. Suppose that Panda Industries bought \$300,000 of lumber in Year 2 from a mill that its president's son owns, paid the mill \$260,000, and owed it nothing before. A note that says "Panda paid a local mill \$260,000" is true and still wrong: it hides the relationship, and it gives the payments. The note names the relationship, describes the purchases, and gives \$300,000 of purchases and the \$40,000 still owed at year-end. If the draft adds that any other mill would have charged the same, that sentence comes out unless Panda can support it, such as with other mills' prices. Writing "management believes" in front of the claim does not support it.
+
 <RealExample logos="under-armour" title="A plane leased from the chief executive's company">
 
 For example, Under Armour's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/0001336917/000133691726000073/R27.htm) says that it leases an aircraft from an entity that its president and chief executive officer controls, that the lease payments were \$1.6 million in the year ended March 31, 2026, and that the company determined the payments were at fair market lease rates.
 
 </RealExample>
+
+A better-known note is Enron's. Its [Form 10-K for 2000](https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt) (Note 16) said that the company had done business with partnerships run by one of its own senior officers, and that management believed the terms "were reasonable compared to those which could have been negotiated with unrelated third parties." Enron filed for bankruptcy in December 2001. A reader of such a note needs the relationship, the transactions, and the amounts, to judge the terms for themselves.
 
 <MultipleChoice id="MCQ-FAR-00157">
 
@@ -549,7 +553,7 @@ Related parties include management and the members of their immediate families, 
 
 #### Exclusions and Common Control {/* #exclusions-and-common-control */}
 
-Not every dealing with a related party needs a note. Related party disclosure rules exclude compensation arrangements, expense allowances, and similar items in the ordinary course of business, so officers' salaries, bonuses, and travel allowances are not related party disclosures. Transactions that are eliminated in preparing consolidated statements, such as a parent's sales to its subsidiary, need not be disclosed in those consolidated statements, although the subsidiary's own separate statements would still disclose them. And a company does not become a related party just because the entity does a lot of business with it: a vendor that supplies 40% of the entity's materials may be a concentration to disclose as a risk or uncertainty, not a related party.
+Not every dealing with a related party needs a note. Related party disclosure rules exclude compensation arrangements, expense allowances, and similar items in the ordinary course of business, so officers' salaries, bonuses, and travel allowances are not related party disclosures. A loan to an officer is not ordinary pay, so it is disclosed. Transactions that are eliminated in preparing consolidated statements, such as a parent's sales to its subsidiary, need not be disclosed in those consolidated statements, although the subsidiary's own separate statements would still disclose them. And a company does not become a related party just because the entity does a lot of business with it: a vendor that supplies 40% of the entity's materials may be a concentration to disclose as a risk or uncertainty, not a related party.
 
 <Picture name="martin" />
 
@@ -930,6 +934,80 @@ An accountant is reviewing the draft notes to Bear Co.'s December 31, Year 2, fi
 When the notes and the statements describe the same facts, they must agree. The debt maturity schedule ties to the current portion of long-term debt, so a \$50,000 difference must be traced and corrected. The other three items follow the contingency rules: reasonably possible losses are disclosed only, gain contingencies are not recorded, and remote losses usually need no disclosure.
 
 </MultipleChoice>
+
+### Settling a Gap Between a Note and a Statement {/* #settling-a-gap-between-a-note-and-a-statement */}
+
+<Picture name="notes-tieout-clipboard" />
+
+When a note and a statement disagree, do not change either one until you know why. Go back to the ledger and to the papers behind it, such as the loan agreement or the lawyer's letter, and see which side they support. A gap can end in three ways: the statements are wrong and need an entry, the note is wrong and has to be rewritten, or both are right and the note has to explain the difference.
+
+Polar Logistics Corp. runs trucks and warehouses, and its tax rate is 25%. Its draft report for Year 2 has five gaps:
+
+| Item | The note | The statements | What to do |
+|---|---:|---:|---|
+| Depreciation for the year | \$80,000 | \$150,000 | Rewrite the note |
+| Debt due within one year | 400,000 | 100,000 | Reclassify on the balance sheet |
+| Warehouse lease | 280,000 | 230,000 | Nothing is wrong: show the interest |
+| Increase in deferred taxes | 24,000 | 20,000 | Nothing is wrong: show the part in OCI |
+| Lawsuit | 60,000 or more | 0 | Record the loss |
+
+**Depreciation.** The note shows accumulated depreciation of \$460,000 at the start of the year and \$540,000 at the end, and gives the \$80,000 difference as the year's expense. The income statement and the add-back in the statement of cash flows both show \$150,000. The ledger explains it: Polar sold a truck during the year, and the \$70,000 of depreciation on it came off the books.
+
+```drawing
+id: FIG-FAR-01692
+# The truck took $70,000 off the account
+text: A T account of Polar Logistics Corp.'s accumulated depreciation. It starts at $460,000, goes down by $70,000 for the truck that was sold, and goes up by $150,000 of depreciation for the year, to end at $540,000.
+slide: far/2.21/dep/3
+tacct Accumulated depreciation
+- right Start | 460,000
+- left Truck sold | 70,000
+- right __Year 2__ | 150,000
+- right (total) End | 540,000
+```
+
+The change in a balance is not the year's activity whenever something also left the account. Here the note is wrong, and there is no entry to make.
+
+**Debt.** Both sides agree on a total of \$800,000. The note lists a \$500,000 truck loan, payable at \$100,000 a year, and a \$300,000 bank loan due in Year 6. But it also says that Polar broke a covenant in the bank loan before year-end, so that the bank can demand its money now, and it describes no waiver. The whole bank loan is therefore a current liability:
+
+```journal
+Dec 31, Year 2
+Dr. Long-term debt[l] 300,000
+Cr. Current portion of long-term debt[l] 300,000
+```
+
+Total liabilities do not change, which makes this error easy to miss, but the current ratio does. With current assets of \$600,000, it falls from 2.0 (\$600,000 ÷ \$300,000) to 1.0 (\$600,000 ÷ \$600,000).
+
+**Lease.** The note adds up the undiscounted payments: \$40,000 in each of the next five years and \$80,000 after that, or \$280,000. The balance sheet shows the lease liability at its present value, \$230,000. The \$50,000 between them is interest still to be recognized, so the note needs a line that subtracts it and ends at \$230,000. Do not compare the payments with the right-of-use asset, which Polar reports at \$218,000. An incentive received from the landlord, for example, lowers the asset and not the liability.
+
+**Deferred taxes.** The deferred tax liability rose from \$120,000 to \$144,000, while the income statement shows deferred tax expense of only \$20,000. The other \$4,000 is the tax on a \$16,000 unrealized gain on available-for-sale bonds, and it goes to OCI with the gain. Current taxes tie in the same way. Income taxes payable started at \$40,000, this year's current tax added \$160,000, and \$48,000 is still owed, so Polar paid \$152,000. That amount should be in the statement of cash flows, and the federal, state, and foreign amounts in the tax note should add up to it.
+
+**Lawsuit.** Polar will probably lose a customer's lawsuit, and its lawyers expect a loss of \$60,000 to \$140,000, with no amount in the range a better estimate than another. A probable loss that can be estimated has to be recorded, at the low end of the range when nothing in it is a better estimate:
+
+```journal
+Dec 31, Year 2
+Dr. Loss from litigation[lo] 60,000
+Cr. Estimated liability from litigation[l] 60,000
+```
+
+The note stays, and says that the loss could be up to \$80,000 more. A second lawsuit, for \$200,000, is described in the same note and is not recorded, and that is correct, because a loss on it is only reasonably possible. What decides is how likely the loss is, not how large.
+
+### Checking a Draft Note Sentence by Sentence {/* #checking-a-draft-note-sentence-by-sentence */}
+
+A note can agree with every number in the statements and still be wrong in its words. Ask three questions about each sentence, in this order. Does it belong in this note? If it does not, delete it, even when it is true. Is every word right? If not, correct it. Can the entity support it? If it cannot, delete it. A sentence that passes all three stays as it is.
+
+Here is how five sentences of Panda Industries' draft come out:
+
+| The draft says | The problem | The corrected note |
+| --- | --- | --- |
+| "Actual results will be close to these estimates." | Nobody can support a promise about the future | Actual results could differ from these estimates |
+| "Cash equivalents are investments due within three months of year-end." | The three months count from the day that Panda buys the investment, not from the balance sheet date | Cash equivalents had original maturities of three months or less when Panda bought them |
+| "Inventory is stated at cost (FIFO)." | Half of the rule is missing | Inventory is stated at the lower of cost (FIFO) and net realizable value |
+| "Inventory includes \$120,000 of finished goods." (in Note 1) | True, but an amount belongs in the inventory note | Delete it from Note 1 |
+| "Our supplier charges what any other supplier would." (a related party) | Nobody has compared the prices | Delete it, or support it |
+
+The wording can move real amounts. Suppose that Panda buys a \$50,000 Treasury bill on August 1 with six months left, and holds it at December 31. Under the draft's rule, the bill has one month left, so it counts as a cash equivalent. Under the right rule, it had six months left when Panda bought it, so it is an investment, and cash and cash equivalents are \$50,000 lower.
+
+Finally, look for what the draft leaves out, because the three questions test only the sentences that are there. Go back to the entity's records and ask where each fact went: a loan to an officer, a company under the same control, a supplier that the entity could not easily replace.
 
 ---
 

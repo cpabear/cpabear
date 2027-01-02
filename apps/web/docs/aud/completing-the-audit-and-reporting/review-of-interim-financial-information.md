@@ -223,6 +223,33 @@ note The auditor knows ;; The largest customers pay on time
 note The aging shows ;; Most of the growth is __under 30 days old__
 ```
 
+An answer can also be true and still not be enough. So put it in dollars, and see how much of the change it explains.
+
+**Example.** Kodiak Corp., a coffee roaster, has a gross margin of 31% in the third quarter, on sales of \$1,000,000. Its margin was 40% both in the quarter before and in the same quarter of last year, so the auditor expected a cost of sales of \$600,000, and the books show \$690,000. The CFO says that coffee beans went up 15%.
+
+- **What the answer explains:** beans are half of the cost that the auditor expected, or \$300,000, and 15% of that is \$45,000.
+- **What is left:** \$90,000 - \$45,000 = **\$45,000** has no answer yet.
+
+The auditor asks again and looks at the records. On September 30, Kodiak counted only the beans in its main warehouse, and left out \$45,000 of its own beans that were at the port. So its inventory is too low, and its cost of sales is too high by the same \$45,000.
+
+```drawing
+id: FIG-AUD-01741
+# The price of beans explains only half of it
+text: A bridge from the cost of sales that the auditor expected, $600,000, to the cost of sales in Kodiak Corp.'s books, $690,000. Beans that cost 15% more explain $45,000, and beans left out of the count explain the other $45,000.
+slide: aud/14.3/fit/2
+bridge h=380 $ min=500000
+- (start) Expected | 600,000
+- Beans, up 15% | +45,000
+- Left out of // the count | +45,000
+- (total) The books | 690,000
+[phone]
+table Cost of sales | Amount
+- Expected | $600,000
+- Beans, up 15% | 45,000
+- __Left out of the count__ | 45,000
+- (total) The books | $690,000
+```
+
 <MultipleChoice id="MCQ-AUD-01096">
 
 An interim review of Bear Co., a nonissuer, shows warranty expense at 2% of sales, down from 4% in the prior-year quarter. The controller cites a product redesign that halved claims, which fits the claims data the auditor has reviewed. What should the auditor do about the explanation?
@@ -373,6 +400,30 @@ If the interim information is materially affected by a **departure from the appl
 
 **Example:** Grizzly Industries does not record a \$5 million inventory write-down in its second-quarter information, and the amount is material to the quarter. The auditor modifies the review report: a paragraph describes the missing write-down and its effect on inventory and net income, and the conclusion excepts that matter.
 
+**Example:** From April to June, Grizzly Bikes Inc., a nonissuer, sold 2% more bikes than in the same months of last year, at the same prices. Last year's sales were \$8,000,000, so the auditor expects \$8,160,000. The books say \$8,800,000. Management's answer is gift cards: in June, the company sold \$800,000 of them and recorded all of it as sales, but customers had used only \$160,000 by June 30. The other \$640,000 is a liability until the cards are used, and materiality is \$200,000.
+
+```drawing
+id: FIG-AUD-01742
+# Unused gift cards explain the sales that nobody expected
+text: A bridge from last year's sales of $8,000,000 to this year's recorded sales of $8,800,000, for April to June. Selling 2% more bikes adds $160,000. Gift cards that nobody has used yet add $640,000, and they are a liability, not sales.
+slide: aud/14.8/odd
+bridge h=420 $ min=7200000
+- (start) Last year | 8,000,000
+- 2% more // bikes | +160,000
+- Unused // gift cards | +640,000
+- (total) This year | 8,800,000
+[phone]
+table April to June | Sales
+- Last year | $8,000,000
+- 2% more bikes | 160,000
+- __Unused gift cards__ | 640,000
+- (total) This year's books | $8,800,000
+```
+
+If neither management nor those charged with governance will correct it, the auditor describes the matter in a paragraph: sales are \$640,000 too high, and liabilities are \$640,000 too low. The conclusion excepts it. That is a conclusion with an exception, not a qualified opinion, because a review gives no opinion.
+
+A missing note works the same way. Suppose that on July 12, before the review is finished, a fire burns \$900,000 of bikes in the company's warehouse. The June 30 balance sheet is right, because the bikes were still there, but a note has to tell the reader about the fire. If Grizzly Bikes will not write it, that is inadequate disclosure, and the auditor modifies the report. An emphasis-of-matter paragraph is not the answer, because it can only point to something that the notes already disclose.
+
 <MultipleChoice id="MCQ-AUD-01100">
 
 In an interim review of Panda Industries, a nonissuer, the auditor learns of a lawsuit with a reasonably possible loss that is material to the quarter. Management refuses to disclose it. The review is otherwise complete. What should the auditor do?
@@ -413,6 +464,24 @@ slide: aud/14.3/change/2
 stack max=160000 Liabilities left out at June 30: $160,000
 - gray 70000 $70,000 ;; June utilities
 - green 90000 $90,000 ;; Legal invoice from the first quarter
+```
+
+An old misstatement does not reach every amount in the report. Suppose that Grizzly Bikes Inc. never recorded its June rent of \$130,000 or a \$110,000 delivery bill from March. The March bill is not an expense of April to June, but it is an expense of January to June, and the company still owes it on June 30. With materiality of \$200,000, the two together are material to the six months and to the balance sheet.
+
+```drawing
+id: FIG-AUD-01743
+# The March bill still counts in two of the three
+text: A table of what two unrecorded bills do to the June 30 report. June's rent of $130,000 and March's delivery bill of $110,000. Expenses for April to June are too low by $130,000, since the March bill is not part of them. Expenses for January to June, and liabilities at June 30, are each too low by $240,000.
+slide: aud/14.8/two/2
+table Too low by | June's rent | March's bill | Together
+- Expenses, April to June | $130,000 | None | $130,000
+- Expenses, January to June | 130,000 | $110,000 | __240,000__
+- Liabilities, June 30 | 130,000 | 110,000 | __240,000__
+[phone]
+table Too low by | Amount
+- Expenses, April to June ;; Rent alone | $130,000
+- Expenses, January to June ;; Rent and the March bill | __240,000__
+- Liabilities, June 30 ;; Rent and the March bill | __240,000__
 ```
 
 <MultipleChoice id="MCQ-AUD-01101">

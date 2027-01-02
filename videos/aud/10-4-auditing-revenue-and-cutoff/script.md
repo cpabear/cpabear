@@ -114,7 +114,7 @@ table Grizzly Inc.'s revenue |
 text @e4 The managers get a bonus // at __@e4b=yellow $42,000,000__
 --- @terms
 # When does the customer __@ti2 get control__?
-table | <Control usually passes | <So look at
+table FOB: where the goods // change hands | <Control usually passes | <So look at
 - @f1 FOB shipping point | <__@f1b* When it ships__ | <@f1c The shipping papers
 - @f2 FOB destination | <__@f2b* When it arrives__ | <@f2c The delivery receipt
 text @f3 Take the last few days of December, // and __@f3b the first few of January__
@@ -162,9 +162,29 @@ table Grizzly Inc.'s revenue |
 - @y3 Recorded too late | 12,000
 - (total) @y4 This year's revenue | __@y4b $41,997,000__
 text @y5 They missed it, by __@y5b=yellow* $3,000__
+--- @ca
+# What if __@ti7=yellow the date is false__?
+logo h=72 computer-associates
+[left 38]
+image books-close 1:1 w=490
+[right]
+text @ca1 It was one of the world's largest // __@ca1b software companies__
+text @ca2 Short of sales? It __@ca2b=yellow kept the quarter open__
+text @ca3 Some employees called it // __@ca3b=line the "35-day month"__
+small @ca SEC, complaint against Computer Associates // International, Inc., September 22, 2004
+--- @fax
+# The fax stamp __@ti8 told the truth__
+logo h=72 computer-associates
+doc A contract, for example
+- @fx1 Date typed on it | __@fx1b=yellow March 31__
+- @fx2 Stamp from the fax machine | __@fx2b* April 4__
+list plain
+- @fx3 Staff __@fx3b=yellow took off the stamps__ before the auditor looked
+- @fx4 The SEC said that over __@fx4b* $3.3 billion__ was in the wrong quarter
+text @fx5 So look for a date that __@fx5b* the company didn't type__
 ```
 
-Back to Grizzly. With [ti1] three days left in the year, [e1] it had $41,700,000 of revenue. [e2] In those three days, it recorded another $350,000. [e3] That's [e3b] $42,050,000. [e4] And its managers get a bonus at [e4b] $42,000,000. So test the cutoff. For each sale, ask when the customer [ti2] [terms] got control. [f1] If it's {FOB|F O B} shipping point, that's usually [f1b] when it ships, [f1c] so look at the shipping papers. [f2] If it's {FOB|F O B} destination, that's [f2b] when it arrives, [f2c] so you need the delivery receipt. [f3] And check both sides: the last few days of December, and [f3b] the first few of January. [ab] [n1] This one's for $18,000, {FOB|F O B} shipping point. [s1a] [b1] It shipped on December 30, [c1] so that's when control passed, and it's in the books that day. [r1] It's right. [n2] This one's for $25,000, {FOB|F O B} destination. [s2a] [b2] It shipped the same day, and it's in the books that day, too. But at year-end, it was [ti3] still on the truck. [c2] Control passed when it arrived, on January 2. [r2] So revenue is $25,000 too high. [cd] [n3] The next one's for $40,000. [b3] It's in the books on December 31. [s3a] But it didn't ship until [c3] January 2. [r3] That's $40,000 too high. [n4] And the last one goes the other way. [s4a] It [c4] shipped on December 31, [b4] but nobody recorded it until January 2. [r4] That's $12,000 too low. So both are [ti4] on the wrong side. [net] [y1] Now put it together. [y2] Take out the two that were too early, [y3] and add the one that was too late. [y4] Revenue is really [y4b] $41,997,000. [ti5] And the target? [y5] They missed it, by [y5b] $3,000.
+Back to Grizzly. With [ti1] three days left in the year, [e1] it had $41,700,000 of revenue. [e2] In those three days, it recorded another $350,000. [e3] That's [e3b] $42,050,000. [e4] And its managers get a bonus at [e4b] $42,000,000. So test the cutoff. For each sale, ask when the customer [ti2] [terms] got control. The papers give you a place, after the letters {FOB|F O B}. It's the place where the goods change hands. [f1] If it's {FOB|F O B} shipping point, that's usually [f1b] when it ships, [f1c] so look at the shipping papers. [f2] If it's {FOB|F O B} destination, that's [f2b] when it arrives, [f2c] so you need the delivery receipt. [f3] And check both sides: the last few days of December, and [f3b] the first few of January. [ab] [n1] This one's for $18,000, {FOB|F O B} shipping point. [s1a] [b1] It shipped on December 30, [c1] so that's when control passed, and it's in the books that day. [r1] It's right. [n2] This one's for $25,000, {FOB|F O B} destination. [s2a] [b2] It shipped the same day, and it's in the books that day, too. But at year-end, it was [ti3] still on the truck. [c2] Control passed when it arrived, on January 2. [r2] So revenue is $25,000 too high. [cd] [n3] The next one's for $40,000. [b3] It's in the books on December 31. [s3a] But it didn't ship until [c3] January 2. [r3] That's $40,000 too high. [n4] And the last one goes the other way. [s4a] It [c4] shipped on December 31, [b4] but nobody recorded it until January 2. [r4] That's $12,000 too low. So both are [ti4] on the wrong side. [net] [y1] Now put it together. [y2] Take out the two that were too early, [y3] and add the one that was too late. [y4] Revenue is really [y4b] $41,997,000. [ti5] And the target? [y5] They missed it, by [y5b] $3,000. [ca] But all of that rests on the dates. What if [ti7] the date is false? [ca1] Computer Associates was one of the world's largest [ca1b] software companies. In 2004, the SEC said that when it was short of sales at the end of a quarter, [ca2] it just [ca2b] kept the quarter open. Contracts signed days later were given the quarter's last day as their date. [ca3] Some employees called it [ca3b] the 35-day month. [fax] Say that a contract comes in by fax. [fx1] The date typed on it is [fx1b] March 31. [fx2] But the fax machine [ti8] has stamped it [fx2b] April 4. [fx3] The SEC said that the staff [fx3b] took those stamps off before the auditor saw the contracts. [fx4] And over [fx4b] $3.3 billion of revenue ended up in the wrong quarter. [fx5] So for cutoff, look for a date that [fx5b] the company didn't type itself.
 
 ## Test in both directions (both)
 
@@ -214,7 +234,7 @@ big @z1 The $25,000 sale is in the books, // and it is in __@z1b the shipping lo
 text @z2 You only find it if you __@z2b* read the terms__
 ```
 
-How would you find those? It depends on where you start. [a1] If you start with the sales journal, and go to the shipping log, you're asking if [ti1] it really happened. That's vouching, and it tests [a1b] occurrence. [m1] It finds the $40,000, because it hadn't shipped by December 31. But it can never find [m3] the $12,000. That sale isn't in the journal, so you'd never pick it. [trace] [a2] So go the other way, from the shipping log to the journal. Now you're asking if [ti2] everything's there. That's tracing, and it tests [a2b] completeness. [m2] And there's the $12,000. [fob] What about the $25,000? [z1] It's in the journal, and it's in [z1b] the shipping log, so it passes [ti3] both ways. [z2] You only find that one if you [z2b] read the terms.
+So how would you find Grizzly's mistakes? It depends on where you start. [a1] If you start with the sales journal, and go to the shipping log, you're asking if [ti1] it really happened. That's vouching, and it tests [a1b] occurrence. [m1] It finds the $40,000, because that one hadn't shipped yet. But it can never find [m3] the $12,000. That sale isn't in the journal, so you'd never pick it. [trace] [a2] So go the other way, from the shipping log to the journal. Now you're asking if [ti2] everything's there. That's tracing, and it tests [a2b] completeness. [m2] And there's the $12,000. [fob] What about the $25,000? [z1] It's in the journal, and it's in [z1b] the shipping log, so it passes [ti3] both ways. [z2] You only find that one if you [z2b] read the terms.
 
 ## Sold, but still here (hold)
 
@@ -250,7 +270,7 @@ text @i3 The SEC put __@i3b=yellow at least $62 million__ of the first one down 
 small @inc SEC, order against Sunbeam Corporation, May 15, 2001
 ```
 
-Now, what about goods that never leave? [k1] A chain of hardware stores buys 200 snow blowers, and asks Grizzly [k1b] to keep them, [k2] because its new store isn't open yet. Grizzly sends the bill. That's called [ti1] bill and hold, and it can be a real sale, but only if four things [k2b] are true. [four] You need [ti2] all of them. [j1] There's [j1b] a real reason for it, [j1c] like a letter from the chain that asks for it. [j2] The goods are [j2b] set apart for that customer, [j2c] so go and look at the tags. [j3] They're [j3b] finished and ready to go. [j3c] You can see that, too. [j4] And [j4b] nobody else can have them, [j4c] so read the contract. [j5] Then confirm it all [j5b] with the chain, and see that the goods are delivered and paid for later. [sun] Now compare that with what the SEC found at Sunbeam. [v1] [ti6] The stores didn't ask. [v1b] Sunbeam offered it. [v2] [v2b] Sunbeam paid for the storage, the shipping, and the insurance. [v3] And the stores [v3b] could send it all back. [inc] [i1] Sunbeam first reported income of $189 million for that year. [i2] Later, it corrected that to $93 million, so about [ti4] half was gone. Bill and hold was only a part of it. [i3] The SEC put [i3b] at least $62 million of the first number down to fraud.
+Now, what about goods that never leave? [k1] A chain of hardware stores buys 200 snow blowers, and asks Grizzly [k1b] to keep them, [k2] because its new store isn't open yet. Grizzly sends the bill. That's called [ti1] bill and hold, and it can be a real sale, but only if four things [k2b] are true. [four] You need [ti2] all of them. [j1] There's [j1b] a real reason for it, [j1c] like a letter from the chain that asks for it. [j2] The goods are [j2b] set apart for that customer, [j2c] so go and look at the tags. [j3] They're [j3b] finished and ready to go. [j3c] You can see that, too. [j4] And [j4b] nobody else can have them, [j4c] so read the contract. [j5] Then confirm it all [j5b] with the chain, and see that the goods are delivered and paid for later. [sun] Now compare that with what the SEC found at Sunbeam. Whose [ti6] idea was it? [v1] Grizzly's customer asked for it. But at Sunbeam, [v1b] Sunbeam offered it to the stores. [v2] [v2b] Sunbeam paid for the storage, the shipping, and the insurance. [v3] And while Grizzly's customer can't send anything back, Sunbeam's stores [v3b] could send back everything. [inc] [i1] Sunbeam first reported income of $189 million for that year. [i2] Later, it corrected that to $93 million, so about [ti4] half was gone. Bill and hold was only a part of it. [i3] The SEC put [i3b] at least $62 million of the first number down to fraud.
 
 ## Shipped, but not sold (shelf)
 
@@ -293,7 +313,7 @@ stack max=66000 What its revenue says
 text @l3 Where did __@l3b=yellow* 4,000 sleds__ come from?
 --- @jan
 # In January, the snow blowers __@ti2=yellow come back__
-text @jan Goods sent back to Grizzly Inc., by month
+text @jan Grizzly Inc.'s __@cm credit memos__, by month
 columns h=390 $
 - @d1 October | 40000
 - @d2 November | 50000
@@ -319,7 +339,7 @@ table You ask the customer | <What you find out
 - @p2 "Are these the terms? // Is there any other deal?" | <__@p2b* The side agreement__
 ```
 
-Last, look at the whole year. First, could they have [ti1] made that many? [l0] Say that Panda Industries makes sleds. It started with 2,000, and its factory can [l0b] make 60,000 in a year. [l1] So it never had more than 62,000 to sell. [l2] But the revenue in its books comes to 66,000 sleds. [l3] So where did the other [l3b] 4,000 come from? [jan] Then look at what comes back, month by month. [d1] Every month, [d2] a few of Grizzly's customers [d3] send something back. [d4] But in January, it's $410,000. That's when [ti2] everything comes back. [why] So why [ti5] now? [m0] Maybe they were [m0b] broken. [m1] Maybe customers were pushed to [m1b] buy before they needed to, which is called channel stuffing. [m2] Or maybe somebody promised that they could [m2b] send them back. [side] That's [ti3] a side agreement. [m3] The contract says that it's a sale. [m4] But a salesperson has told the customer, in a note, that it can [m4b] send back whatever it doesn't sell. You probably won't find that note in Grizzly's files. [ask] So write to the customer. [p1] If you only ask what it owes, it'll say yes, and [p1b] you'll never hear about the note. [p2] So [ti4] confirm the terms, too, and ask if there's any other deal. [p2b] That's how a side agreement comes out.
+Last, look at the whole year. First, could they have [ti1] made that many? [l0] Say that Panda Industries makes sleds. It started with 2,000, and its factory can [l0b] make 60,000 in a year. [l1] So it never had more than 62,000 to sell. [l2] But the revenue in its books comes to 66,000 sleds. [l3] So where did the other [l3b] 4,000 come from? [jan] Then look at what comes back, month by month. You'll find it in the [cm] credit memos, which are what a company writes when it takes a sale back. [d1] Every month, [d2] a few of Grizzly's customers [d3] send something back. [d4] But in January, it's $410,000. That's when [ti2] everything comes back. [why] So why [ti5] now? [m0] Maybe they were [m0b] broken. [m1] Maybe customers were pushed to [m1b] buy before they needed to, which is called channel stuffing. [m2] Or maybe somebody promised that they could [m2b] send them back. [side] That's [ti3] a side agreement. [m3] The contract says that it's a sale. [m4] But a salesperson has told the customer, in a note, that it can [m4b] send back whatever it doesn't sell. You probably won't find that note in Grizzly's files. [ask] So write to the customer. [p1] If you only ask what it owes, it'll say yes, and [p1b] you'll never hear about the note. [p2] So [ti4] confirm the terms, too, and ask if there's any other deal. [p2b] That's how a side agreement comes out.
 
 ## From the risk to one sale (recap)
 

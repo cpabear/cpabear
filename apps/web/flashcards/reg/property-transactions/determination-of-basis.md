@@ -161,7 +161,7 @@ Donee's holding period for a gift
 
 It **follows the basis used**. When the donor's basis is used, the donor's holding period tacks on.
 
-When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
+When the FMV at the gift date is used to compute a loss, the holding period starts the day after the gift.
 
 ## transfer-between-spouses
 title: Loss property sold to a spouse

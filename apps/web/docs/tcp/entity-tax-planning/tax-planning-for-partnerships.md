@@ -98,6 +98,24 @@ stack max=10000 Remedial
 - green 2000 $2,000 ;; Made up on paper
 ```
 
+> **Example:** Jordan contributes land (FMV \$200,000, basis \$110,000) to a partnership with Dana, who contributes \$200,000 of cash. They are equal partners. The land falls in value, and the partnership sells it for \$170,000.
+>
+> - **Tax gain:** \$170,000 - \$110,000 = \$60,000
+> - **Jordan's built-in gain:** \$200,000 - \$110,000 = \$90,000
+> - **Loss since the contribution:** \$30,000, or \$15,000 for each partner
+>
+> | Who reports the \$60,000 | Jordan | Dana |
+> |---|---:|---:|
+> | What really happened to each | \$75,000 | (\$15,000) |
+> | Traditional method | \$60,000 | \$0 |
+> | Remedial method | \$75,000 | (\$15,000) |
+>
+> Under the traditional method, there is no tax loss to give Dana. The curative method can help only if the partnership has another item of the same character, such as a capital loss on another sale, of which Dana could take \$15,000 more than her share.
+
+The partnership chooses the method, not the partner who contributes. It can use a different one for each property, but it has to keep to the one it chose for that property from year to year. So the partners should settle the method in the partnership agreement before the property goes in, while the ones with cash can still ask for the remedial method.
+
+What is at stake is mostly timing. In the equipment example, Dana goes without \$2,000 of deductions a year under the traditional method, which costs \$600 a year at a 30% rate. But each deduction she does not get leaves her outside basis \$2,000 higher, so after 5 years she would have \$10,000 less gain on a sale of her interest. She gets the \$10,000 back late, and usually at capital gain rates.
+
 <MultipleChoice id="MCQ-TCP-00606">
 
 Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partners for a one-third interest, and Dana and Sam each contribute \$210,000 of cash for one-third interests. Two years later, Kodiak sells the land to an unrelated buyer for \$180,000. Kodiak uses the traditional method for contributed property and has no other gains or losses that year. What amount of gain on the sale is allocated to Jordan?
@@ -371,7 +389,7 @@ table Counts if | General | Limited
 
 Partnership agreements often give a working partner a percentage of income but promise at least a minimum amount. Only the part of the minimum that the percentage share does not cover is a guaranteed payment (Reg. §1.707-1(c)). First compute the partner's share as if there were no guaranteed payment. If that share meets the minimum, all of it is distributive share and there is no guaranteed payment. If it falls short, the shortfall is a guaranteed payment, which the partnership deducts before dividing the rest of its income, and the partner's distributive share stays at the amount first computed.
 
-The split matters beyond labels. The guaranteed payment part is not qualified business income, and for a limited partner who earns it for services it is self-employment income, while the distributive share part is neither.
+The split matters beyond labels. The guaranteed payment part is not qualified business income, and for a limited partner who earns it for services it is self-employment income. The distributive share part can be qualified business income, and it is not self-employment income to a limited partner.
 
 > **Example:** Pat is entitled to 30% of Sun Bear Partners' ordinary income, computed before guaranteed payments, but not less than \$100,000. In a year with \$400,000 of income, Pat's 30% share is \$120,000, all of it distributive share. In a year with \$200,000 of income, the 30% share is only \$60,000, so \$40,000 is a guaranteed payment. Sun Bear deducts it, leaving \$160,000 of ordinary income, of which \$60,000 is Pat's distributive share and \$100,000 belongs to the other partners. Pat receives the \$100,000 minimum.
 
@@ -574,6 +592,25 @@ timeline 0..6
 
 A working partner usually prefers a guaranteed payment for its certainty, and the other partners benefit from the partnership's deduction. A distribution costs the partnership nothing in deductions but is tax-free to the recipient only to the extent of basis.
 
+> **Example:** Go back to Pat, a 40% partner in Sun Bear Partners, which has \$300,000 of ordinary income before it pays Pat anything for managing the business. Sun Bear can get \$100,000 to Pat in four ways:
+>
+> | How it is paid | Sun Bear deducts | Pat reports | The others report |
+> |---|---:|---:|---:|
+> | Guaranteed payment | \$100,000 | \$180,000 | \$120,000 |
+> | §707(a) fee, as an outsider | \$100,000 | \$180,000 | \$120,000 |
+> | The first \$100,000 of profit, then 40% of the rest | \$0 | \$180,000 | \$120,000 |
+> | Cash distribution | \$0 | **\$120,000** | **\$180,000** |
+>
+> The first three really pay Pat more. The distribution only hands Pat cash sooner: Pat still reports 40% of the \$300,000, as if nobody had been paid for the work.
+
+Three differences decide among the first three:
+
+- **Risk.** A guaranteed payment is owed even in a loss year. A larger share of profit shrinks with the profit, and it must carry real risk. One that is set up so that Pat cannot lose, with the cash following soon after the work, is treated as a fee in disguise (§707(a)(2)(A)).
+- **Timing.** Pat reports a guaranteed payment in the year the partnership deducts it. A §707(a) fee follows Pat's own accounting method, and the partnership cannot deduct it before Pat reports it (§267).
+- **The QBI deduction.** A guaranteed payment and a §707(a) fee for services are not qualified business income to Pat. A larger share of the partnership's ordinary income can be, which may be worth up to 20% × \$100,000 = \$20,000 of deductions if no other limit applies.
+
+Whether the partnership deducts a guaranteed payment or a fee at once depends on the work. Pay for putting up a building is part of the building's cost, for example, and is recovered through depreciation, although the partner reports all of it as income right away.
+
 <MultipleChoice id="MCQ-TCP-00618">
 
 At the start of 2026, Morgan's outside basis in Kodiak Partners is \$50,000. For 2026, Morgan receives a \$40,000 guaranteed payment for services and \$30,000 of cash draws against her distributive share. Her distributive share of Kodiak's ordinary income, after the partnership deducts all guaranteed payments, is \$60,000, and her share of Kodiak's liabilities increases by \$10,000 during the year. What is Morgan's outside basis at the end of 2026?
@@ -623,6 +660,12 @@ small The $40,000 guaranteed payment does not change it.
 | **Amount realized** | Cash + FMV of property received + the seller's share of partnership liabilities (from which the seller is relieved) |
 | **Gain or loss** | Amount realized - outside basis on the sale date |
 | **Character** | Capital, except for the part attributable to §751 hot assets |
+
+The seller's share of the debt is easy to forget, because no check comes with it. It is in the seller's outside basis, so it has to be in the amount realized too. A seller whose basis has been used up by losses can have a large gain and very little cash.
+
+> **Example:** Alex sells his interest in Kodiak Partners for \$5,000 of cash. His share of Kodiak's liabilities is \$90,000, and years of losses have brought his outside basis down to \$35,000. He realizes \$5,000 + \$90,000 = \$95,000, so his gain is **\$60,000**, 12 times the cash he received.
+
+The whole debt counts even when it is nonrecourse and is more than the property is worth. In *Commissioner v. Tufts* (1983), partners had sold their interests in a partnership that owned an apartment complex near Dallas. It was worth no more than \$1,400,000, and it carried a nonrecourse mortgage of \$1,851,500, which the buyer took over. The partners' returns indicated a loss of \$55,740, measured by the value of the property. The IRS said that they had a gain of about \$400,000, measured by the mortgage, and the [Supreme Court agreed](https://www.law.cornell.edu/supremecourt/text/461/300).
 
 ### Hot Assets (§751) {/* #hot-assets-751 */}
 
@@ -752,9 +795,34 @@ stack max=45000 Capital loss: $45,000
 |---|---|
 | **Count the liabilities** | Relief from the seller's share of partnership debt is part of the amount realized, so a seller whose basis was used up by debt-financed losses can owe tax while receiving little cash |
 | **Offer the buyer a §754 election** | With a §754 election, the buyer gets a §743(b) basis adjustment that aligns inside and outside basis, which makes the interest more valuable to the buyer |
-| **Use the installment method** | The capital gain can be reported as payments are received; the §751 ordinary income from receivables, recapture, and inventory is taxed in the year of sale |
+| **Use the installment method** | The capital gain can be reported as payments are received; the §751 ordinary income from receivables, recapture, and inventory is taxed in the year of sale, even if most of the cash comes later |
 | **Do not expect to convert hot asset income** | Collecting receivables or selling inventory before the sale does not help: the seller's share of that ordinary income arrives through the K-1 instead of through §751 |
 | **Compare a sale with a retirement** | A retiring partner whose interest is liquidated by the partnership is taxed under §736 (below), which can produce different character and deductions |
+
+An installment sale needs a first payment large enough for the first year's tax, because the ordinary income does not wait for the cash.
+
+> **Example:** Morgan sells the 25% interest in Sun Bear Partners from the example above for \$200,000, with a gain of \$50,000 of ordinary income and \$30,000 of capital gain. The buyer pays \$50,000 at closing in 2026 and \$50,000 in each of the next 3 years, with adequate interest. Morgan pays tax at 35% on ordinary income and 20% on capital gain.
+>
+> - **Ordinary income in 2026:** all \$50,000, taxed at 35% = \$17,500
+> - **Capital gain in 2026:** \$30,000 × 1/4 = \$7,500, taxed at 20% = \$1,500
+> - **Tax for 2026:** **\$19,000**, out of a \$50,000 payment
+> - **Tax for each later year:** **\$1,500**
+>
+> If the buyer paid only \$20,000 at closing, the tax for 2026 would still be \$17,500 + (20% × \$3,000) = \$18,100, and Morgan would have \$1,900 left.
+
+```drawing
+id: FIG-TCP-01186
+# A small first payment goes almost all to tax
+text: Bars to compare Morgan's first payment and the tax for 2026. Of $50,000 at closing, $19,000 goes to tax, and $31,000 is left. Of $20,000 at closing, $18,100 goes to tax, and $1,900 is left.
+stack max=50000 $50,000 at closing
+- green 19000 $19,000 ;; Tax for 2026
+- gray 31000 $31,000 ;; Left for Morgan
+stack max=50000 $20,000 at closing, with only $1,900 left
+- green 18100 $18,100 ;; Tax for 2026
+- gray 1900
+```
+
+The buyer in the same sale pays \$200,000 for a share of assets whose basis is \$120,000. Without a §754 election, the buyer is taxed on \$40,000 of ordinary income when the receivables are collected, although the price already paid for them in full. With the election, the buyer gets the \$80,000 difference as basis: \$40,000 in the receivables, \$10,000 in the equipment, and \$30,000 in the land. Only the partnership can make the election, and it covers every later transfer and distribution too, including ones that lower basis. So the buyer should have the partnership's promise to elect in writing before closing. See [Basis Adjustment for the Buyer](/textbooks/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b) for how the adjustment is computed.
 
 <MultipleChoice id="MCQ-TCP-00621">
 
@@ -902,6 +970,10 @@ stack max=7 Cash back is presumed a sale
 stack max=7 Other property out can bring back the old gain
 - gray 7 7 years
 ```
+
+Waiting changes more than the presumption. Suppose Sam receives the \$200,000 after 30 months instead, and nothing suggests that it was part of the deal. It is then an ordinary distribution, which is set against all of Sam's outside basis rather than half of the property's. If that basis is still \$150,000, Sam recognizes only \$50,000 of gain instead of \$125,000, and has no basis left.
+
+But the calendar alone does not decide it. A payment promised on the day of the contribution, in a set amount, and owed even if the business fails looks like a sale price, whether it comes in month 6 or month 30. On the other side, distributions of the partnership's operating cash flow in line with the partners' interests, and reasonable guaranteed payments for the use of capital, are generally presumed not to be part of a sale even within the 2 years. A partner who will need cash soon should settle this, and the tax on it, before the property goes in.
 
 :::tip[Exam Tip]
 

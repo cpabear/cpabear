@@ -28,7 +28,7 @@ A promise to answer for another person's debt must be **in writing** under the S
 
 :::info[Real-world example: SBA Form 148 Unconditional Guarantee]
 
-Under Small Business Administration (SBA) rules, owners who hold at least a 20% ownership interest in a small business borrowing through the SBA's main loan program generally must personally guarantee the loan. SBA Form 148 (*Unconditional Guarantee*) states primary liability plainly: "Lender is not required to seek payment from any other source before demanding payment from Guarantor." Signing Form 148 makes the business owner a **guarantor of payment** (liable immediately upon default, just like a surety), not a guarantor of collection.
+Under a [rule of the Small Business Administration (SBA)](https://www.law.cornell.edu/cfr/text/13/120.160), owners who hold at least a 20% ownership interest in a small business borrowing through the SBA's main loan program generally must personally guarantee the loan. That program approved [about 56,000 loans](https://www.sba.gov/sba-newsroom/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26/) in the fiscal year that ended September 30, 2026, and a business with four equal owners can have four guarantors on one loan. [SBA Form 148](https://cdn.www.sba.gov/app/uploads/2020/09/23211002/sba_elending_clc_forms148-508.pdf) (*Unconditional Guarantee*) states primary liability plainly: "Lender is not required to seek payment from any other source before demanding payment from Guarantor." Signing Form 148 makes the business owner a **guarantor of payment** (liable immediately upon default, just like a surety), not a guarantor of collection.
 
 :::
 
@@ -72,6 +72,26 @@ table | Grizzly | Panda
 | **Reimbursement** | After paying, recover the amount paid from the debtor |
 | **Subrogation** | After paying, step into the creditor's shoes, including its rights in any collateral |
 | **Contribution** | After paying more than its share, recover the excess from co-sureties |
+
+The first three are rights against the debtor, and contribution is a right against the other sureties. Which of the three a surety has depends on whether it has paid yet. Suppose that Anna guarantees Koala Inc.'s bank loan, that the bank also has a security interest in Koala's projector, and that Koala defaults. Before Anna pays, she may ask a court to make Koala pay its own debt (exoneration). After she pays the bank in full, she may demand her money back from Koala (reimbursement), and she also takes over the bank's security interest (subrogation). If Koala has no cash, she can still collect from the projector.
+
+```drawing
+id: FIG-REG-01398
+# Has Anna paid the bank yet?
+text: A timeline that starts when Koala Inc. defaults. Until Anna pays the bank, she has the right of exoneration. Once she has paid, she has the rights of reimbursement and subrogation.
+slide: reg/4.1/koala
+timeline 0..10 pad=40
+- 0 Koala Inc. defaults
+- 4.8 Anna pays
+- span gray row=1 0..4.8 Exoneration: make the company pay
+- span green row=1 4.8..10 Reimbursement: get the money back
+- span green row=2 4.8..10 Subrogation: take the bank's place
+[phone]
+table Right | When | What it does
+- Exoneration | Before she pays | Makes Koala Inc. pay
+- Reimbursement | After she pays | Gets the money back
+- Subrogation | After she pays | Takes the bank's place
+```
 
 <MultipleChoice id="MCQ-REG-00144">
 
@@ -142,6 +162,18 @@ stack max=120 What is owed: $120,000
 - gray 20 $20,000 ;; C bears 16⅔%
 ```
 
+Two details are easy to miss. First, the shares apply to what is **still owed** when the debtor defaults, not to the amount originally borrowed. Second, contribution goes to whoever paid too much, from whoever paid too little, no matter which of them the creditor called.
+
+Suppose that Koala Inc. borrows \$100,000, and that Anna guarantees up to \$100,000, Bruno up to \$60,000, and Cleo up to \$40,000. Koala pays back \$20,000 and then defaults, so \$80,000 is still owed. The bank collects Cleo's whole limit of \$40,000 and the other \$40,000 from Anna, and it never calls Bruno:
+
+| | Share | Bears | Paid the Bank | Paid Too Much (Too Little) |
+|---|---:|---:|---:|---:|
+| Anna | 50% | \$40,000 | \$40,000 | \$0 |
+| Bruno | 30% | \$24,000 | \$0 | (\$24,000) |
+| Cleo | 20% | \$16,000 | \$40,000 | \$24,000 |
+
+Anna paid exactly her share, so she recovers nothing. Cleo recovers **\$24,000**, all of it from Bruno.
+
 <MultipleChoice id="MCQ-REG-00146">
 
 Polar Co. borrows \$200,000 from a bank. Three co-sureties guarantee the loan: Surety A for up to \$200,000, Surety B for up to \$100,000, and Surety C for up to \$100,000. After repaying \$80,000, Polar defaults on the remaining \$120,000, and the bank collects the full \$120,000 from Surety A. What amount can Surety A recover from Surety B?
@@ -166,6 +198,8 @@ Co-sureties share the burden among themselves, but each one is liable to the cre
 Because the right of contribution protects each co-surety, the creditor may not take it away. If the creditor **releases one co-surety** without the consent of the others, the remaining co-sureties are released **to the extent of the released co-surety's share** of the debt, which is the amount they could have recovered from it in contribution. They remain liable for the rest.
 
 > **Example:** Kodiak Corp. owes Polar Bank \$60,000. Grizzly Inc. guarantees the loan for up to \$60,000 and Panda Industries for up to \$30,000, so Grizzly bears two-thirds of any loss and Panda one-third. Without Grizzly's consent, Polar Bank releases Panda, and Kodiak then defaults on the full \$60,000. Panda's share would have been \$20,000, so Grizzly is released to that extent and owes Polar Bank \$40,000.
+
+This protection applies unless the contract says otherwise, and many guaranty forms do. SBA Form 148, for example, lets the lender release any guarantor, and says that this "will not release or reduce the obligations of Guarantor."
 
 <MultipleChoice id="MCQ-REG-00147">
 
@@ -464,6 +498,32 @@ The **security agreement** and the **financing statement (UCC-1)** do two differ
 
 **Five-year life and continuation.** A financing statement is effective for **5 years** from its filing date. To keep perfection uninterrupted, the secured party may file a **continuation statement** within the **6-month window** before the 5-year period expires, extending effectiveness for another 5 years. Filing before the 6-month window opens, or after the 5-year period lapses, is ineffective.
 
+Suppose that a bank files on March 20, Year 1. The filing lasts until March 20, Year 6, so the bank may file a continuation statement from September 20, Year 5, to March 20, Year 6. If it files one in June, Year 5, that is too early, and the filing still lapses in Year 6. The bank is then unperfected.
+
+```drawing
+id: FIG-REG-01399
+# The window to renew is the last 6 months
+text: A timeline of the 5 years that a financing statement lasts. For the first 4 years and 6 months, it is too early to renew. A continuation statement counts only in the last 6 months.
+slide: reg/4.2/perfect/5
+timeline 0..62 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..36 Year 3
+- year gray 36..48 Year 4
+- year gray 48..60 Year 5
+- 0 w=260 The bank files
+- 60 w=260 It lapses
+- span gray 0..54 Too early to renew
+- span green 54..60 Renew
+[phone]
+timeline 0..62
+- 0 The bank files
+- 54 Month 54 ;; The window opens
+- 60 Month 60 ;; The filing lapses
+- span gray 0..54 Too early to renew
+- span green 54..60 Renew
+```
+
 ### Priority {/* #priority */}
 
 <Picture name="tug" />
@@ -491,6 +551,14 @@ stairs
 ```
 
 > **Example:** Kodiak Inc. borrows from Bank A, which files a UCC-1 on January 1, and from Bank B, which files on March 1. Both loans are secured by the same equipment, and neither is a PMSI. Bank A has priority because it filed first.
+
+"First to file or perfect" looks at whichever came earlier, so a lender can take its place in line by filing early, before it has lent anything. Suppose that Kodiak lends Panda Industries money on January 10 and files on February 10, and that a bank files against the same machine on February 1 but pays out its loan only on February 20. Both are perfected in the end, Kodiak on February 10 and the bank on February 20. The bank still comes first, because its filing on February 1 is earlier than anything Kodiak did to file or perfect.
+
+<RealExample logos="sears" title="What was left for the second line of lenders">
+
+Second place can be worth very little. When Sears filed for bankruptcy in October 2018, it owed about \$2.68 billion to two lines of lenders, and the collateral for both was mostly the goods in its stores. The bankruptcy court valued that collateral at about \$2.15 billion, and \$1.96 billion of it went to the claims ahead. As [a federal appeals court agreed in 2022](https://www.govinfo.gov/content/pkg/USCOURTS-ca2-20-03343/pdf/USCOURTS-ca2-20-03343-0.pdf), that left only about \$187 million of value for the second line. Its lenders had already received more than that, so they got no more.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00153">
 
@@ -641,6 +709,8 @@ small It takes 3 creditors and $21,050 of unsecured claims.
 
 Filing a petition creates an **automatic stay** that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. The stay does **not** stop criminal proceedings or the collection of domestic support obligations (alimony and child support).
 
+The stay binds secured creditors too, even when the debtor is far behind and the collateral is losing value. A secured creditor that cannot wait must ask the court for **relief from the stay**. Until the court grants it, the creditor may not repossess or foreclose.
+
 <MultipleChoice id="MCQ-REG-00156">
 
 Ava, an individual, files a voluntary Chapter 7 petition on March 1. Several matters against her are under way on that date. Which of the following may continue after the filing without the bankruptcy court's permission?
@@ -660,9 +730,13 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 ### The Three Main Chapters {/* #the-three-main-chapters */}
 
+Most debtors file under Chapter 7 or Chapter 13. In the 12 months that ended September 30, 2026, there were [621,111 bankruptcy cases](https://www.uscourts.gov/sites/default/files/document/bf_f2_0930.2026.pdf) in the United States: 391,386 under Chapter 7, 219,116 under Chapter 13, and only 9,986 under Chapter 11, nearly all of them businesses.
+
 <Picture name="auction" />
 
 **Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** needed for a fresh start, typically including a **homestead** exemption (equity in a primary residence), limited **personal property** (such as household goods, a motor vehicle, and tools of the trade), and **tax-qualified retirement accounts** (such as 401(k) plans and IRAs, subject to statutory limits). The Bankruptcy Code lists federal exemptions, and an individual chooses between federal and state exemptions unless the debtor's state has **opted out** of the federal list, in which case state exemptions govern. After liquidation, an eligible individual usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
+
+A company that files under Chapter 7 does not come back. Canoo, which made electric vans, [filed under Chapter 7 on January 17, 2025](https://www.sec.gov/Archives/edgar/data/1750153/000162828025001918/goev-20250117.htm). A trustee took over from its board, to sell what the company had and pay the claims against it.
 
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses with noncontingent, liquidated debts up to **\$3,424,000** (for cases filed on or after April 1, 2025, adjusted every three years) can elect the streamlined **Subchapter V** process, which eliminates the creditors' committee in most cases, lets only the debtor propose a plan, and allows owners to keep their equity without paying unsecured creditors in full if projected disposable income is committed for 3 to 5 years.
 
@@ -778,7 +852,7 @@ Bankruptcy distributes assets like a waterfall, filling each class in full befor
 | 3 | **G** | **Gap claims** in an involuntary case (ordinary-course debts arising between the filing and the order for relief) |
 | 4 | **W** | **Wages, salaries, and commissions** earned within 180 days before filing (or before business cessation, if earlier), up to **\$17,150** per person |
 | 5 | **E** | **Contributions to employee benefit plans** for services within 180 days before filing, up to **\$17,150 per covered employee minus priority wages already paid** to those employees |
-| 6 | **G** | **Grain producers and U.S. fishermen** claims against grain storage or fish processing facilities, up to **\$8,425** per person |
+| 6 | **G** | **Grain producers and U.S. fishermen** claims against grain storage or fish processing facilities, up to **\$8,450** per person |
 | 7 | **C** | **Consumer deposits** paid by individuals for personal, family, or household goods or services never provided, up to **\$3,800** per individual (business deposits do not qualify) |
 | 8 | **T** | **Certain taxes** owed to governmental units (such as recent income taxes and trust-fund payroll taxes) |
 | 9 | **I** | **Personal injury or death claims** caused by unlawful operation of a motor vehicle, vessel, or aircraft while intoxicated (DUI) |
@@ -786,22 +860,36 @@ Bankruptcy distributes assets like a waterfall, filling each class in full befor
 
 <Picture name="three-workers" />
 
-Bankruptcy dollar caps are adjusted every three years for inflation; the amounts above (\$17,150 for wages and employee benefit plans, \$8,425 for grain producers and fishermen, and \$3,800 for consumer deposits) apply to cases filed on or after April 1, 2025. Watch two frequent exam traps: first, the **employee benefit-plan cap is offset** by priority wage claims already paid to the covered employees (so total wage plus benefit priority cannot exceed \$17,150 per covered employee); second, the **consumer deposit priority covers only individuals** buying for personal, family, or household use, so a business customer's deposit drops straight to general unsecured claims. Any amount above a cap, or earned outside the 180-day window, becomes a general unsecured claim.
+Bankruptcy dollar caps are adjusted every three years for inflation; the amounts above (\$17,150 for wages and employee benefit plans, \$8,450 for grain producers and fishermen, and \$3,800 for consumer deposits) apply to cases filed on or after April 1, 2025. Watch two frequent exam traps: first, the **employee benefit-plan cap is offset** by priority wage claims already paid to the covered employees (so total wage plus benefit priority cannot exceed \$17,150 per covered employee); second, the **consumer deposit priority covers only individuals** buying for personal, family, or household use, so a business customer's deposit drops straight to general unsecured claims. Any amount above a cap, or earned outside the 180-day window, becomes a general unsecured claim.
 
-When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. Suppose that a trustee has \$126,850 of cash, priority claims of \$76,850, and general unsecured claims of \$200,000. The priority claims are paid in full. That leaves \$50,000 for the general claims, or 25% of them, so each general creditor gets 25 cents for every dollar it is owed.
+When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. That is how the general creditors are usually paid, and it can happen in a priority class too.
+
+Now work through a whole case. Sun Bear Canoes Inc. closes its doors and files under Chapter 7 on June 30, 2026. Its machines, which are the bank's collateral, sell for \$60,000. Everything else brings in \$72,000. The trustee also gets back \$30,000 that the company had repaid to its president's sister, an insider, eight months earlier (see [Preferences and Fraudulent Transfers](#preferences-and-fraudulent-transfers)).
+
+1. **The collateral.** The bank is owed \$90,000. It takes the \$60,000, and the other \$30,000 becomes a general unsecured claim.
+2. **The pot.** Everybody else shares \$72,000 + \$30,000 = **\$102,000**.
+3. **Wages.** Omar is owed \$9,000 for May and June, and all of it has priority. Nina is owed \$20,000 for work since February, so \$17,150 has priority and \$2,850 is a general claim. Pia is owed \$4,000 for last November, more than 180 days before the filing, so all of it is a general claim. Priority wages are \$26,150.
+4. **The health plan.** The company owes \$10,000 of contributions for the same months, and the plan covers Nina and Omar. Its priority is capped at 2 × \$17,150 - \$26,150 = \$8,150. The other \$1,850 is a general claim.
+5. **Deposits.** Ella paid \$5,800 for a family canoe, so \$3,800 has priority and \$2,000 is a general claim. Theo paid \$1,500 for a kayak, and all of it has priority. A summer camp paid \$12,000, but it is a business, so all of that is a general claim. Priority deposits are \$5,300.
+6. **All the priority claims.** Administrative expenses of \$18,000 + \$26,150 + \$8,150 + \$5,300 + \$12,400 of recent taxes = **\$70,000**, paid in full.
+7. **The general claims.** That leaves \$102,000 - \$70,000 = \$32,000. The bank's \$30,000, the sister's \$30,000, the \$22,700 split off in steps 3 to 5, and \$77,300 owed to suppliers add up to \$160,000, so each general creditor gets \$32,000 ÷ \$160,000 = **20 cents on the dollar**.
+
+To find what one creditor receives, add its two parts. The bank gets \$60,000 + 20% × \$30,000 = \$66,000, and Nina gets \$17,150 + 20% × \$2,850 = \$17,720. Pia, with no priority, gets 20% × \$4,000 = \$800.
 
 ```drawing
 id: FIG-REG-00071
 # What is left for the general creditors
-text: Two bars. The trustee's $126,850 pays $76,850 of priority claims in full and leaves $50,000. That $50,000 covers 25% of the $200,000 of general claims, and $150,000 of them is not paid.
-slide: reg/4.5/priority/2
-stack max=200000 What the trustee has: $126,850
-- gray 76850 $76,850 ;; Priority claims, in full
-- green 50000 $50,000 ;; What is left
-stack max=200000 General claims: $200,000
-- green 50000 $50,000 ;; Paid: 25%
-- (hatch) 150000 $150,000 ;; Not paid
+text: Two bars. The trustee's $102,000 pays $70,000 of priority claims in full and leaves $32,000. That $32,000 covers 20% of the $160,000 of general claims, and $128,000 of them is not paid.
+slide: reg/4.5/rest/2
+stack max=160000 What the trustee has: $102,000
+- gray 70000 $70,000 ;; Priority claims, in full
+- green 32000 $32,000 ;; What is left
+stack max=160000 General claims: $160,000
+- green 32000 $32,000 ;; Paid: 20%
+- (hatch) 128000 $128,000 ;; Not paid
 ```
+
+What if the trustee had only \$31,075? The administrative expenses still come first, so \$18,000 is paid in full. The \$13,075 that remains is half of the \$26,150 of priority wages, so Nina gets \$8,575 and Omar gets \$4,500. Everybody after them, from the health plan to the suppliers, gets nothing.
 
 <RealExample logos="lehman-brothers" title="Creditors who were still being paid years later">
 
@@ -863,6 +951,14 @@ A **discharge** releases the debtor from personal liability for most debts that 
 - **D - Debts unlisted and governmental fines:** debts the debtor failed to list in the bankruptcy schedules in time for the creditor to file a claim (unless the creditor had actual notice), as well as **fines and penalties** owed to a government
 
 Some conduct costs the debtor the whole discharge. If the trustee or a creditor objects and proves one of the grounds in the Bankruptcy Code, the court must **deny** the discharge entirely. The grounds include concealing or destroying property, making fraudulent transfers, and failing to explain a loss of assets. A debtor also gets no discharge after an earlier Chapter 7 discharge in a case filed within **8 years** before the new one. The 8 years run from filing to filing, not from the date of the earlier discharge.
+
+Once a debt is discharged, its creditor may no longer try to collect it from the debtor, whether by lawsuit, letter, or phone call.
+
+<RealExample logos="sears" title="Collecting debts that had been wiped out">
+
+Sears went on collecting from credit card customers whose debts had been wiped out in bankruptcy. In February 1999, it agreed to pay a \$60 million fine, [CBS News reported](https://www.cbsnews.com/news/sears-to-pay-60m-fraud-fine). It had already paid more than \$180 million to about 188,000 people.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00161">
 
@@ -933,11 +1029,16 @@ The trustee can recover certain transfers the debtor made before filing:
 
 > **Example:** Salmon Entertainment repays a \$50,000 unsecured loan from its majority shareholder 10 months before filing for bankruptcy, while it is insolvent. The shareholder is an **insider**, and the payment falls within the 1-year look-back, so the trustee can recover it as a **preference**. The same payment to an unrelated lender would be safe, because it falls outside the 90-day window.
 
+Two points about preferences are easy to miss:
+
+- **Who proves insolvency.** The presumption covers only the last 90 days. For an insider paid before that, the trustee must prove that the debtor was insolvent on the day of the payment.
+- **What the creditor keeps.** A preference is not a penalty, and the creditor may have done nothing wrong. Once it returns the payment, it has its claim back and shares with the other creditors of its class.
+
 ```drawing
 id: FIG-REG-00072
 # How far back the trustee can look
 text: A timeline of the 2 years before Salmon Entertainment files. A preference to any creditor counts within 90 days, a preference to an insider within 1 year, and a fraudulent transfer within 2 years. The shareholder was repaid 10 months before the filing, inside the 1 year.
-slide: reg/4.5/clocks/2
+slide: reg/4.6/insiders/2
 timeline -25..1 pad=20
 - 0 w=200 It files
 - -10 w=480 10 months before ;; It repays the shareholder
@@ -957,12 +1058,44 @@ timeline -25..1
 
 Several transfers inside the look-back window are **not recoverable as preferences**:
 
-- **Payment to a fully secured creditor:** the creditor receives no more than its collateral would pay in Chapter 7.
+- **Payment to a fully secured creditor:** the creditor receives no more than its collateral would pay in Chapter 7. If the collateral is worth less than the debt, part of the debt is unsecured, and a payment can be a preference.
 - **Contemporaneous exchange for new value:** both parties intend a contemporaneous exchange and it occurs substantially at the same time, such as paying cash on delivery for supplies.
 - **Ordinary course of business:** paying a debt incurred in the ordinary course of business of both debtor and creditor, paid according to their usual course of dealing or ordinary business terms (such as paying routine monthly bills on time, as opposed to paying an overdue invoice after a threat to sue).
 - **Subsequent new value:** if the creditor extends new unsecured credit or ships new goods to the debtor after receiving a preferential payment, the trustee's recovery is reduced by the unpaid new value added to the estate.
 - **Purchase money security interest (enabling loan):** a security interest given for new value that lets the debtor acquire the collateral is protected if perfected within **30 days** after the debtor receives possession of the property.
 - **Domestic support obligations:** bona fide payments of alimony or child support cannot be recovered as preferences.
+
+Order matters for new value. Suppose that Grizzly Hardware Inc., which is insolvent, pays Kodiak Supply Co. \$40,000 on an overdue bill on August 15 and files for bankruptcy on October 1. Two weeks after the payment, Kodiak ships another \$15,000 of goods on open credit and is never paid for them. The trustee recovers \$40,000 - \$15,000 = **\$25,000**. If Kodiak had shipped those goods before August 15, they would not count, and the trustee would recover all \$40,000.
+
+```drawing
+id: FIG-REG-01400
+# New goods reduce what Kodiak Supply Co. gives back
+text: Three columns. Kodiak Supply Co. was paid $40,000 on August 15. New goods of $15,000 that it shipped after that are subtracted, so the trustee recovers $25,000.
+slide: reg/4.6/newvalue/2
+bridge h=380 $
+- (start) Paid on // August 15 | 40000
+- New goods // after that | -15000
+- (total) Comes // back | 25000
+```
+
+The 30-day rule for a purchase money security interest comes down to dates as well. If a lender finances a loader that Grizzly receives on August 5, the lender has until September 4 to perfect. If it perfects on August 25, the trustee cannot set its security interest aside as a preference. If it waits until September 14, the trustee can set it aside, and the lender becomes an unsecured creditor.
+
+#### Two Kinds of Fraudulent Transfers {/* #two-kinds-of-fraudulent-transfers */}
+
+<Picture name="one-van" />
+
+A fraudulent transfer differs from a preference in who receives the property. A preference pays a real creditor too much, too late. A fraudulent transfer usually goes to somebody who was owed nothing, such as a relative who gets a gift. There are two kinds:
+
+- **Actual fraud:** the debtor makes the transfer **intending** to hinder, delay, or defraud its creditors. It can be undone even if the debtor was solvent at the time.
+- **Constructive fraud:** the debtor receives **less than reasonably equivalent value** while it is insolvent, or is made insolvent by the transfer. Nobody has to intend any harm.
+
+Suppose that Grizzly, already insolvent, parts with a van worth \$30,000 about 20 months before it files. That is too early for any preference, but it is within 2 years:
+
+| What Happened to the Van | Can the Trustee Recover It? |
+|---|---|
+| Given to the owner's nephew | Yes. Grizzly received nothing. |
+| Sold to the nephew for \$3,000 | Yes. \$3,000 is far less than reasonably equivalent value. |
+| Sold for \$30,000, with no intent to defraud | No. The sale replaced the van with the same value in cash. |
 
 <MultipleChoice id="MCQ-REG-00163">
 
@@ -1009,7 +1142,7 @@ fork
 | Chapter 7 | Liquidation; exemptions (federal or state opt-out); means test for above-median individual consumer debtors; discharge for individuals only |
 | Chapter 11 | Reorganization; debtor in possession; Subchapter V debt cap \$3,424,000 (eff. April 1, 2025) |
 | Chapter 13 | Individuals with regular income; 3- to 5-year plan; debt limits \$526,700 unsecured / \$1,580,125 secured (eff. April 1, 2025) |
-| Priority waterfall | Secured collateral first, then SAGWEGCTI (wages/benefits \$17,150 with offset, grain/fishermen \$8,425, consumer deposits \$3,800), then general unsecured pro rata |
+| Priority waterfall | Secured collateral first, then SAGWEGCTI (wages/benefits \$17,150 with offset, grain/fishermen \$8,450, consumer deposits \$3,800), then general unsecured pro rata |
 | Nondischargeable debts | WAFTED: willful injury and DUI, alimony/support, fraud/embezzlement/fiduciary defalcation (plus \$900/90-day luxury goods and \$1,250/70-day cash advances), recent taxes, student loans, unlisted debts and fines |
 | Preferences | 90 days (1 year for insiders); exceptions for contemporaneous exchange, ordinary course, subsequent new value, and 30-day PMSI |
 | Fraudulent transfers | 2 years before filing |

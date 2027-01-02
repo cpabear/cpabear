@@ -11,7 +11,15 @@ A **long-term liability** is an obligation the entity does not expect to settle 
 
 ## Time Value of Money Review {/* #time-value-of-money-review */}
 
-A dollar received today is worth more than a dollar received in the future, because today's dollar can earn a return. Debt is therefore recorded at the **present value (PV)** of the payments it requires, discounted at the market rate of interest on the date the debt is issued. Two formulas cover almost every case:
+A dollar received today is worth more than a dollar received in the future, because today's dollar can earn a return. Debt is therefore recorded at the **present value (PV)** of the payments it requires, discounted at the market rate of interest on the date the debt is issued.
+
+<RealExample logos="powerball" title="One lottery prize, two amounts">
+
+A lottery prize shows the difference between a total and a present value. On December 24, 2025, a ticket sold in Arkansas won a Powerball jackpot [advertised at \$1.817 billion](https://www.powerball.com/1.817-billion-powerball-jackpot-won-in-arkansas). That figure is the sum of 30 payments, one right away and then one a year for 29 years, each 5% larger than the one before. The winner could take \$834.9 million at once instead, which is less than half. Both amounts are before taxes, and both are the same prize: one adds up the future payments, and the other is about what they are worth in one sum today. A borrower's liability is an amount of the second kind, never the first.
+
+</RealExample>
+
+Two formulas cover almost every case:
 
 $$
 \text{Present Value of a Single Sum} = \frac{FV}{(1 + r)^n}
@@ -22,6 +30,16 @@ $$
 $$
 
 Here $FV$ is the future value, $PMT$ is the periodic payment, $r$ is the interest rate per period, and $n$ is the number of periods. A bond combines the two: its price is the PV of the face value (a single sum) plus the PV of the interest payments (an annuity).
+
+On the exam, a problem usually gives you the **present value factors** instead, so that you multiply rather than work out the formula. The factor for a single sum is what \$1 due in $n$ periods is worth today. The factor for an annuity is what \$1 a period, for $n$ periods, is worth today, so it is the sum of the single-sum factors. At 10%:
+
+| Periods | Present value of \$1 | Present value of an ordinary annuity of \$1 |
+|---|---:|---:|
+| 1 | 0.909091 | 0.909091 |
+| 2 | 0.826446 | 1.735537 |
+| 3 | 0.751315 | 2.486852 |
+
+Multiply the annuity factor by **one** payment, not by the total of the payments. Three payments of \$100,000 are worth \$100,000 × 2.486852 = \$248,685. A candidate who multiplies the \$300,000 total by the same factor gets \$746,056, three times too much. The annuity factor works only for equal payments that are equally far apart. When the payments differ, discount each one on its own with the single-sum factors, and add up the results.
 
 An **ordinary annuity** has payments at the **end** of each period (such as bond interest payments), while an **annuity due** has payments at the **beginning** of each period (such as many lease payments). Because every payment in an annuity due arrives one period earlier, its present value is one period of interest larger:
 
@@ -59,6 +77,32 @@ columns h=340 $
 - Year 3 | 75131
 small What each year's $100,000 is worth today, at 10%
 ```
+
+To see that \$248,685 is the right amount, put it in an account that earns 10% and make the three payments out of it. The account reaches zero with the last payment:
+
+| Year | Beginning Balance | Interest Earned (10%) | Paid Out | Ending Balance |
+|---|--:|--:|--:|--:|
+| 1 | \$248,685 | \$24,869 | \$100,000 | \$173,554 |
+| 2 | 173,554 | 17,355 | 100,000 | 90,909 |
+| 3 | 90,909 | 9,091 | 100,000 | 0 |
+
+At 10%, then, \$248,685 today and \$100,000 a year for three years are worth the same. The borrower's books follow the same table from the other side: the liability starts at \$248,685, and the other \$51,315 of the payments is interest expense, \$24,869 in Year 1, \$17,355 in Year 2, and \$9,091 in Year 3.
+
+<RealExample logos="los-angeles-dodgers" title="$700 million, most of it ten years later">
+
+The longer the wait, the less a payment is worth. In December 2023, the baseball player Shohei Ohtani signed with the Los Angeles Dodgers for \$700 million over 10 seasons. He is paid \$2 million a year from 2024 to 2033, and the other \$680 million comes later, at \$68 million a year from 2034 to 2043, [with no interest](https://www.tsn.ca/mlb/dodgers-shohei-ohtani-got-creative-with-700-million-deal-but-both-sides-still-have-some-risk-1.2049703). Major League Baseball, which needed a value for its payroll tax, put the contract at [a "present-day value of roughly \$460 million"](https://www.mlb.com/news/shohei-ohtani-dodgers-deal-deferrals-explained). That is the league's figure for its own rules, not an amount from anyone's financial statements, but the idea is the one in this section.
+
+</RealExample>
+
+**The stated rate and the market rate.** Debt can have two rates, and each has one job. The **stated rate** is written in the contract and sets the cash interest. The **market rate** is what lenders charge today for similar debt, and it is the one that discounts the payments. A three-year, \$100,000 note with a stated rate of 8%, paid once a year, always pays \$8,000 of interest a year and \$100,000 at the end, but what those payments are worth depends on the market rate:
+
+| Market rate | PV of the \$100,000 | PV of the \$8,000 a year | Worth today |
+|---|--:|--:|--:|
+| 6% | \$83,962 | \$21,384 | \$105,346 |
+| 8% | \$79,383 | \$20,617 | \$100,000 |
+| 10% | \$75,131 | \$19,895 | \$95,026 |
+
+When the two rates are equal, the note is worth its face amount. When the market rate is higher than the stated rate, it is worth less, and when the market rate is lower, it is worth more. The rest of this chapter uses that one fact again and again.
 
 ---
 
@@ -114,6 +158,14 @@ bridge h=360 $
 - (total) When it is due | 50000
 ```
 
+On the balance sheet, the discount is a contra-liability, deducted from the note. On the statement of cash flows, the interest expense that used no cash is added back to net income under the indirect method, and a note given directly for an asset is a noncash investing and financing activity, which is disclosed and not shown as a cash flow.
+
+<RealExample logos="t-mobile" title="Interest in a phone plan that states none">
+
+Lenders take the interest out of such a note too. T-Mobile lets customers pay for a phone in monthly installments, and [its annual report](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R11.htm) says that "there is no stated rate of interest on the receivables". When a plan is longer than 12 months, T-Mobile still imputes interest and records the receivable at its present value. At the end of 2025, customers owed it [about \$8.63 billion on these plans](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R14.htm), and it had taken off \$0.57 billion of interest that it had not earned yet, which left \$8.06 billion before the allowance for credit losses. T-Mobile is the lender here. A borrower with a note like this has the mirror image: a payable, less a discount.
+
+</RealExample>
+
 <Picture name="truck-deal" />
 
 A note given in exchange for property, goods, or services follows the same idea. When the note bears no interest, or a rate that is unreasonably low, the note and the asset are recorded at the **fair value of the property, goods, or services** or at the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearer measure. Only when neither amount can be determined does the buyer impute an interest rate, one close to what an independent lender would charge it, and record the present value of the note. Grizzly Inc. gives a 2-year, \$60,000 noninterest-bearing note for a truck with a cash price of \$50,000. The truck and the note are recorded at \$50,000, and the \$10,000 discount is amortized to interest expense over the two years using the effective interest method:
@@ -122,6 +174,23 @@ A note given in exchange for property, goods, or services follows the same idea.
 Dr. Truck[a] 50,000
 Dr. Discount on notes payable[cl] 10,000
     Cr. Notes payable[l] 60,000
+```
+
+A seller's **list price** is not a cash price. It is what the seller asks, and buyers may pay less, so it does not measure the asset or the note.
+
+**A rate that is far too low.** A note that pays some interest, but much less than a lender would charge, gets the same treatment as a note that pays none. Polar Co. buys machines with a 3-year, \$100,000 note that pays 3% each December 31. An independent lender would charge Polar 10%, and neither the machines nor the note has a known fair value. Both parts of the note are discounted at 10%:
+
+- **The face amount:** \$100,000 × 0.751315 = \$75,131
+- **The interest:** \$100,000 × 3% = \$3,000 a year, and \$3,000 × 2.486852 = \$7,461
+- **The machines and the net debt:** \$75,131 + \$7,461 = **\$82,592**, with a discount of \$17,408
+
+After that, each rate has its own job. The imputed 10% gives the expense, \$82,592 × 10% = \$8,259, and the stated 3% gives the cash, \$3,000. The difference comes out of the discount:
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 8,259
+    Cr. Discount on notes payable[cl] 5,259
+    Cr. Cash[a] 3,000
 ```
 
 <MultipleChoice id="MCQ-FAR-00418">
@@ -156,7 +225,9 @@ Many notes are repaid in equal installments, like a car loan or a mortgage, rath
 
 The same split decides classification. At each balance sheet date, the principal to be repaid within the next year is a current liability, and the rest of the note is noncurrent. The current portion is the principal part of the next installment, not the whole installment: the interest in it has not been incurred yet, so it is not yet a liability.
 
-On January 1, Year 1, Panda Industries borrows \$331,000 at 10% and agrees to repay it in three equal installments of \$133,100, due each December 31:
+The size of the equal payment comes from the present value of an annuity, turned around. The loan is the payment times the annuity factor, so the payment is the **loan divided by the factor**.
+
+On January 1, Year 1, Panda Industries borrows \$331,000 at 10% and agrees to repay it in three equal installments, due each December 31. Each one is \$331,000 ÷ 2.486852 = \$133,100:
 
 | Year | Beginning Balance | Payment | Interest (10%) | Principal | Ending Balance |
 |---|--:|--:|--:|--:|--:|
@@ -188,6 +259,12 @@ stack max=133100 Year 3
 - green 12100 $12,100 ;; Interest
 - gray 121000 $121,000 ;; Principal: __noncurrent__ at the end of Year 1
 ```
+
+Three other amounts look right and are not. The whole next installment, \$133,100, counts \$23,100 of interest for Year 2, a year that has not started. The \$100,000 of principal in the Year 1 installment has been paid already. And an equal share of the balance, \$231,000 ÷ 2 = \$115,500, overlooks that the principal parts are never equal: each one is larger than the one before.
+
+**Monthly payments.** Car loans and mortgages are usually paid every month, and the same two rules apply. The current portion is the principal in the **next 12 payments**, added up from the payment schedule. If the last payment came before the balance sheet date, the interest since then is owed already, so it is accrued as interest payable, a current liability of its own.
+
+Market rates may move after the note is signed. The schedule does not: the note keeps the rate that was fixed at issuance, unless the company chose the fair value option or the note has a variable rate.
 
 <MultipleChoice id="MCQ-FAR-00419">
 
@@ -337,6 +414,18 @@ Dr. Discount on bonds payable[cl]  38,609
     Cr. Bonds payable[l]              500,000
 ```
 
+The discount is not a loss. It is interest that Grizzly pays at maturity instead of along the way. Over the five years, Grizzly pays \$200,000 of coupons and \$500,000 of face value, \$700,000 in all, and it received \$461,391. The other \$238,609 is the interest on the bonds: the \$200,000 of coupons plus the \$38,609 discount.
+
+Two wrong prices look right. Discounting the payments at the 8% coupon rate always gives the face value, \$500,000, whatever the market rate is. And annual factors with one \$40,000 payment a year give \$462,092, which is close, but ignores that half of each year's interest comes six months sooner.
+
+**A premium.** If the market rate were 6% instead, the same payments would be discounted at 3% a period and would be worth \$542,651. Investors pay more than face value because the bonds pay more than others do, and the extra \$42,651 is a premium:
+
+```journal
+Dr. Cash[a] 542,651
+    Cr. Bonds payable[l] 500,000
+    Cr. Premium on bonds payable[l] 42,651
+```
+
 **Serial bonds.** Unlike a term bond, whose entire face value matures on one date, a **serial bond** issue matures in installments over several dates. Its issue price is the **sum of the present values** of its separate maturities: each maturity tranche is priced like its own bond by discounting its principal and its periodic interest payments at the market rate (or the market yield applicable to each maturity).
 
 <MultipleChoice id="MCQ-FAR-00422">
@@ -400,6 +489,14 @@ chart h=540 x=0..10 y=440..560:20 $ xt="0 Issued, 10 Maturity" right=190
 - ring 10,500
 small Carrying value, in thousands of dollars
 ```
+
+**When the market rate moves later.** The market rate is fixed for the accounting on the day of issue. If it rises afterward, the price of the bonds falls in the market, because their payments do not change. The issuer's books do not follow that price: unless the issuer chose the fair value option, the bonds stay at amortized cost, at the original market rate, and the notes to the financial statements disclose their fair value.
+
+<RealExample logos="apple" title="$78 billion on the books, $64 billion in the market">
+
+Apple sold many of its bonds when interest rates were very low, and market rates rose after that. At September 26, 2026, its balance sheet had [about \$78 billion of term debt](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R68.htm), close to the amount that it has to pay back. The [fair value of its fixed-rate notes](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R66.htm) was \$64.0 billion, which Apple gives in the notes to its statements. The difference is not a gain on its income statement: Apple still owes every payment.
+
+</RealExample>
 
 <Picture name="lawyer" />
 
@@ -524,7 +621,50 @@ New carrying value = \$461,391 + \$3,070 = \$464,461. The schedule continues the
 
 The carrying value keeps rising until it reaches the \$500,000 face value at maturity. Because the carrying value grows, interest expense on a **discount** bond **increases** each period. For a **premium** bond the pattern reverses: the carrying value shrinks, so interest expense **decreases**.
 
-The **straight-line method**, which allocates the same amount of discount or premium to each period, is permitted only if the results are **not materially different** from the effective interest method. For Grizzly Inc., straight-line amortization would be \$38,609 ÷ 10 = \$3,861 per period, giving interest expense of \$23,861 every period.
+**On the Year 1 statements.** Year 1 has two periods, so Grizzly's interest expense is \$23,070 + \$23,223 = \$46,293, and the bonds are on the December 31 balance sheet at \$467,684. Only \$40,000 was paid in cash. Under the indirect method, the \$6,293 of discount amortized in the year is added back to net income.
+
+**The same four steps with a premium.** If the market rate had been 6%, Grizzly would have received \$542,651. The expense for the first period is \$542,651 × 3% = \$16,280, which is less than the \$20,000 of cash. The other \$3,720 reduces the premium, so the carrying value falls to \$538,931:
+
+```journal
+Dr. Interest expense[x] 16,280
+Dr. Premium on bonds payable[l] 3,720
+    Cr. Cash[a] 20,000
+```
+
+Interest expense goes up with a discount and down with a premium, but the amount amortized grows from period to period in both cases, because the expense moves further and further from the fixed cash payment:
+
+```drawing
+id: FIG-FAR-01697
+# Either way, the amount amortized grows
+text: Interest expense and cash for each of the ten periods, in thousands of dollars. The cash paid is $20,000 every period. With a discount, the expense rises from $23,070 to $24,762. With a premium, it falls from $16,280 to $15,146. The gap between the expense and the cash is the amount amortized, and it gets wider both ways.
+slide: far/8.4/premium/4
+chart h=560 x=1..10 y=14..26:2 $ xt="1 Period 1, 10 Period 10" right=190
+- line gray 1,20 10,20 at=2.6,21.1 ;; Cash paid, $20,000
+- line green 1,23.07 2,23.22 3,23.38 4,23.55 5,23.73 6,23.92 7,24.11 8,24.32 9,24.54 10,24.76 at=5.5,25.3 ;; Expense, with a discount
+- line dark 1,16.28 2,16.17 3,16.05 4,15.94 5,15.81 6,15.69 7,15.56 8,15.42 9,15.29 10,15.15 at=5.5,17.5 ;; Expense, with a premium
+- line green 10,20 10,24.76
+- line dark 10,15.15 10,20
+- note 8.6,22.2 ;; Amortized
+- note 8.6,18.9 ;; Amortized
+small Thousands of dollars for each half-year
+[phone]
+table | Period 1 | Period 10
+- Cash paid | $20,000 | $20,000
+- Expense, with a discount | 23,070 | 24,762
+- (total) Amortized | $3,070 | __$4,762__
+table | Period 1 | Period 10
+- Cash paid | $20,000 | $20,000
+- Expense, with a premium | 16,280 | 15,146
+- (total) Amortized | $3,720 | __$4,854__
+```
+
+<RealExample logos="apple" title="A stated rate of 3.85%, and a cost of 3.91%">
+
+Companies give both rates for each of their bonds. [Apple's debt note for fiscal 2013](https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/R56.htm) lists its \$3 billion of bonds due in 2043 with a stated rate of 3.85% and an effective rate of 3.91%. The stated rate sets the cash that Apple pays. The effective rate sets its interest expense, and it is a little higher because Apple received a little less than face value.
+
+</RealExample>
+
+The **straight-line method**, which allocates the same amount of discount or premium to each period, is permitted only if the results are **not materially different** from the effective interest method. For Grizzly Inc., straight-line amortization would be \$38,609 ÷ 10 = \$3,861 per period, giving interest expense of \$23,861 every period. That is \$791 too high in the first period and \$901 too low in the last, although the ten periods add up to the same \$238,609 either way.
 
 <MultipleChoice id="MCQ-FAR-00424">
 
@@ -580,6 +720,14 @@ Dr. Cash[a] 1,040,000
     Cr. Premium on bonds payable[l] 19,200
     Cr. Additional paid-in capital, warrants[e] 20,800
 ```
+
+Bonds sold above face value can still carry a discount once the warrants have their share. If Bear had sold the same issue at 101, for \$1,010,000, with the bonds alone at 96 (\$960,000) and the warrants at \$40 each (\$40,000), the bonds would get 96% of the price, \$969,600. That is \$30,400 less than face value, a discount.
+
+<RealExample logos="bank-of-america, berkshire-hathaway" title="One price for two securities">
+
+The same split applies when another security is sold with detachable warrants. In 2011, Berkshire Hathaway paid Bank of America \$5.0 billion for preferred stock that came with warrants to buy the bank's common stock. Bank of America's [statement of changes in equity](https://www.sec.gov/Archives/edgar/data/70858/000007085812000155/R5.htm) shows \$2,918 million of the money in preferred stock and the other \$2,082 million in common stock and additional paid-in capital.
+
+</RealExample>
 
 **Incremental method.** If the fair value of **only one** security is known at issuance, the issuer assigns that known fair value to that security and allocates the remainder of the proceeds to the other. If only the fair value of Bear Co.'s bonds without the warrants (\$980,000) were known, Bear would record the bonds at \$980,000 (a \$20,000 discount) and allocate the remaining \$60,000 (\$1,040,000 - \$980,000) to the warrants:
 
@@ -701,6 +849,8 @@ timeline 0..6 pad=140
 - span green 2..6 $4,000 of interest expense
 ```
 
+The accrued interest does not depend on the price of the bonds. Had Kodiak Partners sold them at 103, the buyers would have paid \$206,000 for the bonds and the same \$2,000 of accrued interest, \$208,000 in all. The two extras go to different places. The \$6,000 is a premium, which is part of the debt and is amortized over the life of the bonds. The \$2,000 is interest payable, and it is gone on July 1.
+
 <MultipleChoice id="MCQ-FAR-00427">
 
 On April 1, Year 1, Polar Co. issued 500 of its \$1,000, 6% bonds at 103 plus accrued interest. The bonds are dated January 1, Year 1, mature in 10 years, and pay interest each January 1 and July 1. What amount of cash did Polar receive from the bond issue?
@@ -739,7 +889,35 @@ Dr. Interest expense[x]         6,000
     Cr. Interest payable[l]             6,000
 ```
 
-If the bonds were issued at a premium or discount, the issuer also records amortization for the three months.
+If the bonds were issued at a premium or discount, the issuer also records amortization for the three months. The amortization schedule goes by interest period, so a year-end in the middle of a period takes that share of the period's line. Suppose Grizzly Inc. had sold its \$500,000 of 8% bonds for the same \$461,391 on October 1, Year 1, with interest due each April 1 and October 1. At December 31, half of the first period has passed, so Grizzly records half of each amount on the schedule's first line:
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 11,535
+    Cr. Discount on bonds payable[cl] 1,535
+    Cr. Interest payable[l] 10,000
+```
+
+On April 1, Year 2, it records the other half and pays the coupon:
+
+```journal
+Apr 1, Year 2
+Dr. Interest expense[x] 11,535
+Dr. Interest payable[l] 10,000
+    Cr. Discount on bonds payable[cl] 1,535
+    Cr. Cash[a] 20,000
+```
+
+Interest expense for all of Year 2 then comes from three lines of the schedule:
+
+| Months in Year 2 | Part of the schedule | Interest expense |
+|---|---|---:|
+| January to March | The other half of period 1, \$23,070 ÷ 2 | \$11,535 |
+| April to September | All of period 2 | 23,223 |
+| October to December | Half of period 3, \$23,384 ÷ 2 | 11,692 |
+| **Total** | | **\$46,450** |
+
+A company that forgets the December entry understates its interest expense and its liabilities, and overstates its income before taxes, each by \$11,535.
 
 <MultipleChoice id="MCQ-FAR-00428">
 
@@ -805,7 +983,7 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 
 Three related classification rules are frequently tested alongside those two exceptions:
 
-- **Subsequent 12-month compliance test (with a waiver).** If a debt agreement requires periodic covenant testing during the next 12 months (for example, quarterly measurement dates), obtaining a waiver for the year-end violation is not enough by itself. Under U.S. GAAP, the debt remains noncurrent only if it is **probable** that the borrower will satisfy the covenant at the future measurement dates within the next 12 months (or the waiver covers those future dates as well). If another breach within the next 12 months is probable and unwaived, the debt is classified as current.
+- **Subsequent 12-month compliance test (with a waiver).** If a debt agreement requires periodic covenant testing during the next 12 months (for example, quarterly measurement dates), obtaining a waiver for the year-end violation is not always enough by itself. The borrower also looks at the same covenant's later test dates, or those of a more restrictive one. Under U.S. GAAP, the debt stays noncurrent **unless it is probable that the borrower will fail** the covenant at a measurement date within the next 12 months. If another breach in that time is probable and the waiver does not cover it, the debt is classified as current. The test turns on a probable failure: a borrower that might fail, but probably will not, keeps the debt noncurrent.
 - **Post-balance-sheet-date covenant breach.** If the borrower is in compliance at the balance sheet date and violates a covenant only **after** year-end (before the financial statements are issued), the breach is a **nonrecognized subsequent event**. The debt remains **noncurrent** on the year-end balance sheet, with footnote disclosure of the subsequent violation and its expected impact.
 - **Subjective acceleration clauses.** Some long-term debt agreements permit the lender to accelerate repayment based on a subjective judgment, such as a "material adverse change" in the borrower's business, rather than an objective ratio test. Classification depends on the likelihood that the lender will exercise the clause:
   - **Remote:** classify the debt as **noncurrent**; no disclosure of the clause is required.
@@ -954,6 +1132,8 @@ Dr. Notes payable[l]          500,000
     Cr. Gain on restructuring[g]      150,000
 ```
 
+It helps to think of two events. First Panda sells the land for what it is worth, and then it uses the \$350,000 to settle a \$500,000 debt. The two gains are separate lines, and both are in income from continuing operations. If the land were worth less than its book value, the first line would be a loss.
+
 <MultipleChoice id="MCQ-FAR-00432">
 
 Panda Industries is in financial difficulty and owes its bank a \$600,000 note plus \$60,000 of accrued interest. The bank agrees to accept land in full settlement of the debt. Panda carries the land at \$350,000, and its fair value is \$480,000. What amount should Panda report as a gain on restructuring?
@@ -982,6 +1162,15 @@ Dr. Interest payable[l] 60,000
 #### Equity Transfer {/* #equity-transfer */}
 
 If the debtor issues equity instead, it records the shares at fair value. The difference between the carrying amount of the debt and the fair value of the shares is a gain on restructuring.
+
+Had Panda settled the same \$500,000 note with 20,000 shares of its \$1 par common stock, worth \$18 each, the shares would go on the books at \$360,000, and the gain would be \$140,000. There is only one gain this time, because a company never has a gain or loss on issuing its own stock:
+
+```journal
+Dr. Notes payable[l] 500,000
+    Cr. Common stock[e] 20,000
+    Cr. Additional paid-in capital[e] 340,000
+    Cr. Gain on restructuring[g] 140,000
+```
 
 #### Modification of Terms {/* #modification-of-terms */}
 
@@ -1013,6 +1202,17 @@ stack max=550000 The debt on Sloth's books: $550,000
 - dark 40000 $40,000 ;; Interest
 - (hatch) 110000 $110,000 ;; Never to be paid: // __the gain__
 ```
+
+Sloth's new note already has all of its interest in it, so the payments only bring it down. The \$20,000 that Sloth pays at the end of the first year leaves \$420,000, and the \$420,000 that it pays at the end of the second leaves nothing. Interest expense is \$0 in both years, although the new terms say 5%.
+
+A real company's numbers show how odd that can look. In September 2016, holders of \$710.2 million of the notes of W&T Offshore, an oil and gas company, exchanged them for \$301.8 million of new notes and 60.4 million shares of its stock, and W&T took a new \$75.0 million loan as part of the same deal. It was a troubled debt restructuring, so W&T [measured the new debt](https://www.sec.gov/Archives/edgar/data/0001288403/000156459016027223/wti-10q_20160930.htm) "using all future undiscounted payments (principal and interest)". It recorded a gain of \$124.0 million, and for the quarter it recorded no interest expense on the new debt.
+
+**When there is no gain.** Suppose instead that the lender had reduced Sloth's principal only to \$520,000, with the same 5% rate and two years, and forgiven the accrued interest. The future payments are \$520,000 + 2 × \$26,000 = \$572,000, more than the \$550,000 on the books. There is no gain, and the debt stays at \$550,000. The extra \$22,000 is interest, spread over the two years at the rate that makes the payments worth \$550,000 today, about 2.03%:
+
+| Year | Beginning Balance | Interest (about 2.03%) | Payment | Ending Balance |
+|---|--:|--:|--:|--:|
+| 1 | \$550,000 | \$11,151 | \$26,000 | \$535,151 |
+| 2 | 535,151 | 10,849 | 546,000 | 0 |
 
 <Picture name="troubled-debt-handshake" />
 
@@ -1122,11 +1322,45 @@ If the change is not a TDR, debt modification and extinguishment rules ask wheth
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
 
+**The whole test, from the payments to the entry.** Kodiak Foods owes its bank \$1,000,000, due in five years, with 10% interest paid once a year. Kodiak is healthy, and market rates have fallen, so the bank agrees to lower the rate to 7%. There is no financial difficulty, so this is not a TDR, and the 10% test comes next. At the old rate of 10%, the old payments are worth just what Kodiak owes, \$1,000,000. The new payments, at the same 10%, are worth:
+
+- **The interest:** \$70,000 × 3.790787 = \$265,355
+- **The principal:** \$1,000,000 × 0.620921 = \$620,921
+- **Together:** \$886,276, which is \$113,724, or **11.4%**, less than \$1,000,000
+
+A fee can change the answer, and it matters who gets it:
+
+| | Kodiak pays \$20,000 to its lawyer | Kodiak pays \$20,000 to the bank |
+|---|---|---|
+| New payments in the test | \$886,276 | \$886,276 + \$20,000 = \$906,276 |
+| Difference | 11.4% | 9.4% |
+| Result | Extinguishment | Modification |
+| New carrying amount | \$940,073 | \$980,000 |
+| Gain now | \$39,927 | None |
+
+With the lawyer's fee, the old loan comes off the books and the new one goes on at its fair value. Fair value uses today's market rate, not the old 10%. If that is 8%, the new payments are worth \$70,000 × 3.992710 + \$1,000,000 × 0.680583 = \$960,073. The lawyer's \$20,000 is an issue cost of the new loan, so the loan starts at \$940,073:
+
+```journal
+Dr. Notes payable, old loan[l] 1,000,000
+Dr. Debt issue costs[cl] 20,000
+    Cr. Notes payable, new loan[l] 960,073
+    Cr. Gain on extinguishment[g] 39,927
+    Cr. Cash[a] 20,000
+```
+
+With the bank's fee, it is the same loan as before. There is no gain or loss. The fee brings the carrying amount down to \$980,000, and a new effective rate, about 7.49%, spreads it over the five years. Interest expense in the first year is \$980,000 × 7.49% = about \$73,400, of which \$70,000 is paid in cash.
+
 <RealExample logos="amc" title="A theater chain's debt exchange">
 
 <Picture name="cinema" />
 
 One exchange can have both answers. In 2020, the movie theater chain AMC exchanged old notes for new ones due in 2026 and [judged the change lender by lender](https://www.sec.gov/Archives/edgar/data/1411579/000155837022002577/R17.htm). For about \$1.8 billion of the old notes, AMC was in financial difficulty and the lenders granted a concession, so that part was a troubled debt restructuring. The other \$235 million or so was not, and its cash flows changed by less than 10% in present value, so that part was a modification. AMC recognized no gain on either. In the restructuring, about \$1.3 billion of new notes took the place of the \$1.8 billion, but a smaller principal is not a gain by itself.
+
+</RealExample>
+
+<RealExample logos="carvana" title="A profit that came from the debt">
+
+An extinguishment can decide whether a year has a profit. In September 2023, Carvana, which sells used cars online, exchanged [about \$5.5 billion of its old notes](https://www.sec.gov/Archives/edgar/data/1690820/000169082024000093/R18.htm) for about \$4.2 billion of new secured notes and some cash. It found that "a majority of the Offers were a debt extinguishment and the remainder of the Offers were a debt modification", and it recorded a gain of \$878 million. Its [income before taxes for 2023](https://www.sec.gov/Archives/edgar/data/1690820/000169082024000093/R5.htm) was \$175 million, so without the gain the year would have been a loss of about \$703 million. The gain is not simply the old principal less the new: the cash, the issue costs written off, and the new notes' fair value are all in it.
 
 </RealExample>
 
@@ -1182,7 +1416,15 @@ Dr. Loss on extinguishment[lo]  4,800
     Cr. Cash[a]                       102,000
 ```
 
-The gain or loss is reported in **income from continuing operations**. The extraordinary item classification no longer exists.
+The gain or loss is reported in **income from continuing operations**. The extraordinary item classification no longer exists. On the statement of cash flows, the price paid for the bonds is a **financing** outflow. The gain or loss is not cash, so the indirect method adds a loss back to net income and subtracts a gain.
+
+Had market rates gone up since the issue, the bonds might have traded at 95. Cub would then pay \$95,000 for bonds carried at \$97,200, a gain of \$2,200. So high market rates tend to go with gains, and low ones with losses.
+
+<RealExample logos="ford" title="$9.3 billion to retire $7.6 billion of bonds">
+
+In 2021, Ford bought back or redeemed [\$7.6 billion of its bonds for \$9.3 billion](https://www.sec.gov/Archives/edgar/data/37996/000003799622000013/R27.htm), a price that included the costs of the deal and interest that had not been paid yet. It recorded a loss of \$1.7 billion before taxes. Why pay so much? Many of these bonds had high stated rates, so they traded far above face value. For one issue, with 9% interest and due in 2025, [Ford paid \$1,225.87 for each \$1,000 of principal](https://www.sec.gov/Archives/edgar/data/37996/000110465921141895/0001104659-21-141895.txt). The loss came all at once in 2021, and the interest on those bonds stopped.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00436">
 
@@ -1237,6 +1479,58 @@ Dr. Loss on extinguishment[lo] 3,200
     Cr. Discount on bonds payable[cl] 7,200
     Cr. Cash[a] 200,000
 ```
+
+**A part of the issue, between interest dates.** Grizzly Logistics Inc. has \$1,000,000 of 8% bonds that pay interest each June 30 and December 31 and cost it 10% a year. On April 1, Year 3, it buys back 40% of them at 101 plus accrued interest. Start with 40% of every line at the last interest date:
+
+| December 31, Year 2 | All the bonds | The 40% |
+|---|--:|--:|
+| Face value | \$1,000,000 | \$400,000 |
+| Less unamortized discount | (30,000) | (12,000) |
+| Less unamortized issue costs | (10,000) | (4,000) |
+| **Carrying amount** | **\$960,000** | **\$384,000** |
+
+Then work on the 40% alone:
+
+- **Interest expense for three months:** \$384,000 × 5% × 3/6 = \$9,600
+- **Interest owed to the holders:** \$400,000 × 8% × 3/12 = \$8,000
+- **Amortization:** \$9,600 - \$8,000 = \$1,600, of which three quarters (\$1,200) is discount and one quarter (\$400) is issue costs, in the same proportion as the balances
+- **Carrying amount on April 1:** \$384,000 + \$1,600 = \$385,600
+- **Price:** \$400,000 × 101% = \$404,000
+- **Loss:** \$404,000 - \$385,600 = **\$18,400**
+
+```journal
+Apr 1, Year 3
+Dr. Interest expense[x] 9,600
+    Cr. Discount on bonds payable[cl] 1,200
+    Cr. Debt issue costs[cl] 400
+    Cr. Interest payable[l] 8,000
+```
+
+```journal
+Apr 1, Year 3
+Dr. Bonds payable[l] 400,000
+Dr. Interest payable[l] 8,000
+Dr. Loss on extinguishment[lo] 18,400
+    Cr. Discount on bonds payable[cl] 10,800
+    Cr. Debt issue costs[cl] 3,600
+    Cr. Cash[a] 412,000
+```
+
+```drawing
+id: FIG-FAR-01698
+# The loss uses the price, and not the whole check
+text: On April 1, the 40% of the bonds is on the books at $385,600. The price at 101 is $404,000, which is $18,400 more, the loss. Grizzly Logistics Inc. pays $412,000 in all, because $8,000 of it is interest that it owed since December 31.
+stack max=412000 On the books, April 1
+- gray 385600 $385,600
+- (hatch) 18400 __$18,400__ ;; The loss
+stack max=412000 The check: $412,000
+- dark 404000 $404,000 ;; The price, at 101
+- gray 8000 $8,000 ;; Interest
+```
+
+Two wrong losses come from skipping a step. Leaving out the three months of amortization gives \$404,000 - \$384,000 = \$20,000, and counting the interest as part of the price gives \$412,000 - \$385,600 = \$26,400. On the statement of cash flows, the \$404,000 is a financing outflow, and the \$8,000 of interest is an operating one.
+
+The other 60% is not touched. It stays on the books at \$960,000 × 60% = \$576,000, and on June 30 it has its own ordinary interest entry: \$576,000 × 5% = \$28,800 of expense, \$24,000 of cash, and \$4,800 of amortization.
 
 <MultipleChoice id="MCQ-FAR-00437">
 
@@ -1348,6 +1642,15 @@ A liability is extinguished only when the debtor pays the creditor and is reliev
 
 **Convertible bonds** let the holder exchange the bonds for a fixed number of the issuer's common shares. For most convertible debt, the issuer records the entire proceeds as a single liability, exactly like ordinary bonds. (The main exceptions are a conversion feature that must be separated as a derivative and debt issued at a substantial premium.) When holders convert under the original terms, the issuer moves the carrying amount of the debt, including any unamortized discount or premium, into equity. **No gain or loss** is recognized.
 
+Polar Co. has \$1,000,000 of convertible bonds with a carrying amount of \$980,000, and each \$1,000 bond converts into 20 shares of \$1 par common stock. If all 1,000 bonds are converted under those terms, Polar issues 20,000 shares. Common stock gets their \$20,000 of par value, and additional paid-in capital gets the rest of the \$980,000, whatever the stock is trading for that day:
+
+```journal
+Dr. Bonds payable[l] 1,000,000
+    Cr. Discount on bonds payable[cl] 20,000
+    Cr. Common stock[e] 20,000
+    Cr. Additional paid-in capital[e] 960,000
+```
+
 <RealExample logos="gamestop" title="Convertible notes that pay no interest">
 
 Investors accept a lower rate in return for the right to convert, sometimes no interest at all. In 2025, GameStop borrowed \$4.2 billion with convertible notes that [pay no regular interest](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R22.htm). Its [balance sheet](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R3.htm) at January 31, 2026, shows about \$4.16 billion of long-term debt: all of the money borrowed, less only the unamortized issue costs. None of it went to equity for the right to convert.
@@ -1358,7 +1661,7 @@ Investors accept a lower rate in return for the right to convert, sometimes no i
 
 Sometimes an issuer wants holders to convert early, so it sweetens the deal for a limited time, for example by offering more shares than the original terms require. This is an **induced conversion**. The issuer recognizes an **expense** equal to the fair value of all securities and other consideration transferred in excess of the fair value of the securities issuable under the original conversion terms, measured on the date the holder accepts the offer.
 
-Polar Co. has \$1,000,000 of convertible bonds outstanding with a carrying amount of \$980,000. Each \$1,000 bond converts into 20 shares of \$1 par common stock. To induce conversion, Polar offers 25 shares per bond, and all holders accept when the stock's fair value is \$60 per share.
+Take Polar's bonds again, before anyone has converted: \$1,000,000 of face value, a carrying amount of \$980,000, and 20 shares of \$1 par common stock for each \$1,000 bond. To induce conversion, Polar offers 25 shares per bond, and all holders accept when the stock's fair value is \$60 per share.
 
 - Shares under the original terms: 1,000 bonds × 20 = 20,000 shares
 - Shares issued: 1,000 bonds × 25 = 25,000 shares
@@ -1371,6 +1674,14 @@ Dr. Induced conversion expense[x]   300,000
     Cr. Common stock[e]                     25,000
     Cr. Additional paid-in capital[e]    1,255,000
 ```
+
+Only the five extra shares per bond go through income. The 20 that were promised from the start are recorded as in any conversion, out of the carrying amount of the bonds. If the stock traded at \$55 when Polar made the offer and at \$60 when the holders accepted, the expense uses the \$60.
+
+<RealExample logos="dicks-sporting-goods" title="$23.3 million to convert early">
+
+Dick's Sporting Goods had \$575 million of convertible notes. During fiscal 2022, it made deals with holders to [exchange \$515.9 million of them early](https://www.sec.gov/Archives/edgar/data/1089063/000108906323000023/R19.htm). What it gave them beyond the original terms came to \$23.3 million, which it recorded as an inducement charge, within interest expense. The principal itself was paid in cash, and the rest of what the notes were worth was settled in shares.
+
+</RealExample>
 
 U.S. GAAP clarifies which settlements qualify as induced conversions. A settlement is accounted for as an induced conversion only if the offer gives the holder at least the consideration, in form and amount, issuable under the existing conversion privileges, tested on the date the holder accepts. If the conversion terms were changed within the past year in a modification that was not accounted for as an extinguishment, the comparison uses the terms that existed one year earlier. The guidance also applies to debt with cash conversion features and to debt that is not currently convertible, as long as the conversion feature was substantive both when the debt was issued and when the offer is accepted. A settlement that fails the test is accounted for as a debt extinguishment.
 

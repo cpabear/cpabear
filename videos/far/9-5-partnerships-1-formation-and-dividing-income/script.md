@@ -31,7 +31,7 @@ text @so The split is whatever __@so1* the partners agree on__
 small Christie's, lot 242, January 23, 2026, and Sotheby's, lot 241, December 13, 2011
 ```
 
-A partnership is [pt] a business with [tw] two or more owners, who run it together [tw1] for profit. [no] It has [no1] no shares of stock. Instead, [ca] each owner has [ca1] a capital account. It's [ti1] an account of their own, and it shows how much of the business is theirs. [ap] Apple began [ti2] as a partnership. On April 1, 1976, three people signed an agreement. [jo] Steve Jobs had [jo1] 45% of the company, [wo] and so did [wo1] Steve Wozniak. [wa] Ronald Wayne had [wa1] 10%. [so] The split doesn't have to be equal. It's whatever [so1] the partners agree on. [title] In this video, we'll look at [capital] those accounts, and at what happens when [formation bonus] partners put in cash, a building, or a skill. Then we'll divide a year's income [agreement layers] by the agreement, first in a good year, and then in [short] a bad one. After that come [loan] loans from partners, [twists] two changes that the exam likes, and [close] closing the year.
+A partnership is [pt] a business with [tw] two or more owners, who run it together [tw1] for profit. [no] It has [no1] no shares of stock. Instead, [ca] each owner has [ca1] a capital account. It's [ti1] an account of their own, and it shows how much of the business is theirs. [ap] Apple began [ti2] as a partnership. On April 1, 1976, three people signed an agreement. [jo] Steve Jobs had [jo1] 45% of the company, [wo] and so did [wo1] Steve Wozniak. [wa] Ronald Wayne had [wa1] 10%. [so] The split doesn't have to be equal. It's whatever [so1] the partners agree on. [title] In this video, we'll look at [capital] those accounts, and at what happens when [formation bonus] partners put in cash, a building, or a skill. Then we'll divide a year's income [agreement layers] by the agreement, first in a good year, and then in [short] a bad one. After that come [loan] loans from partners, [twists] two changes that come up a lot, and [close] closing the year.
 
 ## One account for each owner (capital)
 
@@ -65,11 +65,11 @@ list plain
 # Who has to pay __@ti4 the debts__?
 table The owners | Liability for the debts | Their accounts
 - @l1 General partners | __@l1b=yellow Unlimited__ | Capital accounts
-- @l2 Members of an LLC | Limited | __@l2b* The same__
-small @l2 An LLC is a limited liability company. This one is taxed as a partnership.
+- @l2 Members of an LLC | @l2 __@l2a Limited__ | @l2c __@l2b* The same__
+small @l2 LLC: a limited liability company, here taxed as a partnership
 ```
 
-Let's follow a small one. [ma] Marco and [ta] Tara [ti1] own a bakery together, [den] called Den Partners. [ma1] Two owners, so it has [ma2] two capital accounts. [mv] What moves [ti2] a capital account? [up] It goes [up1] up with [u1] what the partner [u1b] puts in, and [u2] with a share of [u2b] the income. [dn] It goes [dn1] down with [d1] what the partner [d1b] takes out, and [d2] with a share of [d2b] any loss. [vs] There's another difference from a regular corporation. [t1] A partnership files a tax return, but it pays [t1b] no federal income tax. [t2] The income passes through, and [t2b] the partners pay [ti3] the tax. [t3] So the partnership has [t3b] no income tax expense. [lia] And what if the business can't pay [ti4] its debts? [l1] A general partner has [l1b] unlimited liability. [l2] The owners of an LLC, who are called members, don't. But if the LLC is taxed as a partnership, its accounts and its entries are [l2b] the same.
+Let's follow a small one. [ma] Marco and [ta] Tara [ti1] own a bakery together, [den] called Den Partners. [ma1] Two owners, so it has [ma2] two capital accounts. [mv] What moves [ti2] a capital account? [up] It goes [up1] up with [u1] what the partner [u1b] puts in, and [u2] with a share of [u2b] the income. [dn] It goes [dn1] down with [d1] what the partner [d1b] takes out, and [d2] with a share of [d2b] any loss. [vs] There's another difference from a regular corporation. [t1] A partnership files a tax return, but it pays [t1b] no federal income tax. [t2] The income passes through, and [t2b] the partners pay [ti3] the tax. [t3] So the partnership has [t3b] no income tax expense. [lia] And what if the business can't pay [ti4] its debts? [l1] A general partner has [l1b] unlimited liability, so the lenders can go after the partner's own house and savings. [l2] The owners of an LLC are called members, and their liability is [l2a] limited to what they put in. [l2c] But if the LLC is taxed as a partnership, it keeps its books [l2b] the same way.
 
 ## Putting in cash, or a building (formation)
 
@@ -113,7 +113,7 @@ statement Den Partners ;; Balance sheet, January 1, Year 1 | Amount
 - @e4 (double) Total liabilities and capital | ((@e4b=black $420,000))
 ```
 
-On the first day, [ti1] each partner puts something in, and it's recorded at fair value. [m1] Marco puts in [m2] $200,000 of cash. [b1] Tara puts in a building that's worth [b2] $220,000. [b3] It still has a mortgage of [b4] $120,000, and the partnership takes that over. [net] So Tara's capital is the building, [ti2] less its mortgage. [s1] The lender has a claim on [s1b] $120,000 of it, [s2] and the other [s2b] $100,000 is hers. [cost] The exam may also tell you [ti5] what she paid. [cost0] Say that she bought it years ago, for [cost1] $150,000. Leave that out. [cost2] What counts is what it's worth today, [cost3] $220,000. [ent] Here's the entry for [ti3] her building. [j1] Debit [j1b] the building, at fair value. [j2] Credit [j2b] the mortgage, the partnership's debt now. [j3] And credit [j3b] Tara's capital for what's left. [bs] That gives us the first balance sheet. [a1] [a2] Cash and the building come to [a3] [a3b] $420,000. [e1] The mortgage is a liability. [e2] And equity is [ti4] one line for each partner: [e2b] $200,000 for Marco, [e3] and [e3b] $100,000 for Tara. [e4] The two sides [e4b] agree.
+On the first day, [ti1] each partner puts something in, and it's recorded at fair value. [m1] Marco puts in [m2] $200,000 of cash. [b1] Tara puts in a building that's worth [b2] $220,000. [b3] It still has a mortgage of [b4] $120,000, and the partnership takes that over. [net] So Tara's capital is the building, [ti2] less its mortgage. [s1] The lender has a claim on [s1b] $120,000 of it, [s2] and the other [s2b] $100,000 is hers. [cost] You may also hear [ti5] what she paid. [cost0] Say that she bought it years ago, for [cost1] $150,000. Leave that out. [cost2] What counts is what it's worth today, [cost3] $220,000. [ent] Here's the entry for [ti3] her building. [j1] Debit [j1b] the building, at fair value. [j2] Credit [j2b] the mortgage, the partnership's debt now. [j3] And credit [j3b] Tara's capital for what's left. [bs] That gives us the first balance sheet. [a1] [a2] Cash and the building come to [a3] [a3b] $420,000. [e1] The mortgage is a liability. [e2] And equity is [ti4] one line for each partner: [e2b] $200,000 for Marco, [e3] and [e3b] $100,000 for Tara. [e4] The two sides [e4b] agree.
 
 ## When a partner brings a skill (bonus)
 
@@ -183,7 +183,7 @@ doc Partnership agreement ;; Den Partners
 - @d4 The rest | 60:40
 ```
 
-In its first year, the bakery earns [e0] $140,000. Who gets what? Start with an agreement that says nothing about profits. [p1] Marco put in [p1b] twice as much money, [w1] and Tara works there [w1b] full time. It makes no difference. [s1] If the agreement is silent, they get [ti1] equal shares, [s1b] $70,000 each. [los] The exam also asks [ti2] about losses. [q1] Does the agreement say how to [q1b] share profits? [q1n] If not, it's equal shares again. Say that this one does, 60 to 40. [q2] Does it say how to [q2b] share losses? Not a word. [q3] Then losses use [q3b] the profit ratio, too. [lay] So this time, Marco and Tara [ti3] write it all down, in three layers. [l1] First, a salary allowance, for [l1b] the work. [l2] Second, interest on capital, for [l2b] the money. [l3] And third, [l3b] what's left. [doc] Here's what's [ti4] in their agreement. [d1] Marco's salary is $20,000, [d2] and Tara's is $60,000. [d3] Interest is 10% of each one's capital on January 1. [d4] And the rest goes 60% to Marco, and 40% to Tara.
+In its first year, the bakery earns [e0] $140,000. Who gets what? Start with an agreement that says nothing about profits. [p1] Marco put in [p1b] twice as much money, [w1] and Tara works there [w1b] full time. It makes no difference. [s1] If the agreement is silent, they get [ti1] equal shares, [s1b] $70,000 each. [los] And what if the year ends [ti2] with a loss? Ask two questions. [q1] First, does the agreement say how to [q1b] share profits? [q1n] If it doesn't, they share a loss in equal shares, too. But say that it does, 60 to 40. [q2] Then ask if it says how to [q2b] share losses. Here, there's not a word about them. [q3] So losses use [q3b] the same ratio as profits, 60 to 40. [lay] So this time, Marco and Tara [ti3] write it all down, in three layers. [l1] First, a salary allowance, for [l1b] the work. [l2] Second, interest on capital, for [l2b] the money. [l3] And third, [l3b] what's left. [doc] Here's what's [ti4] in their agreement. [d1] Marco's salary is $20,000, [d2] and Tara's is $60,000. [d3] Interest is 10% of each one's capital on January 1. [d4] And the rest goes 60% to Marco, and 40% to Tara.
 
 ## A good year, in three layers (layers)
 
@@ -191,20 +191,20 @@ In its first year, the bakery earns [e0] $140,000. Who gets what? Start with an 
 # Start with __@ti1 the first two layers__
 stack max=82 Marco
 - @s gray 20 __@s1 $20,000__ ;; Salary
-- @i gray 20 __@i1 $20,000__ ;; Interest
+- @i gray 20 __@i1 $20,000__ ;; 10% of $200,000
 stack max=82 Tara
 - @s gray 60 __@s2 $60,000__ ;; Salary
-- @i gray 10 __@i2 $10,000__ ;; Interest
+- @i gray 10 __@i2 $10,000__ ;; 10% of $100,000
 --- @lf
 # Then divide __@ti3 what is left__
 stack max=140 Net income of $140,000
-- @lf gray 80 $80,000 ;; Salaries
-- @lf gray 30 $30,000 ;; Interest
+- @lf gray 80 __@lf1 $80,000__ ;; Salaries
+- @lf gray 30 __@lf2 $30,000__ ;; Interest
 - @r green 30 __@r0 $30,000__ ;; The rest
 eq @r1 Marco, 60% | @r1+0.5 = __@r1b $18,000__
 eq @r2 Tara, 40% | @r2+0.5 = __@r2b $12,000__
 --- @sch
-# On the exam, __@ti2 make a schedule__
+# It is easier __@ti2 in a schedule__
 table Layer | Marco | Tara | Total
 - @t1 Salary | $20,000 | $60,000 | ((@t1b=black $80,000))
 - @t2 Interest, 10% | 20,000 | 10,000 | ((@t2b=black 30,000))
@@ -212,7 +212,7 @@ table Layer | Marco | Tara | Total
 - @t4 (double) __@t4b=arrow Share of income__ | ((@t5 $58,000)) | ((@t6 $82,000)) | ((@t7* $140,000))
 ```
 
-Now divide the $140,000. Start with [ti1] the first two layers. [s] Salary is [s1] $20,000 for Marco, and [s2] $60,000 for Tara. [i] Interest is 10% of Marco's $200,000, or [i1] $20,000, and 10% of Tara's $100,000, or [i2] $10,000. [lf] Those two layers use up $110,000. [r] So [ti3] what's left is [r0] $30,000. [r1] Marco gets 60% of it, [r1b] $18,000, [r2] and Tara gets 40%, [r2b] $12,000. [sch] On the exam, [ti2] make a schedule, with a column for the total. [t1] Salaries take [t1b] $80,000, [t2] and interest takes [t2b] $30,000. [t3] What's left is always net income, minus the layers above it, [t3b] $30,000. [t4] Then [t4b] add down. Marco gets [t5] $58,000, and Tara gets [t6] $82,000. And across the bottom, you have to be back at net income, [t7] $140,000. If you aren't, you missed something.
+Now go back to the good year, and start with [ti1] the first two layers. [s] Salary is [s1] $20,000 for Marco, and [s2] $60,000 for Tara. [i] Interest is 10% of Marco's $200,000, or [i1] $20,000, and 10% of Tara's $100,000, or [i2] $10,000. [lf] The bakery earned $140,000. The salaries use up [lf1] $80,000 of it, and the interest uses up [lf2] $30,000. [r] So [ti3] what's left is [r0] $30,000. [r1] Marco gets 60% of it, [r1b] $18,000, [r2] and Tara gets 40%, [r2b] $12,000. [sch] It's easier to check [ti2] in a schedule, with a column for the total. [t1] Salaries take [t1b] $80,000, [t2] and interest takes [t2b] $30,000. [t3] What's left is always net income, minus the layers above it, [t3b] $30,000. [t4] Then [t4b] add down. Marco gets [t5] $58,000, and Tara gets [t6] $82,000. And across the bottom, you have to be back at net income, [t7] $140,000. If you aren't, you missed something.
 
 ## A year that comes up short (short)
 
@@ -268,7 +268,7 @@ text @n4 No __@n4b=yellow* salary allowances__ here
 
 We've been saying salary and interest, as if they were [ti1] costs. [k1] In this agreement, they're not. [k1b] They're only steps in [k1c] dividing net income, [k1d] so neither one is [k1e] an expense. [k2] A loan from a partner [ti2] is different. [k2a] Say that in January, Marco also lends the bakery [k2b] $60,000, at 5%. [k3] His loan is [k3b] a liability, not capital, [k4] and the interest is [k4b] an expense. [is] On the income statement, [n1] the bakery has $143,000 before that interest. [n2] Take off [n2b] $3,000 for Marco's loan, [n3] and net income is [n3b] $140,000. [ti3] That's the number you divide. [n4] And you won't find the [n4b] salary allowances anywhere on this page.
 
-## Two changes the exam likes (twists)
+## Two common changes (twists)
 
 ```screen
 # Interest on __@ti1 the average balance__
@@ -297,7 +297,7 @@ stack max=140 Net income of $140,000
 text @nx The bonus is __@nx1=yellow* not an expense__
 ```
 
-Two other terms come up a lot. The first is interest on [ti1] the average balance, instead of the balance on January 1. [a] Say that Marco has [a1] $200,000 in the business until [b0] [b0b] July 1, and then he puts in $40,000 more. [b] That makes [b1] $240,000. [w] Each balance counts for its share of the year, 6 months out of 12, [w2] and the average is [w3] $220,000. [x] At 10%, [x2] his interest is [x3] $22,000. [bon] The second is a bonus for the partner who runs the business. Say that Tara [ti2] gets one: [bo1] 25% of net income [bo2] after the bonus. [wr] So it isn't just 25% of $140,000. That would be measured [wr1] before the bonus. [f0] [f] Multiply by 0.25, and then divide by [ti3] one plus the rate, 1.25. [f2] The bonus is [f3] $28,000. [rest] Check it. [rest1] $112,000 is left after the bonus, [bb] and 25% of that is [bb1] $28,000. [nx] It's one more step in dividing the income, [nx1] not an expense. The rest goes through the other layers.
+An agreement may have other terms, and two of them come up a lot. The first is interest on [ti1] the average balance, instead of the balance on January 1. [a] Say that Marco has [a1] $200,000 in the business until [b0] [b0b] July 1, and then he puts in $40,000 more. [b] That makes [b1] $240,000. [w] Each balance counts for its share of the year, 6 months out of 12, [w2] and the average is [w3] $220,000. [x] At 10%, [x2] his interest is [x3] $22,000. [bon] The second is a bonus for the partner who runs the business. Say that Tara [ti2] gets one: [bo1] 25% of net income [bo2] after the bonus. [wr] So it isn't just 25% of $140,000. That would be measured [wr1] before the bonus. [f0] [f] Multiply by 0.25, and then divide by [ti3] one plus the rate, 1.25. [f2] The bonus is [f3] $28,000. [rest] Check it. [rest1] $112,000 is left after the bonus, [bb] and 25% of that is [bb1] $28,000. [nx] It's one more step in dividing the income, [nx1] not an expense. The rest goes through the other layers.
 
 ## Closing the year (close)
 

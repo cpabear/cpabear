@@ -8,311 +8,294 @@ spoken: shine
 links: SEC, PCAOB, and Other Independence Rules: the chapter, practice questions, and a simulation
 ---
 
-## Beyond the SEC's nine bans (hook)
+## Rules on top of rules (hook)
 
 ```screen
-# For public audits, the __@ti1* PCAOB__ adds rules
+# The __@ti1* PCAOB__ has rules of its own
 [left 38]
 image pcaob-board 1:1 w=480
 [right]
-big @pc PCAOB
-text @pc2 Public Company Accounting // Oversight Board
+big @pc Public Company Accounting // Oversight Board
 list plain
-- @p1 Registered firms auditing // __@p1b* issuers__ and __@p1c* broker-dealers__
-- @p2 Stacks on top of AICPA // and SEC rules
---- @tr
-# Three PCAOB areas tested __@ti2 hardest__
-cards h=220
-- @c1 ![tax-shelter] __@c1b* Tax services__ ;; Aggressive deals and // executive returns
-- @c2 ![letter-desk] __@c2b* Advance approval__ ;; Written disclosures // before work starts
-- @c3 ![scale] __@c3b* EI 1000__ ;; Integrity, omissions, // and __@c3c QC 1000__
-```
-
-When a firm audits a public company, the SEC bans nine nonaudit services, and [ti1] the PCAOB adds strict rules of its own. [pc] The PCAOB, [pc2] the Public Company Accounting Oversight Board, [p1] oversees registered firms auditing [p1b] public issuers and SEC-registered [p1c] broker-dealers. [p2] Its rules stack on top of AICPA and SEC rules. [tr] On the exam, PCAOB rules show up in [ti2] three areas. [c1] First, limits on [c1b] tax services, shelters, and executive returns. [c2] Second, [c2b] advance approval and written independence letters to the audit committee. [c3] Third, [c3b] {EI|E I} 1000 on integrity and objectivity, paired with [c3c] QC 1000. [title] In this video, we review [grizzly] Grizzly Tech's tax requests, test [shelters] shelters and contingent fees, check [oversight clock] executive returns and the 180-day promotion rule, compare [approval] tax and internal control preapproval, and finish with [integrity] {EI|E I} 1000 and QC 1000.
-
-## Five requests from Grizzly Tech (grizzly)
-
-```screen
-# Meet __@ti1 Grizzly Tech Corp.__
+- @p1 It watches the auditors // of __@p1b public companies__
+- @p2 Its rules come __@p2b on top of__ // the AICPA's and the SEC's
+--- @qq
+# Most of its rules ask __@qq1* one question__
+big @qq2 What can we do for a client, __@qq3 besides the audit__?
+cards h=210
+- @qq4 ![tax-return] __@qq4+0.2 Its taxes?__
+- @qq5 ![boss] __@qq5+0.2 Its boss's taxes?__
+- @qq6 ![scale] __@qq6+0.2 And are we honest?__
+--- @gt
+# Our client is __@g1 Grizzly Tech Corp.__
 [left 38]
 image office 1:1 w=480
 [right]
-big @gz Grizzly Tech Corp.
+big @g2 It makes sensors
 list plain
-- @is A __@is+0.2 public__ sensor maker (an issuer)
-- @au Audited by __@au+0.4 Bear Partners LLP__
-- @rg A __@rg+0.3 PCAOB-registered__ firm
---- @sx0
-# __@ti1b SOX Section 201__ bans nine services
-[left 38]
-image law-books 1:1 w=480
-[right]
-big @sx Sarbanes-Oxley Act (SOX)
-list plain
-- @s1 Bars bookkeeping, valuations, // and __@s1b internal audit outsourcing__
-- @s2 Audit committee approval // __@s2b=yellow cannot rescue__ banned work
---- @tx
-# Tax work is __@ti2 not banned__, but restricted
-[left 38]
-image tax-return 1:1 w=480
-[right]
-list
-- (v@t1) @t1 Corporate __@t1b tax compliance__ // and tax planning are allowed
-- (v@t2) @t2 Audit committee must // __@t2b* preapprove__ them first
-- (x@t3) @t3 PCAOB bars __@t3b=yellow* three traps__ // even with preapproval
---- @rq
-# Grizzly Tech Corp. asks for __@ti3 four tax jobs__
-table Proposed tax work | Fee or terms
-- @r1 Corporate income tax return | __@r1b $120,000__ fixed fee
-- @r2 Research tax credit claim | __@r2b=yellow 15% of tax saved__
-- @r3 IRS listed tax shelter | __@r3b=yellow Flat advisory fee__
-- @r4 Firm-designed tax structure | __@r4b More likely than not__
+- @g3 People can buy __@g3b its shares__
+- @g4 So for an auditor, it is __@g4b* an issuer__
+- @g5 Our firm is __@g5b Bear Partners LLP__
 ```
 
-Here is our public client. [gz] [ti1] Grizzly Tech Corp. is [is] an issuer making industrial sensors, [au] audited by Bear Partners LLP, [rg] a PCAOB-registered firm. [sx0] Start with the baseline: [ti1b] SOX Section 201, [sx] under the Sarbanes-Oxley Act, [s1] bans nine nonaudit services, including bookkeeping, valuations, and [s1b] internal audit outsourcing. [s2] Even audit committee approval [s2b] cannot rescue those. [tx] [ti2] Tax work is not on that banned list. [t1] Corporate [t1b] tax compliance and planning are allowed [t2] once the audit committee [t2b] preapproves them. [t3] Yet PCAOB rules still block [t3b] three major tax traps. [rq] In Year 2, Grizzly Tech proposes [ti3] four tax jobs. [r1] The corporate return for a [r1b] $120,000 fixed fee. [r2] A research tax credit claim for [r2b] 15% of tax saved. [r3] An IRS listed shelter for a [r3b] flat fee. [r4] And a firm-recommended structure that is [r4b] more likely than not to be allowed.
+When you audit a public company, [ti1] the PCAOB has some rules of its own for you. [pc] That's the Public Company Accounting Oversight Board. [p1] It watches the auditors of [p1b] public companies. [p2] Its rules come [p2b] on top of the AICPA's and the SEC's. [qq] Most of them ask [qq1] one question. [qq2] What can we do for a client, [qq3] besides the audit? [qq4] Can we help with its taxes? [qq5] Can we help the boss with a personal tax return? [qq6] And there's one more rule, about being honest. [gt] Our client is [g1] Grizzly Tech. [g2] It makes sensors, [g3] and anybody can buy [g3b] its shares. [g4] So it's what we call [g4b] an issuer. [g5] And we work for its auditor, [g5b] Bear Partners. [title] In this video, we'll look at [jobs] four tax jobs, [deals] the tax deals we can't touch, and [phone] why there's a rule about the boss's own taxes. We'll see [people] whom that rule covers, and [clock] what happens if somebody is new. Then there's [committee] what we tell the audit committee, and [honest] a new rule about honesty.
 
-## Aggressive tax deals and fees (shelters)
+## Four tax jobs (jobs)
 
 ```screen
-# Trap 1: __@ti1=yellow* contingent fees__ are always barred
+# Can we do tax work __@j0 for Grizzly Tech Corp.__?
+[left 38]
+image tax-return 1:1 w=490
+[right]
+big @j1 The SEC bans nine services
+list plain
+- @j2 Tax work is __@j2b* not one of them__
+- @j3 So it is allowed, __@j3b if the // audit committee agrees first__
+- @j4 But the PCAOB __@j4b=yellow bans some of it__
+--- @fo
+# Grizzly Tech Corp. wants __@f0 four things__
+table The job | Our fee
+- @f1 Its tax return | __@f1b $120,000__, whatever happens
+- @f2 A tax credit for research | __@f2b=yellow 15% of what it saves__
+- @f3 A deal from the IRS's list | $50,000
+- @f4 A tax plan that we thought of | $80,000
+--- @cf
+# What is wrong with __@c0 15% of the savings__?
+columns h=330 max=52000 $
+- @c1 gray It saves $100,000 | 15000
+- @c2 green It saves $300,000 | 45000
+text @c2b The more it saves, __@c2c the more we get__
+--- @cn
+# The PCAOB bans __@cn1=yellow a contingent fee__
 [left 38]
 image coins 1:1 w=480
 [right]
-big @cf Research tax credit: 15% of tax saved
+big @c3 It depends on __@c3b the result__
 list plain
-- @cf1 Fee rises when // __@cf1b the client saves more tax__
-- @cf2 SEC and PCAOB __@cf2b=yellow* prohibit__ // contingent fees for audit clients
-- @cf3 Audit committee approval // __@cf3b=yellow cannot cure__ it
---- @sh
-# Trap 2: __@ti2=yellow* confidential__ and __@ti2b=yellow* listed__ deals
-[left 38]
-image tax-shelter 1:1 w=480
-[right]
-big @sh0 PCAOB bars marketing, planning, // or opining in favor of
-list
-- (x@sh1) @sh1 __@sh1b=yellow Confidential__ transactions ;; Must be kept __@sh1c secret__ under fee terms
-- (x@sh2) @sh2 __@sh2b=yellow Listed__ transactions ;; Flagged by the IRS as __@sh2c tax avoidance__
---- @ag
-# What about a __@ti3 firm-recommended__ tax deal?
+- @c3c So we want __@c3d=yellow what the client wants__
+- @c4 It is banned, __@c4b=yellow even if the // audit committee says yes__
+- @c5 The SEC __@c5b bans it, too__
+```
+
+Can we do tax work [j0] for Grizzly Tech? [j1] The SEC has a list of nine services that we can't sell to it. [j2] Tax work [j2b] isn't on that list. [j3] So we can do it, [j3b] if the audit committee agrees first. That's a small group of its board members. [j4] But the PCAOB [j4b] bans some of it. [fo] Grizzly Tech asks us [f0] for four things. [f1] First, its tax return, for [f1b] $120,000, whatever happens. That's fine, once the committee agrees. [f2] Second, help with a tax credit for research. We'd get [f2b] 15% of what it saves. Third is [f3] a deal from a list that the IRS keeps. And fourth, [f4] a tax plan that we thought of ourselves. [cf] Let's take the 15% first. [c0] What's wrong with that? [c1] If it saves $100,000, we get $15,000. [c2] If it saves $300,000, we get $45,000. [c2b] The more it saves, [c2c] the more we get. [cn] That's called [cn1] a contingent fee. [c3] It depends on [c3b] the result. [c3c] So now, we want [c3d] what the client wants. The PCAOB bans that with an audit client, [c4] and it's banned [c4b] even if the committee says yes. [c5] The SEC [c5b] bans it, too.
+
+## Deals we can't touch (deals)
+
+```screen
+# Two deals that are __@d0=yellow always out__
+buckets h=230
+- @d1 ![tax-shelter] __@d1+0.2 A listed deal__
+  - @d2 The IRS has a list of deals
+  - @d3 It calls them __@d3b=yellow tax avoidance__
+- @d4 ![whispered-merger] __@d4+0.2 A confidential deal__
+  - @d5 The client pays for the idea
+  - @d6 It has to __@d6b=yellow keep it secret__
+--- @dn
+# With those, there are __@dn1=yellow three things we can't do__
+cards h=230
+- @d7 ![brochure] __@d7+0.2 Sell one__ ;; "Here's an idea for you"
+- @d8 ![plan] __@d8+0.2 Plan one__ ;; Work out how to do it
+- @d9 ![letter] __@d9+0.2 Say that it works__ ;; Even in a letter that __@d9b defends it__
+--- @ow
+# What about __@o0 our own tax plan__?
 fork
-- @f1 Did the firm __@f1b initially recommend__ it? | @f1n No > Not this ban
-- @f2 Is __@f2b tax avoidance__ a significant purpose? | @f2n No > Not this ban
-- @f3 Is it at least __@f3b* more likely than not__? | @f3n No > __@f3c=yellow* Impairs independence__
-- @f4 (end) __@f4b* Allowed__, with preapproval
---- @sc
-# Scorecard for __@ti4 Grizzly Tech Corp.__
-table Proposed tax work | PCAOB ruling
-- @s1 Corporate return ($120,000 fixed) | __@s1b* Allowed__ with preapproval
-- @s2 Research credit (15% of savings) | __@s2b=yellow* Prohibited__ (contingent fee)
-- @s3 IRS listed shelter | __@s3b=yellow* Prohibited__ (aggressive)
-- @s4 Firm-designed deal (more likely than not) | __@s4b* Allowed__ with preapproval
+- @o1 Did __@o1b we suggest it__ first? | @o1n No > Not this rule
+- @o2 Is avoiding tax __@o2b a significant purpose__? | @o2n No > Not this rule
+- @o3 Is it __@o3b more likely than not__ to be allowed? | @o3n No > __@o3c=yellow Banned__
+- @o4 (end) __@o4b* Allowed__, if the committee agrees
+--- @rs
+# So that is __@r0 one yes, two nos, and a maybe__
+table The job | Can we do it?
+- @r1 Its tax return | __@r1b* Yes__
+- @r2 A tax credit for 15% of the savings | __@r2b=yellow No__
+- @r3 A deal from the IRS's list | __@r3b=yellow No__
+- @r4 A tax plan that we thought of | __@r4b* Yes, if__ it is more likely than not
+small @r5 For both of the yeses, the __@r5b audit committee agrees first__
 ```
 
-First trap: [ti1] contingent fees. [cf] Taking 15% of the research credit means [cf1] our fee rises whenever [cf1b] the client saves more tax. [cf2] SEC and PCAOB rules [cf2b] prohibit contingent fees for audit clients, [cf3] and preapproval [cf3b] cannot cure it. [sh] Second trap: aggressive shelters. [sh0] PCAOB rules bar a firm from marketing, planning, or opining in favor of two deals. [sh1] [ti2] [sh1b] Confidential transactions kept [sh1c] secret under confidentiality terms. [sh2] And [ti2b] [sh2b] listed transactions flagged by the IRS as [sh2c] tax avoidance. That eliminates the flat-fee shelter. [ag] Now test the fourth deal, a [ti3] firm-recommended transaction that is neither confidential nor listed. [f1] Did our firm [f1b] initially recommend it? [f1n] Yes. [f2] Is [f2b] tax avoidance a significant purpose? [f2n] Yes. [f3] Then ask: is the tax treatment at least [f3b] more likely than not to be allowed? [f3n] If not, it is an aggressive tax position and [f3c] impairs independence. [f4] Because ours clears that bar, it is [f4b] allowed once preapproved. [sc] Check the PCAOB scorecard for [ti4] Grizzly Tech. [s1] Fixed-fee corporate return: [s1b] allowed. [s2] Contingent-fee credit: [s2b] prohibited. [s3] Listed shelter: [s3b] prohibited. [s4] Firm-designed deal at more-likely-than-not: [s4b] allowed with preapproval.
+Now the third job, the deal from the list. Two kinds of deals are [d0] always out. [d1] One is a listed deal. [d2] The IRS keeps a list of deals, [d3] and it calls them [d3b] tax avoidance. [d4] The other is a confidential deal. [d5] The client pays somebody for the idea, [d6] and it has to [d6b] keep the idea secret. Why would it have to be secret? That's a bad sign. [dn] With deals like those, there are [dn1] three things we can't do. [d7] We can't sell one, so we can't go to the client and say, "Here's an idea for you." [d8] We can't help plan one. [d9] And we can't write an opinion [d9b] that defends one. [ow] The fourth job is [o0] our own plan. It's not on the list, and it's not secret. So ask three questions. [o1] Did we [o1b] suggest it first? [o1n] If not, this rule doesn't apply. But we did. [o2] Is avoiding tax [o2b] a significant purpose? So is it a big reason for the plan? [o2n] If not, we're fine. But it is. [o3] So is it at least [o3b] more likely than not that the tax law allows it? So more than half. [o3n] If not, it's an aggressive deal, and it's [o3c] banned. [o4] If so, it's [o4b] allowed, once the committee agrees. [rs] So here's [r0] where we are. [r1] The tax return: [r1b] yes. That's normal work, for a fixed fee. [r2] The 15% job: [r2b] no. That's a contingent fee. [r3] The listed deal: [r3b] no. [r4] And our own plan: [r4b] yes, if it's more likely than not. [r5] But for both of those, [r5b] the committee has to agree first.
 
-## Personal tax returns for executives (oversight)
+## The phone company's bosses (phone)
 
 ```screen
-# Trap 3: personal returns for __@ti1* oversight roles__
+# Sprint's auditor also gave __@s0 its bosses__ tax advice
 [left 38]
-image boss 1:1 w=480
+image phone-tower 1:1 w=480
 [right]
-big @ov Financial reporting oversight role
+big @s1 Sprint was a large phone company
 list plain
-- @o1 Anyone influencing the statements: // __@o1b CEO, CFO, controller__
-- @o2 Covers their __@o2b* immediate family__ // (spouse, spousal equivalent, dependents)
-- @o3 PCAOB bars personal tax work // __@o3b=yellow* even if preapproved__
---- @dir
-# Exception 1: someone who is __@ti2* only a director__
-[left 38]
-image board 1:1 w=480
-[right]
-list
-- (v@d1) @d1 Serves __@d1b only on the board__ // of Grizzly Tech Corp.
-- (v@d2) @d2 Holds __@d2b no officer or management__ role
-- (v@d3) @d3 Personal tax return is __@d3b* allowed__ // under PCAOB rules
---- @aff
-# Exception 2: an __@ti3 immaterial__ or __@ti3b other-auditor__ affiliate
-[left 38]
-image office 1:1 w=480
-[right]
-big @af Oversight role is only at an affiliate
-list
-- (v@a1) @a1 Affiliate statements are // __@a1b* not material__ to the group, OR
-- (v@a2) @a2 Another firm __@a2b* audits__ // that affiliate
---- @who
-# Test __@ti4 four people__ at Grizzly Tech Corp.
-table Individual requesting a personal return | PCAOB ruling
-- @w1 Controller's spouse | __@w1b=yellow* Prohibited__ (immediate family)
-- @w2 Outside board director | __@w2b* Allowed__ (director exception)
-- @w3 Subsidiary CFO (audited by another firm) | __@w3b* Allowed__ (affiliate exception)
-- @w4 Plant manager (no reporting influence) | __@w4b* Allowed__ (not an oversight role)
+- @s2 Its auditor suggested // __@s2b=yellow tax shelters__ to its two top people
+- @s3 They were for __@s3b their own taxes__
+small @s1 Las Vegas Sun, October 15, 2003; Accounting Today, October 16, 2003
+--- @sb
+# What happened __@s4 in 2003__?
+list numbers
+- @s5 Both of them __@s5b left the company__
+- @s6 __@s6b 38%__ of the shareholders // voted against the auditor
+- @s7 The audit committee __@s7b* chose a new auditor__
+text @s9 Could the auditor still __@s9b=yellow question those two people__?
+text @s8 In 2005, the PCAOB wrote __@s8b its tax rules__
 ```
 
-Third trap: personal tax work for [ti1] financial reporting oversight roles. [ov] That covers anyone who influences the financial statements, [o1] like the [o1b] CEO, CFO, or controller. [o2] The PCAOB ban also covers their [o2b] immediate family: spouses, spousal equivalents, and dependents. [o3] Personal tax work for them impairs independence [o3b] even if preapproved. [dir] Know two sharp exceptions. First, someone who is [ti2] only a director. [d1] If she sits [d1b] only on Grizzly Tech's board [d2] with [d2b] no management role, [d3] her personal return is [d3b] allowed under PCAOB rules. [aff] Second, [af] an oversight role only at an affiliate. Personal tax work is allowed if [a1] the affiliate is [ti3] [a1b] not material to the group, [a2] or if [ti3b] another firm [a2b] audits that affiliate. [who] Test [ti4] four people at Grizzly Tech. [w1] Controller's spouse? [w1b] Prohibited as immediate family. [w2] Outside director? [w2b] Allowed under the director exception. [w3] CFO of a subsidiary audited by another firm? [w3b] Allowed under the affiliate exception. [w4] Plant manager? [w4b] Allowed, until a promotion changes her role.
+There's one more kind of tax work to worry about. It isn't for the company. It's for the people who run it. [s1] Sprint was a large American phone company. And its auditor was giving tax advice to [s0] the bosses, too. [s2] It suggested [s2b] tax shelters to the two top people, [s3] for [s3b] their own taxes, on their own stock options. Then the IRS started to look at them. [sb] In 2003, [s4] it all came out. [s5] Both of them [s5b] left the company. [s6] At the yearly meeting, [s6b] 38% of the shareholders voted against the auditor. And that fall, [s7] the audit committee [s7b] chose a new one. Think about it. [s9] How do you [s9b] question somebody's numbers, when you're also helping with that person's own taxes? [s8] In 2005, the PCAOB wrote [s8b] its tax rules.
 
-## The 180-day promotion exception (clock)
+## Whose tax return is out? (people)
 
 ```screen
-# What if the plant manager __@ti1 becomes controller__?
+# It's a __@e0* financial reporting oversight role__
+[left 38]
+image boss 1:1 w=470
+[right]
+big @e1 A job with __@e1b influence over the statements__
+list plain
+- @e2 The CEO, the CFO, __@e2b the controller__
+- @e3 Their husband or wife, // and __@e3b their dependents__, too
+- @e4 The PCAOB lets us do __@e4b=yellow no tax work // for them__, even if the committee agrees
+--- @wh
+# Who can come to us __@w0 for a tax return__?
+table Who? | Can we do it?
+- @w1 The controller's wife | __@w1b=yellow No__: immediate family
+- @w2 The manager of a factory | __@w2b* Yes__: no influence
+- @w3 Somebody who is only on the board | __@w3b* Yes__: __@w3c only a director__
+--- @sm
+# What about a small company __@sm1 that it owns__?
+[left 38]
+image warehouse 1:1 w=480
+[right]
+big @w4 That company's CFO wants a tax return
+list
+- (v@w4b) @w4b Yes, if the small company // __@w4c* is not material__ to the whole group
+- (v@w5) @w5 Yes, if __@w5b* another firm audits__ it
+- (x@w6) @w6 No, if __@w6b=yellow neither one is true__
+```
+
+The rule is about people in [e0] a financial reporting oversight role. [e1] That's a job with [e1b] influence over the statements. [e2] The CEO has one. So do the CFO and [e2b] the controller. [e3] And it covers their husband or wife, and [e3b] their dependents. [e4] The PCAOB lets us do [e4b] no tax work for them, even if the committee agrees. So who can come to us [wh] [w0] for a tax return? [w1] The controller's wife? [w1b] No. She's immediate family. [w2] The manager of a factory? [w2b] Yes. That job has no influence over the statements. [w3] What about somebody who sits on the board, and does nothing else there? [w3b] Yes. There's an exception for people who are [w3c] only directors. [sm] There's one more exception. Say that Grizzly Tech owns [sm1] a small company. [w4] And that company's CFO wants help with a tax return. [w4b] We can do it if the small company [w4c] isn't material to the whole group. [w5] We can also do it if [w5b] another firm audits the small company. [w6] If [w6b] neither one is true, the answer's no.
+
+## The new CFO (clock)
+
+```screen
+# Somebody gets __@k0 a new job__
 [left 38]
 image signing 1:1 w=480
 [right]
-big @pr A promotion changes the role
+big @k1 Meet Ruth
 list plain
-- @p1 Before March 1: plant manager // (personal return __@p1b allowed__)
-- @p2 On March 1: promoted to // __@p2b* controller__ (oversight role)
-- @p3 PCAOB gives a narrow __@p3b* 180-day__ // transition exception
+- @k2 We were already doing // __@k2b her own tax return__
+- @k3 On May 1, Grizzly Tech Corp. // __@k3b hires her as its CFO__
+- @k4 Do we have to __@k4b=yellow stop today__?
 --- @tl
-# Follow the __@ti2* 180-day clock__ in Year 2
+# The PCAOB gives us __@l0* 180 days__
 timeline 0..260 pad=0
-- @t1 14 w=220 __@t1b Jan 15__ ;; Signed
-- @t2 40 ^ w=260 __@t2b Feb 10__ ;; In process
-- @t3 59 w=240 __@t3b March 1__ ;; Controller
-- @t4 239 w=220 __@t4b* Aug 28__ ;; Last day
-- @t5 span gray 14..59 We start
-- @t6 span green 59..239 __@t6b* 180 days__ to finish
---- @ip
-# Two tests to use the __@ti3 180-day__ rule
-stairs
-- @q1 Was the return // in process first? | @q1n No > Impairs independence
-- @q2 Finished within // 180 days? | @q2n No > Impairs independence
-- @q3 (end) Allowed for // that return only
-- @q4 (note) Signed and begun
---- @mt
-# Compare __@ti4 three timing traps__
-table Return for controller hired March 1 | PCAOB ruling
-- @m1 Signed Jan 15, begun Feb 10, done July 10 | __@m1b* Allowed__
-- @m2 Talked Feb, signed March 15, done July 10 | __@m2b=yellow* Prohibited__ (not in process)
-- @m3 Signed Jan 15, begun Feb 10, done Oct 5 | __@m3b=yellow* Prohibited__ (past Aug 28)
---- @nx
-# What about __@ti5=yellow next year's return__?
-[left 38]
-image missed-date 1:1 w=480
-[right]
-big @n0 One-time exception only
-list
-- (x@n1) @n1 Covers __@n1b only__ the return already in process
-- (x@n2) @n2 __@n2b=yellow* No new tax work__ while in the oversight role
-- (x@n3) @n3 Same ban applies to __@n3b immediate family__
+- @l1 14 w=240 April 1 ;; __@l1b She signs__
+- @l2 44 ^ w=300 April 20 ;; __@l2b We start__
+- @l3 62 w=220 May 1 ;; New CFO
+- @l4 240 w=240 __@l4b* October 28__ ;; The last day
+- @l5 span green 62..240 180 days
+--- @th
+# Change __@h0 one date__, and it breaks
+table What happened | Can we finish it?
+- @h1 Signed April 1, started April 20, done October 10 | __@h1b* Yes__
+- @h2 We talked in April, and she signed May 12 | __@h2b=yellow No__: too late to start
+- @h3 Signed April 1, started April 20, done November 9 | __@h3b=yellow No__: after October 28
+text @h4 And next year's return? __@h4b=yellow No__, she is the CFO now
 ```
 
-What if that plant manager [ti1] becomes controller? [pr] A hire or promotion turns an allowed client into a restricted one. [p1] Before March 1, her return was [p1b] allowed. [p2] On March 1, she becomes [p2b] controller. [p3] So work underway does not stop overnight, the PCAOB allows a [p3b] 180-day transition exception. [tl] Put [ti2] the 180-day clock on a timeline in Year 2. [t1] On [t1b] January 15, the letter is signed. [t2] On [t2b] February 10, work begins. [t5] We are already started before the move. [t3] On [t3b] March 1, she becomes controller. [t6] We get [t6b] 180 days to finish, [t4] ending [t4b] August 28. [ip] Pass two tests to use the [ti3] 180-day rule. [q1] First, was it in process before the promotion? [q1n] If not, independence is impaired. [q4] In process means letter signed and substantive work begun, not mere fee talks. [q2] Second, is it finished within 180 days? [q2n] Missing that deadline impairs independence. [q3] Pass both, and you finish that return only. [mt] Compare [ti4] three timing traps for a March 1 hire. [m1] Signed January 15, started February 10, done July 10: [m1b] allowed. [m2] Talked in February, signed March 15: [m2b] prohibited, not in process. [m3] Started in February, finished October 5: [m3b] prohibited, past August 28. [nx] And what about [ti5] next year's return? [n0] Never. [n1] The exception covers [n1b] only the return already in process. [n2] You take [n2b] no new tax work while she holds the role, [n3] or for her [n3b] immediate family.
+But people change jobs. [k0] What happens then? [k1] This is Ruth. [k2] We were already working on [k2b] her own tax return. Then, on May 1, [k3] Grizzly Tech [k3b] hires her as its CFO. [k4] Do we have to [k4b] stop today? No. [tl] The PCAOB gives us [l0] 180 days to finish. [l1] On April 1, [l1b] she signed our letter. [l2] On April 20, [l2b] we started the real work. So the job was already in process [l3] when she became the CFO. [l5] Count 180 days from there, [l4] and our last day is [l4b] October 28. [th] But change [h0] one date, and it breaks. [h1] We finish on October 10? [h1b] Yes. That's in time. [h2] What if we only talked about it in April, and she signed on May 12? [h2b] No. Talking isn't enough. She has to have signed, and we have to have started. [h3] And what if we finish on November 9? [h3b] No. That's after October 28. [h4] How about next year's return? [h4b] No, because she's the CFO now.
 
-## What the audit committee must see (approval)
+## What the committee hears (committee)
 
 ```screen
-# Before tax work starts: __@ti1 three PCAOB steps__
+# Before the committee can __@m0 agree to tax work__
 svg h=420
-<trail y="290" stops="a1 260, a2 790, a3 1320" />
-<g data-at="a1"><picture name="letter-desk" x="260" y="230" width="230" height="210" /><text x="260" y="362" text-anchor="middle" hl="a1b*">1. Write scope &amp; fees</text></g>
-<g data-at="a2"><picture name="board" x="790" y="230" width="230" height="210" /><text x="790" y="362" text-anchor="middle" hl="a2b*">2. Discuss effects</text></g>
-<g data-at="a3"><picture name="notes" x="1320" y="230" width="230" height="210" /><text x="1320" y="362" text-anchor="middle" hl="a3b*">3. Document it</text></g>
-text @a4 Only then may the audit committee __@a4b* preapprove__ the tax service
---- @dc
-# Inside the __@ti2 written tax disclosure__
+<trail y="200" stops="m1 260, m3 840, m5 1420" />
+<picture name="letter-desk" x="260" y="200" width="250" height="230" data-at="m1" />
+<text x="260" y="375" text-anchor="middle" data-at="m1" hl="m2">Write it down</text>
+<picture name="board" x="840" y="200" width="280" height="230" data-at="m3" />
+<text x="840" y="375" text-anchor="middle" data-at="m3" hl="m4">Talk about it</text>
+<picture name="notes" x="1420" y="200" width="230" height="230" data-at="m5" />
+<text x="1420" y="375" text-anchor="middle" data-at="m5" hl="m6*">Keep a record</text>
+--- @wr
+# What do we __@n0 put in writing__?
+table | Tax work | Internal control work
+- @n1 What the work is | __@n1b Yes__ | __@n1c Yes__
+- @n2 The fee | __@n2b* Yes__ | __@n2c=yellow No__
+- @n3 Side deals, such as a fee for a referral | __@n3b* Yes__ | __@n3c=yellow No__
+small @n5 Both of them have __@n5b the same three steps__
+--- @yr
+# And the audit itself has __@y0 a letter__
 [left 38]
 image letter 1:1 w=480
 [right]
-doc Preapproval package ;; Grizzly Tech Corp.
-- @d1 Scope | __@d1b Corporate tax return__
-- @d2 Fee structure | __@d2b* $120,000 fixed fee__
-- @d3 Other terms | __@d3b Any fee or referral__ terms
-text @d4 Must reach the committee __@d4b* before__ preapproval
---- @ic
-# Compare __@ti3 tax services__ vs. __@ti3b ICFR__ services
-table PCAOB preapproval requirement | Tax services | ICFR nonaudit services
-- @i1 Written description of scope | __@i1b Yes__ | __@i1c Yes__
-- @i2 Written fee structure | __@i2b* Yes__ | __@i2c=yellow* Not required__
-- @i3 Discuss independence effects | __@i3b Yes__ | __@i3c Yes__
-- @i4 Document the discussion | __@i4b Yes__ | __@i4c Yes__
-small @i1 ICFR: internal control over financial reporting
---- @an
-# PCAOB __@ti4 yearly independence__ letters
-cards h=230
-- @n1 ![handshake] __@n1b* Before accepting__ ;; Initial audit: list // independence __@n1c relationships__
-- @n2 ![calendar] __@n2b* At least annually__ ;; Update list and // __@n2c discuss effects__
-- @n3 ![report] __@n3b* Annual affirmation__ ;; Confirm in writing // that firm is independent
---- @dl
-# Who may __@ti5 preapprove__ services?
-buckets h=190
-- @l1 ![board] Allowed to preapprove
-  - @l1a The full __@l1b audit committee__
-  - @l1c One or more __@l1d* committee members__
-- @l2 ![boss] Never allowed
-  - @l2a __@l2b=yellow* Management__ (CEO or CFO)
-  - @l2c Even with a __@l2c2 later report__ to the board
-text @l2d Narrow de minimis exception: up to __@l2e* 5%__ of total fees, if __@l2f promptly approved__
+big @y1 Before we take the job, // and __@y1b* every year__ after that
+list plain
+- @y2 We list anything that // could __@y2b hurt our independence__
+- @y3 We __@y3b talk about it__ with the committee
+- @y4 Every year, we write // that we __@y4b* are independent__
 ```
 
-Now look at approval in advance. [ti1] Before an audit committee preapproves a tax service, the firm takes three PCAOB steps. [a1] First, describe the [a1b] scope and fee structure in writing. [a2] Second, [a2b] discuss how it could affect independence. [a3] Third, [a3b] document that discussion. [a4] Only then may the committee [a4b] preapprove the work. [dc] Look inside [ti2] the written tax package for Grizzly Tech. [d1] Scope: [d1b] corporate tax return. [d2] Fee structure: [d2b] $120,000 fixed. [d3] Plus [d3b] any side fee or referral terms. [d4] All of it arrives [d4b] before preapproval. [ic] Catch the exam contrast between [ti3] tax services and nonaudit services for [ti3b] ICFR, internal control over financial reporting. [i1] Written scope: [i1b] yes for tax, [i1c] yes for ICFR. [i2] Written fee structure? [i2b] Yes for tax, [i2c] not required for ICFR. [i3] Independence discussion: [i3b] yes and [i3c] yes. [i4] Document it: [i4b] yes and [i4c] yes. [an] PCAOB rules also mandate [ti4] yearly independence letters. [n1] [n1b] Before accepting an initial audit, list every [n1c] relationship with the issuer or oversight personnel that could affect independence. [n2] [n2b] At least annually after that, update the list, [n2c] discuss the effects, and document the talk. [n3] And add a written [n3b] annual affirmation of independence. [dl] Finally, who may [ti5] preapprove services? [l1] Either [l1a] the full [l1b] audit committee [l1c] or one or more [l1d] committee members who report back. [l2] Never [l2a] [l2b] management, [l2c] even if management promises a [l2c2] later report. [l2d] Only a narrow de minimis exception up to [l2e] 5% of total fees excuses unrecognized nonaudit work, if [l2f] promptly approved before audit completion.
+Back to Grizzly Tech's audit committee. Before it can [m0] agree to tax work, we take three steps. [m1] First, we [m2] describe the work in writing. [m3] Second, we [m4] talk with them about it. Could this job hurt our independence? [m5] And third, we [m6] keep a record of that talk. [wr] So what do we [n0] put in writing? [n1] For tax work, we say [n1b] what the work is, [n2] and [n2b] what it costs. [n3] We also say if there's a side deal, like [n3b] a fee for sending the client to somebody. What about work on the company's internal control? [n5] It has [n5b] the same three steps, but only [n1c] the work itself has to be in writing. [n2c] The fee doesn't, [n3c] and neither do side deals. [yr] There's also [y0] a letter about the audit itself. [y1] We send it before we take the job, and [y1b] every year after that. [y2] We list anything that [y2b] could hurt our independence, like an old partner of ours who works there now. [y3] We [y3b] talk about it with the committee. [y4] And every year, we write that we [y4b] are independent.
 
-## PCAOB integrity under EI 1000 (integrity)
+## A rule about honesty (honest)
 
 ```screen
-# Who does PCAOB __@ti1* EI 1000__ bind?
+# __@a0* EI 1000__ is the PCAOB's rule about honesty
 [left 38]
-image team 1:1 w=480
+image scale 1:1 w=470
 [right]
-big @e0 EI 1000: Integrity and Objectivity
-list
-- (v@e1) @e1 Every __@e1b* registered public accounting firm__
-- (v@e2) @e2 Every __@e2b* associated person__ ;; Partners, officers, // employees on PCAOB work
-- (v@e3) @e3 Applies __@e3b* even if not an AICPA member__
---- @bn
-# What __@ti2* EI 1000__ explicitly prohibits
-cards h=240
-- @b1 ![workpaper-review-notes] __@b1b=yellow* Misrepresenting facts__ ;; Knowingly or __@b1c=yellow* recklessly__, // including __@b1d=yellow* material omissions__
-- @b2 ![boss] __@b2b=yellow* Subordinating judgment__ ;; To client management // or __@b2c* someone inside the firm__
-text @b3 Must also remain free of __@b3b conflicts of interest__
---- @om
-# A silent omission still __@ti3=yellow breaks EI 1000__
-[left 38]
-image contract 1:1 w=480
-[right]
-doc Audit committee slides ;; Grizzly Tech Corp.
-- @m1 Topic | Year 2 audit findings
-- @m2 Omitted | __@m2b=yellow $600,000 revenue dispute__
-- @m3 Motive | Avoid delaying the filing
-text @m4 Recklessly leaving out a __@m4b* material fact__ // violates EI 1000 without an outright lie
---- @hn
-# What does __@ti4 not__ violate EI 1000?
-[left 38]
-image scale 1:1 w=480
-[right]
-big @h0 Honest professional judgment
-list
-- (v@h1) @h1 Reasonable differences on // __@h1b complex estimates__
-- (v@h2) @h2 Raising or debating // __@h2b audit adjustments__
-text @h3 Backed by __@h3b sufficient appropriate evidence__
---- @qc
-# Paired with firm-level __@ti5* QC 1000__
-[left 38]
-image second-partner-review 1:1 w=480
-[right]
-big @q0 A Firm's System of Quality Control
+big @a1 Integrity and Objectivity
 list plain
-- @q1 Registered firms build __@q1b quality objectives__, // policies, and procedures
-- @q2 Designed to support __@q2b* ethics__ // and __@q2c* independence__ compliance
+- @a2 New since __@a2b December 15, 2026__
+- @a3 For the __@a3b firm__, and for // __@a3c everybody on its public audits__
+- @a4 Be honest, be fair, // and __@a4b make up your own mind__
+--- @jo
+# Jonas __@b0=yellow leaves something out__
+doc Slides for the audit committee ;; Grizzly Tech Corp., Year 2
+- @b1 What we tested | __@b1b Sales, cash, inventory__
+- @b2 What we found | __@b2b Two small mistakes__
+text @b3 Not on the slides: a __@b3b=yellow* $600,000 fight about sales__
+--- @tr
+# Every word is true. Is it __@tr1 honest__?
+[left 38]
+image eraser 1:1 w=480
+[right]
+big @b4 No, it __@b4b=yellow* misleads the committee__
+list plain
+- @b5 They would want to know // about __@b5b $600,000__
+- @b6 Leaving it out can be // as bad as __@b6b=yellow saying something false__
+--- @kn
+# How can you __@x0=yellow break it__?
+buckets h=200
+- @x1 ![signing] __@x1+0.2 Knowingly__
+  - @x2 You sign a paper // that you know __@x2b=yellow is wrong__
+- @x3 ![covered-eyes] __@x3+0.2 Recklessly__
+  - @x4 You see that it may be wrong, // and you __@x4b=yellow don't check__
+text @x5 Could you fix it, and you don't? __@x5b=yellow* That breaks it, too__
+--- @hi
+# What if __@q0 Jonas's boss__ told him to leave it out?
+list numbers
+- @q1 He __@q1b checks the rules__
+- @q2 He tells __@q2b* somebody higher__ in the firm ;; And he __@q2c writes it down__
+- @q3 Does he have to __@q3b tell somebody outside__?
+- @q4 Does he __@q4b still want to work there__?
 ```
 
-Finally, the PCAOB has its own ethics standard on integrity and objectivity: [ti1] {EI|E I} 1000. [e0] Who must follow {EI|E I} 1000? [e1] Every [e1b] registered public accounting firm, [e2] and every [e2b] associated person: partners, officers, and employees on issuer or broker-dealer engagements. [e3] It applies [e3b] even if an individual is not an AICPA member. [bn] Look at what [ti2] {EI|E I} 1000 explicitly prohibits. [b1] First, [b1b] misrepresenting facts knowingly or [b1c] recklessly, which expressly includes [b1d] material omissions. [b2] Second, [b2b] subordinating judgment to client management or to [b2c] someone inside the firm. [b3] Everyone must stay free of [b3b] conflicts of interest. [om] See how silence [ti3] breaks {EI|E I} 1000 at Grizzly Tech. [m1] A senior manager builds the Year 2 audit committee slides. [m2] She omits a [m2b] $600,000 revenue disagreement [m3] to avoid delaying the filing, without checking if anyone else reported it. [m4] Recklessly omitting a [m4b] material fact violates {EI|E I} 1000 with no outright lie. [hn] Keep clear what does [ti4] not break {EI|E I} 1000. [h0] Honest professional judgment is never a violation: [h1] reasonable differences on [h1b] complex estimates, [h2] or debating [h2b] audit adjustments with management, [h3] when backed by [h3b] evidence. [qc] And remember how {EI|E I} 1000 pairs with [ti5] QC 1000, [q0] the firm's system of quality control. [q1] Every registered firm maintains [q1b] quality objectives, policies, and procedures [q2] supporting [q2b] ethics and [q2c] independence compliance across the firm.
+The last thing that the PCAOB adds is a rule about honesty. [a0] It's called {EI|E I} 1000, [a1] and its title is Integrity and Objectivity. [a2] It's new since [a2b] December 15, 2026. [a3] It's for [a3b] the whole firm, and [a3c] everybody who works on its public audits. [a4] Be honest, be fair, and [a4b] make up your own mind. [jo] Here's how somebody breaks it. Jonas is a manager at our firm. He makes the slides for the audit committee. [b1] He says [b1b] what we tested, [b2] and [b2b] the two small mistakes that we found. [b3] But we've also had [b3b] a $600,000 fight with the CFO about sales. [b0] Jonas leaves it out, because he doesn't want to delay the report. [tr] Every word on his slides is true. So is he being [tr1] honest? [b4] No. He [b4b] misleads the committee. [b5] They'd want to know about [b5b] $600,000. [b6] And leaving something out can be just as bad as [b6b] saying something false. [kn] There are [x0] two ways to break this rule. [x1] One is knowingly. [x2] You sign something that [x2b] you know is wrong. [x3] The other is recklessly. [x4] You see that it may be wrong, and you [x4b] don't check. [x5] And if you have the power to correct a false paper, and you don't, [x5b] that breaks it, too. [hi] What if [q0] his boss told him to leave it out? [q1] Jonas [q1b] checks the rules first. [q2] If his boss is wrong, he goes to [q2b] somebody higher in the firm, [q2c] and he writes it down. [q3] If nobody fixes it, he asks if he has to [q3b] tell somebody outside, like the audit committee. [q4] And he asks if he [q4b] still wants to work there.
 
-## Six PCAOB rules to lock in (recap)
+## Before you go (recap)
 
 ```screen
 # What the PCAOB adds
 recap
-- @r1 :ban: Contingent fees | __@z1=yellow* Always banned__ for issuer clients
-- @r2 :shield: Aggressive tax deals | No confidential, listed, or __@z2* weak deals__
-- @r3 :users: Oversight returns | Barred for __@z3=yellow* executives__; directors OK
-- @r4 :clock: Promotion rule | __@z4* 180 days__ if already in process
-- @r5 :file-text: Advance approval | Tax: __@z5* scope & fees__; ICFR: scope
-- @r6 :scale: EI 1000 & QC 1000 | No __@z6=yellow* reckless omissions__ or yielding
+- @r1 :percent: The fee | __@r1b=yellow* Never a share__ of the result
+- @r2 :ban: Tax deals | Not listed, secret, or __@r2b* aggressive__
+- @r3 :user: Personal returns | Not for the people // __@r3b* over the statements__
+- @r4 :clock: A new CFO | __@r4b* 180 days__, if the work had begun
+- @r5 :mail: The committee | Write it, talk about it, __@r5b* keep a record__
+- @r6 :scale: EI 1000 | No __@r6b* misleading__, even by leaving out
 ```
 
-Let's review all six PCAOB rules. [r1] Contingent fees are [z1] always banned for issuer audit clients. [r2] Aggressive tax deals are barred if confidential, listed, or firm-recommended [z2] below more-likely-than-not. [r3] Personal returns are barred for [z3] oversight executives and immediate family, with an exception for outside directors and certain affiliates. [r4] After a promotion into an oversight role, you get [z4] 180 days to finish only if already in process. [r5] Before preapproval, tax work requires [z5] written scope and fees plus documented discussion, while ICFR omits fee structure. [r6] And under {EI|E I} 1000 and QC 1000, firms and associated persons cannot make [z6] reckless omissions or subordinate judgment.
+So here's what the PCAOB adds. [r1] Our fee is [r1b] never a share of the result. [r2] We stay away from tax deals that are listed, secret, or [r2b] aggressive. [r3] We don't do personal tax work for the people with influence [r3b] over the statements, or their families. [r4] If somebody's new in that job, we have [r4b] 180 days to finish work that had already begun. [r5] Before the committee agrees to tax work, we write it, talk about it, and [r5b] keep a record. [r6] And we don't [r6b] mislead anybody, even by leaving something out.
 
 ## Where to go next (outro)
 
-[links] For public companies, getting audit committee approval is only half the test; the service and the people behind it still have to clear the PCAOB's rules. [next] Next, we leave public companies behind and check independence in government audits under the Yellow Book and benefit plan audits under ERISA.
+[links] Most of this comes down to one thing. The people who read the audit have to be able to trust us. [next] Next, we'll leave public companies. We'll audit a county, and then a company's savings plan, and see whose independence rules we follow there.

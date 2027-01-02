@@ -77,32 +77,32 @@ The key evidence for steps 3 and 4 is a **cutoff bank statement**: a statement c
 
 The cutoff bank statement also supports a test in the other direction. The auditor compares the checks dated on or before year-end that cleared on the cutoff statement with the list of outstanding checks. A check that cleared but is missing from the list means outstanding checks were understated, which inflates the adjusted bank balance. Leaving checks off the list is a classic way for an employee who prepares the reconciliation to hide a cash shortage, and tracing only the checks on the list will never find it.
 
-Say that a client's list of outstanding checks has only checks 5098 and 5105 on it. Both cleared in January, so the test from the list to the bank finds nothing wrong. Check 5102, for \$9,640, is dated December 27 and also cleared in January. Only the test from the bank to the list finds it.
+Say that the list of outstanding checks at Grizzly Kayaks Inc. has checks 201 and 204 on it. Both cleared in January, so the test from the list to the bank finds nothing wrong. Check 203, for \$8,000, is dated December 24 and also cleared in January. Only the test from the bank to the list finds it.
 
 ```drawing
 id: FIG-AUD-00255
-# Only the test that starts at the bank finds check 5102
-text: Two papers side by side. The client's list of outstanding checks has check 5098 for $6,830 and check 5105 for $11,920, and both are on the cutoff bank statement too. The bank statement also shows check 5102 for $9,640, a December check that is not on the client's list.
+# Only the test that starts at the bank finds check 203
+text: Two papers side by side. The client's list of outstanding checks has check 201 for $6,000 and check 204 for $9,000, and both are on the cutoff bank statement too. The bank statement also shows check 203 for $8,000, a December check that is not on the client's list.
 slide: aud/10.2/checks/2
 svg h=430 w=1680
 <rect x="4" y="4" width="600" height="410" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="1076" y="4" width="600" height="410" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="44" y="70" font-weight="500">The client's list</text><path class="gr" d="M44 104H564" />
 <text x="1116" y="70" font-weight="500">Cutoff bank statement</text><path class="gr" d="M1116 104H1636" />
-<text x="44" y="180">5098</text><text x="564" y="180" text-anchor="end">$6,830</text>
-<text x="44" y="360">5105</text><text x="564" y="360" text-anchor="end">$11,920</text>
-<text x="1116" y="180">5098</text><text x="1636" y="180" text-anchor="end">$6,830</text>
-<text x="1116" y="270">5102</text><text x="1636" y="270" text-anchor="end">$9,640</text>
-<text x="1116" y="360">5105</text><text x="1636" y="360" text-anchor="end">$11,920</text>
+<text x="44" y="180">201</text><text x="564" y="180" text-anchor="end">$6,000</text>
+<text x="44" y="360">204</text><text x="564" y="360" text-anchor="end">$9,000</text>
+<text x="1116" y="180">201</text><text x="1636" y="180" text-anchor="end">$6,000</text>
+<text x="1116" y="270">203</text><text x="1636" y="270" text-anchor="end">$8,000</text>
+<text x="1116" y="360">204</text><text x="1636" y="360" text-anchor="end">$9,000</text>
 <pointer from="640 168" to="1040 168" class="dark" bend="0" />
 <pointer from="640 348" to="1040 348" class="dark" bend="0" />
 <pointer from="1040 258" to="640 258" class="green" bend="0" />
 <text x="564" y="270" text-anchor="end" style="fill:var(--quiet)">Not on the list</text>
 [phone]
 table Check | On the list | At the bank
-- 5098, $6,830 | Yes | Yes
-- 5102, $9,640 | __=yellow No__ | Yes
-- 5105, $11,920 | Yes | Yes
+- 201, $6,000 | Yes | Yes
+- 203, $8,000 | __=yellow No__ | Yes
+- 204, $9,000 | Yes | Yes
 ```
 
 **Example.** Kodiak Partners' December 31 bank reconciliation shows a balance per bank of \$425,000, outstanding checks of \$42,000, and a deposit in transit of \$15,000. The auditor agrees \$425,000 to the bank confirmation and recalculates: \$425,000 - \$42,000 + \$15,000 = \$398,000, which agrees with the general ledger. Using the cutoff bank statement through January 10, the auditor confirms that the outstanding checks cleared and that the bank recorded the \$15,000 deposit on January 2.
@@ -131,6 +131,23 @@ Bear Co.'s cashier, who prepares the bank reconciliation, may have concealed a t
 Understating outstanding checks raises the adjusted bank balance so that it agrees with a book balance that includes cash the cashier has taken. To detect it, the auditor starts from evidence outside the reconciliation, the checks dated on or before year-end that cleared on the cutoff bank statement, and compares them with the list of outstanding checks. The cutoff statement comes directly from the bank, so the cashier cannot alter it. Tracing the listed checks tests the other direction and would not find the omitted ones.
 
 </MultipleChoice>
+
+### Reconciling Items That Need an Entry {/* #reconciling-items-that-need-an-entry */}
+
+A reconciling item can be real and still need an entry. For each one, ask which side has to catch up. When the bank is behind, as with a deposit in transit or an outstanding check, the books are already right and nothing is recorded. When the books are behind, as with a customer's check that the bank returned or a bank fee, cash is misstated until the client records the item, so the auditor proposes an entry.
+
+A deposit in transit is real only if the company had the money by year-end. An old outstanding check needs a question, not a guess: the payee may have lost it and still be owed, or the payment may never have been owed at all.
+
+**Example.** Grizzly Kayaks Inc.'s reconciliation starts at a bank balance of \$160,000 and ends at the book balance of \$178,000. The auditor tests each line:
+
+| Item on the client's reconciliation | Amount | What the auditor finds |
+|---|---:|---|
+| Deposit 1 | \$12,000 | Checks received on December 31, at the bank on January 2: a real deposit in transit |
+| Deposit 2 | 20,000 | Store sales of January 3 to 8, recorded in December: not cash at year-end |
+| Outstanding checks | (17,000) | Real, but an \$8,000 December check was left off the list, and so was a \$10,000 check for a transfer to another account |
+| Customer's returned check | 3,000 | Real, but the books have not recorded it |
+
+The auditor builds the year-end balance from the bank's number: \$160,000 + \$12,000 - \$35,000 of checks = **\$137,000**. Entries for deposit 2, the returned check, and the transfer, which was recorded in January, bring the books down by \$33,000 to \$145,000. The last \$8,000, the amount of the omitted check, is still unexplained. One bookkeeper opens the bank statements, records the cash, and prepares the reconciliation, and nobody reviews it, so the auditor treats the difference as a possible shortage and reports it to a level of management above the bookkeeper.
 
 ### Proof of Cash {/* #proof-of-cash */}
 
@@ -227,6 +244,8 @@ doc Postings to customer accounts ;; The same day
 - (total) Total | $1,200
 ```
 
+Two more controls matter here. An employee who can also write off accounts can end the chain by writing off the \$1,000 as a bad debt, and the theft is hidden for good. So someone who handles neither cash nor customer records, often the treasurer, should approve write-offs. And because lapping needs a new payment to cover the last one, it comes apart when the employee is away. A **mandatory vacation**, during which someone else does the job, does not prevent lapping, but it often brings it to light.
+
 <MultipleChoice id="MCQ-AUD-00663">
 
 At Panda Industries, the same employee opens the mail, prepares the daily deposit, and posts customer payments to the accounts receivable subsidiary ledger. The auditor is concerned that the employee may be stealing customer payments and covering the shortage with later payments from other customers. Which of the following procedures would most likely detect this scheme?
@@ -299,6 +318,8 @@ The auditor's main tool is a **bank transfer schedule**, which lists every trans
 Transfer #2 is the warning sign. Bear Co. recorded the deposit in Bank B on December 31 but did not record the matching disbursement from Bank A until January 3, so the transferred amount is counted twice in year-end cash.
 
 The opposite pattern, a disbursement recorded in December and the matching receipt in January, leaves the transferred cash out of both accounts at year-end and understates cash. That is a cutoff error the auditor would ask the client to correct, but it is not the double counting that kiting relies on.
+
+A client that is hiding a kite can leave it off a schedule that it prepares. So the auditor also starts from the bank statements: for each check between the company's own accounts that the bank paid in the first days of January, the auditor looks up both book dates, to see that the receipt and the disbursement are in the same year.
 
 ```drawing
 id: FIG-AUD-00258

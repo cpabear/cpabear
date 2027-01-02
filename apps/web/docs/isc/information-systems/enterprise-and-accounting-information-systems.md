@@ -85,6 +85,28 @@ Integration is the strength of an ERP system: one entry updates every module it 
 
 </MultipleChoice>
 
+#### Following One Wrong Price {/* #following-one-wrong-price */}
+
+<Picture name="tent-count" />
+
+Because the modules share their records, they agree with one another even when they are wrong.
+
+**Example:** Grizzly Inc. sells a tent for \$250 that costs it \$150. Polar Inc. orders 40, and a clerk types a price of \$205.
+
+| Module | What It Shows | What It Should Show |
+|---|---:|---:|
+| Sales | 40 at \$205 | 40 at \$250 |
+| Inventory | 40 tents, cost of \$6,000 | 40 tents, cost of \$6,000 |
+| Receivables | \$8,200 | \$10,000 |
+| General ledger, sales | \$8,200 | \$10,000 |
+| Management accounting, margin | \$2,200 | \$4,000 |
+
+Inventory is right, because it counts tents and does not use the selling price. The other four are wrong, and nothing looks strange: the order, the invoice, and the ledger all say \$8,200, and the debits equal the credits. Comparing one module with another would not find the error, since each is a copy of the same mistake. Only something outside the order, such as the approved price list, would.
+
+That is why the control belongs at the front, before the order is saved. The system looks up the price, so the clerk never types it, and a different price needs a manager's approval first.
+
+Once the sale is posted, Grizzly does not type over it. It reverses the \$8,200 entry and records a new one for \$10,000, so the [audit trail](#the-audit-trail) shows the mistake, the correction, and who made each.
+
 ### Master Data Controls {/* #master-data-controls */}
 
 <Picture name="address-card-master" />
@@ -343,6 +365,8 @@ An ERP system rarely works alone. It receives orders from e-commerce sites, send
 
 Every one of these connections is an **interface**, and interfaces are control points. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way. Typical interface controls include record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.
 
+**Example:** One evening, Grizzly Inc.'s online store reports that it sent 52 orders, for \$9,300, to the accounting system. The accounting system reports 51 orders, for \$9,050. The record counts show that one order was lost on the way, and the control totals show that it was worth \$250. Without the comparison, each system looks right on its own.
+
 <MultipleChoice id="MCQ-ISC-00034">
 
 Bear Co.'s website sends orders to its ERP system through an encrypted interface. Orders that fail edit checks wait in an error queue for a clerk to correct and resubmit, but nobody has reviewed the queue for three weeks, and it holds 140 orders. Which of the following is the most likely effect?
@@ -594,6 +618,10 @@ Input validation deserves special attention because errors are cheapest to stop 
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
+**Example:** Four time cards show 160 hours in all, and their employee numbers add up to 4,688. The clerk types one number as 1178 instead of 1187. After entry, there are still 4 cards and still 160 hours, but the employee numbers add up to 4,679. Only the hash total shows that somebody's hours are about to go to the wrong employee.
+
+A record that fails a check still has to be dealt with. It goes on an error list, somebody corrects it, and the corrected record goes through the same checks as a new one, since a correction can have a mistake of its own. If nobody works through the list, the record was not fixed but lost.
+
 ```drawing
 id: FIG-ISC-00012
 # One invoice, stopped by three different checks
@@ -771,6 +799,78 @@ The processing integrity criteria follow the flow of data. PI1.1 comes first: th
 
 </MultipleChoice>
 
+#### Testing One Service, Step by Step {/* #testing-one-service-step-by-step */}
+
+<Picture name="water-company" />
+
+Sun Bear Co. works out the water bills for 30 towns. Each town sends its meter readings every month, and Sun Bear bills every house at 1 cent a gallon. The towns cannot see inside Sun Bear's system, so they ask for a SOC 2® report that covers processing integrity. A control at each step answers one criterion:
+
+- **PI1.1:** Sun Bear tells every town to report in gallons. A reading of 1,000 gallons is a \$10 bill, but 1,000 cubic feet is about 7,500 gallons, a \$75 bill. The rule checks nothing. It says what a number means.
+- **PI1.2:** The system counts the readings that arrive and stops any house over 50,000 gallons.
+- **PI1.3:** The billing run stops if the count of bills worked out differs from the count of readings.
+- **PI1.4:** Before the bills go out at noon, the billing manager compares them with the readings and signs.
+- **PI1.5:** Only a few people can reach the stored files, and a log records what they do.
+
+The service auditor tests a program and a person differently. The count check is a program, so it is tested **once for each condition**, such as a file with the right count, one with a reading missing, and one with a reading too many. That is enough if changes to the program were controlled all period. The billing manager's comparison is done by a person, so the auditor picks a sample from the whole period, 25 days in this case, and repeats the comparison for each one.
+
+Suppose the work turns up three findings:
+
+| Finding | What It Is | Why |
+|---|---|---|
+| Three towns send paper, and the readings that a clerk types never pass through the limit check | Design deficiency | Working perfectly, the check would still miss three towns |
+| On two sampled days, the bills left at noon and the manager signed at 3:00 p.m. | Operating deviations | Done on time, the comparison would be enough |
+| For one sampled day, there is no record of the comparison | Operating deviation | Nothing shows that it was done |
+
+```drawing
+id: FIG-ISC-00793
+# The check never sees three of the towns
+text: The readings of 27 towns arrive as files and pass through the limit check on their way into the program. The readings of 3 towns arrive on paper, and a clerk types them straight into the program, past the check.
+slide: isc/1.8/limit/2
+svg h=560
+<circle cx="20" cy="70" r="12" fill="var(--green)" />
+<circle cx="54" cy="70" r="12" fill="var(--green)" />
+<circle cx="88" cy="70" r="12" fill="var(--green)" />
+<circle cx="122" cy="70" r="12" fill="var(--green)" />
+<circle cx="156" cy="70" r="12" fill="var(--green)" />
+<circle cx="190" cy="70" r="12" fill="var(--green)" />
+<circle cx="224" cy="70" r="12" fill="var(--green)" />
+<circle cx="258" cy="70" r="12" fill="var(--green)" />
+<circle cx="292" cy="70" r="12" fill="var(--green)" />
+<circle cx="20" cy="110" r="12" fill="var(--green)" />
+<circle cx="54" cy="110" r="12" fill="var(--green)" />
+<circle cx="88" cy="110" r="12" fill="var(--green)" />
+<circle cx="122" cy="110" r="12" fill="var(--green)" />
+<circle cx="156" cy="110" r="12" fill="var(--green)" />
+<circle cx="190" cy="110" r="12" fill="var(--green)" />
+<circle cx="224" cy="110" r="12" fill="var(--green)" />
+<circle cx="258" cy="110" r="12" fill="var(--green)" />
+<circle cx="292" cy="110" r="12" fill="var(--green)" />
+<circle cx="20" cy="150" r="12" fill="var(--green)" />
+<circle cx="54" cy="150" r="12" fill="var(--green)" />
+<circle cx="88" cy="150" r="12" fill="var(--green)" />
+<circle cx="122" cy="150" r="12" fill="var(--green)" />
+<circle cx="156" cy="150" r="12" fill="var(--green)" />
+<circle cx="190" cy="150" r="12" fill="var(--green)" />
+<circle cx="224" cy="150" r="12" fill="var(--green)" />
+<circle cx="258" cy="150" r="12" fill="var(--green)" />
+<circle cx="292" cy="150" r="12" fill="var(--green)" />
+<text x="0" y="216">27 towns: a file</text>
+<road y="110" from="340" to="540" class="green" /><picture name="min-max-gate" x="660" y="190" width="200" height="190" /><text x="660" y="256" text-anchor="middle" font-weight="500">Limit check</text><road y="110" from="780" to="1080" class="green" />
+<circle cx="20" cy="430" r="12" fill="var(--text)" />
+<circle cx="54" cy="430" r="12" fill="var(--text)" />
+<circle cx="88" cy="430" r="12" fill="var(--text)" />
+<text x="0" y="500">3 towns: paper</text>
+<road y="430" from="340" to="540" /><picture name="invoice-keying-clerk" x="660" y="500" width="190" height="180" /><text x="660" y="552" text-anchor="middle" font-weight="500">Typed by hand</text><road y="430" from="780" to="1080" />
+<text x="930" y="390" text-anchor="middle" font-weight="500">No check</text>
+<rect x="1110" y="0" width="440" height="556" fill="var(--tint)" /><text x="1330" y="290" text-anchor="middle" font-weight="500">The program</text>
+[phone]
+table The towns | Before the program
+- 27 send a file | The limit check
+- 3 send paper | __Nothing__
+```
+
+It does not matter that every bill turned out to be right on those days. The question is whether the control would have stopped a wrong one. The cause does matter. If the two late signatures came while the manager was away and nobody stepped in, they stay operating deviations. If the report that the manager needs is never ready before 2:00 p.m. on the last day of a month, nobody could do the comparison in time, and the finding becomes a **design deficiency**.
+
 ### Run-to-Run Totals and Sequence Checks {/* #run-to-run-totals-and-sequence-checks */}
 
 <Picture name="baton-relay-count" />
@@ -792,6 +892,8 @@ doc Run-to-run comparison ;; Hours in one week of Bear Co.'s payroll
 - Pay calculation opens, 309 cards | 12,440
 - (hl) Lost between the runs, 1 card | 40
 ```
+
+Records can go missing at any step that moves a file. In October 2020, [Public Health England reported](https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases) that 15,841 positive COVID-19 cases from September 25 to October 2 had been left out of its daily figures. Some of the files of test results were larger than the process that loaded them could take. The people who were tested still received their results, so the cases were not wrong, only missing from the count. Comparing the number of records sent with the number loaded is the kind of control that brings a gap like this to light.
 
 <MultipleChoice id="MCQ-ISC-00043">
 
@@ -984,6 +1086,30 @@ Kingfisher Industries processes Polar Inc.'s payroll. Its SOC 1® Type 2 report 
 Outsourcing can lower cost and bring in specialized skills, but the entity keeps responsibility for the outsourced process. It relies on the provider's SOC report to understand the provider's controls, and the report's conclusions hold only if the user entity performs the complementary user entity controls it lists. Polar should start reviewing the change reports each pay period, and its auditor would treat the missing review as a deficiency in Polar's own controls.
 
 </MultipleChoice>
+
+### One Gap, from Finding to Fix {/* #one-gap-from-finding-to-fix */}
+
+<Picture name="open-gate" />
+
+Reconciling a process and improving it are two halves of one job, and a single finding can run through both. At **Grizzly Inc.**, the manual says that one clerk enters each vendor bill and someone else pays it. A walkthrough shows that the ERP system lets the clerk who entered a bill pay it too, so a clerk could make up a bill and pay it.
+
+1. **Name it.** No one skipped a step, so this is not a deviation. The system was never set up to keep the two duties apart, so one clerk could do both even on a day when everything goes right. It is a **control gap**, a missing segregation of duties.
+2. **Ask who would catch it.** A [compensating control](../data-management/reconciling-and-improving-processes.md#compensating-controls) covers the same risk, is done by someone else, and is precise and frequent enough. The controller's weekly match of every payment to its bill qualifies. It makes the gap less serious, but the gap is still reported and still fixed.
+3. **Ask how often it happened.** The walkthrough followed one bill on one day. [Process mining](../data-management/reconciling-and-improving-processes.md#process-mining) reads the ERP system's event log for all 3,000 bills of the year and finds 42 that one clerk both entered and paid. Someone now inspects the support for those 42.
+4. **Close it in the system.** No good reason exists for one clerk to do both, so the system should **block** it rather than only [warn](../data-management/reconciling-and-improving-processes.md#blocking-and-warning-controls). A warning suits a case with real exceptions, such as two bills for the same amount on the same day, and then someone else reviews the warnings that were passed. To rely on the block all year, test that it works, and test the IT general controls over who can change it.
+5. **Count everything the fix brings.** An approval workflow that sends each bill to a second person costs \$30,000 to set up and \$5,000 a year. It saves 100 clerk hours a year at \$40, which does not even cover the fee. But Grizzly buys \$250,000 a month on terms of 2/10, net 30, and its approvals now take 16 days, too late for the 2% discount. With the workflow, it could pay 60% of its bills within 10 days.
+
+| | Clerk time only | With the discounts |
+|---|---:|---:|
+| Discounts: \$250,000 × 12 × 60% × 2% | | \$36,000 |
+| Clerk time: 100 hours × \$40 | \$4,000 | 4,000 |
+| Yearly fee | (5,000) | (5,000) |
+| **Net benefit a year** | **(\$1,000)** | **\$35,000** |
+| Three years | (\$3,000) | \$105,000 |
+| Setup cost | (30,000) | (30,000) |
+| **3-year net benefit** | **(\$33,000)** | **\$75,000** |
+
+Counted on clerk time alone, the fix looks like a loss. Count every benefit that comes from the change and can be estimated fairly, and count it for every option that would bring it.
 
 ---
 

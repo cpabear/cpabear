@@ -184,7 +184,7 @@ stack max=500000 Operating income: $110,000
 - green 71400 $71,400 ;; Net income
 ```
 
-Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal. The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
+Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal. That is also where the asset's depreciation went. The equipment that Bear sold above shows why the two belong together: Bear had charged \$30,000 of depreciation to operating expenses, but the equipment lost only \$25,000 of value (\$50,000 - \$25,000), so the \$5,000 gain corrects what operating income had been charged too much. The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
 
 <RealExample logos="exxonmobil, lululemon" title="One single-step statement, and one multiple-step">
 
@@ -462,6 +462,28 @@ stack max=1200000 Sales: $1,200,000
 
 Discontinued operations are reported **separately**, **net of tax**, **below** income from continuing operations, so that readers can see what the continuing business earned. This is one of the most heavily tested income statement topics.
 
+<RealExample logos="johnson-johnson" title="Profit nearly doubled, but the part that stayed earned less">
+
+In 2023, Johnson & Johnson separated its consumer health business, with brands such as Tylenol, Band-Aid, and Listerine, which is now a company of its own called Kenvue. Its [income statement](https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/R5.htm) for the year ends like this:
+
+```statement
+Johnson & Johnson
+Consolidated Statements of Earnings (Partial)
+Fiscal Years 2023 and 2022
+(In millions)
+
+| 2023 | 2022
+Net earnings from continuing operations | $13,326 | $16,370
+Net earnings from discontinued operations, net of tax | 21,827 | 1,571
+---
+Net earnings | $35,153 | $17,941
+===
+```
+
+Net earnings nearly doubled, but almost \$22 billion of them came from the business that was leaving, and \$21.0 billion of that was a one-time gain on the separation. The medicines and medical devices that Johnson & Johnson kept earned about \$13 billion, down from \$16 billion. A reader who wants to guess at the next year starts from that line.
+
+</RealExample>
+
 ### What Qualifies {/* #what-qualifies */}
 
 <Picture name="far/2.3/handover" />
@@ -498,6 +520,16 @@ svg h=322
 <many picture="shop" count="60" across="12" x="0" y="0" size="54" step="66" gone="60" />
 big __Discontinued operations__ ;; It leaves a whole line of business
 ```
+
+GAAP sets no percentage for a strategic shift. It is a judgment about the whole company, so the larger the company, the larger a disposal has to be.
+
+<RealExample logos="general-electric, walmart" title="Two businesses split off, and one sale that was not">
+
+General Electric once made jet engines, medical scanners, and power equipment. It separated GE HealthCare in January 2023 and GE Vernova, its power and wind business, in April 2024, and it kept the jet engines. Each was a major line of business, and GE reports the past results of both [as discontinued operations](https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/R11.htm). IBM did the same with Kyndryl, the unit that ran computer systems for other companies, [when it separated in 2021](https://www.sec.gov/Archives/edgar/data/51143/000155837022001584/R35.htm).
+
+Walmart agreed in October 2020 to sell Asda, its British supermarket chain, for \$9.4 billion. It recorded [a pretax loss of \$5.5 billion](https://www.sec.gov/Archives/edgar/data/104169/000010416921000033/R19.htm) on the sale among its other gains and losses, and its [income statement](https://www.sec.gov/Archives/edgar/data/104169/000010416921000033/R2.htm) for fiscal 2021 has no line for discontinued operations. Walmart does not explain why, but its revenue that year was \$559 billion, and it still sold groceries in the United States and many other countries.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00051">
 
@@ -839,6 +871,14 @@ Two additional presentation rules apply when a component qualifies as a disconti
 
 - **Balance sheet presentation:** When a discontinued component is classified as held for sale at the balance sheet date, the assets and liabilities of the disposal group are presented **separately** in the asset and liability sections of the balance sheet (for example, "Assets of discontinued operations" and "Liabilities of discontinued operations"). They are **never netted** into a single line item. Prior-period balance sheets presented comparatively also reclassify those assets and liabilities separately, and the major classes of assets and liabilities are disclosed either on the face of the balance sheet or in the notes.
 - **Earnings per share:** An entity required to report earnings per share (EPS) that reports discontinued operations must present per-share amounts for **income from continuing operations** and **net income** on the face of the income statement, and must present per-share amounts for **discontinued operations** either on the face of the income statement or in the notes (see [Earnings Per Share (EPS)](/textbooks/far/specialized-reporting/public-company-reporting#earnings-per-share-eps)).
+
+<RealExample logos="general-electric, johnson-johnson" title="The same split, on two more statements">
+
+General Electric's [balance sheet](https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/R4.htm) shows both sides of a business that was leaving. At the end of 2023, with GE Vernova still to go, it had \$47.9 billion of assets of discontinued operations and, on a separate line, \$39.2 billion of liabilities. A year later, after GE Vernova left, \$1.8 billion and \$1.3 billion remained.
+
+Johnson & Johnson's diluted earnings per share for 2023 were [\$13.72](https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/R5.htm), and its income statement shows the two parts: \$5.20 from continuing operations and \$8.52 from discontinued operations.
+
+</RealExample>
 
 ---
 
@@ -1489,6 +1529,109 @@ Bear Co.'s draft multiple-step income statement for Year 2 has four errors, none
 An item that moves from one line of the statement to another changes the subtotals between the two lines and leaves net income alone. Net income changes only when an amount is added, removed, or changed. The first three corrections move amounts that the draft already had. The fourth adds a tax benefit that the draft had left out, because discontinued operations are reported net of tax.
 
 </MultipleChoice>
+
+---
+
+## From a Trial Balance to an Income Statement {/* #from-a-trial-balance-to-an-income-statement */}
+
+<Picture name="camp-gear" />
+
+A trial balance gives the accounts in no useful order, and some of them do not belong on the income statement at all. Building the statement from it is a matter of asking two questions about each account: is it on this statement, and if so, above which subtotal?
+
+Grizzly Goods Co. sells camping gear and uses a periodic inventory system. In Year 2, it also sold its canoe rental business, which was a strategic shift with a major effect on its results. Its tax rate is 25%, and no income tax has been recorded yet. These are its accounts for Year 2, leaving out the ones that are plainly on the balance sheet, such as cash:
+
+| Account | Debit | Credit | Where it goes |
+|---|---:|---:|---|
+| Sales | | \$1,600,000 | Net sales |
+| Sales returns and allowances | \$45,000 | | Net sales |
+| Sales discounts | 15,000 | | Net sales |
+| Inventory, January 1 | 180,000 | | Cost of goods sold |
+| Purchases | 920,000 | | Cost of goods sold |
+| Freight-in | 35,000 | | Cost of goods sold |
+| Purchase returns | | 25,000 | Cost of goods sold |
+| Purchase discounts | | 10,000 | Cost of goods sold |
+| Selling expenses | 185,000 | | Operating |
+| Freight-out | 25,000 | | Operating, with selling expenses |
+| Office expenses | 140,000 | | Operating |
+| Flood loss | 40,000 | | Operating, before tax |
+| Gain on sale of truck | | 30,000 | Operating |
+| Interest and dividend income | | 30,000 | Below operating income |
+| Interest expense | 50,000 | | Below operating income |
+| Loss from canoe rentals | 60,000 | | Discontinued operations |
+| Gain on sale of canoe rentals | | 40,000 | Discontinued operations |
+| Dividends declared | 50,000 | | Retained earnings |
+| Customer deposits | | 32,000 | A liability |
+| Unrealized gain on available-for-sale bonds | | 24,000 | Other comprehensive income |
+
+The last three stay off the statement. Dividends are paid to the owners and are not a cost of earning anything, customer deposits are for orders that have not shipped, and the gain is on bonds that Grizzly still holds.
+
+One amount that the statement needs is not in the table. Under a periodic system, the inventory account still shows January 1, and the year-end figure comes from counting the shelves. The count on December 31 is \$220,000:
+
+- **Net purchases:** \$920,000 + \$35,000 - \$25,000 - \$10,000 = \$920,000.
+- **Goods available for sale:** \$180,000 + \$920,000 = \$1,100,000.
+- **Cost of goods sold:** \$1,100,000 - \$220,000 = **\$880,000**.
+
+Swapping the two inventories, which is easy to do when the old one is on the list, would make the cost \$960,000, or \$80,000 too high: twice the \$40,000 by which inventory grew.
+
+```statement
+Grizzly Goods Co.
+Income Statement
+Year Ended December 31, Year 2
+
+| Year 2
+Net sales | $1,540,000
+Cost of goods sold | 880,000
+---
+Gross profit | 660,000
+
+Operating expenses, gains, and losses:
+  Selling expenses | 210,000
+  Office expenses | 140,000
+  Loss from flood damage | 40,000
+  Gain on sale of truck | (30,000)
+---
+    Total | 360,000
+---
+Operating income | 300,000
+
+Other income (expense):
+  Interest and dividend income | 30,000
+  Interest expense | (50,000)
+---
+Income before income taxes | 280,000
+Income tax expense | 70,000
+---
+Income from continuing operations | 210,000
+
+Discontinued operations, net of tax:
+  Loss from canoe rentals | (45,000)
+  Gain on sale of canoe rentals | 30,000
+---
+Net income | $195,000
+===
+```
+
+A single-step statement of the same year would add up all the revenues and gains (\$1,540,000 + \$30,000 + \$30,000 = \$1,600,000), subtract all the expenses and losses (\$880,000 + \$210,000 + \$140,000 + \$40,000 + \$50,000 = \$1,320,000), and reach the same \$280,000 before income taxes. Income tax expense and the discontinued operations would still follow it.
+
+The bottom line is a poor test of whether each account went to the right place:
+
+```drawing
+id: FIG-FAR-01700
+# The right net income can hide a wrong line
+text: Four mistakes in Grizzly Goods Co.'s statement. Freight-out in cost of goods sold makes gross profit $25,000 too low, and the truck's gain shown with the interest makes operating income $30,000 too low, but net income is right both times. The canoe rentals' results shown before tax make net income $5,000 too low. The unrealized gain left in makes it $18,000 too high.
+slide: far/2.19/errs
+table The mistake | The wrong total | Net income
+- Freight-out in cost of goods sold | Gross profit, $25,000 too low | __Right__
+- Truck gain with the interest | Operating income, $30,000 too low | __Right__
+- Canoe rentals shown before tax | Discontinued operations | $5,000 too low
+- Unrealized gain left in | Income before taxes | $18,000 too high
+[phone]
+table The mistake | Net income
+- Freight-out in cost of goods sold | __Right__
+- Truck gain with the interest | __Right__
+- Canoe rentals shown before tax | $5,000 too low
+- Unrealized gain left in | $18,000 too high
+```
 
 ---
 

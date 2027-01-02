@@ -1,290 +1,238 @@
 ---
 number: 7.12
 title: Services, and sales // in disguise
-subtitle: Two transfers that Section 721 does not protect
+subtitle: Two deals with a partnership that are not tax-free
 bear: idea
 voice: Wren
 spoken: shine
-strip: Capital vs. profits | Partner pay | Disguised sales | Two-year clock
 links: Partnerships: the chapter, practice questions, and a simulation
 ---
 
-## Two transfers Section 721 skips (hook)
+## Three people, and no free ride (hook)
 
 ```screen
-# Section 721 protects __@ti1* property__, not everything
+# Two deals with a partnership __@ti1=yellow are not tax-free__
+buckets h=230
+- @a1 ![budget-blueprint-desk] __@a1b* Services__
+  - @a2 She brings her work, // and gets a part of the business
+- @a3 ![gift-or-sale-in-disguise] __@a3b* A sale in disguise__
+  - @a4 He puts in land, // and soon he gets cash
+--- @po
+# Polar Partners owns __@po1 a mountain lodge__
 [left 38]
-image handover 1:1 w=470
+image lodge 1:1 w=480
 [right]
-big @h0 Two common moves step // __@h0b* outside__ tax-free treatment
+big @b0 It is worth __@b0b $600,000__, with no debt
 list plain
-- @h1 Trading __@h1b services__ for a share // of existing capital
-- @h2 Pairing contributed property with // __@h2b related cash__ within two years
-- @h3 Both can trigger __@h3b=yellow* immediate tax__
---- @pair
-# __@ti2 Two traps__ inside Polar Partners
-cards h=225
-- @p1 ![partnership-basis-stepup] __@p1b Services for an interest__ ;; Capital share is // taxed at value
-- @p2 ![weigh-dates] __@p2b Disguised sale__ ;; Cash within 2 years // presumed a sale
---- @num
-# __@ti3 Start with__ Polar Partners today
-[left 38]
-image partners 4:3 w=480
-[right]
-big @n0 Existing partnership, __@n0b $0 liabilities__
-list plain
-- @n1 Inside basis of assets: __@n1b $240,000__
-- @n2 Fair market value: __@n2b $600,000__
-- @n3 Three people step up: __@n3b Maya, Leo, and Owen__
+- @b1 __@b1b Maya__ designed the new rooms
+- @b2 __@b2b Leo__ will run the place
+- @b3 __@b3b Owen__ has the land next door
 ```
 
-Section 721 lets partners contribute property tax-free, and nonliquidating cash distributions are normally tax-free up to outside basis. [h0] Yet [ti1] Section 721 covers property, not everything, and two common moves step [h0b] outside that shield. [h1] First, taking a share of existing partnership capital in exchange for [h1b] services. [h2] Second, contributing property and pulling out [h2b] related cash soon afterward in a disguised sale. [h3] Both can create [h3b] immediate taxable income when candidates expect zero tax. [pair] We will test [ti2] both traps inside Polar Partners. [p1] First, [p1b] services for an interest, where a capital interest is taxed today and a profits interest usually is not. [p2] Second, [p2b] a disguised sale, where cash inside two years recharacterizes a contribution into a taxable sale. [num] [ti3] Look at Polar Partners right before anyone joins. [n0] It has [n0b] zero liabilities. [n1] Its assets have an adjusted inside basis of [n1b] $240,000 [n2] and a fair market value of [n2b] $600,000. [n3] Today [n3b] Maya and Leo join for services, while Owen transfers land and wants cash. [title] We will contrast [capital] a capital interest with [profits] a profits interest, cover [pay] guaranteed payments and disguised fees, spot [disguised] a disguised sale, work [partial] a partial sale step by step, and test [window] how the two-year presumption clock flips the answer.
+When you put property into a partnership, it's usually tax-free. But [ti1] two deals aren't. [a1] The first is [a1b] services. [a2] Somebody brings her work, and she gets a part of the business for it. [a3] The second is [a3b] a sale in disguise. [a4] Somebody puts in land, and soon after that, he gets cash. [po] Let's see both of them in one place. Polar Partners owns [po1] a mountain lodge. [b0] It's worth [b0b] $600,000, and there's no debt. [b1] [b1b] Maya is an architect, and she designed the new rooms. [b2] [b2b] Leo will run the place. [b3] And [b3b] Owen has the land next door. All three want to be partners. [title] In this video, we'll see [cap] what Maya gets for her work, [pro] what Leo gets, [two] and why the tax is so different. Then we'll look at [pay] how a partner is paid later on. After that comes [plan] Owen's plan, [part] the math when only a part is a sale, and [clock] the two-year rule.
 
-## Capital interest for services (capital)
+## A share of what is there (cap)
 
 ```screen
-strip 1
-# A __@ti1* capital interest__ is taxed immediately
-[left 40]
-image partnership-basis-stepup 1:1 w=480
-[right]
-big @c0 Maya gets a vested __@c0b 25% capital // and profits interest__
-list plain
-- @c1 Received solely for __@c1b design services__
-- @c2 Services are __@c2b=yellow* not property__ under Section 721
-- @c3 Taxed today as __@c3b* ordinary income__
---- @liq
-# Use the __@ti2* liquidation test__ to measure it
+# Maya gets a quarter __@ca1 of everything that's there__
 [left 38]
-image scale 1:1 w=450
+image stake 1:1 w=450
 [right]
-big @l0 If Polar Partners liquidated // __@l0b right after Maya joined__
-eq @l1 25% × $600,000 | @l2 = __@l2b* $150,000__
-list plain
-- @l3 Maya reports __@l3b* $150,000 ordinary income__
-- @l4 Maya's starting outside basis: __@l4b* $150,000__
---- @traps
-# Three wrong answers candidates pick for __@ti3 Maya__
-table Candidate choice | Amount | Why it misses
-- @tr1 25% of $600,000 value | ((@tr1b $150,000)) | __@tr1c* Right: full capital share__
-- @tr2 25% of $240,000 basis | $60,000 | __@tr2b=yellow Ignores appreciation__
-- @tr3 25% of $360,000 gain | $90,000 | __@tr3b=yellow Leaves out basis__
-- @tr4 Tax-free under Section 721 | $0 | __@tr4b=yellow Services are not property__
+list
+- @c1 She paid with her work, // and __@c1b=yellow work isn't property__
+- @c2 So Section 721 __@c2b doesn't protect her__
+- @c3 It is called __@c3b* a capital interest__
+--- @wh
+# What if the lodge were __@wh1 sold today__?
+stack max=600000 Everything that Polar Partners has: $600,000
+- @d1 green 150000 __@d1b $150,000__ ;; Maya's 25%
+- @d2 gray 450000 __@d2b $450,000__ ;; The other partners
+text @d3 She has __@d3b* $150,000 of ordinary income__, // and __@d3c $150,000 of basis__
+--- @ot
+# Polar Partners __@ot1 paid for her work__
+list
+- @e1 For most work, it __@e1b deducts the $150,000__
+- @e2 She designed rooms, so it adds the $150,000 // to __@e2b* the cost of the building__
+--- @ve
+# What if she has to __@ve1 stay three years__ first?
+timeline 2026..2029 pad=60
+- @f1 2026 ^ She gets it ;; 2026
+- @f2 2029 ^ It is hers for good ;; 2029
+- @f3 span gray 2026..2029 No income yet
+text @f4 Then she has income __@f4b in 2029__, at the value on that day
+text @f5 Or she can choose __@f5b 2026__, if she tells the IRS within __@f5c* 30 days__
 ```
 
-Start with Maya. [c0] Polar Partners grants her a fully vested [c0b] 25% interest in capital and profits [c1] solely for [c1b] architectural design services she performed. [c2] Services are [c2b] not property under Section 721. Receiving [ti1] a capital interest for work is compensation, [c3] taxed immediately as [c3b] ordinary income. [liq] Measure it using [ti2] the liquidation test. [l0] If Polar Partners liquidated [l0b] the very moment Maya joined, she would collect [l1] 25% of its $600,000 fair market value, [l2] or [l2b] $150,000. [l3] So Maya reports [l3b] $150,000 of ordinary income today. [l4] Because she paid tax on that full amount, her starting outside basis is [l4b] $150,000, preventing double tax when Polar sells its assets or liquidates later. On Polar's side, the partnership deducts that $150,000 compensation expense, or capitalizes it if her design work created a long-lived asset like a building. [traps] Watch the distractors beside [ti3] Maya's $150,000. [tr1] [tr1b] $150,000 is [tr1c] right, measuring her full capital share at fair market value. [tr2] Using inside basis gives $60,000, which [tr2b] ignores the $360,000 of appreciation. [tr3] Taxing only appreciation gives $90,000, which [tr3b] leaves out the underlying basis. [tr4] Zero treats services as property, which [tr4b] fails Section 721. Ignore expected future profits too; those are taxed when earned.
+Let's start with Maya. She gets a quarter [ca1] of everything that's there today, the lodge and all. [c1] But she paid for it with her work, and for this rule, [c1b] work isn't property. [c2] So Section 721 [c2b] doesn't protect her. [c3] What she gets is called [c3b] a capital interest, a share of what the partnership already has. How much is it worth? [wh] Ask one thing: what if the lodge were [wh1] sold today, and the partnership closed? [d1] Maya would walk away with [d1b] $150,000, [d2] and the others with [d2b] $450,000. [d3] So she has [d3b] $150,000 of ordinary income, just like pay. And because she's taxed on it, [d3c] that's her basis, too. [ot] On the other side, Polar [ot1] paid for her work. [e1] For most work, a partnership [e1b] deducts that. [e2] But Maya designed rooms, so it becomes part of [e2b] the cost of the building. [ve] And what if Maya has to [ve1] stay for three years, before the interest is really hers? [f1] She gets it in 2026, [f2] but she can lose it until 2029. [f3] Then there's no income yet. [f4] It comes [f4b] in 2029, at whatever the interest is worth on that day. [f5] Or she can choose to be taxed in [f5b] 2026 instead. That's called a Section 83(b) election, and she has to send it to the IRS within [f5c] 30 days.
 
-## Profits interest for services (profits)
+## A share of what comes later (pro)
 
 ```screen
-strip done 1 @s1done $150k vs. $0
-# A __@ti1* profits interest__ shares only the future
+# Leo gets a quarter __@pr1 of what comes later__
 [left 38]
-image coins 1:1 w=460
+image hotel-check 1:1 w=460
 [right]
-big @pf0 Leo gets a __@pf0b 25% profits interest__ // for managing operations
-list plain
-- @pf1 Share of __@pf1b future profits__ and // future appreciation only
-- @pf2 If liquidated today: __@pf2b* $0 payout__
-- @pf3 Meets safe harbor: __@pf3b* $0 tax on receipt__
---- @comp
-# Capital interest versus __@ti2 profits interest__
-table On the day received | Maya: capital | Leo: profits
-- @cp1 Liquidation value today | $150,000 | __@cp1b $0__
-- @cp2 Income on receipt | __@cp2a* $150,000 ordinary__ | __@cp2b* $0__
-- @cp3 Starting outside basis | __@cp3a $150,000__ | __@s1done $0__
-- @cp4 Taxed when profits arrive | On future shares | __@cp4b On future shares__
---- @corp
-# Why partnerships beat __@ti3 corporations__ here
-[left 38]
-image contract 1:1 w=450
-[right]
-big @cr0 Equity for services, two entities
-list plain
-- @cr1 C or S corporation stock: // always __@cr1b=yellow* ordinary income at value__
-- @cr2 Partnership profits interest: // __@cr2b* no upfront tax__, even if appraised
-- @cr3 Leo pays tax later as Polar Partners // __@cr3b actually earns profits__
+list
+- @g1 If the lodge were sold today, // he would get __@g1b $0__
+- @g2 It is called __@g2b* a profits interest__
+- @g3 So there is usually __@g3b* no tax__ when he gets it
+--- @gr
+# Say that the lodge __@gr1 is sold for $800,000__ one day
+stack max=800000 The price: $800,000
+- @i1 gray 600000 __@i1b $600,000__ ;; What was there // before Leo came
+- @i2 green 200000 __@i2b $200,000__ ;; New value
+text @i3 Leo's 25% of the new value is __@i3b $50,000__, // and he is __@i3c taxed on that__ then
+--- @ex
+# When is the promise of no tax __@ex1=yellow gone__?
+list
+- @j1 He __@j1b sells it__ within two years
+- @j2 The income is __@j2b almost certain__, like rent // from a safe tenant
+- @j3 The partnership's units are __@j3b publicly traded__
 ```
 
-Now compare Maya with Leo. [pf0] On the same day, Polar Partners gives Leo a [pf0b] 25% profits interest for managing operations going forward. [pf1] [ti1] A profits interest shares [pf1b] future profits and future appreciation only, with zero claim to Polar's existing $600,000 of capital. [pf2] Run the liquidation test: if Polar liquidated today, Leo would walk away with [pf2b] zero. [pf3] Because his interest meets the IRS safe harbor for profits interests, Leo owes [pf3b] zero tax on receipt, even if an appraiser values that future upside at $20,000. [comp] Put [ti2] both partners side by side. [cp1] Liquidation value today: $150,000 versus [cp1b] zero. [cp2] Income on receipt: [cp2a] $150,000 ordinary versus [cp2b] zero. [cp3] Starting outside basis: [cp3a] $150,000 versus [s1done] zero, assuming no partnership liabilities. [cp4] Both pay tax later as [cp4b] future profits arrive on Schedule K-1. [corp] Notice why partnerships hold a real advantage over [ti3] corporations here. [cr0] Give a key manager stock in a C or S corporation for services, [cr1] and it is always [cr1b] ordinary income at fair market value, plus service stock never counts toward Section 351 control. [cr2] A profits interest brings Leo into ownership with [cr2b] no upfront tax bill, [cr3] taxing him only when the business [cr3b] actually earns profits.
+Leo is different. He also gets a quarter, but only [pr1] of what comes later. [g1] If the lodge were sold today, he'd get [g1b] nothing. Everything that's there belongs to the others. [g2] That's called [g2b] a profits interest. [g3] And when he gets it, there's usually [g3b] no tax, because there's nothing yet to tax. [gr] So when does he get something? Say that the lodge [gr1] is sold for $800,000 one day. [i1] The first [i1b] $600,000 was there before he came. [i2] The other [i2b] $200,000 is new. [i3] He gets a quarter of that, [i3b] $50,000, and [i3c] he's taxed on it then. [ex] The IRS has promised not to tax somebody like Leo on the first day. But in three cases, [ex1] that promise is gone. [j1] One: he [j1b] sells his interest within two years. [j2] Two: the income is [j2b] almost certain, like rent from a very safe tenant. [j3] And three: it's a partnership whose units are [j3b] traded on a market.
 
-## Paying a working partner (pay)
+## Maya and Leo, side by side (two)
 
 ```screen
-strip 2
-# Cash for services depends on __@ti1* capacity__
-buckets h=205
-- @py1 ![signing] As a partner (guaranteed payment)
-  - @py1a Fixed __@py1b* regardless of income__
-  - @py1c Ordinary income + __@py1d self-employment tax__
-  - @py1e Deducted by Polar Partners
-- @py2 ![contract] As an outsider (nonpartner fee)
-  - @py2a Separate job, __@py2b normal client terms__
-  - @py2c Taxed under each party's own method
---- @gp
-# A guaranteed payment can create __@ti2 a shared loss__
-table Polar Partners: Maya gets $60,000 fixed | Partnership | Maya (25%)
-- @g1 Income before payment | $40,000 |
-- @g2 Guaranteed payment | (60,000) | ((@g2b $60,000))
-- @g3 Ordinary loss after payment | ($20,000) | ((@g3b=black (5,000)))
-- (total) @g4 Maya's net ordinary income | | ((@g4b $55,000))
-text @g5 Guaranteed payments do __@g5b=yellow* not directly change__ outside basis
---- @min
-# Minimum guaranteed amount: only the __@ti3* shortfall__
-[left 38]
-image wallet 1:1 w=450
-[right]
-big @mn0 Agreement: 25% of income, // __@mn0b at least $60,000__
-list plain
-- @mn1 Polar Partners earns $200,000 before pay
-- @mn2 25% share is __@mn2b $50,000__ (distributive share)
-- @mn3 Shortfall is __@mn3b $10,000__ __@mn3c* guaranteed payment__
-- @mn4 Other partners bear the $10,000 deduction
---- @time
-strip done 2 @s2done Capacity & timing
-# Timing and __@ti4 disguised service payments__
-[left 38]
-image law-books 1:1 w=450
-[right]
-list plain
-- @tm1 Guaranteed payment timing: partner's year // in which __@tm1b* partnership's year ends__
-- @tm2 Disguised payments: allocation plus payout // recharacterized as __@tm2b nonpartner fee__
-- @tm3 Under __@tm3b OBBBA__ (after July 4, 2025): // applies __@s2done* without waiting for regulations__
+# Two partners, __@tw1 two very different days__
+table On the day they join | Maya: capital | Leo: profits
+- @k1 Share of the lodge today | __@k1a $150,000__ | __@k1b $0__
+- @k2 Ordinary income | __@k2a=yellow $150,000__ | __@k2b* $0__
+- @k3 Outside basis | __@k3a $150,000__ | __@k3b $0__
+text @k4 A corporation __@k4a=line has no interest like Leo's__: // stock for work is __@k4b=yellow taxed at its value__
 ```
 
-Cash paid to a working partner depends on [ti1] capacity. [py1] Acting as a partner for pay [py1a] fixed [py1b] regardless of partnership income creates a guaranteed payment: [py1c] ordinary income, [py1d] self-employment tax, [py1e] and a deduction for Polar unless it must be capitalized. [py2] Acting as an outsider under [py2a] [py2b] an engagement letter on normal client terms is treated like [py2c] a payment to any nonpartner under each party's own accounting method. [gp] Watch how a guaranteed payment can trigger [ti2] a shared loss. [g1] Polar earns $40,000 before Maya's [g2] [g2b] $60,000 guaranteed payment. [g3] Deducting it turns profit into a $20,000 ordinary loss, and Maya's 25% share is [g3b] $5,000, [g4] leaving her [g4b] $55,000 net ordinary income. [g5] And guaranteed payments [g5b] never directly add to or reduce outside basis. [min] With a minimum guarantee of [mn0] 25% of income, [mn0b] at least $60,000, [mn1] if Polar earns $200,000 before pay, [mn2] Maya's 25% share is [mn2b] $50,000 of distributive share, [mn3] and only the [ti3] [mn3b] $10,000 shortfall is [mn3c] a guaranteed payment [mn4] whose deduction is borne by the other partners. That split matters because guaranteed payments never count toward the qualified business income deduction. [time] Two final compliance points on service pay. [tm1] Report guaranteed payments in the partner's year in which [tm1b] the partnership's year ends, regardless of when cash is paid. [tm2] And under [ti4] disguised payments, dressing up a service fee as an income allocation plus cash payout recharacterizes it as [tm2b] a nonpartner fee. [tm3] Under [tm3b] {OBBBA|O B B B A}, for services and transfers after July 4, 2025, that rule applies directly [s2done] without waiting for regulations.
+So put [tw1] the two of them side by side. [k1] Maya has [k1a] $150,000 of today's value, [k1b] and Leo has none. [k2] So Maya has [k2a] $150,000 of income, [k2b] and Leo has zero. [k3] Her basis starts at [k3a] $150,000, [k3b] and his starts at zero, since there's no debt to share. [k4] And this is one big reason why people like partnerships. [k4a] A corporation can't do what Polar did for Leo. If it gives somebody stock for work, [k4b] that person is taxed on what the stock is worth.
 
-## Disguised sales of property (disguised)
+## Paying a partner for more work (pay)
 
 ```screen
-strip 3
-# Turning a sale into a __@ti1 "contribution"__
+# Maya goes on working. __@pa1 How is she paid__?
+buckets h=230
+- @l1 ![two-hats-partner] As a partner
+  - @l2 A fixed amount, every year: // __@l2b* a guaranteed payment__
+- @l3 ![handshake] As an outsider
+  - @l4 A fee, like any other architect's: // __@l4b* a normal bill__
+--- @lo
+# Her pay can turn a profit __@lo1=yellow into a loss__
+table Polar Partners, next year | Amount
+- @m1 Profit before her pay | $40,000
+- @m2 Her guaranteed payment | (60,000)
+- (total) @m3 Loss for all the partners | __@m3b=yellow ($20,000)__
+- @m4 Maya: $60,000 of pay, less 25% of the loss, $5,000 | __@m4b* $55,000__
+--- @mi
+# What if she is promised __@mi1 at least $60,000__?
+stack max=60000 25% of a $200,000 profit, but at least $60,000
+- @mi2 gray 50000 __@mi2b $50,000__ ;; Her share of the profit
+- @mi3 green 10000 __@mi3b $10,000__ ;; A guaranteed payment
+text @mi4 Only the part that is missing __@mi4b* is guaranteed__
+--- @fe
+# Calling it a share __@fe1=yellow doesn't change it__
+[left 38]
+image sale-in-disguise 1:1 w=460
+[right]
+list plain
+- @n1 A special share of the profit, // as big as __@n1b her usual fee__
+- @n2 Then the same amount __@n2b in cash__
+- @n3 The law sees __@n3b* a fee__
+```
+
+Now they're both partners, and Maya goes on working. [pa1] How is she paid for that? [l1] If she works as a partner, [l2] and she gets a fixed amount, whatever the profit is, that's [l2b] a guaranteed payment. She has ordinary income, and she pays self-employment tax on it. [l3] But she can also work as an outsider. [l4] She signs a contract, and sends [l4b] a bill, as she would to any other client. [lo] One thing surprises people about a guaranteed payment. It can turn a profit [lo1] into a loss. [m1] Say that Polar makes $40,000, before it pays Maya. [m2] Her payment is $60,000. [m3] So now there's [m3b] a loss of $20,000, and every partner shares it, Maya, too. [m4] She reports $60,000 of pay, and a quarter of the loss, $5,000. So she ends up with [m4b] $55,000. [mi] What if they promise her a quarter of the profit, but [mi1] at least $60,000? Then look at the profit first. Say that it's $200,000. [mi2] A quarter of that is [mi2b] $50,000, and that's simply her share. [mi3] She's still missing [mi3b] $10,000. [mi4] Only that part [mi4b] is a guaranteed payment. [fe] Last, some people try to hide a fee. [n1] They give the architect a special share of the profit, and it happens to be exactly [n1b] her usual fee. [n2] Then she gets that amount [n2b] in cash. [fe1] It doesn't work. [n3] The law looks at what really happened, and sees [n3b] a fee.
+
+## Owen's plan (plan)
+
+```screen
+# Owen wants cash, __@ow1 but no tax__
 [left 38]
 image farmland 1:1 w=460
 [right]
-big @ds0 Owen owns land worth __@ds0b $400,000__ // (basis $160,000)
-list plain
-- @ds1 March 1, 2026: Owen "contributes" // the land to Polar Partners
-- @ds2 May 1, 2027 (14 months later): // Polar Partners pays Owen __@ds2b $100,000__ cash
-- @ds3 Built-in gain on the land: __@ds3b $240,000__
---- @comp2
-# What Owen hoped for versus __@ti2 disguised sale rules__
-buckets h=205
-- @d1 ![cash] Contribution + distribution
-  - @d1a Outside basis from land: $160,000
-  - @d1b $100,000 cash < $160,000 basis
-  - @d1c Tax today: __@d1d $0__ (basis drops to $60,000)
-- @d2 ![marked-return] Disguised sale recharacterization
-  - @d2a Transfers within 2 years // __@d2b=yellow* presumed a sale__
-  - @d2c Tax today: __@d2d=yellow* $60,000 gain__
---- @signs
-# Three clues the IRS looks for
-[left 38]
-image tax-return 1:1 w=450
-[right]
-big @sg0 Why the law steps in
-list plain
-- @sg1 __@sg1b Short timing__ between land in // and cash out
-- @sg2 Cash __@sg2b linked to the property's value__
-- @sg3 Owen bore __@sg3b=yellow* little business risk__ // in between (not operating cash flow)
+table Owen's land | Amount
+- @o1 Value | __@o1b $400,000__
+- @o2 His basis | __@o2b 160,000__
+- @o3 Cash that he wants | __@o3b $100,000__
+--- @id
+# His idea: __@id1 two steps__, 14 months apart
+timeline 0..16 pad=60
+- @q1 0 ^ Land goes in ;; March 1, 2026
+- @q2 14 ^ $100,000 comes out ;; May 1, 2027
+text @q3 He says: property in is __@q3b tax-free__, // and cash up to my basis is __@q3c tax-free__, too
+text @q4 The law says: this is __@q4b=yellow* one deal, a sale__
+--- @cl
+# What gives __@cl1 a disguised sale__ away?
+list
+- @r1 The cash comes __@r1b soon__ after the property
+- @r2 It is tied to __@r2b what the property is worth__
+- @r3 He gets it, __@r3b even if the business does badly__
 ```
 
-Now turn to Owen and disguised sales. [ds0] Owen holds investment land worth [ds0b] $400,000 with a $160,000 adjusted basis, [ds3] carrying [ds3b] $240,000 of built-in gain. He wants $100,000 cash without paying tax. [ds1] On March 1, 2026, he tries [ti1] a "contribution" to Polar Partners. [ds2] Fourteen months later, on May 1, 2027, Polar distributes [ds2b] $100,000 cash to Owen alone. [comp2] Compare Owen's plan with [ti2] the disguised sale rule. [d1] If treated as a regular Section 721 contribution plus a nonliquidating cash distribution, [d1a] his basis starts at $160,000; [d1b] $100,000 cash is below basis, [d1c] leaving [d1d] zero tax today and $60,000 basis. [d2] Instead, [d2a] a property transfer and related payout within two years are [d2b] presumed a sale, [d2c] triggering [d2d] $60,000 of gain immediately. [signs] [sg0] Three classic signs point to a disguised sale: [sg1] [sg1b] short timing between the two transfers, [sg2] cash [sg2b] approximating or linked to property value, [sg3] and a partner who bore [sg3b] little entrepreneurial risk from Polar's business in between, rather than receiving normal operating cash flow or a guaranteed payment.
+And now Owen. He has land next to the lodge, [o1] and it's worth [o1b] $400,000. [o2] His basis is only [o2b] $160,000. [o3] He needs [o3b] $100,000 in cash, [ow1] but he doesn't want to pay tax. [id] So here's his idea, in [id1] two steps. [q1] In March 2026, he puts the land into the partnership. [q2] And 14 months later, Polar sends him $100,000. [q3] He says that putting property in is [q3b] tax-free, and cash is [q3c] tax-free, too, as long as it isn't more than his basis. Each step is true on its own. [q4] But the law puts them together, and calls it [q4b] one deal, a sale. It's known as a disguised sale. [cl] What gives [cl1] it away? [r1] The cash comes [r1b] soon after the property. [r2] It's tied to [r2b] what the property is worth. [r3] And he gets it [r3b] even if the business does badly, so he never takes the risk that a real partner takes.
 
-## Computing a partial disguised sale (partial)
+## When only a part is a sale (part)
 
 ```screen
-# First, what if Polar Partners paid __@ti1 all $400,000__?
-[left 38]
-image cash 1:1 w=450
-[right]
-big @fl0 100% of the land is __@fl0b treated as sold__
-eq @fl1 $400,000 - $160,000 | @fl2 = __@fl2b* $240,000__
-list plain
-- @fl3 Owen's outside basis: __@fl3b $0__
-- @fl4 Polar Partners' inside basis: __@fl4b $400,000__ cost
---- @split
-# With $100,000 cash: __@ti2* 25% sold, 75% contributed__
-stack max=400000 Owen's $400,000 land
-- @sp1 green 100000 __@sp1b $100,000__ ;; 25% sold
-- @sp2 gray 300000 __@sp2b $300,000__ ;; 75% contributed
-stack max=160000 Owen's $160,000 basis
-- @sp3 green 40000 __@sp3b $40,000__ ;; Offsets cash
-- @sp4 gray 120000 __@sp4b $120,000__ ;; Outside basis
---- @calc
-strip done 3 @s3done $60k gain
-# Owen recognizes __@ti3 $60,000 of gain__
-table Partial disguised sale | Sold (25%) | Contributed (75%)
-- @cl1 Cash or land value | $100,000 | $300,000
-- @cl2 Allocated basis (25% / 75%) | (40,000) | $120,000
-- (total) @cl3 Recognized gain | ((@s3done $60,000)) | __@cl3b $0__
-text @cl4 Owen's outside basis is __@cl4b* $120,000__, not $60,000
---- @in2
-# Polar Partners' inside basis __@ti4 rises to $220,000__
-[left 38]
-image ledger 1:1 w=450
-[right]
-table Polar Partners' land basis | Amount
-- @in2a 25% bought for cash | ((@in2b $100,000))
-- @in2c 75% carryover basis | 120,000
-- (total) @in2d Total inside basis | ((@in2e $220,000))
+# He sold __@pt1* a quarter__ of the land
+stack max=400000 Owen's land: $400,000
+- @s1 green 100000 __@s1b $100,000__ ;; Paid for in cash: sold
+- @s2 gray 300000 __@s2b $300,000__ ;; The rest: put in, tax-free
+--- @ma
+# His basis __@ma1 is split the same way__
+table Owen | Sold: 25% | Put in: 75%
+- @t1 Value | __@t1a $100,000__ | __@t1b $300,000__
+- @t2 His basis of $160,000 | __@t2a (40,000)__ | __@t2b 120,000__
+- (total) @t3 Taxed now | ((@t3a $60,000)) | ((@t3b=black $0))
+text @t4 He can't use __@t4b=yellow all of his basis__, // and he isn't taxed on __@t4c=yellow all of the cash__
+--- @af
+# And __@af1 after that__?
+table After the deal | Basis
+- @u1 Owen's interest: __@u1a only the part that he put in__ | __@u1b* $120,000__
+- @u2 The land, for Polar Partners: __@u2a $100,000 + $120,000__ | __@u2b* $220,000__
 ```
 
-Start with the full payout case. [fl0] If Polar paid [ti1] all $400,000 within two years, 100% of the land is [fl0b] treated as sold: [fl1] $400,000 minus $160,000 [fl2] equals [fl2b] $240,000 of gain, [fl3] [fl3b] zero outside basis, [fl4] and a [fl4b] $400,000 purchase basis for Polar. [split] When cash is only $100,000, Owen sells the fraction paid for: $100,000 divided by $400,000 is [ti2] 25%. [sp1] That [sp1b] $100,000 slice is sold; [sp2] the remaining [sp2b] $300,000 is a tax-free Section 721 contribution. Split his $160,000 basis the exact same way: [sp3] 25%, or [sp3b] $40,000, offsets the sale, [sp4] and 75%, or [sp4b] $120,000, carries over with his contribution. [calc] In the table, [ti3] Owen's gain is clear: [cl1] $100,000 cash [cl2] minus $40,000 allocated basis [cl3] equals [s3done] $60,000 of gain, with [cl3b] zero gain on the contributed slice. He cannot recover all $160,000 of basis first, and he does not pay tax on all $100,000 either. [cl4] His outside basis ends at [cl4b] $120,000, not $60,000. [in2] Polar's inside basis [ti4] climbs to $220,000: [in2a] [in2b] $100,000 purchase cost for the quarter it bought [in2c] plus $120,000 carryover for the three-quarters contributed, [in2d] totaling [in2e] $220,000.
+So how much tax is that? He didn't get cash for all of the land. He got [s1] [s1b] $100,000, and the land is worth $400,000. So [pt1] he sold a quarter of it. [s2] The other [s2b] $300,000 is a normal contribution, and it's still tax-free. [ma] His basis is [ma1] split the same way. [t1] The part that he sold brought him [t1a] $100,000, [t1b] and the part that he put in is worth $300,000. [t2] A quarter of his basis, [t2a] $40,000, goes with the sale, [t2b] and the other $120,000 goes with the rest. [t3] So he has a gain of [t3a] $60,000, [t3b] and nothing on the other part. [t4] Be careful here. He can't use [t4b] all of his basis against the cash, and he isn't taxed on [t4c] all of the cash, either. [af] What do they have [af1] after that? [u1] Owen's basis in the partnership comes from [u1a] the part that he put in, [u1b] $120,000. [u2] And Polar's basis in the land is [u2a] the $100,000 that it paid, plus his old $120,000. That's [u2b] $220,000.
 
-## The two-year presumption window (window)
+## The two-year rule (clock)
 
 ```screen
-strip 4
-# Two years flips __@ti1* the presumption__
-timeline pad=0 0..36
-- @t1 year green 0..24 Years 1-2
-- @t2 year gray 24..36 Year 3+
-- @t1 span green 0..24 Presumed a sale
-- @t2 span gray 24..36 Presumed NOT a sale
-- @t3 0 w=320 March 2026 ;; Land goes in
-- @t4 14 w=340 __@t4b May 2027 (14 mo)__ ;; $100,000: sale
-- @t5 30 w=340 __@t5b Sept 2028 (30 mo)__ ;; What if here?
---- @wait30
-strip done 4 @s4done 2-year rule
-# Wait __@ti2 30 months__, and the presumption reverses
+# The line is __@ck1* two years__
+timeline 0..36 pad=60
+- @v1 span green 0..24 Presumed a sale
+- @v2 span gray 24..36 Presumed not a sale
+- @v3 14 ^ May 2027 ;; 14 months
+- @v4 30 ^ September 2028 ;; 30 months
+text @v5 Presumed: that is where the law starts, // but __@v5b clear facts can change it__
+--- @wa
+# What if Owen had waited __@wa1 30 months__?
+table $100,000 of cash | After 14 months | After 30 months
+- @w1 What it is | __@w1a A sale of 25%__ | __@w1b A distribution__
+- @w2 Gain now | __@w2a=yellow $60,000__ | __@w2b* $0__
+- @w3 His basis, from $160,000 | __@w3a $120,000__ | __@w3b $60,000__
+--- @ei
+# Clear facts __@ei1 can win, both ways__
 [left 38]
-image weigh-dates 1:1 w=460
+image weigh-dates 1:1 w=470
 [right]
-big @wt0 Over 2 years apart, __@wt0b no facts showing a sale__
 list plain
-- @wt1 Presumed __@s4done* NOT a disguised sale__
-- @wt2 Ordinary distribution: $100,000 // against $160,000 basis
-- @wt3 Owen recognizes __@wt3b* $0 gain__; // outside basis drops to __@wt3c $60,000__
---- @rebut
-# Both presumptions can be __@ti3 rebutted by facts__
-[left 38]
-image hourglass 1:1 w=450
-[right]
-big @rb0 Two years shifts the burden, // __@rb0b not an absolute wall__
-list plain
-- @rb1 Within 2 years: partner must __@rb1b clearly prove__ // the transfers were unrelated
-- @rb2 After 2 years: IRS must __@rb2b clearly prove__ // a prearranged sale
-- @rb3 Watch the 7-year rule too for // __@rb3b property-for-property__ swaps
+- @x1 Inside two years: every partner got // __@x1b a share of the normal profit__
+- @x2 After two years: the cash was // __@x2b=yellow promised from the start__
 ```
 
-Move one date on the calendar and [ti1] two years flips the presumption. [t3] Owen transfers the land in March 2026. [t1] Any related cash inside 24 months is presumed a sale, [t4] which caught [t4b] May 2027 at 14 months. [t2] Cross the 24-month line, and the presumption reverses. [t5] Suppose Polar waited until [t5b] September 2028, 30 months later, to pay $100,000. [wait30] At [ti2] 30 months, [wt0] with [wt0b] no facts proving a sale, [wt1] the transfer is presumed [s4done] not to be a disguised sale. [wt2] It is treated as an ordinary nonliquidating cash distribution against his $160,000 basis: [wt3] [wt3b] zero gain today, and his outside basis drops to [wt3c] $60,000. [rebut] Keep one caution in mind: [rb0] two years shifts the burden of proof, [rb0b] it is not a hard wall, because [ti3] facts can rebut either side. [rb1] Inside two years, the partner can still win by [rb1b] clearly proving an unrelated payout like normal operating cash flow. [rb2] Past two years, the IRS can still win by [rb2b] clearly proving a prearranged sale. [rb3] And past two years, distributing [rb3b] other property instead of cash can still trigger the seven-year precontribution gain rules.
+How soon is too soon? [ck1] The line is two years. [v1] Inside two years, the law presumes a sale. [v2] After two years, it presumes that there wasn't one. [v3] Owen's cash came after 14 months, so that's a sale. [v4] What if it had come after 30 months, in September 2028? [v5] Presumed means that this is where the law starts. But [v5b] clear facts can change it. [wa] So let's say that he had waited [wa1] those 30 months. [w1] Then it isn't [w1a] a sale of a quarter of the land. It's [w1b] a normal distribution. [w2] His gain isn't [w2a] $60,000. It's [w2b] zero. [w3] And his basis? With the sale, it's [w3a] $120,000. Without it, the cash comes off his $160,000, and that leaves [w3b] $60,000. So that gain isn't gone. It's waiting for later. [ei] And what are [ei1] those clear facts? [x1] Inside two years, a partner can show that the cash was just [x1b] his share of the normal profit, and every partner got one. [x2] After two years, the IRS can show that the cash was [x2b] promised from the start. So waiting helps, but it isn't magic.
 
-## The whole thing on one screen (recap)
+## The whole thing (recap)
 
 ```screen
-# Services and disguised sales, in order
+# Work, and sales in disguise
 recap
-- @r1 :briefcase: Capital interest | @r1b Taxed at __@z1* fair market value__; basis equals value
-- @r2 :coins: Profits interest | @r2b Future profits only: __@z2* $0 tax__ and $0 basis
-- @r3 :receipt: Guaranteed pay | @r3b Fixed partner pay: __@z3* ordinary__, deductible, SE tax
-- @r4 :alert-triangle: Disguised sale | @r4b Property + cash inside __@z4* 2 years__ presumed sale
-- @r5 :percent: Partial sale | @r5b Split basis by __@z5* cash over value__
-- @r6 :clock: Past 2 years | @r6b Presumed distribution unless __@z6 facts show sale__
+- @y1 :house: A share of today | @y1b For work: __@z1* taxed now, as pay__
+- @y2 :trending-up: A share of later | @y2b Usually __@z2* no tax on the first day__
+- @y3 :banknote: Guaranteed payment | @y3b Taxed as pay, __@z3* even in a loss year__
+- @y4 :drama: Land in, cash out | @y4b Inside two years: __@z4* presumed a sale__
+- @y5 :pie-chart: Part cash | @y5b __@z5* Split the basis__ the same way
 ```
 
-Here it is on one screen. [r1] A capital interest for services is ordinary income today at [r1b] [z1] fair market value, setting outside basis at that value. [r2] A safe-harbor profits interest shares future profits only: [r2b] [z2] zero tax and zero basis on receipt. [r3] A guaranteed payment is fixed pay for acting as a partner: [r3b] [z3] ordinary income, deductible, and self-employment income. [r4] Property in and related cash out inside [r4b] [z4] two years is presumed a disguised sale. [r5] For partial cash, split basis by [r5b] [z5] cash over value, and treat the rest as a tax-free contribution. [r6] Past two years, the presumption flips to an ordinary distribution unless [r6b] [z6] facts clearly show a sale.
+Here's all of it again. [y1] If you get a share of today's value for your work, [y1b] [z1] you're taxed now, as if it were pay. [y2] If you only share what comes later, there's usually [y2b] [z2] no tax on the first day. [y3] A guaranteed payment is [y3b] taxed as pay, [z3] even when the partnership has a loss. [y4] When land goes in, and cash comes out [y4b] inside two years, [z4] the law presumes a sale. [y5] And if the cash pays for only a part of it, [y5b] [z5] you split the basis the same way.
 
 ## Where to go next (outro)
 
-[links] That is how partnership law handles services and disguised sales. [next] In the next video, we see how a partnership chooses its required tax year, and what actually ends a partnership today.
+[links] So when somebody joins a partnership, don't only ask what goes in. Ask what comes back out, and when. [next] In the next video, we'll look at the calendar: which tax year a partnership has to use, and when a partnership is really over.

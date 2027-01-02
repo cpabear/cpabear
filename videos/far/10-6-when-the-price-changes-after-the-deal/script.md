@@ -54,6 +54,7 @@ table Sun Bear Bikes | Sold alone | Share | Of $100,000
 - @s2 Docks | 36,000 | __@s2b 30%__ | 30,000
 - @s3 Upkeep, 20 months | 24,000 | __@s3b 20%__ | 20,000
 - @s4 (total) Total | $120,000 | 100% | $100,000
+text @s5 The upkeep: $20,000 ÷ 20 months = __@s5b $1,000 a month__
 --- @bo
 # There may be __@ti3 a $10,000 bonus__
 [left 40]
@@ -75,7 +76,7 @@ statement Sun Bear Bikes ;; Part of the income statement | Year 1
 - @v3 (total) Revenue | ((@v3b $58,000))
 ```
 
-Sun Bear Bikes signs a contract with a town. It makes [ti1] three promises. [d1] It delivers bikes [d1b] in May of Year 1, [d2] looks after them for [d2b] 20 months, to the end of Year 2, [d3] and puts in docks, where people pick them up, [d3b] in September of Year 2. [sp] The town pays [ti2] $100,000. That's less than the three would cost alone, so share it out by those prices. [s1] The bikes get [s1b] 50%, [s2] the docks get [s2b] 30%, [s3] and the upkeep gets [s3b] 20%. [s4] That's $20,000 for 20 months, or $1,000 a month. [bo] There may also be [ti3] a bonus, $10,000, [b1] if people take [b1b] 50,000 rides by the end of Year 2. [b4] A price that can still move is [b4b] variable consideration. [b2] It takes [b2b] all three promises to get there. [b3] But nobody knows yet if the town will like the bikes, so the bonus is [b3b] left out. [y1] So here's Year 1. [v1] The bikes are delivered, [v2] and [v2b] eight months of upkeep are done. [v3] The revenue is [ti4] [v3b] $58,000.
+Sun Bear Bikes signs a contract with a town. It makes [ti1] three promises. [d1] It delivers bikes [d1b] in May of Year 1, [d2] looks after them for [d2b] 20 months, to the end of Year 2, [d3] and puts in docks, where people pick them up, [d3b] in September of Year 2. [sp] The town pays [ti2] $100,000. That's less than the three would cost alone, so share it out by those prices. [s1] The bikes get [s1b] 50%, [s2] the docks get [s2b] 30%, [s3] and the upkeep gets [s3b] 20%. [s4] That uses up the whole price. [s5] So the upkeep is $20,000 for 20 months, or [s5b] $1,000 a month. [bo] There may also be [ti3] a bonus, $10,000, [b1] if people take [b1b] 50,000 rides by the end of Year 2. [b4] A price that can still move is [b4b] variable consideration. [b2] It takes [b2b] all three promises to get there. [b3] But nobody knows yet if the town will like the bikes, so the bonus is [b3b] left out. [y1] So here's Year 1. [v1] The bikes are delivered, so all $50,000 of theirs is revenue. [v2] And [v2b] eight months of upkeep are done, at $1,000 each. [v3] The revenue is [ti4] [v3b] $58,000.
 
 ## A bonus becomes likely (bonus)
 
@@ -139,7 +140,7 @@ table From March on | Of the bonus
 statement Sun Bear Bikes ;; Part of the income statement | Year 2 | Year 1
 - @z1 Bikes | ((@z1b $5,000)) | $50,000
 - @z2 Docks | ((@z2b 33,000)) | -
-- @z3 Upkeep | ((@z3b 14,000)) | 8,000
+- @z3 Upkeep, __@z3c 12 × $1,100__, and __@z3d 8 × $100__ | ((@z3b 14,000)) | 8,000
 - @z4 (total) Revenue | ((@z4b $52,000)) | $58,000
 text @z5 Year 1 __@z5b=yellow* is not restated__
 --- @ys
@@ -161,7 +162,7 @@ table The price goes up | $50,000
 - @i6 Later, __@i6b with the rest of the work__ | 30,000
 ```
 
-The other $4,000 [ti1] waits for the work. [q1] The upkeep gets [q1b] $100 more in each of the ten months left. [q2] The docks get $3,000 more [q2b] in September, when they're installed. [q3] And that's [q3b] all of it. [st] So here's Year 2. [z1] The bikes have [z1b] $5,000 of revenue, though they were delivered last year. [z2] The docks have [z2b] $33,000. [z3] The upkeep has [z3b] $14,000. That's $1,100 a month, plus $100 for each of Year 1's eight months. [z4] It comes to [z4b] $52,000. [z5] A lot of the bonus was for Year 1's work, but Year 1 [z5b] isn't restated. [ti2] Year 2 gets the whole change. [ys] Why not go back? Because leaving the bonus out [ti3] wasn't a mistake. [z6] At the end of Year 1, [z6b] nobody could know how many rides there'd be. [z7] A mistake goes back [z7b] to its own year. [z8] A new estimate starts [z8b] today. [job] It works the same way for one long job. Say that a building is [ti4] 40% done, and its price goes up by $50,000. [i5] Then [i5b] 40% of that, [i5c] $20,000, is revenue now, [i6] and the rest comes [i6b] with the rest of the work.
+The other $4,000 [ti1] waits for the work. [q1] The upkeep gets [q1b] $100 more in each of the ten months left. [q2] The docks get $3,000 more [q2b] in September, when they're installed. [q3] And that's [q3b] all of it. [st] So here's Year 2. [z1] The bikes have [z1b] $5,000 of revenue, though they were delivered last year. [z2] The docks have [z2b] $33,000. [z3] The upkeep has [z3b] $14,000. That's [z3c] $1,100 a month, plus [z3d] $100 for each of Year 1's eight months. [z4] It comes to [z4b] $52,000. [z5] A lot of the bonus was for Year 1's work, but Year 1 [z5b] isn't restated. [ti2] Year 2 gets the whole change. [ys] Why not go back? Because leaving the bonus out [ti3] wasn't a mistake. [z6] At the end of Year 1, [z6b] nobody could know how many rides there'd be. [z7] A mistake goes back [z7b] to its own year. [z8] A new estimate starts [z8b] today. [job] It works the same way for one long job. Say that a building is [ti4] 40% done, and its price goes up by $50,000. [i5] Then [i5b] 40% of that, [i5c] $20,000, is revenue now, [i6] and the rest comes [i6b] with the rest of the work.
 
 ## The price goes down (down)
 

@@ -62,7 +62,7 @@ svg h=500
 [left 36]
 image gear-shop 1:1 w=450
 [right]
-big @gr Grizzly Inc.'s tent __@gr2 was stolen__
+big @gr Grizzly Inc.'s __@gr1 $300__ tent __@gr2 was stolen__
 table tight The question | The answer
 - @s1 Is it real? | @s2 No: __@s3* existence__
 - (quiet) @s4 Is it ours? | @s4 Don't ask
@@ -85,7 +85,7 @@ list plain
 - @pr3 If not, it is __@pr4* presentation__
 ```
 
-Take any item that's in the books, and ask five questions, [ti1] in this order. [q1] Is it real? If not, that's [z1] existence, [z1c] or occurrence, if it's a sale. [q2] Is it ours? If not, it's [z2] rights and obligations. [q3] Is the amount right? If not, it's [z3] accuracy, [z3c] or valuation. [q4] Is it in the right period? That's [z4] cutoff. [q5] And is it in the right account? That's [z5] classification. [st] And here's the rule that makes it work: stop at [ti2] the first no. [gr] Grizzly Inc. sells camping gear, and we're its auditors. Its list has a $300 tent, and somebody [gr2] stole it. [s1] Is it real? Is it there? [s2] No. So it's [s3] existence, and you stop. [s4] Don't ask if it's worth $300, because there's no tent. [mi] What if something isn't in the books [ti3] at all? [mi1] Then there's [mi2] nothing to ask about. [mc] That's always [mc2] completeness. [no] And what if all five answers are [ti4] yes? [pr1] Then ask if [pr2] a reader can understand it. [pr3] If not, that's [pr4] presentation.
+Take any item that's in the books, and ask five questions, [ti1] in this order. [q1] Is it real? If not, that's [z1] existence, [z1c] or occurrence, if it's a sale. [q2] Is it ours? If not, it's [z2] rights and obligations. [q3] Is the amount right? If not, it's [z3] accuracy, [z3c] or valuation. [q4] Is it in the right period? That's [z4] cutoff. [q5] And is it in the right account? That's [z5] classification. [st] And here's the rule that makes it work: stop at [ti2] the first no. [gr] Grizzly Inc. sells camping gear, and we're its auditors. Its list has [gr1] a $300 tent, and somebody [gr2] stole it. [s1] Is it real? Is it there? [s2] No. So it's [s3] existence, and you stop. [s4] Don't ask if it's worth $300, because there's no tent. [mi] What if something isn't in the books [ti3] at all? [mi1] Then there's [mi2] nothing to ask about. [mc] That's always [mc2] completeness. [no] And what if all five answers are [ti4] yes? [pr1] Then ask if [pr2] a reader can understand it. [pr3] If not, that's [pr4] presentation.
 
 ## Existence or rights? (rights)
 
@@ -98,6 +98,7 @@ buckets h=250
 - @b ![tagged-tents] 10 tents are the supplier's
   - @b2 They are there, and __@b2b not ours__
   - @b3 __@b3b* Rights__
+small @pr Each tent cost __@pr2 $300__, and 10 of them make $3,000
 --- @lk
 # What does __@ti2 a count__ find?
 table What we do | The stolen tents | The supplier's tents
@@ -122,7 +123,7 @@ big @sa1 __@sa1b=yellow A sister company's sale__, // in Grizzly Inc.'s books
 text @sa2 "...actually happened and // __@sa3=line pertain to the entity__"
 ```
 
-Now the pairs. [a] Ten of Grizzly's tents were stolen. [a2] They're on the list, and [a2b] they aren't in the warehouse. [a3] That's [a3b] existence. [b] Ten other tents are on the list, too. [b2] They're in the warehouse, but they belong to a supplier. Grizzly only pays for the ones that it sells, so the rest [b2b] aren't its own. [b3] That's [b3b] rights. At $300 a tent, each mistake makes the inventory [ti1] $3,000 too high. So the number can't tell you which one it is. [lk] Your test can. Say that [c0] you go and [ti2] count. [c1] The stolen tents aren't there, so [c1b] you find that mistake. [c2] But the supplier's tents are right there on the shelf. The count is perfect, and [c2b] you miss it. [d0] For that one, you read the supplier's agreement. [d1] It says nothing about a thief, [d2] but it does say [d2b] whose tents they are. [bk] Now change the facts. Grizzly borrows from a bank, and [p1] it [p1b] pledges its receivables. That means the bank can take them if Grizzly doesn't pay. But a pledge [ti3] isn't a sale. [p2] They're [p2b] still Grizzly's, so they stay on the balance sheet, [p3] and [p3b] the notes say that they're pledged. [sa] And be careful with sales. [sa1] Say that Grizzly's books have a sale that [sa1b] its sister company made. It's not ours, but there's no rights assertion for a sale. [ti4] It's part of occurrence. [sa2] The sale has to have happened, and [sa3] it has to be ours.
+Now the pairs. [a] Ten of Grizzly's tents were stolen. [a2] They're on the list, and [a2b] they aren't in the warehouse. [a3] That's [a3b] existence. [b] Ten other tents are on the list, too. [b2] They're in the warehouse, but they belong to a supplier. Grizzly only pays for the ones that it sells, so the rest [b2b] aren't its own. [b3] That's [b3b] rights. [pr] At [pr2] $300 a tent, each mistake makes the inventory [ti1] $3,000 too high. So the number can't tell you which one it is. [lk] Your test can. Say that [c0] you go and [ti2] count. [c1] The stolen tents aren't there, so [c1b] you find that mistake. [c2] But the supplier's tents are right there on the shelf. The count is perfect, and [c2b] you miss it. [d0] For that one, you read the supplier's agreement. [d1] It says nothing about a thief, [d2] but it does say [d2b] whose tents they are. [bk] Now change the facts. Grizzly borrows from a bank, and [p1] it [p1b] pledges its receivables. That means the bank can take them if Grizzly doesn't pay. But a pledge [ti3] isn't a sale. [p2] They're [p2b] still Grizzly's, so they stay on the balance sheet, [p3] and [p3b] the notes say that they're pledged. [sa] And be careful with sales. [sa1] Say that Grizzly's books have a sale that [sa1b] its sister company made. It's not ours, but there's no rights assertion for a sale. [ti4] It's part of occurrence. [sa2] The sale has to have happened, and [sa3] it has to be ours.
 
 ## Existence or valuation? (value)
 

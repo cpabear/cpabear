@@ -42,7 +42,7 @@ stack max=1721.4 Profit for fiscal 2013, after tax
 - @k3 gray 1721.4 __@m1 $1.7 billion__ ;; Announced on October 30
 stack max=1721.4
 - @k4 green 8.3 __@m3 $8.3 million__ ;; In the annual report
-text @k5 The charge: __@m2 $2.8 billion__, before tax
+text @k5 The charge: __@m2 $2.8 billion__ before tax, or __@m2b $1.7 billion__ after tax
 small Starbucks, press release of October 30, 2013, and Form 10-K for fiscal 2013
 --- @why
 # Why did it change __@ti5 a year that was over__?
@@ -56,7 +56,7 @@ list plain
 - @pr The first numbers were // __@pr2 a press release__, not a report
 ```
 
-A [ti1] subsequent event is something that happens [w1] after [w1b] the balance sheet date, [w2] and up to the date of [w2b] the auditor's report. [three] What does the company [ti2] do with it? Sometimes, [c1] it changes [c1b] last year's numbers. Sometimes, [c2] it only writes [c2b] a note. And sometimes, [c3] the event is [c3b] too small, and the company leaves it out. [sb] Here's one that nobody could leave out. [y13] Starbucks ended its fiscal 2013 on September 29. [y14] A month later, it [ti3] told the press what it had earned. [awd] Then an arbitrator ordered it to pay Kraft, in a fight over packaged coffee. [k2] Six days after that, the annual report came out. [k3] The profit had been [m1] $1.7 billion. [k5] The charge was [m2] $2.8 billion before tax, [k4] and almost all of the profit [ti4] was gone. Just [m3] $8.3 million was left. [why] So why did it change [ti5] a year that was already over? Because the fight [old2] began in 2010. [old] The award only showed how much it would cost. [six] And the annual report [six2] wasn't out yet. The first numbers were just [pr] a [pr2] press release, so nothing had to be restated. [title] In this video, we'll see [weeks] how long you have to look, and [test cause] the one question that settles it. Then come [prices stock] prices that move, and [note] what a note has to say. After that, [look] we'll see where the auditor looks, and [sort] sort five events as they come in. And last, [longer] the one search that goes on longer.
+A [ti1] subsequent event is something that happens [w1] after [w1b] the balance sheet date, which is the last day of the year, [w2] and up to the date of [w2b] the auditor's report. [three] What does the company [ti2] do with it? Sometimes, [c1] it changes [c1b] last year's numbers. Sometimes, [c2] it only writes [c2b] a note. And sometimes, [c3] the event is [c3b] too small, and the company leaves it out. [sb] Here's one that nobody could leave out. [y13] Starbucks ended its fiscal 2013 on September 29. [y14] A month later, it [ti3] told the press what it had earned. [awd] Then an arbitrator ordered it to pay Kraft, in a fight over packaged coffee. [k2] Six days after that, the annual report came out. [k3] The profit had been [m1] $1.7 billion. [k5] The charge was [m2] $2.8 billion before tax, and about [m2b] $1.7 billion after tax. So almost all of the profit [ti4] was gone. [k4] Just [m3] $8.3 million was left. [why] So why did it change [ti5] a year that was already over? Because the fight [old2] began in 2010. [old] The award only showed how much it would cost. [six] And the annual report [six2] wasn't out yet. The first numbers were just [pr] a [pr2] press release, so nothing had to be restated. [title] In this video, we'll see [weeks] how long you have to look, and [test cause] the one question that settles it. Then come [prices stock] prices that move, and [note] what a note has to say. After that, [look] we'll see where the auditor looks, and [sort] sort five events as they come in. And last, [longer] the one search that goes on longer.
 
 ## How long do you have to look? (weeks)
 
@@ -70,19 +70,23 @@ list plain
 - @ye Its year __@ye+0.5 ended December 31__
 - @us We are its auditors, and our // report will be dated __@us2 March 6__
 --- @win
-# Two searches, and __@ti2 where they stop__
+# __@ti2 Management looks first__, until when?
+table Whose management? | The statements must be | Date in the notes?
+- @mg Polar Inc. | __@m2* Available to be issued__ | @dt __@dt2 Yes__
+- @sec An SEC filer | __@iss* Issued__ | @nd __@nd2 No__
+text @av Available: __@av2 complete__, and __@av3 approved__
+--- @ours
+# Then there is us, and __@ti3 we stop at our report__
 timeline -45..80 pad=0
-- @win year gray -45..0 Year 1
-- @win+0.3 year gray 0..80 Year 2
-- @win 0 w=280 __@d1 December 31__ ;; Year-end
-- @o2 65 w=280 __@o2 March 6__ ;; Our report
-- @ours span green 0..65 We look, up to __@o3* the report date__
-- @mg span gray row=2 0..65 Management looks until the statements __@m2* are available__
-note @dt Polar Inc. tells its readers __@dt2 that date__ ;; Its statements are available to be issued on March 6
-note @sec A company that files with the SEC ;; Its management looks until the statements __@iss are issued__
+- year gray -45..0 Year 1
+- year gray 0..80 Year 2
+- 0 w=280 __@d1 December 31__ ;; Year-end
+- 65 w=280 __@o2 March 6__ ;; Our report
+- @d1 span green 0..65 We look for __@o3* subsequent events__
+text @rule The report date __@rule2* ends our search__
 ```
 
-We'll follow one company. Polar Inc. [ti1] makes outdoor heaters. [pr] It isn't a public company, [ye] and its year ended on December 31. [us] We're its auditors, and our report will be dated [us2] March 6. [win] So who watches the weeks after [d1] December 31, and [ti2] where do they stop? [mg] Management does it first. It looks until the statements [m2] are available to be issued, [dt] and the notes give readers [dt2] that date. [sec] At a company that files with the SEC, management looks until the statements [iss] are issued. [ours] Then there's us. We look, too, [o3] up to the date [o2] of our report.
+We'll follow one company. Polar Inc. [ti1] makes outdoor heaters. [pr] It isn't a public company, [ye] and its year ended on December 31. [us] We're its auditors, and our report will be dated [us2] March 6. [win] So who watches the weeks after year-end? [ti2] Management looks first. [mg] Polar's management looks until the statements are [m2] available to be issued. [av] That means they're [av2] complete, and [av3] everybody who has to approve them has done it. [dt] And the notes [dt2] tell readers that date. [sec] A company that files with the SEC, an SEC filer, looks until its statements [iss] are issued, which means sent out to the public. [nd] Its notes [nd2] don't have to give the date. [ours] Then there's us, the auditors. We look for [o3] subsequent events, too, [d1] from December 31 [o2] to March 6, the date of our report. [rule] After that, we [rule2] don't have to search any more. Our search [ti3] stops at the report date.
 
 ## One question settles it (test)
 
@@ -158,7 +162,7 @@ table On the balance sheet | Polar Inc. uses
 text @feb A rate that is enacted in February belongs to __@feb2* Year 2__
 ```
 
-Next, prices. Polar owns shares in other companies. [p1] On December 31, they were worth [p1b] $500,000. [p2] By the end of February, that's down to [p2b] $400,000. So it has [ti1] lost $100,000. Does Polar change its balance sheet? [bs] No. [bs2] $500,000 really was the price that day. What moved it came later. [nt] The drop goes [nt2] in a note, if it's material. [fix] So three things on Polar's balance sheet are [ti2] fixed at year-end. [f1] The first is [f1b] share prices. [f2] The second is [f2b] exchange rates. [f3] And for deferred taxes, it's the tax rates that were [f3b] enacted by that day. [feb] If a new rate is enacted in February, it belongs to [feb2] Year 2.
+Next, prices. Polar owns shares in other companies. [p1] On December 31, they were worth [p1b] $500,000. [p2] By the end of February, that's down to [p2b] $400,000. So it has [ti1] lost $100,000. Does Polar change its balance sheet? [bs] No. [bs2] $500,000 really was the price that day. What moved it came later. [nt] The drop goes [nt2] in a note, if it's material. [fix] So three things on Polar's balance sheet are [ti2] fixed at year-end. [f1] The first is [f1b] share prices. [f2] The second is [f2b] exchange rates. [f3] And for deferred taxes, it's the tax rates that were [f3b] enacted by that day. Each one is measured on December 31, so a later change is something new. [feb] If a new rate is enacted in February, it belongs to [feb2] Year 2.
 
 ## The old heaters (stock)
 
@@ -218,11 +222,11 @@ small Las Vegas Sands, Form 10-K for 2019, Note 1
 # What if Polar Inc. __@ti4=yellow leaves the note out__?
 table The missing note is | Our opinion
 - @m1 Material | __@m1b* Qualified__
-- @m2 Material and pervasive | __@m2b* Adverse__
+- @m2 Material and __@m2d pervasive__: // it changes __@m2c the statements as a whole__ | __@m2b* Adverse__
 text @eom An emphasis-of-matter paragraph in __@own our report__ is __@eom2=yellow* no substitute__
 ```
 
-Back to the fire. What does a Type 2 note [ti1] have to say? Two things. [n1] The first is [n1b] what happened. [n2] The second is what it will cost. That can be [n2b] an estimate, or [n2c] a statement that no estimate can be made. [sands] Here's a real one. Las Vegas Sands runs casinos in Macao. [sfeb] On [sf2] February 4, 2020, the government there said that [sf3] its casinos must close, because of the coronavirus. [sf7] Three days later, the company filed [ti2] its annual report [sf7b] for 2019. [q] The note had [ti3] both parts. [q0] It said that the casinos [q0b] had to close, [q1] and that the effect, quote, [q1b] "will be material, but [q2] cannot be reasonably estimated [q3] at this time." [q4] And the 2019 numbers [q5] didn't change. [miss] Now say that Polar [ti4] leaves its note out. Then its statements are misstated. [m1] If that's material, our opinion is [m1b] qualified. [m2] If it's pervasive, too, it's [m2b] adverse. [eom] Could we just write about the fire [own] in our own report? No. An emphasis-of-matter paragraph is [eom2] no substitute for their note.
+Back to the fire. What does a Type 2 note [ti1] have to say? Two things. [n1] The first is [n1b] what happened. [n2] The second is what it will cost. That can be [n2b] an estimate, or [n2c] a statement that no estimate can be made. [sands] Here's a real one. Las Vegas Sands runs casinos in Macao. [sfeb] On [sf2] February 4, 2020, the government there said that [sf3] its casinos must close, because of the coronavirus. [sf7] Three days later, the company filed [ti2] its annual report [sf7b] for 2019. [q] The note had [ti3] both parts. [q0] It said that the casinos [q0b] had to close, [q1] and that the effect, quote, [q1b] "will be material, but [q2] cannot be reasonably estimated [q3] at this time." [q4] And the 2019 numbers [q5] didn't change. [miss] Now say that Polar [ti4] leaves its note out. Then its statements are misstated. [m1] If that's material, our opinion is [m1b] qualified. [m2] If it's so important that it changes [m2c] the statements as a whole, the exam calls it [m2d] pervasive, and our opinion is [m2b] adverse. [eom] Could we just write about the fire [own] in our own report? No. An emphasis-of-matter paragraph is [eom2] no substitute for their note.
 
 ## Where the auditor looks (look)
 
@@ -250,11 +254,12 @@ text @std The same four procedures apply under __@st1 AICPA__ and __@st2 PCAOB__
 image review-talk 1:1 w=500
 [right]
 list plain
-- @k1 New __@k1b loans, guarantees, and commitments__
+- @k1 New __@k1b loans, guarantees__, or commitments
 - @k2 New __@k2b stock__, or a merger
 - @k3 Things that it sold, bought, or __@k3b lost__
 - @k4 News about __@k4b lawsuits and estimates__
-- @k5 __@k5b Unusual adjustments__ since year-end
+- @k5 __@k5b Unusual entries__ since year-end
+- @k6 Any doubt that it can __@k6b stay in business__
 --- @two
 # Two letters come __@ti4 at the end__
 cards h=250
@@ -263,7 +268,7 @@ cards h=250
 text @cut Cutoff tests use January's papers, too, but they are __@cut2 about December__
 ```
 
-And how did we even hear about the fire? [ti1] It was in the minutes. The board met on [d0] February 24, [d1] and it talked about [d1b] the fire of [d1c] February 16. [nm] If a meeting has no minutes yet, we [nm2] ask what happened there. [four] In all, there are [ti2] four procedures. [g1] We learn how [g1b] management looks for these events. [g2] We read [g2b] the minutes since year-end. [g3] We read [g3b] the latest interim statements. [g4] And we [g4b] ask questions. [std] Those same four procedures apply under [st1] AICPA auditing standards, and under [st2] PCAOB standards for public companies. [ask] [ti3] What do we ask about? [k1] New [k1b] loans, guarantees, and commitments. [k2] New [k2b] stock, or a merger. [k3] Things that Polar sold, bought, or [k3b] lost. [k4] News about [k4b] lawsuits and estimates. [k5] And any [k5b] unusual adjustments since year-end. [two] Then two letters come [ti4] at the end. [h1] One is from the lawyer, dated [h1b] close to our report. [h2] The other is from management, dated [h2b] the same day as our report. And here's a trap. [cut] Cutoff tests look at January's papers, too, but they aren't part of this search. They're [cut2] about December's balances.
+And how did we even hear about the fire? [ti1] It was in the minutes. The board met on [d0] February 24, [d1] and it talked about [d1b] the fire of [d1c] February 16. [nm] If a meeting has no minutes yet, we [nm2] ask what happened there. [four] In all, there are [ti2] four procedures. [g1] We learn how [g1b] management looks for these events. [g2] We read [g2b] the minutes since year-end. [g3] We read [g3b] the latest interim statements. [g4] And we [g4b] ask questions. [std] Those same four procedures apply under [st1] AICPA auditing standards, and under [st2] PCAOB standards for public companies. [ask] [ti3] What do we ask about? [k1] Has Polar made new promises to pay, such as [k1b] loans or guarantees? [k2] Has it sold new [k2b] stock, or agreed to a merger? [k3] Has it sold, bought, or [k3b] lost anything big? [k4] Is there news about [k4b] a lawsuit, or about an estimate? [k5] Has anybody made [k5b] unusual entries since year-end? [k6] And is there any doubt that Polar can [k6b] stay in business? [two] Then two letters come [ti4] at the end. [h1] One is from the lawyer, dated [h1b] close to our report. [h2] The other is from management, dated [h2b] the same day as our report. And here's a trap. [cut] Cutoff tests look at January's papers, too, but they aren't part of this search. They're [cut2] about December's balances.
 
 ## Five events, one at a time (sort)
 
@@ -299,7 +304,7 @@ stack max=160000
 text @law3 Year 1 gets __@law4* another $60,000__ of expense
 ```
 
-Now sort [ti1] these five as they come in. [e1] On January 15, Polar settles a lawsuit, for more than it recorded. [e2] On January 28, it sells new stock. [e3] On February 9, it finds out that somebody stole inventory. [e4] On February 20, a window breaks. [e5] And on March 10, a flood closes its shop. [ans] For each one, [ti2] look for the cause. [s1] The lawsuit is about an accident [s1b] last fall, so Polar [s1c] adjusts. [s2] The stock is new, and it's [s2b] material, so Polar [s2c] discloses it. [s3] The theft happened [s3b] last summer, so Polar [s3c] adjusts. [s4] The window is new, too, but it's [s4b] only $900. [s4c] Leave it out. [s5] And the flood came [s5b] after the date of our report, so [s5c] our search is over. [law] And what does that lawsuit [ti3] do to Year 1? [law1] Polar had recorded [law1b] $100,000. [law2] It settled for [law2b] $160,000. [law3] So Year 1 gets [law4] another $60,000 of expense.
+Now sort [ti1] these five as they come in. [e1] On January 15, Polar settles a lawsuit, for more than it recorded. [e2] On January 28, it sells new stock. [e3] On February 9, it finds out that somebody stole inventory. [e4] On February 20, a window breaks. [e5] And on March 10, a flood closes its shop. [ans] For each one, [ti2] look for the cause. [s1] The lawsuit is about an accident [s1b] last fall, so Polar [s1c] adjusts. [s2] The stock is new, and it's [s2b] material, so Polar [s2c] discloses it. [s3] The theft happened [s3b] last summer, so Polar [s3c] adjusts. [s4] The window is new, too, but it's [s4b] only $900. [s4c] Leave it out. [s5] And the flood came [s5b] after the date of our report, when [s5c] our search is over. We don't have to go looking for it. [law] And what does that lawsuit [ti3] do to Year 1? [law1] Polar had recorded [law1b] $100,000. [law2] It settled for [law2b] $160,000. [law3] So Year 1 gets [law4] another $60,000 of expense.
 
 ## A search that goes on longer (longer)
 

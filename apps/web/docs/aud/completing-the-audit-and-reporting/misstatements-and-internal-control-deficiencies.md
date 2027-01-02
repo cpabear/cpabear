@@ -23,9 +23,13 @@ A **misstatement** is a difference between the amount, classification, presentat
 
 The distinction matters in the evaluation. A factual misstatement is certain. A judgmental misstatement depends on how far management's estimate sits from the auditor's range. A projected misstatement carries sampling risk, so the true amount could be larger.
 
+The type also decides what the auditor asks management to do. A factual misstatement only has to be recorded. For a judgmental one, the auditor asks management to change the estimate or the policy, and listens to its reasons. For a projected one, there is no entry to record yet, because nobody knows which items are wrong, so the auditor asks management to go through the whole population and correct what it finds.
+
+**Example.** Grizzly Ski Co.'s customers owe it \$3,000,000. The auditor tests \$400,000 of the balances and finds \$12,000 of overstatements, or 3%. Projected to the whole, that is \$3,000,000 × 3% = \$90,000 (see [Ratio Estimation](../audit-sampling/sampling-for-substantive-tests.md#ratio-estimation)). The summary of misstatements takes the \$90,000. It does not take \$12,000, which is only what the sample showed, or the two added together, because the \$90,000 already includes the \$12,000.
+
 <Picture name="misstatement-three-buckets" />
 
-For a judgmental misstatement in an estimate, the auditor often develops a **range** of reasonable amounts rather than a single figure. If management's estimate falls inside the range, the auditor does not treat it as misstated, although it still watches for a pattern of possible bias across estimates. If the estimate falls outside the range, the misstatement is the difference between management's estimate and the **nearest end** of the range, since any amount within the range would be reasonable. In the warranty example, if the evidence supported a range of \$350,000 to \$420,000, the judgmental misstatement would be \$350,000 - \$200,000 = \$150,000.
+For a judgmental misstatement in an estimate, the auditor often develops a **range** of reasonable amounts rather than a single figure. If management's estimate falls inside the range, the auditor does not treat it as misstated, although it still watches for a pattern of possible bias across estimates. If the estimate falls outside the range, the misstatement is the difference between management's estimate and the **nearest end** of the range, since any amount within the range would be reasonable. In the warranty example, if the evidence supported a range of \$350,000 to \$420,000, the judgmental misstatement would be \$350,000 - \$200,000 = \$150,000. Sometimes the evidence supports a single amount, called a point estimate, rather than a range. Then the misstatement is the whole difference from that amount: \$180,000 if the evidence pointed to \$380,000.
 
 ```drawing
 id: FIG-AUD-00338
@@ -224,6 +228,17 @@ stack max=60000 Iron curtain (year-end balance sheet): all that is still wrong
 - green 15000 $15,000 ;; From this year
 ```
 
+<Picture name="invoice-from-last-year" />
+
+Panda's error stays on the balance sheet and grows, which is the kind that the rollover method alone can miss. Other errors **turn around**, and those are the kind that the iron curtain method alone can miss. Suppose that Grizzly Ski Co. ran \$30,000 of advertising in December of Year 1 and recorded it in January of Year 2, when it paid the bill. Nobody corrected the error in Year 1, because it was immaterial. In Year 2 it comes back in the other direction:
+
+| | Year 1 | Year 2 |
+|---|---|---|
+| Pretax income | \$30,000 too high | \$30,000 too low |
+| Liabilities at year-end | \$30,000 too low | Right |
+
+At the end of Year 2 the balance sheet is right, so the iron curtain method shows nothing. The rollover method shows that Year 2's income carries \$30,000 of Year 1's expense. So the auditor looks at last year's summary of uncorrected misstatements and asks of each item whether it is still on the balance sheet, whether it has reversed through this year's income, or both.
+
 Two rules of thumb help. First, a misstatement that is material on its own is unlikely to be offset by other misstatements. Second, misstatements affect different totals. A misclassification between two income statement line items changes those lines but not net income, so it is evaluated against the lines it affects rather than added to misstatements that change income.
 
 <MultipleChoice id="MCQ-AUD-01041">
@@ -419,11 +434,11 @@ buckets
 
 A **classification misstatement** puts an amount on the wrong line: a current liability reported as noncurrent, or a selling expense reported in cost of sales. It does not change the total the two lines share, so the auditor does not decide its materiality by comparing its size with overall materiality alone. The auditor weighs qualitative considerations instead: the effect on debt covenants and other contractual requirements, on individual line items and subtotals, and on key ratios.
 
-That judgment can go either way. A classification misstatement may be immaterial even though it exceeds the materiality used for other misstatements, if it is small relative to the line items it affects and changes neither the income statement nor any key ratio. A smaller one can be material if it changes a subtotal or ratio that users rely on.
+That judgment can go either way. A classification misstatement may be immaterial even though it exceeds the materiality used for other misstatements, if it is small relative to the line items it affects and changes neither the income statement nor any key ratio. A smaller one can be material if it changes a subtotal or ratio that users rely on. For example, \$150,000 of factory repairs reported in selling expenses leaves net income as it was, but it makes cost of sales too low and gross profit too high, which matters if a loan agreement or a bonus plan depends on gross profit.
 
 <Picture name="loan" />
 
-**Example.** Materiality for Grizzly Industries is \$400,000. Grizzly reported a \$600,000 long-term note receivable in other noncurrent assets rather than in long-term investments, two lines of \$8 million and \$12 million. The amount exceeds materiality, but it is small relative to both lines and changes no subtotal, income, or key ratio, so the auditor can conclude it is immaterial. Grizzly also reported \$250,000 of debt due within a year as long-term. That amount is below materiality, but Grizzly's loan agreement requires a current ratio of at least 1.5. With current assets of \$3,800,000 and reported current liabilities of \$2,500,000, Grizzly shows a ratio of 1.52; with the debt classified correctly, current liabilities are \$2,750,000 and the ratio falls to 1.38, a covenant violation. That misstatement is material.
+**Example.** Materiality for Grizzly Industries is \$400,000. Grizzly reported a \$600,000 long-term note receivable in other noncurrent assets rather than in long-term investments, two lines of \$8 million and \$12 million. The amount exceeds materiality, but it is small relative to both lines and changes no subtotal, income, or key ratio, so the auditor can conclude it is immaterial. Grizzly also reported \$250,000 of debt due within a year as long-term. That amount is below materiality, but Grizzly's loan agreement requires a current ratio of at least 1.5. With current assets of \$3,800,000 and reported current liabilities of \$2,500,000, Grizzly shows a ratio of 1.52; with the debt classified correctly, current liabilities are \$2,750,000 and the ratio falls to 1.38, a covenant violation. That misstatement is material. It may not be the last correction, either: if the violation lets the lender demand the whole loan, the part that is due in later years becomes current too, unless the lender gives up that right for more than a year from the balance sheet date (see [Current Liabilities](/textbooks/far/financial-statement-presentation/balance-sheet#current-liabilities)).
 
 ```drawing
 id: FIG-AUD-00342

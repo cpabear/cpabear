@@ -1421,7 +1421,7 @@ export const simulations: TbsQuestion[] = [
           cell("Ashcombe Farms"),
           spf(
             "Basis of Accounting paragraph only; no description of purpose and no alert",
-            "The cash basis is a special-purpose framework, so the report includes a Basis of Accounting (emphasis-of-matter) paragraph stating that the basis is not GAAP. A restricted-use alert and a description of purpose are required only for regulatory and contractual bases.",
+            "The cash basis is a special-purpose framework, so the report includes a Basis of Accounting (emphasis-of-matter) paragraph stating that the basis is not GAAP. A restricted-use alert and a description of purpose belong in reports on regulatory and contractual bases.",
           ),
         ],
         [

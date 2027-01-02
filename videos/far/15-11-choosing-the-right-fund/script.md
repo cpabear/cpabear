@@ -32,7 +32,7 @@ image public-school 1:1 w=360
 text @b4 A separate government that // only runs __@b4b* the public schools__
 ```
 
-Every time a government does something, it has to choose [ti1] which fund it goes in. [h1] A fund is [h1b] a set of books for one purpose. [h2] The exam describes [h2b] an activity, like a bus line, or a gift, [h3] and you [h3b] pick the fund. And the fund decides the accounting. [bill] Take one tax bill. [b1] In Bear City, somebody who owns a house gets a property tax bill for [b1b] $3,000, and pays all of it to the city. [b2] $1,200 is for the city. [b3] But $1,800 is for the school district. [b4] That's [ti2] a separate government, which only runs [b4b] the public schools. So the [b5] $1,800 isn't the city's money, and it needs a fund of its own. [title] In this video, you'll see [kinds] the eleven kinds of funds, and three questions that find the right one: [whose] whose money it is, [customers must] whether customers pay, [purpose gift] and what it's for. Then we'll try them on [streets] a new sidewalk, and on [real] San Francisco.
+Every time a government does something, it has to choose [ti1] which fund it goes in. [h1] A fund is [h1b] a set of books for one purpose. [h2] The exam describes [h2b] an activity, like a bus line, or a gift, [h3] and you [h3b] pick the fund. And the fund decides the accounting. [bill] Take one tax bill. [b1] In Bear City, somebody who owns a house gets a property tax bill for [b1b] $3,000, and pays all of it to the city. [b2] $1,200 is for the city. [b3] But $1,800 is for the school district. [b4] That's [ti2] a separate government, which only runs [b4b] the public schools. So the [b5] $1,800 isn't the city's money, and it needs a fund of its own. [title] In this video, you'll see [kinds] the eleven kinds of funds, and three questions that find the right one: [whose] whose money it is, [customers must] whether customers pay, [purpose gift] and what it's for. Then we'll use them on [streets] a new sidewalk, and on [real] San Francisco.
 
 ## Eleven kinds, in three groups (kinds)
 
@@ -298,37 +298,43 @@ table If the owners do not pay | Fund that pays the bonds | Government-wide
 - @d5 The city __@d5b=yellow has no duty__ | @d6 __@d6+0.3* Custodial__ | @d7 __@d7+0.3 Only in the notes__
 ```
 
-Now try something harder. Elm Street gets a new sidewalk. [e1] It helps [e1b] only the people on that street, [e2] so [ti1] the city charges [e2b] the owners there. [e3] That's called [e3b] a special assessment. [when] [e4] The city sells bonds, which pay the builder now. [ti3] [e5] Then the owners pay a little each year, [e6] until the bonds are paid. [d1] The building work is usually in [d1b] a capital projects fund. [two] But which fund pays back the bonds? Ask this. If the owners didn't pay, would the city [ti2] have to help? [d2] In most cases, it would. The rule calls that [d2b] obligated in some manner. [d3] Then it's a debt service fund, [d4] and the bonds are a liability in the government-wide statements. [d5] But if the city has [d5b] no duty at all, it's just passing money along. That's question one again. [d6] So it's a custodial fund, [d7] and the bonds are only in the notes.
+Now try something harder. Elm Street gets a new sidewalk. [e1] It helps [e1b] only the people on that street, [e2] so [ti1] the city charges [e2b] the owners there. [e3] That's called [e3b] a special assessment. [when] First, [e4] the city sells bonds, and that money pays the builder now. [ti3] Then [e5] the owners pay the city a little each year, [e6] until the bonds are paid off. [d1] The building work goes where building work usually goes, in [d1b] a capital projects fund. [two] But which fund pays back the bonds? Ask this. If the owners didn't pay, would the city [ti2] have to help? [d2] In most cases, it would. The rule calls that [d2b] obligated in some manner. [d3] Then it's a debt service fund, [d4] and the bonds are a liability in the government-wide statements. [d5] But if the city has [d5b] no duty at all, it's just passing money along. That's question one again. [d6] So it's a custodial fund, [d7] and the bonds are only in the notes.
 
-## Now try San Francisco (real)
+## San Francisco, fund by fund (real)
 
 ```screen
-# Name the fund __@ti1 before I do__
-[left 34]
-image plane 1:1 w=420
-[right]
-table What San Francisco has | Fund
-- @a1 Its airport | @a1b! __@a1b+0.3 Enterprise__
-- @a2 A shop that repairs // the city's own cars | @a2b! __@a2b+0.3 Internal service__
+# San Francisco has __@ti1 nearly every kind__
+buckets h=170
+- @a1 ![plane] Its airport
+  - @a2 Customers: __@a2b the public__
+  - @a3 __@a3b* An enterprise fund__
+- @a4 ![motor-pool] Its repair shop for city cars
+  - @a5 Customers: __@a5b its own departments__
+  - @a6 __@a6b* An internal service fund__
+small City and County of San Francisco, // Annual Comprehensive Financial Report, year ended June 30, 2026
 --- @more
-# These have no customers, __@ti2 so what are they for?__
-[left 34]
-image paving 1:1 w=420
-[right]
-table What San Francisco has | Fund
-- @a3 A gas tax, for streets | @a3b! __@a3b+0.3 Special revenue__
-- @a4 Gifts it can't spend, // only what they earn | @a4b! __@a4b+0.3 Permanent__
+# No customers, __@ti2 so what is the money for__?
+buckets h=170
+- @b1 ![paving] State gas taxes
+  - @b2 Only __@b2b for streets and highways__
+  - @b3 __@b3b* A special revenue fund__
+- @b4 ![library-gift] Gifts left to the city
+  - @b5 It spends __@b5b only the earnings__
+  - @b6 __@b6b* A permanent fund__
 --- @last
-# And this money __@ti3 is for others__
-[left 34]
-image retired 1:1 w=420
+# The first question __@ti3 can settle it alone__
+[left 38]
+image retired 1:1 w=460
 [right]
-table What San Francisco has | Fund
-- @a5 $41.2 billion, for // its workers' pensions | @a5b! __@a5b+0.3 Pension trust__
-small City and County of San Francisco, // Annual Comprehensive Financial Report, // year ended June 30, 2026
+big @c1 __@c1b $41.2 billion__ for pensions
+list plain
+- @c2 It is held __@c2b for the city's workers__
+- @c3 __@c3b* A pension trust fund__
+- @c4 The city's own totals __@c4b=yellow leave it out__
+small San Francisco's report, June 30, 2026
 ```
 
-Here are some things that San Francisco really has. Try to name the fund [ti1] before I do. [a1] First, its airport, where customers pay. [pause 1] [a1b] That's an enterprise fund. [a2] A shop that repairs the city's own cars, and bills the departments? [pause 1] [a2b] Internal service. [more] The next two have no customers, [ti2] so ask what they're for. [a3] A gas tax, for streets? [pause 1] [a3b] Special revenue. [a4] Gifts that people left to the city, where only the earnings can be spent? [pause 1] [a4b] A permanent fund. [last] And last, [a5] $41.2 billion that can only be used for its workers' pensions? [pause 1] [a5b] That's a pension trust fund. The money [ti3] is held for others.
+Now let's use the three questions on a real city. San Francisco has [ti1] nearly every kind of fund. [a1] Start with its airport. The money isn't held for others, so do customers pay? [a2] They do, and they're [a2b] the public. [a3] So it's in [a3b] an enterprise fund. [a4] The city also has a shop that repairs its own cars. [a5] That shop has customers, too, but they're [a5b] the city's own departments. [a6] So it's in [a6b] an internal service fund. [more] The next two have no customers, [ti2] so ask what the money is for. [b1] The state's gas taxes can be spent [b2] [b2b] only on streets and highways. [b3] One set purpose means [b3b] a special revenue fund. [b4] And some people left gifts to the city. [b5] It has to keep those gifts, and can spend [b5b] only what they earn. [b6] So they're in [b6b] a permanent fund. [last] And sometimes, [ti3] the first question settles it alone. [c1] San Francisco has [c1b] $41.2 billion for pensions. Whose money is that? [c2] It's held [c2b] for the city's workers. [c3] So it's in [c3b] a pension trust fund, [c4] and the city's own totals [c4b] leave it out.
 
 ## The three questions (recap)
 
@@ -347,4 +353,4 @@ So here's how [ti1] three questions find the fund. First, whose money is it? [r1
 
 ## Where to go next (outro)
 
-[links] If you get stuck on a question like this, start with whose money it is. [next] Next, we'll leave governments, and see what a public company has to tell its investors, and how fast.
+[links] So whenever you have to choose a fund, start by asking whose money it is. [next] Next, we'll go back to a charity, and sort what it spends into programs, management, and fundraising.

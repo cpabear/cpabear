@@ -233,6 +233,18 @@ cards h=210
 
 One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AICPA auditing standards (GAAS), controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, PCAOB standards require the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
 
+<Picture name="books-close" />
+
+The close gets this attention because of who does the work. All year, a system records a sale the same way every time. In the last few days, people type entries by hand, they are in a hurry, and some of them are the managers whose results are being measured. So the auditor asks who made each kind of entry, and what would stop a wrong one:
+
+| Entry | Who makes it | What would stop a wrong one |
+|---|---|---|
+| **Standard** | The system posts it: daily sales, payroll, monthly depreciation | Controls built into the system, every time |
+| **Nonstandard** | A person types it into the ledger: an estimate, a correction, a one-time transaction | A second person who reviews the support before it posts |
+| **Top-side** | A person types it into the consolidation spreadsheet, and it never reaches a ledger | The same review, and a comparison of the spreadsheet with the ledgers |
+
+For an issuer's period-end process, PCAOB standards list what the auditor looks at, and each item is a plain question: What goes in, what is done with it, and what comes out? How much of it does IT do, and where does a person take over? Who from management takes part? Which locations are involved? What types of adjusting and consolidating entries are made? And how do management, the board of directors, and the audit committee oversee it?
+
 <MultipleChoice id="MCQ-AUD-00367">
 
 The auditor of Ursa Security, a nonissuer, plans a substantive approach for every account and does not plan to test the operating effectiveness of any control. Which of the following controls must the auditor nonetheless identify and evaluate for design and implementation?
@@ -278,6 +290,55 @@ Polar Inc. is an issuer, and its auditor is performing an integrated audit. Pola
 Financial close and reporting is significant in every audit because every account passes through it. In an integrated audit, PCAOB standards require the auditor to evaluate the period-end financial reporting process: its inputs, procedures, and outputs; the extent of IT involvement; who participates from management; the locations involved; the types of adjusting and consolidating entries; and the oversight by management, the board, and the audit committee. Polar's spreadsheets and topside entries are exactly the kind of period-end activity that evaluation covers.
 
 </MultipleChoice>
+
+### Entries on the Consolidation Spreadsheet {/* #entries-on-the-consolidation-spreadsheet */}
+
+<Picture name="spreadsheet" />
+
+Polar Holdings Inc., an issuer, is a parent with three subsidiaries. North makes frozen food, South sells it to stores, and Cold Storage runs the freezers. Each has its own general ledger, and the parent adds the three together on a spreadsheet. Year 2 sales, in millions, look like this:
+
+| | North | South | Cold Storage | Top-side | Consolidated |
+|---|---:|---:|---:|---:|---:|
+| Sales | \$12.4 | \$9.6 | \$6.2 | (\$1.2) | \$27.0 |
+
+No ledger holds the \$27.0 million, so the auditor follows each number into the spreadsheet and asks what would catch a mistake on the way.
+
+**A number typed wrong.** Suppose somebody reads \$12,400,000 in North's ledger and types \$14,200,000. Two digits trade places, and sales are \$1,800,000 too high. The control is a **tie-out**: somebody compares each subsidiary's column with its ledger, and clears every difference.
+
+**An entry nobody reviews.** At Cold Storage, the controller prepares entries and posts them alone. The CFO reviews top-side entries, but only from \$250,000. Three entries of \$200,000 each put \$600,000 into the statements, and nobody has to look at any of them.
+
+```drawing
+id: FIG-AUD-01717
+# Three entries under the limit, and nobody looks
+text: The chief financial officer reviews top-side entries from $250,000. Three entries of $200,000 each stay under that line, so $600,000 reaches the statements without a review.
+slide: aud/5.7/flaw/3
+svg h=520
+<path d="M0 90H1180" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 12" />
+<text x="1210" y="78">$250,000</text><text class="ax" x="1210" y="126">The CFO reviews it</text>
+<g><column x="80" y="162" width="250" height="288" class="green" /><text x="205" y="150" text-anchor="middle">$200,000</text><text class="ax" x="205" y="500" text-anchor="middle">First entry</text></g>
+<g><column x="460" y="162" width="250" height="288" class="green" /><text x="585" y="150" text-anchor="middle">$200,000</text><text class="ax" x="585" y="500" text-anchor="middle">Second entry</text></g>
+<g><column x="840" y="162" width="250" height="288" class="green" /><text x="965" y="150" text-anchor="middle">$200,000</text><text class="ax" x="965" y="500" text-anchor="middle">Third entry</text></g>
+<text x="1210" y="330">$600,000</text><text class="ax" x="1210" y="384">In the statements</text>
+[phone]
+table Entry | Amount | Reviewed?
+- First | $200,000 | No
+- Second | $200,000 | No
+- Third | $200,000 | No
+- (total) In the statements | $600,000 |
+```
+
+Nobody broke the rule here. The control is **not designed effectively**, because it would miss this even if everyone followed it, so testing whether people follow it adds nothing. The auditor tests more journal entries, does not rely on the spreadsheet until it has been tested, and evaluates how severe the deficiency is. A significant deficiency or a material weakness goes to management and the audit committee in writing.
+
+**An entry nobody makes.** During the year, North sold food that cost it \$900,000 to South for \$1,200,000. By year-end, South had sold half of it to stores. North's ledger shows a profit of \$300,000, but the group has sold only half of the food to an outsider, so only \$150,000 of that profit has been earned. The other \$150,000 sits in the cost of South's inventory. A top-side **elimination** takes it out:
+
+```journal
+December 31, Year 2 (on the consolidation spreadsheet)
+Dr. Sales[r] 1,200,000
+Cr. Cost of goods sold[x] 1,050,000
+Cr. Inventory[a] 150,000
+```
+
+Without it, consolidated sales are \$1,200,000 too high, and inventory and pretax income are each \$150,000 too high. Each ledger is right by itself, so no check inside one subsidiary would notice. The auditor asks how Polar finds every sale between its companies, and how it knows what was still on hand at year-end.
 
 ### Processes Behind Accounting Estimates {/* #processes-behind-accounting-estimates */}
 
@@ -556,6 +617,15 @@ At each point where important processing occurs, the standards direct the audito
 
 A good answer still needs a look at the latest example. The city of Baltimore sends the water bills for the county around it too. When the county saw an account with a problem, it sent the city a ticket: 11,747 of them in about three years. In December 2020, the inspectors general of the city and the county [reported](https://www.baltimorecity.gov/media/document/20-0040-iroifppdf) that 8,650 were still open, and that senior officials had been "unaware of the 8,650 open tickets." A list of exceptions is a control only if someone works through it. So after asking "What do you do when you find an error?", the auditor asks to see the last one.
 
+**Example.** Kodiak Ski Co.'s written procedures say that only human resources (HR) changes a pay rate, from a form that HR's director signs, and that payroll can only read the rates. In November, the auditor follows one ski maker's pay for a week through the process.
+
+- **Reperform the pay:** the supervisor approved 46 hours, and HR's form gives a rate of \$30. Gross pay should be 40 × \$30 = \$1,200, plus 6 × \$45 = \$270 of overtime, or **\$1,470**.
+- **Compare it with the payroll register:** the register has \$1,568, which is \$98 more. Its regular pay of \$1,280 ÷ 40 hours is \$32 an hour.
+- **Find out why:** the change log shows that a payroll clerk raised the rate to \$32 on October 4, after the supervisor sent an email. HR has no form for the change.
+- **Conclude:** the control is designed effectively but **not implemented**, because the system lets payroll do what the procedures forbid. The risk left open is pay at a rate that HR did not approve (accuracy), for every employee and not only this one.
+
+The raise itself may turn out to be fine. But if the auditor had only asked who changes pay rates, the answer would have been the one in the written procedures.
+
 <MultipleChoice id="MCQ-AUD-00375">
 
 Kodiak Corp.'s ERP is set to hold any sales order that would take a customer's balance over its credit limit until the credit manager releases it. During the walkthrough, the credit manager describes this automated control. Which of the following procedures would best corroborate her description?
@@ -806,6 +876,16 @@ The processes in this chapter handle **routine** transactions: thousands of sale
 **Nonroutine transactions** are unusual in size or nature, so they occur infrequently, and they are more likely to be misstated. They involve more management intervention in choosing the accounting, more manual handling of the data, and more complex calculations or accounting principles, and their nature can make it hard for the entity to build effective controls over them. The routine controls the walkthrough examined never touch them. For each kind of nonroutine transaction the entity had during the year, the auditor asks how it is identified, who decides the accounting, how the entry is prepared, and who reviews it. Most of the controls that answer those questions are part of the financial close and the controls over journal entries described earlier, such as review of the supporting agreement and the proposed entry by someone with the expertise and independence to challenge it.
 
 **Example:** Ursa Security's revenue process is automated from order to ledger. This year Ursa also received \$2,000,000 to settle a patent lawsuit. The settlement never passed through the revenue process: the controller drafted the entry from the settlement agreement, and the CFO reviewed the agreement and the entry before it posted. That review is the control the auditor evaluates for the settlement.
+
+**Example:** Polar Holdings Inc. sells an ice cream brand, the first brand it has ever sold, for \$4,500,000. The brand is on the books at \$3,200,000, so the gain is \$1,300,000. An accountant who has never recorded such a deal could put the whole \$4,500,000 into sales. The controls that run every day would not notice, because the deal never passes through them:
+
+| Control | What it looks at | Would it catch the mistake? |
+|---|---|---|
+| The system checks the prices on orders | Orders for frozen food | No |
+| The warehouse matches shipments to orders | Boxes that leave the freezer | No |
+| The CFO reviews the contract and the entry before it posts | The brand sale itself | Yes, if the CFO knows the accounting well enough to question it |
+
+The auditor reads the contract too, and looks for evidence that the review took place, such as the CFO's questions and the changes that followed.
 
 <MultipleChoice id="MCQ-AUD-00383">
 

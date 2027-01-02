@@ -17,6 +17,7 @@ buckets h=230
   - @gone __@gone+0.1 They are gone__
 - @bor ![guitar-pawn] __@bor+0.3 Borrow against them__
   - @col They are __@col+0.2* the collateral__
+  - @gt Like __@gt+0.3 a guitar__ left with a lender
 --- @tm
 # __@ti2 T-Mobile__ sells some of its receivables
 logo t-mobile
@@ -46,7 +47,7 @@ stack max=30 Debt
 small Rounded, from Verizon's Form 10-K for 2025, Notes 7 and 8
 ```
 
-A company can turn its receivables into [ti1] cash today, before its customers pay. There are two ways. [sell] It can sell the receivables, [gone] and then they're gone. [bor] Or it can borrow, and use them as [col] the collateral, the way somebody might borrow some money and leave a guitar until it's paid back. [tm] Take [ti2] T-Mobile. [wh] Its customers owe it for their monthly bills, and for phones that they pay for in installments. [ou] T-Mobile sells some of those receivables to outside companies, [of] so they come off its balance sheet. [fee] It still collects the money, for a fee. [fig] At the end of 2025, [b1] the amount that was off its balance sheet was about [b165] $1.65 billion. And [ti3] selling has a cost. [ls] Its losses on these sales that year were [b58] $58 million. [vz] [ti4] Verizon does something that sounds the same. It moves receivables into separate companies, and those companies [br] borrow against them. [ctl] But Verizon still controls those companies, so everything [stay] stays on its own balance sheet. [v1] That's about [v30] $30 billion of receivables, [v2] and [v27] $27 billion of debt beside them. [title] In this video, we'll see [test] how to tell a sale from a loan, and [line stays] what each one does to the books. Then we'll [factor recourse] sell receivables to a factor, [pledge collect] borrow against some, and [quick] test four contracts.
+A company can turn its receivables into [ti1] cash today, before its customers pay. There are two ways. [sell] It can sell the receivables, [gone] and then they're gone. [bor] Or it can borrow, and use them as [col] the collateral. That's something the lender can take if it isn't paid back, [gt] like a guitar that somebody leaves with a lender. [tm] Take [ti2] T-Mobile. [wh] Its customers owe it for their monthly bills, and for phones that they pay for in installments. [ou] T-Mobile sells some of those receivables to outside companies, [of] so they come off its balance sheet. [fee] It still collects the money, for a fee. [fig] At the end of 2025, [b1] the amount that was off its balance sheet was about [b165] $1.65 billion. And [ti3] selling has a cost. [ls] Its losses on these sales that year were [b58] $58 million. [vz] [ti4] Verizon does something that sounds the same. It moves receivables into separate companies, and those companies [br] borrow against them. [ctl] But Verizon still controls those companies, so everything [stay] stays on its own balance sheet. [v1] That's about [v30] $30 billion of receivables, [v2] and [v27] $27 billion of debt beside them. [title] In this video, we'll see [test] how to tell a sale from a loan, and [line stays] what each one does to the books. Then we'll [factor recourse] sell receivables to a factor, [pledge collect] borrow against some, and [quick] test four contracts.
 
 ## Is it a sale? (test)
 
@@ -60,6 +61,7 @@ list plain
 - @owe The shops owe it __@k100 $100,000__
 - @sp They will pay __@sp+0.6 in the spring__
 - @fin A finance company __@fin+0.8 offers cash now__
+- @ask Is that __@ask+0.3* a sale, or a loan__?
 --- @st
 # __@ti2 Three questions__ decide what it is
 stairs
@@ -80,7 +82,7 @@ list plain
 # Three questions decide what it is
 stairs
 - @q1 Out of reach // of its creditors? | @q1+1.4 No > Loan
-- @q2 Can the buyer // __@q2c pledge or resell them__? | @q2+1.4 No > Loan
+- @q2 Can the buyer // __@q2c pledge or resell them__? | @q2n No > Loan
 - @q3 Has the seller // really let go? | @q3+1.4 No > Loan
 - @fn (end) Sale
 --- @tie
@@ -92,7 +94,7 @@ big @let The third question: // has it __@let+0.5 really let go__?
 list plain
 - @ag Grizzly Inc. agrees to // __@ag+0.7=yellow buy them back early__
 - @hld So it still has __@hld+0.4* control__
---- @fn
+--- @q3
 # Three questions decide what it is
 stairs
 - @q1 Out of reach // of its creditors? | @q1+1.4 No > Loan
@@ -102,7 +104,7 @@ stairs
 text @sec One no makes it __@sec+0.8* a secured borrowing__: a loan, with collateral
 ```
 
-[ti1] Grizzly Inc. [giz] makes skis. [owe] The shops that sell them owe it [k100] $100,000, [sp] and they'll pay in the spring. But Grizzly needs money now, for wood and wages. [fin] So a finance company offers to take the receivables, and pay cash today. Is that a sale, or a loan? [st] It doesn't matter what the contract is called. What matters is who controls the receivables now, and [ti2] three questions decide that. [q1] First, are they [q1c] out of reach of Grizzly's creditors? [iso] That's called legal isolation. [bk] Say that Grizzly went bankrupt tomorrow. [cr] The people it owes would come for everything it has. [cn] If they could still take these receivables, Grizzly never really sold them. [q2] Second, can the buyer do what it wants with them? It has to be free to [q2c] pledge them for a loan of its own, or resell them. [tie] Third, [let] has Grizzly really let go? [ag] If it has agreed to buy the receivables back before they're due, [hld] then it still has control. [q3] [fn] Three yeses make it a sale. [sec] Even one no makes it a secured borrowing. That's a loan, with the receivables as collateral.
+[ti1] Grizzly Inc. [giz] makes skis. [owe] The shops that sell them owe it [k100] $100,000, [sp] and they'll pay in the spring. But Grizzly needs money now, for wood and wages. [fin] So a finance company offers to take the receivables, and pay cash today. [ask] Is that a sale, or a loan? [st] It doesn't matter what the contract is called. What matters is who controls the receivables now, and [ti2] three questions decide that. [q1] First, are they [q1c] out of reach of Grizzly's creditors? [iso] That's called legal isolation. [bk] Say that Grizzly went bankrupt tomorrow. [cr] The people it owes would come for everything it has. [cn] If they could still take these receivables, Grizzly never really sold them. [q2] Second, can the buyer do what it wants with them? It has to be free to [q2c] pledge them for a loan of its own, or resell them. If the contract doesn't allow that, [q2n] it's a loan. [tie] Third, [let] has Grizzly really let go? [ag] If it has agreed to buy the receivables back before they're due, [hld] then it still has control. [q3] So that's the third question, whether Grizzly has really let go. [fn] Three yeses make it a sale. [sec] Even one no makes it a secured borrowing. That's a loan, with the receivables as collateral.
 
 ## Two contracts, one line apart (line)
 
@@ -131,6 +133,7 @@ image phone-bills 1:1 w=460
 [right]
 text @q "Upon sale, we __@der0=line derecognize__ // the net carrying amount // of the receivables"
 text @der Derecognize: __@der+0.8 take off the books__
+text @net Net: __@net2* less any allowance__ on them, // __@net3 which makes the loss smaller__
 small T-Mobile's Form 10-K for 2025, Note 5
 --- @b
 # Contract B: __@ti3 a loan__
@@ -140,7 +143,7 @@ journal Grizzly Inc. has not let go
 text @no Nothing happens to __@no+0.6=yellow the receivables__
 ```
 
-Now look at two contracts from that finance company. In both of them, Grizzly [hand] hands over the $100,000 of receivables, [cash] and gets [sm] $97,000 in cash. There's one difference. [ln] Contract B says that Grizzly can, and must, buy them all back before they're due. [a] Under contract A, all three answers are yes, so it's [ti1] a sale. [a1] Debit cash for what came in. [a3] Credit accounts receivable for the full $100,000, because they're gone. [a2] And the $3,000 in between is [a2b] a loss. [tmq] [ti2] T-Mobile says it this way in its annual report. [q] Quote, "Upon sale, we [der0] derecognize the net carrying amount of the receivables." [der] To derecognize something is to take it off the books. [b] Now contract B. Grizzly has to buy them back, so it never let go, and it's [ti3] a loan. [b1] The cash is the same. [b2] But the credit goes to [b2b] a liability, [no] and nothing happens to the receivables.
+Now look at two contracts from that finance company. In both of them, Grizzly [hand] hands over the $100,000 of receivables, [cash] and gets [sm] $97,000 in cash. There's one difference. [ln] Contract B says that Grizzly can, and must, buy them all back before they're due. [a] Under contract A, all three answers are yes, so it's [ti1] a sale. [a1] Debit cash for what came in. [a3] Credit accounts receivable for the full $100,000, because they're gone. [a2] And the $3,000 in between is [a2b] a loss. [tmq] [ti2] T-Mobile says it this way in its annual report. [q] Quote, "Upon sale, we [der0] derecognize the net carrying amount of the receivables." [der] To derecognize something is to take it off the books. [net] And net means [net2] less any allowance on those receivables. The allowance comes off too, [net3] and that makes the loss smaller. [b] Now contract B. Grizzly has to buy them back, so it never let go, and it's [ti3] a loan. [b1] The cash is the same. [b2] But the credit goes to [b2b] a liability, [no] and nothing happens to the receivables.
 
 ## What the loan leaves on the books (stays)
 
@@ -166,6 +169,7 @@ statement Grizzly Inc., under contract B ;; Balance sheet, December 31 | Year 1
 - @s3 (total) __@s3b Trade receivables, net__ | $291,000
 - @s4 (label) __@s4b Liabilities__ |
 - @s4 > __@s4c* Secured borrowing__ | $97,000
+text @s1c The $300,000 still has __@s1d contract B's $100,000__ in it
 --- @m
 # Two ways to get that __@ti3=yellow wrong__
 table The mistake | Receivables, net
@@ -175,7 +179,7 @@ table The mistake | Receivables, net
 text @dis And __@dis2 disclose__ which receivables are collateral
 ```
 
-Compare what Grizzly has after each one. [r1] After [ra] the sale, it has [c1] the cash, and that's all. [r2] After [rb] the loan, it has [c2] the same cash, [r3] and it still has [c3] the receivables. [r4] But now it owes [c4] $97,000. One line in a contract put all of that [rc] debt on the balance sheet. [cost] The $3,000 is [ti1] a cost either way, but not at the same time. [k1] In a sale, it's [k1b] a loss right away. [k2] In a loan, it's [k2b] interest expense, spread over the life of the loan. [bs] Say that it's December 31, and Grizzly has just signed contract B. [s1] Its customers owe it [s1b] $300,000 in all, and the $100,000 is still part of that. [s2] So it still needs [s2b] an allowance for credit losses, $9,000 here. [s3] That leaves [s3b] $291,000. [s4] And [s4b] down with the liabilities is [s4c] [ti2] the loan. [m] There are two ways to get this [ti3] wrong. [m1] One is to take out [m1b] the $100,000, as if Grizzly had sold them. [m2] The other is to subtract [m2b] the debt from the receivables. [m3] [m3b] Keep [m3c] the two apart, [dis] and [dis2] disclose which receivables are the collateral.
+Compare what Grizzly has after each one. [r1] After [ra] the sale, it has [c1] the cash, and that's all. [r2] After [rb] the loan, it has [c2] the same cash, [r3] and it still has [c3] the receivables. [r4] But now it owes [c4] $97,000. One line in a contract put all of that [rc] debt on the balance sheet. [cost] The $3,000 is [ti1] a cost either way, but not at the same time. [k1] In a sale, it's [k1b] a loss right away. [k2] In a loan, it's [k2b] interest expense, spread over the life of the loan. [bs] Say that it's December 31, and Grizzly has just signed contract B. [s1] Its customers owe it [s1b] $300,000 in all, [s1c] and contract B's [s1d] $100,000 is still part of that. [s2] So it still needs [s2b] an allowance for credit losses, $9,000 here. [s3] That leaves [s3b] $291,000. [s4] And [s4b] down with the liabilities is [s4c] [ti2] the loan. [m] There are two ways to get this [ti3] wrong. [m1] One is to take out [m1b] the $100,000, as if Grizzly had sold them. [m2] The other is to subtract [m2b] the debt from the receivables. [m3] [m3b] Keep [m3c] the two apart, [dis] and [dis2] disclose which receivables are the collateral.
 
 ## Selling to a factor (factor)
 
@@ -214,7 +218,7 @@ journal No skis were returned
 text @l3 __@l3+0.1 No gain__: it was Grizzly Inc.'s money all along
 ```
 
-Selling receivables to a finance company is called [ti1] factoring, and the company that buys them is [fac] the factor. Here's a common deal. [wo] It's without recourse, [wo1] which means that if a shop never pays, that's [wo2] the factor's loss, not Grizzly's. [tk] For that, the factor takes [tk2] a fee. [hb] And it [hb2] holds some of the money back for a while. [sp] So follow [ti2] [p0] the $100,000. [p1] The fee is 3%, so [p1b] $3,000. [p2] The factor holds back another 5%, [p2b] $5,000, [why] in case [why2] the shops return some skis. [p3] That leaves [p3b] $92,000 for Grizzly. [j0] In the entry, [j1] debit cash. [j2] The $5,000 isn't gone. The factor will pay it once the accounts are settled, so it's [j2b] a receivable, due from the factor. [j3] Only [ti3] the fee is [j3b] a loss. [j4] And the receivables come off, all $100,000. [tr] The trap is to put the two together, and call it a loss of [tr2] $8,000. [lt] Say that no skis come back. [ti4] The factor pays the rest. [l1] Debit cash, [l2] and credit due from factor. [l3] There's no gain. It was Grizzly's money all along.
+Selling receivables to a finance company is called [ti1] factoring, and the company that buys them is [fac] the factor. Here's a common deal. [wo] It's without recourse, [wo1] which means that if a shop never pays, that's [wo2] the factor's loss, not Grizzly's. [tk] For that, the factor takes [tk2] a fee. [hb] And it [hb2] holds some of the money back for a while. [sp] So follow [ti2] [p0] the $100,000. [p1] The fee is 3%, so [p1b] $3,000. [p2] The factor holds back another 5%, [p2b] $5,000, [why] in case [why2] the shops return some skis. [p3] That leaves [p3b] $92,000 for Grizzly. [j0] In the entry, [j1] debit cash. [j2] The $5,000 isn't gone. The factor will pay it once the accounts are settled, so it's [j2b] a receivable, due from the factor. [j3] Only [ti3] the fee is [j3b] a loss. [j4] And the receivables come off, all $100,000. [tr] The trap is to put the two together, and call it a loss of [tr2] $8,000. [lt] Say that no skis come back. [ti4] The factor pays the rest. [l1] Debit cash for $5,000, [l2] and credit due from factor, which is now settled. [l3] There's no gain. It was Grizzly's money all along.
 
 ## Now add recourse (recourse)
 
@@ -235,7 +239,7 @@ list ticks
 - (v@c3) @c3 Grizzly Inc. has let go
 big @ss Three yeses: __@ss+0.8* still a sale__
 --- @e
-# __@pr The promise__ __@ti3 makes the loss larger__
+# __@pr The promise__ adds __@ti3 $1,000__ to __@e3 the $3,000 loss__
 journal With recourse
 - @e+0.4 Dr Cash | 92,000
 - @e+0.4 Dr Due from factor | 5,000
@@ -244,7 +248,7 @@ journal With recourse
 - @e1 Cr __@e1b* Recourse liability__ | 1,000
 ```
 
-Now change one fact. The deal is [wr] with recourse. [ti1] If a shop never pays, [pay] Grizzly has to pay the factor for it. [still] So is it still a sale? [ck] Go back to the three questions. [c1] Are the receivables out of reach of its creditors? Yes. [c2] Can the buyer pledge or resell them? Yes. [c3] Has Grizzly let go of them? Yes. [ti2] Recourse isn't on the list. It's about who pays, and not about who's in control. [ss] So it's still a sale. [e] But Grizzly has made a promise, and [pr] that promise is a liability. Say that its fair value is $1,000. [e1] Credit [e1b] a recourse liability for $1,000. [e2] And [ti3] the loss goes up by the same amount, [e2b] from $3,000 to $4,000.
+Now change one fact. The deal is [wr] with recourse. [ti1] If a shop never pays, [pay] Grizzly has to pay the factor for it. [still] So is it still a sale? [ck] Go back to the three questions. [c1] Are the receivables out of reach of its creditors? Yes. [c2] Can the buyer pledge or resell them? Yes. [c3] Has Grizzly let go of them? Yes. [ti2] Recourse isn't on the list. It's about who pays, and not about who's in control. [ss] So it's still a sale. [e] But Grizzly has made a promise, and [pr] that promise is a liability. Say that its fair value is $1,000. [e1] Credit [e1b] a recourse liability for $1,000. [e2] And [ti3] the loss goes up by the same amount, [e3] from $3,000 [e2b] to $4,000.
 
 ## Pledging and assigning (pledge)
 
@@ -264,7 +268,8 @@ journal Assigning $100,000 of accounts
 - @l1 Dr __@l1+0.3 Cash__ | 79,200
 - @l2 Dr __@l2b* Discount on notes payable__ | 800
 - @l3 Cr __@l3+0.4 Notes payable__ | 80,000
-text @l4 Nets to $79,200 on the balance sheet, just like Contract B; // the fee becomes __@l4b interest expense__ over the loan
+text @l4 On the balance sheet: $80,000 - $800 = ((@l4a $79,200))
+text @l5 The fee becomes __@l4b* interest expense__ over the loan
 --- @mv
 # The accounts __@ti3 move__, but they __@ti4 do not leave__
 journal The assigned accounts
@@ -272,7 +277,7 @@ journal The assigned accounts
 - @m2 Cr __@m2+0.4 Accounts receivable__ | 100,000
 ```
 
-Next, the loans. There are [ti1] two common ways to borrow. [p] One is a pledge. [p1] Grizzly's receivables [p1b] in general are the collateral. [p2] So it records [p2b] only the loan, and nothing happens to the receivables. [as] The other is an assignment. [a1] Here, Grizzly names [a1b] specific accounts. [a2] It records the loan, and [a2b] moves those accounts to a line of their own. [di] It discloses either one in the notes. [ln] Let's do an assignment. Grizzly assigns $100,000 of its accounts to a bank, and [l0] borrows $80,000. The bank keeps [ti2] a 1% fee out of the cash. [l3] Credit notes payable for $80,000. [l1] Debit cash for what came in, $79,200. [l2] The $800 fee is [l2b] a discount on the note. [l4] On the balance sheet, that reduces the note to $79,200 net, the same net carrying amount as Contract B's $97,000 borrowing, and the fee turns into [l4b] interest expense over the life of the loan. [mv] Then [ti3] move the accounts. [m1] Debit [m1b] accounts receivable assigned, [m2] and credit accounts receivable. [ti4] They haven't left the balance sheet. They've only changed their name.
+Next, the loans. There are [ti1] two common ways to borrow. [p] One is a pledge. [p1] Grizzly's receivables [p1b] in general are the collateral. [p2] So it records [p2b] only the loan, and nothing happens to the receivables. [as] The other is an assignment. [a1] Here, Grizzly names [a1b] specific accounts. [a2] It records the loan, and [a2b] moves those accounts to a line of their own. [di] It discloses either one in the notes. [ln] Let's do an assignment. Grizzly assigns $100,000 of its accounts to a bank, and [l0] borrows $80,000. The bank keeps [ti2] a 1% fee out of the cash. [l3] Credit notes payable for $80,000. [l1] Debit cash for what came in, $79,200. [l2] The $800 fee is [l2b] a discount on the note. [l4] On the balance sheet, it's subtracted from the note, so the loan starts at [l4a] $79,200. [l5] The fee turns into [l4b] interest expense over the life of the loan. [mv] Then [ti3] move the accounts. [m1] Debit [m1b] accounts receivable assigned, [m2] and credit accounts receivable. [ti4] They haven't left the balance sheet. They've only changed their name.
 
 ## When those customers pay (collect)
 
@@ -296,7 +301,7 @@ stack max=100000 An asset
 stack max=100000 A liability
 - @o2 dark 30000 __@o2b $30,000__ ;; Notes payable
 - @o2+0.3 (hatch) 50000 $50,000 ;; Already paid
-text @o3 The note is reported __@o3+0.8 net of any fee that is left__
+text @o3 The note is reported __@o3+0.8 net of what is left__ of the $800 fee
 ```
 
 In a deal like this, Grizzly keeps collecting. [ti1] Say that the shops pay $60,000. [t1] The assigned accounts started at $100,000. [t2] Take off the [t2b] $60,000, [t3] and [t3b] $40,000 is left. [n1] The note started at $80,000. [n2] Grizzly sends [n2b] $50,000 of that cash to the bank, [n3] so it still owes [n3b] $30,000. [bo] After a sale, there would be nothing left to show. Here, Grizzly shows [ti2] both. [o1] There's an asset, [o1b] the $40,000 that the shops still owe, [o2] and a liability, [o2b] the $30,000 that Grizzly still owes the bank. [o3] The note is reported net of whatever is left of the $800 fee.

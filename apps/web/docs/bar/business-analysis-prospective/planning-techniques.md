@@ -336,7 +336,7 @@ The **composite unit** method gives the same answer and is handy when the mix is
 
 <Picture name="sales-mix-bundle" />
 
-For breakeven in sales dollars, use the **weighted-average CM ratio**, total contribution margin divided by total revenue at the planned mix. A bundle sells for 3 × \$120 + 2 × \$240 = \$840, so the ratio is \$300 ÷ \$840 = 35.71%, and breakeven sales are \$360,000 ÷ (\$300 ÷ \$840) = \$1,008,000. Shortcuts that skip the weighting go wrong in both directions. A simple average of the two products' margins (\$65) ignores that Bear Co. sells more of the cheaper cooler and understates breakeven at 5,538 coolers. A simple average of their CM ratios (35.42%) ignores that the Premium cooler, with the higher ratio, brings in more of the revenue, and overstates breakeven sales at about \$1,016,000.
+For breakeven in sales dollars, use the **weighted-average CM ratio**, total contribution margin divided by total revenue at the planned mix. A bundle sells for 3 × \$120 + 2 × \$240 = \$840, so the ratio is \$300 ÷ \$840 = 35.71%, and breakeven sales are \$360,000 ÷ (\$300 ÷ \$840) = \$1,008,000. Shortcuts that skip the weighting go wrong in both directions. A simple average of the two products' margins (\$65) ignores that Bear Co. sells more of the cheaper cooler and understates breakeven at 5,538 coolers. A simple average of their CM ratios (35.42%) ignores that the Premium cooler, with the higher ratio, brings in more of the revenue, and overstates breakeven sales at about \$1,016,000. The error runs the other way when the product with the lower ratio brings in more of the revenue. Suppose a helmet sells for \$60 with a margin of \$30 (50%), a light sells for \$50 with a margin of \$10 (20%), and 2 helmets sell for every 3 lights. The bundle keeps \$90 of \$270, or one third, so fixed costs of \$27,000 take \$81,000 of sales to cover. The simple average, 35%, says about \$77,000, which is not enough.
 
 Under automation, the weighted-average CM is 0.60 × \$70 + 0.40 × \$120 = \$90, and breakeven is \$570,000 ÷ \$90 = 6,333 coolers (3,800 Standard and 2,533 Premium), or \$1,064,000 of sales. Breakeven rises because fixed costs rise 58% while contribution margin per cooler rises only 50%.
 
@@ -394,6 +394,20 @@ The contribution margins are \$12 for the Day pack and \$20 for the Expedition p
 A breakeven point is only as good as the mix behind it. Suppose a recession pushes buyers toward the cheaper model and the mix becomes 70/30. Under the current plant, the weighted-average CM falls to 0.70 × \$40 + 0.30 × \$90 = \$55, so breakeven rises to \$360,000 ÷ \$55 = 6,545 coolers, and operating income at 10,000 coolers falls from \$240,000 to \$190,000. Under automation, the weighted-average CM falls from \$90 to \$85, breakeven rises to 6,706 coolers, and operating income at 10,000 coolers falls from \$330,000 to \$280,000.
 
 So when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the same effect after the fact as the [sales mix variance](../business-analysis-historical/mix-yield-and-sales-variances.md#sales-variances-price-volume-mix-and-quantity).
+
+**Example (Kodiak Bikes):** A kids' bike sells for \$160 with a contribution margin of \$60, a road bike sells for \$480 with a contribution margin of \$180, and fixed costs are \$108,000. Kodiak planned to sell 1,200 bikes, half of each kind, and it sold exactly 1,200 at the planned prices and costs. But customers bought three kids' bikes for every road bike.
+
+| | Plan (1 to 1) | Actual (3 to 1) |
+|---|---:|---:|
+| Kids' bikes | 600 | 900 |
+| Road bikes | 600 | 300 |
+| Weighted-average CM per bike | \$120 | \$90 |
+| Breakeven, in bikes | 900 | 1,200 |
+| Contribution margin | \$144,000 | \$108,000 |
+| Fixed costs | (108,000) | (108,000) |
+| **Operating income** | **\$36,000** | **\$0** |
+
+The missing \$36,000 is 300 customers who took the \$60 margin in place of the \$180 one: 300 × \$120 = \$36,000. Nothing went wrong with the number of bikes, the prices, or the costs. Breakeven simply rose until it met the sales.
 
 ```drawing
 id: FIG-BAR-00048
@@ -659,6 +673,39 @@ chart h=520 x=5..12 y=-200000..600000:200000 $ xt="5 5, 7 7, 9 9, 11 11"
 - dot dark 7,60000 at=5.2,180000 ;; $60,000
 small Operating income, by thousands of coolers sold
 ```
+
+**When the plan sits at the indifference point (Kodiak Bikes):** A machine would raise Kodiak's fixed costs from \$108,000 to \$180,000 and save \$60 of labor on every bike, which lifts the average contribution margin from \$120 to \$180. The indifference point is \$72,000 ÷ \$60 = 1,200 bikes, and 1,200 bikes is also the plan. Both choices promise \$36,000, so the expected profit cannot decide. The risk can:
+
+| At 1,200 bikes | People | Machine |
+|---|---:|---:|
+| Contribution margin | \$144,000 | \$216,000 |
+| Operating income | \$36,000 | \$36,000 |
+| DOL | 4 | 6 |
+| Operating income if sales fall 10% | \$21,600 | \$14,400 |
+| Operating income if sales rise 10% | \$50,400 | \$57,600 |
+
+```drawing
+id: FIG-BAR-01501
+# The same plan, and more to lose with the machine
+text: Kodiak Bikes' operating income after sales change by 10% from a plan of $36,000. If sales fall, it earns $21,600 with people and $14,400 with the machine. If sales rise, it earns $50,400 with people and $57,600 with the machine.
+slide: bar/4.5/dol/2
+columns h=360 $
+- (legend) gray People
+- (legend) green Machine
+- Sales fall 10% | 21600 | 14400
+- The plan | 36000 | 36000
+- Sales rise 10% | 50400 | 57600
+[phone]
+columns h=360
+- (legend) gray People
+- (legend) green Machine
+- Down 10% | 21.6 | 14.4
+- The plan | 36 | 36
+- Up 10% | 50.4 | 57.6
+small In thousands of dollars
+```
+
+A company whose sales swing from year to year would keep the lower fixed costs. One that is confident of growth would take the higher margin. Neither answer says whether the machine is worth its price, which takes [net present value](./investment-alternatives.md).
 
 <MultipleChoice id="MCQ-BAR-00224">
 

@@ -1,189 +1,266 @@
 ---
 number: 5.9
 title: The cheapest mix // of debt and equity
-subtitle: Preferred stock, marginal cost of capital, and capital structure theory
+subtitle: When more borrowing helps, and when it stops helping
 bear: scale
 voice: Wren
 spoken: shine
+links: Capital Structure: the chapter, its practice questions, and simulations
 ---
 
-## Why WACC does not stay flat (hook)
+## Why not borrow all of it? (hook)
 
 ```screen
-# WACC is not one __@ti1 flat rate forever__
+# Polar Inc. makes ice cream, and __@ti1 it needs money__
 [left 40]
-image capital-mix-scale 1:1 w=480
+image ice-cream 1:1 w=450
 [right]
-big @one Three forces move a firm's // __@one2* cost of capital__
+table Who the money comes from | What it costs a year
+- @a Lenders | @a2 __@a3* 4.5%__
+- @b Stockholders | @b2 __@b3* 9%__
+text @q So why not __@q2 borrow all of it__?
+--- @mixb
+# Its mix is its __@ti2* capital structure__
+[left 40]
+image capital-mix-scale 1:1 w=450
+[right]
 list plain
-- @a1 Running out of __@a1a* retained earnings__ // (marginal cost of capital)
-- @a2 Stepping into a __@a2a* riskier business__ // (pure-play hurdle rate)
-- @a3 Pushing debt past the // __@a3a* distress tipping point__
---- @far
-# Where FAR stops, and __@ti2 BAR takes the wheel__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Records bonds, preferred stock, // and common equity issued
-- @b1 ![scale] BAR
-  - @b2 Sets the __@b3* hurdle rate__ for new // projects and chooses the __@b4* capital mix__
+- @c Too little debt is __@c2 expensive__
+- @d Too much debt is __@d2 expensive__, too
+- @e The cheapest mix is __@e2* in between__
 ```
 
-Once you know how to blend debt and equity into a weighted average cost of capital, or WACC, it's tempting to treat that rate as a fixed number. [ti1] It isn't one flat rate forever. [one] Three forces move a company's [one2] cost of capital as it grows. [a1] First, raising a large budget uses up cheap [a1a] retained earnings and forces a jump to costlier new stock. [a2] Second, entering a [a2a] riskier line of business calls for a different hurdle rate. [a3] Third, piling on debt lowers WACC only until [a3a] financial distress costs push it right back up. [far] In FAR, [f1] [f2] you record the bonds and shares a company issues. [b1] In [ti2] BAR, [b2] you decide what [b3] hurdle rate applies to each new dollar and what [b4] mix of debt and equity minimizes the cost. [title] In this video, we'll review [pref] preferred stock and flotation costs, map [mcc hurdle] the marginal cost of capital and its break point, adjust for project risk with [pureplay] the pure-play method, and compare [mm tradeoff] Modigliani-Miller, the trade-off theory, and the pecking order theory.
+Should a company borrow more, or sell more stock? [ti1] Polar Inc. makes ice cream, and it needs money to grow. [a] It can borrow, [a2] and after the tax that it saves, that costs [a3] 4.5% a year. [b] Or it can use its stockholders' money, [b2] and they want [b3] 9%. Borrowing is half the price. [q] So why not [q2] borrow all of it? [mixb] The mix of debt and equity that a company uses is called [ti2] its capital structure. [c] With too little debt, the money is [c2] expensive. [d] But with too much debt, it's [d2] expensive, too. [e] The cheapest mix is [e2] somewhere in between. [title] In this video, we'll find [mix] Polar's cheapest mix, and see [free] why more debt helps, and [distress] why it stops helping. Then we'll see what happens when Polar [break] needs more money than usual, [last] what its last project has to earn, and [risk] what to do with a riskier one. And we'll finish with [order] a theory that says there's no best mix at all.
 
-## Preferred stock and flotation costs (pref)
+## Find the cheapest mix (mix)
 
 ```screen
-# Two costs that __@ti1 never get a tax shield__
-cards h=200
-- @p1 ![bond] __@p1+0.2* Debt (after tax)__ ;; Yield × (1 - tax rate) // Interest is deductible
-- @p2 ![coins] __@p2+0.2* Preferred stock__ ;; Dividend ÷ net price // __@p2a=yellow* No tax shield__
-- @p3 ![shareholders] __@p3+0.2* New common stock__ ;; Retained earnings cost // + __@p3a=yellow* flotation costs__
---- @flote
-# Flotation costs make __@ti2 new shares cost more__ (WACC rises)
-[left 44]
+# Start with __@ti1 40% debt__
+cap @wa Weighted average cost of capital (WACC)
+table Polar Inc. | Share of the money | Its cost | Share × cost
+- @a Debt, after tax | @a1 40% | @a2 4.5% | @a3 __@a4 1.8%__
+- @b Common stock | @b1 60% | @b2 9.0% | @b3 __@b4 5.4%__
+- (total) @c __@c1=arrow Weighted average__ | | | ((@c2 7.2%))
+--- @four
+# Now try __@ti2 four different mixes__
+table Debt | Debt costs | Stock costs | The average
+- @m0 None | - | 8.0% | @m0b 8.00%
+- @m2 20% | 4.2% | 8.3% | @m2b 7.48%
+- (hl@best) @m4 40% | 4.5% | 9.0% | @m4b 7.20%
+- @m6 60% | @m6a __@m6b=yellow 6.0%__ | @m6c __@m6d=yellow 11.0%__ | @m6e 8.00%
+text @opt The __@opt3* optimal capital structure__ // has the lowest average cost
+```
+
+You find it with the [wa] weighted average cost of capital, or {WACC|whack}. That's the average cost of all of the company's money. [ti1] Say that Polar gets 40% of its money from debt. [a] [a1] 40%, [a2] times 4.5%, [a3] is [a4] 1.8%. [b] The other 60% is stock, [b1] [b2] at 9%, [b3] and that's [b4] 5.4%. [c] Add them, and [c1] the average is [c2] 7.2%. [four] Now try [ti2] four mixes. [m0] With no debt, the stockholders want 8%, [m0b] so that's the average. [m2] With 20% debt, [m2b] it comes down to 7.48%. [m4] At 40%, [m4b] it's 7.2%. [m6] But look at 60%. The lenders are nervous now, [m6a] and they want [m6b] 6%. The stockholders are nervous too, [m6c] and they want [m6d] 11%. [m6e] So the average goes back up, to 8%. [opt] The best mix is the one with the lowest average cost. It's called [opt3] the optimal capital structure, and for Polar, [best] it's 40% debt.
+
+## Why more debt helps (free)
+
+```screen
+# Without taxes, __@ti1 the mix would not matter__
+[left 42]
+image pizza 1:1 w=450
+[right]
+list plain
+- @nt No taxes
+- @nb Bankruptcy costs nothing
+- @p More slices, but __@p2* the same pizza__
+text @mm Modigliani and Miller, __@mm2 or M&M__
+--- @why
+# The cheap debt makes __@ti2=yellow the stock cost more__
+buckets h=230
+- @w1 ![bank] Lenders
+  - @w2 They get paid __@w2b first__
+  - @w3 So they take __@w3b less risk__
+- @w4 ![shareholders] Stockholders
+  - @w5 They get __@w5b what is left__
+  - @w6 So they want __@w6b=yellow a higher return__
+text @w7 Without taxes, the two __@w7b* cancel out__
+--- @tax
+# Taxes change that, because __@ti3 interest is deductible__
+table Polar Inc. borrows $1,000,000 | Each year
+- @t1 Interest, at 6% | @t1b $60,000
+- @t2 Tax rate | @t2b × 25%
+- (total) @t3 Tax that it saves | ((@t3b $15,000))
+text @t4 It is called the __@t4b* interest tax shield__
+text @t5 With taxes alone, the best mix is __@t5b=yellow all debt__
+```
+
+So why does debt help at first? Two economists, Modigliani and Miller, started with a world [nt] that has no taxes, and where going bankrupt [nb] costs nothing. [ti1] In that world, the mix doesn't matter. [p] You can cut a pizza into more slices, but it's [p2] the same pizza. [mm] The exam may call them [mm2] M and M. [why] But isn't debt cheaper? It is. [w1] Lenders get paid [w2] [w2b] first, [w3] so they take [w3b] less risk. [w4] But that means the stockholders get [w5] [w5b] what's left. The more you borrow, the riskier that is, [w6] so [ti2] they want [w6b] a higher return. [w7] Without taxes, those two [w7b] cancel out. [tax] Now add taxes. [ti3] Interest is deductible, and dividends aren't. [t1] Say that Polar borrows a million dollars at 6%. [t1b] That's $60,000 of interest. [t2] With a tax rate of 25%, [t2b] [t3] it saves [t3b] $15,000 of tax, every year. [t4] That's called [t4b] the interest tax shield. It's also why 6% debt costs Polar only 4.5%. [t5] If taxes were the whole story, the best mix would be [t5b] all debt.
+
+## Why it stops helping (distress)
+
+```screen
+# Too much debt brings __@ti1=yellow financial distress__
+[left 40]
+image tipping-point 1:1 w=440
+[right]
+list plain
+- @d1 Lenders __@d1b raise their rates__
+- @d2 Lenders and owners __@d2b start to fight__
+- @d3 There is __@d3b no room__ for a new idea
+- @d4 In the worst case, you pay for __@d4b a bankruptcy__
+--- @curve
+# The __@ti2* trade-off theory__: weigh one against the other
+svg h=470
+<path data-at="ax" data-fx="fade" d="M2 0V392H1560" fill="none" stroke="var(--line)" stroke-width="3" />
+<g data-at="ax" data-fx="fade"><text class="ax" x="0" y="444">No debt</text><text class="ax" x="1560" y="444" text-anchor="end">Mostly debt</text><text class="ax" x="30" y="30">Average cost of capital</text></g>
+<path data-at="c1" data-fx="draw" d="M60 110C330 210 520 290 760 290" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" />
+<path data-at="c2" data-fx="draw" d="M760 290C1040 290 1260 190 1480 40" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" />
+<g data-at="c1" data-fx="fade"><text x="400" y="150" font-weight="500" hl="c1b">The tax saving wins</text></g>
+<g data-at="c2" data-fx="fade"><text x="1150" y="70" text-anchor="end" font-weight="500" hl="c2b=yellow">Distress wins</text></g>
+<g data-at="c3" data-fx="fade"><circle cx="760" cy="290" r="17" fill="var(--green)" /><text x="760" y="356" text-anchor="middle" font-weight="500" hl="c3b*">Stop here</text></g>
+text @c4 The next dollar of debt saves as much tax // as __@c4b* it costs in distress__
+```
+
+But it isn't the whole story. Borrow too much, and you get [ti1] financial distress. [d1] The lenders [d1b] raise their rates. [d2] They don't want what the owners want, so the two [d2b] start to fight. [d3] You've got [d3b] no room to try something new. [d4] And in the worst case, you pay for [d4b] a bankruptcy. [curve] So you weigh the two, and that's [ti2] the trade-off theory. [ax] Here's the average cost of capital. Start with no debt, at the left. [c1] As you borrow, [c1b] the tax saving wins, and the cost comes down. [c2] Later, [c2b] distress wins, and it goes back up. [c3] You stop at the bottom. [c3b] [c4] That's where the next dollar of debt saves exactly as much tax [c4b] as it costs in distress.
+
+## When the cheap money runs out (break)
+
+```screen
+# The stockholders' money comes from __@ti1 two places__
+table Polar Inc., this year | Amount
+- @n1 Net income | $3,000,000
+- @n2 Dividends that it pays | @n2b (1,200,000)
+- (total) @n3 Retained earnings to use | ((@n3b $1,800,000))
+text @n4 After that, it sells __@n4b new stock__ // at 9.26%, because of __@n4c=yellow flotation costs__
+--- @bp
+# When do the __@ti2 retained earnings run out__?
+eq @e1 $1,800,000 | @e2 ÷ 60% | @e3 = ((@e3b $3,000,000))
+stack max=3000000 The first $3,000,000 that Polar Inc. raises
+- @s1 green 1800000 $1,800,000 ;; __@s1b Retained earnings__, 60%
+- @s2 gray 1200000 $1,200,000 ;; __@s2b Debt__, 40%
+text @s3 This is the __@s3b* break point__
+--- @step
+# After that, __@ti3 each new dollar costs more__
+table Polar Inc. | First $3,000,000 | After that
+- @v1 40% debt, at 4.5% | @v1a 1.80% | @v1b 1.80%
+- @v2 60% stock, at 9% or 9.26% | @v2a 5.40% | @v2b 5.56%
+- (total) @v3 Average cost | @v3a ((@v3b=black 7.20%)) | @v3c ((@v3d 7.36%))
+text @v4 This is the __@v4b* marginal cost of capital__
+--- @debt
+# Cheap debt can __@ti4=yellow run out__, too
+[left 40]
 image bank 1:1 w=440
 [right]
-table Polar Inc. equity costs | Rate
-- @r1 Retained earnings (internal) | ((@v1=black 9.00%))
-- @r2 New common stock (after fees) | ((@v2 9.26%))
-note @r3 Why the gap? ;; Investment banks charge underwriting // and legal __@r3a* flotation fees__, so Polar Inc. // nets less cash per share issued
+table What if the bank stops early? | Amount
+- @q1 The most that it lends at 4.5% | $1,600,000
+- @q2 Share of each dollar that is debt | @q2b ÷ 40%
+- (total) @q3 Another break point | ((@q3b $4,000,000))
 ```
 
-Before moving along the capital schedule, check two component details that show up on the exam. [p1] Debt gets a tax break because interest is deductible, so you multiply its market yield by one minus the tax rate. [p2] Preferred stock is different: divide its annual dividend by the net issue price, and stop. Preferred dividends are not tax-deductible, so preferred stock gets [ti1] [p2a] no tax shield. [p3] Common equity has two layers: retained earnings and new common shares. They come from the same shareholders, yet [p3a] flotation costs separate them. [flote] Look at Polar Inc. [r1] Its shareholders require [v1] 9.00% on retained earnings, because Polar keeps that profit without paying a bank. [r2] Issuing new common shares costs [v2] 9.26%, [ti2] higher than retained earnings. [r3] Underwriting, legal, and filing [r3a] flotation fees reduce the net cash Polar receives per share, so Polar must earn a higher return on the smaller net proceeds to keep shareholders whole. That gap is what makes WACC step up as a capital budget grows.
+So Polar sticks with 40% debt and 60% stock. But 7.2% doesn't last forever. [n1] This year, it makes $3 million, [n2] and it pays [n2b] $1,200,000 of that in dividends. [n3] So it has [n3b] $1,800,000 of retained earnings to use. [ti1] That's the first place its stockholders' money comes from. [n4] When that's gone, it has to sell [n4b] new stock. That costs 9.26%, because banks and lawyers take [n4c] their fees, which are called flotation costs. [bp] So [ti2] how much can Polar raise before that happens? Only 60% of each dollar is stock. [e1] Take the $1,800,000, [e2] and divide it by 60%. [e3] That's [e3b] $3 million. [s1] [s1b] The retained earnings are $1,800,000 of it, [s2] and [s2b] new debt is the other $1,200,000. [s3] That's called [s3b] the break point. [step] Up to there, nothing changes. [v1] [v1a] Debt adds 1.8%, [v2] [v2a] stock adds 5.4%, [v3] and [v3a] the average is [v3b] 7.2%. [ti3] After it, [v1b] the debt costs the same, [v2b] but new stock adds 5.56%. [v3c] So each new dollar costs [v3d] 7.36%. [v4] The cost of the next dollar has a name, too. It's [v4b] the marginal cost of capital. [debt] And [ti4] cheap debt can run out, too. [q1] Suppose that the bank would lend only $1,600,000 at this rate. [q2] Each dollar is [q2b] 40% debt, [q3] so there'd be another break point, [q3b] at $4 million.
 
-## Marginal cost of capital and break points (mcc)
+## What the last project has to earn (last)
 
 ```screen
-# Where does Polar Inc.'s WACC __@ti1 step up__?
-[left 48]
-stack max=3000000 Target mix: 40% debt, 60% equity
-- @s1 gray 1200000 $1.2M ;; Debt (40%)
-- @s2 green 1800000 $1.8M ;; __@s2a* Retained earnings__ (60%)
-[right]
-cap @bp Retained earnings break point
-eq @e1 $1,800,000 ÷ 0.60 | @e2 = ((@e2a $3,000,000))
-text @e3 Beyond __@e3a* $3,000,000__, equity // must come from __@e3b=yellow new shares__
---- @step
-# Polar Inc.'s __@ti2 marginal cost of capital__ (MCC / WACC)
-chart h=480 x=0..6 y=6.8..7.8:0.2 % xt="0 $0, 3 $3M, 5 $5M, 6 $6M"
-- @l1 line dark 0,7.20 3,7.20 at=1.2,6.96 ;; 7.20% (retained earnings)
-- @l2 line green 3,7.36 6,7.36 at=4.6,7.64 ;; 7.36% (new shares)
-- @v1 vline 3 ;; Break point ($3M)
-text @w1 Up to $3M: __@w1a 7.20%__ // Over $3M: __@w1b* 7.36%__
+# This year, Polar Inc. needs __@ti1 $5,000,000__
+stack max=5000000 Polar Inc.'s projects for the year
+- @a1 gray 3000000 $3,000,000 ;; Costs __@a1b 7.20%__
+- @a2 green 2000000 $2,000,000 ;; Costs __@a2b* 7.36%__
+text @a3 The average of it all is __@a3b 7.26%__
+--- @should
+# The last project would __@ti2 earn 7.30%__
+table left Compare it with | The cost | Take it?
+- @b1 The average | 7.26% | @b1b __@b1c=yellow* It looks like a yes__
+- @b2 The last dollars | 7.36% | @b2b __@b2c* No__
+text @b3 Use the cost of the money // that __@b3b* pays for this project__
 ```
 
-Here's how that step works. Polar Inc. keeps a target mix of 40% debt at 4.5% after tax and 60% common equity, and it expects $1,800,000 of retained earnings this year. [s1] [s2] Because every new dollar of capital is 40% debt and 60% equity, Polar's [s2a] $1,800,000 of retained earnings stretches further than $1,800,000 of projects. [bp] Divide retained earnings available by the equity weight in the target structure: [e1] $1,800,000 divided by 0.60 [e2] equals [e2a] $3,000,000. That's the break point where WACC [ti1] steps up: $1,200,000 of debt alongside $1,800,000 of retained earnings. [e3] Past [e3a] $3,000,000, retained earnings are gone, so the equity slice of every extra dollar comes from [e3b] new stock. [step] Plot that as a schedule, and you have [ti2] the marginal cost of capital, or {MCC|M C C}. [l1] [w1] From zero to [v1] $3,000,000, WACC holds at [w1a] 7.20%, 40% of 4.5% plus 60% of 9.00%. [l2] Above $3,000,000, WACC jumps to [w1b] 7.36%, using 9.26% for new shares. Notice another break point can appear the same way whenever a cheaper layer of bank debt runs out and new bonds cost more.
+Now say that the bank has no limit, and [ti1] Polar needs $5 million this year. [a1] The first 3 million costs [a1b] 7.2%, [a2] and the last 2 million costs [a2b] 7.36%. [a3] If you average it all, you get [a3b] 7.26%. [should] And its last project would earn [ti2] 7.3%. Should Polar do it? [b1] Next to the average, [b1b] [b1c] it looks like a yes. [b2] But this project gets the last dollars, and they cost 7.36%. [b2b] It would lose money, so the answer is [b2c] no. [b3] Use the cost of the money [b3b] that pays for this project. That's the mistake to watch for.
 
-## Which hurdle rate applies to the last projects? (hurdle)
+## A riskier project (risk)
 
 ```screen
-# Grizzly Industries raises __@ti1 $8,000,000__ (WACC jumps)
-stack max=8000000 Grizzly Industries' capital budget: $8,000,000
-- @a1 gray 5000000 $5,000,000 ;; 9.60% (up to break point)
-- @a2 green 3000000 $3,000,000 ;; __@a2a* 10.20%__ (new shares)
-text @a3 Break point: $3,000,000 retained earnings ÷ 60% equity = __@a3a* $5,000,000__
---- @judge
-# Judge the last projects at the __@ti2* marginal rate__
+# Polar Inc. wants to make __@ti1 snowmobiles__
 [left 40]
-image piggybank 1:1 w=450
+image snowmobile 1:1 w=460
 [right]
-list ticks
-- (v@ok) __@ok2* 10.20%:__ the marginal cost // of the last $3,000,000 raised
-- (x@no1) __@no1a=yellow 9.60%:__ retained earnings // already ran out at $5,000,000
-- (x@no2) __@no2a=yellow 9.83%:__ average of all $8M // understates the true hurdle
-note @pd Dividends trap ;; Retained earnings available = __@pd2* Net income - dividends__
-```
-
-Look how the exam tests that break point at Grizzly Industries. Grizzly targets 40% debt at 6% after tax and 60% common equity, with 12% on retained earnings and 13% on new shares. It expects $3,000,000 of retained earnings and plans to raise [ti1] $8,000,000 for capital projects. [a3] First, find the break point: $3,000,000 divided by 0.60 equals [a3a] $5,000,000. [a1] The first $5,000,000 costs 40% times 6% plus 60% times 12%, or 9.60%. [a2] The last $3,000,000 requires new shares at 13%, pushing WACC to [a2a] 10.20%. [judge] Now the question asks: what hurdle rate applies to the projects funded with that last $3,000,000? [ok] Use [ti2] [ok2] 10.20%, the marginal cost of the capital that actually funds them. [no1] [no1a] 9.60% is stale; retained earnings ran out at $5,000,000. [no2] And [no2a] 9.83%, the blended average of all $8,000,000, would let Grizzly approve marginal projects earning 10% while paying 10.20% to fund them. [pd] One quick dividend reminder: if a question gives you net income and a payout ratio, like Panda Industries retaining half of $3,000,000, subtract dividends first to get [pd2] retained earnings available.
-
-## Pure-play risk adjustments (pureplay)
-
-```screen
-# One WACC fails when a project has __@ti1 different risk__
+big @r1 That is a __@r1b=yellow riskier business__ // than ice cream
+text @r2 7.20% is only for // __@r2b* the risk that it has now__
+--- @pure
+# The __@ti2* pure-play method__
 [left 40]
-image factory 1:1 w=450
+image hurdles 1:1 w=460
 [right]
-table Bear Co. vs. new line | Existing | Pure-play line
-- @r1 Beta | 1.2 | ((@b2 1.6))
-- @r2 Cost of equity (CAPM) | 11.40% | ((@e2 14.20%))
-- @r3 After-tax debt (30%) | 4.50% | 4.50%
-- (total) @r4 __@r4a=arrow Hurdle rate__ | ((@w1=black 9.33%)) | ((@w2 11.29%))
---- @dec
-# A 10.5% project clears WACC, yet __@ti2=yellow* destroys value__
-[left 64]
-stack max=14 Company WACC (existing business)
-- @s1 gray 9.33 9.33% ;; Bear Co. WACC
-- (mark) @s2 10.5 10.5% project
-stack max=14 Pure-play hurdle (riskier new line)
-- @s3 green 11.29 11.29% ;; __@s3a* Pure-play hurdle__
-text @s4 Using one rate everywhere accepts __@s4a=yellow risky losers__ and rejects __@s4b=yellow safe winners__
-[right]
-image npv-cash-ladder 1:1 w=420
+list plain
+- @p1 Find companies that __@p1b only make snowmobiles__
+- @p2 They should borrow // __@p2b about as much as you do__
+- @p3 Use their beta: __@p3b* 1.5__
+--- @calc
+# What do snowmobiles __@ti4 have to earn__?
+table The snowmobile line | Work | Rate
+- @u1 Its stock, at a beta of __@u1b 1.5__ | @u1c 3% + 1.5 × 7% | @u1d 13.5%
+- @u2 60% stock | @u2a 60% × 13.5% | @u2b 8.1%
+- @u3 40% debt | @u3a 40% × 4.5% | @u3b 1.8%
+- (total) @u4 The rate to beat | | ((@u4b 9.9%))
+--- @nine
+# The project would __@ti3 earn 9%__
+columns h=390 max=10
+- @x1 gray Polar Inc.'s // own rate | 7.2%
+- @x2 green The project // would earn | ((@x2b=black 9%))
+- @x3 dark Snowmobiles' // own rate | ((@x3b 9.9%))
+text @x4 One rate for everything takes // __@x4b=yellow risky projects that pay too little__
 ```
 
-Even below the break point, WACC only fits projects with the same risk as the existing business. [ti1] When a company enters a riskier line, use the pure-play method. Look at Bear Co.: it carries 30% debt at 4.5% after tax, a beta of 1.2, a 3% risk-free rate, and a 7% market risk premium. [r1] [r2] Under {CAPM|cap M}, Bear's equity costs 11.40%, [r3] [r4] [r4a] giving a company WACC of [w1] 9.33%. Now Bear eyes a riskier new line where pure-play competitors, companies operating only in that line with similar leverage, have a beta of [b2] 1.6. Plug 1.6 into CAPM: 3% plus 1.6 times 7% equals [e2] 14.20% equity cost. Blend 30% debt at 4.5% with 70% equity at 14.20%, and the project's hurdle rate is [w2] 11.29%. [dec] Suppose the project expects a [s2] 10.5% return. [s1] It beats Bear's 9.33% WACC, [s3] yet it falls below its own [s3a] 11.29% risk-adjusted hurdle, so it [ti2] destroys value. Bear should reject it. [s4] A firm that discounts everything at one company WACC steadily accepts [s4a] risky losers and rejects [s4b] safe winners.
+There's one more reason to change the rate. [ti1] Suppose that Polar wants to make snowmobiles. [r1] That's a [r1b] riskier business than ice cream. [r2] And 7.2% is only right for [r2b] the risk that it has now. [pure] So you use [ti2] the pure-play method. [p1] You find some companies that [p1b] only make snowmobiles. [p2] They should borrow [p2b] about as much as you do. If they don't, you adjust for that first. [p3] Then you use their beta, which is how much their stock moves with the market. Say that it's [p3b] 1.5. [calc] So what do snowmobiles [ti4] have to earn? [u1] Start with the stock. [u1c] With a risk-free rate of 3% and a market premium of 7%, [u1b] a beta of 1.5 [u1d] makes it cost 13.5%. [u2] Take 60% of that, [u2a] [u2b] which is 8.1%, [u3] and add [u3a] [u3b] the same 1.8% for the debt. [u4] So snowmobiles have to beat [u4b] 9.9%. [nine] This project would [ti3] earn 9%. [x1] That beats Polar's own 7.2%. [x2] [x2b] But it's less than [x3] [x3b] 9.9%, so Polar should turn it down. [x4] If you use one rate for everything, you'll take [x4b] risky projects that pay too little. You'll turn down safe ones that pay enough, too.
 
-## Modigliani-Miller and debt value (mm)
-
-```screen
-# Modigliani-Miller: __@ti1 taxes change everything__
-buckets h=190
-- @m1 ![scale] __@m1a* Without taxes__
-  - @m2 Perfect markets, // no bankruptcy costs
-  - @m3 Capital structure is // __@m3a* irrelevant__
-  - @m4 Firm value depends only // on cash flows from assets
-- @m5 ![coins] __@m5a* With corporate taxes__
-  - @m6 Interest is deductible: // __@m6a* interest tax shield__
-  - @m7 More debt lowers WACC // and raises firm value
-  - @m8 In theory, optimal mix // is __@m8a=yellow 100% debt__
-```
-
-Now step back to the big question: why not finance everything with cheap debt? Capital structure theory starts with Modigliani and Miller, or M and M. [m1] First, in a world [m1a] without taxes, [m2] with perfect capital markets and zero bankruptcy costs, [m3] capital structure is completely [m3a] irrelevant. [m4] Slicing the pie into more debt and less equity doesn't change the size of the pie; only the assets' operating cash flows set firm value. [m5] Now add [ti1] [m5a] corporate taxes, and the answer flips. [m6] Because interest is tax-deductible while dividends are not, debt creates an [m6a] interest tax shield that keeps money from going to the government. [m7] Every dollar of debt lowers WACC and adds value to the firm. [m8] Follow that logic with no other friction, and the theoretical optimum would be [m8a] 100% debt. Obviously real companies don't run on 100% debt, which brings in the next two theories.
-
-## Trade-off theory vs. pecking order theory (tradeoff)
+## Maybe there is no best mix (order)
 
 ```screen
-# Trade-off theory: __@ti1 tax shield__ vs. __@ti2 distress costs__
-chart h=480 x=0..100 y=70..145:15 $M xt="0 0% debt, 40 Optimal, 100 100% debt"
-- @l1 line gray 0,100 100,130 at=66,138 ;; Tax shield only (M&M)
-- @l2 line green 0,100 20,108 40,113 60,110 80,100 100,82 at=62,82 ;; With financial distress
-- @v1 vline 40 ;; Optimal mix
-note @n1 Optimal structure ;; Where __@n1a* marginal tax benefit__ equals __@n1b* marginal cost of distress__
---- @pecking
-# Pecking order: __@ti3* information asymmetry__ sets the order
-[left 64]
-svg h=320
-<trail y="160" stops="k1 200, k2 790, k3 1380" />
-<g data-at="k1"><icon name="piggy-bank" x="200" y="70" size="52" class="green" /><text x="200" y="230" text-anchor="middle" class="sm" font-weight="500">1. Retained earnings<tspan x="200" dy="42">(no signal)</tspan></text></g>
-<g data-at="k2"><icon name="landmark" x="790" y="70" size="52" /><text x="790" y="230" text-anchor="middle" class="sm">2. Debt<tspan x="790" dy="42">(weak signal)</tspan></text></g>
-<g data-at="k3"><icon name="alert-circle" x="1380" y="70" size="52" /><text x="1380" y="230" text-anchor="middle" class="sm">3. New stock<tspan x="1380" dy="42">(last resort)</tspan></text></g>
+# Managers know __@ti1 more than investors do__
+[left 40]
+image whispered-merger 1:1 w=440
 [right]
-image shares 1:1 w=420
---- @both
-# Contrast the __@ti4 two views__ on the exam
-table Feature | Trade-off theory | Pecking order theory
-- @b1 Core driver | __@b1a* Tax shield__ vs. distress costs | __@b1b* Information asymmetry__
-- @b2 Target mix? | __@b2a* Yes__, aims at an optimal ratio | __@b2b* No target__; order decides
-- @b3 Highly profitable firms | Should borrow more for tax shields | Often borrow __@b3a* the least__
+big @o1 They sell new stock, and // __@o1b=yellow the stock price drops__
+text @o2 Investors think: // "__@o2b Is it priced too high?__"
+--- @three
+# The __@ti2* pecking order theory__
+cards h=230
+- @k1 ![own-pocket-first] 1. __@k1b Its own money__ ;; Retained earnings
+- @k2 ![bank] 2. __@k2b Debt__ ;; A weak signal
+- @k3 ![shareholders] 3. __@k3b=yellow New stock__ ;; Only as a last resort
+--- @use
+# How would Polar Inc. __@ti5 raise its $5,000,000__?
+table Where it comes from | The 40% mix | Pecking order
+- @g1 Retained earnings | @g1a $1,800,000 | @g1b $1,800,000
+- @g2 Debt | @g2a 2,000,000 | @g2b __@g2c* 3,200,000__
+- @g3 New stock | @g3a 1,200,000 | @g3b __@g3c* 0__
+- (total) Total | $5,000,000 | $5,000,000
+--- @meta
+# A company with __@ti3 a lot of its own money__
+logo meta
+table Meta Platforms | Amount
+- @m1 Net income, 2021 | $39 billion
+- @m2 Long-term debt at the end of 2021 | @m2b __@m2c $0__
+- @m3 Spent on property and equipment, 2022 | $31 billion
+- @m4 Borrowed in August 2022 | ((@m4b $10 billion))
+- @m5 Own stock that it bought back, 2022 | $28 billion
+small From Meta's Form 10-K for 2022
+--- @versus
+# Two theories, and __@ti4 two answers__
+table left | Trade-off | Pecking order
+- @y1 Is there a best mix? | @y1a __@y1b* Yes__ | @y1c __@y1d* No__
+- @y2 What decides? | @y2a Tax savings // and distress | @y2b What managers know
+- @y3 Very profitable companies | @y3a Borrow __@y3b* more__ | @y3c Borrow __@y3d* less__
 ```
 
-Why do real firms stop well short of all debt? [l1] Under M and M with taxes, firm value climbs forever as debt rises. [l2] The trade-off theory adds [ti2] financial distress costs: legal bankruptcy expenses, conflicts between lenders and owners, lost customers, and lost flexibility. At low debt, [ti1] the tax shield dominates and firm value climbs. Past [v1] the peak, distress costs overwhelm the tax break and firm value drops. [n1] Sloth Security hits its optimal structure right where the [n1a] marginal tax benefit of one more dollar of debt equals its [n1b] marginal cost of distress. [pecking] The pecking order theory explains financing from a totally different angle: [ti3] information asymmetry. Managers know more than outside investors, so when a firm announces a new stock issue, investors assume managers think shares are overpriced, and the stock drops. [k1] So companies spend retained earnings first, sending no signal. [k2] Next they borrow, sending a much weaker signal. [k3] They issue new common stock only as a last resort. Cub Entertainment needing $7,000,000 with $5,000,000 of retained earnings spends its $5,000,000 first and borrows the other $2,000,000. [both] Keep the [ti4] two theories distinct on exam day: [b1] trade-off balances [b1a] taxes against distress, while pecking order reacts to [b1b] information asymmetry. [b2] Trade-off aims at a [b2a] target mix; pecking order has [b2b] no target. [b3] That's why pecking order explains why the most profitable companies often borrow [b3a] the least: their own earnings pay the bills.
+Some people think that companies don't work this way at all. [ti1] Managers know more about the company than investors do. That's called information asymmetry. [o1] So when a company sells new stock, the price usually [o1b] drops. [o2] Investors ask themselves, [o2b] "Is it priced too high?" [three] That gives companies an order, and it's called [ti2] the pecking order theory. [k1] They use [k1b] their own money first. [k2] Then they [k2b] borrow. [k3] And they sell [k3b] new stock only as a last resort. [use] So how would Polar [ti5] raise its $5 million? [g1] Both ways, it starts with [g1a] [g1b] its own $1,800,000. [g2] To keep its 40% mix, [g2a] it borrows 2 million, [g3] and [g3a] sells $1,200,000 of new stock. [g2b] In the pecking order, it [g2c] borrows all the rest, $3,200,000, [g3b] and it sells [g3c] no stock. [meta] Look at Meta, [ti3] which owns Facebook. [m1] In 2021, it made $39 billion, [m2] and at the end of that year, it had [m2b] [m2c] no long-term debt. [m3] In 2022, it spent $31 billion on property and equipment. [m4] That August, it borrowed [m4b] $10 billion. [m5] And it was buying back its stock, not selling more. Its own money first, and then debt. [versus] So keep the [ti4] two theories apart. [y1] Trade-off says [y1a] [y1b] yes, there's a best mix. Pecking order says [y1c] [y1d] no. The mix is just where you ended up. [y2] Trade-off [y2a] weighs taxes and distress. Pecking order [y2b] is about what managers know. [y3] And very profitable companies? Trade-off says that they should [y3a] [y3b] borrow more, to save tax. Pecking order says that they [y3c] [y3d] borrow less, because they don't need to.
 
-## The whole thing on one screen (recap)
+## The whole thing on one slide (recap)
 
 ```screen
-# The cheapest mix of debt and equity
+# So how much should __@ti1 Polar Inc. borrow__?
 recap
-- @r1 :coins: Preferred & flotation | Preferred gets __@r1a* no tax shield__; flotation raises new equity cost
-- @r2 :trending-up: Break point | Retained earnings ÷ __@r2a* equity weight__ sets where WACC jumps
-- @r3 :bar-chart-2: Marginal hurdle | Judge the last projects at the __@r3a* marginal WACC__, not the average
-- @r4 :sliders-horizontal: Project risk | Use a __@r4a* pure-play beta__ for projects in riskier lines
-- @r5 :scale: Trade-off theory | Optimal mix where __@r5a* marginal tax shield__ equals distress cost
-- @r6 :list-ordered: Pecking order | __@r6a* Retained earnings__, then debt, then new stock last
+- @z1 :scale: The best mix | @z1b The __@z1c* lowest average cost__
+- @z2 :percent: Why debt helps | @z2b __@z2c* Interest saves tax__
+- @z3 :triangle-alert: Why it stops | @z3b __@z3c* Financial distress__
+- @z4 :divide: Break point | @z4b Retained earnings ÷ __@z4c* share of stock__
+- @z5 :flag: The last project | @z5b The cost of __@z5c* the last dollars__
+- @z6 :activity: A riskier project | @z6b __@z6c* Its own rate__
 ```
 
-Here's the whole thing. [r1] Preferred stock carries [r1a] no tax shield, and flotation fees make new common stock costlier than retained earnings. [r2] Divide retained earnings available by the [r2a] target equity weight to find the break point where WACC jumps. [r3] Evaluate projects beyond that break point at the [r3a] marginal cost of capital, not the blended average. [r4] When a project carries different risk than the firm, find its hurdle rate with a [r4a] pure-play beta. [r5] Under trade-off theory, optimal leverage sits where the [r5a] marginal tax shield equals marginal distress cost. [r6] And under pecking order theory, information asymmetry puts [r6a] retained earnings first, debt second, and new stock last.
+So how much should [ti1] Polar borrow? [z1] Look for the mix with [z1b] [z1c] the lowest average cost. [z2] Debt helps because [z2b] [z2c] interest saves tax, [z3] and it stops helping because of [z3b] [z3c] financial distress. [z4] To find the break point, divide the retained earnings [z4b] by [z4c] the share of stock. [z5] Judge the last project by [z5b] [z5c] the cost of the last dollars. [z6] And if a project is riskier, give it [z6b] [z6c] its own rate.
 
 ## Where to go next (outro)
 
-[links] Knowing the cheapest mix of capital means looking past today's WACC to the next dollar raised, the risk of the project, and the real costs of pushing debt too far. [next] Next, we move into Unit 6 on risk, working capital, and the economy, starting with enterprise risk management and risk responses.
+[links] So borrowing is cheap, until you do too much of it. [next] In the next video, we'll follow one risk at one company, from the day that somebody spots it to what the company does about it.

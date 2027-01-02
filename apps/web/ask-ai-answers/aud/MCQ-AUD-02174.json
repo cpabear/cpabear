@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02174",
+  "hash": "cb1a546becd1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is registered firms and their associated persons on engagements. The PCAOB's ethics standard on integrity and objectivity binds the firm and, directly, the people who work on its PCAOB engagements.\n\n**Only engagement partners who sign audit reports on issuers.** The partner who signs is covered, but so are the rest of the team. A staff accountant who knowingly writes something false in a workpaper violates the standard just as a partner would.\n\n**Only registered public accounting firms at the entity level.** This describes half of it. If the standard stopped at the firm, nobody in particular would answer for a misleading statement. It reaches each associated person as well.\n\n**Registered firms and their associated persons on engagements.** This is the answer. Associated persons include partners, shareholders, officers, employees, and others who take part in the firm's engagements for issuers and broker-dealers.\n\n**Only audit team members who are also individual AICPA members.** Membership in the AICPA brings the AICPA's own Code. The PCAOB's rules come from the firm's registration and the kind of engagement, so a team member who never joined the AICPA is covered too.\n\nThe firm's system of quality control, which the question mentions, is the firm's own job. It exists to help people follow the ethics standard, but it does not stand in for their individual duty.",
+      "followups": [
+        "Who counts as an associated person?",
+        "What does the standard require of these people?",
+        "How does a firm's quality control support ethics?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "MCQ-AUD-02174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who is bound by the PCAOB's ethics standard on integrity and objectivity.\n\nA firm acts only through its people, so a rule for the firm alone would leave a gap, and so would a rule for people alone. The PCAOB closes both:\n\n| Who | Bound by the ethics standard? | Why it matters |\n|---|---|---|\n| The registered firm | Yes | It answers for its reports and its culture |\n| Associated persons: partners, shareholders, officers, employees, and others on its engagements | Yes, directly | Each answers for his or her own honesty and judgment |\n\nTwo things do not decide it. One is **rank**: the standard covers the newest staff member as well as the partner who signs. The other is **AICPA membership**: that brings in the AICPA Code of Professional Conduct, a separate set of rules.\n\nA companion standard, QC 1000, puts a different duty on the firm. The firm must design and run a system of quality control, with policies that help its people meet the ethics and independence rules. So the ethics standard says what each person and the firm must do, and the quality control standard says how the firm makes sure that it happens.\n\nIn the question, the firm is updating that system to support the ethics standard. The standard itself still applies to both the firm and its associated persons on its engagements. See [PCAOB Ethics](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-ethics-ei-1000).",
+      "followups": [
+        "Do these rules apply to audits of private companies?",
+        "What happens if a supervisor asks for something misleading?",
+        "How does the AICPA's rule on integrity compare?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02174.mcq-explain-choices": 1,
+    "MCQ-AUD-02174.mcq-concept": 1
+  }
+}

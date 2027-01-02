@@ -220,7 +220,7 @@ const lossHarvest: TbsQuestion = {
             "Linnea's basis for a loss would be the value on the gift date, so the $18,000 decline would never be deducted",
             "Linnea could deduct the $18,000 loss, but only at the rate of $3,000 a year",
             "The gift would be a sale to a related party, so the loss would be deferred until Linnea sold the shares",
-            "Linnea's holding period would start on the gift date, so the $18,000 loss would be worth less than a long-term loss",
+            "Linnea's holding period would start the day after the gift, so the $18,000 loss would be worth less than a long-term loss",
           ],
           "Linnea's basis for a loss would be the value on the gift date, so the $18,000 decline would never be deducted",
           "When gifted property is worth less than the donor's basis, the donee measures a loss from the value on the gift date. The $18,000 decline before the gift is lost to both sides. The Brandvolds should sell the shares, deduct the loss, and give the cash.",

@@ -40,6 +40,20 @@ Unless the partners agree otherwise, modern partnership law supplies these defau
 | **Information** | Each partner may inspect the books and records |
 | **Transfer of interest** | A partner may transfer the right to receive distributions (the **transferable interest**), but the transferee does not become a partner or gain management rights without the consent of all partners |
 
+> **Example:** Dana, Eli, and Fay put \$60,000, \$30,000, and \$10,000 into a coffee roastery and sign no agreement.
+>
+> - **Profit:** a \$90,000 profit is split equally, so each gets **\$30,000**, although Dana put in six times as much as Fay.
+> - **If they had agreed to share profits 50%, 30%, and 20%,** and said nothing about losses, a \$20,000 loss would be split the same way: \$10,000, \$6,000, and \$4,000.
+> - **If Fay sells her interest to her cousin Gus,** he receives her share of the distributions. He gets no vote and does not become a partner unless Dana and Eli both agree.
+
+The partners do not have to intend to form a partnership. What matters is that they act as co-owners of a business for profit, so two companies that only meant to explore a project can end up arguing about it.
+
+<RealExample logos="energy-transfer, enterprise-products" title="A $535 million fight over whether they were partners">
+
+In 2011, Energy Transfer and Enterprise Products looked into building an oil pipeline together. Their papers said that neither was bound until both boards approved and a final contract was signed, but their teams worked side by side and told customers that it was a "50/50 JV". Then Enterprise left and did a pipeline with another company. Energy Transfer sued, claiming that the two had become partners through their conduct. A jury agreed, and the trial court's judgment was more than \$535 million. In 2020, the [Supreme Court of Texas](https://www.txcourts.gov/media/1445666/170862.pdf) held that there was no partnership. Under Texas law, two parties can agree in advance on conditions that must be met before they become partners, and these had never been met, so Enterprise owed nothing.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00198">
 
 Grizzly Partners is a general partnership with three partners. Its partnership agreement sets each partner's share of profits as shown below but says nothing about losses.
@@ -140,6 +154,8 @@ All partners are **jointly and severally liable** for partnership obligations, w
 
 > **Example:** Grizzly Partners has three partners who share profits equally. One partner, acting in the ordinary course of business, signs a lease for the partnership. The partnership is bound, and if its assets are not enough, all three partners are personally liable for the lease, even though two of them never approved it.
 
+> **Example:** A partnership of Dana, Eli, and Fay owes its coffee bean supplier \$30,000 and has \$12,000 of its own. The supplier takes the \$12,000 first. It can then collect the other \$18,000 from any one of the three, even from Fay, who put in the least. If Fay pays all of it, she can ask Dana and Eli for their shares.
+
 <MultipleChoice id="MCQ-REG-00201">
 
 Grizzly Partners, a general partnership of Ava, Ben, and Cal, borrowed \$150,000 from a bank. Dana was later admitted as a partner and contributed \$40,000. Grizzly then defaults, and its assets, including Dana's contribution, cannot repay the loan. Which of the following describes Dana's liability for the bank loan?
@@ -180,6 +196,18 @@ The partnership itself **dissolves** when, for example, a partner of an at-will 
 Before the partners are paid, any gain or loss on selling the assets is allocated to their capital accounts in the ratio they use to share profits and losses. Each partner then receives the final balance of his or her capital account. A partner whose account ends in a deficit must contribute that amount to the partnership.
 
 > **Example:** Kodiak Partners has two partners who share profits and losses equally, with capital accounts of \$70,000 and \$30,000. It sells its assets at a \$20,000 loss and pays all of its creditors. Each partner's account is reduced by \$10,000, so the partners receive \$60,000 and \$20,000.
+
+A partner who also lent money to the partnership is paid twice, first as a creditor and then as a partner.
+
+> **Example:** Dana, Eli, and Fay close their roastery. Its assets are on the books at \$180,000, and its debts are \$40,000 to outsiders and \$10,000 to Dana, who lent it money. The capital accounts are \$70,000, \$40,000, and \$20,000, and losses are shared equally. The assets sell for \$150,000.
+>
+> | | Dana | Eli | Fay |
+> |---|---:|---:|---:|
+> | Capital before the sale | \$70,000 | \$40,000 | \$20,000 |
+> | Loss of \$30,000, shared equally | (10,000) | (10,000) | (10,000) |
+> | **Capital to be paid** | **\$60,000** | **\$30,000** | **\$10,000** |
+>
+> The \$150,000 pays the creditors first, \$40,000 to outsiders and \$10,000 to Dana for her loan. The other \$100,000 goes to the partners by their capital accounts: \$60,000 to Dana, \$30,000 to Eli, and \$10,000 to Fay. Dana receives \$70,000 in all.
 
 Now suppose that the loss is \$70,000 instead. Each partner still bears half of it, although one had put in much more than the other. The smaller account cannot absorb \$35,000, so it ends \$5,000 below zero, and that partner has to pay \$5,000 into the partnership. Kodiak has \$30,000 left after its creditors, and with the \$5,000 it can pay the other partner's full \$35,000.
 
@@ -320,6 +348,12 @@ A **limited partnership (LP)** has at least one **general partner**, who manages
 
 Under the **Revised Uniform Limited Partnership Act (RULPA)**, a limited partner who **participates in control** of the business can lose limited liability to third parties who reasonably believed the limited partner was a general partner. The statute also lists activities that are **not** participating in control, including working for the partnership as an employee or contractor, consulting with and advising a general partner, guaranteeing the partnership's debts, and voting on fundamental matters such as dissolution, a sale of substantially all the assets, or the admission or removal of a general partner. Newer statutes based on the 2001 uniform act drop the control rule entirely, so a limited partner keeps limited liability even when participating in management, but the control rule still appears on the exam.
 
+<RealExample logos="enterprise-products" title="A public company that warns its limited partners">
+
+Enterprise Products is a large pipeline business, and it is a limited partnership whose units trade on the New York Stock Exchange, so anyone can buy them and become a limited partner. One general partner, Enterprise Products Holdings LLC, manages it. Because that general partner is itself an LLC, its owners are protected too. In its [annual report for 2025](https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm), the company still warns its investors about the control rule. They "may not have limited liability if a court finds that limited partner actions constitute control of our business".
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00204">
 
 Kodiak Partners LP is organized under a state law based on the Revised Uniform Limited Partnership Act. Which of the following acts by Lee, one of its limited partners, is most likely to make Lee personally liable to a supplier for the LP's debts?
@@ -406,9 +440,9 @@ A **limited liability company (LLC)** combines the liability shield of a corpora
 
 > **Example:** Three friends form Salmon Entertainment LLC, and their operating agreement names two of them as managers. All three have limited liability. Only the two managers can bind the LLC, and they owe the LLC fiduciary duties. Unless the LLC elects otherwise, it is taxed as a partnership and each member reports a share of income from Schedule K-1.
 
-<RealExample logos="google" title="Why a giant tech company became an LLC">
+<RealExample logos="google" title="Google Inc. became Google LLC">
 
-LLCs are not limited to small local businesses. At the end of 2016, Google operated as a corporation, Google Inc. In 2017, as part of Alphabet Inc.'s holding-company restructuring (reported in Alphabet's 2016 and 2017 annual reports), it converted into **Google LLC**, keeping limited liability for its parent while simplifying corporate formalities and tax administration.
+An LLC is not only for a small business. In the list of companies that Alphabet files with its annual report, its best-known business is ["Google Inc." at the end of 2016](https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/googexhibit2101q42016.htm) and ["Google LLC" at the end of 2017](https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/googexhibit2101q42017.htm). Alphabet owns Google through another company, and the filings give no reason for the change.
 
 </RealExample>
 
@@ -451,6 +485,12 @@ table | Economic | Governance
 A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence, which includes careless supervision of others, and many state statutes also keep a partner liable for misconduct by anyone under the partner's direct supervision and control. The firm's assets remain exposed. Under modern partnership law in most states, the full-shield LLP protects partners from **all** partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
 
 > **Example:** Kodiak Partners LLP is an accounting firm. One partner commits malpractice on an audit. The firm's assets and that partner's personal assets are exposed, but the other partners are **not** personally liable for the malpractice.
+
+<RealExample logos="deloitte, ey, kpmg, pwc" title="Three letters in four famous names">
+
+The legal names of the best-known accounting firms in the United States all end in the same way: Deloitte & Touche LLP, Ernst & Young LLP, KPMG LLP, and PricewaterhouseCoopers LLP, as the [PCAOB's list of the firms it inspects](https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/staff-update-2025-inspections-public-audits-spotlight.pdf?sfvrsn=474c23be_1) shows. Compare them with Laventhol & Horwath, the partnership described under [Liability of a Dissociated Partner](#liability-of-a-dissociated-partner), whose partners had to pay in about \$47 million of their own money.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00207">
 
@@ -723,6 +763,11 @@ Two M&A rules appear frequently on the exam:
 - **Short-form merger (90% parent-subsidiary):** when a parent corporation owns at least **90%** of each class of voting shares of a subsidiary, the parent may merge the subsidiary into itself by **board resolution alone**, with **no shareholder vote** required from either corporation. Minority shareholders of the subsidiary still keep their appraisal rights.
 - **Statutory merger versus asset purchase (successor liability):** in a **statutory merger or consolidation**, the surviving or new corporation automatically assumes **all assets and all liabilities** (known and unknown) of the disappearing corporation by operation of law. In an **asset purchase**, by contrast, the buyer generally does **not** assume the seller's liabilities unless the buyer expressly or impliedly agrees to assume them, or a narrow exception applies (such as a de facto merger, a mere continuation of the seller's business, or a fraudulent transfer meant to evade creditors).
 
+> **Example:** Grizzly Inc. wants to buy Cub Bakery Inc. A customer who got sick from a cake last month has not sued yet.
+>
+> - **In a merger,** Grizzly takes over everything that the bakery owned and everything that it owed, so the customer can sue Grizzly, although nobody knew about the claim when the deal closed.
+> - **In an asset purchase,** Grizzly buys the ovens and the recipes. The claim usually stays with Cub Bakery Inc., unless Grizzly agreed to take it or an exception applies.
+
 | Transaction | Approval Required | Appraisal Rights | Successor Liability |
 |---|---|---|---|
 | **Statutory merger or consolidation** | Board + shareholder vote of both corporations | Yes (for dissenting shareholders) | Surviving or new corporation assumes **all liabilities** |
@@ -740,6 +785,20 @@ A corporation can end in three ways:
 - **Judicial dissolution:** a court orders dissolution, for example when directors are deadlocked, those in control act illegally or fraudulently, or corporate assets are being wasted.
 
 After dissolution, the corporation **winds up**: it collects its assets, pays or provides for its **creditors**, and distributes what remains to its **shareholders**.
+
+> **Example:** Theo owns 60% of Cub Bakery Inc. and Rosa owns 40%. Theo is spending the bakery's money on a boat. Rosa cannot get a voluntary dissolution, because Theo has more votes. The state will not step in, because the reports and fees are up to date. Rosa can ask a court to dissolve the corporation, because its assets are being wasted.
+
+Shareholders are paid in order, too. Preferred shareholders receive their **liquidation preference**, which is not always the stock's par value, before common shareholders receive anything. A shareholder who lent money to the corporation is a creditor for that loan. Unlike general partners, shareholders never have to pay in more when the money runs out.
+
+> **Example:** The court dissolves Cub Bakery Inc., which has \$600,000 after everything is sold. It owes \$260,000 to suppliers and a bank, and \$40,000 to Theo, who once lent it money. An investor holds preferred stock with a par value of \$50,000 and a liquidation preference of \$120,000.
+>
+> | Who is paid | Amount | Cash left |
+> |---|---:|---:|
+> | Suppliers and the bank | \$260,000 | \$340,000 |
+> | Theo, as a lender | 40,000 | 300,000 |
+> | The preferred shareholder | 120,000 | 180,000 |
+> | Theo, as the owner of 60% of the common stock | 108,000 | 72,000 |
+> | Rosa, as the owner of 40% | 72,000 | 0 |
 
 <MultipleChoice id="MCQ-REG-00214">
 
@@ -901,6 +960,26 @@ fork
 | **Management** | Owner | All partners equally | General partners | Members or managers | All partners | Board and officers | Board and officers |
 | **Maximum owners** | 1 | No limit | No limit | No limit | No limit | No limit | 100 |
 | **Transfer of full ownership rights** | N/A | Requires consent | Requires consent | Requires consent | Requires consent | Shares freely transferable | Transferable, but eligibility rules apply |
+
+Each form that files does so with its own document, and keeps its internal rules in another one that the state does not receive:
+
+| Form | Filed with the State | Internal Rules |
+|---|---|---|
+| **Limited partnership** | Certificate of limited partnership | Partnership agreement |
+| **LLP** | Registration as an LLP | Partnership agreement |
+| **LLC** | Articles of organization | Operating agreement |
+| **Corporation** | Articles of incorporation | Bylaws |
+| **S corporation** | Articles of incorporation, then Form 2553 with the IRS | Bylaws |
+
+To choose a form, take the owners' goals one at a time and cross out the forms that fail.
+
+> **Example:** Rosa and Theo want to open a bakery. Neither wants to be liable for its debts, they want its income taxed only once, and a friend who is a citizen of Spain and lives there wants to own a part.
+>
+> - **Protection for every owner** rules out a general partnership, and an LP, whose general partner has no protection.
+> - **One level of tax** rules out a C corporation.
+> - **An owner who is not a U.S. citizen or resident** rules out an S corporation.
+>
+> An LLC meets all three goals. If an investor wanted **preferred stock** instead, an S corporation would still fail, because it may have only one class of stock, and a C corporation would fit best, at the price of a second level of tax.
 
 <Picture name="closed" />
 

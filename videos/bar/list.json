@@ -4,8 +4,8 @@
     "title": "How the BAR exam works and how to use this series",
     "folder": "0-1-how-the-bar-exam-works-and-how-to-use-this-series",
     "type": "lesson",
-    "minutes": 6,
-    "visual": "One bar in three parts, one for each area, with what FAR already covered shaded",
+    "minutes": 10,
+    "visual": "One bar in three parts, one for each area, and one ratio taken apart to say why it fell",
     "chapter": "Business Analysis and Reporting",
     "sources": [
       "/textbooks/bar#content-areas-and-weights",
@@ -20,7 +20,7 @@
     "title": "Two years side by side: what changed, and why",
     "folder": "1-1-explaining-a-change-in-results",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Income statement with two years, a change column filled in, and the lines that need a reason marked",
     "question": "MCQ-BAR-00003",
     "simulation": "TBS-BAR-00056",
@@ -37,7 +37,7 @@
     "title": "A fair comparison: LIFO and FIFO, leased and owned",
     "folder": "1-2-comparing-companies-with-different-methods",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Two companies as columns that look different, then line up once one method is changed",
     "question": "MCQ-BAR-00010",
     "simulation": "TBS-BAR-00001",
@@ -83,11 +83,11 @@
   },
   {
     "number": "1.5",
-    "title": "Simulation: year-end transactions and a loan covenant",
+    "title": "Saving a loan covenant: four moves before year-end",
     "folder": "1-5-year-end-transactions-and-a-loan-covenant",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "visual": "Two ratios and their limits, before and after each of four moves, until one passes both",
     "simulation": "TBS-BAR-00061",
     "chapter": "Financial Statement Analysis",
     "sources": [
@@ -102,7 +102,7 @@
     "title": "From net income to EBITDA to free cash flow",
     "folder": "1-6-ebitda-and-free-cash-flow",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 11,
     "visual": "Bridge from net income up to EBITDA and adjusted EBITDA, then a second one down to free cash flow",
     "question": "MCQ-BAR-00029",
     "simulation": "TBS-BAR-00009",
@@ -111,7 +111,8 @@
       "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda",
       "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjusted-ebitda",
       "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf",
-      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage"
+      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage",
+      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#core-earnings-and-adjusted-net-income"
     ]
   },
   {
@@ -119,7 +120,7 @@
     "title": "What the SEC will not let a company say",
     "folder": "1-7-sec-rules-on-non-gaap-measures",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "An earnings release marked up like an editor's draft, one rule for each mark",
     "question": "MCQ-BAR-00035",
     "simulation": "TBS-BAR-00062",
@@ -151,8 +152,8 @@
     "title": "Read a dashboard without being fooled",
     "folder": "1-9-reading-a-dashboard-without-being-fooled",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "A monthly sales trend and scatter plot beside a billing extract reconciled to the general ledger",
+    "minutes": 9,
+    "visual": "The same three numbers on two scales, a monthly sales trend, a scatter plot, and a billing extract compared with the general ledger",
     "chapter": "Financial Statement Analysis",
     "sources": [
       "/textbooks/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs",
@@ -170,7 +171,9 @@
     "sources": [
       "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity",
       "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking",
-      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting"
+      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting",
+      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#key-performance-indicators-in-mda",
+      "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures#same-store-sales-comparable-store-sales"
     ]
   },
   {
@@ -227,7 +230,7 @@
     "title": "Process costing 1: equivalent units and the weighted average",
     "folder": "2-4-process-costing-weighted-average",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Mixing tank with finished and half-finished units, counted as whole ones",
     "question": "MCQ-BAR-00090",
     "simulation": "TBS-BAR-00007",
@@ -274,7 +277,7 @@
     "title": "A profit made by building inventory",
     "folder": "2-7-absorption-and-variable-costing",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Units on a shelf with fixed overhead packed inside, beside two incomes that differ by that amount",
     "question": "MCQ-BAR-00117",
     "simulation": "TBS-BAR-00005",
@@ -290,13 +293,14 @@
     "title": "The flexible budget: too few sold, or too much spent?",
     "folder": "3-1-flexible-budget-variances",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Three columns, original budget, budget at actual volume, and actual, with a variance in each gap",
     "question": "MCQ-BAR-00128",
     "chapter": "Variance Analysis",
     "sources": [
       "/textbooks/bar/business-analysis-historical/variance-analysis#the-variance-framework",
       "/textbooks/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc",
+      "/textbooks/bar/business-analysis-historical/variance-analysis#step-costs-in-the-flexible-budget",
       "/textbooks/bar/business-analysis-historical/variance-analysis#the-variance-map"
     ]
   },
@@ -330,7 +334,8 @@
       "/textbooks/bar/business-analysis-historical/variance-analysis#variable-overhead-variances",
       "/textbooks/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances",
       "/textbooks/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis",
-      "/textbooks/bar/business-analysis-historical/variance-analysis#reconciling-the-month"
+      "/textbooks/bar/business-analysis-historical/variance-analysis#reconciling-the-month",
+      "/textbooks/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end"
     ]
   },
   {
@@ -338,12 +343,14 @@
     "title": "A cheaper recipe: mix, yield, and what a variance hides",
     "folder": "3-4-mix-and-yield-variances",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Two bowls of trail mix, the recipe and what was used, each priced at standard",
     "question": "MCQ-BAR-00177",
     "chapter": "Mix, Yield, and Sales Variances",
     "sources": [
       "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances",
+      "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#labor-mix-and-yield-variances",
+      "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#when-to-investigate",
       "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances",
       "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news",
       "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew"
@@ -362,7 +369,8 @@
     "sources": [
       "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity",
       "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales",
-      "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances"
+      "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances",
+      "/textbooks/bar/business-analysis-historical/mix-yield-and-sales-variances#judging-a-price-cut"
     ]
   },
   {
@@ -370,7 +378,7 @@
     "title": "From a sales forecast to a purchase order",
     "folder": "4-1-operating-budget",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Units worked backward from sales to production to pounds to buy, with ending stock added at each step",
     "question": "MCQ-BAR-00203",
     "simulation": "TBS-BAR-00052",
@@ -385,7 +393,7 @@
     "title": "The cash budget: which month needs the loan?",
     "folder": "4-2-cash-budget",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Three months of cash as columns against a minimum balance line, with a loan filling the gap",
     "question": "MCQ-BAR-00187",
     "simulation": "TBS-BAR-00011",
@@ -400,7 +408,7 @@
     "title": "Clean the data, then read the regression",
     "folder": "4-3-data-and-regression-for-forecasts",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Scatter of dots with one bad record fixed, then the fitted line beside its output table",
     "question": "MCQ-BAR-00192",
     "simulation": "TBS-BAR-00020",
@@ -436,7 +444,7 @@
     "title": "Two ways breakeven moves: the mix and the machine",
     "folder": "4-5-sales-mix-and-operating-leverage",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Two profit lines, labor and machine, that cross at the volume where the choice flips",
     "question": "MCQ-BAR-00233",
     "chapter": "Planning Techniques",
@@ -482,7 +490,7 @@
     "title": "What capital costs: the weighted average",
     "folder": "5-1-weighted-average-cost-of-capital",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Stack of capital at market value, with a rate on each part, blended into one",
     "question": "MCQ-BAR-00272",
     "simulation": "TBS-BAR-00013",
@@ -514,7 +522,7 @@
     "title": "A small drop in sales, and a covenant breaks",
     "folder": "5-3-leverage-and-loan-covenants",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "A 10% fall in sales growing at each line down the statement, until coverage drops under its limit",
     "question": "MCQ-BAR-00292",
     "simulation": "TBS-BAR-00022",
@@ -575,11 +583,11 @@
   },
   {
     "number": "5.7",
-    "title": "Simulation: make or buy, with NPV, IRR, and payback",
+    "title": "Make or buy, with a machine: NPV, IRR, and payback",
     "folder": "5-7-make-or-buy-with-npv",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "visual": "Two machines side by side, from day one to net present value, payback, and the internal rate of return",
     "simulation": "TBS-BAR-00064",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
@@ -610,7 +618,7 @@
     "folder": "5-9-the-cheapest-mix-of-debt-and-equity",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Marginal cost of capital step chart at the retained earnings break point, beside a trade-off curve for debt tax shields and distress costs",
+    "visual": "The average cost of four mixes of debt and equity, the curve that it makes, and the break point where new capital costs more",
     "chapter": "Capital Structure",
     "sources": [
       "/textbooks/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital",
@@ -679,7 +687,7 @@
     "title": "What one day of the cash cycle is worth",
     "folder": "6-4-value-of-a-day-in-the-cash-cycle",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Cash tied up as a wall of blocks, one block for each day, with blocks taken away",
     "question": "MCQ-BAR-00364",
     "simulation": "TBS-BAR-00018",
@@ -696,7 +704,7 @@
     "title": "Should we loosen credit?",
     "folder": "6-5-change-in-credit-policy",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Two stacks weighed: the margin on new sales against carrying cost, bad debts, and collection",
     "question": "MCQ-BAR-00384",
     "chapter": "Managing Receivables, Inventory, and Payables",
@@ -727,15 +735,18 @@
     "title": "Will a higher price raise revenue?",
     "folder": "6-7-price-elasticity-and-revenue",
     "type": "lesson",
-    "minutes": 9,
-    "visual": "Demand curve with a revenue rectangle under it that changes shape as the price moves",
+    "minutes": 10,
+    "visual": "Revenue gained and lost when a ferry ticket and a cruise ticket each go up 20%, and supply and demand lines that move",
     "question": "MCQ-BAR-00423",
     "simulation": "TBS-BAR-00019",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
       "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand",
       "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#shifts-in-supply-and-demand",
-      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand"
+      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand",
+      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#when-both-curves-shift",
+      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#cross-price-and-income-elasticity",
+      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#necessities-and-luxuries"
     ]
   },
   {
@@ -743,8 +754,8 @@
     "title": "Buy the competitor, or sell the division?",
     "folder": "6-8-acquisition-or-divestiture",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Bridge from EBITDA times a multiple to enterprise value, down to what the shares are worth",
+    "minutes": 9,
+    "visual": "Bridge from EBITDA times a multiple to what the shares are worth, and synergies beside the premium",
     "question": "MCQ-BAR-00441",
     "simulation": "TBS-BAR-00021",
     "chapter": "Economic and Market Influences on Business",
@@ -759,8 +770,8 @@
     "title": "From a SWOT table to a decision",
     "folder": "6-9-from-a-swot-table-to-a-decision",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "Sloth Security four-quadrant SWOT grid mapped directly into the four SO, WO, ST, and WT cells of a TOWS matrix",
+    "minutes": 8,
+    "visual": "Sloth Security's facts sorted into a SWOT grid, then paired into the four moves of a TOWS matrix",
     "chapter": "Risk Management",
     "sources": [
       "/textbooks/bar/business-analysis-prospective/risk-management#swot-analysis",
@@ -774,7 +785,7 @@
     "folder": "6-10-the-erm-framework-and-esg-risks",
     "type": "lesson",
     "minutes": 10,
-    "visual": "The five COSO ERM components running across one company with a water-scarcity ESG risk tracked through each step",
+    "visual": "One drying river followed through the five COSO ERM components, with its losses against the company's risk appetite",
     "chapter": "Risk Management",
     "sources": [
       "/textbooks/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles",
@@ -788,12 +799,14 @@
     "folder": "6-11-how-much-working-capital-is-enough",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Panda Industries conservative, matching, and aggressive financing layers beside lockbox float savings and concentration banking sweeps",
+    "visual": "Panda Industries' loans under a seasonal need in three strategies, then a lockbox, factoring, and ABC classes",
     "chapter": "Working Capital Management",
     "sources": [
       "/textbooks/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries",
       "/textbooks/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off",
-      "/textbooks/bar/business-analysis-prospective/working-capital-management#managing-cash"
+      "/textbooks/bar/business-analysis-prospective/working-capital-management#managing-cash",
+      "/textbooks/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit",
+      "/textbooks/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#abc-inventory-control"
     ]
   },
   {
@@ -801,13 +814,14 @@
     "title": "What you give up: special orders and suppliers",
     "folder": "6-12-special-orders-and-suppliers",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Bear Co. special order at idle capacity versus full capacity, followed by sourcing and Porter five-forces responses",
+    "minutes": 9,
+    "visual": "One chocolate order priced with room, with a full factory, and almost full, then one supplier, four answers, and five forces",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
       "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity",
       "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#market-influences-on-business-strategy",
-      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces"
+      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces",
+      "/textbooks/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost"
     ]
   },
   {
@@ -825,7 +839,8 @@
       "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles",
       "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill",
       "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-1-partial-impairment",
-      "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill"
+      "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill",
+      "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#market-capitalization-and-the-control-premium"
     ]
   },
   {
@@ -884,7 +899,7 @@
     "title": "Is it research and development?",
     "folder": "7-5-research-and-development-costs",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 8,
     "visual": "Laboratory on the left, factory on the right, and one cost at a time set down on either side",
     "question": "MCQ-BAR-00579",
     "simulation": "TBS-BAR-00027",
@@ -892,6 +907,7 @@
     "sources": [
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule",
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles",
+      "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments",
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd",
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense"
     ]
@@ -901,13 +917,14 @@
     "title": "Research someone else pays for, or that you buy",
     "folder": "7-6-funded-research-and-acquired-iprd",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "A funding fork splitting loan liability from contract revenue, followed by business combination versus asset acquisition for IPR&D",
+    "minutes": 9,
+    "visual": "Investors' money that is a loan or a job, then one drug project that is an asset with the whole company and an expense without it",
     "chapter": "Research and Development Costs",
     "sources": [
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd",
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#when-repayment-is-presumed",
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd",
+      "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete",
       "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets"
     ]
   },
@@ -961,11 +978,11 @@
   },
   {
     "number": "8.4",
-    "title": "Simulation: the transactions the data flagged",
+    "title": "Five sales that the data flagged",
     "folder": "8-4-transactions-flagged-by-revenue-analytics",
-    "type": "simulation",
-    "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Five flagged sales in one table, each checked against its contract, and a corrected total",
     "simulation": "TBS-BAR-00025",
     "chapter": "Revenue Recognition",
     "sources": [
@@ -1028,7 +1045,7 @@
     "folder": "8-8-a-multi-element-revenue-contract",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "A multi-element allocation stack, a three-way contract modification fork, and a functional versus symbolic license split",
+    "visual": "One contract for an ice cream shop taken apart promise by promise, and two questions that sort every contract change",
     "chapter": "Revenue Recognition",
     "sources": [
       "/textbooks/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract",
@@ -1041,8 +1058,8 @@
     "title": "Vesting in steps, and options priced again",
     "folder": "8-9-graded-vesting-and-option-modifications",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Graded vesting tranches stacked by year next to straight-line expense, and an option repricing bridge",
+    "minutes": 9,
+    "visual": "Stock units that vest in steps against a straight line with a floor, and an option repricing stacked on the old cost",
     "chapter": "Stock Compensation (Share-Based Payments)",
     "sources": [
       "/textbooks/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting",
@@ -1056,7 +1073,7 @@
     "title": "A business, or just a group of assets?",
     "folder": "9-1-business-or-asset-acquisition",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Decision tree with the screen test first, ending in goodwill or no goodwill",
     "question": "MCQ-BAR-00597",
     "simulation": "TBS-BAR-00076",
@@ -1073,7 +1090,7 @@
     "title": "Goodwill, and the deal that was a bargain",
     "folder": "9-2-goodwill-and-a-bargain-purchase",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Two stacks, the price paid and the net assets at fair value, with the gap named both ways",
     "question": "MCQ-BAR-01548",
     "simulation": "TBS-BAR-00028",
@@ -1092,7 +1109,7 @@
     "title": "Buying 80 percent, and buying in steps",
     "folder": "9-3-noncontrolling-interest-and-step-acquisitions",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Whole company as one bar in parts: bought today, already held, and still owned by others",
     "question": "MCQ-BAR-00616",
     "simulation": "TBS-BAR-00069",
@@ -1109,7 +1126,7 @@
     "title": "After the closing: earn-outs and the measurement period",
     "folder": "9-4-earn-outs-and-the-measurement-period",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Line with the closing date in the middle: facts from before go to goodwill, events after to income",
     "question": "MCQ-BAR-00629",
     "simulation": "TBS-BAR-00038",
@@ -1117,6 +1134,7 @@
     "sources": [
       "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration",
       "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-panda-industries-with-an-earn-out",
+      "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination",
       "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments",
       "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations#example-grizzly-inc-patent-appraisal"
     ]
@@ -1126,8 +1144,8 @@
     "title": "An acquisition with everything in it",
     "folder": "9-5-a-full-business-acquisition",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "A complete goodwill bridge with NCI, deferred tax liabilities on fair value step-ups, and a measurement-period adjustment",
+    "minutes": 9,
+    "visual": "Four numbers, one at a time, and a bridge that puts them together into goodwill, with the deferred tax",
     "chapter": "Business Combinations",
     "sources": [
       "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc",
@@ -1140,7 +1158,7 @@
     "title": "The company you control without owning it",
     "folder": "10-1-variable-interest-entities",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Two boxes joined by a loan and a guarantee, with the power and the losses traced back to one",
     "question": "MCQ-BAR-00636",
     "simulation": "TBS-BAR-00039",
@@ -1158,7 +1176,7 @@
     "title": "Buy more, sell some, lose control",
     "folder": "10-2-changes-in-a-parents-ownership",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Ownership gauge that moves past 50 percent, with where the difference goes on each side",
     "question": "MCQ-BAR-01564",
     "chapter": "Consolidated Financial Statements",
@@ -1172,7 +1190,7 @@
     "title": "Three currencies: the books, the business, and the report",
     "folder": "10-3-functional-currency",
     "type": "lesson",
-    "minutes": 8,
+    "minutes": 9,
     "visual": "Three stops on one line, with remeasure written over the first leg and translate over the second",
     "question": "MCQ-BAR-00656",
     "chapter": "Foreign Currency Translation",
@@ -1188,7 +1206,7 @@
     "title": "Translating a subsidiary, line by line",
     "folder": "10-4-foreign-currency-translation",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Trial balance in euros with a rate written beside each line, and the translation adjustment as the plug",
     "question": "MCQ-BAR-00446",
     "simulation": "TBS-BAR-00032",
@@ -1204,7 +1222,7 @@
     "title": "Remeasurement: when the gain goes to net income",
     "folder": "10-5-foreign-currency-remeasurement",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Balance sheet pulled apart into monetary and nonmonetary items, each side at its own rate",
     "question": "MCQ-BAR-00682",
     "simulation": "TBS-BAR-00054",
@@ -1220,8 +1238,8 @@
     "title": "Where the translation adjustment waits, and when it leaves",
     "folder": "10-6-releasing-the-translation-adjustment",
     "type": "lesson",
-    "minutes": 9,
-    "visual": "Accumulated OCI as a T account that fills for three years and empties on a sale",
+    "minutes": 10,
+    "visual": "A million pounds in dollars, year by year, with a loss that builds up in equity for three years and leaves on a sale",
     "question": "MCQ-BAR-00679",
     "simulation": "TBS-BAR-00077",
     "chapter": "Foreign Currency Translation",
@@ -1268,7 +1286,7 @@
     "title": "Fair value hedge: a fixed-rate note and a swap",
     "folder": "11-3-fair-value-hedge-with-a-swap",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Note and swap as two bars that move by the same amount in opposite directions",
     "question": "MCQ-BAR-00723",
     "simulation": "TBS-BAR-00030",
@@ -1296,18 +1314,19 @@
   },
   {
     "number": "11.5",
-    "title": "Simulation: a cash flow hedge over two years",
+    "title": "A cash flow hedge, from the first day to the last",
     "folder": "11-5-a-cash-flow-hedge-over-two-years",
-    "type": "simulation",
-    "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "A ferry company's loan and swap over three years: the swap's value swings, and the cost stays flat",
     "simulation": "TBS-BAR-00040",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
       "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting",
       "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges",
       "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt",
-      "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go"
+      "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go",
+      "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting"
     ]
   },
   {
@@ -1332,7 +1351,7 @@
     "title": "Sales-type or direct financing: profit now, or profit later",
     "folder": "11-7-sales-type-and-direct-financing-leases",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "The same machine leased twice, with its profit in one bar on day one or spread along the term",
     "question": "MCQ-BAR-00743",
     "simulation": "TBS-BAR-00078",
@@ -1398,7 +1417,7 @@
     "title": "The lessor's operating lease, and a sublease",
     "folder": "11-11-lessor-operating-leases-and-subleases",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Straight-line lessor rent beside variable sales rent, and a sublease classification fork measured against the underlying asset",
     "chapter": "Leases",
     "sources": [
@@ -1477,7 +1496,7 @@
     "title": "A year in a 401(k) plan",
     "folder": "12-4-a-year-in-a-401k-plan",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Statement of changes in net assets built from twelve months of plan transactions",
     "question": "MCQ-BAR-01643",
     "simulation": "TBS-BAR-00037",
@@ -1494,8 +1513,8 @@
     "title": "Segment notes and MD&A",
     "folder": "12-5-segment-notes-and-mda",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "A segment expense disclosure layout with CODM reconciliation, major-customer 10% bars, and the three pillars of SEC Item 303 MD&A",
+    "minutes": 11,
+    "visual": "One segment's note taken apart and tied back to the company's income, then MD&A on why its sales grew",
     "chapter": "Public Company Reporting Topics",
     "sources": [
       "/textbooks/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07",
@@ -1509,8 +1528,8 @@
     "title": "A pension plan's own statements, worked",
     "folder": "12-6-a-pension-plans-own-statements",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Side-by-side plan statements separating net assets available for benefits from accumulated plan benefits, with a funding bridge",
+    "minutes": 11,
+    "visual": "What a plan has and what it has promised as two lines that cross in one year, with the four statements behind them",
     "chapter": "Financial Statements of Employee Benefit Plans",
     "sources": [
       "/textbooks/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-bear-co-pension-plan-defined-benefit",
@@ -1524,7 +1543,7 @@
     "title": "What each service costs the taxpayer",
     "folder": "13-1-statement-of-activities-net-cost",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Statement of activities filled in from left to right, cost to net cost, with taxes at the foot",
     "question": "MCQ-BAR-01660",
     "simulation": "TBS-BAR-00050",
@@ -1541,7 +1560,7 @@
     "title": "The governmental funds' two statements",
     "folder": "13-2-governmental-funds-statements",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "One year's transactions dropped into fund columns, then the columns tested for major funds",
     "question": "MCQ-BAR-00856",
     "simulation": "TBS-BAR-00079",
@@ -1578,7 +1597,7 @@
     "title": "Money the city holds for someone else",
     "folder": "13-4-fiduciary-funds-statements",
     "type": "lesson",
-    "minutes": 8,
+    "minutes": 9,
     "visual": "City hall holding four purses, each labeled with whose money it is",
     "question": "MCQ-BAR-00919",
     "simulation": "TBS-BAR-00046",
@@ -1614,7 +1633,7 @@
     "title": "Who belongs in the city's report?",
     "folder": "13-6-component-units",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "City at the center with five outside boards around it, each drawn in, set beside it, or left out",
     "question": "MCQ-BAR-01028",
     "chapter": "Financial Reporting Entity",
@@ -1632,7 +1651,7 @@
     "title": "From fund balance to net position",
     "folder": "13-7-fund-balance-to-net-position",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 12,
     "visual": "Bridge from total fund balances to net position, one bar for each adjustment",
     "question": "MCQ-BAR-01043",
     "simulation": "TBS-BAR-00070",
@@ -1647,11 +1666,11 @@
   },
   {
     "number": "13.8",
-    "title": "Simulation: from the change in fund balances to the change in net position",
+    "title": "From the change in fund balances to the change in net position",
     "folder": "13-8-change-in-fund-balances-to-net-position",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "visual": "One county's year, line by line: what the funds did, what government-wide did, and the difference",
     "simulation": "TBS-BAR-00044",
     "chapter": "Deriving Government-Wide Financial Statements and Reconciliation",
     "sources": [
@@ -1667,7 +1686,7 @@
     "folder": "13-9-a-general-fund-from-its-trial-balance",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Grizzly County General Fund operating statement and closing entry feeding straight into the balance sheet and five GASB 54 fund balance layers",
+    "visual": "Grizzly County General Fund operating statement and closing entry feeding straight into the balance sheet and the five kinds of fund balance",
     "chapter": "Governmental Funds Financial Statements",
     "sources": [
       "/textbooks/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund",
@@ -1681,7 +1700,7 @@
     "folder": "13-10-government-wide-statements-from-trial-balances",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Five worksheet conversion entries turning Bear County fund expenditures into full-accrual expenses, plus the internal service fund look-back bridge",
+    "visual": "Five worksheet conversion entries turning Bear County fund expenditures into full-accrual expenses, plus a garage's profit given back to the departments it bills",
     "chapter": "Government-Wide Financial Statements",
     "sources": [
       "/textbooks/bar/governmental-financial-statements/government-wide-financial-statements#example-preparing-government-wide-statements-from-trial-balances",
@@ -1694,7 +1713,7 @@
     "title": "A budget in the ledger",
     "folder": "14-1-budgetary-accounts-and-encumbrances",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 11,
     "visual": "Appropriation as a jar: an order sets money aside, the invoice takes it, and the rest stays free",
     "question": "MCQ-BAR-01229",
     "simulation": "TBS-BAR-00043",
@@ -1734,7 +1753,7 @@
     "title": "Bonds, a building, and unused vacation: expenditure or expense?",
     "folder": "14-3-long-term-debt-and-expenditures",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Two ledgers side by side, the fund's and the city's, with the same three events entered in both",
     "question": "MCQ-BAR-01133",
     "simulation": "TBS-BAR-00057",
@@ -1755,7 +1774,7 @@
     "title": "What the city owes its retirees, with a trust and without one",
     "folder": "14-4-pension-and-opeb-liabilities",
     "type": "lesson",
-    "minutes": 8,
+    "minutes": 10,
     "visual": "Two promises as tall bars, one with a trust's assets taken off it and one with nothing to take off",
     "question": "MCQ-BAR-01013",
     "chapter": "General and Proprietary Long-Term Liabilities",
@@ -1773,7 +1792,7 @@
     "title": "Roads that are never depreciated",
     "folder": "14-5-infrastructure-and-the-modified-approach",
     "type": "lesson",
-    "minutes": 8,
+    "minutes": 9,
     "visual": "Road with its condition score each year, held above a line by the money spent to keep it up",
     "question": "MCQ-BAR-01015",
     "simulation": "TBS-BAR-00047",
@@ -1790,7 +1809,7 @@
     "title": "Money between funds: loaned, charged, given, or repaid",
     "folder": "14-6-interfund-activity",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Four funds with money moving between each pair, then the moves that cancel fading away",
     "question": "MCQ-BAR-01170",
     "simulation": "TBS-BAR-00058",
@@ -1842,13 +1861,14 @@
     "folder": "14-9-leases-subscriptions-and-refunded-bonds",
     "type": "lesson",
     "minutes": 10,
-    "visual": "Side-by-side fund versus government-wide accounting for GASB 87 leases, GASB 96 cloud SBITAs, and refunded bonds in NICA",
+    "visual": "One office lease, one software subscription, and one bond refunding, each shown in the fund and for the whole city",
     "chapter": "Capital Assets and Infrastructure Assets",
     "sources": [
       "/textbooks/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87",
       "/textbooks/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements",
       "/textbooks/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds",
       "/textbooks/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources",
+      "/textbooks/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings",
       "/textbooks/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds"
     ]
   }

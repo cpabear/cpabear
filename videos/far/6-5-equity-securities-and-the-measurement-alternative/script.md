@@ -54,9 +54,9 @@ list plain
 # One has __@ti2 a price__, and one does not
 buckets h=250
 - @m1 ![market-stall] __@m1b Honeycomb Foods__
-  - @m2 It sells honey, and its stock // trades __@m2b* on an exchange__
+  - @m2 Its stock trades // __@m2b* on an exchange__
 - @m3 ![berry-robot] __@m3b Burrow Labs__
-  - @m4 It builds robots that pick berries, // and it is __@m4b* a private company__
+  - @m4 It is __@m4b* a private company__, // so its stock does not trade
 --- @frk
 # Two questions __@ti3 pick the rule__
 fork
@@ -69,10 +69,10 @@ table Where a change in price goes | A bond | A stock
 - @a1 Trading | Net income | __@a1b* Net income__
 - @a2 Available for sale | OCI | __@a2b=yellow No such label__
 - @a3 Held to maturity | Not recorded | __@a3b=yellow No such label__
-text @a4 For a stock, OCI, other comprehensive income, is __@a4b=yellow* a wrong answer__
+text @a4 A stock's gain __@a4b* never goes in OCI__, other comprehensive income
 ```
 
-Koala Co. [k1] runs [k1b] a kart track, and it has some extra cash. [k2] So it buys [ti1] small stakes, about [k2b] 2% each, in two companies. [two] [m1] [m1b] Honeycomb Foods [m2] sells honey, and its stock trades [m2b] on an exchange. Anybody can [ti2] look up the price. [m3] [m3b] Burrow Labs [m4] builds robots that pick berries. It's [m4b] a private company, so nobody can. [frk] Two questions [ti3] pick the rule. [q1] First, is the stake too small to give Koala a real say in the company? That usually means [q1b] less than 20%. [q2] If not, it's usually the equity method, and that's the next video. [q3] Second, does the stock have a price to look up? The rules call that [q3b] a readily determinable fair value. [q4] If not, there's another way, the measurement alternative. [q5] If it does, it's fair value, with the changes in net income. [afs] Now, be careful. A bond has three labels, but a stock has [ti4] fewer. [a1] It works like a trading bond, with every change [a1b] in net income. [a2] A stock [a2b] can't be available for sale, [a3] and it [a3b] can't be held to maturity, because a stock never matures. [a4] So if an answer puts a stock's gain in OCI, [a4b] it's wrong.
+Koala Co. [k1] runs [k1b] a kart track, and it has some extra cash. [k2] So it buys [ti1] small stakes, about [k2b] 2% each, in two companies. [two] [m1] [m1b] Honeycomb Foods sells honey, [m2] and its stock trades [m2b] on an exchange. So anybody can [ti2] look up the price, on any day. [m3] [m3b] Burrow Labs builds robots that pick berries. [m4] It's [m4b] a private company. Its stock doesn't trade anywhere, so nobody can look up a price. [frk] Two questions [ti3] pick the rule. [q1] First, is the stake too small to give Koala a real say in the company? That usually means [q1b] less than 20%. [q2] If not, it's usually the equity method, and that's the next video. [q3] Second, does the stock have a price to look up? The rules call that [q3b] a readily determinable fair value. [q4] If not, there's another way, the measurement alternative. [q5] If it does, it's fair value, with the changes in net income. [afs] Now, be careful. A bond has three labels, but a stock has [ti4] fewer. [a1] It works like a trading bond, with every change [a1b] in net income. [a2] A stock [a2b] can't be available for sale. It could be once, and old books still say so, but that rule is gone. [a3] And it [a3b] can't be held to maturity, because a stock never matures. [a4] So a stock's gain [a4b] never goes in other comprehensive income, or OCI.
 
 ## When there is a price (listed)
 
@@ -80,9 +80,10 @@ Koala Co. [k1] runs [k1b] a kart track, and it has some extra cash. [k2] So it b
 # Honeycomb Foods stock __@ti1 goes up__
 chart h=520 x=0..2.5 y=26000..38000:4000 $ xt="0 Bought, 1 Year 1 ends, 2 Sold in Year 2"
 - @c1 line dark 0,30000 0.3,29000 0.6,31500 1,34000 1.3,33200 1.6,35500 2,37000 dur=2.5
-- @c1 dot dark 0,30000 at=0.12,28000 ;; $30,000
+- (hl@c1b) @c1 dot dark 0,30000 at=0.12,28000 ;; $30,000
 - (hl@c2b) @c2 dot dark 1,34000 at=0.72,35400 ;; $34,000
 - (hl@c3b) @c3 dot dark 2,37000 at=2.06,37300 ;; $37,000
+small 1,000 shares, bought at $30 each
 --- @ent
 # At year-end, __@ti2 record the change__
 journal December 31, Year 1
@@ -97,13 +98,13 @@ journal The sale, at $37 a share
 - @s3 Cr __@s3b* Gain on sale of investments__ | 3,000
 --- @cnt
 # Count from __@ti4 the last value__, not from cost
-stack max=7000 The stock went up by $7,000 in all
+stack max=7000 The stock went up by __@t4b $7,000 in all__
 - @t1 gray 4000 $4,000 ;; __@t1b In Year 1's income__
 - @t2 green 3000 $3,000 ;; __@t2b* In Year 2's income__
 text @t3 A gain of $7,000 in Year 2 __@t3b=yellow* counts $4,000 twice__
 ```
 
-Start with Honeycomb Foods. [c1] Koala buys 1,000 shares at $30 each, for $30,000. [c2] The stock [ti1] goes up, and at the end of Year 1, it's worth [c2b] $34,000. [c3] In Year 2, Koala sells it for [c3b] $37,000. [ent] At the end of Year 1, [ti2] record the change. [j1] Debit [j1b] the investment for $4,000, [j2] and credit [j2b] a gain, in net income. [j3] It's [j3b] unrealized, because Koala still owns the stock, but it counts. [sal] In Year 2, Koala sells [ti3] all of it. [s1] Debit [s1b] cash for $37,000. [s2] Take [s2b] the stock off the books at $34,000, [s3] and the gain is [s3b] $3,000. [cnt] Why not $7,000? Because you count from [ti4] the last value, not from cost. [t1] The first $4,000 was [t1b] in Year 1's income already. [t2] Only $3,000 is [t2b] new. [t3] If you report $7,000 in Year 2, you [t3b] count $4,000 twice. And that's one of the choices you'll see on the exam.
+Start with Honeycomb Foods. [c1] Koala buys 1,000 shares at $30 each, for [c1b] $30,000. [c2] The stock [ti1] goes up, and at the end of Year 1, it's worth [c2b] $34,000. [c3] In Year 2, Koala sells it for [c3b] $37,000. [ent] At the end of Year 1, [ti2] record the change. [j1] Debit [j1b] the investment for $4,000, [j2] and credit [j2b] a gain, in net income. [j3] It's [j3b] unrealized, because Koala still owns the stock, but it counts. [sal] In Year 2, Koala sells [ti3] all of it. [s1] Debit [s1b] cash for $37,000. [s2] Take [s2b] the stock off the books at $34,000, [s3] and the gain is [s3b] $3,000. [cnt] Why not $7,000? Because you count from [ti4] the last value, not from cost. [t1] The first $4,000 was [t1b] in Year 1's income already. [t2] Only $3,000 is [t2b] new. [t3] If you report $7,000 in Year 2, you [t3b] count $4,000 twice. It's an easy mistake, because $7,000 is what Koala made [t4b] in all.
 
 ## When it sells only half (half)
 
@@ -213,9 +214,18 @@ cards h=250
 - @u3 ![other-robot] __@u3b=yellow Another company__ ;; Even if it // makes robots, too
 - @u4 ![self-appraisal] __@u4b=yellow Its own estimate__ ;; Koala Co. thinks // $40 is about right
 text @u7 With a guess, a company could __@u7b raise its own income__
+--- @amz
+# Amazon waited, and then __@ti6 there was a price__
+logo amazon
+columns h=380 $
+- @am1 2023 | ((@am1b=black 40))
+- @am2 2024 | ((@am2b=black 49))
+- @am3 2025 | ((@am3b 7700))
+text @am4 Most of it came from __@am4b* one private company__ in artificial intelligence (AI)
+small Price increases on its private stock, in millions, rounded, from Amazon's Form 10-K for 2025
 ```
 
-In Year 2, something does happen. Burrow Labs sells new shares to [ti1] [n1] a new investor. [n2] Burrow gets [n3] [n3b] $32 for each one. [n4] They're [n4b] the same kind of shares that Koala has, [n5] and it's [n5b] an orderly sale, so nobody was forced. [ent] That gives Koala [ti2] a price to use. Its 1,000 shares go from $20 each to $32. [e1] Debit [e1b] the investment for $12,000, [e2] and credit [e2b] a gain, in net income. [e3] So now the stock is at [e3b] $32,000. [dwn] It works [ti4] the other way, too. [g1] At $32 a share, there's [g1b] a gain. [g2] But if those new shares sold for only $17, Koala would have a loss of [g2b] $3,000, and the stock would be at [g2c] $17,000. [use] What if the new shares [ti3] aren't quite the same as Koala's? [u1] If they're [u1b] similar, they count, too. [u5] But they have to be [u5b] the same company's shares, [u6] in [u6b] an orderly sale. [not] So here are three prices [ti5] that don't count. [u2] One is from [u2b] a rushed sale, by an owner who needs cash today. That isn't orderly. [u3] One is from [u3b] another company, even if it makes robots, too. [u4] And one is Koala's [u4b] own estimate. There has to be a sale that it can see. [u7] If a guess were enough, a company could [u7b] raise its own income any time it wanted.
+In Year 2, something does happen. Burrow Labs sells new shares to [ti1] [n1] a new investor. [n2] Burrow gets [n3] [n3b] $32 for each one. [n4] They're [n4b] the same kind of shares that Koala has, [n5] and it's [n5b] an orderly sale, so nobody was forced. [ent] That gives Koala [ti2] a price to use. Its 1,000 shares go from $20 each to $32. [e1] Debit [e1b] the investment for $12,000, [e2] and credit [e2b] a gain, in net income. [e3] So now the stock is at [e3b] $32,000. [dwn] It works [ti4] the other way, too. [g1] At $32 a share, there's [g1b] a gain. [g2] But if those new shares sold for only $17, Koala would have a loss of [g2b] $3,000, and the stock would be at [g2c] $17,000. [use] What if the new shares [ti3] aren't quite the same as Koala's? [u1] If they're [u1b] similar, they count, too. [u5] But they have to be [u5b] the same company's shares, [u6] in [u6b] an orderly sale. [not] So here are three prices [ti5] that don't count. [u2] One is from [u2b] a rushed sale, by an owner who needs cash today. That isn't orderly. [u3] One is from [u3b] another company, even if it makes robots, too. [u4] And one is Koala's [u4b] own estimate. There has to be a sale that it can see. [u7] If a guess were enough, a company could [u7b] raise its own income any time it wanted. [amz] Here's how that looks in real life. Amazon uses this method for its private stock. [am1] In 2023, the price increases that it could see added only [am1b] $40 million to its income. [am2] In 2024, it was [am2b] $49 million. [am3] Then, in 2025, it was [am3b] $7,700 million, and that's $7.7 billion. [am4] Most of that came from [am4b] one private AI company. For two years, there was very little to see, and then [ti6] there was a price.
 
 ## When the stock goes bad (impair)
 
@@ -239,6 +249,7 @@ table Burrow Labs stock, December 31, Year 3 |
 journal December 31, Year 3
 - @d1 Dr __@d1b* Impairment loss__ | 18,000
 - @d2 Cr __@d2b Investment in Burrow Labs__ | 18,000
+text @d3 The stock is now at __@d3b* $14,000__
 --- @stp
 # It moves only __@ti4 when something happens__
 chart h=520 x=0..4 y=0..40000:10000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3"
@@ -248,7 +259,7 @@ chart h=520 x=0..4 y=0..40000:10000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3
 - (hl@v3b) @v3 note 3.1,9500 ;; Impaired, $14,000
 ```
 
-Then things go wrong. In Year 3, the robot starts to [ti1] crush the berries, [f1] and Burrow Labs loses [f1b] its biggest customer. [f2] At each balance sheet date, Koala has to ask [f2b] whether the stock is impaired. [f3] It doesn't need a number for that. It looks for [f3b] signs, and losing your biggest customer is a clear one. [wrt] If the answer is yes, [ti2] then it does need a number. [g1] The stock is on the books at $32,000. [g2] Koala works out its [g2b] fair value, $14,000. [g3] The rest is a loss of [g3b] $18,000. [imp] So [ti3] write it down. [d1] Debit [d1b] an impairment loss, in net income, [d2] and credit [d2b] the investment. [stp] Look at all three years, and you can see how this works. [v1] The stock stayed at [v1b] cost until [v2] [v2b] new shares were sold, and stayed there until [v3] it was [v3b] impaired. It moves only [ti4] when something happens.
+Then things go wrong. In Year 3, the robot starts to [ti1] crush the berries, [f1] and Burrow Labs loses [f1b] its biggest customer. [f2] At each balance sheet date, Koala has to ask [f2b] whether the stock is impaired. [f3] It doesn't need a number for that. It looks for [f3b] signs, and losing your biggest customer is a clear one. [wrt] If the answer is yes, [ti2] then it does need a number. [g1] The stock is on the books at $32,000. [g2] Koala works out its [g2b] fair value, $14,000. [g3] The rest is a loss of [g3b] $18,000. [imp] So [ti3] write it down. [d1] Debit [d1b] an impairment loss for $18,000, and that goes in net income. [d2] Credit [d2b] the investment for the same amount. [d3] Now the stock is at [d3b] $14,000. [stp] Look at all three years, and you can see how this works. [v1] The stock stayed at [v1b] cost, $20,000, for more than a year. [v2] Then [v2b] new shares were sold, and it went up to $32,000. [v3] And then it was [v3b] impaired, and it went down to $14,000. In between, it didn't move at all. It moves only [ti4] when something happens.
 
 ## The two side by side (side)
 
@@ -271,17 +282,17 @@ statement Koala Co. ;; Its two stocks | Year 2
 - @p2 > __@p2b Burrow Labs stock, at cost, adjusted__ | 32,000
 - (label) Income statement |
 - @p3 > __@p3b Gain on the shares it sold__ | $1,500
-- @p4 > __@p4b* Unrealized gains__ | 12,500
+- @p4 > __@p4b* Unrealized gains__, $500 and $12,000 | 12,500
 - @p5 > __@p5b Dividend income__ | 600
 --- @mis
-# Three wrong answers __@ti2 that sound good__
+# Three mistakes __@ti2 that sound right__
 list plain
 - (x@z1b) @z1 The change in a stock's value __@z1c=yellow goes in OCI__
 - (x@z2b) @z2 The gain on a sale __@z2c=yellow counts from cost__
 - (x@z3b) @z3 The measurement alternative goes up to __@z3c=yellow a model's price__
 ```
 
-Put them side by side. [s1] Honeycomb has a price, [s1c] and Burrow doesn't. [s2] So Honeycomb is at [s2b] fair value, [s2c] and Burrow is at [s2d] cost, adjusted. [s3] Honeycomb changes at every year-end, [s3c] and Burrow changes when there's a reason to. [s4] But the changes [ti1] go in the same place, and that's [s4b] net income [s4c] for both. [sta] So here's [ti3] Koala's Year 2, with both. [p1] The balance sheet has [p1b] the 500 Honeycomb shares it kept, at $17,500, [p2] and [p2b] the Burrow stock, at $32,000. [p3] The income statement has [p3b] $1,500 from the sale. [p4] The [p4b] unrealized gains are $500 from Honeycomb, and $12,000 from Burrow. [p5] And there's [p5b] $600 of dividends. [mis] And here are three wrong answers [ti2] that sound good. [z1] One says that a stock's gain [z1c] goes in OCI. [z1b] It doesn't. That's for bonds. [z2] One says that the gain on a sale [z2c] counts from cost. [z2b] No, it counts from the last value on the books. [z3] And one says that the measurement alternative goes up to [z3c] a price from a model. [z3b] It doesn't, because a model isn't a sale.
+Put them side by side. [s1] Honeycomb has a price, [s1c] and Burrow doesn't. [s2] So Honeycomb is at [s2b] fair value, [s2c] and Burrow is at [s2d] cost, adjusted. [s3] Honeycomb changes at every year-end, [s3c] and Burrow changes when there's a reason to. [s4] But the changes [ti1] go in the same place, and that's [s4b] net income [s4c] for both. [sta] So here's [ti3] Koala's Year 2, with both. [p1] The balance sheet has [p1b] the 500 Honeycomb shares it kept, at $17,500, [p2] and [p2b] the Burrow stock, at $32,000. [p3] The income statement has [p3b] $1,500 from the sale. [p4] The [p4b] unrealized gains are $500 from Honeycomb, and $12,000 from Burrow. [p5] And there's [p5b] $600 of dividends. [mis] And here are three mistakes [ti2] that sound right. [z1] The first is to say that a stock's gain [z1c] goes in OCI. [z1b] It doesn't. That's for bonds. [z2] The second is to say that the gain on a sale [z2c] counts from cost. [z2b] No, it counts from the last value on the books. [z3] And the third is to say that the measurement alternative goes up to [z3c] a price from a model. [z3b] It doesn't, because a model isn't a sale.
 
 ## The whole thing on one screen (recap)
 

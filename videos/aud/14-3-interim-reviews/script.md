@@ -63,7 +63,7 @@ list numbers
 - @f2 Last year's statements were __@f2a audited__
 - @f3 The quarter uses __@f3a the same accounting rules__ as the year
 note @y1 If one of those is missing ;; It is __@y1a=yellow* another kind of review__, under other standards
-small AICPA auditing standards, for a company that is not public
+small __@aic The AICPA's auditing standards__, for a company that is not public
 --- @why
 # Comparing works if you know __@ti3 what is normal__
 [left 38]
@@ -82,10 +82,10 @@ big What Kodiak Corp. agrees to
 list
 - (x@t1) @t1 We will not give __@t1a an opinion__
 - (x@t2) @t2 We will not look for // __@t2a weak spots in its controls__
-- (v@t3) @t3 If we notice a serious one, // __@t3a* we will tell them__
+- (v@t3) @t3 If we notice a significant deficiency // or a material weakness, __@t3a* we will tell them__
 ```
 
-Kodiak isn't a public company, so we follow the AICPA. Under its rules, this kind of review has to come from the company's [ti1] own auditor. [f1] We [f1a] audit Kodiak every year. [f2] Last year's statements were [f2a] audited. [f3] And the quarter uses [f3a] the same accounting rules as the year. [y1] If one of those is missing, it's [y1a] another kind of review, under other standards. [why] Why does it matter? Because comparing only works if you know [ti3] what's normal. [w1] We know [w1a] the business. [w2] We understand [w2a] its internal control, and we ask what's changed. [w3] And like in an audit, we have to be [w3a] independent. [let] First, we [ti2] put the terms in writing, so that nobody at Kodiak thinks that this is an audit. [t1] There won't be [t1a] an opinion. [t2] We won't be looking for [t2a] weak spots in its controls, either. [t3] But if we notice a significant deficiency, or a material weakness, [t3a] we'll tell them.
+Kodiak isn't a public company, so we follow [aic] the AICPA's rules. Under those, this kind of review has to come from the company's [ti1] own auditor. [f1] We [f1a] audit Kodiak every year. [f2] Last year's statements were [f2a] audited. [f3] And the quarter uses [f3a] the same accounting rules as the year. [y1] If one of those is missing, it's [y1a] another kind of review, under other standards. [why] Why does it matter? Because comparing only works if you know [ti3] what's normal. [w1] We know [w1a] the business. [w2] We understand [w2a] its internal control, and we ask what's changed. [w3] And like in an audit, we have to be [w3a] independent. [let] First, we [ti2] put the terms in writing, so that nobody at Kodiak thinks that this is an audit. [t1] There won't be [t1a] an opinion. [t2] We won't be looking for [t2a] weak spots in its controls, either. [t3] But if we notice a significant deficiency, or a material weakness, [t3a] we'll tell them.
 
 ## Compare the numbers (compare)
 
@@ -122,7 +122,8 @@ list
 - (v@v2) @v2 It has to __@v2a* fit what we know__
 --- @cal
 # The beans explain __@ti2 half of it__
-bridge h=400 $
+eq @hf Beans: $300,000 × 15% = | @hf2 $45,000
+bridge h=340 $ min=500000
 - @b0 (start) We expected | 600,000
 - @b1 Beans, up 15% | +45,000
 - @b2 No answer yet | +45,000
@@ -140,7 +141,7 @@ table Inventory at September 30
 text @w4 Inventory is too low, // so the __@w4a* cost of sales is too high__
 ```
 
-We call Kodiak's finance chief, [cfo] who says that beans went up 15%. Do we have to [ti1] prove that? [v1] No. We don't have to get [v1a] outside proof for each answer, because then we'd be doing an audit. [v2] But the answer has to [v2a] fit what we already know. So let's check. [cal] [b0] We expected a cost of $600,000, and beans are half of that, or $300,000. [b1] 15% more is $45,000. [b3] But the books are $90,000 higher. So the beans explain [ti2] half of it, [b2] and the other half has no answer yet. [more] When an answer doesn't fit, [more2] we do more. We ask again, and we look at the records. [prt] And here it is. [w1] On September 30, Kodiak counted the beans in its main warehouse. [w2] But [w2a] $45,000 of its beans were at the port, and they were [ti3] left out. [w3] So its inventory is too low, [w4] and that makes the [w4a] cost of sales too high.
+We call Kodiak's finance chief, [cfo] who says that beans went up 15%. Do we have to [ti1] prove that? [v1] No. We don't have to get [v1a] outside proof for each answer, because then we'd be doing an audit. [v2] But the answer has to [v2a] fit what we already know. So let's check. [cal] [b0] We expected a cost of $600,000. [hf] Beans are half of that, or $300,000. [hf2] 15% of it is $45,000, [b1] so that much of the jump makes sense. [b3] But the books are $90,000 higher. So the beans explain [ti2] half of it, [b2] and the other half has no answer yet. [more] When an answer doesn't fit, [more2] we do more. We ask again, and we look at the records. [prt] And here it is. [w1] On September 30, Kodiak counted the beans in its main warehouse. [w2] But [w2a] $45,000 of its beans were at the port, and they were [ti3] left out. [w3] So its inventory is too low, [w4] and that makes the [w4a] cost of sales too high.
 
 ## The rest of the list (inside)
 
@@ -185,10 +186,10 @@ note @s2 An opinion ;; __@s2a=yellow* We do not give one__
 table  | The report says | What that means
 - @x1 Audit | "present fairly, // in all material respects" | __@x1a* We have evidence__ // that it is right
 - @x2 Review | "not aware of any // material modifications" | __@x2a* We saw nothing__ // that tells us it is wrong
-text @x3 In a review, "present fairly" is __@x3a=yellow* a wrong answer__
+text @x3 A review report __@x3a=yellow* never says__ "present fairly"
 ```
 
-Say that Kodiak adds the beans at the port. So what does our report say? [r1] It says that, based on our review, "[r1a] we are not [r1b] aware of any material modifications that should be made." Look at how careful that is. It only tells you [ti1] what we didn't see. [s1] The report also says that a review is substantially [s1a] less than an audit, [s2] and that we [s2a] don't express an opinion. [rd] Now put that sentence [ti2] next to an audit's. [x1] "Present fairly" means that we have [x1a] the evidence to say so. [x2] "Not aware of any material modifications" means that we [x2a] saw nothing that tells us it's wrong. [x3] So if an answer about a review has "present fairly" in it, [x3a] it's wrong.
+Say that Kodiak adds the beans at the port. So what does our report say? [r1] It says that, based on our review, "[r1a] we are not [r1b] aware of any material modifications that should be made." Look at how careful that is. It only tells you [ti1] what we didn't see. [s1] The report also says that a review is substantially [s1a] less than an audit, [s2] and that we [s2a] don't express an opinion. [rd] Now put that sentence [ti2] next to an audit's. [x1] "Present fairly" means that we have [x1a] the evidence to say so. [x2] "Not aware of any material modifications" means that we [x2a] saw nothing that tells us it's wrong. [x3] So a review report [x3a] never says "present fairly," because we haven't done the work for that.
 
 ## When something is still wrong (change)
 
@@ -228,7 +229,8 @@ What if Kodiak [ti1] won't add those beans, and the error is material? [g2] We t
 ## When the company may not survive (doubt)
 
 ```screen
-# There is substantial doubt. __@ti1 What do we do?__
+# Is there doubt about __@ti1 going concern__?
+big @dd Will the company __@dd2 stay in business__?
 flow
 - @n1 Do the notes explain it // __@n1a well enough__? | @n2 No > __@n2a=yellow* An exception__ in our conclusion
 - @n3 (end) Then our conclusion __@n3a* does not change__
@@ -240,7 +242,7 @@ cards h=210
 - @l3 ![shares] A public company ;; The notes explain it // __@l3a=yellow* Optional__ (PCAOB)
 ```
 
-There's one more case. What if there's substantial doubt that the company can stay in business? [ti1] First, we look at the notes. [n1] Do they explain it [n1a] well enough? [n2] If not, that's a departure from the rules, and it's [n2a] an exception, like the beans. [n3] If they do, our conclusion [n3a] doesn't change. [sec] But the report may need [ti2] a separate section about it. For a company that isn't public, there are two cases. [l1] Last year's audit report had that section, and [l1a] there's still doubt. [l2] Or the accounting rules make management say in the notes that there's substantial doubt, [l2a] and it does. [l3] For a public company, the PCAOB says that it's [l3a] optional.
+There's one more case. What if there's substantial [dd] doubt that the company can [dd2] stay in business? That's doubt about its ability to continue as [ti1] a going concern. First, we look at the notes. [n1] Do they explain it [n1a] well enough? [n2] If not, that's a departure from the rules, and it's [n2a] an exception, like the beans. [n3] If they do, our conclusion [n3a] doesn't change. [sec] But the report may need [ti2] a separate section about it. For a company that isn't public, there are two cases. [l1] Last year's audit report had that section, and [l1a] there's still doubt. [l2] Or the accounting rules make management say in the notes that there's substantial doubt, [l2a] and it does. [l3] For a public company, the PCAOB says that it's [l3a] optional.
 
 ## What about the annual audit? (year)
 
@@ -273,8 +275,8 @@ logo delta
 image plane 1:1 w=380
 [right]
 table tight July to September | 2025 | 2026
-- @i1 Revenue | $16.7 billion | $20.2 billion
-- @i2 Operating expense | 15.0 billion | 18.7 billion
+- @i1 __@i1a Revenue__ | $16.7 billion | $20.2 billion
+- @i2 __@i2a Operating expense__ | 15.0 billion | 18.7 billion
 - (total) @i3 Operating income | ((@i3a=black $1.7 billion)) | ((@i3b $1.5 billion))
 small Delta Air Lines, Form 10-Q, third quarter of 2026
 --- @fu
@@ -282,7 +284,7 @@ small Delta Air Lines, Form 10-Q, third quarter of 2026
 logo delta
 columns h=370
 - @fu July to September 2025 | $2.6 billion
-- @fu+0.5 green July to September 2026 | $4.4 billion
+- @f4 green July to September 2026 | $4.4 billion
 text @i4 So a reviewer would __@i4a* ask about that__
 small Delta Air Lines, Form 10-Q, third quarter of 2026
 --- @ey
@@ -311,12 +313,12 @@ small SEC, press release 2018-207, September 21, 2018
 --- @df
 # What the __@ti4 PCAOB does differently__
 table  | AICPA | PCAOB
-- @z1 Who | A company that is not public | A public company
-- @z2 We talk to | Those charged with governance | The __@z2a audit committee__
-- @z3 Engagement quality // review | If the firm's own // policies require it | __@z3a* Always__
+- @z1 Who | A company that is not public | __@z1a A public company__
+- @z2 We take problems to | Those charged with governance | The __@z2a audit committee__
+- @z3 Engagement quality review ;; @z4 A second partner checks our work | If the firm's own // policies require it | __@z3a* Always__
 ```
 
-A public company does this three times a year. [i1] From July to September 2026, Delta's revenue went up by $3.5 billion. [i2] But its costs went up by more, [i3] so its operating income [ti1] went down, from [i3a] $1.7 billion to [i3b] $1.5 billion. [fu] The biggest jump was [ti5] in fuel, from $2.6 billion to $4.4 billion, [i4] so a reviewer would [i4a] ask about that. [ey] The review report, from {EY|E Y}, has [ti2] the same words as ours. [q1] It says, "[q1a] we are not [q1b] aware of any material modifications." [q2] And it's dated [q2a] nine days after the quarter ended. [tq] The quarter goes into Form [ti3] 10-Q. [u1] It has to be [u1a] reviewed before the company files it. [u2] The statements are still marked [u2a] "unaudited." [u3] The report goes in [u3a] only if the company says that the quarter was reviewed. [u4] And we [u4a] read the pages around the statements, too. [u5] In 2018, the SEC found that five small companies had skipped the review, and they paid [u5a] $250,000 in all. [df] The work is about the same as Kodiak's, but [ti4] some things are different. [z1] For a public company, [z2] we talk to [z2a] the audit committee, [z3] and an engagement quality review is [z3a] always required. That's when a second partner checks our work.
+A public company does this three times a year. [i1] From July to September 2026, Delta's [i1a] revenue was $20.2 billion, up from $16.7 billion a year before. [i2] But its [i2a] costs went up by more, [i3] so its operating income [ti1] went down, from [i3a] $1.7 billion to [i3b] $1.5 billion. [fu] The biggest jump was [ti5] in fuel. Three months of it had cost $2.6 billion the year before, [f4] and now it cost $4.4 billion. [i4] So a reviewer would [i4a] ask about that. [ey] Delta's auditor is {EY|E Y}, and its review report has [ti2] the same words as ours. [q1] It says, based on the reviews, "[q1a] we are not [q1b] aware of any material modifications." [q2] And it's dated [q2a] nine days after the quarter ended. [tq] The quarter goes into Form [ti3] 10-Q. [u1] It has to be [u1a] reviewed before the company files it. [u2] The statements are still marked [u2a] "unaudited." [u3] The report goes in [u3a] only if the company says that the quarter was reviewed. [u4] And we [u4a] read the pages around the statements, too. [u5] In 2018, the SEC found that five small companies had skipped the review, and they paid [u5a] $250,000 in all. [df] The work is about the same as Kodiak's, but [ti4] some things are different. [z1] The PCAOB's rules are for [z1a] a public company. [z2] If management won't fix something, we take it to [z2a] the audit committee. [z3] And there's [z3a] always an engagement quality review. That's when [z4] a second partner, who isn't on our team, checks our work before the report goes out.
 
 ## A look at three months (recap)
 

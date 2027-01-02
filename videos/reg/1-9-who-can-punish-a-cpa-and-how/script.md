@@ -8,322 +8,275 @@ spoken: shine
 links: Ethics and Licensing: the chapters and their practice questions
 ---
 
-## One bad return, four regulators (hook)
+## One bad return, four bodies (hook)
 
 ```screen
-# One bad return can bring __@ti1 four different bodies__
+# A CPA __@ti1 lies on one tax return__
 [left 42]
 image four-regulators-desk 4:3 w=560
 [right]
-big @one Each one controls __@one2* only what it gave__
+big @a1 __@a1w* Four different bodies__ can act
 list plain
-- @no1 None can take away // __@no2=yellow another's credential__
-- @no3 A sanction from one // __@no4 never stops the rest__
---- @nor
-# Nora prepares __@ti2 one bad return__
-[left 38]
-image preparer 1:1 w=480 | @nor Nora
-[right]
-big @cl1 For __@cl1b Grizzly Inc.__, // at Polar Partners
-list plain
-- @fe1 Her fee: __@fe2 $12,000__
-- @un1 Fake deductions cut tax by __@un2 $40,000__
-- @li1 Then she gives the IRS // __@li2=yellow a knowingly false opinion__
---- @who
-# __@ti3 Four bodies__ can now step in
-cards h=190
-- @b1 ![audit] __@b1w The IRS__ ;; Code penalties, // and Circular 230
-- @b2 ![statehouse] __@b2w State board__ ;; Her CPA // license
-- @b3 ![shareholders] __@b3w The AICPA__ ;; Her voluntary // membership
-- @b4 ![courthouse] __@b4w Federal courts__ ;; Injunctions, // and prison
+- @a2 Each one can do something // __@a2w that the others cannot__
+- @a3 And none of them __@a3w has to wait__
+--- @kp
+# KPMG was __@ti2 punished twice__ for the same thing
+logo kpmg
+buckets h=210
+- @k1 ![government] The SEC, 2019
+  - @q1 Cheating __@q1w on exams__
+  - @q2 Using __@q2w stolen information__
+  - @k2 A penalty of __@k2w $50 million__
+- @k3 ![statehouse] California's board, 2020
+  - @q3 __@q3w The same conduct__
+  - @k4 A penalty of __@k4w $1.3 million__
+  - @k5 And __@k5w three years of probation__
+small SEC, press release 2019-95. California Board of Accountancy, November 2, 2020
 ```
 
-When a CPA breaks the rules on a tax return, [ti1] four different bodies can step in for the same mistake. [one] Here's the rule behind every exam question: each body controls [one2] only what it gave. [no1] None can take away [no2] another's credential, [no3] and a sanction from one [no4] never stops the rest. [nor] Meet Nora, a licensed CPA at Polar Partners. She prepares [ti2] one bad return [cl1] for [cl1b] Grizzly. [fe1] Her fee is [fe2] $12,000. [un1] She knowingly fabricates deductions that cut Grizzly's tax by [un2] $40,000. [li1] During the audit, she hands the IRS [li2] a knowingly false written opinion. [who] Now [ti3] four bodies can act. [b1] [b1w] The IRS hits her under the Code and Circular 230. [b2] [b2w] Her state board controls her license. [b3] [b3w] The AICPA controls her membership. [b4] And [b4w] federal courts can bar her from working or send her to prison. [title] In this video, we'll trace Nora's file through [irs disrep] the IRS, [board] her state board, [aicpa] the AICPA, and [courts] the courts. Then we'll place [public] the public-company regulators and test [twists] four exam twists.
+Say that a CPA [ti1] lies on one tax return. Who can punish them for that? [a1] Not just one office. [a1w] Four different bodies can act. [a2] Each one can do something [a2w] that the others can't, [a3] and none of them [a3w] has to wait for the rest. [kp] It can happen to [ti2] a whole firm. [k1] In 2019, the SEC punished {KPMG|K P M G}, because its people [q1] had cheated [q1w] on training exams, [q2] and had used [q2w] stolen information to get ready for inspections. [k2] {KPMG|K P M G} paid [k2w] $50 million. [k3] But that wasn't the end. In 2020, California's state board acted, [q3] over [q3w] the same conduct. [k4] The firm paid [k4w] $1.3 million more, [k5] and got [k5w] three years of probation. [title] In this video, we'll follow [nora] one CPA and one bad return. We'll see what [irs opr] the IRS can do to her, then [board] her state board, [aicpa] the AICPA, and [courts] the courts. And then we'll see what changes when [public] public companies are involved.
 
-## The IRS has two separate sticks (irs)
+## Nora makes something up (nora)
 
 ```screen
-# First, the Code's __@ti1 willful preparer penalty__
+# Nora __@ti1 prepares a return__
 [left 38]
-image audit 1:1 w=480
+image preparer 1:1 w=480 | @nr Nora
 [right]
-eq @c1 75% × $12,000 | @c2 = ((@c3 $9,000))
+big @n1 A CPA at __@n1w Polar Partners__
 list plain
-- @c4 Greater of __@c4b $5,000 or 75%__ of the fee
-- @c5 Grizzly Inc.'s $40,000 tax // __@c5b=yellow is not in the formula__
+- @n2 Her client is __@n2w Grizzly Inc.__
+- @n3 The firm's fee is __@n3w $12,000__
+- @n4 She adds __@n4w=yellow deductions that she made up__
+- @n5 They cut the tax by __@n5w $40,000__
 --- @op
-# Second, __@ti2 OPR__ enforces Circular 230
-table OPR sanction | What it does
-- @o1 __@o1w Censure__ | Public reprimand; practice continues
-- @o2 __@o2w Suspension__ | Loses IRS practice for a set period
-- @o3 __@o3w* Disbarment__ | Loses IRS practice; apply after __@o3b 5 years__
-- @o4 __@o4w* Monetary penalty__ | Up to __@o4b 100% of gross income__ derived
-small OPR: IRS Office of Professional Responsibility
---- @stk
-# The two IRS penalties __@ti3* stack on top of each other__
-stack @st1 max=21000 Nora's possible IRS bill on a $12,000 fee
-- @st1 gray 9000 __@st1b $9,000__ ;; Code willful penalty, 75%
-- @st2 green 12000 __@st2b $12,000__ ;; Circular 230 max, 100% of gross income
-text @st3 OPR can fine __@st3b Nora__, __@st3c the firm__, or __@st3d* both__, // alone or alongside disbarment
---- @smf
-# Now cut Nora's fee to __@ti5 $4,000__
-columns h=340 $ stacked
-- (legend) gray Code willful (max of $5,000 or 75%)
-- (legend) green OPR max (100% of gross income)
-- @sf1 $4,000 fee | ((@sf1a=black 5000)) | ((@sf1b 4000))
-- @sf2 $12,000 fee | ((@sf2a=black 9000)) | ((@sf2b 12000))
-text @sf3 On a small fee, the __@sf3b* $5,000 Code floor__ beats the __@sf3c $4,000 OPR cap__
---- @lic
-# OPR disbarment __@ti4=yellow does not take her license__
-[left 44]
-image who-takes-the-license 16:9 w=620
+# Then she __@ti2 lies to the IRS__
+[left 38]
+image letter-desk 1:1 w=480
 [right]
-big @l1 She loses the right to // __@l1b practice before the IRS__
 list plain
-- @l2 Even under __@l2b limited practice rules__, // such as for a family member
-- @l3 Still a CPA until __@l3b* her state board acts__
+- @o1 The IRS audits the return
+- @o2 Nora sends it __@o2w a written opinion__
+- @o3 It says that the deductions are fine
+- @o4 She __@o4w=yellow knows that it is false__
+--- @who
+# Each one can only take away __@ti3 what it gave her__
+cards h=200
+- @b1 ![audit] The IRS ;; @b1x Lets her // __@b1w represent clients__
+- @b2 ![statehouse] Her state board ;; @b2x Gave her // __@b2w the license__
+- @b3 ![shareholders] The AICPA ;; @b3x Gave her // __@b3w a membership__
+- @b4 ![courthouse] The courts ;; @b4x Can __@b4w stop her__, // or send her to prison
 ```
 
-Start with the IRS, which holds two separate sticks. First is the Code's [ti1] willful preparer penalty: [c4] the greater of [c4b] $5,000 or 75% of her fee. [c1] 75% of $12,000 [c2] is [c3] $9,000. [c5] Grizzly's $40,000 missing tax [c5b] isn't in that formula. [op] Second, the IRS [ti2] Office of Professional Responsibility, or OPR, enforces Circular 230. [o1] [o1w] Censure is a public reprimand, and she keeps practicing. [o2] [o2w] Suspension stops IRS practice for a set period. [o3] [o3w] Disbarment ends IRS practice, and she may seek reinstatement after [o3b] five years. [o4] And [o4w] a monetary penalty reaches up to [o4b] 100% of gross income derived from the conduct. [stk] The exam trap: these two penalties [ti3] stack. [st1] The [st1b] $9,000 Code penalty never caps OPR. [st2] OPR can add up to [st2b] $12,000 more, right alongside disbarment. [st3] OPR can fine [st3b] Nora, [st3c] her firm Polar Partners, or [st3d] both. [smf] Watch the math flip if we cut Nora's fee to [ti5] $4,000. [sf1] For the Code penalty, 75% is $3,000, so the [sf1a] $5,000 floor applies. For Circular 230, OPR caps out at 100% of her fee, or [sf1b] $4,000. [sf3] So on a small fee, the [sf3b] $5,000 Code floor beats the [sf3c] $4,000 OPR cap, for $9,000 total, [sf2] against [sf2a] $9,000 plus [sf2b] $12,000 on her larger fee. [lic] Even if OPR disbars her, [ti4] it can't take her license. [l1] She loses [l1b] IRS representation rights, [l2] and even loses [l2b] limited practice rights for family or an employer. [l3] She stays a CPA until [l3b] her state board acts.
+[nr] This is Nora, [n1] a CPA who works at [n1w] Polar Partners. She's [ti1] doing the tax return of [n2] [n2w] Grizzly, a client, [n3] and the fee is [n3w] $12,000. [n4] Nora puts in some [n4w] deductions that she made up. [n5] They cut Grizzly's tax by [n5w] $40,000. [op] And it gets worse. [o1] The IRS audits the return. [o2] So Nora sends it [o2w] a written opinion, [o3] which says that the deductions are fine. [o4] She [o4w] knows that it's false, so she's [ti2] lied to the IRS. [who] Who can act now? It helps to remember that each one can only take away [ti3] what it gave her. [b1] The IRS [b1x] [b1w] lets her represent clients. [b2] Her state board [b2x] gave her [b2w] the license. [b3] The AICPA, the American Institute of CPAs, [b3x] gave her [b3w] a membership. [b4] And the courts gave her nothing, [b4x] but they can [b4w] stop her, or even send her to prison.
 
-## What brings OPR discipline (disrep)
+## The IRS has two ways (irs)
 
 ```screen
-# OPR acts for __@ti1 disreputable conduct__
-cards h=155
-- @d1 ![letter] False info // __@d1b to IRS__
-- @d2 ![report] False // __@d2b opinion__
-- @d3 ![kept-money] Kept client // __@d3b tax cash__
-- @d4 ![tax-return] Unfiled // __@d4b own return__
-- @d5 ![handcuffs] Tax or // __@d5b fraud crime__
-- @d6 ![gavel] Suspended // __@d6b CPA__
---- @bp
-# Compare disreputable conduct with __@ti2 best practices__
-buckets h=200
-- @p1 ![gavel] __@p1b Enforced by OPR__
-  - @p2 Incompetence, willful violation, // or __@p2b disreputable conduct__
-  - @p3 Leads to censure, suspension, // __@p3b* disbarment, or a penalty__
-- @p4 ![checklist] __@p4b Best practices__
-  - @p5 Clear terms, good facts, // __@p5b fair dealing__
-  - @p6 Aspirations: failing them alone // __@p6b=yellow* brings no discipline__
---- @mgr
-# Can OPR punish __@ti3 her managing partner__, too?
+# The first way is __@ti1 a penalty in the tax law__
+stack max=12000 The fee for the return: $12,000
+- @c1 green 9000 __@c1w $9,000__ ;; The penalty: 75% of the fee
+- @c2 gray 3000 $3,000 ;; What is left
+list plain
+- @c3 It is never less than __@c3w* $5,000__
+- @c4 It goes by the fee, __@c4w=yellow not by the $40,000 of tax__
+--- @ci
+# The second way is __@ti2 Circular 230__
+[left 52]
+doc Circular 230 ;; The IRS's own rules
+- @d1 For | __@d1w Anyone who practices before it__
+- @d2 Enforced by | __@d2w OPR__
+[right]
+big @d2 OPR
+text @d3 The Office of // __@d3w Professional Responsibility__
+--- @di
+# When can OPR __@ti3 act__?
+[left 38]
+image kept-money 1:1 w=480
+[right]
+list numbers
+- @e1 __@e1w Incompetence__ ;; Somebody cannot do the work
+- @e2 __@e2w A willful violation__ ;; They break a rule on purpose
+- @e3 __@e3w Disreputable conduct__ ;; @e4 Like giving the IRS a false opinion, // or __@e5 keeping a client's tax money__
+```
+
+Let's start with the IRS. It has two ways to punish her, and they're separate. The first is [ti1] a penalty in the tax law, for a preparer who breaks the rules on purpose. [c1] It's 75% of the fee. Nora's fee was $12,000, so that's [c1w] $9,000. [c2] [c3] And it's never less than [c3w] $5,000, even when the fee is small. [c4] Look at what it's based on. It's the fee, [c4w] and not the $40,000 of tax that Grizzly didn't pay. [ci] The second way is [ti2] Circular 230. [d1] Those are the IRS's own rules for [d1w] the people who practice before it. [d2] An office called [d2w] OPR enforces them. [d3] That's short for [d3w] the Office of Professional Responsibility. [di] So when can OPR [ti3] act? [e1] When somebody is [e1w] incompetent, and can't do the work. [e2] When they commit [e2w] a willful violation, and break a rule on purpose. [e3] And for what it calls [e3w] disreputable conduct. [e4] Giving the IRS a false opinion, as Nora did, is one example. [e5] Keeping the money that a client gave you for taxes is another.
+
+## What OPR can do (opr)
+
+```screen
+# OPR has __@ti1 four sanctions__
+table Sanction | What happens to Nora
+- @f1 __@f1+0.2 Censure__ | It criticizes her in public, and __@f1w she goes on working__
+- @f2 __@f2+0.2 Suspension__ | No practice before the IRS, __@f2w for a set time__
+- @f3 __@f3+0.2 Disbarment__ | No practice at all. // She can ask to come back __@f3w after five years__
+- @f4 __@f4+0.2 Monetary penalty__ | Up to __@f4w* everything earned__ from this work
+--- @ad
+# The two penalties __@ti2 add up__
+stack max=21000 On a fee of $12,000: __@g4 up to $21,000__
+- @g1 gray 9000 __@g1w $9,000__ ;; The tax law
+- @g2 green 12000 __@g2w $12,000__ ;; OPR, at most
+text @g3 OPR can charge Nora, Polar Partners, or __@g3w* both__
+--- @sm
+# What if the fee was __@ti3 only $4,000__?
+table The fee | The tax law | OPR, at most
+- @h1 $12,000 | $9,000 | $12,000
+- @h2 __@h2w $4,000__ | ((@h3 $5,000)) | ((@h4 $4,000))
+text @h5 75% of $4,000 is $3,000, // so __@h6* the $5,000 minimum applies__
+--- @bo
+# Her boss can be __@ti5 in trouble, too__
 [left 38]
 image boss 1:1 w=480
 [right]
-big @m1 __@m1b* Practitioner compliance oversight__
+big @b1 One partner __@b1w runs the tax work__
 list plain
-- @m2 The manager overseeing // __@m2b the firm's tax practice__
-- @m3 Punished if a __@m3b pattern or practice__ // goes unchecked
-- @m4 Through willfulness, recklessness, // or __@m4b gross incompetence__
+- @b2 The firm needs __@b2w good procedures__
+- @b3 Nora breaks the rules __@b3w again and again__
+- @b4 The partner knows, and __@b4w=yellow does nothing__
+- @b5 OPR can __@b5w* punish the partner__, too
+--- @st
+# After all that, __@ti4 is she still a CPA__?
+[left 44]
+image who-takes-the-license 16:9 w=640
+[right]
+big @i1 __@i1w* Yes__
+list plain
+- @i2 The IRS did not give her the license, // so it __@i2w=yellow cannot take it__
 ```
 
-OPR acts for incompetence, willful violations, or [ti1] disreputable conduct. Look at six classic examples. [d1] Giving false info [d1b] to the IRS. [d2] Giving a knowingly or recklessly [d2b] false opinion. [d3] Keeping money a client gave you [d3b] for its taxes. [d4] Willfully failing to file [d4b] your own return. [d5] A conviction for a [d5b] tax or dishonesty crime. [d6] And being suspended or disbarred as a [d6b] CPA or attorney. [bp] Contrast those rules with Circular 230's [ti2] best practices. [p1] OPR [p1b] enforces [p2] bans on [p2b] disreputable conduct [p3] with [p3b] real sanctions. [p4] [p4b] Best practices, [p5] like clear terms and [p5b] fair dealing, [p6] are only aspirations. Failing one alone [p6b] brings no discipline. [mgr] One nearby rule is enforceable, though: can OPR punish [ti3] Nora's managing partner? Yes, under [m1] [m1b] compliance oversight. [m2] Whoever oversees [m2b] Polar's tax practice must keep adequate Circular 230 procedures. [m3] If staff create [m3b] a pattern or practice of noncompliance, and the manager fails to prevent or promptly fix it [m4] through willfulness, recklessness, or [m4b] gross incompetence, OPR can discipline the manager, too.
+What can OPR do to her? It has [ti1] four sanctions. [f1] A censure means that it criticizes her in public, [f1w] and she goes on working. [f2] A suspension means that she can't practice before the IRS [f2w] for a set time. [f3] Disbarment means that she can't do it at all, [f3w] but after five years, she can ask to come back. [f4] And OPR can also charge a monetary penalty, up to [f4w] everything that was earned from this work. [ad] Now, do the two penalties replace each other? No, [ti2] they add up. [g1] It's [g1w] $9,000 under the tax law, [g2] and up to [g2w] $12,000 from OPR. [g4] That's as much as $21,000, on a fee of $12,000. [g3] And OPR can charge Nora, her firm, [g3w] or both. [sm] [h1] What if the fee was [h2] [ti3] [h2w] only $4,000? [h5] Then 75% is just $3,000, [h6] so the minimum applies, [h3] and the tax law takes $5,000. [h4] OPR could add up to $4,000. [bo] Nora's boss [ti5] can be in trouble, too. [b1] Say that one partner [b1w] runs the tax work at the firm. [b2] That partner has to make sure that the firm has [b2w] good procedures, so that everybody follows Circular 230. [b3] Now say that Nora breaks the rules [b3w] again and again. [b4] The partner knows, or should know, and recklessly [b4w] does nothing. [b5] Then OPR can [b5w] punish the partner, too. [st] And after all of this, [ti4] is Nora still a CPA? [i1] [i1w] Yes, she is. [i2] The IRS didn't give her the license, [i2w] so it can't take it away.
 
-## Only the state board holds the license (board)
+## Her state board (board)
 
 ```screen
-# Now __@ti1 State A's board__ has two grounds
+# Her state board __@ti1 has two reasons__
+cards h=220
+- @j1 ![letter] __@j1w She was dishonest__ ;; In her work // for a client
+- @j2 ![audit] __@j2w* Another authority acted__ ;; The IRS has // already punished her
+text @j3 The second one __@j3w is enough by itself__
+--- @he
+# But first, she gets __@ti2 a hearing__
 [left 38]
-image statehouse 1:1 w=480
+image hearing 1:1 w=500
+[right]
+list plain
+- @l1 The board tells her __@l1w what she did wrong__
+- @l2 She can __@l2w answer__
+- @l3 Then it decides, and it can // __@l3w* revoke her license__
+- @l4 If she disagrees, she asks __@l4w a court__ to review it
+--- @dm
+# One punishment can __@ti4 lead to the next__
+buckets h=200
+- @z1 ![audit] The IRS acts first
+  - @z2 That is a reason // __@z2w for her board to act__
+- @z3 ![statehouse] Her board acts first
+  - @z4 That is a reason // __@z4w* for the IRS to act__
+--- @ot
+# What if the client is __@ti3 in another state__?
+buckets h=200
+- @m1 ![bridge] The board over there
+  - @m2 Can end __@m2w her right to work there__
+- @m3 ![statehouse] Her own board
+  - @m4 Can take __@m4w* the license__
+  - @m5 __@m5w Only__ this one can
+```
+
+So who did give it to her? Her state board of accountancy, and it has [ti1] two reasons to act. [j1] She was [j1w] dishonest in her work for a client. [j2] And [j2w] another authority, the IRS, has already punished her. [j3] That second reason [j3w] is enough by itself. [he] But the board can't just take the license. First, Nora gets [ti2] a hearing. [l1] The board tells her [l1w] what she did wrong, [l2] and she gets a chance [l2w] to answer. [l3] Then it decides. It can do something small, like a reprimand or a fine, or it can [l3w] revoke her license, which means that it's gone. [l4] And if she thinks that the board is wrong, she can ask [l4w] a court to review the decision. [dm] You can see how one punishment [ti4] leads to the next. [z1] Here, the IRS acted first, [z2] and that gave her board [z2w] a reason. [z3] It works the other way, too. If her board had acted first, and taken her license, [z4] that would be a reason [z4w] for the IRS to stop her. [ot] Now, what if Grizzly is [ti3] in another state? Nora can work there on the license that she has. That's called mobility. [m1] But then the board over there can punish her, too. [m2] It can end [m2w] her right to work in that state. [m3] [m4] Taking [m4w] the license itself is different. [m5] [m5w] Only her own state's board can do that.
+
+## The AICPA (aicpa)
+
+```screen
+# The AICPA is __@ti1 a group that CPAs join__
+[left 38]
+image shareholders 1:1 w=480
+[right]
+big @p1 It is __@p1w=yellow not the government__
+list plain
+- @p2 It can only punish __@p2w* its own members__
+- @p3 The most it can do is __@p3w expel them__
+--- @je
+# So __@ti2 is Nora a member__?
+table | She is a member | She never joined
+- @q1 The AICPA | __@q1w Can expel her__ | __@q1x=yellow Can do nothing__
+- @q2 Her state board | __@q2w Can still act__ | __@q2x* Can still act__
+- @q3 The IRS | __@q3w Can still act__ | __@q3x* Can still act__
+text @q4 JEEP, the Joint Ethics Enforcement Program: // one case, for the AICPA __@q5 and her state's CPA society__
+```
+
+Next is the AICPA. It's [ti1] a group that CPAs choose to join. [p1] It's [p1w] not part of the government. [p2] So it can only punish [p2w] its own members, [p3] and the most that it can do is [p3w] expel them. [je] So it all depends on one thing: [ti2] is Nora a member? [q1] If she is, the AICPA [q1w] can expel her. [q4] It works on that with the state societies of CPAs, in a program called {JEEP|jeep}. [q5] So with one case, she can be expelled from both groups. [q1x] But if she never joined, the AICPA can't do anything to her. [q2] Does that save her? No. [q2w] The state board [q2x] can still act, [q3] [q3w] and so can [q3x] the IRS. And if she quits the AICPA first, before it can expel her, that's still true.
+
+## Only a court can stop her (courts)
+
+```screen
+# By now, Nora __@ti1 has lost a lot__
+[left 38]
+image strike-line 1:1 w=480
 [right]
 list ticks
-- (v@g1) @g1 __@g1b* Dishonesty or fraud__ // in professional services
-- (v@g2) @g2 __@g2b* Discipline by another authority__, // like the IRS or SEC
-text @g3 An IRS sanction __@g3b=yellow never blocks__ the board
---- @pr
-# The board follows __@ti2 five steps__
-svg h=440
-<trail y="268" stops="s1 150, s2 470, s3 790, s4 1110, s5 1430" />
-<g data-at="s1"><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="350" text-anchor="middle" hl="s1w">Complaint</text></g>
-<g data-at="s2"><picture name="magnifier" x="470" y="220" width="210" height="190" /><text x="470" y="350" text-anchor="middle" hl="s2w">Investigation</text></g>
-<g data-at="s3"><picture name="envelope" x="790" y="220" width="210" height="190" /><text x="790" y="350" text-anchor="middle" hl="s3w">Notice</text></g>
-<g data-at="s4"><picture name="hearing" x="1110" y="220" width="250" height="200" /><text x="1110" y="350" text-anchor="middle" hl="s4w">Hearing</text></g>
-<g data-at="s5"><picture name="gavel" x="1430" y="220" width="210" height="190" /><text x="1430" y="350" text-anchor="middle" hl="s5w">Decision</text></g>
-<g data-at="s6"><text class="ax" x="1430" y="402" text-anchor="middle">Reviewed by</text><text class="ax" x="1430" y="446" text-anchor="middle" hl="s6w">a court</text></g>
---- @bs
-# Five sanctions the __@ti3 state board__ can use
-table Sanction | Effect on Nora's license
-- @k1 Reprimand or censure | Formal finding; license continues
-- @k2 __@k2w Probation__ | Conditions, like __@k2b extra courses__
-- @k3 __@k3w Suspension__ | Inactive for a set period
-- @k4 __@k4w* Revocation__ | License is __@k4b* taken away__
-- @k5 Fine | Monetary penalty, often added
---- @mob
-# What if Grizzly Inc. is __@ti4 in State B__?
+- (x@r1) @r1 Call herself __@r1w a CPA__
+- (x@r2) @r2 __@r2w Represent clients__ at the IRS
+- (v@r3) @r3 __@r3w* Prepare tax returns__, for money
+text @r4 Nobody needs a license __@r4w to prepare a return__
+--- @in
+# A court can issue __@ti2 an injunction__
+cards h=220
+- @s1 ![contract] __@s1w A narrow one__ ;; She has to stop // one kind of conduct
+- @s2 ![closed-office] __@s2w A full one__ ;; She cannot prepare // returns at all
+text @s3 The full one is for a preparer // __@s3w who does it again and again__
+--- @dc
+# Which court? __@ti3 The district court.__
+table Court | What it decides
+- @t1 Federal district court | Whether __@t1w* Nora has to stop__
+- @t2 Tax Court | How much tax __@t2w Grizzly Inc. owes__
+--- @cr
+# And lying on a return is __@ti4 a felony__
 [left 38]
-image bridge 1:1 w=480
+image handcuffs 1:1 w=460
 [right]
-tree
-- @mb1 Nora works in State B // under __@mb1b mobility__
-  - @mb2 State B's board ;; Can end her __@mb2b* practice privilege__
-  - @mb3 State A's board ;; Only one that can __@mb3b* revoke her license__
---- @tit
-# What if she uses "CPA" __@ti5 after revocation__?
-[left 38]
-image dark-office 1:1 w=480
-[right]
-big @tt1 The board can still __@tt1b enforce the title ban__
+big @u1 Up to __@u1w* three years in prison__
 list plain
-- @tt2 Against __@tt2b* anyone__, licensed or not
-- @tt3 By asking a court for __@tt3b an injunction__
-- @tt4 In many states, unlicensed use is __@tt4b=yellow a crime__
+- @u2 What if Grizzly Inc. __@u2w did not know__?
+- @u3 Nora knew, so __@u3w=yellow it is still a crime__
 ```
 
-Second comes [ti1] State A's board of accountancy, a government agency under state law. Nora gave it two grounds. [g1] First, [g1b] dishonesty or fraud in professional services. [g2] Second, [g2b] discipline by another authority, like the IRS, SEC, or another state board. [g3] An IRS sanction [g3b] never blocks the board; it triggers it. [pr] The board follows [ti2] five steps. [s1] A [s1w] complaint arrives, [s2] the board [s2w] investigates, [s3] Nora gets [s3w] notice [s4] and [s4w] a hearing, [s5] and the board issues its [s5w] decision. [s6] If she disagrees, she asks [s6w] a court to review it. [bs] [ti3] Five sanctions sit on its shelf. [k1] A reprimand leaves the license intact. [k2] [k2w] Probation adds conditions, like [k2b] extra courses or work review. [k3] [k3w] Suspension pauses it. [k4] [k4w] Revocation [k4b] takes it away. [k5] And a fine can join any of them. [mob] What if Grizzly sits [ti4] in State B? [mb1] Practicing there under [mb1b] mobility means consenting to State B's board. [mb2] State B can revoke her [mb2b] practice privilege there. [mb3] Still, only State A can [mb3b] revoke the license itself. [tit] And suppose State A revokes her license, yet she keeps putting "CPA" on business cards [ti5] after revocation. Does the board lose reach once she's unlicensed? No. [tt1] The board can still [tt1b] enforce the CPA title and attest limits [tt2] against [tt2b] anyone, licensed or not, [tt3] by asking a court for [tt3b] an injunction, [tt4] and in many states unlicensed use of the title is also [tt4b] a crime.
+Say that all of this has happened, so Nora [ti1] has lost a lot. [r1] She can't call herself [r1w] a CPA any more. [r2] She can't [r2w] represent clients at the IRS. [r3] But can she still [r3w] prepare tax returns, for money? Yes, [r4] because nobody needs a license [r4w] to do that. [in] To stop her, it takes a court. The IRS asks for it, and the government sues. If the court agrees, it issues an order that's called [ti2] an injunction. [s1] It can be [s1w] a narrow one, which stops one kind of conduct, like making up deductions. [s2] Or it can be [s2w] a full one, and then she can't prepare returns at all. [s3] That's for somebody [s3w] who does it again and again, when a narrow order isn't enough. [dc] And which court is it? [ti3] [t1] It's a federal district court that decides [t1w] if Nora has to stop. [t2] The Tax Court has a different job. It decides [t2w] how much tax Grizzly owes. [cr] A district court is also where a crime is tried. Helping with a return that you know is false is [ti4] a felony. [u1] Nora could pay a fine, and get [u1w] up to three years in prison. [u2] And what if Grizzly [u2w] didn't know about the lie? [u3] Nora did, [u3w] so it's still a crime.
 
-## The AICPA and the membership trap (aicpa)
+## When public companies are involved (public)
 
 ```screen
-# The AICPA is __@ti1 not a government agency__
+# Two more bodies watch __@ti1 public companies__
 buckets h=200
-- @a1 ![statehouse] __@a1b State board__
-  - @a2 Statutory power
-  - @a3 Reaches __@a3b* every licensee__
-  - @a4 Can __@a4b* revoke the license__
-- @a5 ![shareholders] __@a5b The AICPA__
-  - @a6 Voluntary association
-  - @a7 Reaches __@a7b=yellow* only its members__
-  - @a8 Strongest step: __@a8b* expulsion__
---- @jp
-# One investigation can reach __@ti2 two associations__
-[left 38]
-image review-talk 1:1 w=480
-[right]
-big @j1 __@j1b* JEEP__: Joint Ethics // Enforcement Program
-list plain
-- @j2 AICPA and participating // __@j2b state CPA societies__
-- @j3 Can admonish, suspend, or // __@j3b expel from both__
-- @j4 Still leaves her __@j4b=yellow CPA license valid__
---- @trp
-# Two common __@ti3 exam traps__
-table Trap | What is actually true
-- @t1 Nora never joined // __@t1b the AICPA__ | @t1c AICPA can do __@t1d=yellow* nothing__; // board and OPR still act
-- @t2 What can __@t2b NASBA__ do? | @t2c Helps boards and writes UAA; // __@t2d=yellow* disciplines nobody__
-small NASBA: National Association of State Boards of Accountancy. UAA: Uniform Accountancy Act.
-```
-
-Third is the AICPA. Remember, [ti1] it isn't a government agency. [a1] [a1b] A state board holds [a2] statutory power, [a3] binds [a3b] every licensee, [a4] and can [a4b] revoke the license. [a5] [a5b] The AICPA is [a6] a voluntary association. [a7] Its Code binds [a7b] only its members, [a8] and stops at [a8b] expulsion. [jp] If Nora belongs to both the AICPA and her state CPA society, [ti2] one joint probe covers both. [j1] Under [j1b] {JEEP|jeep}, the Joint Ethics Enforcement Program, [j2] the AICPA and participating [j2b] state societies investigate together [j3] and can admonish, suspend, or [j3b] expel her from both at once. [j4] Her [j4b] CPA license stays valid unless the board acts. [trp] Watch [ti3] two exam traps. [t1] If Nora never joined [t1b] the AICPA, [t1c] it can do [t1d] nothing, while her board and OPR still act. [t2] And what can [t2b] {NASBA|nas-ba} do? [t2c] It supports the 55 boards and co-authored the {UAA|U A A}, [t2d] but it licenses and disciplines nobody.
-
-## When only a court can stop the work (courts)
-
-```screen
-# Even without a license, __@ti1 she can still prepare returns__
-[left 38]
-image desk 1:1 w=480
-[right]
-list ticks
-- (x@w1) @w1 Use the CPA title, or // __@w1b=yellow issue attest reports__
-- (x@w2) @w2 Represent clients // __@w2b=yellow before the IRS__
-- (v@w3) @w3 Keep books, or prepare // __@w3b* returns without a license__
---- @inj
-# A federal district court can __@ti2 bar her from preparing returns__
-cards h=240
-- @i1 ![gavel] __@i1b* Narrow injunction__ ;; Stops specific // penalized conduct
-- @i2 ![closed-office] __@i2b* Full preparer bar__ ;; For continual or // __@i2c repeated__ violations
-text @i3 Brought by the United States, __@i3b at the IRS's request__
---- @tct
-# Two rules about __@ti3 which court does what__
-buckets h=190
-- @q1 ![courthouse] __@q1b Federal district court__
-  - @q2 Issues __@q2b* preparer injunctions__
-  - @q3 Tries __@q3b* criminal tax felonies__
-- @q4 ![judge] __@q4b U.S. Tax Court__
-  - @q5 Decides the __@q5b client's tax__
-  - @q6 Does __@q6b=yellow* not__ enjoin preparers
---- @crm
-# A fake return is also __@ti4 a federal felony__
-[left 38]
-image handcuffs 1:1 w=480
-[right]
-big @f1 Willfully assisting with a // __@f1b materially false return__
-list plain
-- @f2 Fine, plus up to __@f2b* 3 years in prison__
-- @f3 Even if Grizzly Inc. // __@f3b=yellow* never knew it was false__
-- @f4 Unauthorized disclosure: misdemeanor, // __@f4b up to 1 year__
-```
-
-Suppose the IRS disbars Nora, the state board revokes her license, and her professional association expels her. [ti1] Can she still prepare returns for pay? Yes. [w1] She can't use the CPA title or [w1b] issue attest or compilation reports. [w2] She can't [w2b] represent clients before the IRS. [w3] Yet preparing returns needs no CPA license, so she could still [w3b] prepare returns without one. [inj] To stop that, you need the fourth body: [ti2] a federal district court. [i3] At [i3b] the IRS's request, the government can sue for an injunction. [i1] [i1b] A narrow injunction bars specific penalized conduct. [i2] If violations are [i2c] continual or repeated and a narrow order isn't enough, the court can issue [i2b] a full preparer bar. [tct] Keep [ti3] the two courts apart. [q1] [q1b] Federal district courts handle [q2] [q2b] preparer injunctions [q3] and [q3b] criminal felonies. [q4] [q4b] The Tax Court only decides [q5] [q5b] the client's tax; it [q6] [q6b] never enjoins preparers. [crm] Finally, Nora faces [ti4] criminal charges. [f1] Willfully assisting with [f1b] a materially false return is a felony, [f2] bringing fines and up to [f2b] three years in prison, [f3] even if Grizzly [f3b] never knew. [f4] By contrast, reckless unauthorized disclosure is a misdemeanor of [f4b] up to one year.
-
-## Where the SEC and PCAOB fit (public)
-
-```screen
-# Public-company work adds __@ti1 two more federal bodies__
-buckets h=200
-- @e1 ![government] __@e1b The SEC__
-  - @e2 Accountants practicing // __@e2b before the SEC__
-  - @e3 Can suspend or bar // __@e3b* SEC practice__
-- @e4 ![pcaob-board] __@e4b The PCAOB__
-  - @e5 Firms registered to audit // __@e5b public companies__
-  - @e6 Inspections, standards, // and __@e6b* firm sanctions__
+- @v1 ![government] The SEC
+  - @v2 Can stop an accountant from // __@v2w practicing before the SEC__
+- @v3 ![pcaob-board] The PCAOB
+  - @v4 Registers and inspects // __@v4w the firms that audit them__
+  - @v5 And can __@v5w punish them__
 small PCAOB: Public Company Accounting Oversight Board
---- @all
-# Every body, __@ti2 side by side__
-table Body | Who it covers | Strongest sanction
-- @x1 State board | Every licensee | __@x1b* Revoke CPA license__
-- @x2 IRS OPR | IRS practitioners | __@x2b Disbar + 100% fee__
-- @x3 AICPA / JEEP | Members only | __@x3b Expel from membership__
-- @x4 Federal court | Any preparer | __@x4b* Bar preparing / 3-year felony__
-- @x5 SEC / PCAOB | Public-company work | __@x5b Bar SEC practice / audit sanctions__
+--- @ba
+# So that is why __@ti2 KPMG was punished twice__
+logo kpmg
+table | What it controls | What it did
+- @w1 The SEC | __@w1a Work on public companies__ | __@w1b $50 million__
+- @w2 California's board | __@w2a* The firm's license there__ | __@w2b* Probation, and $1.3 million__
 ```
 
-If Nora also audited public companies, [ti1] two more federal bodies enter, under the same rule. [e1] [e1b] The SEC regulates [e2] accountants practicing [e2b] before the SEC, [e3] and can suspend or bar [e3b] SEC practice. [e4] [e4b] The PCAOB, the Public Company Accounting Oversight Board, oversees [e5] registered firms auditing [e5b] public companies, [e6] with inspections and [e6b] firm sanctions. Neither can revoke a state CPA license. [all] See them [ti2] side by side. [x1] State board: [x1b] revokes the license. [x2] IRS OPR: [x2b] disbars from IRS practice and fines up to 100% of gross income. [x3] AICPA and {JEEP|jeep}: [x3b] expels members. [x4] Federal court: [x4b] enjoins preparers or imposes a three-year felony. [x5] SEC and PCAOB: [x5b] public-company practice only.
+Nora only does taxes. But some CPAs audit [ti1] public companies, and then there are two more bodies. [v1] The SEC [v2] can stop an accountant from [v2w] practicing before it. [v3] And the PCAOB, the Public Company Accounting Oversight Board, [v4] inspects [v4w] the firms that audit those companies, [v5] and [v5w] can punish them. But neither one can take a CPA's license. [ba] And now you can see [ti2] why {KPMG|K P M G} was punished twice. [w1] The SEC deals with [w1a] public companies, [w1b] and it took $50 million. [w2] But only California's board controls [w2a] the license in California. So it did its own part, [w2b] with the probation.
 
-## Four twists on the exam (twists)
-
-```screen
-# Twist 1: Can OPR fine __@ti1 both Nora and her firm__?
-[left 38]
-image audit 1:1 w=460
-[right]
-big @v1 __@v1b* Yes__
-list plain
-- @v2 Up to __@v2b $12,000__ of gross income derived
-- @v3 On Nora, Polar Partners, or __@v3b both__, // __@v4 on top of__ the $9,000 Code penalty
---- @tw2
-# Twist 2: Where does Nora __@ti2 appeal her board suspension__?
-[left 38]
-image courthouse 1:1 w=460
-[right]
-list
-- (x@w1) @w1 __@w1b=yellow Not NASBA__ (no appellate power)
-- (x@w2) @w2 __@w2b=yellow Not the AICPA__ (voluntary group)
-- (v@w3) @w3 __@w3b* A court__ reviews the board's final decision
---- @tw3
-# Twists 3 and 4: __@ti3 quitting and client ignorance__
-table Scenario | Result
-- @z1 Nora quits __@z1b the AICPA__ // before the hearing | @z1a! State board __@z1c* still acts__ // under state statute
-- @z2 Grizzly Inc. __@z2b never knew__ // deductions were fake | @z2a! __@z2c=yellow* Still a felony__ // (up to 3 years)
---- @tw4
-# One question __@ti4 settles every regulator problem__
-[left 42]
-image four-regulators-desk 4:3 w=560
-[right]
-big @s1 Ask: __@s1b* what did this body grant__?
-list plain
-- @s2 A license? __@s2b State board__
-- @s3 IRS practice? __@s3b IRS OPR__
-- @s4 Membership? __@s4b AICPA__
-- @s5 A total ban or prison? __@s5b Federal court__
-```
-
-Test yourself on four classic exam twists. First: can OPR fine [ti1] both Nora and Polar Partners while also disbarring her? [v1] [v1b] Yes. [v2] OPR can impose up to [v2b] $12,000 [v3] on Nora, the firm, or [v3b] both, [v4] right on top of the $9,000 Code penalty. [tw2] Second: State A's board suspends her license. Where can she [ti2] appeal? [w1] [w1b] Not {NASBA|nas-ba}, [w2] and [w2b] not the AICPA. [w3] She asks [w3b] a court to review the board's final decision. [tw3] [ti3] Twists three and four. [z1] If Nora quits [z1b] the AICPA before the hearing, [z1a] the state board [z1c] still acts under state law. [z2] If Grizzly [z2b] never knew the deductions were fake, [z2a] Nora's own willfulness is [z2c] still a three-year felony. [tw4] Whenever a question mixes regulators, [ti4] one question solves it: [s1] [s1b] what did this body grant? [s2] License: [s2b] state board. [s3] IRS practice: [s3b] OPR. [s4] Membership: [s4b] AICPA. [s5] Total preparer ban or prison: [s5b] federal court.
-
-## One rule for every regulator (recap)
+## Who can do what (recap)
 
 ```screen
 # Who can punish a CPA, __@ti1 and how__
 recap
-- @r1 :landmark: IRS and OPR | Code penalties __@k1* stack with OPR__ (100% of fees)
-- @r2 :badge-check: State board | Only body that can __@k2* revoke the license__
-- @r3 :map-pin: Mobility | Host ends privilege; __@k3* home holds license__
-- @r4 :users: AICPA / JEEP | Members only; __@k4=yellow* expulsion__ at most
-- @r5 :gavel: Federal court | __@k5* Injunction__ bar, or 3-year felony
-- @r6 :shield: SEC / PCAOB | Public-company work; __@k6=yellow* never a license__
+- @x1 :percent: The tax law | @x1 __@y1* 75% of the fee__, or $5,000 if that is more
+- @x2 :shield: OPR | @x2 Up to __@y2* disbarment__, and all that was earned
+- @x3 :landmark: The state board | @x3 The only one that __@y3* takes the license__
+- @x4 :users: The AICPA | @x4 Expels __@y4* members__, and nobody else
+- @x5 :gavel: The district court | @x5 __@y5* An injunction__, or prison
+- @x6 :building-2: The SEC and the PCAOB | @x6 Only __@y6* public-company work__
 ```
 
-Here's who can punish a CPA, [ti1] and how. [r1] IRS Code penalties [k1] stack with OPR sanctions, up to 100% of gross income derived. [r2] Only the issuing state board can [k2] revoke the license, after notice and a hearing. [r3] Under mobility, the host board ends privilege, while the [k3] home board holds the license. [r4] The AICPA and {JEEP|jeep} bind only members, stopping at [k4] expulsion. [r5] Only a federal district court issues [k5] a preparer injunction or a three-year felony sentence. [r6] And the SEC and PCAOB control public-company work, [k6] never a state license.
+Here's who can punish a CPA, [ti1] and how. [x1] The tax law takes [y1] 75% of the fee, or $5,000 if that's more. [x2] OPR can go as far as [y2] disbarment, and it can take all that was earned. [x3] The state board is the only one that can take [y3] the license. [x4] The AICPA can expel [y4] its members, and nobody else. [x5] A federal district court can issue [y5] an injunction, or send somebody to prison. [x6] And the SEC and the PCAOB control only [y6] the work on public companies.
 
 ## Where to go next (outro)
 
-[links] When one bad return hits four desks, match each punishment to the body that controls that door. [next] Next up is From the first notice to Appeals: math errors, exam letters, the 30-day and 90-day clocks, and when interest starts. [date] Have a good day.
+[links] So when a question has a punishment in it, ask who gave the CPA that right in the first place. [next] In the next video, a letter from the IRS comes in the mail, and we'll see which kind it is, and how long you have to answer. [date] Have a good day.

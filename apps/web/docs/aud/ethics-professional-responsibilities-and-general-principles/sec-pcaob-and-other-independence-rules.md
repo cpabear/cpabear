@@ -239,6 +239,12 @@ Section 201 of SOX, implemented by the SEC's rules, prohibits a registered firm 
 
 Services not on the list, most notably **tax compliance and tax planning**, remain permitted if the audit committee preapproves them and they do not fall within the PCAOB's specific tax prohibitions described below. A related SEC rule keeps partners from pushing those services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
 
+<RealExample logos="kpmg" title="A retired executive, lent back to the same job">
+
+In 2014, the SEC found that KPMG had provided prohibited services to companies affiliated with three of its audit clients, at various times from 2007 to 2011. The services included bookkeeping and payroll. In another case, KPMG hired a person who had just retired from a senior position at a client's affiliate, and then lent that person back to the affiliate to do the same work. So somebody from the audit firm was acting as a manager and an employee of the audit client. The SEC did not name the clients. KPMG agreed to pay [\$8.2 million](https://www.sec.gov/newsroom/press-releases/2014-12), including more than \$5.2 million of its fees, without admitting or denying the findings. The list of prohibited services reaches the client's affiliates, not only the company named in the audit report.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-AUD-00057">
 
 Polar Inc. is an issuer. Its audit committee is willing to preapprove any service that the independence rules allow. Which of the following services may Polar's auditor provide?
@@ -853,9 +859,11 @@ fork
 
 Tax services are not banned for issuer audit clients, but PCAOB ethics and independence rules restrict them in three ways:
 
-- **Confidential and aggressive tax transactions.** The firm is not independent if it markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction. An aggressive tax position transaction is a listed transaction (one the IRS has identified as tax avoidance) or a transaction the firm initially recommended, with a significant purpose of tax avoidance, unless the proposed tax treatment is at least more likely than not to be allowed.
+- **Confidential and aggressive tax transactions.** The firm is not independent if it markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction. A confidential transaction is one that a tax adviser offers for a fee on the condition that the client keep its tax treatment or its structure secret. An aggressive tax position transaction is a listed transaction (one the IRS has identified as tax avoidance) or a transaction the firm initially recommended, with a significant purpose of tax avoidance, unless the proposed tax treatment is at least more likely than not to be allowed.
 - **Tax services for people in financial reporting oversight roles.** The firm is not independent if it provides tax services to a person in a financial reporting oversight role at the audit client, or to that person's immediate family. People who hold that role only because they sit on the board of directors are an exception.
-- **Preapproval documentation.** As described above, tax services require written disclosure of scope and fee structure to, and discussion with, the audit committee before preapproval.
+- **Preapproval documentation.** As described above, tax services require written disclosure of scope and fee structure to, and discussion with, the audit committee before preapproval. The written description also covers any side letter or other agreement about the service, and any referral fee or fee-sharing arrangement with someone else for recommending it.
+
+A tax service may not be paid for with a **contingent fee** either, such as a percentage of the tax saved. That ban covers every service to an issuer audit client, not only tax.
 
 **Example:** Kodiak Partners, a public company, asks its audit firm to prepare its corporate income tax return. That is permitted once the audit committee preapproves it. If the firm also offered to prepare the personal tax return of Kodiak Partners' CFO, or to design and market a tax shelter to Kodiak Partners, independence would be impaired.
 
@@ -870,6 +878,8 @@ Walmart paid EY \$0 for tax work for fiscal 2026, according to its own.
 Both arrangements comply with SEC and PCAOB rules, because tax compliance and planning are not among the nine banned services, provided the audit committee preapproves them after the required written disclosures and independence discussion.
 
 </RealExample>
+
+The rule about people in financial reporting oversight roles answers a problem that investors had already seen. Sprint, then a large American phone company, had an auditor that also recommended tax shelters to the company's two top executives, for the taxes on their own stock options. When that came out in 2003, both executives left, and [38% of the shareholders voted against](https://www.accountingtoday.com/news/sprint-hangs-up-on-e-amp-y) keeping the auditor. In October 2003, the audit committee [chose a new one](https://lasvegassun.com/news/2003/oct/15/sprint-replaces-auditor/). An auditor who is helping an executive with a tax dispute has a reason not to question that same person's numbers. The PCAOB adopted its tax rules in July 2005.
 
 <MultipleChoice id="MCQ-AUD-00064">
 
@@ -983,14 +993,18 @@ timeline -25..232 pad=0
 
 The PCAOB's ethics standard **EI 1000**, *Integrity and Objectivity*, took effect on December 15, 2026, replacing the PCAOB's interim ethics standard on integrity and objectivity on the same day **QC 1000** (*A Firm's System of Quality Control*) took effect. EI 1000 applies directly to both **registered public accounting firms** and their **associated persons** (partners, shareholders, officers, employees, and others associated with the firm in connection with issuer or broker-dealer engagements).
 
-Under EI 1000, firms and associated persons must maintain integrity and objectivity in performing professional responsibilities and remain free of conflicts of interest. The standard explicitly prohibits:
+Under EI 1000, firms and associated persons must maintain integrity and objectivity in performing professional responsibilities. **Integrity** means being honest and candid, and the standard names two things that break it:
 
-- **knowingly or recklessly misrepresenting facts**, including **failing to disclose material facts**; and
-- **subordinating judgment** to others, whether to client management or to someone inside the firm.
+- **Knowingly or recklessly misrepresenting facts.** That includes making a materially **false or misleading** statement, signing a document that contains one (or telling someone else to sign it), and failing to correct a materially false or misleading document when the person has the authority or a duty to correct it. The standard does not list omissions separately, but a statement can mislead by what it leaves out.
+- **Subordinating professional judgment** to others, whether to client management or to someone inside the firm.
+
+**Objectivity** means being impartial, being intellectually honest, and being free of conflicts of interest.
+
+When an associated person and a supervisor disagree about what the standards require, EI 1000 sets out what to do. Consider whether the supervisor's approach would violate the requirements, and research or consult as needed. If the approach has enough support, nothing further is needed. If it does not, take the concern to higher levels of the firm, and consider documenting the facts, the requirements, and who was consulted. If the firm still does not act, consider whether there is a duty to tell third parties, such as a regulator or the audit committee, and whether to stay with the firm.
 
 EI 1000 works alongside **QC 1000**, which requires every registered firm to design, implement, and operate a system of quality control with specific quality objectives, policies, and procedures supporting compliance with ethics and independence requirements, including integrity and objectivity.
 
-**Example:** While preparing a presentation for the audit committee of Polar Inc., an issuer, a senior manager omits a material disagreement over revenue recognition because she does not want to delay the filing, without verifying whether the committee was told elsewhere. Leaving out a material fact recklessly violates EI 1000's prohibition against knowingly or recklessly misrepresenting facts, even without an outright false statement.
+**Example:** While preparing a presentation for the audit committee of Polar Inc., an issuer, a senior manager omits a material disagreement over revenue recognition because she does not want to delay the filing, without verifying whether the committee was told elsewhere. Every sentence in the presentation may be true, but the whole gives the committee a misleading picture of how the audit went. Recklessly making a materially misleading statement violates EI 1000, even without an outright false one.
 
 <MultipleChoice id="MCQ-AUD-02173">
 
@@ -998,14 +1012,14 @@ An audit manager at a PCAOB-registered firm prepares a memorandum to an issuer's
 
 - Only intentional misstatements of fact made to investors
   > The standard reaches beyond intentional falsehoods to investors; it covers communications in connection with the firm's professional responsibilities and bars reckless misrepresentation as well.
-- [o] Knowing or reckless misrepresentations, including material omissions
-  > The PCAOB's ethics standard explicitly prohibits knowingly or recklessly misrepresenting facts, including failing to disclose material facts, as well as subordinating judgment to others.
+- [o] Knowing or reckless statements that are false or misleading
+  > The PCAOB's ethics standard explicitly prohibits knowingly or recklessly misrepresenting facts, including by making materially false or misleading statements, as well as subordinating judgment to others.
 - Honest differences in judgment on complex accounting estimates
   > Reasonable differences in professional judgment do not violate integrity and objectivity when the auditor acts honestly and bases conclusions on sufficient appropriate evidence.
 - Disagreements with client management over immaterial audit adjustments
   > Raising or discussing audit adjustments with management is part of an audit; integrity and objectivity prohibit misrepresenting facts or subordinating judgment, not having disagreements.
 
-The PCAOB's ethics standard, *Integrity and Objectivity* (EI 1000), requires registered firms and their associated persons to act with integrity and objectivity and remain free of conflicts of interest. It explicitly prohibits knowingly or recklessly misrepresenting facts, which includes failing to disclose material facts, and prohibits subordinating judgment to others.
+The PCAOB's ethics standard, *Integrity and Objectivity* (EI 1000), requires registered firms and their associated persons to act with integrity and objectivity and remain free of conflicts of interest. It explicitly prohibits knowingly or recklessly misrepresenting facts, which includes making materially false or misleading statements, and prohibits subordinating judgment to others.
 
 </MultipleChoice>
 
@@ -1034,7 +1048,20 @@ Auditors who perform audits or attestation engagements under **Government Auditi
 
 <Picture name="government" />
 
-GAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern **nonaudit services**. Before providing one to an audited entity, the auditor must determine that management will assume all management responsibilities and has designated an individual with suitable **skills, knowledge, and experience (SKE)** to oversee the service, and the auditor documents that conclusion. If management **lacks suitable SKE** (or is unable or unwilling to assume management responsibilities), **no safeguard can reduce the resulting threat to an acceptable level**, and providing the nonaudit service impairs independence. Some services, such as assuming management responsibilities, impair independence regardless of safeguards. Others create significant threats that must be documented and addressed with safeguards; for example, GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat.
+GAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern **nonaudit services**. Before providing one to an audited entity, the auditor must determine that management will assume all management responsibilities and has designated an individual with suitable **skill, knowledge, or experience (SKE)** to oversee the service, and the auditor documents that conclusion. If management **lacks suitable SKE** (or is unable or unwilling to assume management responsibilities), **no safeguard can reduce the resulting threat to an acceptable level**, and providing the nonaudit service impairs independence. Some services, such as assuming management responsibilities, impair independence regardless of safeguards. Others create significant threats that must be documented and addressed with safeguards; for example, GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat.
+
+The person who oversees the service does not need to be able to do the work, or to do it over. That person does need to understand it well enough to judge whether the results are reasonable and to recognize a material error. Management also agrees to oversee the service, to evaluate its results, and to accept responsibility for them, and the auditor documents that understanding.
+
+Work that can be done with the right oversight turns into an impairment when the auditor takes over a decision:
+
+| The auditor may, with threats evaluated and management overseeing | The auditor may not, whatever the safeguards |
+|---|---|
+| Post entries that management has approved | Change entries or account codes without management's approval |
+| Prepare the statements from management's trial balance | Approve transactions, or prepare source documents without approval |
+| Evaluate the entity's internal control separately, now and then | Monitor its internal control day to day, as part of how it runs |
+| Help its internal auditors with work that management directs | Decide what its internal auditors will examine, or set their policies |
+
+**Example:** Polar County asks its auditor to prepare its financial statements. The county's accountant, who knows the accounts well, will approve every entry and review the result. The auditor documents the accountant's qualifications and the significant self-review threat, has someone outside the engagement team review the statements, and may go ahead. If the accountant leaves and the only person left to oversee the work cannot read the statements, the auditor has to decline, and the extra review does not help.
 
 The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/textbooks/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
 
@@ -1073,7 +1100,7 @@ fork
 The GAGAS conceptual framework sorts threats to independence into seven categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. In place of the Code's adverse interest and advocacy threats, GAGAS has two of its own, shaped by work inside and for governments:
 
 - A **bias threat** is the threat that an auditor will, as a result of political, ideological, social, or other convictions, take a position that is not objective. A team member whose loyalty to a political group or a particular level of government is strong enough to color the audit of a program creates one.
-- A **structural threat** is the threat that an audit organization's placement within a government entity, together with the structure of the government entity being audited, will affect its ability to perform work and report results objectively. Placing an audit function within the reporting line of the areas it audits creates one, and so does administrative direction of an internal audit function by the audited entity's management.
+- A **structural threat** is the threat that an audit organization's placement within a government entity, together with the structure of the government entity being audited, will affect its ability to perform work and report results objectively. Placing an audit function within the reporting line of the areas it audits creates one, and so does administrative direction of an internal audit function by the audited entity's management. The threat comes from the seat, not the person: an auditor of complete honesty who reports to the head of roads still has one when asked whether the road money was well spent.
 
 <Picture name="statehouse" />
 
@@ -1178,7 +1205,7 @@ table | Audit of Panda | Audit of the plan
 
 <Picture name="board" />
 
-The DOL's prohibitions reach the accountant, the firm, any **member of the firm**, and their **immediate family members** (spouses, spousal equivalents, and dependents). The DOL defines **member of the firm** broadly to include:
+The DOL's prohibitions reach the accountant, the firm, any **member of the firm**, and their **immediate family members** (spouses, spousal equivalents, and dependents). The rule itself names only the first three, but the department [says that it counts](https://www.govinfo.gov/content/pkg/FR-2022-09-06/html/2022-18898.htm) what spouses and dependents own and do as well. The DOL defines **member of the firm** broadly to include:
 
 - **all partners and shareholder employees** of the firm, wherever they work and whether or not they have anything to do with the plan;
 - **professional employees** who participate in the audit, or who work in an office of the firm that participates in a significant portion of the audit;
@@ -1260,6 +1287,8 @@ Because the DOL's rules look back over the whole period covered by the financial
 
 Publicly traded securities are those listed on a registered stock exchange with published daily quotations, regularly traded over the counter with published quotations, or traded on an officially recognized foreign exchange where the SEC deems the security to have a ready market. The exception covers only the look-back period. A holding during the engagement or at the opinion date still impairs independence, and the exception does not help a continuing auditor or cover stock that is not publicly traded.
 
+The exception dates from September 2022. Under the guidance that it replaced, from 1975, selling first did not help. In the department's [own example](https://www.govinfo.gov/content/pkg/FR-2022-09-06/html/2022-18898.htm), a plan changes accountants in March 2021 for the audit of its 2020 statements, and the new firm would have been ineligible "if even one partner of the firm held a single share of the publicly traded stock of the sponsor at any time during 2020, the year under audit". Now the partner can sell the share before the firm signs up and starts work.
+
 **Example:** Polar Inc., a listed company, engages Honeycomb & Hollow LLP for the first time to audit its 401(k) plan's Year 4 financial statements; another firm audited Year 3. A Honeycomb & Hollow partner owned Polar shares throughout Year 4. If she sells them before the firm signs the engagement letter or starts planning, whichever comes first, her Year 4 holding does not impair the firm's independence.
 
 ```drawing
@@ -1315,8 +1344,8 @@ State boards license CPAs and may impose independence rules beyond those of the 
 | Partner rotation | Lead and engagement quality review partners 5 years on, 5 off; other audit partners 7 on, 2 off; small-firm exemption if fewer than 5 issuer audit clients and fewer than 10 partners with PCAOB special review at least every 3 years |
 | Employment cooling-off | One year before a former team member can take a financial reporting oversight role at the issuer |
 | PCAOB tax rules | No confidential, listed, or aggressive tax position transactions; no tax services for people in financial reporting oversight roles (directors excepted) |
-| EI 1000 | Effective December 15, 2026 alongside QC 1000; applies to registered firms and associated persons; bars knowing or reckless misrepresentation (including material omissions) and subordination of judgment |
-| GAO | Conceptual framework plus strict documentation and limits on nonaudit services; missing management SKE cannot be cured by safeguards |
+| EI 1000 | Effective December 15, 2026 alongside QC 1000; applies to registered firms and associated persons; bars knowing or reckless misrepresentation (materially false or misleading statements) and subordination of judgment |
+| GAO | Conceptual framework plus strict documentation and limits on nonaudit services; nobody at the entity with the SKE to oversee the work cannot be cured by safeguards |
 | DOL | Applies during the period covered by the financial statements, reaches every partner in the firm and immediate family members, and prohibits maintaining the plan's records |
 
 :::tip[Exam Tip]

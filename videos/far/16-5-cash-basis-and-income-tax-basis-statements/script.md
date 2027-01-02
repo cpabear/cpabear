@@ -24,11 +24,12 @@ small @p0 GAAP: generally accepted accounting principles
 image report 1:1 w=440
 [right]
 list plain
+- @p3c The cash basis, or // __@p3d the numbers on its tax return__
 - @p4 What do the statements __@p4b look like__?
 - @p4c What are they __@p4d called__?
 ```
 
-Does every business [ti1] have to follow [p0] GAAP? [p1] If its stock trades in public, [p1b] yes, with [p1c] very few exceptions. [p2] But a small private business? [p2b] Often, [p2c] it doesn't. [p3] If its owners and its bank are happy with [p3b] something simpler, then something simpler is fine. The exam asks [p4] what those statements [p4b] look like, [p4c] and what they're [p4d] called. [title] In this video, we'll do the books of a small movie theater. [choice] What can it choose from? [cash modified support] We'll do its first year on the cash basis, and then we'll fix what cash gets wrong. [titles notes] We'll see what its statements are called, and what comes with them. [real] We'll look at a real one. [tax timing] And then we'll follow the tax return instead.
+Does every business [ti1] have to follow [p0] GAAP? [p1] If its stock trades in public, [p1b] yes, with [p1c] very few exceptions. [p2] But a small private business? [p2b] Often, [p2c] it doesn't. [p3] If its owners and its bank are happy with [p3b] something simpler, it can use [p3c] the cash basis, or [p3d] the numbers on its tax return. You need to know [p4] what those statements [p4b] look like, [p4c] and what they're [p4d] called. [title] In this video, we'll do the books of a small movie theater. [choice] What can it choose from? [cash modified support] We'll do its first year on the cash basis, and then we'll fix what cash gets wrong. [titles notes] We'll see what its statements are called, and what comes with them. [real] We'll look at a real one. [tax timing] And then we'll follow the tax return instead.
 
 ## What can it choose from? (choice)
 
@@ -167,7 +168,7 @@ table Basis | Its title
 - @v3 Income tax | Statement of revenues and expenses // __@v3b* (income tax basis)__
 ```
 
-Now Cub's accountant prints the page. [d0] Look at it. [d1] The revenue is right, [d2] the expenses are right, [d3] and the total is right. So [ti1] what's wrong? [d0b] The title. [d4] A plain title like "Income statement" [d4b] tells the reader that this is GAAP, and it isn't. [bt] So the title has to [ti2] say which basis you used. Take the balance sheet. On the pure cash basis, [u1] it's a statement of assets and liabilities [u1b] arising from cash transactions. [u2] On the modified cash basis, it's assets, liabilities, and equity, [u2b] with the basis in the title. [u3] And the tax basis [u3b] does the same. [it] The other statement works the same way. [v1] For cash, it's [v1b] cash receipts and disbursements. [v2] For modified cash, it's revenues and expenses, [v2b] and again, you name the basis. [v3] And so does [v3b] the tax basis. If an answer choice has a plain GAAP title, it's a trap.
+Now Cub's accountant prints the page. [d0] Look at it. [d1] The revenue is right, [d2] the expenses are right, [d3] and the total is right. So [ti1] what's wrong? [d0b] The title. [d4] A plain title like "Income statement" [d4b] tells the reader that this is GAAP, and it isn't. [bt] So the title has to [ti2] say which basis you used. Take the balance sheet. On the pure cash basis, [u1] it's a statement of assets and liabilities [u1b] arising from cash transactions. [u2] On the modified cash basis, it's assets, liabilities, and equity, [u2b] with the basis in the title. [u3] And the tax basis [u3b] does the same. [it] The other statement works the same way. [v1] For cash, it's [v1b] cash receipts and disbursements. [v2] For modified cash, it's revenues and expenses, [v2b] and again, you name the basis. [v3] And so does [v3b] the tax basis. So with these bases, a plain GAAP title is always wrong.
 
 ## What has to come with them? (notes)
 
@@ -191,7 +192,7 @@ buckets h=200
   - @w2d You don't have to __@w2e measure them__
 ```
 
-What does Cub [ti1] have to give the bank? [q1] It needs [q1b] both of those statements. [q2] It has to explain what changed [q2b] in equity, in a statement or in a note. [q3] It needs a note that [q3b] describes the basis, and says how it differs from GAAP. [q4] And for something that GAAP has too, like a bank loan, the notes should be [q4b] like GAAP's. [nn] And now for the part that the exam likes. What can it [ti2] leave out? [w1] There's [w1b] [w1c] no statement of cash flows. [w2] And in that note, [w2b] you [w2c] describe how the basis differs from GAAP, [w2d] but you don't have to [w2e] measure it. Nobody has to work out what GAAP profit would have been.
+What does Cub [ti1] have to give the bank? [q1] It needs [q1b] both of those statements. [q2] It has to explain what changed [q2b] in equity, in a statement or in a note. [q3] It needs a note that [q3b] describes the basis, and says how it differs from GAAP. [q4] And for something that GAAP has too, like a bank loan, the notes should be [q4b] like GAAP's. [nn] And two things are easier than you may think. What can it [ti2] leave out? [w1] There's [w1b] [w1c] no statement of cash flows. [w2] And in that note, [w2b] you [w2c] describe how the basis differs from GAAP, [w2d] but you don't have to [w2e] measure it. Nobody has to work out what GAAP profit would have been.
 
 ## A real one, and an exception (real)
 
@@ -316,10 +317,10 @@ small In thousands of dollars
 table Income tax basis, compared with GAAP | Year 2 | Year 3 | Both years
 - @w5 Rent | +$6,000 | -$6,000 | $0
 - @w6 Lawsuit | +$10,000 | -$10,000 | $0
-- (total) @w7 Difference | +$16,000 | -$16,000 | __@w7b* $0__
+- (total) @w7 Difference | ((@w8=black +$16,000)) | ((@w9=black -$16,000)) | __@w7b* $0__
 ```
 
-Two more differences are only about timing. [ti5] In December of Year 2, the office next door [ti1] pays Cub early: $6,000, to use its parking lot from January to June. [l1] Under GAAP, none of that is revenue yet. It's all earned in Year 3. [l2] But on the tax basis, it's [l2b] revenue now. [l3] Advance rent counts [l3b] when the cash comes in, even if you use the accrual method. [law] A lawsuit goes the other way. [ti2] A guest slips on some popcorn, and sues. Cub will probably lose $10,000. [z1] GAAP records that loss in Year 2, because it's probable and Cub can estimate it. [z2] The tax basis [z2b] waits until Year 3. [z3] It counts the loss [z3b] when Cub pays it, and it uses the amount that Cub really paid. [all] So what does that do to [ti3] Year 2? [m6] We were at $79,000. [m7] Add the 6,000 of rent, [m8] and add back the 10,000 that GAAP took off. [m9] That makes [m9b] $95,000. [tu] And in Year 3, both of them [ti4] turn around. [w5] GAAP counts the rent, [w6] and the tax basis takes the lawsuit. [w7] So over the two years, there's [w7b] no difference at all. It's only a question of when.
+Two more differences are only about timing. [ti5] In December of Year 2, the office next door [ti1] pays Cub early: $6,000, to use its parking lot from January to June. [l1] Under GAAP, none of that is revenue yet. It's all earned in Year 3. [l2] But on the tax basis, it's [l2b] revenue now. [l3] Advance rent counts [l3b] when the cash comes in, even if you use the accrual method. [law] A lawsuit goes the other way. [ti2] A guest slips on some popcorn, and sues. Cub will probably lose $10,000. [z1] GAAP records that loss in Year 2, because it's probable and Cub can estimate it. [z2] The tax basis [z2b] waits until Year 3. [z3] It counts the loss [z3b] when Cub pays it, and it uses the amount that Cub really paid. [all] So what does that do to [ti3] Year 2? [m6] We were at $79,000. [m7] Add the 6,000 of rent, [m8] and add back the 10,000 that GAAP took off. [m9] That makes [m9b] $95,000. [tu] And in Year 3, both of them [ti4] turn around. [w5] Now GAAP counts the $6,000 of rent, [w6] and the tax basis takes the $10,000 for the lawsuit. [w7] So Year 2 was [w8] $16,000 higher on the tax basis, and Year 3 is [w9] $16,000 lower. Over the two years, there's [w7b] no difference at all. It's only a question of when.
 
 ## The whole thing on one screen (recap)
 

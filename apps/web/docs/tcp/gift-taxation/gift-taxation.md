@@ -26,7 +26,9 @@ A **gift** is any transfer of property, including money, for less than adequate 
 | **Value** | **Fair market value (FMV)** on the date of the gift |
 | **Return** | Form 709, due **April 15** of the following year; an extension of the donor's income tax return also extends Form 709 |
 
-A donor must file Form 709 for any year in which gifts to any one donee (other than a U.S. citizen spouse) exceed the annual exclusion, the donor gives any **future interest**, or the donor and spouse elect to split gifts.
+A donor must file Form 709 for any year in which gifts to any one donee (other than a U.S. citizen spouse) exceed the annual exclusion, the donor gives any **future interest**, or the donor and spouse elect to split gifts. A gift of the donor's entire interest in property to a qualified charity does not require a return by itself, whatever its size.
+
+> **Example:** In 2027, when the annual exclusion is \$20,000, Lee sells a painting worth \$60,000 to a nephew for \$25,000. The gift is \$60,000 - \$25,000 = \$35,000, and **\$15,000** of it is a taxable gift after the exclusion. Lee files Form 709 by April 15, 2028, even if he has enough credit left that no tax is due.
 
 <MultipleChoice id="MCQ-TCP-00149">
 
@@ -195,6 +197,8 @@ The **annual exclusion** lets a donor give a set amount to **each** donee every 
 
 The exclusion is available only for gifts of a **present interest**, meaning the donee has an immediate right to use, possess, or enjoy the property. A **future interest**, such as a remainder interest in a trust, gets no annual exclusion. A gift in trust can be made a present interest by giving the beneficiary a temporary right to withdraw each contribution (a "Crummey" power). Contributions to a 529 education savings plan qualify, and a donor can elect to spread a large 529 contribution over 5 years, using 5 years of annual exclusions at once.
 
+The withdrawal right is named for a 1968 appeals court case, [Crummey v. Commissioner](https://law.resource.org/pub/us/case/reporter/F2/397/397.F2d.82.21607-.21607_1.html). Two parents put gifts in a trust for their four children, and each child could demand up to \$4,000 of a parent's gifts for the year, until December 31. No child ever made a demand, and the court thought it likely that some did not even know that they could. It still allowed an annual exclusion for every child, because what counts is the legal right to take the money now, not whether anyone uses it.
+
 <MultipleChoice id="MCQ-TCP-00154">
 
 In 2026, Dana contributes \$95,000 to a 529 plan for her grandson, electing to treat it as made ratably over 5 years, and gives him \$10,000 of cash for his birthday. She also transfers \$50,000 to an irrevocable trust that will accumulate its income for 10 years and then distribute everything to her niece, who can withdraw nothing before then. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Dana make in 2026?
@@ -280,6 +284,22 @@ stack max=30000 Trust that pays out at 25, for the 9-year-old
 A married couple can elect to **split gifts**, treating every gift either spouse makes to a third party during the year as made half by each. The election must be made on Form 709, both spouses must consent, and it applies to all of their gifts to third parties that year. Both spouses must be U.S. citizens or residents, and they must be married to each other when the gift is made. In effect, it doubles the annual exclusion per donee.
 
 > **Example:** Sam and Pat are married and want to make gifts to their three children in 2026. By splitting gifts, they can give each child up to **\$38,000** (2 × \$19,000) with no taxable gift, even if all the money comes from Sam. That is \$114,000 for the three children.
+
+Three points are easy to miss. The election is all or nothing: a couple cannot split the gift to one child and leave out a gift to another, and a gift that the other spouse made to somebody else that year is split too. A spouse who is not a citizen can still split gifts if he or she is a U.S. resident, although gifts between the two spouses then follow the rules under [Marital Deduction](#marital-deduction). And each exclusion belongs to one donee. If a couple splits a \$30,000 gift to a son and a \$60,000 gift to a daughter in 2026, each spouse uses only \$15,000 of the \$19,000 exclusion for the son, and the other \$4,000 cannot be used for the daughter. Each spouse still makes a taxable gift to her of \$30,000 - \$19,000 = \$11,000.
+
+Splitting does not turn a future interest into a present one. Each spouse is treated as giving half of it, and neither half gets an annual exclusion, so splitting leaves the total of the taxable gifts from it unchanged.
+
+> **Example:** In 2026, Morgan gives \$48,000 of cash to a daughter and \$12,000 to a trust in which a grandson has only a future interest. Morgan makes no other gifts, and Morgan's spouse makes none.
+>
+> | Taxable gifts | Not split | Split: each spouse | Split: both spouses |
+> |---|---:|---:|---:|
+> | Cash to the daughter | \$48,000 - \$19,000 = \$29,000 | \$24,000 - \$19,000 = \$5,000 | \$10,000 |
+> | Gift to the trust | \$12,000 | \$6,000 | \$12,000 |
+> | **Total** | **\$41,000** | **\$11,000** | **\$22,000** |
+>
+> Splitting saves \$19,000 of taxable gifts, one more exclusion for the daughter's gift and nothing for the trust. Each spouse files a Form 709. (One return, with the other spouse's consent on it, is enough only when a single spouse made all of the year's gifts, every gift was a present interest, and no donee got more than twice the annual exclusion.)
+
+What does help the trust is a present interest. Had the grandson been given a Crummey power over the \$12,000, Morgan's exclusion would have covered all of it, split or not. For a larger gift, the two work together: \$24,000 to a trust with a withdrawal right leaves \$24,000 - \$19,000 = \$5,000 taxable without splitting, and nothing taxable with it, since each spouse is treated as giving \$12,000.
 
 ### Tuition and Medical Payments {/* #tuition-and-medical-payments */}
 
@@ -376,6 +396,14 @@ flowchart TD
 | **Portability** | An estate can elect on a timely estate tax return to pass the deceased spouse's unused exclusion (DSUE) to the surviving spouse, who can use it for gifts or at death |
 
 **How portability works.** The deceased spousal unused exclusion (DSUE) amount is the lesser of the basic exclusion amount in effect at the first spouse's death or the part of that spouse's exclusion that the taxable estate and adjusted taxable gifts did not use. It is fixed at that death and is not indexed afterward. The surviving spouse adds it to the survivor's own basic exclusion amount and uses it first, for lifetime gifts or at death. Only the DSUE amount of the most recently deceased spouse counts.
+
+> **Example:** Sam dies in 2027, when the basic exclusion amount is \$15,480,000. His lifetime taxable gifts and taxable estate total \$9,480,000, so \$6,000,000 of his exclusion is unused. If his executor elects portability on a timely estate tax return, his wife, Pat, can shelter \$15,480,000 + \$6,000,000 = **\$21,480,000** of her own gifts and estate. Her \$15,480,000 rises with inflation in later years, and the \$6,000,000 does not. The executor must file the return to make the election even though Sam's estate owes no tax and might not have to file otherwise.
+
+**When the exclusion rises.** A donor who has used the whole exclusion is not finished with it. Each year's credit is figured on the current exclusion, so an increase gives new room. A donor who had made exactly \$15,000,000 of taxable gifts by the end of 2026 can make another \$480,000 in 2027 with no gift tax, because the credit grows by 40% × \$480,000 = \$192,000.
+
+**Lifetime gifts at death.** Adding adjusted taxable gifts to the taxable estate means that a gift does not escape the system. It uses the exclusion early.
+
+> **Example:** Morgan dies in 2027 with a taxable estate of \$11,500,000. Earlier taxable gifts of \$5,000,000 were sheltered by the credit, so no gift tax was paid. The estate alone is under the \$15,480,000 exclusion, but the tax base is \$11,500,000 + \$5,000,000 = \$16,500,000. The \$1,020,000 over the exclusion is taxed at 40%, for an estate tax of **\$408,000**.
 
 The generation-skipping transfer (GST) tax, a separate 40% tax on transfers to grandchildren and more remote descendants, has its own exemption, equal to the basic exclusion amount (\$15,000,000 for 2026 and \$15,480,000 for 2027).
 
@@ -545,6 +573,16 @@ That trade-off drives the planning:
 - If the donor's estate is likely to exceed the exclusion, a gift of appreciating property can save estate tax at 40% on all future growth.
 - If the donor's estate will stay under the basic exclusion amount, there is no estate tax to save, and holding low-basis property until death usually saves more, because the heirs get a stepped-up basis.
 
+> **Example:** In 2027, Dana, whose earlier gifts used the whole exclusion and who has no new room, gives a niece stock worth \$220,000 that cost Dana \$60,000.
+>
+> - **Amount of the gift:** \$220,000 - \$20,000 annual exclusion = \$200,000
+> - **Gift tax:** 40% × \$200,000 = \$80,000
+> - **Net appreciation:** \$220,000 - \$60,000 = \$160,000, which is 80% of the \$200,000 gift
+> - **Gift tax added to basis:** 80% × \$80,000 = \$64,000
+> - **The niece's basis:** \$60,000 + \$64,000 = **\$124,000**
+>
+> A donor whose credit covers the gift pays no gift tax, so there is nothing to add, and the niece would simply take the \$60,000 basis.
+
 <MultipleChoice id="MCQ-TCP-00161">
 
 In 2026, Morgan gives her daughter stock with an FMV of \$1,000,000 and an adjusted basis of \$400,000. Morgan used her entire basic exclusion amount on earlier gifts, so after the \$19,000 annual exclusion she pays gift tax of \$392,400 on this gift (40% of \$981,000). What is the daughter's basis in the stock?
@@ -681,6 +719,20 @@ chart h=560 x=0..10 y=0..2000000:500000 $ xt="0 Today, 10 In 10 years" right=40
 - line gray 0,500000 10,500000 at=1.2,250000 ;; Property Y
 ```
 
+Growth still to come is a reason to give property away now. Gain that is already there is a reason to keep it. Putting both taxes side by side shows which one matters more.
+
+> **Example:** Robin expects an estate above the exclusion and will give a daughter one of two assets, each worth \$400,000. Assume that Robin dies in 10 years, that the daughter sells soon after for the expected value, and that her rate on gains is 20%.
+>
+> | If Robin gives it now | Shares | Cabin |
+> |---|---:|---:|
+> | Robin's basis | \$350,000 | \$50,000 |
+> | Value in 10 years | \$1,400,000 | \$500,000 |
+> | Estate tax saved, 40% of the growth after the gift | \$400,000 | \$40,000 |
+> | Income tax on the daughter's gain, 20% × (value - Robin's basis) | (\$210,000) | (\$90,000) |
+> | **Ahead or (behind)** | **\$190,000** | **(\$50,000)** |
+>
+> Robin should give the shares and keep the cabin. The cabin's large built-in gain is erased by the step-up if the daughter inherits it, and that is worth more than keeping its small growth out of the estate.
+
 <MultipleChoice id="MCQ-TCP-00164">
 
 Jordan, the founder of Panda Industries, expects an estate well above the basic exclusion amount and plans to give a child one asset worth \$600,000 this year. Which of the following assets should Jordan give to reduce the future estate the most?
@@ -722,6 +774,11 @@ table Worth $600,000 today | Growth
 
 Giving income-producing or appreciated property to a family member in a lower bracket shifts future income and gain to that person. The **kiddie tax** limits the benefit for children: a child under 18, or a child who is 18 or a full-time student under 24 whose earned income does not exceed half of the child's support, pays tax at the parent's rate on unearned income above an indexed threshold (see [the kiddie tax](../individual-compliance-and-tax-planning/individual-compliance-and-tax-planning.md#tax-on-a-childs-unearned-income-kiddie-tax)).
 
+> **Example:** In 2026, when the threshold is \$2,700, Lee plans to give away shares with a \$10,000 long-term gain. Lee's rate on the gain is 15%, so selling them would cost Lee \$1,500 of tax. The donee will sell them instead.
+>
+> - **To a 26-year-old nephew with little income, whose rate on gains is 0%:** the tax is \$0, and the gift saves **\$1,500**.
+> - **To Lee's 19-year-old daughter, a full-time student Lee supports, with no other income:** the first \$2,700 costs her no tax. The other \$7,300 is taxed at Lee's 15%, or \$1,095, so the gift saves only **\$405**.
+
 ### Gifts of Minority Interests in a Family Business {/* #gifts-of-minority-interests-in-a-family-business */}
 
 A gift is valued at what a willing buyer would pay a willing seller for the interest actually given, not at the donor's share of the whole business. A minority interest in a closely held corporation, partnership, or LLC cannot set salaries or distributions or force a sale, and there is no ready market for it, so an appraiser will usually value it below its pro rata share of the entity's value, applying a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued on its own: a gift of a 10% interest to each of several children is valued as a 10% interest even though the family as a whole keeps control.
@@ -733,12 +790,24 @@ That makes gifts of business interests an efficient way to shrink an estate. The
 ```drawing
 id: FIG-TCP-00037
 # A 10% interest counts for less than 10% of Polar
-text: One of the two 10% interests in Polar Inc. that Lee gives away, a tenth of the company's $5,000,000 value, or $500,000. The $150,000 discount for a small stake that is hard to sell comes off first, then the $19,000 annual exclusion. The taxable gift is $331,000.
+text: One of the two 10% interests in Polar Holdings LLC that Lee gives away, a tenth of the company's $5,000,000 value, or $500,000. The $150,000 discount for a small stake that is hard to sell comes off first, then the $19,000 annual exclusion. The taxable gift is $331,000.
 stack max=500000 A tenth of Polar's value: $500,000
 - green 331000 $331,000 ;; Taxable gift
 - (hatch) 150000 $150,000 ;; Discount of 30%
 - gray 19000 $19,000 ;; Annual // exclusion
 ```
+
+A married owner can use the discount, the annual exclusions, and gift splitting together, in that order. An outright gift of an interest in the business is generally a present interest, so it gets the exclusion.
+
+> **Example:** Suppose that Lee is married and splits the two gifts with his spouse.
+>
+> - **Value after the discount:** 2 × \$350,000 = \$700,000
+> - **Annual exclusions:** 2 donors × 2 donees × \$19,000 = \$76,000
+> - **Taxable gifts:** \$700,000 - \$76,000 = **\$624,000**, or \$312,000 for each spouse
+>
+> Without the discount and the split, \$1,000,000 - (2 × \$19,000) = \$962,000 would be taxable, so the two together take \$338,000 off. Each spouse files a Form 709, and neither owes tax while any basic exclusion amount is left.
+
+The price of giving early is basis. The children take over Lee's basis in the interests, while heirs would get a new basis at his death. For an owner who will never owe estate tax, keeping the interests may save the family more (see [Giving Appreciated Property](#giving-appreciated-property)).
 
 <MultipleChoice id="MCQ-TCP-00165">
 

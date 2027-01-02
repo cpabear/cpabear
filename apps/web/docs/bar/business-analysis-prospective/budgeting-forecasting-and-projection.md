@@ -138,6 +138,47 @@ The production budget comes first: 20,000 units to sell + 4,500 desired ending u
 
 </MultipleChoice>
 
+### Worked Example: Koala Inc. from Sales to a Purchase Order {/* #worked-example-koala-inc-from-sales-to-a-purchase-order */}
+
+Koala Inc. makes wool blankets and forecasts sales of 1,000 in October, 1,500 in November, and 2,000 in December. Each blanket takes 3 pounds of wool, at \$8 a pound, and half an hour of labor, at \$20 an hour. Koala ends every month with blankets equal to 20% of the next month's sales and with wool equal to 20% of what the next month's production will use. How much wool should it buy in October?
+
+Multiplying October's sales by 3 pounds gives 3,000 pounds, and that order is too small. Work from sales to production first, and only then from production to purchases. October's wool depends on November's production, so the production budget has to run one month further than the purchases budget.
+
+| Blankets | October | November |
+|---|---:|---:|
+| Budgeted sales | 1,000 | 1,500 |
+| Plus desired ending inventory (20% of next month's sales) | 300 | 400 |
+| Less beginning inventory | (200) | (300) |
+| **Blankets to produce** | **1,100** | **1,600** |
+
+| Wool for October | Pounds |
+|---|---:|
+| For production (1,100 × 3) | 3,300 |
+| Plus desired ending inventory (20% × 1,600 × 3) | 960 |
+| Less beginning inventory (20% × 3,300) | (660) |
+| **Pounds to buy** | **3,600** |
+
+The purchase order is for 3,600 pounds, or \$28,800. One month's ending inventory is always the next month's beginning inventory, which is why 300 blankets appear in both columns. The extra 600 pounds are for things that no customer buys in October: 300 pounds go into the 100 blankets that are made and not yet sold, and 300 build up the reserve of wool from 660 pounds to 960.
+
+```drawing
+id: FIG-BAR-01497
+# The two bars are the same length
+text: What Koala Inc. needs in October is what it has plus what it makes. It needs 1,000 blankets to sell and 300 for the end of the month, 1,300 in all. It has 200 on hand, so it makes 1,100.
+slide: bar/4.1/make/2
+stack max=1300 What October needs
+- gray 1000 1,000 ;; Blankets to sell
+- gray 300 300 ;; For the end
+stack max=1300 Where they come from
+- gray 200 200 ;; On hand
+- green 1100 1,100 ;; To make
+```
+
+**Made or sold?** Each line of the budget follows one of two numbers. Materials, labor, and factory overhead go with the blankets that Koala makes. Labor is 1,100 × 0.5 hour × \$20 = \$11,000, with no inventory to adjust for, because hours cannot be stored. Sales revenue, commissions, and cost of goods sold go with the 1,000 that it sells. If overhead is \$4 a blanket plus \$8,800 a month, October's overhead is \$4,400 + \$8,800 = \$13,200, or \$12 for each of the 1,100 blankets, and a blanket costs \$24 + \$10 + \$12 = \$46. If the blankets on hand on October 1 cost the same, budgeted cost of goods sold is 1,000 × \$46 = \$46,000. The \$28,800 wool order is not an expense of the month. It goes into the cash budget when Koala pays for it.
+
+**What if the forecast changes?** Suppose the sales team raises November's forecast by 10%, to 1,650 blankets. October's sales stay the same, but October now has to end with 330 blankets, so it makes 1,130. November makes 1,650 + 400 - 330 = 1,720. October's wool order becomes 3,390 + 1,032 - 660 = 3,762 pounds, 162 more than before. A change in next month's sales moves this month's purchases, and that is why every department has to work from the same forecast.
+
+**When sales fall.** The same formula can give a production figure below sales. If Koala plans to sell 2,000 pairs of socks in January and 1,600 in February, and ends each month with 25% of the next month's sales, January's production is 2,000 + 400 - 500 = 1,900 pairs. As a check on the signs, a company makes more than it sells while sales are growing and less than it sells while they are falling.
+
 ### Worked Example: Bear Co. Cash Budget {/* #worked-example-bear-co-cash-budget */}
 
 <Picture name="cash" />
@@ -309,6 +350,55 @@ The financing section shows the repayment and the interest in the month they are
 
 </MultipleChoice>
 
+### When Growth Uses Up the Cash {/* #when-growth-uses-up-the-cash */}
+
+A company can have its best month ever and still need a loan to get through it. Moon Bear Toys sells wooden toys to stores. It collects 40% of each month's sales in that month and 55% in the next, and the last 5% is never collected. It pays for each month's toys one month ahead, at 50% of their selling price, and pays \$45,000 a month of other cash costs (its operating costs are \$50,000, including \$5,000 of depreciation). It wants at least \$20,000 on hand and borrows in multiples of \$5,000, at 12% a year.
+
+| | October | November | December |
+|---|---:|---:|---:|
+| Sales (September \$100,000, January \$160,000) | \$120,000 | \$160,000 | \$200,000 |
+| Beginning cash | \$44,000 | \$22,000 | \$22,000 |
+| Collections: 40% this month + 55% last month | 103,000 | 130,000 | 168,000 |
+| Payments for next month's toys | (80,000) | (100,000) | (80,000) |
+| Cash operating costs | (45,000) | (45,000) | (45,000) |
+| **Cash before financing** | **22,000** | **7,000** | **65,000** |
+| Borrowed on November 1 | | 15,000 | |
+| Repaid, with two months' interest | | | (15,300) |
+| **Ending cash** | **\$22,000** | **\$22,000** | **\$49,700** |
+
+November is a record month, and it earns a profit: sales of \$160,000, less \$80,000 for the toys sold, \$50,000 of operating costs, and \$8,000 of sales that will never be collected, leave \$22,000 before interest. Yet cash before financing falls by \$15,000. Each step from the profit to the cash is a timing difference:
+
+| From profit to cash, November | Amount |
+|---|---:|
+| Profit before interest | \$22,000 |
+| Add back depreciation | 5,000 |
+| Less the increase in collectible receivables (\$66,000 to \$88,000) | (22,000) |
+| Less the increase in inventory (\$80,000 to \$100,000) | (20,000) |
+| **Change in cash before financing** | **(\$15,000)** |
+
+```drawing
+id: FIG-BAR-01498
+# Sales climb by a third, and the cash almost runs out
+text: Moon Bear Toys' sales and its cash before financing for three months. October has sales of $120,000 and cash of $22,000. November has sales of $160,000 and cash of only $7,000. December has sales of $200,000 and cash of $65,000.
+slide: bar/4.2/run
+columns h=360 $
+- (legend) gray Sales
+- (legend) green Cash before financing
+- October | 120000 | 22000
+- November | 160000 | 7000
+- December | 200000 | 65000
+[phone]
+columns h=360 $
+- (legend) gray Sales
+- (legend) green Cash before financing
+- October | 120 | 22
+- November | 160 | 7
+- December | 200 | 65
+small In thousands
+```
+
+Growth does this because a company pays for the bigger month before the smaller one has finished paying it. The cash budget is also the place to test what would make it worse. If the stores paid 30% in the month of sale and 65% in the next, November would end with only \$1,000 before financing, and the loan would have to be \$20,000. Because the budget shows the shortfall in September, Moon Bear has time to ask its customers to pay sooner, ask its suppliers for longer terms, or arrange the loan while its bank balance still looks healthy.
+
 ---
 
 ## Budget Approaches {/* #budget-approaches */}
@@ -427,6 +517,51 @@ $$
 $Y$ is the predicted value, $a$ is the intercept (the fixed component), $b$ is the slope (the variable rate), and $X$ is the activity level. Unlike the [high-low method](../business-analysis-historical/managerial-and-cost-accounting.md#separating-mixed-costs-the-high-low-method), regression uses every observation. Two statistics describe the fit. The **correlation coefficient** ($r$, from -1 to +1) shows the strength and direction of the relationship. The **coefficient of determination** ($R^2$, from 0 to 1) shows the share of the variation in $Y$ that $X$ explains. Regression assumes a linear relationship, so look at a scatter plot first. If the data curves, a straight line will mislead.
 
 **Example (Panda Industries):** Panda Industries regresses monthly maintenance cost on machine hours for the past 36 months, which ranged from 3,000 to 7,000 hours. The output shows an intercept of \$12,000, a slope (the coefficient on machine hours) of \$4.50, and an $R^2$ of 0.81. The cost formula is Maintenance Cost = \$12,000 + \$4.50 × Machine Hours, so a month with 5,000 machine hours should cost about \$12,000 + \$22,500 = \$34,500. The $R^2$ of 0.81 means machine hours explain 81% of the variation in monthly maintenance cost; the other 19% comes from factors the model leaves out. The correlation coefficient is the square root, $r = 0.90$, positive because cost rises with hours. Output tables also report a t-statistic for the slope; a value above about 2 (or a p-value below 0.05) suggests the relationship is not just chance.
+
+**One bad record (Cub Co.):** Cub Co. sells umbrellas and regresses 12 months of unit sales on the number of rainy days in each month. The output says that Cub should order 407 umbrellas for next July, when 6 days of rain are expected, and it reports an $R^2$ of only 0.04. Before trusting either number, Cub's analyst compares the file with the general ledger. The file adds up to 5,400 umbrellas and the ledger to 4,680. The difference of 720 is one month: July's sales were 190, and somebody typed 910. With July corrected, the line becomes Umbrellas = 60 + 30 × Days of Rain, $R^2$ rises to 0.90, and the forecast for July falls to 60 + 30 × 6 = 240.
+
+```drawing
+id: FIG-BAR-01499
+# One mistyped month pulls the whole line
+text: Two scatter plots in one. With July typed as 910 umbrellas instead of 190, the fitted line is nearly flat, and it forecasts 407 umbrellas for a month with 6 days of rain. With July corrected, the line rises by 30 umbrellas for each day of rain and forecasts 240.
+slide: bar/4.3/plot
+chart h=560 x=0..20 y=0..1000:200 xt="0 0 days, 5 5, 10 10 days of rain, 15 15, 20 20"
+- line gray 0,355 20,527 dash=1
+- line green 0,60 20,660
+- dot gray 4,150
+- dot gray 7,310
+- dot gray 8,320
+- dot gray 10,400
+- dot gray 11,450
+- dot gray 12,350
+- dot gray 13,420
+- dot gray 14,440
+- dot gray 15,480
+- dot gray 16,600
+- dot gray 17,570
+- dot gray 5,910 at=5.6,900 ;; July, mistyped: 910
+- dot green 5,190 at=5.6,110 ;; July, corrected: 190
+[phone]
+chart h=600 x=0..20 y=0..1000:200 xt="0 0, 5 5, 10 10, 15 15, 20 20"
+- line gray 0,355 20,527 dash=1
+- line green 0,60 20,660
+- dot gray 4,150
+- dot gray 7,310
+- dot gray 8,320
+- dot gray 10,400
+- dot gray 11,450
+- dot gray 12,350
+- dot gray 13,420
+- dot gray 14,440
+- dot gray 15,480
+- dot gray 16,600
+- dot gray 17,570
+- dot gray 5,910 at=6.2,900 ;; July, mistyped: 910
+- dot green 5,190 at=6.2,90 ;; July, corrected: 190
+small Days of rain in the month
+```
+
+A regression line comes as close as it can to all of the points at once, so one point far from the rest, an **outlier**, pulls the line toward itself. The software reports no error, because it fits a line to whatever it is given. Two habits catch the problem: agree the file's total to an independent source, and look at a scatter plot before running the regression. An outlier that turns out to be a true value, such as a month with a real one-time order, is not deleted just to improve the fit. It is investigated, explained, and then kept or left out for a stated reason.
 
 Two cautions apply to any regression forecast. A strong correlation shows that two things move together, not that one causes the other. And the formula is reliable only within the range of the data (the relevant range): Panda's model says little about a month with 12,000 machine hours. [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md#reading-regression-output) reads a full multiple regression output, with standard errors and p-values, the way an exam exhibit presents it.
 
@@ -725,6 +860,56 @@ stack max=5475000 The cost of goods sold, in five turns
 
 </MultipleChoice>
 
+### From the Projection to a Financing Decision {/* #from-the-projection-to-a-financing-decision */}
+
+A full set of pro forma statements shows more than the amount of external financing needed. It shows which assumptions create the need, whether the cash flows agree with the balance sheet, and what each way of filling the gap would do to the company's ratios.
+
+Sun Bear Gardens had sales of \$2,000,000 in Year 1 and plans to grow 25%, to \$2,500,000. All of its costs, with interest and tax, run at 94% of sales, and it pays 40% of net income as dividends. It is at full capacity, so every asset grows with sales.
+
+```statement
+Sun Bear Gardens
+Pro Forma Balance Sheets
+December 31, Year 1 and Year 2
+
+| Year 1 | Year 2
+Cash | $200,000 | $250,000
+Accounts receivable | 200,000 | 250,000
+Inventory | 400,000 | 500,000
+Greenhouses, net | 800,000 | 1,000,000
+---
+Total assets | $1,600,000 | $2,000,000
+===
+
+Accounts payable | $400,000 | $500,000
+Bank loan | 500,000 | 500,000
+Common stock | 300,000 | 300,000
+Retained earnings | 400,000 | 490,000
+External financing needed | - | 210,000
+---
+Total liabilities and equity | $1,600,000 | $2,000,000
+===
+```
+
+The formula gives the same \$210,000, and it uses two different sales figures. Assets (80% of sales) and payables (20%) are applied to the **increase** in sales, \$500,000, for \$400,000 and \$100,000. The addition to retained earnings comes from **all** of next year's sales, \$2,500,000 × 6% × 60% = \$90,000, because the whole year's profit is new money.
+
+**What moves the number.** Paying no dividend would keep another \$60,000 and cut the need to \$150,000. Growing only 10% would cut it to \$160,000 - \$40,000 - (\$2,200,000 × 6% × 60%) = \$40,800. Capacity matters most. If the greenhouses were only 80% full, Sun Bear could reach sales of \$2,000,000 ÷ 80% = \$2,500,000 before building another, and it would need only \$10,000. In the other direction, if receivables turned 8 times a year instead of 10, they would be \$312,500, and the need would rise by \$62,500.
+
+```drawing
+id: FIG-BAR-01500
+# Spare capacity matters most
+text: Sun Bear Gardens' external financing needed under four plans. The plan as it is needs $210,000. With no dividend, it needs $150,000. With growth of 10% in place of 25%, it needs $40,800. With room in its greenhouses, it needs only $10,000.
+slide: bar/4.4/move
+columns h=360 $
+- gray The plan | 210000
+- gray No dividend | 150000
+- gray 10% growth | 40800
+- green Room to // spare | 10000
+```
+
+**Do the statements agree?** The projected cash flows are net income of \$150,000, less \$150,000 for more receivables and inventory, plus \$100,000 of payables, less \$200,000 for greenhouses (net of depreciation), less \$60,000 of dividends, plus the \$210,000 of new money. That is an increase of \$50,000, which matches the change in cash on the balance sheet. When the two do not match, an assumption was used in one statement and not in another.
+
+**Debt or stock?** Suppose the bank's loan agreement limits total liabilities to 1.50 times equity. In Year 1, the ratio is \$900,000 ÷ \$700,000 = 1.29. If Sun Bear borrows the whole \$210,000, it becomes \$1,210,000 ÷ \$790,000 = 1.53, and the loan that completes the plan breaks the covenant. Borrowing \$200,000 and issuing \$10,000 of stock gives \$1,200,000 ÷ \$800,000 = 1.50, exactly at the limit, with no room for a bad quarter. Equity from the start or a smaller dividend would leave some.
+
 ---
 
 ## Planning Techniques {/* #planning-techniques */}
@@ -819,7 +1004,9 @@ The tests above judge a forecast before the period begins. Once actual results a
 
 **Bias** is the average of the errors with their signs. A forecast whose errors average close to zero is unbiased. One whose errors lean consistently one way is biased, which points to a systematic problem, such as sales managers who build optimism into every forecast. A biased forecast can have a small MAD and still need correcting.
 
-**Example (Kodiak Partners):** Kodiak Partners forecast monthly sales of \$100,000, \$120,000, and \$110,000 for January through March, and actual sales were \$92,000, \$126,000, and \$100,000. The errors are -\$8,000, +\$6,000, and -\$10,000. MAD is (\$8,000 + \$6,000 + \$10,000) ÷ 3 = \$8,000, and the average error is -\$12,000 ÷ 3 = -\$4,000: on average, the forecasts ran \$4,000 too high.
+**Example (Kodiak Partners):** Kodiak Partners forecast monthly sales of \$100,000, \$120,000, and \$110,000 for January through March, and actual sales were \$92,000, \$126,000, and \$100,000. The errors are -\$8,000, +\$6,000, and -\$10,000. MAD is (\$8,000 + \$6,000 + \$10,000) ÷ 3 = \$8,000, and the average error is -\$12,000 ÷ 3 = -\$4,000: on average, the forecasts ran \$4,000 too high. As percentages of actual sales, the misses are 8.7%, 4.8%, and 10.0%, so MAPE is 7.8%.
+
+A percentage is the fair way to compare forecasts of different sizes. A shop that misses by 100 coolers when it sells 2,000 is off by 5%. If it also misses by 10 tents when it sells 50, it is off by 20%, and the tent forecast is the one to fix, although its miss in units is the smaller one.
 
 <MultipleChoice id="MCQ-BAR-00201">
 

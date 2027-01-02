@@ -28,15 +28,15 @@ list plain
 - @liv2 On Broadway, __@liv2 in the 1990s__
 - @lq At the end of a quarter, some of // its bills __@lq2=yellow left its books__
 --- @pull
-# The bills went out, and __@ti3 came back later__
+# The bills __@ti3 came back later__
 [left 38]
 image pulled-bills 1:1 w=500
 [right]
 text @er "...__@er2=line literally erasing them__ // from the company's books"
-small @er SEC, order against Livent, January 13, 1999
+small @er SEC order against Livent, January 13, 1999
 list plain
-- @put The next quarter, it put them back, // __@put2 as if they were new__
-- @hid It kept a list of them, and // __@hid2=yellow hid it all from its auditors__
+- @put Back in the next quarter, // __@put2 as if they were new__
+- @hid Its list was __@hid2=yellow hidden // from its auditors__
 --- @low
 # How much were its expenses __@ti4 too low__?
 columns h=430 $
@@ -54,7 +54,7 @@ list
 - (x@nev) @nev The missing ones __@nev2=yellow* are not there to pick__
 ```
 
-Vouching and tracing are two ways to follow a transaction, between [pap] the papers behind it, and [bks] the books. They use the same papers, and they go in [ti1] two directions. [back] Vouching starts in [mb] the books, and goes back. It asks, is this real? [fwd] Tracing starts with [mp] the papers, and goes forward. It asks, was this recorded? [liv] Livent was a company that put on [ti2] big musicals, [rag] like Ragtime and Show Boat, [liv2] in the 1990s. [lq] At the end of a quarter, the SEC found, it took [lq2] some of its bills out of its books. [pull] The order says, quote, [er] [er2] "literally erasing them." [put] In the next quarter, [ti3] they came back, [put2] as if they were new. [hid] It kept a list of them, and [hid2] hid all of this from its auditors. [low] So its expenses were [ti4] too low, [lo1] three years in a row. In fiscal 1996, they were too low by [lo2b] $18.1 million. [try] Now, say that you test those books by picking expenses [ti5] in the ledger, and asking to see the bills. [ev] The ones that you pick [ev2] may well have a bill. [nev] But you'd never find the missing ones, because [nev2] they weren't there to pick. [title] In this video, we'll follow [chain] one sale through its papers. Then we'll test a company's sales in both directions, [vouch] back [trace] and forward, and see [both] what each test can't find. We'll do the same with [turn] bills, inventory, and payroll. And we'll see [pick] how to choose what you test, and [error] what to do when you find a mistake.
+Vouching and tracing are two ways to follow a transaction, between [pap] the papers behind it, and [bks] the books. They use the same papers, and they go in [ti1] two directions. [back] Vouching starts in [mb] the books, and goes back. It asks, is this real? [fwd] Tracing starts with [mp] the papers, and goes forward. It asks, was this recorded? [liv] Livent was a company that put on [ti2] big musicals, [rag] like Ragtime and Show Boat, [liv2] in the 1990s. [lq] At the end of a quarter, the SEC found, it took [lq2] some of its bills out of its books. [pull] The order says, quote, [er] [er2] "literally erasing them from the company's books." [put] In the next quarter, [ti3] they came back, [put2] as if they were new. [hid] The company kept a list of them, and hid that list from [hid2] its auditors. [low] So its expenses were [ti4] too low, [lo1] three years in a row. In fiscal 1996, they were too low by [lo2b] $18.1 million. [try] Now, say that you test those books by picking expenses [ti5] in the ledger, and asking to see the bills. [ev] The ones that you pick [ev2] may well have a bill. [nev] But you'd never find the missing ones, because [nev2] they weren't there to pick. [title] In this video, we'll follow [chain] one sale through its papers. Then we'll test a company's sales in both directions, [vouch] back [trace] and forward, and see [both] what each test can't find. We'll do the same with [turn] bills, inventory, and payroll. And we'll see [pick] how to choose what you test, and [error] what to do when you find a mistake.
 
 ## One sale, from order to ledger (chain)
 
@@ -141,19 +141,20 @@ image empty-lot 1:1 w=490
 [right]
 list plain
 - @evg Evergrande, a __@evg1 large developer__, recorded // __@evg2=yellow almost $80 billion__ too much revenue
-- @ev1 Its auditor's visits had passed // projects as __@ev1b ready for buyers__
+- @ev1 Its auditor passed some projects // as __@ev1b ready for buyers__
 - @vac Some were still "__@vac2=line a piece of vacant land__"
-small @ev China Securities Regulatory Commission, September 13, 2024; quotation and $80 billion from the Boston Globe
+small @ev China Securities Regulatory Commission, and the Boston Globe, September 13, 2024
 --- @rec
-# Its auditor had __@ti5 records of the visits__
+# Its auditor had __@ti5 records of site visits__
 logo evergrande
 svg h=300
 <many name="file-text" count="100" across="25" x="0" y="10" size="40" step="62" green="12" data-at="n88" />
 text @n88 About __@n88b=yellow 88 of every 100__ did not match what was really done
 text @swp Its auditor let it swap some sites, and leave others out: // when you vouch, __@swp2* you pick the items__
+small @rec The regulator's statement, September 13, 2024
 ```
 
-Let's vouch first. We [ti1] start in [va] the sales journal, and [vb] we go back: [va2] to the invoice, [va3] the shipping document, [va4] and the order. [jr] Here are the last four sales of the year, and we ask if each one is [ti2] real. [from] We pick from the journal. [v1] Cub Entertainment has a shipping document. [v2] So does Grizzly. [v4] So does Sloth. [v3] But for Kodiak Partners, [v3b] there's nothing. We ask why, and we look for an order, or a payment. There isn't one. [hi] Somebody recorded a sale that [hi1] never happened, so this one makes Polar's total [hi2] $9,600 [ti3] too high. [occ] That's what vouching finds. The assertion is [occ2] occurrence, or, for a balance, [exi] existence. [ev] And sometimes, you go back [ti4] to the thing itself. [evg] Evergrande was one of China's [evg1] largest property developers. China's securities regulator said that it had recorded [evg2] almost $80 billion too much revenue, over two years. [ev1] Its auditor had visited its projects, and passed them as [ev1b] ready for buyers. But when the regulator went to look, some were still, quote, [vac] [vac2] "a piece of vacant land." [rec] The auditor had [ti5] records of its visits. [n88] But in 2024, the regulator said that about [n88b] 88 percent of them didn't match what had really been done. [swp] And it said that the auditor had let the company swap some of the sites, and leave others out. So when you vouch, [swp2] you pick the items.
+Let's vouch first. We [ti1] start in [va] the sales journal, and [vb] we go back: [va2] to the invoice, [va3] the shipping document, [va4] and the order. [jr] Here are the last four sales of the year, and we ask if each one is [ti2] real. [from] We pick from the journal. [v1] Cub Entertainment has a shipping document. [v2] So does Grizzly. [v4] So does Sloth. [v3] But for Kodiak Partners, [v3b] there's nothing. We ask why, and we look for an order, or a payment. There isn't one. [hi] Somebody recorded a sale that [hi1] never happened, so this one makes Polar's total [hi2] $9,600 [ti3] too high. [occ] That's what vouching finds. The assertion is [occ2] occurrence, or, for a balance, [exi] existence. [ev] And sometimes, you go back [ti4] to the thing itself. [evg] Evergrande was one of China's [evg1] largest property developers. China's securities regulator said that it had recorded [evg2] almost $80 billion too much revenue, over two years. [ev1] Its auditor had passed some of its projects as [ev1b] ready for buyers. But when the regulator went to look, some were still, quote, [vac] [vac2] "a piece of vacant land." [rec] The auditor had [ti5] records of visits to the building sites. [n88] But in 2024, the regulator said that about [n88b] 88 percent of them didn't match what had really been done. [swp] And it said that the auditor had let the company swap some of the sites, and leave others out. So when you vouch, [swp2] you pick the items.
 
 ## From the papers, forward to the books (trace)
 
@@ -203,7 +204,7 @@ Now turn around. We [ti1] start with [ta] the shipping documents, and [tb] go fo
 ## What each test can't find (both)
 
 ```screen
-# Two mistakes, and __@ti1 two tests__
+# __@ti1 Two mistakes__, and two tests
 bridge h=470 $
 - @b0 (start) Recorded | 18,400
 - @b1 Vouching finds | -9,600
@@ -227,6 +228,13 @@ list
 cards h=330
 - @k1 ![empty-lot] Something may __@k1b=yellow not be real__ ;; @k1c __@k1d* Vouch__ from the books
 - @k2 ![fallen-slip] Something may __@k2b=yellow be missing__ ;; @k2c __@k2d* Trace__ from the papers
+--- @oth
+# Neither one answers __@ti6 every question__
+cards h=210
+- @oa ![wallet] __@oa2 Will they pay?__ ;; @oa3 Look at __@oa4 cash // that comes in later__
+- @ob ![deed] __@ob2 Who owns it?__ ;; @ob3 Read __@ob4 the title, // and the loan papers__
+- @oc ![notes] __@oc2 Are the notes clear?__ ;; @oc3 __@oc4 Read them__
+text @od All of these are __@od2* tests of details__
 --- @exam
 # The exam tells you __@ti5 where the test starts__
 [left 34]
@@ -236,7 +244,7 @@ note @m1 "Selects __@m1b=line recorded sales__, // and looks at the shipping doc
 note @m2 "Selects __@m2b=line receiving reports__, // and compares them // to the purchases journal" ;; @m2c __@m2d* Tracing__, for completeness
 ```
 
-So Polar has [ti1] two mistakes. [b0] It recorded $18,400. [b1] Take out the $9,600 sale that vouching found, [b2] add the $3,100 sale that tracing found, [b3] and what really happened is $11,900. [cant] But look at what each test [ti2] can't do. [x1] When you pick from [x1b] the journal, you can never pick Panda's sale, because [n1b] [n1] it isn't in there. [x2] When you pick from [x2b] the shipping documents, you can never pick Kodiak's, because [n2] [n2b] there isn't one. [dbl] And [ti3] testing more won't help. [d1] Say that you're worried about fake sales, and you trace 80 shipments instead of 40. You [d1b] still won't see one. The exam loves this plan, because it sounds careful, and it's going the wrong way. [d2] You have to [d2b] turn around. [which] So before you pick anything, ask [ti4] which mistake you're worried about. [k1] Could something in the books [k1b] not be real? [k1c] Then you [k1d] vouch. [k2] Could something real [k2b] be missing? [k2c] Then you [k2d] trace. [exam] And in an exam question, look for [ti5] what the auditor picks from. [m1] If it says, "selects [m1b] recorded sales," the test starts in the books. [m1c] So that's [m1d] vouching. [m2] If it says, "selects [m2b] receiving reports," it starts with the papers. [m2c] So that's [m2d] tracing.
+So Polar has [ti1] two mistakes. [b0] It recorded $18,400. [b1] Take out the $9,600 sale that vouching found, [b2] add the $3,100 sale that tracing found, [b3] and what really happened is $11,900. [cant] But look at what each test [ti2] can't do. [x1] When you pick from [x1b] the journal, you can never pick Panda's sale, because [n1b] [n1] it isn't in there. [x2] When you pick from [x2b] the shipping documents, you can never pick Kodiak's, because [n2] [n2b] there isn't one. [dbl] And [ti3] testing more won't help. [d1] Say that you're worried about fake sales, and you trace 80 shipments instead of 40. You [d1b] still won't see one. The plan sounds careful, but it goes the wrong way. [d2] You have to [d2b] turn around. [which] So before you pick anything, ask [ti4] which mistake you're worried about. [k1] Could something in the books [k1b] not be real? [k1c] Then you [k1d] vouch. [k2] Could something real [k2b] be missing? [k2c] Then you [k2d] trace. [oth] And neither direction answers [ti6] every question. [oa] [oa2] Will the customer pay? [oa3] For that, look at [oa4] the cash that comes in after year-end. [ob] [ob2] Who owns the equipment? [ob3] Read [ob4] the title, and the loan papers. [oc] And [oc2] are the notes clear and complete? [oc3] [oc4] Read them. [od] All of these are called [od2] tests of details, because you look at the items themselves, one at a time. [exam] And in an exam question, look for [ti5] what the auditor picks from. [m1] If it says, "selects [m1b] recorded sales," the test starts in the books. [m1c] So that's [m1d] vouching. [m2] If it says, "selects [m2b] receiving reports," it starts with the papers. [m2c] So that's [m2d] tracing.
 
 ## Bills, inventory, and payroll (turn)
 
@@ -254,16 +262,16 @@ svg h=400
 image shelf-count 1:1 w=480
 [right]
 list plain
-- @iv1 Pick a line on the sheet, // and __@iv1b find it on the shelf__
-- @iv2 Pick a box on the shelf, // and __@iv2b find it on the sheet__
+- @iv1 Pick a line on the sheet: // __@iv1b find it on the shelf__
+- @iv2 Pick a box on the shelf: // __@iv2b find it on the sheet__
 --- @inv2
-# The shelf, and __@ti3 the count sheet__
+# It is __@ti3 the same line__ again
 svg h=570
 <trail y="268" stops="st 190, st+0.3 1400" />
 <g data-at="st"><icon name="package" x="190" y="184" size="46" /><text class="sm" x="190" y="332" text-anchor="middle">The goods<tspan x="190" dy="42">on the shelf</tspan></text></g>
 <g data-at="st+0.3"><icon name="clipboard-list" x="1400" y="184" size="46" /><text class="sm" x="1400" y="332" text-anchor="middle">The count<tspan x="1400" dy="42">sheet</tspan></text></g>
-<arrow x="152" y="466" width="1250" class="gray" way="back" data-at="sh1" text="From the sheet to the shelf: existence" />
-<arrow x="190" y="20" width="1250" class="green" data-at="sh2" text="From the shelf to the sheet: completeness" />
+<arrow x="152" y="466" width="1250" class="gray" way="back" data-at="sh1" text="From the sheet: existence" />
+<arrow x="190" y="20" width="1250" class="green" data-at="sh2" text="From the shelf: completeness" />
 --- @pay
 # Payroll has __@ti4 a worker at one end__
 svg h=570
@@ -274,7 +282,7 @@ svg h=570
 <arrow x="190" y="20" width="1250" class="green" data-at="py2" text="From the time card to the register: completeness" />
 ```
 
-This works for much more than sales. With bills, the usual worry is [ti1] what's missing, because leaving one out makes a company look like it owes less. So we start with [rr] the receiving reports, which show what came in. [ap2] And we trace forward, [bi] past the supplier's bill, [pj] to the purchases journal. That's completeness. [inv] At an inventory count, the books are [ti2] the count sheet. [iv1] Pick a line on the sheet, and [iv1b] find it on the shelf. [iv2] Or pick a box on the shelf, and [iv2b] find it on the sheet. [inv2] So [st] it's [ti3] the same line again. [sh1] From the sheet to the shelf, you're testing existence. [sh2] From the shelf to the sheet, you're testing completeness. [pay] And payroll [ti4] has a worker at one end. [py] The time card shows the work, and the payroll register is the books. [py1] Go back from the register, and you can find a worker who doesn't exist. [py2] Go forward from the time cards, and you can find work that was never recorded.
+This works for much more than sales. With bills, the usual worry is [ti1] what's missing, because leaving one out makes a company look like it owes less. So we start with [rr] the receiving reports, which show what came in. [ap2] And we trace forward, [bi] past the supplier's bill, [pj] to the purchases journal. That's completeness. [inv] At an inventory count, the books are [ti2] the count sheet. [iv1] You can pick a line on the sheet, and [iv1b] go and find it on the shelf. [iv2] Or you can pick a box on the shelf, and [iv2b] look for it on the sheet. Auditors do both. [inv2] So [st] it's [ti3] the same line again. [sh1] Go from the sheet to the shelf, and you're testing existence: is it really there? [sh2] Go from the shelf to the sheet, and you're testing completeness: did they count it? [pay] And payroll [ti4] has a worker at one end. [py] The time card shows the work, and the payroll register is the books. [py1] Go back from the register, and you can find a worker who doesn't exist. [py2] Go forward from the time cards, and you can find work that was never recorded.
 
 ## How do you choose what to test? (pick)
 
@@ -292,13 +300,14 @@ svg h=430
 <text x="1130" y="412" class="ax" data-at="sa">Each one had a chance</text>
 --- @lst
 # What do the results __@ti2 tell you__?
+text @pj To project: __@pj2* use the results to estimate the rest__
 table | You learn about | Can you project it?
 - @t0 __@t0b All of them__ | Everything | Nothing left to project
 - @t1 __@t1b Specific items__ | __@t1c=yellow Only those items__ | @t1d __@t1e=yellow* No__
 - @t2 __@t2b A sample__ | __@t2c* All the items it came from__ | @t2d __@t2e* Yes__
 ```
 
-So you know where to start. How do you choose which ones to test? There are [ti1] three ways. [al] You can test [al2] all of them, if there are only a few and they're large, or if a computer can check every line. [sp] You can pick [sp2] specific ones, like every sale over $10,000, or the ones that look odd. [sa] Or you can take [sa2] a sample, where every sale has a chance of being picked. [lst] The exam asks what the results [ti2] tell you. [t0] If you test [t0b] everything, you know about everything. [t1] With [t1b] specific items, you learn about [t1c] those items, and nothing else, [t1d] so you [t1e] can't project what you find. If the rest could be materially wrong, it needs a test of its own. [t2] With [t2b] a sample, you learn about [t2c] everything that it came from, [t2d] so you [t2e] can.
+So you know where to start. How do you choose which ones to test? There are [ti1] three ways. [al] You can test [al2] all of them, if there are only a few and they're large, or if a computer can check every line. [sp] You can pick [sp2] specific ones, like every sale over $10,000, or the ones that look odd. [sa] Or you can take [sa2] a sample, where every sale has a chance of being picked. [lst] So what do the results [ti2] tell you? [pj] The question is if you can project them, which means that you [pj2] use them to estimate the rest. [t0] If you test [t0b] everything, you know about everything. [t1] With [t1b] specific items, you learn about [t1c] those items, and nothing else, [t1d] so you [t1e] can't project what you find. If the rest could be materially wrong, it needs a test of its own. [t2] With [t2b] a sample, you learn about [t2c] everything that it came from, [t2d] so you [t2e] can.
 
 ## When you find a mistake (error)
 
@@ -318,18 +327,19 @@ image shrug 1:1 w=470
 [right]
 big @cl2 "The power went out. // Just fix __@cl2+0.8=line that one__."
 list
-- (x@no) @no Fix the one, and forget the rest
-- (v@yes) @yes A sample __@yes2* stands for all the sales__ // that it came from
+- (x@no) @no Fix one, and forget the rest
+- (v@yes) @yes A sample __@yes2* stands for all the sales__
+text @pr So the rest may have __@pr2=yellow mistakes, too__
 --- @proj
 # So __@ti3 project the mistake__
 table | Sales | Mistakes
 - @r1 Our sample | $500,000 | __@r1b $4,000__
-- @r2 Mistakes in every $100 | @r2 | __@r2b $0.80__
+- @r2 Share of it that is wrong | @r2 | __@r2b 0.8%__
 - @r3 All of Polar Inc.'s sales | $5,000,000 | __@r4* $40,000__
 text @iso U.S. standards have __@iso2=yellow* no exception__, // even for a mistake that looks like it happened once
 ```
 
-Last, say that you find a mistake. [e1] We vouched a sample of [e1b] $500,000, [e2] out of Polar's $5 million of sales for the year, and [ti1] one sale was recorded twice. We ask three things. [q1] [q1b] Why did it happen? It may have happened to other sales, too. [q2] Is it [q2b] really a mistake? [q3] And [q3b] how much is it? It's $4,000. [cl] Polar's clerk says, "That only [ti2] happened once. [cl2] The power went out. Just fix that one." [no] We can't do that. [yes] A sample [yes2] stands for all the sales that it came from, [proj] so we [ti3] project the mistake. [r1] We found [r1b] $4,000 in a sample of $500,000. [r2] That's 0.8%, or [r2b] 80 cents in every $100. [r3] And 0.8% of $5 million is [r4] $40,000. [iso] Even if it really was a one-time thing, U.S. standards have [iso2] no exception for that. It gets projected with the rest.
+Last, say that you find a mistake. [e1] We vouched a sample of [e1b] $500,000, [e2] out of Polar's $5 million of sales for the year, and [ti1] one sale was recorded twice. We ask three things. [q1] [q1b] Why did it happen? It may have happened to other sales, too. [q2] Is it [q2b] really a mistake? [q3] And [q3b] how much is it? It's $4,000. [cl] Polar's clerk says, "That only [ti2] happened once. [cl2] The power went out. Just fix that one." [no] But we can't fix one sale, and forget the rest. [yes] A sample [yes2] stands for all the sales that it came from. [pr] So if it has a mistake in it, the rest [pr2] may have mistakes, too. [proj] So we [ti3] project the mistake. [r1] We found [r1b] $4,000 in a sample of $500,000. [r2] That's [r2b] 0.8% of it. [r3] Now take 0.8% of all $5 million of sales, and that's [r4] $40,000. [iso] Even if it really was a one-time thing, U.S. standards have [iso2] no exception for that. It gets projected with the rest.
 
 ## Which way are you going? (recap)
 

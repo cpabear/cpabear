@@ -8,321 +8,322 @@ spoken: shine
 links: Understanding the Entity and Its Environment: the chapter, practice questions, and simulations
 ---
 
-## Follow the scoreboard (hook)
+## The number that everyone watches (hook)
 
 ```screen
-# People manage __@ti1 what they are measured on__
+# Which number does this company __@ti1 live by__?
 [left 38]
-image dashboard-inspector 1:1 w=480
+image dashboard-inspector 1:1 w=500
 [right]
-big Performance measures
 list plain
-- @pm1 Budgets, bonuses, __@pm1b KPIs__, and debt covenants
-- @pm2 Auditors do not use them to __@pm2b=yellow grade managers__
-- @pm3 They use them to spot __@pm3b* pressure to misstate__
-small KPI: key performance indicator
---- @lev
-# Pressure turns into __@ti2 accounting choices__
-cards h=220
-- @c1 ![commission-win] __@c1b* Bonus targets__ ;; Pull revenue forward
-- @c2 ![bank] __@c2b* Debt covenants__ ;; Hide costs or debt
-- @c3 ![tilted-scale] __@c3b* Policy levers__ ;; Bend rules and estimates
---- @two
-# Watch __@ti3 both sides__ during risk assessment
-buckets h=200
-- @b1 ![dashboard-inspector] What the company watches
-  - @b1b Internal targets and __@b1c budgets__
-  - @b1d External lenders and __@b1e ratings__
-- @b2 ![law-books] How the company reports
-  - @b2b Accounting __@b2c* policies__
-  - @b2d Significant __@b2e* estimates__
+- @h1 Managers get __@h1b a bonus__ for it
+- @h2 __@h2b The bank__ checks it every year
+- @h3 __@h3b Investors__ are waiting for it
+text @h4 These are __@h4b* performance measures__
+--- @ua
+# Under Armour __@ti2 was chasing a number__
+logo under-armour
+[left 38]
+image sneakers 1:1 w=460
+[right]
+list plain
+- @u1 Its forecasts came in __@u1b=yellow below // what analysts expected__
+- @u2 So it __@u2b shipped some orders early__
+- @u3 __@u3b Six quarters in a row__, from 2015
+big @u4 __@u4b $408 million__ of orders
+small SEC press release, May 3, 2021
+--- @why
+# What did the SEC __@ti3 object to__?
+logo under-armour
+list
+- (x@w0) @w0 It did not say that the orders __@w0b were fake__
+- (v@w1) @w1 It said that investors // __@w1b* should have been told__
+text @w2 Under Armour paid __@w2b $9 million__, without admitting or denying it
+text @w3 One number can __@w3b* change what people do__
 ```
 
-People manage [ti1] what they're measured on. [pm1] Every company tracks [pm1b] {KPIs|K P I's}, or key performance indicators, along with budgets, bonuses, and debt covenants. [pm2] Auditors don't read those dashboards to [pm2b] grade managers. [pm3] They read them to spot [pm3b] pressure to misstate the financial statements. [lev] Tight targets quickly turn into [ti2] accounting choices. [c1] [c1b] Bonus targets pull sales into December. [c2] [c2b] Debt covenants hide costs or short-term debt. [c3] And [c3b] policy and estimate levers quietly bend results. [two] That's why standards require studying [ti3] both sides: [b1] what management watches, [b1b] [b1c] internal budgets and [b1d] [b1e] external lenders, [b2] and how it reports, through [b2b] [b2c] accounting policies and [b2d] [b2e] significant estimates. [title] In this video, we'll meet [kodiak] a trucking company under pressure, [covenant] test two bank covenants with numbers, and [bonus] watch a quarter-end bonus push. Then we'll apply [policies] four policy checks, catch [deprec] a useful-life switch, a stale rate, and a closing terminal, and [connect] tie every pressure to an assertion.
+Before you audit a company, ask one question. Which number does it [ti1] live by? [h1] Maybe the managers get [h1b] a bonus for it. [h2] Maybe [h2b] the bank checks it every year. [h3] Or maybe [h3b] investors are waiting for it. [h4] Numbers like that are called [h4b] performance measures. And people work very hard to reach them. [ua] Under Armour makes sports clothes and shoes, and in 2015, it was [ti2] chasing a number. [u1] Its own forecasts were coming in [u1b] below what analysts expected. [u2] So it [u2b] shipped some orders early: orders that customers had asked for in a later quarter. [u3] The SEC says that it did this [u3b] six quarters in a row, [u4] with [u4b] $408 million of orders. [why] So what did the SEC [ti3] object to? [w0] Not that the orders [w0b] were fake. [w1] It said that investors [w1b] should have been told. [w2] The company paid [w2b] $9 million, without admitting or denying it. [w3] But look at how one number can [w3b] change what people do. That's why an auditor wants to know it first. [title] In this video, we'll ask [who] who's keeping score at one trucking company, and [push] which way that pushes its numbers. We'll find [miles] a sale with no miles behind it, and [loan] a bill that hides a broken promise. Then we'll look at the accounting that the company picks: [tests] its rules, [life] the life of its trucks, [rate] and an old interest rate. And we'll [same] put it all side by side.
 
-## What Kodiak Freight Corp. watches (kodiak)
+## Who is keeping score? (who)
 
 ```screen
-# Meet __@ti1 Kodiak Freight Corp.__
-[left 38]
-image three-trucks 1:1 w=480
+# Kodiak Freight Corp. has __@a1 180 trucks__
+[left 40]
+image three-trucks 1:1 w=520
 [right]
-big Kodiak Freight Corp.
 list plain
-- @tr Runs __@trb 180 delivery trucks__
-- @pr Private company: __@prb* AICPA standards__
-- @bp Audited by __@bpb Bear Partners LLP__
-small @pc0 __@pc1 PCAOB standards__ require the same focus on measures and policies for public issuers
---- @int
-# Measures __@ti2 inside the company__
-buckets h=190
-- @i1 ![dashboard-inspector] Dashboards and budgets
-  - @i1b __@i1c* Operating margin__ KPI
-  - @i2 __@i2b Budgets__ and variance reports
-- @i3 ![commission-win] Pay and divisions
-  - @i3b __@i3c* Incentive pay__ on quarterly sales
-  - @i4 Monthly __@i4b terminal reports__
-small KPI: key performance indicator
---- @ext
-# Measures __@ti3 outside the company__
-buckets h=190
-- @e1 ![loan] Lenders and ratings
-  - @e1b __@e1c* Debt covenants__ in loan terms
-  - @e2 __@e2b Credit ratings__ and loan rates
-- @e3 ![shareholders] Markets and peers
-  - @e3b __@e3c Analysts' forecasts__ for issuers
-  - @e4 Margins of __@e4b rival carriers__
---- @src
-# Where auditors find __@ti4 what management watches__
-doc Planning sources ;; Bear Partners LLP
-- @sr1 __@sr1b* Board minutes__ | Approved budgets, bonuses, and strategic plans
-- @sr2 __@sr2b* Loan agreements__ | Exact covenant formulas and default triggers
-- @sr3 __@sr3b* Variance reports__ | Monthly targets versus actual terminal results
---- @why
-# Why auditors read __@ti5 every performance measure__
+- @a2 It hauls __@a2b other companies' goods__
+- @a3 It is private: __@a3b no stock price__, no analysts
+- @a4 But people still __@a4b* keep score__
+--- @sc
+# Some look from inside, __@ti1 some from outside__
+buckets h=200
+- @b1 ![commission-win] Inside
+  - @b2 The budget
+  - @b3 __@b3b A bonus__, at $3,000,000 of profit
+  - @b4 __@b4b Revenue per mile__
+- @b5 ![bank] Outside
+  - @b6 __@b6b The bank's limit__ on its loan
+  - @b7 Credit ratings
+  - @b8 For a public company, __@b8b analysts__
+--- @use
+# What does an auditor __@ti2 do with them__?
 [left 38]
-image audit 1:1 w=480
+image magnifier 1:1 w=460
 [right]
 list
-- (x@w1) @w1 Not to grade __@w1b=yellow management skill__
-- (v@w2) @w2 Spot __@w2b* pressure__ to hit hard targets
-- (v@w3) @w3 Catch __@w3b* unexpected trends__ or results
-- (v@w4) @w4 Identify misstatement and __@w4b* fraud risk__
+- (x@c1) @c1 Grade __@c1b=yellow the managers__
+- (v@c2) @c2 Find out __@c2b* where the pressure is__
+- (v@c3) @c3 Notice a result __@c3b* that looks odd__
 ```
 
-Meet [ti1] Kodiak Freight Corp. [tr] It operates [trb] 180 regional delivery trucks. [pr] It's private, so [prb] AICPA standards apply, [bp] and [bpb] Bear Partners LLP is planning the Year 2 audit. [pc0] Public issuers under [pc1] PCAOB standards follow the same core rule. [int] First, look [ti2] inside Kodiak Freight. [i1] Executives track [i1b] [i1c] operating margin as their core {KPI|K P I}, [i2] and review [i2b] budgets and monthly variance reports. [i3] Managers earn [i3b] [i3c] incentive pay on quarterly sales, [i4] tracked in monthly [i4b] terminal reports. [ext] Next, look [ti3] outside the company. [e1] The bank enforces [e1b] [e1c] debt covenants, [e2] and [e2b] credit ratings drive borrowing costs. [e3] For public companies, [e3b] [e3c] analysts set earnings targets, [e4] alongside comparisons with [e4b] rival carriers. [src] How do you uncover [ti4] what management watches? [sr1] Read [sr1b] board minutes for approved budgets, bonus plans, and strategic moves. [sr2] Read [sr2b] loan agreements for exact covenant formulas. [sr3] And scan monthly [sr3b] variance reports across divisions. [why] Keep in mind why auditors study [ti5] every measure. [w1] Never to grade [w1b] management skill. [w2] Always to spot [w2b] pressure from hard targets, [w3] catch [w3b] unexpected trends, [w4] and flag misstatement and [w4b] fraud risk.
+Our client is Kodiak Freight Corp. It has [a1] 180 trucks, [a2] and it hauls [a2b] other companies' goods. [a3] It's private, so it has [a3b] no stock price, and no analysts. [a4] But people still [a4b] keep score. [sc] Some of them look [b1] from inside. [b2] There's a budget. [b3] The managers get [b3b] a bonus if operating profit reaches $3 million. [b4] And every month, they look at [b4b] revenue per mile. [b5] Others look [ti1] from outside. [b6] The bank sets [b6b] a limit on its loan. [b7] A rating agency may grade its debt. [b8] And at a public company, you'd have [b8b] analysts, too. [use] Now, what does an auditor [ti2] do with all of this? [c1] We don't [c1b] grade the managers. That isn't our job. [c2] We want to know [c2b] where the pressure is, because that's where somebody might bend a number. [c3] And we want to notice a result [c3b] that looks odd.
 
-## Two bank covenants on the edge (covenant)
+## Which way does it push? (push)
 
 ```screen
-# Covenant one: __@ti1 interest coverage__
-[left 36]
-image bank 1:1 w=450
-[right]
-big @ic0 Operating income ÷ interest: __@ic1* at least 3.0__
-eq @ic2 __@ic2b $3,100,000__ | @ic3 ÷ __@ic3b $1,000,000__ | @ic4 = ((@ic4b **3.10**))
-text @ic5 Safe on paper, just __@ic5b=yellow 0.10 above__ the bank's floor
---- @rep
-# One hidden repair bill __@ti2=yellow breaks the loan__
-table If $250,000 of repairs is | Capitalized | Expensed
-- @r1 Operating income | $3,100,000 | @r1b __@r1c $2,850,000__
-- @r2 Interest expense | $1,000,000 | $1,000,000
-- (total) @r3 Coverage ratio | ((@r3a=black 3.10)) | @r3b ((@r3c=black 2.85))
-text @r4 At __@r4b=yellow* 2.85__, Kodiak Freight Corp. violates its loan covenant
---- @cur1
-# Covenant two: __@ti3 the current ratio__
-[left 36]
-image loan 1:1 w=450
-[right]
-big @cr0 Current assets ÷ current liabilities: __@cr1* at least 1.50__
-eq @cr2 __@cr2b $6,000,000__ | @cr3 ÷ __@cr3b $3,900,000__ | @cr4 = ((@cr4b **1.54**))
-text @cr5 Barely clear of the bank's __@cr5b=yellow 1.50 minimum__
---- @cur2
-# Reclassifying one note __@ti4=yellow triggers default__
-table Kodiak Freight Corp. | As reported | Corrected
-- @c1 Current assets | $6,000,000 | $6,000,000
-- @c2 Current liabilities | $3,900,000 | @c2b __@c2c $4,300,000__
-- (total) @c3 Current ratio | ((@c3a=black 1.54)) | @c3b __@c3c=yellow* 1.40__
-text @c4 A __@c4b $400,000 note__ due in 6 months was parked in long-term debt
+# Pressure has __@ti1 a direction__
+table Who is under pressure | Wants profit to be | So watch for
+- @d1 A manager __@d1a close to a bonus__ | @d1b __@d1b+0.2* Higher__ | @d1c Fake sales, // missing bills
+- @d2 An owner who __@d2a pays tax on it__ | @d2b __@d2b+0.2* Lower__ | @d2c Missing sales, // fake costs
+- @d3 A manager who __@d3a has the whole bonus__ | @d3b __@d3b+0.2* Later__ | @d3c Sales held back // for next year
 --- @dir
-# Know __@ti5 which way__ the pressure pushes
-table tight Accounting move | Current ratio | Matches pressure?
-- @d1 Current debt shown as long-term | __@d1b Raises ratio__ | __@d1c* Yes__
-- @d2 Current assets shown as noncurrent | Lowers ratio | @d2b __@d2c=yellow No__
-- @d3 Year 2 sales pushed to Year 3 | Lowers ratio | @d3b __@d3c=yellow No__
-- @d4 Long-term debt shown as current | Lowers ratio | @d4b __@d4c=yellow No__
+# So it tells you __@ti2 where to start the test__
+buckets h=200
+- @e1 ![explains-books] Pushed up
+  - @e2 Start from __@e2b the recorded sale__
+  - @e3 Look for the delivery
+  - @e4 __@e4b* Occurrence__
+- @e5 ![delivery-truck] Pushed down
+  - @e6 Start from __@e6b the delivery__
+  - @e7 Look for the recorded sale
+  - @e8 __@e8b* Completeness__
 ```
 
-Put numbers on Kodiak Freight's two bank covenants. [ic0] Covenant one tests [ti1] interest coverage, operating income divided by interest expense, which must stay [ic1] at least 3.0. [ic2] Kodiak reports [ic2b] $3,100,000 of operating income [ic3] on [ic3b] $1,000,000 of interest, [ic4] giving [ic4b] 3.10. [ic5] That sits just [ic5b] 0.10 above the floor. [rep] Now suppose $250,000 of routine repairs got capitalized instead of expensed. [r1] Correct it, and operating income falls to [r1b] [r1c] $2,850,000. [r2] Interest stays $1,000,000. [r3] Coverage drops from [r3a] 3.10 to [r3b] [r3c] 2.85, [r4] so one hidden bill [ti2] [r4b] breaks the loan. [cur1] Covenant two tests [ti3] the current ratio: [cr0] current assets divided by current liabilities must stay [cr1] at least 1.50. [cr2] Reported current assets are [cr2b] $6,000,000 [cr3] over [cr3b] $3,900,000 of current liabilities, [cr4] giving [cr4b] 1.54, [cr5] barely above [cr5b] 1.50. [cur2] [c4] But a [c4b] $400,000 bank note due in six months was parked in long-term debt. [c1] Current assets stay $6,000,000. [c2] Moving that note back raises current liabilities to [c2b] [c2c] $4,300,000, [c3] dropping the ratio from [c3a] 1.54 to [c3b] [c3c] 1.40, [ti4] triggering default. [dir] Always trace [ti5] which way pressure runs. [d1] Showing current debt as long-term [d1b] raises the ratio, so [d1c] yes, that fits the pressure. [d2] Moving current assets to noncurrent, [d3] pushing Year 2 sales into Year 3, [d4] or shifting long-term debt into current all lower the ratio, so [d2b] [d2c] [d3b] [d3c] [d4b] [d4c] pressure runs the other way.
+And pressure has [ti1] a direction. [d1] Take a manager who's [d1a] close to a bonus. That person wants profit to be [d1b] higher. [d1c] So you watch for sales that aren't real, and for bills that got left out. [d2] Now take an owner who [d2a] pays tax on the profit. [d2b] Lower is better. [d2c] So watch for sales that are missing, and for costs that aren't real. [d3] And what about a manager who already [d3a] has the whole bonus? [d3b] They might want the next sales to count later, [d3c] and hold them back for next year's bonus. [dir] The direction tells you [ti2] where to start your test. [e1] If profit is pushed up, [e2] start from [e2b] the sale in the books, [e3] and look for the delivery. [e4] Did it really happen? That's [e4b] occurrence. [e5] If it's pushed down, turn around. [e6] Start from [e6b] the delivery, [e7] and look for the sale. [e8] Did it get recorded? That's [e8b] completeness. At Kodiak, there's a bonus to reach, so the push is up.
 
-## Bonus pressure and odd patterns (bonus)
+## A sale with no miles behind it (miles)
 
 ```screen
-# Four days left, __@ti1=yellow $350,000 short__
-[left 36]
-image channel-stuffing-crates 1:1 w=460
-[right]
-stack max=8000000 Quarterly bonus target: $8,000,000
-- @bn1 green 7650000 __@bn1b $7,650,000__ ;; By December 27
-- @bn2 (hatch) 350000 __@bn2b=yellow $350,000__ ;; Short
-text @bn3 Pressure to pull Year 3 loads // into December: __@bn3b* cutoff__
---- @tm
-# Freight leaves __@ti2=yellow in Year 3__, booked in Year 2
-timeline 25.4..36.4 pad=0
-- year gray 25.4..32 Year 2
-- year green 32..36.4 Year 3
-- @tm1 27 w=290 December 27 ;; $350,000 short
-- @tm2 31 w=310 __@tm2b=yellow December 31__ ;; Invoice booked
-- @tm3 34.2 w=310 __@tm3b January 3__ ;; Trucks leave dock
-text @tm4 Assertions at risk: __@tm4b* cutoff__ and __@tm4c* occurrence__
---- @perf
-# One hub hits budget __@ti3=yellow every single quarter__
-columns h=430 $ lines=1
-- (legend) gray Terminal budget, in thousands
-- (legend) green Actual revenue, in thousands
-- @q1 Q1 | 2400 | 2401
-- @q2 Q2 | 2550 | 2551
-- @q3 Q3 | 2700 | 2702
-- @q4 Q4 | 2850 | ((@q4b 2851))
---- @clean
-# Results that look __@ti4=yellow too clean__ raise questions
+# More money, __@ti1=yellow for the same miles__
+table Kodiak Freight Corp. | Year 1 | Year 2
+- @m1 Revenue | @m1 $30,000,000 | @m1b __@m1b+0.2 $33,000,000__
+- @m2 Miles | @m2 12,000,000 | @m2b 12,000,000
+- (total) @m3 Revenue per mile | @m3 $2.50 | @m3b ((@m3c=black $2.75))
+text @m4 Its own favorite number __@m4b* gives us a question__
+--- @exp
+# What should it __@ti2 have earned__?
+text @n1 "We raised our prices." By how much? The contracts say __@n1b 2%__.
+eq @n2 $2.50 + 2% | @n3 = ((@n3b $2.55))
+eq @n4 $2.55 × 12,000,000 miles | @n5 = ((@n5b $30,600,000))
+stack max=33000000 Revenue in the books: $33,000,000
+- @n6 gray 30600000 $30,600,000 ;; The miles explain this
+- @n7 green 2400000 __@n7b=yellow $2,400,000__ ;; Nothing does
+--- @chk
+# An answer __@ti3=yellow is not evidence__
 [left 38]
-image audit 1:1 w=480
+image shipping-log 1:1 w=480
 [right]
-list plain
-- @cl1 Freight sales bounce with __@cl1b weather and fuel__
-- @cl2 Landing within $1,000 four times is __@cl2b=yellow* an outlier__
-- @cl3 Ask who sets budgets and who __@cl3b records sales__
-- @cl4 Test __@cl4b* quarter-end cutoff__ and late entries
+list ticks
+- @o1 Read __@o1b the contracts__
+- @o2 Trace the new sales __@o2b to delivery papers__
+- @o3 Check __@o3b the miles__, too
+text @o4 The miles come from the company, // so __@o4b* test them before you rely on them__
 ```
 
-Internal targets pull just as hard. Regional managers earn a bonus at $8,000,000 of quarterly revenue. [bn1] On December 27, the eastern hub sits at [bn1b] $7,650,000, [bn2] [ti1] [bn2b] $350,000 short with four days left, [bn3] putting [bn3b] cutoff under immediate pressure. [tm] Watch the calendar. [tm1] On December 27, sales are short. [tm2] An invoice gets booked on [tm2b] December 31, [tm3] even though the trucks don't roll off the dock until [tm3b] January 3, [ti2] in Year 3. [tm4] That puts both [tm4b] cutoff and [tm4c] occurrence at risk. [perf] Measures also expose strange patterns. Look at the northern hub. [q1] Quarter one beats budget by $1,000. [q2] Quarter two, $1,000. [q3] Quarter three, $2,000. [q4] Quarter four, [q4b] $1,000 again. It lands [ti3] right on budget every single quarter. [clean] Even good news that looks [ti4] too clean demands skepticism. [cl1] Trucking sales move with [cl1b] weather and fuel costs. [cl2] Landing within $1,000 four straight times is [cl2b] an outlier. [cl3] Ask who sets budgets and who [cl3b] records sales, [cl4] and test [cl4b] quarter-end cutoff and late entries.
+Here's that odd result. In Year 1, [m1] Kodiak earned $30 million, [m1b] and in Year 2, $33 million. [m2] It drove 12 million miles, [m2b] and then 12 million again. So that's [ti1] more money, for the same miles. [m3] Revenue per mile went from $2.50 [m3b] to [m3c] $2.75. [m4] The company's own favorite number [m4b] gives us a question. [exp] So we ask. And Kodiak says, [n1] we raised our prices. Fine. By how much? The contracts say [n1b] 2%. So what should it [ti2] have earned? [n2] $2.50 and 2% more [n3] is [n3b] $2.55. [n4] Times 12 million miles, [n5] that's [n5b] $30,600,000. [n6] So the miles explain most of the revenue. [n7] But they don't explain the last [n7b] $2,400,000. [chk] And remember, an answer [ti3] isn't evidence. So what do we do? [o1] We read [o1b] the contracts. [o2] We trace the new sales [o2b] to the delivery papers. [o3] And we check [o3b] the miles. [o4] They come from the company's own system, so we [o4b] test them before we rely on them.
 
-## Four tests for every policy (policies)
+## One bill, and a broken promise (loan)
 
 ```screen
-# First, know the __@ti1 reporting framework__
+# Kodiak Freight Corp. made the bank __@ti1 a promise__
+[left 34]
+image loan 1:1 w=440
+[right]
+text Operating profit will be __@p1b at least 3 times__ the interest
+table Year 2 | As reported
+- @p2 Operating profit | @p2 $3,100,000
+- @p3 Interest | @p3 $1,000,000
+- (total) @p4 Times interest earned | @p4 ((@p4b=black 3.10))
+text @p5 It is kept, __@p5b=yellow but only just__
+--- @bil
+# So we open __@ti2 the repair bills__
+[left 40]
+image truck-repair 1:1 w=520
+[right]
+big @q1 December repairs: __@q1b $250,000__
+list plain
+- @q2 Kodiak Freight Corp. recorded them // as __@q2b=yellow new equipment__
+- @q3 They only __@q3b keep the trucks running__
+- @q4 So they are __@q4b* an expense__ this year
+--- @fix
+# The promise __@ti3=yellow was broken__
+table Year 2 | As reported | Corrected
+- Operating profit | $3,100,000 | @r1 ((@r1b=black $2,850,000))
+- Interest | $1,000,000 | @r2 $1,000,000
+- (total) Times interest earned | 3.10 | @r3 ((@r3b 2.85))
+list plain
+- @r4 The bank may now __@r4b=yellow ask for its money back__
+- @r5 So the whole loan may become __@r5b* a current liability__
+- @r6 And the $3,000,000 bonus __@r6b=yellow was not earned__, either
+```
+
+Now the bank. Kodiak made it [ti1] a promise, which is called a covenant: operating profit will be [p1b] at least 3 times the interest. [p2] Operating profit is $3,100,000, [p3] and the interest is $1,000,000, [p4] so that's [p4b] 3.1 times. [p5] Kodiak kept its promise, [p5b] but only just. And when a result is that close, we look harder. [bil] A cost would break it. So we open [ti2] the repair bills. [q1] In December, there's [q1b] $250,000 of repairs. [q2] And Kodiak put them on the balance sheet, [q2b] as equipment. [q3] But these repairs only [q3b] keep the trucks running. [q4] So they're [q4b] an expense, this year. [fix] Take them out of the equipment, and [r1] profit falls [r1b] to $2,850,000. [r2] The interest is the same. [r3] And now it's only [r3b] 2.85 times. The promise [ti3] was broken. [r4] So the bank may [r4b] ask for its money back. [r5] Then the whole loan may have to move to [r5b] current liabilities. [r6] And look at the bonus. It needed $3 million, so [r6b] that wasn't earned, either.
+
+## Four questions for an accounting rule (tests)
+
+```screen
+# The company __@ti1 picks some of its rules__
 [left 38]
 image law-books 1:1 w=480
 [right]
-big Applicable framework
 list plain
-- @fw1 __@fw1b* U.S. GAAP__: most U.S. companies
-- @fw2 __@fw2b* IFRS__: international filers
-- @fw3 __@fw3b* Special-purpose__: tax or cash basis
-- @fw4 Every policy must __@fw4b fit the framework__
-small IFRS: International Financial Reporting Standards
---- @cov
-# Which policies __@ti2 the auditor reviews__
-doc Accounting policies to understand ;; Bear Partners LLP
-- @pv1 __@pv1b* Revenue and inventory__ | Recognition timing and costing rules
-- @pv2 __@pv2b* Depreciation and estimates__ | Useful lives and key assumptions
-- @pv3 __@pv3b* Changes and new rules__ | Policy switches and newly adopted GAAP
+- @f1 First, which rulebook? // The __@f1b* financial reporting framework__
+- @f2 __@f2b U.S. GAAP__, or __@f2c IFRS__
+- @f3 Or __@f3b a special one__, such as the cash basis
+- @f4 Then, its own __@f4b* accounting policies__
+--- @fr
+# When does Kodiak Freight Corp. __@ti2 count a sale__?
+timeline 28.6..37.4 pad=0
+- year gray 28.6..32 Year 2
+- year green 32..37.4 Year 3
+- @g1 30 w=340 __@g1+0.2 December 30__ ;; The truck leaves, // and the sale is counted
+- @g2 35.4 w=340 __@g2+0.2 January 3__ ;; The truck arrives
+text @g3 The customer pays to have goods moved, // so the sale is earned __@g3b* as the truck drives__
 --- @four
-# Check every policy against __@ti3 four tests__
-buckets h=190
-- @t1 ![law-books] Rule and continuity
-  - @t1b __@t1c* Appropriateness__: allowed by GAAP?
-  - @t2 __@t2b* Consistency__: same each year?
-- @t3 ![notes] Notes and judgment
-  - @t3b __@t3c* Disclosure__: clear in the notes?
-  - @t4 __@t4b* Estimates__: supportable inputs?
---- @pol
-# Kodiak Freight Corp.'s __@ti4 five-year repair policy__
-[left 38]
-image truck-repair 1:1 w=480
-[right]
-big Routine maintenance on 180 trucks
-list plain
-- @rp1 Oil changes and tires __@rp1b=yellow capitalized__ // into truck cost
-- @rp2 Same rule applied for __@rp2b five years straight__
-- @rp3 Clearly described in __@rp3b the notes__
---- @test
-# Consistency and notes __@ti5=yellow cannot save a bad rule__
-fork
-- @fk1 Applied consistently and // __@fk1b disclosed in notes__? ;; Five straight years, clear notes | No > Fix consistency or notes
-- @fk2 (no) Allowed under __@fk2b U.S. GAAP__? ;; __@fk2c Routine repairs add no life__ | @fk3 No > __@fk3b=yellow* Inappropriate__: __@fk3c=yellow* expense it__
-- (end) Policy passes
---- @imp
-# What capitalizing $250,000 __@ti6 does to the statements__
-table Statement line | Misstatement | Assertion
-- @im1 Delivery trucks | __@im1b=yellow Overstated $250,000__ | __@im1c* Classification__
-- @im2 Repair expense | __@im2b=yellow Understated $250,000__ | __@im2c* Completeness__
-- @im3 Operating income | __@im3b=yellow Overstated $250,000__ | __@im3c=yellow Hides 2.85 coverage__
+# Two right answers __@ti3=yellow don't fix a wrong one__
+table What we ask about a policy | Counting the sale at the start
+- @k1 Does it fit the business, // and the framework? | @k1b __@k1b+0.2=yellow* No__
+- @k2 Is it the same every year? | @k2b Yes, for 5 years
+- @k3 Do the notes explain it? | @k3b Yes, clearly
+- @k4 If there is an estimate, // is there support for it? | @k4b __@k4c Next__
 ```
 
-Now check the second source of risk: accounting policies. Start with the [ti1] applicable financial reporting framework. [fw1] Most U.S. companies use [fw1b] U.S. GAAP. [fw2] International filers use [fw2b] IFRS, or International Financial Reporting Standards. [fw3] Smaller entities may use a [fw3b] special-purpose framework like tax or cash basis. [fw4] Every policy must [fw4b] fit its framework. [cov] What policies does [ti2] the auditor review? [pv1] [pv1b] Revenue recognition and inventory costing, [pv2] [pv2b] depreciation and significant estimates, [pv3] plus [pv3b] policy changes and any new GAAP standards adopted this year. [four] Run every policy through [ti3] four tests: [t1] [t1b] [t1c] appropriateness under the framework, [t2] [t2b] consistency from period to period, [t3] [t3b] [t3c] clear disclosure in the notes, [t4] and supportable assumptions behind [t4b] significant estimates. [pol] Apply all four to [ti4] Kodiak Freight's repair policy. [rp1] For five years, it [rp1b] capitalized routine oil changes and tires into truck cost. [rp2] It followed that rule [rp2b] five years straight, [rp3] and explained it in [rp3b] the notes. [test] Walk down the fork. [fk1] Consistent and [fk1b] disclosed? Yes. [fk2] Appropriate under [fk2b] U.S. GAAP? [fk3] [fk3b] No. [fk2c] Routine maintenance keeps trucks running without adding useful life or capacity, so GAAP requires [fk3c] expensing it. [ti5] Consistency and clear notes never rescue an inappropriate policy. [imp] Look at [ti6] the misstatement from $250,000 of capitalized repairs. [im1] Trucks are [im1b] overstated, a [im1c] classification error. [im2] Repair expense is [im2b] understated, a [im2c] completeness error. [im3] And operating income is [im3b] overstated by $250,000, which [im3c] hides that 2.85 covenant breach.
+That was pressure. Now look at the second place where risk starts. A company [ti1] picks some of its accounting rules. [f1] First, which rulebook does it follow? We call that its [f1b] financial reporting framework. [f2] It could be [f2b] U.S. GAAP, [f2c] or IFRS, [f3] or [f3b] a special one, such as the cash basis. [f4] And inside it, the company chooses its [f4b] accounting policies. [fr] Here's one of them. When does Kodiak [ti2] count a sale? [g1] Say that a truck leaves on December 30. Kodiak counts the whole price that day. [g2] But the truck arrives on January 3. [g3] The customer pays to have its goods moved, so under U.S. GAAP, the sale is earned [g3b] as the truck drives. Part of it belongs to Year 3. [four] So we ask four questions about a policy. [k1] Does it fit the business, and the framework? [k1b] No, this one doesn't. [k2] Is it the same every year? [k2b] Yes, for five years. [k3] Do the notes explain it? [k3b] Yes, they do. But two right answers [ti3] don't fix a wrong one. It's still the wrong rule. [k4] And the fourth question: if there's an estimate, is there support for it? [k4b] That one comes [k4c] next.
 
-## Useful lives, rates, and closures (deprec)
+## Trucks that live longer on paper (life)
 
 ```screen
-# Year 2 change: __@ti1 stretching truck lives__
-table $12,000,000 fleet, zero salvage | Year 1: 5 years | Year 2: 8 years
-- @dp1 Annual depreciation | ((@dp1a=black $2,400,000)) | @dp1b ((@dp1c $1,500,000))
-- (total) @dp2 Operating income boost | | @dp2b __@dp2c* +$900,000__
-text @dp3 Same trucks and miles, yet operating income jumps __@dp3b $900,000__
---- @bar
-# __@ti2 $900,000 more profit__, zero extra loads
-columns h=420 $ lines=1
-- (legend) gray Year 1: 5-year useful life
-- (legend) green Year 2: 8-year useful life
-- @br1 Annual truck depreciation | ((@br1a=black 2400000)) | ((@br1b 1500000))
-text @br2 Ask for __@br2b* fleet maintenance proof__ and check __@br2c* estimate-change disclosure__
---- @gw
-# Estimate check: __@ti3=yellow a stale 8% discount rate__
-[left 38]
-image tilted-scale 1:1 w=480
-[right]
-big Goodwill impairment test
-list plain
-- @gw1 Market bond yields jumped __@gw1b +3 points__, // from 8% to __@gw1c* 11%__
-- @gw2 Kodiak Freight Corp. kept last year's // __@gw2b=yellow 8% discount rate__
-- @gw3 Ignores higher return investors demand
---- @chain
-# How a low rate __@ti4=yellow hides goodwill impairment__
-svg h=370
-<trail y="152" stops="ch1 190, ch2 610, ch3 1020, ch4 1430" />
-<g data-at="ch1"><icon name="trending-up" x="190" y="30" size="80" /><text x="190" y="236" text-anchor="middle" font-weight="500">Yields rise</text><text class="ax" x="190" y="296" text-anchor="middle">Market rates</text><text class="ax" x="190" y="346" text-anchor="middle">up 3 points</text></g>
-<g data-at="ch2"><icon name="lock" x="610" y="30" size="80" /><text x="610" y="236" text-anchor="middle" font-weight="500" hl="ch2b">Rate stays 8%</text><text class="ax" x="610" y="296" text-anchor="middle">Too low for</text><text class="ax" x="610" y="346" text-anchor="middle">current risk</text></g>
-<g data-at="ch3"><icon name="arrow-up-right" x="1020" y="30" size="80" /><text x="1020" y="236" text-anchor="middle" font-weight="500" hl="ch3b">Value too high</text><text class="ax" x="1020" y="296" text-anchor="middle">Present value</text><text class="ax" x="1020" y="346" text-anchor="middle">is overstated</text></g>
-<g data-at="ch4"><icon name="eye-off" x="1430" y="30" size="80" /><text x="1430" y="236" text-anchor="middle" font-weight="500" hl="ch4b">Loss hidden</text><text class="ax" x="1430" y="296" text-anchor="middle">Impairment is</text><text class="ax" x="1430" y="346" text-anchor="middle">understated</text></g>
---- @scr
-# Board approves closing a depot __@ti5 in Year 3__
-[left 38]
-image cognitive-bias-anchor 1:1 w=480
+# How long __@ti0 will a truck last__?
+[left 40]
+image three-trucks 1:1 w=500
 [right]
 list plain
-- @sc1 December, Year 2 minutes: close depot // and scrap __@sc1b $4,000,000__ of lifts
-- @sc2 Year 3 closing date does __@sc2b=yellow* not delay__ // Year 2 impairment testing
-- @sc3 Significant estimates must match // __@sc3b* current facts and yields__
+- @s1 The trucks cost __@s1b $12,000,000__
+- @s1c In Year 1, they were meant to last __@s1d 5 years__
+eq @s2 $12,000,000 ÷ 5 | @s3 = ((@s3b=black $2,400,000))
+small @s3 Depreciation for Year 1
+--- @lon
+# In Year 2, they __@ti1=yellow get a longer life__
+text @s4 Kodiak Freight Corp. now says __@s4b=yellow 9 years__. One is over, so __@s4c 8 are left__.
+table Year 2 |
+- @s5 What the trucks cost | $12,000,000
+- @s5b Depreciation in Year 1 | (2,400,000)
+- (total) @s6 Still to be spread | ((@s6b=black $9,600,000))
+eq @s7 $9,600,000 ÷ 8 years | @s8 = ((@s8b $1,200,000)) a year
+--- @hal
+# Profit goes up, __@ti2=yellow and nothing was sold__
+[left 50]
+columns h=360 lines=1
+- (legend) green Depreciation
+- @t1 gray Year 1 | $2,400,000
+- @t2 green Year 2 | ((@t2b $1,200,000))
+[right]
+list plain
+- @t3 Year 1 __@t3b is not changed__: // a new estimate only looks forward
+- @t4 Where is __@t4b* the support__?
+- @t5 The trucks are usually sold // after about __@t5b=yellow 6 years__
+--- @wm
+# Waste Management did this __@ti3 with garbage trucks__
+logo wm
+[left 38]
+image garbage-truck 1:1 w=500
+[right]
+list plain
+- @v1 In the 1990s, the SEC said, top officers // __@v1b=yellow stretched the trucks' lives__
+- @v2 With __@v2b=yellow no support__ for it
+- @v3 In 1998, the company took back // about __@v3b $1.7 billion__ of earnings
+small For this and other things, before taxes. SEC Litigation Release 17435, 2002
 ```
 
-Now test policy changes and estimates. [dp1] Kodiak Freight owns $12,000,000 of trucks with zero salvage value. On a 5-year life, Year 1 depreciation was [dp1a] $2,400,000. In Year 2, management [ti1] stretches useful lives to 8 years, [dp1b] cutting depreciation to [dp1c] $1,500,000. [dp2] Operating income jumps [dp2b] [dp2c] $900,000, [dp3] using the same trucks to add [dp3b] $900,000 on paper. [bar] [br1] Dropping depreciation from [br1a] $2,400,000 to [br1b] $1,500,000 adds [ti2] $900,000 without one extra load. [br2] Demand [br2b] fleet maintenance proof and check the [br2c] estimate-change disclosure. [gw] Next, test estimates on Kodiak Freight's warehouse goodwill. [gw1] Bond yields of similar risk jumped [gw1b] 3 percentage points, from 8% to [gw1c] 11%. [gw2] Yet Kodiak kept last year's [ti3] [gw2b] 8% discount rate, [gw3] ignoring what investors now require. [chain] Trace the direction so you never flip it. [ch1] Yields climb 3 points. [ch2] Management keeps the rate [ch2b] too low at 8%. [ch3] Discounting cash flows at a lower rate makes present value [ch3b] too high. [ch4] That inflated fair value [ch4b] understates or [ti4] hides goodwill impairment. [scr] Watch one more board-minute clue. [sc1] Suppose December, Year 2 minutes approve closing a depot [ti5] in Year 3 and scrapping [sc1b] $4,000,000 of lifts. [sc2] That future closing date does [sc2b] not postpone Year 2 impairment risk, because the decision happened in Year 2. [sc3] Significant estimates always have to rest on [sc3b] current facts and market yields, never last year's anchor.
+Depreciation is an estimate, because somebody has to say how long [ti0] a truck will last. [s1] Kodiak's trucks cost [s1b] $12 million, [s1c] and in Year 1, they were meant to last [s1d] five years. [s2] Divide by five, [s3] and depreciation was [s3b] $2,400,000. [lon] Then, in Year 2, the trucks [ti1] get a longer life. [s4] Management now says [s4b] nine years. One year is over, so [s4c] eight are left. [s5] Start with the cost, [s5b] and take off what Year 1 already used. [s6] So [s6b] $9,600,000 is left. [s7] Spread that over eight years, [s8] and it's [s8b] $1,200,000 a year. [hal] That's half of what [t1] it was in Year 1. [t2] So profit goes up by [t2b] $1,200,000, [ti2] and Kodiak didn't haul one extra box. [t3] Year 1 [t3b] stays as it was, because a new estimate only looks forward. [t4] The question is, [t4b] where's the support? [t5] Kodiak usually sells its trucks after about [t5b] six years. So nine is hard to believe. [wm] There's a famous case like this, [ti3] with garbage trucks. [v1] The SEC said that in the 1990s, Waste Management's top officers [v1b] stretched the lives of the trucks, [v2] with [v2b] no support for it. [v3] In 1998, the company took back about [v3b] $1.7 billion of earnings, for that and for other things.
 
-## Connect pressure to assertions (connect)
+## An old rate hides a loss (rate)
 
 ```screen
-# One map: from __@ti1 pressure to assertion__
-table tight What Kodiak Freight Corp. watches | Risky choice | Assertion at risk
-- @m1 Interest coverage >= 3.0 | Capitalize repairs; // stretch truck lives | __@m1b* Classification__, // __@m1c* valuation__
-- @m2 Current ratio >= 1.50 | Park short note // in long-term debt | __@m2b* Classification__
-- @m3 Quarterly revenue bonus | Book January loads // in December | __@m3b* Cutoff__, // __@m3c* occurrence__
-- @m4 Profit and debt watch | Keep stale 8% // discount rate | __@m4b* Valuation__
---- @wp
-# Document the links __@ti2 in the planning file__
-doc Risk assessment summary ;; Bear Partners LLP, Year 2
-- @wp1 Truck repairs | Vouch large __@wp1b* asset additions__
-- @wp2 Bank debt | Inspect __@wp2b* maturity dates__ and covenants
-- @wp3 Freight sales | Trace __@wp3b* year-end shipping logs__
-- @wp4 Goodwill | Recalculate model at __@wp4b* 11% market rate__
---- @std
-# Same risk lens for __@ti3 private and public audits__
-buckets h=200
-- @s1 ![law-books] Nonissuers (AICPA)
-  - @s1b Study internal and // __@s1c external measures__
-  - @s1d Check all __@s1e* four policy tests__
-- @s2 ![board] Issuers (PCAOB)
-  - @s2b Same core focus on // __@s2c pressure and policies__
-  - @s2d Extra scrutiny on // __@s2e analyst forecasts__
+# What is this business __@ti1 worth today__?
+[left 38]
+image truck-sale 1:1 w=480
+[right]
+list plain
+- @x1 Kodiak Freight Corp. once bought // __@x1b a small trucking company__
+- @x2 It is in the books for __@x2b $6,500,000__, // with goodwill
+- @x3 It brings in __@x3b $1,000,000 a year__, for 10 years
+- @x4 If it is worth less than that, // there is __@x4b=yellow a loss to record__
+--- @two
+# Cash that comes later __@ti2 is worth less today__
+table Discount rate | Worth today | Over $6,500,000?
+- @y1 __@y1b=yellow 7%__, from three years ago | @y2 $7,023,582 | @y3 Yes, so no loss
+- @y4 __@y4b* 10%__, what buyers want now | @y5 ((@y5b=black $6,144,567)) | @y6 __@y6b=yellow* No__
+--- @low
+# A rate that is too low __@ti3=yellow hides a loss__
+columns h=380 max=7000000 $ lines=1
+- @y9 gray Worth at 7% | 7023582
+- @y9 green In the books | 6500000
+- @y9 gray Worth at 10% | 6144567
+eq @y7 $6,500,000 - $6,144,567 | @y8 = a loss of about ((@y8b $355,000))
+text @y9b Rate __@y9b+0.3 too low__, value __@y9c too high__
 ```
 
-Put Kodiak Freight on one map, straight from [ti1] pressure to assertion. [m1] Interest coverage at 3.0 pressures capitalizing repairs or stretching lives, hitting [m1b] classification and [m1c] valuation. [m2] Current ratio at 1.50 pressures classifying a 6-month note as long-term, hitting [m2b] classification. [m3] The revenue bonus pulls January loads into December, hitting [m3b] cutoff and [m3c] occurrence. [m4] And profit pressure keeps an 8% discount rate, hitting [m4b] valuation. [wp] Then document every link [ti2] in the planning workpaper, pairing each sign with a test: [wp1] vouch large [wp1b] asset additions, [wp2] inspect [wp2b] debt maturity dates and covenants, [wp3] trace [wp3b] year-end shipping logs, [wp4] and retest goodwill at [wp4b] 11%. [std] That same risk lens guides [ti3] private and public audits alike. [s1] Under AICPA standards, study [s1b] [s1c] internal and external measures and run [s1d] [s1e] all four policy tests. [s2] Under PCAOB standards for issuers, apply the same focus on [s2b] [s2c] pressure and policies, with added attention to [s2d] [s2e] public analyst forecasts.
+One more estimate. Some years ago, Kodiak bought [x1] [x1b] a small trucking company. [x2] It's in the books for [x2b] $6,500,000, and part of that is goodwill. [x3] It should bring in [x3b] $1 million a year, for ten years. So what's it [ti1] worth today? [x4] Because if that's less than what's in the books, there's [x4b] a loss to record. [two] Cash that comes later is [ti2] worth less today, and the discount rate says how much less. [y1] Kodiak uses [y1b] 7%, the same rate as three years ago. [y2] At 7%, the business is worth about $7 million, [y3] so there's no loss. [y4] But today, a buyer would want [y4b] 10%. [y5] At that rate, it's worth [y5b] about $6.1 million. [y6] And now it [y6b] isn't enough. [low] [y9] Look at the three amounts. What's in the books is in the middle. [y7] At today's rate, there's a loss of [y8] about [y8b] $355,000, and the old rate [ti3] hides it. So remember: [y9b] when the rate is too low, the value is [y9c] too high.
 
-## Reading pressure on one screen (recap)
+## Everything leans the same way (same)
 
 ```screen
-# Measures and policies as signs of risk
+# Put the four __@ti1 side by side__
+table What we found | The risk is in | Profit
+- @aa1 Sales with no miles | @aa1b Revenue: __@aa1c occurrence__ | @aa1d __@aa1d+0.2=yellow* Up__
+- @aa2 Repairs called equipment | @aa2b Repair costs: __@aa2c classification__ | @aa2d __@aa2d+0.2=yellow* Up__
+- @aa3 Trucks that last 9 years | @aa3b Depreciation: __@aa3c accuracy__ | @aa3d __@aa3d+0.2=yellow* Up__
+- @aa4 A rate from 3 years ago | @aa4b Goodwill: __@aa4c valuation__ | @aa4d __@aa4d+0.2=yellow* Up__
+--- @bia
+# Four small things, __@ti2=yellow one direction__
+[left 40]
+image tilted-scale 1:1 w=500
+[right]
+list plain
+- @bb1 Any one of them __@bb1b could be honest__
+- @bb2 All four the same way // may mean __@bb2b* management bias__
+- @bb3 That is __@bb3b not proof of fraud__
+- @bb4 But it is __@bb4b* a higher risk__
+--- @pla
+# So the audit plan __@ti4 changes__
+[left 38]
+image workpaper-review-notes 1:1 w=480
+[right]
+list ticks
+- @cc1 Test __@cc1b more sales__, and more repair bills
+- @cc2 Ask __@cc2b a valuation specialist__ about the rate
+- @cc3 Put __@cc3b* experienced people__ on these accounts
+```
+
+Now put them [ti1] side by side. [aa1] Sales with no miles behind them. [aa1b] That's a risk in revenue, [aa1c] for occurrence, [aa1d] and it pushes profit up. [aa2] Repairs that were called equipment. [aa2b] The cost is in the wrong account. That's [aa2c] classification, [aa2d] and profit goes up. [aa3] A longer life for the trucks. [aa3b] That's [aa3c] accuracy, in depreciation. [aa3d] Up again. [aa4] And an old rate. [aa4b] That's the [aa4c] valuation of goodwill. [aa4d] Up. [bia] So there are four things, [ti2] and they all lean one way. [bb1] Any one of them [bb1b] could be honest. [bb2] But when they all help the same number, the one that the bonus and the bank depend on, that may be [bb2b] management bias. [bb3] It's [bb3b] not proof of fraud. [bb4] But it does mean [bb4b] a higher risk. [pla] So our audit plan [ti4] changes. [cc1] We test [cc1b] more sales, and more repair bills. [cc2] We ask [cc2b] a valuation specialist about that rate. [cc3] And we put [cc3b] experienced people on these accounts.
+
+## What the numbers tell you (recap)
+
+```screen
+# What to watch, and why
 recap
-- @r1 :gauge: Measures | Spot __@z1* pressure__ and odd trends, not grade managers
-- @r2 :compass: Direction | Know which way a ratio __@z2* pushes management__
-- @r3 :activity: Odd trends | Hitting budget every quarter __@z3* demands questions__
-- @r4 :scale: Appropriateness | Notes never save __@z4* a rule GAAP forbids__
-- @r5 :sliders-horizontal: Policy shifts | Demand proof for longer lives and __@z5* estimate changes__
-- @r6 :trending-up: Estimates | A too-low discount rate __@z6* understates impairment__
+- @z1 :target: Measures | Use them to find __@re1* the pressure__, not to grade
+- @z2 :arrow-up-down: Direction | Higher, lower, or later decides __@re2* the test__
+- @z3 :search: Odd results | Ask why, and then __@re3* get evidence__
+- @z4 :landmark: A close call | Look for the cost that __@re4* would break it__
+- @z5 :book-open: Policies | Same and explained __@re5* can still be wrong__
+- @z6 :scale: Estimates | Look for support, and for __@re6* one direction__
 ```
 
-Keep these six rules close whenever you plan an audit. [r1] Read {KPIs|K P I's}, budgets, bonuses, and covenants to spot [z1] pressure and odd trends, not to grade managers. [r2] Check which way a ratio [z2] pushes management so you test the right risk. [r3] When a hub lands right on budget every quarter, treat it as an outlier that [z3] demands questions. [r4] Remember that consistency and clear disclosure never rescue [z4] a rule GAAP forbids. [r5] Demand real proof whenever management stretches asset lives or makes [z5] estimate changes. [r6] And test assumptions against the market, remembering that a discount rate kept too low [z6] understates impairment.
+So, here's what to keep. [z1] Look at what a company is measured by, to find [re1] the pressure, and not to grade anybody. [z2] Ask which way it pushes, because that decides [re2] where the test starts. [z3] When a result looks odd, ask why, and then [re3] get evidence. [z4] When a promise is only just kept, look for [re4] the cost that would break it. [z5] A policy can be the same every year, and explained in the notes, and [re5] still be wrong. [z6] And when you test estimates, look for support, and see if they all lean [re6] one way.
 
 ## Where to go next (outro)
 
-[links] Once you know the scoreboard a company plays for, you know which accounting lines to open first. [next] In the next video, we set materiality for one sensitive item and for an odd year, and see how small mistakes can still change a reader's mind. [date] See you in a minute, or see you tomorrow.
+[links] So on your next audit, find the number that everyone is watching, and watch it, too. [next] In the next video, we'll set materiality for one item that readers care about, and for a year that wasn't normal. [date] Drive safely.

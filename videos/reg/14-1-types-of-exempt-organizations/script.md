@@ -39,7 +39,7 @@ list plain
 - @c3 Its office was exempt // for __@c3b* another reason__
 ```
 
-[ti1] An exempt organization is one that usually [h1] pays [h1b] no income tax on the money that it gets for its purpose. [h2] There are [h2b] many kinds, and the kind decides two things: [h3] what the group can do, and whether [h3b] you can deduct what you give it. Some of them may surprise you. [n0] For more than 70 years, the {NFL|N F L}'s league office [ti2] was one. [n1] It had been [n1w] exempt since 1942. [n2] And in 2015, it told the team owners that it [n2w] would give that up, and file like any taxable business. [n3] Its 32 teams weren't part of that. [n3b] They paid tax on their income. [c0] So exempt doesn't have to mean [ti3] a charity. [c1] Could a fan have deducted a gift to the {NFL|N F L}? [c2] No, [c2b] not as a charitable gift. [c3] The office was exempt for [c3b] another reason, and we'll get to it. [title] In this video, we'll see [two] why exempt and deductible are two questions. Then we'll sort these groups by who each one serves. [three] The public comes first, and [split] some of those are private foundations. Next are [four] a community, or workers, [six] a line of business, [club] and a club, or a campaign. [sort] Then we'll add up what one person can deduct, [forms] and check the annual filing rules.
+[ti1] An exempt organization is one that usually [h1] pays [h1b] no income tax on the money that it gets for its purpose. [h2] There are [h2b] many kinds, and the kind decides two things: [h3] what the group can do, and whether [h3b] you can deduct what you give it. Some of them may surprise you. [n0] For more than 70 years, the {NFL|N F L}'s league office [ti2] was one. [n1] It had been [n1w] exempt since 1942. [n2] And in 2015, it told the team owners that it [n2w] would give that up, and file like any taxable business. [n3] Its 32 teams weren't part of that. [n3b] They paid tax on their income. [c0] So exempt doesn't have to mean [ti3] a charity. [c1] Could a fan have deducted a gift to the {NFL|N F L}? [c2] No, [c2b] not as a charitable gift. [c3] The office was exempt for [c3b] another reason, and we'll get to it. [title] In this video, we'll see [two] why exempt and deductible are two questions. Then we'll sort these groups by who each one serves: [three] the public, [split] through a charity or a foundation, [four] a community, [six] a line of business, [club] and a club, or a campaign. [sort] Then we'll add up what one person can deduct, [forms] and see which return each group files.
 
 ## Two different questions (two)
 
@@ -71,10 +71,10 @@ list plain
 - @u1 The animal rescue opens a cafe, // all year, __@u1b to make money__
 - @u2 Gifts for the animals: __@u2b* not taxed__
 - @u3 Profit from the cafe: __@u3b=yellow* taxed__
-- @u4 It is unrelated business income
+- @u4 This is __@u4b* unrelated business income__
 ```
 
-[po] Polly runs a campground, near a small town. At the town fair, [ti1] six groups ask her for money. [p1] Each of them has a table, [p2] and all six are [p2b] exempt. [p3] So can she deduct [p3b] all six payments? [q0] A payment has [ti2] two sides, so there are two questions. [q1] One is [q1b] about the group. [q2] Is it exempt? [q3] If it is, the income for its purpose usually [q3b] isn't taxed. [q4] The other one is [q4b] about the giver. [q5] Can she deduct it? [q6] That means it [q6b] comes off her own income. The first answer can be yes, and the second one no. [u0] And exempt has a limit. What if a group [ti3] runs another business? [u1] Say that the animal rescue opens a cafe, and runs it all year, [u1b] just to make money. [u2] Gifts for the animals [u2b] still aren't taxed. [u3] But the cafe's profit [u3b] is. [u4] It's called unrelated business income.
+[po] Polly runs a campground, near a small town. At the town fair, [ti1] six groups ask her for money. [p1] Each of them has a table, [p2] and all six are [p2b] exempt. [p3] So can she deduct [p3b] all six payments? [q0] A payment has [ti2] two sides, so there are two questions. [q1] One is [q1b] about the group. [q2] Is it exempt? [q3] If it is, the income for its purpose usually [q3b] isn't taxed. [q4] The other one is [q4b] about the giver. [q5] Can she deduct it? [q6] That means it [q6b] comes off her own income. The first answer can be yes, and the second one no. [u0] And exempt has a limit. What if a group [ti3] runs another business? [u1] Say that the animal rescue opens a cafe, and runs it all year, [u1b] just to make money. [u2] Gifts for the animals [u2b] still aren't taxed. [u3] But the cafe's profit [u3b] is. [u4] The tax rules call that [u4b] unrelated business income.
 
 ## Groups that serve the public (three)
 
@@ -103,9 +103,9 @@ list
 --- @v0
 # In return, there are __@ti3=yellow limits on what it does__
 list ticks
-- @v1 (v@v1+0.8) Lobby for a law, if it is __@v1b not a big part__ of what it does
+- @v1 (v@v1+0.8) Lobby for a law: not __@v1b* a substantial part__ of its work
 - @v2 (x@v2+0.8) Back a candidate: __@v2b=yellow* not even once__
-- @v3 (x@v3+0.8) Give its earnings to __@v3b=yellow* the people who run it__, // beyond fair pay for their work
+- @v3 (x@v3+0.8) Give its earnings to __@v3b=yellow* the people who run it__
 --- @t0
 # For one purpose, a gift is __@ti4=yellow not deductible__
 [left 38]
@@ -117,7 +117,7 @@ list plain
 - @t3 But a gift to it // gives __@t3b=yellow* no deduction__
 ```
 
-Her first table is the animal rescue. [r1] [ti1] It serves [r1b] the public. That's a charity, under Section 501(c)(3). [r2] It has a special rule that it can [r2b] never back a candidate. [r3] And a gift to it is [r3b] deductible. [l0] To be a 501(c)(3), its purpose has to be [ti2] on this list. [l1] Religion, [l2] charity, and [l3] education are the ones that you'd guess. [l4] There's science and literature, [l5] and amateur sports. [l6] Preventing cruelty [l6b] to children or animals is there, so that's the rescue. [l7] And the last one is testing for public safety. [v0] In return, there are [ti3] limits on what it does. [v1] It can lobby for a law, but only if that's [v1b] not a big part of what it does. [v2] It can't back a candidate, [v2b] not even once. [v3] And its earnings can't go to [v3b] the people who run it, beyond fair pay for their work. [t0] Now, there's one trap on that list. [t1] It's testing products for public safety. [t2] A group that does that [t2b] is exempt. [t3] But a gift to it [ti4] gives you [t3b] no deduction.
+Her first table is the animal rescue. [r1] [ti1] It serves [r1b] the public. That's a charity, under Section 501(c)(3). [r2] It has a special rule that it can [r2b] never back a candidate. [r3] And a gift to it is [r3b] deductible. [l0] To be a 501(c)(3), its purpose has to be [ti2] on this list. [l1] Religion, [l2] charity, and [l3] education are the ones that you'd guess. [l4] There's science and literature, [l5] and amateur sports. [l6] Preventing cruelty [l6b] to children or animals is there, so that's the rescue. [l7] And the last one is testing for public safety. [v0] In return, there are [ti3] limits on what it does. [v1] It can lobby for a law, but that can't be [v1b] a substantial part of its work. [v2] It can't back a candidate, [v2b] not even once. [v3] And its earnings can't go to [v3b] the people who run it. They can get fair pay for their work, and no more. [t0] Now, there's one trap on that list. [t1] It's testing products for public safety. [t2] A group that does that [t2b] is exempt. [t3] But a gift to it [ti4] gives you [t3b] no deduction.
 
 ## Charity, or private foundation? (split)
 
@@ -150,19 +150,18 @@ small @g4 Income here is adjusted gross income (AGI)
 table | What it is
 - @w1 The Gates Foundation | __@w1b* A private foundation__
 - @w2 Gates Philanthropy Partners | __@w2b* A public charity__
-text @w3 Private foundations "are required to pay an excise tax // of __@w3b=line 1.39% on net investment income__"
-small Gates Foundation, guide to its financial statements and tax returns, 2025
+small Gates Foundation, guide to its tax returns, 2025
 --- @o0
 # What if the family __@ti5 ran a museum__ instead?
-stack @o1 max=100 Adjusted net income, or minimum investment return if less
-- @o1 green 85 __@o1b* Substantially all (85%)__ ;; For its own museum
+stack @o1 max=100 Its income, or 5% of its investments if that is less
+- @o1 green 85 __@o1b* At least 85%__ ;; Spent on its own museum
 - @o1 gray 15 The rest
 list plain
 - @o2 It can be a __@o2b* private operating foundation__
 - @o3 A gift is deductible like one __@o3b to a public charity__
 ```
 
-At the second table is a family's foundation. It's a 501(c)(3), too, but [ti1] there are two kinds. [a1] One is [a1b] a public charity. [a2] Many people give to it, [a3] or it does the work itself, [a3b] like a church, a school, or a hospital. [a4] The other is [a4b] a private foundation. [a5] One person, family, or company [a5b] usually pays for it. [a6] And mostly, it gives money to other groups. [f0] So which one is [ti2] the Willow Family Foundation? [f1] Does [f1b] one family pay for it? [f1n] If many people did, it could be a public charity. But the Willow family gives nearly all of it. [f2] Does it [f2b] mostly make grants? [f2n] Some foundations run their own programs. But this one gives money to schools. [f3] So it's a private foundation [f3b] that makes grants. [f4] And private foundation is [f4b] the default, until a group shows that it's a public charity. [g0] When one family is in control, there are [ti3] more rules. [g1] There's a tax of [g1b] 1.39% on its net investment income. [g2] Each year, it has to pay out [g2b] about 5% of its investments. [g3] Deals with the family are [g3b] mostly prohibited. [g4] And a cash gift has a lower limit. It's [g4c] 30% of the giver's adjusted gross income, or AGI, where a public charity gets [g4b] 60%. [w0] Here's a real pair. [w1] The Gates Foundation says that it's [w1b] a private foundation. [ti4] Beside it is [w2] Gates Philanthropy Partners, which uses gifts from donors, and that's [w2b] a public charity. [w3] The foundation's own guide has [w3b] that 1.39% tax in it. [o0] Now change one fact. What if the Willow family's foundation [ti5] ran a museum? [o1] If it spends [o1b] substantially all of its adjusted net income, or its minimum investment return if less, directly on the museum, [o2] it can be [o2b] a private operating foundation. [o3] Then a gift to it is deductible under the same limits as a gift [o3b] to a public charity.
+At the second table is a family's foundation. It's a 501(c)(3), too, but [ti1] there are two kinds. [a1] One is [a1b] a public charity. [a2] Many people give to it, [a3] or it does the work itself, [a3b] like a church, a school, or a hospital. [a4] The other is [a4b] a private foundation. [a5] One person, family, or company [a5b] usually pays for it. [a6] And mostly, it gives money to other groups. [f0] So which one is [ti2] the Willow Family Foundation? [f1] Does [f1b] one family pay for it? [f1n] If many people did, it could be a public charity. But the Willow family gives nearly all of it. [f2] Does it [f2b] mostly make grants? [f2n] Some foundations run their own programs. But this one gives money to schools. [f3] So it's a private foundation [f3b] that makes grants. [f4] And private foundation is [f4b] the default, until a group shows that it's a public charity. [g0] When one family is in control, there are [ti3] more rules. [g1] There's a tax of [g1b] 1.39% on its net investment income. [g2] Each year, it has to pay out [g2b] about 5% of its investments. [g3] Deals with the family are [g3b] mostly prohibited. [g4] And a cash gift has a lower limit. It's [g4c] 30% of the giver's adjusted gross income, or AGI, where a public charity gets [g4b] 60%. [w0] Here's a real pair. [w1] The Gates Foundation says that it's [w1b] a private foundation. [ti4] Beside it is [w2] Gates Philanthropy Partners, which uses gifts from donors, and that's [w2b] a public charity. [o0] Now change one fact. What if the Willow family's foundation [ti5] ran a museum? [o1] Take its income for the year, or that 5% of its investments, if that's less. It has to spend [o1b] at least 85% of it on running the museum. [o2] Then it can be [o2b] a private operating foundation. [o3] And a gift to it gets the same, higher limits as a gift [o3b] to a public charity.
 
 ## A community, or workers (four)
 
@@ -193,12 +192,12 @@ small AARP, "About AARP"
 --- @i0
 # Labor and farm groups serve __@ti4 workers and farmers__
 cards h=250
-- @i1 ![strike] __@i1b* A labor union__ ;; For better pay, // and safer work
-- @i2 ![tractor] __@i2b* A farm bureau__ ;; For the farmers // in an area
+- @i1 ![strike] __@i1b* A labor union__ ;; For better pay, // and safer jobs
+- @i2 ![tractor] __@i2b* A farm bureau__ ;; For the farmers // in its area
 text @i3 A gift to one of them is __@i3b=yellow generally not deductible__, either
 ```
 
-Polly's third table is the civic league. It plants trees, and it wants the town to pass a law about the lake. [b1] It serves [ti1] [b1b] the community as a social welfare organization. [b2] Its special rule is that lobbying [b2b] has no limit. [b3] But a gift to it is [b3b] generally not deductible. [d0] The rescue and the league both do good. So [ti2] what's the difference? [d1] A charity can lobby a little, while a social welfare group can do it [d1b] without a limit. [d2] A charity can never back a candidate. A social welfare group can do [d2b] some of that, but it can cost tax. [d3] And here's the price. A gift to the charity is [d3b] deductible. For the league, [d3c] it generally isn't. [d4] And the league still needs [d4b] social welfare as its main activity. [e0] {AARP|A-A-R-P} is [ti3] one of these. [e1] It's a big group for older Americans, [e2] and it says that it's [e2b] "a social welfare organization". [e3] It lobbies [e3b] Congress and the states, and says that groups like it may, when that fits their mission. [i0] Labor and agricultural groups aren't at the fair, and they serve [ti4] workers and farmers. [i1] [i1b] A labor union is one, [i2] and so is [i2b] a farm bureau. [i3] A gift to one of them [i3b] generally isn't deductible, either.
+Polly's third table is the civic league. It plants trees, and it wants the town to pass a law about the lake. [b1] It serves [ti1] [b1b] the community as a social welfare organization. [b2] Its special rule is that lobbying [b2b] has no limit. [b3] But a gift to it is [b3b] generally not deductible. [d0] The rescue and the league both do good. So [ti2] what's the difference? [d1] A charity can lobby a little, while a social welfare group can do it [d1b] without a limit. [d2] A charity can never back a candidate. A social welfare group can do [d2b] some of that, but it can cost tax. [d3] And here's the price. A gift to the charity is [d3b] deductible. For the league, [d3c] it generally isn't. [d4] And the league still needs [d4b] social welfare as its main activity. [e0] {AARP|A-A-R-P} is [ti3] one of these. [e1] It's a big group for older Americans, [e2] and it says that it's [e2b] "a social welfare organization". [e3] It lobbies [e3b] Congress and the states, and says that groups like it may, when that fits their mission. [i0] Labor and agricultural groups aren't at the fair, and they serve [ti4] workers and farmers. [i1] [i1b] A labor union works for better pay and safer jobs, [i2] and [i2b] a farm bureau works for the farmers in its area. [i3] A gift to one of them [i3b] generally isn't deductible, either.
 
 ## A line of business (six)
 
@@ -276,68 +275,77 @@ table | Paid | Gift
 - @ab Animal rescue, 501(c)(3) | $400 | __@ab2* $400__
 - @ac Willow Family Foundation, 501(c)(3) | $200 | __@ac2* $200__
 - (total) @ah Charitable gifts | $600 | ((@ah1 $600))
-text @ah3 A 501(c)(3) can be __@ah4 a charity, or a foundation__
+text @ah3 A private foundation is __@ah4 a 501(c)(3), too__
 --- @aj
-# And one of the others is __@ti5 a business expense__
-table | Paid | Gift | Expense
-- @ad Civic league | $50 | 0 | 0
-- @ae Chamber of commerce | $300 | 0 | __@ae2* $270__
-- @af Rowing club | $150 | 0 | 0
-- @ag Campaign (Section 527) | $100 | 0 | 0
-- (total) @ai Total | $600 | 0 | ((@ah2 $270))
+# One of the other four is __@ti5 a business expense__
+table | Paid | Business expense
+- @ad Civic league | $50 | __@ad2=yellow 0__
+- @ae Chamber of commerce | $300 | __@ae2* $270__
+- @af Rowing club | $150 | __@af2=yellow 0__
+- @ag Campaign for mayor | $100 | __@ag2=yellow 0__
+- (total) @ai Total | $600 | ((@ah2 $270))
 --- @ba
 # For __@ti3=yellow $330__, she gets no deduction
-stack @ba max=1200 All six are exempt, and she paid $1,200
+stack @ba max=1200 She paid __@ba1 $1,200__ in all
 - @bb green 600 __@bb1 $600__ ;; Charitable gifts
 - @bc gray 270 __@bc1 $270__ ;; Business expense
 - @bd (hatch) 330 __@bd1=yellow $330__ ;; No deduction
-text @be The gifts still have to meet __@be1 her own limits__
+text @be The gifts still have to fit __@be1 the limits on her own return__
 --- @ca
 # Some gifts count __@ti4 outside 501(c)(3)__, too
 cards h=220
 - @cb ![statehouse] __@cb1* Her state, or city__ ;; For the public, // like a library
 - @cc ![shield] __@cc1* A veterans' group__ ;; Such as a // veterans' post
-- @cd ![family] __@cd1=yellow* One family in need__ ;; Not deductible: // it helps one family
+- @cd ![family] __@cd1=yellow* One family in need__ ;; Not deductible
 ```
 
-So let's return to Polly's [ti1] $1,200 [s1] [s1b] at the fair. [s2] Which payments are [s2b] charitable gifts, [s3] and which are [s3b] a business expense? [aa] Ask who each group serves. [ab] The rescue gives [ab2] $400, [ac] and the 501(c)(3) foundation adds [ac2] $200. [ah] [ti2] Charitable gifts total [ah1] $600; [ah3] it needn't be [ah4] a public charity. [aj] The other four aren't charitable. [ad] Civic league: zero. [ae] Chamber: [ae2] $270 [ti5] business expense. [af] Rowing club [ag] and campaign: zero. [ai] That's [ah2] $270. [ba] All six are exempt, [bb] yet [bb1] $600 is a gift, [bc] [bc1] $270 an expense, [bd] and [bd1] [ti3] $330 gets nothing. [be] Gifts still face [be1] her own limits. [ca] [ti4] Some gifts outside 501(c)(3) count, too: [cb] [cb1] a state or city for a public purpose, [cc] or [cc1] a veterans' group. [cd] Money for [cd1] one family in need isn't deductible.
+So let's go back to Polly. [s1] She gave something [s1b] at every table, [ti1] $1,200 in all. [s2] Which payments are [s2b] charitable gifts, [s3] and which are [s3b] a business expense? [aa] Start with the two groups under 501(c)(3). [ab] She gave the animal rescue [ab2] $400, [ac] and the Willow Family Foundation [ac2] $200. [ah] Both [ti2] are charitable gifts, so that's [ah1] $600. [ah3] Remember, a private foundation is [ah4] a 501(c)(3), too. [aj] The other four payments aren't charitable gifts. [ad] For the civic league, she deducts [ad2] nothing. [ae] The dues to the chamber of commerce are [ti5] a business expense, [ae2] $270 of them. [af] For the rowing club, [af2] nothing, [ag] and for the campaign, [ag2] nothing. [ai] So out of these four, she deducts [ah2] $270. [ba] Now take all [ba1] $1,200 together. [bb] She has [bb1] $600 of charitable gifts, [bc] and [bc1] $270 of business expense. [bd] For the other [bd1] $330, [ti3] she gets no deduction at all. [be] And her gifts still have to fit [be1] the limits on her own return. [ca] One more thing. Some gifts count [ti4] outside 501(c)(3), too. [cb] Polly could give to [cb1] her state or her city, for something public, like a library. [cc] Or she could give to [cc1] a veterans' group. [cd] But money for [cd1] one family in need isn't deductible. It helps that family, not the public.
 
-## Annual returns and revocation (forms)
+## The return that each group files (forms)
 
 ```screen
-# Which __@ti1 annual return__ does each group file?
-table Exempt organization | Form
-- @fm1 Gross receipts of __@fm1b $200,000+__ or assets of __@fm1c $500,000+__ | @fm1 __@fm1d* Form 990__
-- @fm2 Receipts under $200,000 and assets under $500,000 | @fm2 __@fm2b* Form 990-EZ__
-- @fm3 Gross receipts normally __@fm3b $50,000 or less__ | @fm3 __@fm3c* Form 990-N__
-- @fm4 Every __@fm4b private foundation__, any size | @fm4 __@fm4c* Form 990-PF__
-text @fm5 Churches are exempt; __@fm5b* Form 990-T__ reports $1,000+ unrelated business income
+# Exempt groups still __@ti1* file a return__
+[left 38]
+image tax-return 1:1 w=460
+[right]
+list plain
+- @fa It shows __@fa1 where the money came from__, // and where it went
+- @fb Most groups file one __@fb1 every year__
+- @fc Churches __@fc1=yellow* do not have to__
+--- @fm0
+# Which form? It depends __@ti3 on the size__
+table The group | Its form
+- @fm1 Normally takes in __@fm1b $50,000 or less__ | @fm1c __@fm1d* Form 990-N__, a short notice
+- @fm2 Takes in __@fm2b less than $200,000__, // and has __@fm2x less than $500,000__ of assets | @fm2c __@fm2d* Form 990-EZ__
+- @fm3 Any __@fm3b larger__ group | @fm3c __@fm3d* Form 990__
+- @fm4 A __@fm4b private foundation__, of any size | @fm4c __@fm4d* Form 990-PF__
 --- @rv
-# Miss __@ti2=yellow three years__, and status is gone
+# Miss __@ti2=yellow three years__, and the exemption is gone
 [left 38]
 image calendar 1:1 w=460
 [right]
 list plain
-- @rv1 Due the __@rv1b* 15th day of the 5th month__ // after year end (May 15)
-- @rv2 Fail to file for __@rv2b=yellow* 3 consecutive years__: // __@rv2c=yellow* automatic revocation__
+- @rv1 Due on the __@rv1b* 15th day of the 5th month__ // after the year ends
+- @rv0 For a calendar year, __@rv0b May 15__
+- @rv2 No return for __@rv2b=yellow* 3 years in a row__: // the exemption ends __@rv2c=yellow* by itself__
 ```
 
-Also know which [ti1] annual return each group files. [fm1] Gross receipts of [fm1b] $200,000 or more, or assets of [fm1c] $500,000 or more, require [fm1d] Form 990. [fm2] Below both, file [fm2b] Form 990-EZ, [fm3] or if receipts are normally [fm3b] $50,000 or less, [fm3c] Form 990-N. [fm4] Every [fm4b] private foundation files [fm4c] Form 990-PF, any size. [fm5] Churches don't file, and [fm5b] Form 990-T reports $1,000 or more of gross unrelated business income. [rv] [rv1] Returns are due the [rv1b] 15th day of the 5th month after year end, May 15 for calendar years. [rv2] Miss [rv2b] [ti2] three consecutive years, and status faces [rv2c] automatic revocation.
+Being exempt doesn't mean no paperwork. These groups still [ti1] file a return with the IRS. [fa] It shows [fa1] where their money came from, and where it went. [fb] Most of them file one [fb1] every year. [fc] Churches [fc1] don't have to. [fm0] Which form is it? That depends [ti3] on the size. [fm1] A very small group, one that normally takes in [fm1b] $50,000 or less, [fm1c] sends only a short notice online, called [fm1d] Form 990-N. [fm2] A group that takes in [fm2b] less than $200,000, and has [fm2x] less than $500,000 of assets, [fm2c] can file [fm2d] Form 990-EZ. [fm3] Any [fm3b] larger group [fm3c] files the full [fm3d] Form 990. [fm4] But [fm4b] a private foundation, even a tiny one, [fm4c] always files [fm4d] Form 990-PF. [rv] When is it due? [rv1] On the [rv1b] 15th day of the fifth month after the year ends. [rv0] For a calendar year, that's [rv0b] May 15. [rv2] And don't forget it. If a group files nothing for [ti2] [rv2b] three years in a row, it loses its exemption [rv2c] automatically.
 
 ## Sort them by who they serve (recap)
 
 ```screen
-# Ask __@ti1 who it serves__, then ask about the giver
+# Ask __@ti1 who it serves__, then ask __@ti2 about the giver__
 recap
-- @ra :paw-print: Public charity | 501(c)(3): deductible, __@rab* higher limit__
-- @rb :landmark: Private foundation | 501(c)(3): deductible, __@rbb* lower limit__
-- @rc :megaphone: Civic league | __@rcb* Lobbies freely__, // generally no deduction
-- @rd :store: Business league | __@rdb* Dues can be an expense__
-- @re :sailboat: Union or social club | __@reb=yellow* Generally no deduction__
-- @rf :vote: Campaign (527) | __@rfb=yellow No deduction__
+- @ra :paw-print: Public charity | Deductible, with __@rab* the higher limit__
+- @rb :landmark: Private foundation | Deductible, with __@rbb* a lower limit__
+- @rc :megaphone: Civic league | __@rcb* Lobbies freely__, but generally no deduction
+- @rd :store: Business league | No gift, but __@rdb* dues can be an expense__
+- @re :sailboat: Union, or social club | __@reb=yellow* Generally no deduction__
+- @rf :vote: Campaign (Section 527) | __@rfb=yellow No deduction__
 ```
 
-First, ask [ti1] who it serves. [ra] A public charity gives [rab] the higher limit; [rb] a private foundation usually has [rbb] the lower one. [rc] A civic league [rcb] lobbies freely, generally with no deduction. [rd] Business league [rdb] dues can be an expense. [re] Unions and clubs give [reb] generally no deduction, [rf] and campaigns give [rfb] none.
+Here's all of it on one screen. First ask [ti1] who the group serves, and then ask [ti2] about the giver. [ra] A gift to a public charity is deductible, with [rab] the higher limit. [rb] So is a gift to a private foundation, usually with [rbb] a lower one. [rc] A civic league [rcb] can lobby freely, but a gift to it generally isn't deductible. [rd] For a business league, [rdb] dues can be a business expense. [re] For a union or a social club, there's [reb] generally no deduction, [rf] and for a campaign, there's [rfb] none.
 
 ## Where to go next (outro)
 

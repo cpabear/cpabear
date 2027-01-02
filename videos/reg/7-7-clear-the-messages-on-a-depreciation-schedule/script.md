@@ -110,7 +110,7 @@ list plain
 --- @dc
 # The builder's invoice has __@ti2 the answer__
 doc Builder's invoice ;; Bram's cider house, May 2026
-- @d1 Extension: foundation | $30,000
+- @d1 __@d0 Extension__: foundation | $30,000
 - @d2 Extension: outside walls | 52,000
 - @d3 Extension: roof | 35,000
 - (total) @d4 Total due | $117,000
@@ -135,7 +135,7 @@ table The extension | Draft | Correct
 - @e3 Deduction for 2026 | ((@e3b=black $117,000)) | $1,878
 ```
 
-Message 2 asks if this work is [ti1] inside the building. [m1] The draft calls it qualified improvement property, or [m1b] {QIP|Q I P}. [m2] That's work [m2b] inside a building that's already in use, [m3] and it takes [m3b] 100% bonus. [dc] So what does [ti2] the builder's invoice say? [d1] A foundation, [d2] outside walls, [d3] and a roof, [d4] for $117,000. [d5] That isn't work inside. It makes the building [d5b] bigger. [sp] And that's the line to remember. [s1] New walls and lights inside [s1b] are [s1c] 15-year property, with bonus. [s2] A bigger building is [ti3] part of the building. [s2b] So it takes [s2c] 39 years, straight-line, [s3] with [s3b] no bonus and no Section 179. [s4] The special rule for factory buildings doesn't help, because Bram [s4b] sells his cider in the building where he makes it. [eq] It starts in the middle of May, [e1] so the first year's rate is only 1.605%. [e2] That's [e2b] $1,878. [e3] The draft had [e3b] all $117,000, so [ti4] that's a small number.
+Message 2 asks if this work is [ti1] inside the building. [m1] The draft calls it qualified improvement property, or [m1b] {QIP|Q I P}. [m2] That's work [m2b] inside a building that's already in use, [m3] and it takes [m3b] 100% bonus. [dc] So what does [ti2] the builder's invoice say? [d1] A foundation, [d2] outside walls, [d3] and a roof, [d4] for $117,000. [d0] And every line says "extension." [d5] That isn't work inside. It makes the building [d5b] bigger. [sp] And that's the line to remember. [s1] New walls and lights inside [s1b] are [s1c] 15-year property, with bonus. [s2] A bigger building is [ti3] part of the building. [s2b] So it takes [s2c] 39 years, straight-line, [s3] with [s3b] no bonus and no Section 179. [s4] The special rule for factory buildings doesn't help, because Bram [s4b] sells his cider in the building where he makes it. [eq] It starts in the middle of May, [e1] so the first year's rate is only 1.605%. [e2] That's [e2b] $1,878. [e3] The draft had [e3b] all $117,000, so [ti4] that's a small number.
 
 ## The drive to work (use)
 
@@ -156,6 +156,7 @@ stack max=15000 The mileage log
 - @p2 dark 4800 __@p2b 4,800__ ;; Home to the // cider house
 - @p3 gray 3000 __@p3b 3,000__ ;; His own trips
 text @cm Bram counted the drive to work, but __@cm2=yellow* commuting is personal__
+eq @bu 7,200 ÷ 15,000 = ((@bu2 48%))
 --- @fk
 # Is __@ti3 48%__ enough?
 stairs
@@ -170,7 +171,7 @@ table Pickup truck | Draft | Correct
 small @c2 10% is the first-year straight-line rate over 5 years: half a year
 ```
 
-Message 3 is about [pk] the pickup. Is [ti1] 80% business use right, [ev] and is there [ev2] written evidence? [lg] There is. Bram keeps [lg2] a log of every trip. [st] In 2026, he drove [ti2] 15,000 miles. [p1] He drove [p1b] 7,200 for deliveries and supplies. [p2] Then [p2b] 4,800 between his home and the cider house, [p3] and [p3b] 3,000 on his own trips. [cm] Bram had counted the drive to work. But that's commuting, and [cm2] commuting is personal. [fk] So business use is 7,200 out of 15,000, or [ti3] 48%. [f1] Is it used for the business? Yes. [f2] Is that [f2b] more than half? [f3] No. So there's no bonus and no Section 179, only [f3b] straight-line over 5 years. [ca] Take the cost, [c1] times 48%, [c2] times 10% for the first year, [c3] and you get [c3b] $2,304. [c4] The draft had [c4b] $38,400, so he keeps [ti4] a very small part of it.
+Message 3 is about [pk] the pickup. Is [ti1] 80% business use right, [ev] and is there [ev2] written evidence? [lg] There is. Bram keeps [lg2] a log of every trip. [st] In 2026, he drove [ti2] 15,000 miles. [p1] He drove [p1b] 7,200 for deliveries and supplies. [p2] Then [p2b] 4,800 between his home and the cider house, [p3] and [p3b] 3,000 on his own trips. [cm] Bram had counted the drive to work. But that's commuting, and [cm2] commuting is personal. [bu] So business use is 7,200 out of 15,000, or [bu2] 48%. [fk] Is [ti3] 48% enough? [f1] Is it used for the business? Yes. [f2] Is that [f2b] more than half? [f3] No. So there's no bonus and no Section 179, only [f3b] straight-line over 5 years. [ca] Take the cost, [c1] times 48%, [c2] times 10% for the first year, [c3] and you get [c3b] $2,304. [c4] The draft had [c4b] $38,400, so he keeps [ti4] a very small part of it.
 
 ## Where did the old press go? (trade)
 
@@ -204,14 +205,14 @@ text @s3 A tax-free exchange is __@s3b=yellow only for real property__ now
 table The old press |
 - @g1 Sold for | $18,000
 - @g2 Cost | $40,000
-- @g2a Prior depreciation, 2023 to 2025 | (22,508)
+- @g2a Prior depreciation, 2023 to 2025 | ((@g2c=black (22,508)))
 - @g2b 2026 depreciation, half a year | (2,498)
 - @g3 Adjusted basis | ((@g3b=black 14,994))
 - (total) @g4 Gain: ordinary income | ((@g4b $3,006))
 small @g5 Depreciation recapture rules are tested in TCP
 ```
 
-Message 4 asks if the old press is [ti1] still in use. [o1] It takes [o1b] a full year of depreciation. [o2] But this year, Bram bought [o2b] a new one. [in] So where's the old one? The dealer's invoice says he [ti2] traded it in. [i1] The new press was [i1b] $70,000. [i2] The dealer took the old one for [i2b] $18,000. [i3] So Bram paid [i3b] $52,000 in cash, [i4] and that's all the draft has. [tw] But a trade-in like this is [ti3] a sale and a purchase. [s1] He sold the old press for [s1b] $18,000. [s2] And he bought a new one, with cash and a press that are worth [s2b] $70,000 together. [s3] A tax-free exchange is [s3b] only for real property now. [n1] So the new press takes bonus on [n1b] all $70,000, [n2] and the old one gets half a year, [n2b] $2,498. [gn] Then report the sale on [ti5] Form 4797. [g1] He got $18,000. [g2] The press cost $40,000. [g2a] Subtract $22,508 of prior 7-year depreciation from 2023 to 2025, [g2b] plus $2,498 for this half year, [g3] and that leaves [g3b] $14,994. [g4] So he has a gain of [g4b] $3,006, taxed as ordinary income under depreciation recapture, [g5] which TCP tests in detail.
+Message 4 asks if the old press is [ti1] still in use. [o1] It takes [o1b] a full year of depreciation. [o2] But this year, Bram bought [o2b] a new one. [in] So where's the old one? The dealer's invoice says he [ti2] traded it in. [i1] The new press was [i1b] $70,000. [i2] The dealer took the old one for [i2b] $18,000. [i3] So Bram paid [i3b] $52,000 in cash, [i4] and that's all the draft has. [tw] But a trade-in like this is [ti3] a sale and a purchase. [s1] He sold the old press for [s1b] $18,000. [s2] And he bought a new one, with cash and a press that are worth [s2b] $70,000 together. [s3] A tax-free exchange is [s3b] only for real property now. [n1] So the new press takes bonus on [n1b] all $70,000, [n2] and the old one gets half a year, [n2b] $2,498. [gn] Then report the sale on [ti5] Form 4797. [g1] He got $18,000. [g2] The press cost $40,000. [g2a] Subtract [g2c] $22,508 of 7-year depreciation from 2023 to 2025, [g2b] plus $2,498 for this half year, [g3] and that leaves [g3b] $14,994. [g4] So he has a gain of [g4b] $3,006, taxed as ordinary income under depreciation recapture, [g5] which TCP tests in detail.
 
 ## The wrong line, and a right number (fence)
 

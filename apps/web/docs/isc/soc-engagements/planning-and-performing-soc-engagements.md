@@ -433,6 +433,8 @@ Service organization management prepares the system description and gives the se
 
 Notice the pattern. A SOC 1® description must **fairly present** the system; a SOC 2® description must be **presented in accordance with the description criteria**. Type 1 assertions stop at design; Type 2 assertions add operating effectiveness. A SOC 3® report has no detailed description, so its assertion is a single statement about the effectiveness of controls over a period.
 
+**Example:** An assertion reads, "The description is presented in accordance with the description criteria as of September 30, Year 2." The words "in accordance with the description criteria" belong to SOC 2®, and "as of" a single date belongs to Type 1. So this is a SOC 2® Type 1 engagement, and a reader learns nothing from it about whether the controls worked during the rest of the year. If management says that every word is true but will not sign, its oral assurance does not take the place of the assertion, and neither does a qualified opinion. The precondition is not met.
+
 <MultipleChoice id="MCQ-ISC-00616">
 
 Bear Co.'s management asserts that, as of June 30, Year 2, the description presents its system in accordance with the description criteria and the controls were suitably designed to achieve its service commitments and system requirements based on the applicable trust services criteria. For which of the following engagements is this assertion written?
@@ -492,6 +494,10 @@ Management's written assertion is one of several conditions the service auditor 
 If a condition is not met, the service auditor explains what is missing and declines unless management fixes it.
 
 **Example:** **Bear Co.** asks Honeycomb & Hollow LLP for a SOC 1® report but wants it to cover only the printing of paper paychecks, which few of its employers use, and to leave out payroll calculation, tax withholding, and direct deposit. A report that narrow would tell user auditors almost nothing about the services that drive their clients' payroll expense, so Honeycomb & Hollow should decline unless Bear Co. broadens the scope.
+
+The criteria can be the obstacle too. Suppose that Polar Inc. wants its controls measured against a checklist of its own, and will not let anyone outside the company see it. Readers of the report could not know what "effective" means, so the criteria are not available to them, whatever the checklist says. Polar Inc. has to use criteria that readers can get, such as the Trust Services Criteria, or the service auditor turns the engagement down.
+
+Once the conditions are met, the service auditor and the client put the terms in writing, usually in an **engagement letter**. It states the objective and scope of the engagement, the criteria, the responsibilities of the service auditor and of management (including management's agreement to provide written representations at the end), and the inherent limitations of an examination. Agreeing on these points before the work starts prevents an argument later about what the report was supposed to cover.
 
 <MultipleChoice id="MCQ-ISC-00618">
 
@@ -597,6 +603,8 @@ The firm also documents its understanding with the client: the objectives of the
 
 **Example:** Honeycomb & Hollow LLP performs a readiness assessment for **Polar Inc.** and finds that new employees receive access without any documented approval (criterion CC6.2). It recommends an approval step. Polar's security director, who oversees the assessment, decides on a ticket-based approval, and Polar's engineers build it. Honeycomb & Hollow can then perform the examination. Had the firm configured the approval workflow itself, it would be examining its own work, and its independence would be impaired.
 
+Two shortcuts do not help. A different team in the same firm could not perform the examination, because independence is judged for the firm as a whole. And telling the report's readers what the firm built does not restore it. The person who oversees the service also has to be a real choice: Polar's security director can judge whether a recommendation makes sense, while a new assistant with no background in security cannot. That person does not need to be able to do the firm's work, only to understand it well enough to evaluate it.
+
 <MultipleChoice id="MCQ-ISC-00622">
 
 In a readiness assessment against the Trust Services Criteria, Honeycomb & Hollow LLP finds that no one at Kodiak Corp. reviews changes to firewall rules. The firm will perform Kodiak's first SOC 2® Type 2 examination next year. Which of the following arrangements for closing the gap would allow the firm to remain independent?
@@ -645,6 +653,14 @@ In a SOC engagement, materiality relates to the **subject matter**, meaning the 
 | **Quantitative factors** | Tolerable rates of deviation in tests of operating effectiveness; the volume and dollar value of transactions affected | Tolerable rates of deviation in tests of operating effectiveness |
 
 Qualitative judgment can make a small number decisive. A single instance of an administrator account left active after its owner left might be material in a SOC 2® engagement even though no dollar amount is involved.
+
+**Example:** **Polar Inc.** encrypts every file before it sends the file to anyone outside the company. In a SOC 2® Type 2 examination, the service auditor tests 50 such files against a tolerable deviation rate of 5%.
+
+- **Count:** 49 files were encrypted and 1 was not, a rate of 2% (1 of 50), which is under the 5% that the service auditor could accept.
+- **What it was:** the one file held a customer's payroll, with the bank account of every employee, and somebody in a hurry had skipped the step on purpose.
+- **Conclusion:** by the count alone, the control passes. But the data is sensitive, the people it could hurt are many, and the deviation was intentional. So the service auditor may judge this one deviation **material**, even if nobody else ever opened the file.
+
+Either way, the deviation is listed with the results of the tests.
 
 <MultipleChoice id="MCQ-ISC-00623">
 
@@ -799,6 +815,8 @@ Management chooses one of two ways to present each subservice organization:
 The inclusive method gives users one report that covers the whole chain, but it requires the subservice organization to cooperate: to allow testing, to provide an assertion, and to accept the service auditor's access. Large providers such as major cloud hosts rarely agree, so the **carve-out method** is far more common in practice. Users of a carve-out report then obtain assurance about the subservice organization separately, usually from its own SOC report. The inclusive method is most practical when the subservice organization is closely related to the service organization, such as another member of the same corporate group, and agrees to take part.
 
 **Example:** If **Bear Co.** carves out **Kingfisher Industries**, Bear Co.'s description identifies Kingfisher, describes the hosting services it provides, and lists the CSOCs it assumes Kingfisher performs, such as restricting physical access to the data center and protecting servers against fire and power loss. The service auditor does not test those controls. It does test Bear Co.'s own controls over Kingfisher, such as Bear Co.'s annual review of Kingfisher's SOC 2® report.
+
+Bear Co.'s review also has to look at dates. If Kingfisher's Type 2 report ends on September 30 and Bear Co.'s period runs to December 31, three months are not covered. Bear Co. can ask Kingfisher's management for a **bridge letter**, which says whether anything important has changed since the report's period ended. Nobody has examined that statement, so it is weaker evidence than the report, and the longer the gap, the less it is worth. [Monitoring a Subservice Organization](./the-system-description.md#monitoring-a-subservice-organization) describes what else Bear Co. can do, such as visit the data center or meet regularly with the people who run it.
 
 ```drawing
 id: FIG-ISC-00129
@@ -991,6 +1009,10 @@ The **system description** is management's account of the system: the services, 
 
 Typical CUECs include managing the user entity's own user accounts in the service organization's application, notifying the service organization promptly when an authorized user leaves, reviewing and reconciling output reports, and keeping the devices used to reach the system secure.
 
+Although the service auditor does not test CUECs, it does evaluate the list itself. The list should be complete, accurately described, and relevant. Suppose Polar Inc. starts to send each customer a monthly list of the people who can open its books. That control works only if somebody at the customer reads the list, so reading it is a CUEC, and a description that leaves it out is incomplete. The opposite mistake is a "CUEC" that tells customers to watch Polar Inc.'s servers for break-ins. Only Polar Inc. can do that, and a service organization cannot hand its own controls to its customers by adding them to a list. Nor is every customer duty a CUEC: paying the bill and entering accurate data are user entity responsibilities, and the test is whether the commitments or objectives would fail without the customer's control.
+
+A customer that receives the report works through the list one line at a time: who performs this control here, and what evidence shows it? A line that nobody can answer is a gap to close.
+
 **Example:** **Illini Entertainment** uses **Polar Inc.**'s cloud accounting platform. Polar Inc.'s SOC 2® report lists a CUEC: user entities are responsible for removing access for their own employees who leave. If Illini Entertainment never removes departed employees' accounts, the resulting gap is Illini Entertainment's, not Polar Inc.'s, and Polar Inc.'s report does not cover it. The [Reporting on SOC Engagements](./reporting-on-soc-engagements.md) chapter describes how CUECs appear in the report.
 
 ```drawing
@@ -1068,6 +1090,8 @@ The common criteria on communication (CC2.2 for internal communication and CC2.3
 | **Contractual notification procedures** | Procedures in customer agreements for reporting failures in either direction |
 | **Published policies and notices** | Documents that tell personnel and customers where and how to report |
 
+Each mechanism is for a different kind of problem, so most companies need several. And a report has two places to go: to somebody who fixes the problem, and into the record. Suppose that a client of **Bear Co.** cannot open the portal and calls the service line, and operations has it working again by lunchtime. The client is satisfied, but if nobody enters the outage in the incident log, a system description that is written from the log will leave it out. That is why the service auditor follows a sample of reports to the end, and compares the log with [other records](./the-system-description.md#records-that-reveal-incidents-and-changes), such as credits paid to clients.
+
 <MultipleChoice id="MCQ-ISC-00636">
 
 Polar Inc.'s SOC 2® description states that customers report outages and suspected security problems through its help desk portal, which routes each report to the right team for resolution. Which of the following procedures would give the service auditor the best evidence that reports received through the portal reach the right people and are resolved?
@@ -1124,6 +1148,31 @@ Ordinary channels can fail exactly when they matter most. An employee who sees a
 A separate line works only if it really is separate. Reports should reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, either directly or through an outside hotline provider; people inside and outside the organization must know the line exists; and they must trust that using it will not bring retaliation. To understand the mechanism, the service auditor inspects the policy and the places the line is communicated (the employee handbook, training, the website for external users), asks who receives reports and how they are escalated, and inspects the log of reports received through the line and what was done about each.
 
 **Example:** **Polar Inc.**'s staff report security concerns to their team leads. Polar also contracts with a hotline provider that takes anonymous reports by phone and web form and sends each one directly to the chair of Polar's audit committee. The hotline is the separate line: it still works if a team lead is the problem.
+
+**A case for the second line:** At **Bear Co.**, a shift supervisor must review each pay run before signing it. A night clerk sees the supervisor sign without looking, and the poster on the wall says to report problems to the shift supervisor. A hotline run by an outside company takes the clerk's call, without a name, and sends it to the chair of the audit committee, so it passes neither the supervisor nor the supervisor's manager.
+
+```drawing
+id: FIG-ISC-00813
+# The hotline goes around both bosses
+text: A night clerk's report has two possible paths. The ordinary one runs through the supervisor and the supervisor's manager, who are the people that the report is about. The other goes to an outside hotline and from there to the chair of the audit committee.
+slide: isc/11.9/round/2
+svg h=590
+<picture name="brown-clerk" x="160" y="490" width="160" height="160" /><text x="160" y="540" text-anchor="middle" font-weight="500">Night clerk</text>
+<road y="425" from="265" to="485" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="panda-manager" x="590" y="490" width="160" height="160" /></g><text class="ax" x="590" y="540" text-anchor="middle">Supervisor</text>
+<road y="425" from="695" to="915" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="boss" x="1020" y="490" width="160" height="160" /></g><text class="ax" x="1020" y="540" text-anchor="middle">Manager</text>
+<road curve="180 325 210 190 400 100 690 96" class="green" />
+<picture name="phone-tower" x="810" y="160" width="150" height="150" /><text x="810" y="212" text-anchor="middle" font-weight="500">Outside hotline</text>
+<road curve="930 96 1110 96 1260 110 1370 190" class="green" />
+<picture name="board" x="1480" y="340" width="180" height="180" /><text x="1480" y="392" text-anchor="middle" font-weight="500">Audit committee's chair</text>
+[phone]
+table Who hears the report? | <Ordinary line | <Hotline
+- First | <Supervisor | <Outside company
+- Then | <Manager | <__Audit chair__
+```
+
+The line does not have to be a telephone. Ask of any channel who reads the report first. A box for notes is not separate when the supervisor holds the key, and neither is an email address that sends each message back to the writer's own supervisor. A web form that takes reports without a name and delivers them to the chief compliance officer is.
 
 <MultipleChoice id="MCQ-ISC-00638">
 
@@ -1236,6 +1285,8 @@ The service auditor must obtain **written representations** from service organiz
 Under the inclusive method, the service auditor obtains the same representations from **subservice organization management** as well.
 
 If management refuses to provide requested representations, the service auditor discusses the matter with management, reconsiders management's integrity and the reliability of other evidence, and takes appropriate action. The refusal is a **scope limitation**. It usually rules out an unmodified opinion, and depending on which representations are missing, it can lead to a qualified opinion, a **disclaimer**, or **withdrawal** from the engagement.
+
+**Example:** **Polar Inc.**'s period ends on December 31. On the day of the report, its management crosses out the representation that it has disclosed important events since then, because "that is next year's business." It is not. A break-in that comes to light in January may have started in the fall, and then it bears on the year that the report covers. The service auditor asks why management will not sign, and then asks whether the other things that management has said can still be trusted.
 
 <MultipleChoice id="MCQ-ISC-00641">
 

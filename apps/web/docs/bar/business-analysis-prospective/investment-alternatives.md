@@ -318,6 +318,25 @@ timeline 0..4
 
 </MultipleChoice>
 
+### Which Cash Flows Count {/* #which-cash-flows-count */}
+
+<Picture name="machine-comes-back" />
+
+One test settles most questions about what belongs in an NPV. Ask what happens to the cash if the company says yes, then ask what happens if it says no, and count only the difference. A feasibility study that is already paid for costs the same either way, so it is a sunk cost and stays out. So does a manager's salary that the company will pay whatever it decides. Rent that the company would lose by using its own building for the project is an **opportunity cost**, and it counts, because saying yes ends it.
+
+Two items often go wrong:
+
+- **Interest stays out.** If the company borrows to pay for the project, leave the interest and the loan payments out of the cash flows. The discount rate is the company's cost of capital, which already covers what lenders and shareholders require. Subtracting interest as well would charge for the money twice.
+- **The sale of an old asset counts after tax.** The cash from the sale is the price. The asset's tax basis is not cash, but it decides the tax. A price above the basis is a gain that is taxed, and a price below it is a loss that saves tax.
+
+| Kodiak Partners sells an old machine for \$24,000 | Tax basis of \$10,000 | Tax basis of \$40,000 |
+|---|--:|--:|
+| Gain or (loss) | \$14,000 | (\$16,000) |
+| Tax (paid) or saved at 25% | (\$3,500) | \$4,000 |
+| **Cash that Kodiak keeps** | **\$20,500** | **\$28,000** |
+
+The buyer pays the same price in both cases. Kodiak comes out ahead when the basis is higher, because the loss reduces its tax bill.
+
 ### Tax Depreciation and the Timing of Tax Savings {/* #tax-depreciation-and-the-timing-of-tax-savings */}
 
 <Picture name="tax-return" />
@@ -397,6 +416,27 @@ table Year | Tax saved | Worth today
 
 </MultipleChoice>
 
+### A Whole Project from Start to Finish {/* #a-whole-project-from-start-to-finish */}
+
+<Picture name="worker-and-machine" />
+
+**Example (Bear Co.):** Bear Co. is considering a machine that costs \$150,000 installed and will last three years. Last year it paid \$8,000 for a study of the idea. The machine needs \$12,000 of extra inventory, which Bear will use up at the end of Year 3. It would add \$110,000 a year of cash revenue and \$34,000 of cash costs. Tax depreciation is \$50,000 a year, and Bear expects to sell the machine for \$10,000 at the end, when its tax basis is zero. The tax rate is 25%, and the required return is 10%.
+
+- **Today:** \$150,000 + \$12,000 = **\$162,000** out. The study is a sunk cost.
+- **Each year:** (\$110,000 - \$34,000) × 75% + \$50,000 × 25% = \$57,000 + \$12,500 = **\$69,500** in.
+- **At the end of Year 3, in addition:** \$10,000 × 75% + \$12,000 = \$7,500 + \$12,000 = **\$19,500** in. Getting the working capital back is not income, so it is not taxed.
+
+| Cash flow | Factor at 10% | Present value |
+|---|--:|--:|
+| \$69,500 a year for three years | 2.486852 | \$172,836 |
+| \$19,500 at the end of Year 3 | 0.751315 | 14,651 |
+| \$162,000 today | 1.000000 | (162,000) |
+| **NPV** | | **\$25,487** |
+
+Bear should buy the machine. Subtracting the \$8,000 study would understate the NPV, and in a closer case it could turn a good project down.
+
+**How wrong could the estimates be?** Divide the NPV by the annuity factor to find how much annual after-tax cash the project could lose before its NPV falls to zero: \$25,487 ÷ 2.486852 = \$10,249. Before tax, that is \$10,249 ÷ 75% = \$13,665 a year, about 12% of the \$110,000 of revenue that Bear expects. A project with little room deserves a second look at its sales forecast, even when its NPV is positive.
+
 ---
 
 ## Internal Rate of Return (IRR) {/* #internal-rate-of-return-irr */}
@@ -445,6 +485,41 @@ Which project should Bear choose, and why?
 Both projects clear the 12% required return, so the question is which one to take. IRR favors North, but a percentage says nothing about scale: North earns 25% on \$100,000, while South earns 18% on four times as much. NPV measures the dollars of value added, and South adds \$27,049 more. IRR also assumes that cash flows are reinvested at the IRR itself, which is less realistic than NPV's assumption of reinvestment at the required return. When the two rank mutually exclusive projects differently, follow NPV.
 
 </MultipleChoice>
+
+### Why IRR and NPV Can Disagree {/* #why-irr-and-npv-can-disagree */}
+
+<Picture name="two-ways-up-the-hill" />
+
+Two projects with the same cost can trade places because of **timing**. A higher discount rate takes the most from cash that arrives late, so the NPV of a project that pays late falls faster as the rate rises. Draw each project's NPV against the discount rate, and the two lines may cross.
+
+**Example (Cub Entertainment):** Cub Entertainment can build an arcade or a theater, but not both. Each costs \$50,000, and the required return is 10%.
+
+| | Arcade | Theater |
+|---|--:|--:|
+| Year 1 cash flow | \$40,000 | \$5,000 |
+| Year 2 cash flow | \$15,000 | \$15,000 |
+| Year 3 cash flow | \$5,500 | \$50,000 |
+| IRR | **14.6%** | 13.7% |
+| NPV at 10% | \$2,893 | **\$4,508** |
+
+The arcade has the higher IRR, and the theater has the higher NPV. The lines cross at about 12.8%. If Cub's money cost more than that, the arcade would be worth more. Because it costs 10%, the theater is.
+
+```drawing
+id: FIG-BAR-01508
+# Below 12.8%, the theater is worth more
+text: The net present value of Cub Entertainment's two projects at discount rates from 0% to 20%. At 10%, the theater is worth $4,508 and the arcade $2,893. The theater's line falls faster, and the two cross at about 12.8%. The arcade's value reaches zero at 14.6%, and the theater's at 13.7%.
+chart h=520 x=0..20 y=-10000..20000:10000 $ xt="0 0%, 5 5%, 10 10%, 15 15%, 20 20%"
+- hline gray 0
+- line dark 0,10500 2,8816 4,7219 6,5704 8,4263 10,2893 12,1587 14,342 16,-846 18,-1981 20,-3067 at=1.2,5200 ;; Arcade
+- line green 0,20000 2,16436 4,13126 6,10048 8,7181 10,4508 12,2011 14,-323 16,-2509 18,-4558 20,-6481 at=4.6,15600 ;; Theater
+- dot green 10,4508 at=10.4,8600 ;; $4,508
+- dot dark 10,2893 at=8.2,-2600 ;; $2,893
+small Net present value, by discount rate
+```
+
+**Why believe NPV?** The arcade returns \$40,000 after one year, and Cub has to put that money somewhere. IRR assumes that it goes on earning 14.6%. NPV assumes that it earns 10%, the return that Cub can really count on. At 10%, the arcade's cash grows to \$40,000 × 1.21 + \$15,000 × 1.10 + \$5,500 = \$70,400 by the end of Year 3, and the theater's to \$5,000 × 1.21 + \$15,000 × 1.10 + \$50,000 = \$72,550. The higher rate did not leave more money.
+
+**Two IRRs.** A project whose cash flows change direction twice can break even at two rates. Suppose a quarry costs \$40,000 today, brings in \$94,000 after one year, and costs \$54,600 to clean up after two. Its NPV is zero at 5% and again at 30%, so comparing "the" IRR with the required return tells Cub nothing. Its NPV at 10%, \$94,000 ÷ 1.10 - \$54,600 ÷ 1.21 - \$40,000 = \$331, still gives a clear answer.
 
 ### Mutually Exclusive Projects with Unequal Lives {/* #mutually-exclusive-projects-with-unequal-lives */}
 
@@ -647,6 +722,16 @@ $$
 Each dollar invested returns about \$1.14 in present value.
 
 Under capital rationing, rank the projects by PI and fund them in that order until the budget runs out. When projects cannot be split, the ranking is only a starting point. If the next project in line does not fit, skip it and look for a smaller one that does, and check whether another combination that fits the budget has a higher total NPV. The goal is the largest total NPV the budget can buy, not the highest ratio.
+
+**Example (Kodiak Partners):** Kodiak Partners has \$300,000 to invest. It cannot do part of a project.
+
+| Project | Cost | NPV | PI |
+|---|--:|--:|--:|
+| A | \$180,000 | \$45,000 | 1.25 |
+| B | \$150,000 | \$33,000 | 1.22 |
+| C | \$150,000 | \$30,000 | 1.20 |
+
+Project A has the highest index, but it leaves \$120,000 that neither of the others fits. Projects B and C use the whole budget and add \$33,000 + \$30,000 = **\$63,000**, against \$45,000 for A alone. Kodiak should choose B and C.
 
 <MultipleChoice id="MCQ-BAR-00308">
 
@@ -976,6 +1061,60 @@ The terminal flow in a replacement is the difference between the two salvage val
 
 </MultipleChoice>
 
+### Making a Part with a New Machine {/* #making-a-part-with-a-new-machine */}
+
+Sometimes a company can make a part only if it buys a machine first. One year's costs are then not enough to decide. The price of the machine, the tax that its depreciation saves, and the cash that comes back at the end all belong in the comparison, and net present value brings them together. Keep buying is the starting point, with a net present value of zero, and each machine is measured by what would change.
+
+**Example (Sun Bear Foods):** Sun Bear Foods buys 400,000 boxes a year for \$1.00 each. Two machines could make them, and either one would be depreciated straight-line to zero over four years.
+
+- The small machine costs \$160,000, makes a box for \$0.65, and adds \$40,000 a year of fixed costs.
+- The big machine costs \$600,000, makes a box for \$0.25, adds \$50,000 a year of fixed costs, and can be sold for \$100,000 after Year 4.
+- Either one ties up \$40,000 of working capital, which comes back after Year 4.
+- The tax rate is 25% and the cost of capital is 12%. The four-year annuity factor is 3.037349, and the factor for Year 4 alone is 0.635518.
+
+The cost sheet also charges each box \$0.10 of factory rent. Sun Bear pays that rent whether it makes the boxes or buys them, so it is left out.
+
+| | Small Machine | Big Machine |
+|---|--:|--:|
+| Saved on the boxes | \$140,000 | \$300,000 |
+| New fixed costs | (40,000) | (50,000) |
+| Tax at 25% | (25,000) | (62,500) |
+| Tax saved by depreciation | 10,000 | 37,500 |
+| **Cash flow each year** | **\$85,000** | **\$225,000** |
+| Extra cash in Year 4 | \$40,000 | \$115,000 |
+| Cash out on day one | (\$200,000) | (\$640,000) |
+| **Net present value** | **\$83,596** | **\$116,489** |
+| Payback period | 2.4 years | 2.8 years |
+| IRR | 29.5% | 19.8% |
+
+The big machine's extra \$115,000 in Year 4 is its \$40,000 of working capital, which is not taxed, and \$75,000 from the sale, after 25% tax on the full \$100,000, because the machine is fully depreciated by then.
+
+Both machines beat buying. The small one pays for itself sooner and has the higher IRR, but Sun Bear needs only one machine, so it should take the one with the higher net present value, the big one. The extra \$440,000 that the big machine takes on day one earns about 15% a year, which is more than the 12% it costs.
+
+Two more questions come up once the net present value is known:
+
+- **How low would the supplier have to go?** Work backward. A net present value of \$116,489 is the same as \$116,489 ÷ 3.037349 = \$38,352 a year after tax, or \$38,352 ÷ 75% = \$51,136 before tax. Over 400,000 boxes, that is about \$0.13 a box. At a price of about \$0.87, buying would be just as good as making.
+- **What if Sun Bear needs fewer boxes?** The big machine has more cost to earn back before it saves anything. At 300,000 boxes a year, the small machine's net present value is still \$3,865, but the big one's is (\$54,363).
+
+```drawing
+id: FIG-BAR-01509
+# The big machine needs a lot of boxes
+text: The net present value of each machine by the number of boxes a year. The small machine is above zero from about 295,000 boxes, and the big one from about 332,000. The big machine is worth more than the small one only above about 364,000 boxes. At 400,000 boxes, the big machine is worth $116,489 and the small one $83,596.
+chart h=520 left=215 x=250..420 y=-150000..150000:50000 $ xt="250 250, 300 300, 350 350, 400 400"
+- hline gray 0
+- line dark 250,-36000 420,99500 at=275,55000 ;; Small machine
+- line green 250,-139800 420,150700 at=345,-75000 ;; Big machine
+- dot 363.9,54800
+small Net present value, by thousands of boxes a year
+[phone]
+chart h=560 left=222 x=250..420 y=-150000..150000:50000 $ xt="250 250, 300 300, 350 350, 400 400"
+- hline gray 0
+- line dark 250,-36000 420,99500 at=290,100000 ;; Small machine
+- line green 250,-139800 420,150700 at=348,-80000 ;; Big machine
+- dot 363.9,54800
+small Net present value, by thousands of boxes a year
+```
+
 ---
 
 ## Lease or Buy Decisions {/* #lease-or-buy-decisions */}
@@ -1000,6 +1139,8 @@ A lease-or-buy analysis compares the cost of leasing an asset with the cost of b
 - **Buy:** Straight-line depreciation is \$20,000 a year, which saves \$20,000 × 25% = \$5,000 of tax a year, with a PV of \$5,000 × 4.2124 = \$21,062. Discounted at the after-tax borrowing rate, the after-tax loan payments have a PV equal to the \$100,000 borrowed. The PV cost of buying is \$100,000 - \$21,062 = **\$78,938**.
 
 Leasing costs about \$3,100 less in present value terms, so Sloth Security should lease, before considering qualitative factors such as maintenance terms and the risk of obsolescence.
+
+**When the asset can be sold at the end.** A buyer keeps the residual value, and a lessee does not, so a sale at the end can change the answer. Suppose that Sloth could sell the equipment for \$8,000 after Year 5. It would be fully depreciated by then, so the whole price is taxed, and Sloth would keep \$8,000 × 75% = \$6,000. At 6%, that is worth \$6,000 × 0.7473 = \$4,484 today, so the cost of buying falls to \$78,938 - \$4,484 = \$74,454. Now buying costs about \$1,400 less than leasing.
 
 <MultipleChoice id="MCQ-BAR-00316">
 
@@ -1047,7 +1188,41 @@ The Black-Scholes model estimates the value of a European-style call option (one
 | Volatility of the stock | $\sigma$ | Higher volatility raises value | Bigger swings raise the chance of a large payoff, while the loss is capped at the premium |
 | Expected dividends | $q$ | Higher dividends lower value | Dividends reduce the stock price, and the option holder does not receive them |
 
-Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The basic model assumes that stock prices follow a lognormal distribution, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
+Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The stock price, the exercise price, and dividends also work the other way for a put, because its holder gains when the stock falls. More time usually raises the value of a put, since the stock has longer to fall, but it does not always. The holder of a European put also waits longer to receive the exercise price, and when the stock is already far below that price, the wait can matter more. The basic model assumes that stock prices follow a lognormal distribution, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
+
+**Example (Bear Co.):** Bear Co.'s stock trades at \$50. A call and a put both have an exercise price of \$50 and one year to run. The risk-free rate is 4%, the volatility is 30%, and Bear pays no dividends. The model puts the call at \$6.88 and the put at \$4.92. The table changes one input at a time and puts it back before the next.
+
+| Change | Call, from \$6.88 | Put, from \$4.92 |
+|---|--:|--:|
+| Stock price rises to \$55 | \$10.23 | \$3.27 |
+| Exercise price rises to \$55 | \$4.81 | \$7.66 |
+| Time rises to two years | \$10.14 | \$6.30 |
+| Risk-free rate rises to 6% | \$7.36 | \$4.45 |
+| Dividends rise to 2% of the price a year | \$6.28 | \$5.31 |
+| Volatility rises to 40% | \$8.79 | \$6.83 |
+
+Volatility is the input that surprises people, because investors usually dislike risk. An option is different, since its holder can walk away. Compare two stocks that trade at \$50. At the end of the year, the calm one will be at \$55 or \$45, and the wild one at \$70 or \$30. The holder of a call at \$50 makes \$5 or nothing on the calm stock, and \$20 or nothing on the wild one. The larger drop costs the holder nothing more.
+
+```drawing
+id: FIG-BAR-01510
+# The wild stock pays more, and its drop costs no more
+text: What a call with an exercise price of $50 pays at the end of the year. On the calm stock, it pays $5 if the stock is at $55 and nothing if it is at $45. On the wild stock, it pays $20 if the stock is at $70 and nothing if it is at $30.
+columns h=320 $ max=20
+- gray Calm, // at $45 | 0
+- gray Calm, // at $55 | 5
+- green Wild, // at $30 | 0
+- green Wild, // at $70 | 20
+```
+
+<RealExample logos="tesla, coca-cola" title="One option at 49 cents on the dollar, one at 17">
+
+Tesla valued the stock options that it granted to employees in 2024 with the Black-Scholes model. It expected volatility of 59%, no dividends, and about 4.3 years until the options are used. On average, each option was worth \$114.29, against an average exercise price of \$235.22 ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm)). That is about 49 cents for each dollar of exercise price.
+
+Coca-Cola used the same model for its own 2024 options. It expected volatility of 17.0%, a dividend yield of 3.2%, and 6 years until the options are used. Each was worth \$10.28, against an exercise price of \$60.28 ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm)), or about 17 cents for each dollar.
+
+Coca-Cola's options had more time to run, which on its own would make them worth more. But Tesla expected its stock to swing more than three times as much, and that made most of the difference. Coca-Cola's dividends pulled the value of its options down, too.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-BAR-00317">
 
@@ -1222,7 +1397,7 @@ small What present value loses, by the year of the cash, when the rate goes from
 | **IRR, payback, and PI** | IRR sets NPV = 0 (reinvestment assumed at IRR); Payback ignores cash flows after recovery and time value; PI = PV of future cash flows ÷ Initial investment | Explaining why NPV and IRR rankings conflict and using PI under capital rationing |
 | **Economic Value Added (EVA)** | $\text{EVA} = \text{NOPAT} - (\text{WACC} \times \text{Invested capital})$ | Aligning manager incentives with shareholder value creation better than ROI |
 | **Make, buy, replace, or lease** | Compare only future costs that differ between alternatives; include opportunity cost of freed capacity and after-tax lease payments vs. purchase + tax shield | Computing net dollar advantage of outsourcing, replacing equipment, or leasing |
-| **Black-Scholes inputs** | Call value rises with stock price, volatility, time to expiration, and risk-free rate, and falls with strike price and dividends; puts reverse stock/strike/rate/dividend direction (volatility and time still help) | Predicting the direction an option's value moves when one input changes |
+| **Black-Scholes inputs** | Call value rises with stock price, volatility, time to expiration, and risk-free rate, and falls with strike price and dividends; puts reverse stock/strike/rate/dividend direction (volatility still helps, and more time usually does) | Predicting the direction an option's value moves when one input changes |
 
 ---
 

@@ -131,9 +131,29 @@ stack max=80 The part on government: 24 hours
 
 </MultipleChoice>
 
+#### What Counts, and What Happens When Hours Are Short {/* #what-counts-and-what-happens-when-hours-are-short */}
+
+CPE means structured training with learning objectives, such as a course, a webinar, or a conference session. Whether it counts depends on how it helps the audit work:
+
+| Training | Counts toward |
+|---|---|
+| A course on GAGAS, governmental accounting, or single audits | The 24 hours (or the 56) |
+| A class on leading a team, writing, or data analysis | The 56 hours |
+| A class on the auditor's own retirement or investments | Nothing |
+| On-the-job training, or sitting for a certification exam | Nothing |
+
+Training that counts for a state CPA license does not always count under GAGAS. Personal tax and estate planning, for example, generally do not, unless they relate to the subject of an engagement.
+
+**Example:** An auditor at Honeycomb & Hollow LLP completes 65 hours in Year 1, of which 18 are about government. What does Year 2 require?
+
+- **All hours:** 80 - 65 leaves 15, but each year has a minimum of 20. The auditor needs **20 hours**.
+- **Government-related hours:** 24 - 18 = **6 hours**. They are part of the 20, not on top of them.
+
+An auditor who falls short may be given up to **two more months** to make up the hours, and those hours do not count again in the next period. Until the requirement is met, the auditor may not work on GAGAS engagements. Extra hours do not help later, either: they may **not be carried over** to the next two-year period.
+
 #### Exemptions and Prorated CPE Hours {/* #exemptions-and-prorated-cpe-hours */}
 
-Not everyone who works on a GAGAS engagement needs the full 80 hours. The audit organization may exempt an auditor from the **56-hour** part of the requirement, but never from the **24 hours** of government-related CPE, if the auditor both charges **less than 20%** of his or her time each year to GAGAS engagements and only performs engagement procedures, with no role in planning, directing, or reporting on the engagement. A **nonsupervisory** auditor who charges **less than 40 hours** a year to GAGAS engagements may be exempted from the CPE requirements altogether.
+Not everyone who works on a GAGAS engagement needs the full 80 hours. The audit organization may exempt an auditor from the **56-hour** part of the requirement, but never from the **24 hours** of government-related CPE, if the auditor both charges **less than 20%** of his or her time each year to GAGAS engagements and only performs engagement procedures, with no role in planning, directing, or reporting on the engagement. A **nonsupervisory** auditor who charges **less than 40 hours** a year to GAGAS engagements may be exempted from the CPE requirements altogether. The organization may also excuse part of the hours when something like illness, family leave, or military service keeps an auditor from completing them, but not because of a heavy workload or a tight budget.
 
 ```drawing
 id: FIG-AUD-00422
@@ -215,7 +235,7 @@ The 2024 revision replaced the Yellow Book's rules-based system of quality contr
 
 <Picture name="peer-visit" />
 
-A GAGAS peer review ends with one of three ratings. **Pass** means the review team found no deficiencies. **Pass with deficiencies** means the system of quality management is suitably designed and complied with, except for the deficiencies the report describes. **Fail** means the team found **significant deficiencies**, so the system as a whole does not provide reasonable assurance of performing and reporting in conformity with professional standards. The team chooses the rating by weighing the nature, causes, patterns, and pervasiveness of what it found, alone and together.
+A GAGAS peer review ends with one of three ratings. **Pass** means the review team found no deficiencies. **Pass with deficiencies** means the system of quality management is suitably designed and complied with, except for the deficiencies the report describes. **Fail** means the team found **significant deficiencies**, so the system as a whole does not provide reasonable assurance of performing and reporting in conformity with professional standards. The team chooses the rating by weighing the nature, causes, patterns, and pervasiveness of what it found, alone and together. A peer review does not replace the organization's own monitoring, which goes on every year.
 
 GAGAS also cares about who sees the result. An **external** audit organization, such as a CPA firm, must make its most recent peer review report **publicly available**, usually by posting it on a website; a separate letter detailing findings and recommendations does not have to be made public. An internal audit organization gives its report to those charged with governance instead. A firm seeking a contract for GAGAS work gives the contracting party its most recent peer review report, and any later ones received during the contract, when asked. Auditors who use another audit organization's work request that organization's most recent report.
 
@@ -255,6 +275,8 @@ The report:
 - Includes the views of responsible officials on the findings
 
 Two points are tested often. First, the report is issued **even when nothing is found**; the auditor simply states that no material weaknesses or reportable noncompliance were identified. Second, it gives **no opinion** on internal control or on compliance. Noncompliance and fraud that are less than material but still warrant the attention of those charged with governance are communicated in writing to officials of the audited entity.
+
+MIT's audit shows both points. The university spends about \$2 billion of federal money a year, so next to the opinion on its statements for the year ended June 30, 2025, its auditor, PwC, signed a [second report](https://vpf.mit.edu/sites/default/files/downloads/AuditReport/2025_mit_uniform_guidance_report.pdf). It found no material weakness, and "no instances of noncompliance or other matters that are required to be reported under *Government Auditing Standards*." The report was issued all the same. On internal control, it says, "Accordingly, we do not express an opinion on the effectiveness of the Institute's internal control."
 
 <Picture name="one-signature" />
 
@@ -326,13 +348,28 @@ GAGAS findings are developed using four elements. The criteria are what should b
 
 </MultipleChoice>
 
+### Telling the Four Elements Apart {/* #telling-the-four-elements-apart */}
+
+Facts about a finding rarely arrive in order, so it helps to ask what each one answers. Suppose that Timber Bear County runs a food bank with a state grant:
+
+| Fact | Question it answers | Element |
+|---|---|---|
+| The grant requires the manager to approve each payment | What should be? | Criteria |
+| Six of 40 payments had no approval | What is? | Condition |
+| The manager was on leave, and nobody else could approve payments | Why? | Cause |
+| The state may ask for \$45,000 back | So what? | Effect or potential effect |
+
+The **cause** is the one that is easiest to get wrong. "Nobody followed the rule" only repeats the condition. A cause explains why the rule was not followed, and it has to be something that can be fixed. The effect may be a **potential** one: the auditor does not have to prove that the county lost money, only what the gap could lead to.
+
+The **recommendation** follows from the cause. Telling the county to follow its grant agreement would change nothing, because there would still be nobody to approve payments the next time the manager is away. Telling it to name a backup approver fixes the reason that the payments went wrong.
+
 ### Reporting Findings Directly to Outside Parties {/* #reporting-findings-directly-to-outside-parties */}
 
 <Picture name="locked-files" />
 
 Ordinarily, an auditor's duty of confidentiality keeps findings within the client. Because public money is at stake, GAGAS adds two situations in which the auditor must report identified or suspected **fraud or noncompliance** directly to parties **outside** the audited entity:
 
-1. Management fails to meet a **legal or regulatory requirement** to report the matter to specified external parties. The auditor first tells **those charged with governance** about the failure. If the entity still does not report as soon as practicable, the auditor reports the information directly to the parties the law or regulation specifies.
+1. Management fails to meet a **legal or regulatory requirement** to report the matter to specified external parties. The auditor first tells **those charged with governance** about the failure. If the entity still does not report as soon as practicable, the auditor reports the information directly to the parties the law or regulation specifies. For example, if a state law makes every city report thefts to the state, and a city will not do it even after the auditor has told its council, the auditor tells the state.
 2. Management fails to take **timely and appropriate steps** to respond to fraud or noncompliance that is likely to have a material effect and involves **funding received directly or indirectly from a government agency**. The auditor first reports management's failure to those charged with governance. If the entity still does not act as soon as practicable, the auditor reports the failure directly to the **funding agency**.
 
 These duties outlast the engagement: they apply even if the auditor resigns or is dismissed before the audit is complete. And when management says it has already reported a matter, the auditor obtains evidence, such as a confirmation from the outside party, to corroborate the claim; if it cannot, the auditor reports directly.
@@ -378,6 +415,8 @@ A GAGAS report presents not only the auditor's findings but also the audited ent
 When the comments conflict with the findings, the auditor evaluates them. If they are valid and supported by sufficient, appropriate evidence, the auditor modifies the report; if the auditor disagrees, the report **explains the reasons for the disagreement**. If the entity refuses to comment, or cannot comment within a reasonable time, the auditor issues the report without comments and **states that the entity did not provide them**.
 
 **Example:** Grizzly County's finance director disputes a draft finding that the county paid 12 vendors without the required competitive bids, saying that 4 of the purchases were emergencies exempt from bidding. The auditor finds emergency declarations for 3 of the 4. The final report cites 9 vendors (12 - 3), includes the director's comments, and explains why the auditor disagrees about the fourth purchase.
+
+The same thing happens in practice. In 2022, the New York State Comptroller's office issued a [GAGAS performance audit](https://www.osc.ny.gov/files/local-government/audits/2022/pdf/mount-pleasant-blythedale-union-free-school-district-2022-86.pdf) of how the Mount Pleasant Blythedale Union Free School District buys goods and services. State law generally requires competitive bids for purchase contracts of more than \$20,000, and the auditors found no indication that the district had asked for bids before it bought automatic doors for \$25,611. The superintendent said that the purchase fell under the "Special Circumstance" provision of the district's own guidelines. The auditors disagreed, and the report says why: that provision covers only purchases that do not have to be bid by law. The district's written response is printed at the back of the report, followed by the auditors' comments on it.
 
 <MultipleChoice id="MCQ-AUD-01206">
 

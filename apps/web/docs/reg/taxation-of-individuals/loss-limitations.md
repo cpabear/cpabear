@@ -180,6 +180,17 @@ Two owners of an S corporation had each put in \$10,000. The corporation borrowe
 
 > **Example:** Lee invested \$50,000 in an S corporation and has received no distributions. The corporation allocates a \$70,000 loss to Lee, who has made no loans to it. Lee may deduct only **\$50,000**. The other \$20,000 is suspended and carries forward indefinitely until Lee has new basis.
 
+The same facts can give very different numbers in the two kinds of entity. Say that Percy has \$250,000 of cash in a business, and that his 25% share of what it owes to banks is \$170,000. His share of its loss is \$500,000.
+
+| Percy's Basis | Partnership | S Corporation |
+|---|---:|---:|
+| Cash he put in, less what he took out | \$250,000 | \$250,000 |
+| Share of the entity's bank loans | 170,000 | 0 |
+| **Basis before the loss** | **\$420,000** | **\$250,000** |
+| Loss that waits for basis | \$80,000 | \$250,000 |
+
+To get more basis in the S corporation, Percy could lend it \$40,000 of his own money, which adds \$40,000. If a bank lends it the \$40,000 and he guarantees the loan, he adds nothing. If an owner sells the whole interest before a loss suspended for lack of basis is used, the loss is generally gone for good.
+
 <MultipleChoice id="MCQ-REG-00524">
 
 Eli has a 25% interest in Panda Partners, a general partnership, and works full time in its business. Panda's only liabilities are a \$60,000 bank loan for which the partners are personally liable and a \$20,000 nonrecourse loan secured by equipment, and Eli's share of each is 25%. Not counting liabilities, Eli's basis before the 2026 loss is \$10,000. Eli's share of Panda's 2026 ordinary loss is \$50,000. What amount of Eli's loss is suspended under the basis limitation?
@@ -278,6 +289,8 @@ The 500-hour test is the one most often tested. A question that says the taxpaye
 
 The tests apply to a trade or business. A **rental activity** is passive however many hours the owner puts in, unless the owner is a **real estate professional**: someone who spends more than half of his or her working hours, and more than 750 hours, in real property businesses in which he or she materially participates. Someone with a full-time job outside real estate cannot qualify.
 
+> **Example:** Sybil drives trains for 2,000 hours in the year and spends 800 hours on a house that she rents out. She has more than 750 hours in real estate, but 800 is not more than half of 2,800, so she is not a real estate professional, and the rental is passive. Suppose that she leaves the trains and spends 1,600 hours on her own property management business. Now all of her working hours are in real estate. If she also materially participates in the rental, its loss is not passive.
+
 <MultipleChoice id="MCQ-REG-00526">
 
 For which of the following individuals is the activity described a nonpassive activity for 2026?
@@ -333,7 +346,9 @@ chart h=540 x=80..170 y=0..30000:10000 $ xt="80 $80, 100 $100, 120 $120, 150 $15
 small Up: the most rental loss that Sam can deduct. Across: modified AGI, in thousands.
 ```
 
-A case shows both rules at work. In 2007, a man worked about 1,900 hours at a nuclear power plant and also looked after seven rentals of his own. He deducted all of their \$40,490 loss as a real estate professional. By his own count, he had spent 645.5 hours on them, short of the more than 750 that the rule asks for, and in 2010 the [Tax Court](https://static.case.law/tc/135/html/0365-01.html) held that the time when he was only on call did not count. He did actively participate, so he got the allowance. His modified AGI was \$131,656, which left \$25,000 - 50% × \$31,656 = \$9,172.
+A case shows both rules at work. In 2007, a man worked about 1,900 hours at a nuclear power plant and also looked after seven rentals of his own. He deducted all of their \$40,490 loss as a real estate professional. By his own count, he had spent 645.5 hours on them, short of the more than 750 that the rule asks for, and in 2010 the [Tax Court](https://static.case.law/tc/135/html/0365-01.html) held that the time when he was only on call did not count. He did actively participate, so he got the allowance. His modified AGI was \$131,656, which left \$25,000 - 50% × \$31,656 = \$9,172. He owed \$8,070 more tax and a 20% penalty of \$1,614.
+
+He had plenty of company. For 2023, about [1.3 million returns](https://www.irs.gov/pub/irs-pdf/p4801.pdf) used the allowance, and about 1.9 million had a rental real estate loss that they could not use that year.
 
 <MultipleChoice id="MCQ-REG-00527">
 
@@ -376,6 +391,16 @@ Other dispositions do not free the losses that way:
 - A **gift** adds the suspended losses to the basis of the interest in the donee's hands, and no one ever deducts them as losses.
 - At **death**, the suspended losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis.
 - A sale of **part** of an interest does not release the losses, although they can offset any passive gain on that sale.
+
+> **Example:** Sybil is single, actively participates in a house that she rents out, and has no passive income. The house loses \$20,000 every year, and her modified AGI goes up.
+>
+> | Year | Modified AGI | Allowance | Deducted | Suspended, in Total |
+> |---|---:|---:|---:|---:|
+> | 2026 | \$116,000 | \$17,000 | \$17,000 | \$3,000 |
+> | 2027 | \$136,000 | \$7,000 | \$7,000 | \$16,000 |
+> | 2028 | \$156,000 | \$0 | \$0 | \$36,000 |
+>
+> In January 2029, she sells the house to an unrelated buyer in a taxable sale, and all **\$36,000** is deductible in 2029, even against her wages. If she had died owning it instead, with a step-up of \$10,000 in its basis, only \$26,000 would be deductible on her final return.
 
 <MultipleChoice id="MCQ-REG-00528">
 
@@ -501,6 +526,8 @@ Filing separately changes the numbers. As noted above, a spouse filing separatel
 
 > **Example:** Mae and her husband lived apart all year and file separate returns. Mae actively participates in a rental house that produces a \$16,000 loss, and her modified AGI is \$58,000. Her allowance is \$12,500 - 50% × (\$58,000 - \$50,000) = \$8,500. She deducts **\$8,500** and suspends the other \$7,500.
 
+On a joint return, the couple's rentals and incomes go together. Say that Sybil and Ezra each actively participate in a rental house, that the two houses lose \$30,000 in all, and that their joint modified AGI is \$140,000. They have one allowance: \$25,000 - 50% × \$40,000 = **\$5,000**. The other \$25,000 waits.
+
 <MultipleChoice id="MCQ-REG-00531">
 
 Cole and his wife, Bree, lived apart for all of 2026 and file separate returns. Cole owns a condominium that he rents out, and he actively participates in managing it. For 2026, the condominium produces a \$15,000 loss. Cole's modified AGI is \$62,000, and Bree's is \$40,000. Cole has no passive income. What amount of the rental loss may Cole deduct for 2026?
@@ -546,6 +573,8 @@ After the first three hurdles, a noncorporate taxpayer's **net business losses**
 All four hurdles can stop part of one loss. Say that Percy, who is single, has a \$500,000 share of a partnership's loss for 2026. He has \$420,000 of basis, \$360,000 at risk, and \$25,000 of income from another business that he does not work in. Basis stops \$80,000, and the at-risk rule stops \$60,000 more. If he does not materially participate in the partnership's business either, the passive rule allows only the \$25,000 that his passive income absorbs, and stops \$335,000.
 
 If he does materially participate, the whole \$360,000 clears the third hurdle. His net business loss is then \$360,000 - \$25,000 = \$335,000, which is \$79,000 over the \$256,000 threshold. He uses the other \$281,000 of the loss, and the \$79,000 becomes an NOL carryforward.
+
+Few people get as far as the last hurdle. For 2023, taxpayers filed about [8.1 million](https://www.irs.gov/pub/irs-pdf/p4801.pdf) of the forms for passive losses, while only about 46,000 returns had an excess business loss.
 
 ```drawing
 id: FIG-REG-00164

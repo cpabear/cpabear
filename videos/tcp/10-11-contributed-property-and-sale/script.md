@@ -1,303 +1,276 @@
 ---
 number: 10.11
 title: Contributed property, // and selling an interest
-subtitle: Three allocation methods, and planning a clean exit
+subtitle: Who gets the depreciation, and how to plan a sale
 bear: scale
 voice: Gillian
 spoken: shine
 strip: Book vs. tax | Three methods | Hot assets | Buyer's step-up
-links: Tax Planning for Partnerships: the chapter, practice questions, and a simulation
+links: Tax Planning for Partnerships: the chapter, its practice questions, and a simulation
 ---
 
-## Contributed property and selling out (hook)
+## Two big moments (hook)
 
 ```screen
-# Two big tax moments for __@ti1 every partner__
+# Two moments to __@ti1* plan for__ in a partnership
 [left 38]
-image partners 4:3 w=500
+image three-signers 1:1 w=470
 [right]
-big @open Getting in, and getting out
+big @op1 Somebody __@op1b puts property in__
 list plain
-- @in Putting in __@in2* appreciated property__: // book and tax __@in3 do not match__
-- @out Selling your interest: __@out2* hot assets__ // and the buyer's basis gap
---- @nums
-# Both moments turn on __@ti2 concrete dollars__
-cards h=240
-- @b1 ![warehouse] __@b1+0.2 Building contributed__ ;; Worth $400,000, // basis ((@b1b=black $160,000))
-- @b2 ![partnership-basis-stepup] __@b2+0.2 Interest sold__ ;; $450,000 price, // $330,000 basis, __@b2b* $50,000 hot__
+- @op2 And somebody __@op2b sells their share__
+- @op3 A choice made early // __@op3b* changes the tax for years__
+--- @lar
+# Nora and Omar are __@la1 equal partners__
+[left 38]
+image two-partners 1:1 w=480
+[right]
+big @la2 Larch Partners does __@la2b electrical work__
+list plain
+- @la3 Nora puts in __@la3b a building__
+- @la4 Omar puts in __@la4b cash__
+- @la5 Later, Omar __@la5b sells his half__ to Priya
 ```
 
-Two moments in a partnership create the biggest tax surprises for [ti1] every partner: [open] putting appreciated property in, and selling your partnership interest out. [in] Contributing [in2] appreciated property is tax-free under Section 721, yet book and tax numbers [in3] do not match. [out] Later, selling an interest runs into [out2] hot assets that carve ordinary income out of capital gain, plus an inside basis gap for the buyer. [nums] Follow [ti2] these concrete numbers. [b1] A building worth $400,000 goes in with a [b1b] $160,000 tax basis, creating a $4,000 yearly depreciation shortfall. [b2] Years later, a 50% partner sells out for $450,000 against a $330,000 basis, where [b2b] $50,000 is ordinary income. [title] In this video, we'll compare [booktax] book and tax depreciation, test [traditional] the traditional method and [curative] curative and remedial fixes, then plan a sale through [timing] debt relief, [hot] Section 751 hot assets, [installment] installment limits, and [stepup] the Section 754 step-up.
+In a partnership, there are two big moments to [ti1] plan for. [op1] One is when somebody [op1b] puts property in. [op2] The other is when somebody [op2b] sells their share. [op3] And both times, a choice that you make early [op3b] changes the tax for years. [lar] Nora and Omar are [la1] equal partners. [la2] Their partnership, Larch Partners, does [la2b] electrical work. [la3] Nora puts in [la3b] a building, [la4] and Omar puts in [la4b] cash. [la5] Then, years later, Omar [la5b] sells his half to Priya. [title] In this video, we'll start with [short] who gets the depreciation on that building. [fixes] We'll see two ways to fix a problem with it, [pick] and how to choose. Then Omar sells. [sale] We'll work out his gain, [hot] and how much of it is ordinary income. [later] We'll see what happens if he's paid over time, [step] and what Priya should ask for.
 
-## Book versus tax on one building (booktax)
+## Who gets the depreciation? (short)
 
 ```screen
 strip 1
-# __@ti1 Kodiak Partners starts__ with a building and cash
+# They put in __@s0 the same amount__
 cards h=250
-- @nora ![warehouse] __@n1 Nora's building__ ;; Worth $400,000, // tax basis ((@nb=black $160,000))
-- @omar ![cash] __@o1 Omar's cash__ ;; $400,000 in cash, // __@eq equal 50%__ partner
-text @big Built-in gain at contribution: __@big2* $240,000__ belongs to Nora
---- @dep
-strip 1
-# __@ti2 Two sets of depreciation__ over 10 years
-[left 38]
-image scale 1:1 w=460
-[right]
-table Yearly straight-line | Total | Omar's 50%
-- @bk Book, on $400,000 | $40,000 | ((@ob $20,000))
-- @tx Tax, on $160,000 | ((@td=black $16,000)) | ?
-text @goal Section 704(c) tries to match Omar's __@g2* $20,000 book share__
+- @s1 ![warehouse] Nora's building ;; __@s1b Worth $600,000__
+- @s3 ![cash] Omar's cash ;; __@s3b $600,000__
+text @s2 But Nora's tax basis in the building is only __@s2b* $240,000__
+--- @two
+# The partnership keeps __@w0 two sets of numbers__
+table The building | Book | Tax
+- @w1 It starts from | ((@w1b=black $600,000)) | @w2 ((@w2b=black $240,000))
+- @w3 Depreciation, each year for __@w8 10 years__ | @w3b ((@w3c=black 60,000)) | @w4 ((@w4b=black 24,000))
+- @w5 Omar's half | @w5b ((@w5c $30,000)) | @w6 $30,000?
+text @w7 __@w7b Section 704(c)__: his tax depreciation should match his book depreciation
 --- @gap
-strip done 1 @sh $4,000 short
-# Not enough __@ti3 tax depreciation__ to go around
-stack max=20000 Omar's yearly depreciation share
-- @g1 gray 16000 __@g1b $16,000__ ;; All of Kodiak Partners' tax depreciation
-- @sh (hatch) 4000 __@shb=yellow* $4,000__ ;; Shortfall each year
-text @why Only $16,000 exists on the return, so __@w2 the method decides__
+strip done 1 @g4 $6,000 short
+# There isn't __@g0=yellow* enough to go around__
+stack max=30000 Omar's tax depreciation each year
+- @g1 green 24000 __@g1b $24,000__ ;; All that there is
+- @g2 (hatch) 6000 __@g2b=yellow $6,000__ ;; Short
+text @g3 __@g3b* The ceiling rule__: no partner gets more than there is
 ```
 
-Meet [ti1] Kodiak Partners, a 50-50 partnership between Nora and Omar. [nora] [n1] Nora contributes a commercial building, excluding land, worth $400,000 with a [nb] $160,000 tax basis. [omar] [o1] Omar contributes $400,000 in cash as an [eq] equal 50% partner. [big] Nora's [big2] $240,000 built-in gain is deferred under Section 721, not forgiven, and Section 704(c) keeps it assigned to Nora. [dep] Now trace [ti2] yearly depreciation, assuming 10 straight-line years remain. Kodiak keeps two books. [bk] On the books, 10% of $400,000 is $40,000 a year, or [ob] $20,000 for Omar. [tx] On the tax return, 10% of $160,000 is only [td] $16,000 total. [goal] Section 704(c) aims to give Omar tax depreciation equal to his [g2] $20,000 book share. [gap] There is a snag. [g1] Even taking [g1b] every dollar of Kodiak's [ti3] tax depreciation, [sh] Omar is [shb] $4,000 short every year. [why] When real tax depreciation falls short, [w2] the Section 704(c) method decides what happens next.
+Nora's building is [s1] worth [s1b] $600,000. [s3] Omar puts in [s3b] $600,000 of cash, [s0] so they've put in the same amount. [s2] But Nora's tax basis in that building is only [s2b] $240,000. [two] So from now on, the partnership keeps [w0] two sets of numbers. [w1] The books start from what the building was worth, [w1b] $600,000. [w2] The tax return starts from Nora's old basis, [w2b] $240,000. [w3] Let's say that there are [w8] 10 years of depreciation left. [w3b] That's [w3c] $60,000 a year on the books, [w4] and only [w4b] $24,000 on the tax return. [w5] [w5b] Omar's half on the books is [w5c] $30,000. [w6] And on the tax return? He paid for half of a $600,000 building, [w7] so he should get the same $30,000 of tax depreciation. That's what [w7b] Section 704(c) is after. [gap] But there [g0] isn't enough to go around. [g1] Say that the partnership gives Omar all the tax depreciation that there is, [g1b] $24,000, and gives Nora none. [g2] He's still [g2b] $6,000 short, [g3] and that's [g3b] the ceiling rule. A partnership can't hand out more than it has. [g4] So what can they do about the $6,000?
 
-## The traditional method and ceiling rule (traditional)
+## Three ways to handle it (fixes)
 
 ```screen
 strip 2
-# Method 1: __@ti1 the traditional method__ hits a ceiling
-table Yearly depreciation | Book | Tax
-- @om Omar, cash partner | $20,000 | ((@ot $16,000))
-- @no Nora, contributor | 20,000 | ((@nt=black $0))
-- @tot (total) Kodiak Partners total | $40,000 | $16,000
-note @ceil The __@c2=yellow* ceiling rule__ ;; Kodiak Partners cannot allocate more tax depreciation than exists.
---- @dist
-strip 2
-# The ceiling rule __@ti2 tilts the tax bill__ toward Omar
-[left 38]
-image tilted-scale 1:1 w=460
-[right]
-big @rent Kodiak Partners earns $40,000 // of net rent before depreciation
-list plain
-- @eb Book income: __@eb2 $0 each__
-- @ot2 Omar's taxable income: __@ot3=yellow* $4,000__
-- @nt2 Nora's taxable income: __@nt3 $20,000__ instead of $24,000
---- @drop
-strip 2
-# The ceiling rule also hits when __@ti3 value drops__
-[left 38]
-image warehouse 1:1 w=450
-[right]
-big @sd Sold right away for $360,000
-table Gain or (loss) | Nora | Omar
-- @shd Economic share | $220,000 | ($20,000)
-- @trd Traditional method | ((@t200 $200,000)) | ((@t0=black $0))
-text @shf Shifts __@shf2=yellow $20,000 of gain__ off Nora until liquidation
-```
-
-Start with [ti1] the traditional method. [om] Kodiak gives Omar all [ot] $16,000 of real tax depreciation, [no] leaving Nora with [nt] zero. [tot] That uses every dollar on the return. [ceil] That limit is [c2] the ceiling rule: the partnership can never hand out more tax deductions than actually exist. [dist] See how that [ti2] tilts the tax bill. [rent] Suppose Kodiak earns $40,000 of net rent before depreciation, $20,000 each. [eb] After $20,000 of book depreciation each, economic income is [eb2] zero each. [ot2] Yet Omar reports $20,000 minus $16,000, or [ot3] $4,000 of taxable income, [nt2] while Nora reports [nt3] $20,000 instead of $24,000. Over time, that $4,000 timing distortion raises Omar's outside basis and lowers his eventual gain at exit, but he pays tax years too early. [drop] The ceiling rule hits again if the building [ti3] loses value after contribution. [sd] Sold right away for $360,000, tax gain is $200,000 while book loss is $40,000, or $20,000 each. [shd] Economically, Nora owes tax on $220,000 and Omar has a $20,000 loss. [trd] Traditional allocates only real tax items, so Nora reports [t200] $200,000 and Omar gets [t0] zero. [shf] That [shf2] $20,000 shift lingers until Omar sells his interest or the partnership liquidates.
-
-## Curative and remedial allocations (curative)
-
-```screen
-strip 2
-# Method 2: __@ti1 curative allocations__ borrow real items
-table Same $40,000 net rent | Nora | Omar
-- @r1 Net rent, shifted by __@sh4 $4,000__ | ((@rn $24,000)) | ((@ro $16,000))
-- @r2 Tax depreciation | 0 | (16,000)
-- @r3 (total) __@r3b=arrow Net taxable income__ | ((@fn $24,000)) | ((@fo $0))
-note @lim The catch ;; Works __@lim2=yellow* only if other tax items__ of the same character exist.
+# The traditional method __@t0=yellow* leaves it there__
+table Each partner's year | Nora | Omar
+- @t1 Half of $80,000 of income | @t1b $40,000 | @t1c $40,000
+- @t2 Tax depreciation | @t2b 0 | @t2c (24,000)
+- (total) @t3 Taxable income | @t4 ((@t4b=black $40,000)) | @t3b ((@t3c $16,000))
+text @t5 On the books, each earned __@t5b* $10,000__, so Omar pays tax on __@t6=yellow $6,000 too much__
+--- @cur
+# The curative method __@c0* moves something real__
+table Each partner's year | Nora | Omar
+- @c1 Income, after moving __@c1b $6,000__ | @c2 ((@c2b=black $46,000)) | @c3 ((@c3b=black $34,000))
+- @c4 Tax depreciation | @c4b 0 | @c4c (24,000)
+- (total) @c5 Taxable income | @c6 $46,000 | @c5b ((@c5c $10,000))
+text @c7 It needs __@c7b=yellow enough other income__ of the same kind
 --- @rem
-strip 2
-# Method 3: __@ti2 the remedial method__ creates notional items
+strip done 2 @r6 Traditional, curative, remedial
+# The remedial method __@r0* makes it up on paper__
 [left 38]
-image ledger 1:1 w=460
+image ledger 4:3 w=480
 [right]
-big @not Offsetting __@not2* paper tax items__
+big @r1 Omar: __@r1b $6,000 more__ depreciation
 list plain
-- @om2 Omar gets __@om3 $4,000__ notional depreciation // for $20,000 total
-- @no2 Nora gets __@no3 $4,000__ notional ordinary income
-- @net Net to the IRS: __@net2 $0__, distortion __@net3* always gone__
---- @all3
-strip done 2 @pick Agree up front
-# __@ti3 All three Section 704(c) methods__ side by side
-table Yearly net taxable income | Traditional | Curative | Remedial
-- @c1 Omar, cash partner | ((@c1a=black $4,000)) | $0 | $0
-- @c2 Nora, contributor | $20,000 | $24,000 | $24,000
-- @c3 Needs other tax items? | No | __@c3b=yellow* Yes__ | __@c3c* No__
-- @c4 Fixes every ceiling rule? | __@c4a=yellow No__ | If available | __@c4b* Always__
---- @plan704
-strip 2
-# __@ti4 Choose the method__ before signing the deed
-[left 38]
-image contract 1:1 w=460
-[right]
-big @pick Write the choice into the agreement
-list plain
-- @fav Traditional __@fav2 favors Nora__, the contributor
-- @pro Remedial __@pro2* protects Omar__, the cash partner
-- @dep2 Built-in loss? Sell to an outsider first // and __@dep3 contribute cash__
+- @r2 Nora: __@r2b $6,000 more__ income
+- @r3 Together, that's __@r3b zero__
+- @r4 So it __@r4b* always works__
 ```
 
-Now see the two fixes. [ti1] Method 2, curative allocations, borrows other real tax items of the same character. [r1] From that $40,000 of ordinary rent, Kodiak [sh4] shifts $4,000 from Omar to Nora, giving Nora [rn] $24,000 and Omar [ro] $16,000. [r2] Omar still takes all $16,000 of tax depreciation. [r3] [r3b] Now Omar's taxable income hits [fo] zero and Nora reports [fn] $24,000. [lim] The catch: curative works [lim2] only when Kodiak has enough other same-character items that year. [rem] [ti2] Method 3, the remedial method, removes that limit. [not] It creates [not2] offsetting notional tax items. [om2] Omar receives [om3] $4,000 of notional depreciation, reaching his full $20,000. [no2] Nora receives [no3] $4,000 of notional ordinary income. [net] Both items net to [net2] zero, so the ceiling rule distortion is [net3] always gone. [all3] Compare [ti3] all three methods at once. [c1] Traditional leaves Omar paying tax on [c1a] $4,000, [c2] while curative and remedial restore the true split. [c3] Curative [c3b] needs other items, while remedial [c3c] does not. [c4] Traditional [c4a] keeps the distortion, while remedial fixes it [c4b] every time. [plan704] So [ti4] choose the method up front. [pick] Put it in the agreement: [fav] traditional [fav2] favors the contributor, [pro] while remedial [pro2] protects the cash partner. [dep2] And if property starts with a built-in loss, sell to an outsider first and [dep3] contribute cash to deduct the loss today.
+There are three ways to handle it. The traditional method just [t0] leaves it there. [t1] Say that Larch earns $80,000 a year before depreciation. [t1b] [t1c] That's $40,000 each. [t2] [t2b] [t2c] Omar takes the $24,000 of depreciation, [t3] [t3b] so he reports [t3c] $16,000. [t4] Nora has none to take, so she reports [t4b] $40,000. [t5] But on the books, they each earned only [t5b] $10,000. So Omar pays tax on [t6] $6,000 that he didn't really earn. [cur] The second way is the curative method. It [c0] moves something real. [c1] The partnership takes [c1b] $6,000 of Omar's income, and gives it to Nora. [c2] She gets [c2b] $46,000, [c3] and he gets [c3b] $34,000. [c4] [c4b] [c4c] He still has all the depreciation, [c5] [c5b] so now he reports [c5c] $10,000, the same as on the books. [c6] And Nora reports $46,000. [c7] But this only works if there's [c7b] enough other income of the same kind to move. [rem] The third way is the remedial method. It doesn't need anything to move, because it [r0] makes it up on paper. [r1] Omar gets [r1b] $6,000 more depreciation, [r2] and Nora gets [r2b] $6,000 more income. [r3] Put them together, and it's [r3b] zero, so the IRS doesn't lose anything. [r4] And [r6] it [r4b] always works.
 
-## Selling an interest: timing and debt (timing)
+## Which one should they pick? (pick)
+
+```screen
+# They don't __@p0 want the same one__
+buckets h=200
+- @p1 ![polar-portrait] Nora
+  - @p2 She'd pick __@p2b traditional__
+  - @p3 She reports __@p3b $6,000 less__ a year
+- @p4 ![brown-portrait] Omar
+  - @p5 He'd pick __@p5b remedial__
+  - @p6 At 30%, it saves him // __@p6b* $1,800 a year__
+--- @eve
+# It evens out, __@v0=yellow but only when Omar sells__
+[left 38]
+image hourglass 1:1 w=440
+[right]
+big @v1 The traditional method, // after 10 years
+list plain
+- @v2 Omar was taxed on __@v2b $60,000 too much__
+- @v3 That makes __@v3b his basis higher__
+- @v4 So when he sells, __@v4b his gain is lower__
+- @v5 It's his money, but __@v5b* he waits for it__
+--- @agr
+# So they choose __@a0* before the building goes in__
+[left 38]
+image contract 1:1 w=440
+[right]
+list plain
+- @a1 They write it __@a1b in the agreement__
+- @a2 It stays the same __@a2b every year__
+- @a3 Another building could have // __@a3b a method of its own__
+```
+
+So which one should they pick? They don't [p0] want the same one. [p1] [p2] Nora would pick [p2b] the traditional method, [p3] because she reports [p3b] $6,000 less every year. [p4] [p5] Omar would pick [p5b] the remedial method. [p6] If his tax rate is 30%, it saves him [p6b] $1,800 a year. [eve] Now, the traditional method does even out, [v0] but only when Omar sells. [v1] After 10 years, [v2] he's been taxed on [v2b] $60,000 too much. [v3] Income that a partner's taxed on makes [v3b] his basis higher, [v4] so when he sells, [v4b] his gain is lower. [v5] He gets it back, but [v5b] he waits for it, and the wait could be very long. [agr] That's why they should choose [a0] before the building goes in. [a1] They write it [a1b] in the agreement. [a2] For this building, it has to stay the same [a2b] every year. [a3] If they put in another building someday, that one could have [a3b] a method of its own.
+
+## Omar sells his half (sale)
 
 ```screen
 strip 3
-# Years later, __@ti1 Omar sells his 50% interest__
+# In 2031, Omar __@o0 sells to Priya__
 [left 38]
 image handover 4:3 w=500
 [right]
-big @sell Omar sells to Priya, an outsider
+big @o1 She pays him __@o1b $400,000 in cash__
 list plain
-- @cash Priya pays __@c350 $350,000__ in cash
-- @debt Takes over Omar's __@d100* $100,000__ // share of Kodiak Partners' mortgage
-- @ob2 Omar's outside basis: __@ob3 $330,000__
---- @hold
-strip 3
-# Check __@ti2 holding period__ and partnership status
-[left 38]
-image calendar 1:1 w=460
-[right]
-list plain
-- @lt Held __@lt2* more than 1 year__: capital part // gets long-term rates
-- @term Selling 50% does __@tno=yellow* not terminate__ // Kodiak Partners
-- @close Tax year closes __@cl2 only for Omar__ // on the sale date
---- @amt
-strip 3
-# Count __@ti3 debt relief__ in amount realized
-bridge h=310 max=500000 $
-- @br1 (start) Cash received | ((@a1 350,000))
-- @br2 Debt relief | ((@a2 +100,000))
-- @br3 (total) Amount realized | ((@a3 450,000))
-- @br4 Outside basis | ((@a4 -330,000))
-- @br5 (total) __@a5=arrow Total gain__ | ((@a6 120,000))
-text @trap Debt sits in basis, so skipping it __@tr2=yellow understates the gain__
+- @o2 She takes over his share of // the debt, __@o2b $50,000__
+- @o3 His basis in his share is __@o3b $310,000__
+- @o4 Larch Partners __@o4b goes on__ without him
+--- @gai
+# The debt is __@d0* part of the price__
+bridge h=380 max=500000 $
+- @d1 (start) Cash | ((@d1b 400000))
+- @d2 Debt | ((@d2b +50000))
+- @d3 (total) Amount // realized | ((@d3b 450000))
+- @d4 Basis | ((@d4b -310000))
+- @d5 (total) Gain | ((@d5b 140000))
+text @d6 Without the debt, he'd think it was __@d6b=yellow $90,000__
 ```
 
-Years later, [ti1] Omar sells his 50% interest in Kodiak Partners to Priya, an outsider. [sell] [cash] Priya pays [c350] $350,000 in cash [debt] and takes over Omar's [d100] $100,000 share of Kodiak's mortgage. [ob2] Omar's outside basis, debt included, is [ob3] $330,000. [hold] Check [ti2] timing and partnership status first. [lt] Holding the interest [lt2] more than one year qualifies the capital portion for long-term rates. [term] Selling 50% or more does [tno] not terminate the partnership: technical terminations were repealed after 2017, so Kodiak keeps its tax year and depreciation schedules. [close] The tax year closes [cl2] only for Omar on the sale date. [amt] Now compute Omar's gain, and [ti3] count the debt relief. [br1] Start with [a1] $350,000 of cash. [br2] Add [a2] $100,000 of debt relief [br3] for [a3] $450,000 realized. [br4] Subtract his [a4] $330,000 basis. [br5] [a5] Total gain is [a6] $120,000. [trap] Debt already sits inside outside basis, so skipping it [tr2] understates the gain by $100,000.
+Now it's 2031, and Omar [o0] sells his half to Priya. [o1] She pays him [o1b] $400,000 in cash. [o2] She also takes over his share of the partnership's debt, and that's [o2b] $50,000. [o3] His basis in his share is [o3b] $310,000. [o4] And Larch [o4b] goes on without him. Selling half of a partnership doesn't end it. [gai] So what's his gain? The debt is [d0] part of the price. He doesn't owe it anymore, so it's as good as cash. [d1] Start with [d1b] $400,000 of cash, [d2] and add [d2b] $50,000 of debt. [d3] So he realized [d3b] $450,000. [d4] Take away his basis, [d4b] $310,000, [d5] and the gain is [d5b] $140,000. [d6] If he forgot the debt, he'd think that it was only [d6b] $90,000.
 
-## Section 751 hot assets carve-out (hot)
+## How much is ordinary income? (hot)
 
 ```screen
-strip 3
-# Look inside Kodiak Partners for __@ti1 hot assets__
-[left 38]
-image search 1:1 w=460
-[right]
-big @s751 Section 751 carves out ordinary income
-list plain
-- @ur __@ur2* Unrealized receivables__: cash-method // bills and depreciation recapture
-- @inv __@inv2* All inventory items__: no substantial // appreciation test on a sale
---- @assets
-strip 3
-# Omar's 50% share of __@ti2 Kodiak Partners' assets__
-table Omar's 50% share | Fair value | Basis | Gain
-- @r1 Cash-method receivables (hot) | $30,000 | $0 | ((@g1 $30,000))
-- @r2 Equipment recapture (hot) | 45,000 | 30,000 | ((@g2 15,000))
-- @r3 Inventory, 110% of basis (hot) | 55,000 | 50,000 | ((@g3 5,000))
-- @r4 Real estate, non-hot | 320,000 | 250,000 | ((@g4=black 70,000))
-- @r5 (total) __@r5b=arrow Total__ | $450,000 | $330,000 | $120,000
---- @carve
-strip done 3 @c50 $50,000 ordinary
-# Carve out __@ti3 the hot assets first__
-stack max=120000 Omar's $120,000 total gain
-- @c50 green 50000 __@o50* $50,000__ ;; Section 751 ordinary income
-- @c70 gray 70000 __@o70 $70,000__ ;; Long-term capital gain
-text @pre Collecting bills before the sale __@pre2=yellow* does not dodge__ ordinary tax
---- @loss751
-strip 3
-# Trap: ordinary income even on __@ti4 a sale at a loss__
-[left 38]
-image bills 1:1 w=450
-[right]
-big @ex Sold at a $20,000 overall loss, // with $30,000 receivables
-table Omar reports | Amount
-- @lo1 Section 751 ordinary income | ((@lo1b $30,000))
-- @lo2 Capital loss | ((@lo2b=black ($50,000)))
-- @lo3 (total) Net result | ($20,000)
+# Some of what Larch Partners owns is __@h0=yellow* hot__
+cards h=200
+- @h1 ![bills] __@h1b Receivables__ ;; Bills that customers haven't paid yet
+- @h2 ![machine-setup] __@h2b Recapture__ ;; Depreciation taken on equipment
+- @h3 ![each-thing-one-drawer] __@h3b Inventory__ ;; Parts that it sells
+text @h4 __@h4b Section 751__: the gain from these is ordinary income
+--- @hal
+# Omar's half of the gain is __@k0 split in two__
+table Omar's half | Gain | Kind of income
+- @k1 Receivables | @k1b $40,000 | @k5 Ordinary
+- @k2 Recapture on equipment | @k2b 14,000 | @k5 Ordinary
+- @k3 Inventory | @k3b 6,000 | @k5 Ordinary
+- @k6 Everything else | @k6b 80,000 | @k7 Capital gain
+- (total) @k8 All of it | ((@k8b=black $140,000)) |
+--- @tax
+# So __@x0=yellow* $60,000__ is taxed at the higher rates
+stack max=140000 Omar's $140,000 gain
+- @x1 dark 60000 __@x1b $60,000__ ;; Ordinary income: 35%, or $21,000
+- @x2 green 80000 __@x2b $80,000__ ;; Capital gain: 20%, or $16,000
+text @x3 Can he collect the bills first? That __@x3b=yellow* doesn't help__
+text @x4 His half is still ordinary income, on his __@x4b Schedule K-1__
 ```
 
-Is all $120,000 capital gain? No. [ti1] Look inside Kodiak for hot assets. [s751] Section 751 carves out what would be ordinary income if Kodiak sold everything. [ur] First, [ur2] unrealized receivables: cash-method receivables plus Section 1245 and 1250 depreciation recapture. [inv] Second, [inv2] all inventory items. On a sale of an interest, all inventory is hot, with no substantially appreciated threshold. [assets] Check Omar's 50% share of [ti2] Kodiak's assets. [r1] Cash-method receivables hold [g1] $30,000 of ordinary gain. [r2] Equipment recapture holds [g2] $15,000. [r3] Inventory worth 110% of basis is still hot, adding [g3] $5,000. [r4] Real estate holds [g4] $70,000 of non-hot gain, [r5] [r5b] totaling $120,000. [carve] So [ti3] carve out the hot assets first: [c50] [o50] $50,000 is ordinary income, [c70] leaving [o70] $70,000 of long-term capital gain. [pre] Collecting receivables before closing [pre2] does not help: Omar's share just arrives on Schedule K-1 as ordinary income instead. [loss751] And Section 751 still runs on [ti4] a sale at a loss. [ex] With a $20,000 overall loss and $30,000 of receivables, [lo1] Omar reports [lo1b] $30,000 ordinary income [lo2] and a [lo2b] $50,000 capital loss, [lo3] netting to minus $20,000.
+Is it all capital gain? No, because some of what Larch owns is [h0] hot. [h1] Hot assets are [h1b] receivables, the bills that customers haven't paid yet. Larch is on the cash method, so nobody's been taxed on those. [h2] They're [h2b] recapture, which is the depreciation that it took on its equipment. [h3] And they're [h3b] inventory, like the parts that it sells. [h4] Under [h4b] Section 751, Omar's gain from these is ordinary income. [hal] So his gain is [k0] split in two. [k1] His half of the gain in the receivables is [k1b] $40,000. [k2] In the equipment, it's [k2b] $14,000, [k3] and in the inventory, it's [k3b] $6,000. [k5] All of that is ordinary income. [k6] [k6b] The other $80,000 is [k7] capital gain, [k8] [k8b] and that makes the $140,000. [tax] So [x0] $60,000 is taxed at the higher rates. [x1] At 35%, he owes [x1b] $21,000 on it. [x2] He's owned his share for more than a year, so he owes 20% on [x2b] the other $80,000, and that's $16,000. [x3] Could he wait, and collect the bills before he sells? That [x3b] doesn't help. [x4] His half of that money is still ordinary income. It just gets to him on his [x4b] Schedule K-1.
 
-## Installment sale limits on hot assets (installment)
+## What if he's paid over time? (later)
 
 ```screen
-strip 3
-# What if Priya pays __@ti1 in installments__?
+strip done 3 @m6 Ordinary income, right away
+# The capital gain __@m0 can wait__
 [left 38]
-image seller-note 4:3 w=500
+image seller-note 4:3 w=480
 [right]
-big @deal $350,000 note over two years
+big @m1 Priya pays __@m1b $100,000 a year__ // for four years
 list plain
-- @y1 $175,000 in Year 1, // and $175,000 in Year 2
-- @cap Capital gain: __@cap2* deferred__ // as payments arrive
-- @ord Hot assets: __@ord2=yellow* all taxed in Year 1__
---- @bars
-strip 3
-# __@ti2 Ordinary income cannot wait__ for Year 2
-columns h=350 max=60 $
-- (legend) green Section 751 ordinary income, in thousands
-- (legend) gray Capital gain, in thousands
-- @yr1 Year 1 | ((@v1 50)) | ((@v2=black 35))
-- @yr2 Year 2 | 0 | ((@v3=black 35))
-eq @gpp Contract price $350,000: | @gpp2 $70,000 ÷ $350,000 = __@gpp3 20%__ on each payment
+- @m2 It's __@m2b the installment method__
+- @m3 A quarter of the cash, each year
+- @m4 So __@m4b* a quarter of the capital gain__, each year
+--- @yrs
+# But the ordinary income __@m5=yellow* can't wait__
+columns h=400 max=70000 $
+- (legend) dark Ordinary income
+- (legend) green Capital gain
+- @n1 2031 | ((@m6 60000)) | ((@n1b 20000))
+- @n2 2032 | 0 | 20000
+- @n2 2033 | 0 | 20000
+- @n2 2034 | 0 | 20000
+--- @fir
+# He needs __@z0 enough cash in 2031__ to pay the tax
+table In 2031 | Reported | Tax
+- @z1 Ordinary income, at 35% | $60,000 | @z1b $21,000
+- @z2 Capital gain, at 20% | 20,000 | @z2b 4,000
+- (total) @z3 All of it | $80,000 | ((@z3b $25,000))
+text @z5 He can pay it from __@z5b the first $100,000__
+text @z4 With __@z4b=yellow* only $10,000__ that year, he'd still owe the $21,000
 ```
 
-What if Priya pays [ti1] in installments? [deal] Suppose she assumes the $100,000 mortgage and pays $350,000 cash across two years: [y1] $175,000 in Year 1 and $175,000 in Year 2. [cap] Omar's $70,000 capital gain is [cap2] deferred as payments arrive. [ord] His $50,000 of Section 751 ordinary income from receivables, recapture, and inventory is [ord2] all taxed in Year 1. [bars] See how the gain splits across both years. [gpp] With debt below basis, contract price is $350,000. [gpp2] Dividing $70,000 by $350,000 gives a [gpp3] 20% gross profit percentage on the capital gain. [yr1] In Year 1, Omar reports all [v1] $50,000 ordinary plus [v2] $35,000 capital, or $85,000 total. [yr2] In Year 2, [ti2] zero ordinary income remains, leaving just [v3] $35,000 capital gain.
+What if Priya can't pay all of it now? [m1] Say that she pays [m1b] $100,000 a year, for four years. Then the capital gain [m0] can wait. [m2] Omar can use [m2b] the installment method. [m3] A quarter of the cash comes in each year, [m4] so he reports [m4b] a quarter of the capital gain each year, too. [yrs] [n1] That's [n1b] $20,000 in 2031, [n2] and $20,000 in each of the next three years. But the ordinary income [m5] can't wait. He reports all [m6] $60,000 of it in 2031, the year of the sale. [fir] So he needs [z0] enough cash in 2031 to pay the tax. [z1] On the ordinary income, it's [z1b] $21,000. [z2] On a quarter of the capital gain, it's [z2b] $4,000. [z3] That's [z3b] $25,000, [z5] and he can pay it from [z5b] the first $100,000. [z4] But if Priya paid him [z4b] only $10,000 that year, he'd still owe the $21,000. So the first payment matters.
 
-## Section 754 step-up for the buyer (stepup)
+## What should Priya ask for? (step)
 
 ```screen
 strip 4
-# Priya faces a __@ti1 $120,000 basis gap__
+# Priya __@q0=yellow* paid for more__ than she gets
+stack max=450000 Her basis in her share
+- @q1 green 450000 __@q1b $450,000__ ;; What she paid, with the debt
+stack max=450000 Her half of the partnership's own basis
+- @q2 gray 310000 __@q2b $310,000__ ;; The same as Omar's was
+- @q3 (hatch) 140000 __@q3b $140,000__ ;; The gap
+text @q4 When customers pay those bills, she's taxed on __@q4b=yellow $40,000__
+--- @ele
+# A Section 754 election __@e0* closes the gap__
+table Priya's half | Before | Step-up | After
+- @e1 Receivables | $0 | ((@e1b $40,000)) | $40,000
+- @e2 Equipment | 36,000 | ((@e2b 14,000)) | 50,000
+- @e3 Inventory | 24,000 | ((@e3b 6,000)) | 30,000
+- @e4 Everything else | 250,000 | ((@e4b 80,000)) | 330,000
+- (total) @e5 All of it | $310,000 | ((@e5b $140,000)) | $450,000
+--- @ask
+strip done 4 @f4 Ask before the price is set
+# She should ask for it __@f0* before they agree on a price__
 [left 38]
-image partnership-basis-stepup 1:1 w=460
-[right]
-big @prob Without a __@p754* Section 754 election__
-list plain
-- @po Priya's outside basis: __@po2 $450,000__
-- @pi Share of inside basis: __@pi2 $330,000__
-- @dbl When bills are paid, Priya gets // __@dbl2=yellow* taxed on income she paid for__
---- @step
-strip 4
-# Section 754 __@ti2 lifts Priya's inside basis__
-table Priya's 50% share | Inside basis | Step-up | New basis
-- @s1 Receivables | $0 | ((@u1 +$30,000)) | $30,000
-- @s2 Equipment | 30,000 | ((@u2 +15,000)) | 45,000
-- @s3 Inventory | 50,000 | ((@u3 +5,000)) | 55,000
-- @s4 Real estate | 250,000 | ((@u4 +70,000)) | 320,000
-- @s5 (total) __@s5b=arrow Total__ | $330,000 | ((@u5 +$120,000)) | $450,000
---- @elect
-strip done 4 @el2 Negotiate first
-# __@ti3 Only Kodiak Partners can__ make the election
-[left 38]
-image tax-return 1:1 w=460
+image partnership-basis-stepup 1:1 w=450
 [right]
 list plain
-- @el1 Filed on __@el1b Kodiak Partners' return__, // not Priya's own return
-- @el2 Ask for it __@el2b* before agreeing on a price__
-- @el3 Stays binding until // __@el3b=yellow the IRS approves revocation__
-- @ret Compare a sale with // __@ret2 a partnership retirement buyout__
+- @f1 __@f1b Larch Partners__ makes the election, not Priya
+- @f2 It's __@f2b for her alone__, so Nora's share stays the same
+- @f3 But it covers __@f3b=yellow later sales__, too, // even if basis __@f5 goes down__
+--- @buy
+# Omar should compare it with __@b0 a buyout__
+buckets h=200
+- @b1 ![handover] Priya buys his share
+  - @b2 The rules that you just saw
+- @b3 ![cash] Larch Partners buys him out
+  - @b4 __@b4b Section 736__: some of it can be // __@b4c=yellow ordinary income__
 ```
 
-Now look at Priya, the buyer. [ti1] She has a $120,000 basis gap. [prob] [po] Her outside basis is [po2] $450,000, [pi] while her share of Kodiak's inside basis is still [pi2] $330,000. [dbl] Without a [p754] Section 754 election, collecting those receivables leaves Priya [dbl2] taxed on $30,000 of ordinary income she already paid Omar for. [step] A Section 754 election [ti2] lifts Priya's personal inside basis by $120,000, matching Omar's gain asset by asset: [s1] [u1] $30,000 to receivables, wiping out her tax when clients pay, [s2] [u2] $15,000 to equipment for extra future depreciation, [s3] [u3] $5,000 to inventory, [s4] and [u4] $70,000 to real estate so she owes zero tax on the old appreciation when Kodiak sells. [s5] [s5b] That [u5] $120,000 adjustment belongs only to Priya, leaving Nora's basis completely unchanged. [elect] Remember [ti3] only Kodiak Partners can elect it. [el1] It goes on [el1b] Kodiak's return, not Priya's, [el2] so Priya should negotiate it [el2b] before agreeing on price, and Omar should offer it because it makes his interest more valuable. [el3] Once made, it binds future transfers and distributions until [el3b] the IRS approves revocation. [ret] And always compare an outside sale with [ret2] a partnership retirement buyout, which can shift goodwill between capital gain and ordinary deductions.
+Now look at it from Priya's side. She [q0] paid for more than she gets. [q1] Her basis in her share is [q1b] $450,000, which is what she paid, with the debt. [q2] But her half of the partnership's own basis is the same as Omar's was, [q2b] $310,000. [q3] That leaves [q3b] a gap of $140,000. Why does it matter? [q4] When customers pay those old bills, Priya is taxed on [q4b] $40,000, and she's already paid Omar for it. [ele] A Section 754 election [e0] closes the gap. Her half of the basis goes up, piece by piece. [e1] The receivables go up by [e1b] $40,000, so now there's nothing left to tax. [e2] The equipment goes up by [e2b] $14,000, [e3] the inventory by [e3b] $6,000, [e4] and everything else by [e4b] $80,000. [e5] That's [e5b] $140,000 in all. [ask] So she should ask for it [f0] before they agree on a price. [f1] Priya can't make this election. [f1b] Larch does, on its tax return. [f2] The step-up is [f2b] for her alone, so nothing changes for Nora. [f3] But once it's made, it covers [f3b] later sales, too, even if that makes somebody's basis [f5] go down. And it takes the IRS's permission to stop. [f4] So Nora has to want it. [buy] And before he signs, Omar should compare this with [b0] a buyout. [b1] [b2] If Priya buys his share, it's the rules that you just saw. [b3] But Larch could buy him out instead. [b4] Then [b4b] Section 736 decides how it's taxed, and some of it can be [b4c] ordinary income that the partnership deducts.
 
-## The whole thing on one screen (recap)
+## Going in, and getting out (recap)
 
 ```screen
-strip off
-# Contributed property and sales, __@ti1 in six rules__
+# Plan it __@ti* before you sign__
 recap
-- @r1 :scale: Section 704(c) | @r1b Built-in gain stays with __@z1* the contributor__
-- @r2 :layers: Three methods | @r2b Traditional hits __@z2=yellow* ceiling rule__; remedial __@z3* always fixes__
-- @r3 :calculator: Amount realized | @r3b Cash plus __@z4* debt relief__, minus outside basis
-- @r4 :flame: Section 751 hot assets | @r4b Receivables, recapture, and __@z5* all inventory__ are ordinary
-- @r5 :calendar: Installment sales | @r5b Capital gain waits; __@z6=yellow* hot assets taxed Year 1__
-- @r6 :arrow-up-right: Section 754 election | @r6b Steps up __@z7* only the buyer's__ inside basis
+- @r1 :building-2: Property goes in | @r1b __@r1c* Tax depreciation__ may come up short
+- @r2 :scale: Three methods | @r2b __@r2c* Remedial__ always fixes it
+- @r3 :calculator: The seller's gain | @r3b Count __@r3c* the debt__
+- @r4 :flame: Hot assets | @r4b __@r4c=yellow* Ordinary income__, in the year of the sale
+- @r5 :calendar-days: Paid over time | @r5b Only the __@r5c* capital gain__ waits
+- @r6 :trending-up: The buyer | @r6b Asks for a __@r6c* Section 754__ election
 ```
 
-Here are all six rules [ti1] on one screen. [r1] Under Section 704(c), [r1b] built-in gain stays with [z1] the contributor. [r2] Traditional hits [z2] the ceiling rule, curative borrows same-character items, and [r2b] remedial [z3] always fixes the distortion. [r3] On a sale, [r3b] count cash plus [z4] debt relief. [r4] Section 751 makes receivables, recapture, and [z5] all inventory ordinary, [r4b] even at a loss. [r5] On an installment sale, [r5b] capital gain waits while [z6] hot assets are taxed in Year 1. [r6] And Section 754 [r6b] lifts [z7] only the buyer's inside basis.
+So whether it's going in or getting out, plan it [ti] before you sign. [r1] When property goes in, [r1b] the [r1c] tax depreciation may come up short for the other partner. [r2] There are three methods, [r2b] and the [r2c] remedial method always fixes it. [r3] When a partner sells, [r3b] count [r3c] the debt. [r4] Gain from hot assets is [r4b] [r4c] ordinary income, and it's taxed in the year of the sale. [r5] If the seller's paid over time, [r5b] only the [r5c] capital gain waits. [r6] And the buyer [r6b] asks for a [r6c] Section 754 election.
 
 ## Where to go next (outro)
 
-[links] Agree on the allocation method going in, and plan for hot assets and Section 754 coming out. [next] Next, we turn to like-kind exchanges, where real estate owners defer gain by swapping buildings while watching boot and mortgages.
+[links] So Nora and Omar picked a method before the building went in, and Priya asked for her election before she paid. [next] In the next video, we start on real estate. Two owners trade buildings that still have loans on them, and one of them gets some cash, too.

@@ -46,7 +46,7 @@ timeline 0..36 pad=0
 text @ple The officer __@ple+0.5 pleaded guilty__
 ```
 
-What makes something fraud? If [err] somebody types a wrong number [nom] by accident, that's an error. Fraud is a misstatement that somebody makes [pur] on purpose. [hid] They want to fool you, and they try to [hide] hide it from you, too. [kos] And it can get [big] very big. Koss makes headphones, in Milwaukee. [k0] For years, a senior accounting officer [stl] stole from it, [k0b] until [dec] December 2009. [k1] In fiscal 2008, the officer took [m1] $5.1 million. [k2] The next year, [m2] $8.5 million. [k3] And in less than six months after that, [m3] $10.3 million. It kept [ti1] getting bigger. [tot] Altogether, more than $30 million was gone, [ple] and the officer pleaded guilty. Koss had to [ti2] correct its financial statements, [c1] for two years, and [c2] three quarters of the next one. [title] In this video, we'll meet a clerk who [dale] pays himself. We'll see [triangle] the three things that you usually find behind a fraud, [steps] what an auditor has to do about it, [match] how you'd catch him, and [tell] who you'd have to tell.
+What makes something fraud? If [err] somebody types a wrong number [nom] by accident, that's an error. Fraud is a misstatement that somebody makes [pur] on purpose. [hid] They want to fool you, and they try to [hide] hide it from you, too. [kos] And it can get [big] very big. Koss makes headphones, in Milwaukee. [k0] A senior accounting officer [stl] stole from it, [k0b] from fiscal 2005 until [dec] December 2009. [k1] In fiscal 2008, the officer took [m1] $5.1 million. [k2] The next year, [m2] $8.5 million. [k3] And in less than six months after that, [m3] $10.3 million. It kept [ti1] getting bigger. [tot] Altogether, more than $30 million was gone, [ple] and the officer pleaded guilty. Koss had to [ti2] correct its financial statements, [c1] for two years, and [c2] three quarters of the next one. [title] In this video, we'll meet a clerk who [dale] pays himself. We'll see [triangle] the three things that you usually find behind a fraud, [steps] what an auditor has to do about it, [match] how you'd catch him, and [tell] who you'd have to tell.
 
 ## Two kinds of fraud (kinds)
 
@@ -209,7 +209,7 @@ list plain
 - @prf It is __@prf+0.3* a warning sign__, not proof
 ```
 
-Say that you run Sloth. Which side can you change? [no1] You can't pay off Dale's cards, and [no2] you can't change his mind. [yes] But you can have somebody else approve the bills. Then [aln] Dale can't do this alone, and his chance gets a lot smaller. So controls work mainly on [ti1] opportunity. [kr] And they only help if there's [ti2] no way around them. Go back to Koss. [ceo] The SEC said that the CEO had to approve [inv] every invoice of $5,000 or more. [wire] But the officer used wire transfers and cashier's checks, and [ninv] those aren't invoices. [oct] In one month, October 2009, there were [sev] 17 wires, for [amt] about $1.5 million. [what] It also matters what there is to steal. [ti3] Which of these would you take? [beam] A steel beam is [hvy] heavy, and hard to carry. [ctl] But one of these controllers is worth $2,000, and it fits in a backpack. [lkd] If it's in a room that nobody locks, the risk is even higher. [vac] And notice who [nev] never takes a vacation. [aw] Somebody who's hiding something can't be away, [sub] because then another person does their job, and may find it. [prf] That doesn't prove anything. But it's a warning sign.
+Say that you run Sloth. Which side can you change? [no1] You can't pay off Dale's cards, and [no2] you can't change his mind. [yes] But you can have somebody else approve the bills. Then [aln] Dale can't do this alone, and his chance gets a lot smaller. So controls work mainly on [ti1] opportunity. [kr] And they only help if there's [ti2] no way around them. Go back to Koss. [ceo] The SEC said that the CEO had to approve [inv] every invoice of $5,000 or more. [wire] But the officer used wire transfers and cashier's checks, and [ninv] those aren't invoices. [oct] In one month, October 2009, there were [sev] 17 wires, for [amt] about $1.5 million. [what] What there is to steal is part of the chance, too. [ti3] Which of these would you take? [beam] A steel beam is [hvy] heavy, and hard to carry. [ctl] But one of these controllers is worth $2,000, and it fits in a backpack. [lkd] If it's in a room that nobody locks, the risk is even higher. [vac] And notice who [nev] never takes a vacation. [aw] Somebody who's hiding something can't be away, [sub] because then another person does their job, and may find it. [prf] That doesn't prove anything. But it's a warning sign.
 
 ## Which side is it? (sort)
 
@@ -229,7 +229,7 @@ list
 - (v@lk) @lk They tell you __@lk+0.3 where to look__
 ```
 
-Let's try it on [ti1] another client. Polar Inc. cans fish, and we hear three things there. [q1] The bank can ask for its loan back if profit drops. That gives management [g1] a reason to make profit look better, [a1b] so it's pressure. [q2] The board of directors hasn't met since March. Nobody's watching, and that's [g2] a chance, [a2b] so it's opportunity. [q3] And the CEO likes to say that rules are for accountants. There's [g3] the excuse, already made. [a3b] That's attitude. [rf] The exam calls facts like these [ti2] fraud risk factors. [np] They don't prove that there's fraud. [lk] They tell you where to look.
+Let's try it on another client, Polar Inc. We hear [ti1] three facts about it. [q1] The bank can ask for its loan back if profit drops. That gives management [g1] a reason to make profit look better, [a1b] so it's pressure. [q2] The board of directors hasn't met since March. Nobody's watching, and that's [g2] a chance, [a2b] so it's opportunity. [q3] And the CEO likes to say that rules are for accountants. There's [g3] the excuse, already made. [a3b] That's attitude. [rf] The exam calls facts like these [ti2] fraud risk factors. [np] They don't prove that there's fraud. [lk] They tell you where to look.
 
 ## Before you know about Dale (steps)
 
@@ -241,10 +241,10 @@ svg h=520
 <picture name="team" x="600" y="280" width="270" height="270" data-at="s2" />
 <picture name="explains-books" x="990" y="280" width="270" height="270" data-at="s3" />
 <picture name="search" x="1380" y="280" width="270" height="270" data-at="s4" />
-<g data-at="s1"><text x="210" y="424" text-anchor="middle" font-weight="500" hl="s1+0.4*">Doubt</text><text class="ax" x="210" y="476" text-anchor="middle">Even an honest client</text></g>
+<g data-at="s1"><text x="210" y="424" text-anchor="middle" font-weight="500" hl="s1+0.4*">Doubt</text><text class="ax" x="210" y="476" text-anchor="middle">Professional skepticism</text></g>
 <g data-at="s2"><text x="600" y="424" text-anchor="middle" font-weight="500" hl="how*">Talk</text><text class="ax" x="600" y="476" text-anchor="middle">The whole team</text></g>
 <g data-at="s3"><text x="990" y="424" text-anchor="middle" font-weight="500" hl="s3+0.4*">Ask</text><text class="ax" x="990" y="476" text-anchor="middle">Not just management</text></g>
-<g data-at="s4"><text x="1380" y="424" text-anchor="middle" font-weight="500" hl="odd*">Look</text><text class="ax" x="1380" y="476" text-anchor="middle">For odd numbers</text></g>
+<g data-at="s4"><text x="1380" y="424" text-anchor="middle" font-weight="500" hl="odd*">Look</text><text class="ax" x="1380" y="476" text-anchor="middle">Analytical procedures</text></g>
 --- @sup
 # This number __@ti2=yellow does not make sense__
 [left 52]
@@ -266,7 +266,7 @@ list plain
 - @dsg So we look at __@dsg+0.3 the controls__ over it: // __@dw designed well__, and __@us in use__?
 ```
 
-Now, [ti1] go back to the day before anybody knows about Dale. We're Sloth's auditors. What do we have to do? [s1] We start with doubt. Maybe Sloth has been honest for ten years. We don't count on that. [s2] Then the partner and the team sit down, and talk about [how] how somebody could steal here, or make up sales, and how they'd hide it. [s3] We ask questions. We ask management, the board, and internal audit, and other people who work there. [s4] And we look for numbers that [odd] don't make sense. [sup] Here's one. Office supplies went from [y1] $120,000 [y2] to $210,000. [up] That's $90,000 more, for the same people in the same office, [wy] and nobody can tell us [ti2] why. [nm] So we [ti3] name the risk. [mk] Somebody may have made up a supplier. [sig] And a fraud risk is always a significant risk. [dsg] So we have to look at the controls over it, too: are they [dw] designed well, and is anybody [us] really using them?
+Now, [ti1] go back to the day before anybody knows about Dale. We're Sloth's auditors. What do we have to do? [s1] We start with doubt, or professional skepticism. Maybe Sloth has been honest for ten years. We don't count on that. [s2] Then the partner and the team sit down, and talk about [how] how somebody could steal here, or make up sales, and how they'd hide it. [s3] We ask questions. We ask management, the board, and internal audit, and other people who work there. [s4] And we do analytical procedures, which means that we [odd] look for numbers that don't make sense. [sup] Here's one. Office supplies went from [y1] $120,000 [y2] to $210,000. [up] That's $90,000 more, for the same people in the same office, [wy] and nobody can tell us [ti2] why. [nm] So we [ti3] name the risk. [mk] Somebody may have made up a supplier. [sig] And a fraud risk is always a significant risk. [dsg] So we have to look at the controls over it, too: are they [dw] designed well, and is anybody [us] really using them?
 
 ## Two risks on every list (always)
 
@@ -331,7 +331,7 @@ table Somebody may be | So we
 - @c2 Keeping what customers pay, // and hiding it with false credits | __@c2b Ask the customers__ // about those credits
 - @c3 Paying workers // who do not exist | Look for __@c3b one bank account // with two names__
 --- @sur
-# And do something __@ti4 they do not expect__
+# And be __@ti4 unpredictable__
 [left 38]
 image surprise-count 1:1 w=500
 [right]
@@ -340,16 +340,16 @@ list plain
 - @su2 Count at a warehouse // __@su2+0.5 without telling them first__
 ```
 
-So how do we find a fake supplier? [cnt] We could count every box in the warehouse, and [nvf] we'd never find one. A test has to [ti1] fit the scheme. Think about it from the thief's side. [get] The money has to get to him somehow. [l1] So we take the list of suppliers, with their addresses and bank accounts. [l2] We take the list of employees. We have a computer look for a match, [ti2] and there it is. Evergreen is at [e1] 12 Elm Lane, [e2] and so is Dale. [pull] We pull every bill from Evergreen, and there are 18 of them, [five] at $5,000 each. [n90] That's $90,000, [gap] exactly what office supplies went up by. [oth] [ti3] Other schemes need other tests. [c1] If somebody may be taking cash, [c1b] count it, near year-end. [c2] If a clerk may be keeping what customers pay, and hiding it with false credits, [c2b] ask the customers about those credits. [c3] If there may be workers on the payroll who don't exist, [c3b] look for two names with one bank account. [sur] And in every audit, do something that [ti4] they don't expect. [su1] Test an account that you usually skip. [su2] Or count at a warehouse without telling them first.
+So how do we find a fake supplier? [cnt] We could count every box in the warehouse, and [nvf] we'd never find one. A test has to [ti1] fit the scheme. Think about it from the thief's side. [get] The money has to get to him somehow. [l1] So we take the list of suppliers, with their addresses and bank accounts. [l2] We take the list of employees. We have a computer look for a match, [ti2] and there it is. Evergreen is at [e1] 12 Elm Lane, [e2] and so is Dale. [pull] We pull every bill from Evergreen, and there are 18 of them, [five] at $5,000 each. [n90] That's $90,000, [gap] exactly what office supplies went up by. [oth] [ti3] Other schemes need other tests. [c1] If somebody may be taking cash, [c1b] count it, near year-end. [c2] If a clerk may be keeping what customers pay, and hiding it with false credits, [c2b] ask the customers about those credits. [c3] If there may be workers on the payroll who don't exist, [c3b] look for two names with one bank account. [sur] And in every audit, be [ti4] unpredictable. Do something that they don't expect. [su1] Test an account that you usually skip. [su2] Or count at a warehouse without telling them first.
 
 ## Who has to know? (tell)
 
 ```screen
 # It is not material, so __@ti1=yellow can we let it go__?
-stack max=400000 What Dale took
+stack max=500000 What Dale took
 - @m9 green 90000 __@m9+0.3 $90,000__
-stack max=400000 Materiality for Sloth Security
-- @m4 gray 400000 __@m4+0.3 $400,000__
+stack max=500000 Materiality for Sloth Security
+- @m4 gray 500000 __@m4+0.3 $500,000__
 list
 - (x@nope) @nope No. It is __@iso=yellow* usually not a one-time thing__
 - (!@els) @els What else did he touch, and __@tru who can we still believe__?
@@ -375,7 +375,7 @@ list plain
 - @wdr If management will not act, we ask // if we __@wdr+0.9 can stay on the job__
 ```
 
-[m9] So Dale took $90,000. [m4] Materiality for Sloth is $400,000. Can we [ti1] let it go? [nope] No. Somebody who does this usually [iso] doesn't do it just once. [els] So we ask what else he touched, and [tru] who we can still believe. And we have to tell somebody. [t1] [ti2] Management comes first, and that's for [t1b] any fraud, even a small one. We go to the right level, [soon] and we don't wait. [t2] The board, or its audit committee, hears about it too if it's [w1] management, or [w2] somebody with a big role in the controls, or [w3] if it makes the statements materially wrong. Dale approves payments, so they hear about Dale. [t3] And outside the company? [ti3] Ordinarily, nobody. What we know about a client is confidential, unless [exc] something like a law [sbp] or a subpoena says that we have to tell. [wdr] And if management won't do anything about it, we ask ourselves if we can stay on the job at all.
+[m9] So Dale took $90,000. [m4] Materiality for Sloth is $500,000. Can we [ti1] let it go? [nope] No. Somebody who does this usually [iso] doesn't do it just once. [els] So we ask what else he touched, and [tru] who we can still believe. And we have to tell somebody. [t1] [ti2] Management comes first, and that's for [t1b] any fraud, even a small one. We go to the right level, [soon] and we don't wait. [t2] The board, or its audit committee, hears about it too if it's [w1] management, or [w2] somebody with a big role in the controls, or [w3] if it makes the statements materially wrong. Dale approves payments, so they hear about Dale. [t3] And outside the company? [ti3] Ordinarily, nobody. What we know about a client is confidential, unless [exc] something like a law [sbp] or a subpoena says that we have to tell. [wdr] And if management won't do anything about it, we ask ourselves if we can stay on the job at all.
 
 ## A reason, a chance, an excuse (recap)
 

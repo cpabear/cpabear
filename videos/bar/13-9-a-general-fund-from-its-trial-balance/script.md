@@ -1,158 +1,324 @@
 ---
 number: 13.9
 title: A general fund // from its trial balance
-subtitle: Building the operating statement, closing entry, and balance sheet under modified accrual
+subtitle: One list of accounts, two statements
 bear: books
 voice: Tegan
 spoken: shine
+links: Governmental Funds Financial Statements: the chapter and its practice questions
 ---
 
-## Turning a county trial balance into two fund statements (hook)
+## One list, two statements (hook)
 
 ```screen
-# Build the __@ti1 operating statement__, then __@ti2 balance sheet__
-[left 40]
-image courthouse 1:1 w=480
+# A county's year starts as __@ti1 one long list__
+[left 38]
+image bookkeeper 1:1 w=480
 [right]
-big @one Modified accrual flips // three habits from __@one2* corporate GAAP__
 list plain
-- @a1 __@a1a* No capital assets__ or long-term // bonds on the fund balance sheet
-- @a2 __@a2a* Transfers out__ sit below // expenditures as other financing uses
-- @a3 __@a3a* Unavailable taxes__ sit as // deferred inflows, not liabilities
---- @far
-# Where FAR stops, and __@ti3 BAR builds the statements__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Introduces measurement focus // and the five governmental funds
-- @b1 ![ledger] BAR
-  - @b2 Works a full __@b3* trial balance__ // into both statements and __@b4* five fund layers__
+- @g Grizzly County's __@g1* general fund__
+- @g2 It pays for __@g3 most of what a county does__
+- @t The list: __@t1* a trial balance__
+- @t2 __@t3 19 accounts__, and what is in each
+--- @two
+# From it, the county makes __@ti2 two statements__
+buckets h=250
+- @y ![calendar] __@y1 The year__
+  - @y2 What __@y3 came in__, and what __@y4 went out__
+- @d ![filing-cabinet] __@d1 The last day__
+  - @d2 What the fund __@d3 has__, and what it __@d4 owes__
 ```
 
-Every governmental fund on BAR uses the current financial resources measurement focus and modified accrual accounting. [ti1] When a simulation hands you a city or county's adjusted trial balance and asks for both fund statements, always build the operating statement first, [ti2] then the balance sheet, because ending fund balance feeds straight into the bottom of the balance sheet. [one] Modified accrual flips three reflexes from [one2] corporate GAAP: [a1] [a1a] no buildings or bonds payable appear on the fund balance sheet; [a2] [a2a] interfund transfers sit in their own section below expenditures; [a3] and [a3a] property taxes collected past the 60-day window sit as deferred inflows of resources, never as liabilities. [far] In FAR, [f1] [f2] you learn the five fund names and modified accrual basics. [b1] In [ti3] BAR, [b2] you turn a full [b3] adjusted trial balance into both statements and classify [b4] every dollar of ending fund balance. [title] In this video, we'll scan [tb] Grizzly County's General Fund trial balance, build [op] the operating statement and closing entry, assemble [bs] the balance sheet with nonspendable and unassigned fund balance, check [layers] all five GASB 54 layers, and catch [road] two special-revenue traps on encumbrances and asset sales.
+A county's year starts out as [ti1] one long list. [g] This one is from Grizzly County's [g1] general fund. [g2] That's the fund that pays for [g3] most of what a county does, like the police. [t] The list is called [t1] a trial balance. [t2] It has [t3] 19 accounts, and how much is in each one. Nobody outside the office could read it. [two] So from that list, the county makes [ti2] two statements. [y] One is for [y1] the year. [y2] It shows what [y3] came in, and what [y4] went out. [d] The other is for [d1] the last day. [d2] It shows what the fund [d3] has, and what it [d4] owes. [title] In this video, we'll make both of them. First, [rules] what a fund leaves out. Then we'll [sort] sort the list, and go through [rev] the money that came in, [exp] the money that was spent, and [oth] the money that moved. After that, [sheet] the balance sheet, [layers] five kinds of fund balance, and [road] one more fund, with two traps.
 
-## Scanning Grizzly County's trial balance (tb)
-
-```screen
-# Grizzly County: __@ti1 sort every account__ first
-table tight Trial balance ($14,410,000 total) | Debit | Credit | Statement
-- @t1 Cash, taxes rec., due from, inv. | $4,210,000 | | __@s1* Balance Sheet__
-- @t2 AP, due to, unearned revenue | | $610,000 | __@s2* Balance Sheet__
-- @t3 Deferred inflows (unavail. tax) | | 180,000 | __@s3* Balance Sheet__
-- @t4 Fund balance, beginning | | 2,700,000 | __@s4* Operating to BS__
-- @t5 Revenues (prop., sales, fees) | | 10,920,000 | __@s5* Operating__
-- @t6 Expenditures + transfers out | 10,200,000 | | __@s6* Operating__
-```
-
-Start by sorting Grizzly County's September 30 adjusted trial balance, which totals $14,410,000 on both sides. [ti1] Before touching a calculator, tag every account by which statement it belongs on. [t1] Cash of $3,200,000, property taxes receivable of $800,000, due from special revenue fund of $150,000, and inventories of $60,000 total $4,210,000 of current financial assets for the [s1] balance sheet. [t2] Accounts payable ($420,000), due to capital projects fund ($100,000), and unearned revenue ($90,000) total $610,000 of liabilities for the [s2] balance sheet. [t3] Deferred inflows for unavailable property taxes, $180,000, sit in their own section on the [s3] balance sheet, separate from liabilities. [t4] Beginning fund balance is $2,700,000, [s4] bridging both statements. [t5] Revenues total $10,920,000, [s5] and [t6] expenditures of $8,850,000 plus transfers out of $1,350,000 belong on the [s6] operating statement. Notice what is completely absent: zero buildings, zero depreciation, and zero general obligation bonds!
-
-## Step 1: operating statement (op)
+## What a fund leaves out (rules)
 
 ```screen
-# Operating statement: revenues, expenditures, transfers
-statement Grizzly County General Fund ;; Operating Statement | Year Ended Sep 30
-- @r1 Property taxes ($7.5M), sales ($2.8M), charges ($620k) | $10,920,000
-- @e1 Current expenditures (gen. gov., safety, works, rec.) | (8,500,000)
-- @e2 Capital outlay expenditures | (350,000)
-- (total) @ex Excess of revenues over expenditures | $2,070,000
-- @o1 Other financing uses: transfers out ($800k + $550k) | (1,350,000)
-- (total) @nc __@nc2=arrow Net change in fund balance__ | ((@net +$720,000))
-- @bg Beginning fund balance | 2,700,000
-- (double) @ef __@ef2=arrow Ending fund balance__ | ((@endfb $3,420,000))
---- @close
-# Closing entry moves __@ti2 +$720,000__ into Fund Balance
-[left 64]
-journal Sep 30 closing entry (summarized)
-- @j1 Dr Revenues (property, sales, charges) | 10,920,000
-- @j2 Cr Expenditures (current + capital outlay) | 8,850,000
-- @j3 Cr Transfers out (debt service + capital projects) | 1,350,000
-- @j4 Cr Fund balance (net increase) | 720,000
+# A fund looks at money it can __@ti1 spend soon__
+[left 38]
+image near-and-far-view 1:1 w=480
 [right]
-image books-close 1:1 w=420
-```
-
-Now build Step 1: the Statement of Revenues, Expenditures, and Changes in Fund Balance, following GASB's fixed section order. [r1] Start with revenues by source: $7,500,000 property taxes, $2,800,000 sales taxes, and $620,000 charges for services, totaling $10,920,000. [e1] Next come expenditures by function: $2,100,000 general government, $4,200,000 public safety, $1,500,000 public works, and $700,000 culture and recreation, totaling $8,500,000, [e2] plus $350,000 of capital outlay, giving $8,850,000 total expenditures. [ex] Revenues minus expenditures leave a $2,070,000 excess. [o1] Now drop to Other Financing Uses for the two transfers out: $800,000 to the debt service fund and $550,000 to the capital projects fund, totaling $1,350,000. Never mix transfers into expenditures! [nc] [nc2] Net change in fund balance is [net] plus $720,000. [bg] Add $2,700,000 beginning fund balance, [ef] [ef2] and ending fund balance is [endfb] $3,420,000. [close] The closing entry locks it in: [j1] debit all revenues for $10,920,000, [j2] credit all expenditures for $8,850,000, [j3] credit transfers out for $1,350,000, [j4] and credit Fund Balance for [ti2] $720,000, lifting it from $2,700,000 to $3,420,000.
-
-## Step 2: fund balance sheet (bs)
-
-```screen
-# Balance sheet: $4.21M assets tie to ending fund balance
-statement Grizzly County General Fund ;; Balance Sheet | Sep 30
-- @a1 Cash ($3.2M), taxes rec. ($800k), due from ($150k), inv. ($60k) | $4,210,000
-- (double) @a2 Total assets | $4,210,000
-- @l1 Total liabilities (AP $420k, due to $100k, unearned $90k) | $610,000
-- @d1 Deferred inflows: unavailable property taxes | 180,000
-- @f1 Fund balance: Nonspendable (inventories) | 60,000
-- @f2 Fund balance: Unassigned (remainder) | 3,360,000
-- (total) @f3 __@f3a=arrow Total fund balance (ties to Step 1!)__ | ((@fb $3,420,000))
-- (double) @tot Total liabilities, deferred inflows, and fund balance | $4,210,000
---- @check
-# Why __@ti1 $60,000__ becomes Nonspendable fund balance
-[left 64]
-stack max=3420 Grizzly County ending fund balance: $3,420,000 ($k)
-- @s1 green 3360 $3,360k ;; Unassigned (available for any purpose)
-- @s2 dark 60 $60k ;; Nonspendable
-note @inv Inventory rule ;; Inventories and prepaids are __@inv2* not in spendable form__, so carve out __@inv3* $60,000 Nonspendable__ first!
+big @s The rest is __@s1=yellow left out__
+list plain
+- @s2 So three things are __@s3 different from a company__
+--- @a
+# There are __@ti2=yellow no trucks or buildings__
+[left 42]
+image cash-out-vs-used-up 1:1 w=520
 [right]
-image warehouse 1:1 w=420
-```
-
-Now build Step 2: the Balance Sheet. [a1] [a2] Total assets sit at $4,210,000. [l1] Liabilities total $610,000. [d1] Deferred inflows of resources sit on their own line right below liabilities at $180,000: those are property taxes expected to be collected more than 60 days after year-end, so they aren't available yet. [f3] [f3a] Total fund balance drops straight in from Step 1 at [fb] $3,420,000. Check the equation: $610,000 plus $180,000 plus $3,420,000 equals [tot] $4,210,000 on the nose! Now split that $3,420,000 into its GASB 54 categories. [check] [s1] [s2] Because Grizzly holds [ti1] $60,000 of physical inventories on the asset side, [inv] inventories and prepaid items are [inv2] not in spendable form. [f1] Carve out [inv3] $60,000 as Nonspendable fund balance, [f2] leaving $3,360,000 as Unassigned in the General Fund.
-
-## Five GASB 54 fund balance layers (layers)
-
-```screen
-# GASB 54 ranks fund balance from __@ti1 tightest__ to __@ti2 loosest__
-table GASB 54 layer | Who sets the constraint? | Which funds can show positive?
-- @g1 1. Nonspendable | Form (inventory, prepaids) or permanent principal | Any governmental fund
-- @g2 2. Restricted | __@c2* External__ (law, creditors, grantors) | Any governmental fund
-- @g3 3. Committed | __@c3* Highest governing body__ (formal ordinance) | Any governmental fund
-- @g4 4. Assigned | Management intent (or encumbrances) | Any governmental fund
-- @g5 5. Unassigned | Residual balance (no constraints) | __@c5=yellow* General Fund ONLY__ (+ deficits)
-```
-
-Keep all five GASB 54 layers straight when you classify ending fund balance, ranked from [ti1] tightest constraint to [ti2] loosest. [g1] Nonspendable covers assets not in spendable form, like Grizzly's $60,000 inventory, or permanent fund principal that must stay intact. [g2] Restricted reflects [c2] external limits from state statutes, bond covenants, or grantors. [g3] Committed requires formal action by the government's [c3] highest decision-making body, such as a city council ordinance. [g4] Assigned captures management's intended use, or positive residual balances in special revenue, debt service, or capital projects funds. [g5] And watch the {#1|number one} exam trap on Unassigned: only the [c5] General Fund can report a positive Unassigned fund balance! Other governmental funds only use Unassigned if they have a negative deficit balance.
-
-## Special revenue fund check (road)
-
-```screen
-# Road fund: __@ti1 open encumbrances__ never cut total FB
-[left 68]
-bridge h=440 $k
-- @b1 (start) Beginning FB (Oct 1) | 500
-- @b2 green Revenues (fuel tax + grant) | +3,000
-- @b3 gray Expenditures (works + cap.) | -3,200
-- @b4 green OFS (transfer + grader sale) | +340
-- @b5 (total) Ending FB (Sep 30) | 640
+list plain
+- @a1 The fund buys a fire truck
+- @a2 The __@a3 whole price__ is spent, right away
+- @a4 Its name: __@a5* an expenditure__
+--- @b
+# There is __@ti3=yellow no long-term debt__
+[left 38]
+image city-bond 1:1 w=480
 [right]
-image paving 1:1 w=420
---- @traps
-# Two traps inside Grizzly's road fund trial balance
-buckets h=190
-- @k1 ![checklist] __@k1a* Open encumbrances ($150,000)__
-  - @k2 Purchase orders outstanding // at year-end are __@k2a=yellow NOT expenditures__
-  - @k3 Never subtract $150k from total FB // (only affects how FB is classified!)
-- @m1 ![truck-sale] __@m1a* Grader sale proceeds ($40,000)__
-  - @m2 Capital asset isn't on fund books, // so no book gain or loss
-  - @m3 Full $40k proceeds enter as // __@m3a* other financing source__ (+$40k FB)
+list plain
+- @b1 The county's bonds ;; __@b2 Maybe millions__
+- @b3 In the fund ;; __@b4=yellow Nothing__
+--- @c
+# Late taxes __@ti4=yellow don't count yet__
+timeline 0..6 pad=170
+- span 0..2.6 The year
+- @c1 2.6 Year-end
+- @c2 span green 2.6..4.2 __@c3 60 days__
+- @c5 5.4 Later ;; __@c6=yellow Not revenue yet__
+text @c4 Cash by then is __@c7 revenue for the year__
+text @m This way of counting: __@m1* modified accrual__
 ```
 
-Close with one fast BAR trial-balance check on Grizzly County's special revenue road fund. [b1] Beginning fund balance is $500,000. [b2] Revenues total $3,000,000 ($2,400,000 motor fuel tax plus $600,000 state road grant). [b3] Expenditures total $3,200,000 ($2,300,000 public works plus $900,000 capital outlay), creating a $200,000 deficiency. [b4] Other financing sources add $340,000: a $300,000 transfer in from the general fund plus $40,000 cash proceeds from selling a used road grader. [b5] Ending total fund balance lands at $640,000. [traps] Watch the two traps built right into that trial balance! [k1] [k1a] First, the road fund has $150,000 of open purchase-order encumbrances at year-end. [k2] Encumbrances are budgetary commitments, [k2a] not expenditures or liabilities! [ti1] [k3] Never subtract that $150,000 from total fund balance; it stays inside the $640,000 total as restricted, committed, or assigned. [m1] [m1a] Second, selling a used road grader for $40,000 creates no book gain or loss on the fund books because the grader wasn't recorded there; [m2] [m3] the entire $40,000 increases fund balance as an [m3a] other financing source!
+Before we start, here's how a governmental fund thinks. It looks at money that it can [ti1] spend soon, [s] and it leaves [s1] out the rest. [s2] So three things are [s3] different from a company. [a] One, you won't see [ti2] any trucks or buildings. [a1] When the fund buys a fire truck, [a2] [a3] the whole price counts as spent, right away. [a4] That's called [a5] an expenditure. [b] Two, you won't see [ti3] long-term debt. [b1] The county may owe [b2] millions on its bonds, [b3] but in the fund, there's [b4] nothing. [c] And three, [ti4] late taxes don't count yet. Property taxes are revenue only if the cash comes in [c1] during the year, [c2] or within [c3] 60 days after it. [c4] Then they're [c7] this year's revenue. [c5] Anything later [c6] isn't revenue yet. [m] This way of counting is called [m1] modified accrual.
 
-## The whole thing on one screen (recap)
+## Sort the list first (sort)
 
 ```screen
-# Building a governmental fund from its trial balance
+# Is it about __@ti1 the year, or the last day__?
+text @tot Both sides add up to ((@tot1=black $14,410,000))
+text @nn Ask one question about each of the __@nn1 19 accounts__
+buckets h=200
+- @y ![calendar] __@y1 The year__
+  - @y2 Revenues
+  - @y3 Expenditures
+  - @y4 Transfers
+- @d ![filing-cabinet] __@d1 The last day__
+  - @d2 Cash and taxes receivable
+  - @d3 Inventories
+  - @d4 Bills to pay
+--- @na
+# Two names can __@ti3=yellow fool you__
+[left 38]
+image refile 1:1 w=480
+[right]
+list plain
+- @n1 __@n2 Unearned revenue__ is about __@n3* the last day__ ;; @n4 The money came before __@n5 it was earned__
+- @n6 __@n7 Due to, and due from__, are about __@n8* the last day__, too ;; @n9 One fund __@n10 will pay back__ another
+--- @fb
+# Fund balance __@ti2 ties them together__
+[left 38]
+image books-close 1:1 w=480
+[right]
+list plain
+- @f1 Fund balance: __@f2 what is left__ after what the fund owes
+- @f3 In the list: ((@f4=black $2,700,000)), from __@f5=yellow the start__
+- @f6 The year gives us __@f7 the new one__
+- @f8 The balance sheet needs it, so __@f9* do the year first__
+```
+
+Now the list. Debits and credits [tot] both add up to [tot1] $14,410,000, so it balances. [nn] Go down the [nn1] 19 accounts, and ask one thing about each. Is it about [ti1] the year, or the last day? [y] These are about [y1] the year: [y2] revenues, [y3] expenditures, [y4] and transfers. [d] These are about [d1] the last day: [d2] cash, taxes that people still owe, [d3] inventories, [d4] and bills to pay. [na] Two names can [ti3] fool you, though. [n1] One is [n2] unearned revenue. It sounds like the year. [n4] But that money came in before [n5] it was earned, so the fund still owes something for it. It goes with [n3] the last day. [n6] The other is [n7] due to, and due from. Those are loans between two funds. [n9] One [n10] will pay the other back, so they're about [n8] the last day, too. [fb] One account [ti2] ties the two together. [f1] Fund balance is [f2] what's left when you take away what the fund owes. [f3] The list says [f4] $2.7 million, but that's an old number, [f5] from the start of the year. [f6] The statement for the year gives us [f7] the new one, [f8] and the balance sheet needs it. [f9] So always do the year first.
+
+## The money that came in (rev)
+
+```screen
+# First, __@ti1 revenues__
+cards h=230
+- @a ![property-tax-lineup] __@a1 Property taxes__ ;; ((@a2=black $7,500,000))
+- @b ![sales-tax-at-till] __@b1 Sales taxes__ ;; ((@b2=black $2,800,000))
+- @c ![program-fees-swimming-pool] __@c1 Charges for services__ ;; ((@c2=black $620,000))
+big @t Total revenues: ((@t1 $10,920,000))
+```
+
+The statement for the year starts with [ti1] revenues, and it lists them by where the money came from. [a] [a1] Property taxes brought in [a2] $7.5 million. [b] [b1] Sales taxes brought in [b2] $2.8 million. [c] And people paid for things like the public pool. Those are [c1] charges for services, [c2] $620,000. [t] Add them up, and it's [t1] $10,920,000.
+
+## The money that was spent (exp)
+
+```screen
+# Next, __@ti1 expenditures__, by what they were for
+table Spent this year | Amount
+- @a __@a1 General government__: the county's offices | ((@a2=black $2,100,000))
+- @b __@b1 Public safety__: police and fire | ((@b2=black 4,200,000))
+- @c __@c1 Public works__: the roads | ((@c2=black 1,500,000))
+- @d __@d1 Culture and recreation__: libraries and parks | ((@d2=black 700,000))
+- @e __@e1 Capital outlay__: new equipment | ((@e2=black 350,000))
+- (total) @t Total expenditures | ((@t1 $8,850,000))
+--- @cap
+# New equipment is __@ti2=yellow not an asset here__
+[left 38]
+image excavator 1:1 w=480
+[right]
+list plain
+- @k1 A company ;; __@k2 An asset__, and depreciation each year
+- @k3 A governmental fund ;; __@k4* All of it spent__ this year
+--- @exc
+# More came in than __@ti3 went out__
+bridge h=440 $
+- @x1 (start) Revenues | ((@x1b=black 10920000))
+- @x2 Expenditures | ((@x2b=black -8850000))
+- @x3 (total) Excess | ((@x3b 2070000))
+```
+
+Next come [ti1] the expenditures, and they're listed by what the money was for. [a] [a1] General government is the county's offices, [a2] $2.1 million. [b] [b1] Public safety is police and fire, [b2] $4.2 million. [c] [c1] Public works is the roads, [c2] $1.5 million. [d] [d1] Culture and recreation is libraries and parks, [d2] $700,000. [e] And [e1] capital outlay is new equipment, [e2] $350,000. [t] The total is [t1] $8,850,000. [cap] That new equipment is the one to remember. [k1] A company would call it [k2] an asset, and depreciate it. [k3] Here, there's [ti2] no asset, and no depreciation. [k4] It's all spent this year. [exc] So [x1] take the revenues, [x1b] [x2] and subtract [x2b] the expenditures. [x3] [ti3] $2,070,000 more came in than went out. The statement calls that [x3b] the excess of revenues over expenditures.
+
+## The money that only moved (oth)
+
+```screen
+# A transfer is __@ti1=yellow not spending__
+svg h=510
+<g data-at="g" data-fx="fade"><picture name="wallet" x="220" y="330" width="280" height="220" /><text x="220" y="390" text-anchor="middle" font-weight="500">General fund</text></g>
+<g data-at="d" data-fx="fade"><picture name="city-bond" x="1130" y="225" width="240" height="225" /><text x="1290" y="110" font-weight="500">Debt service</text><text x="1290" y="160">pays the bonds</text></g>
+<arrow data-at="d" x="430" y="100" width="540" height="60" class="green" /><g data-at="d" data-fx="fade"><text x="690" y="76" text-anchor="middle" font-weight="500" hl="d2">$800,000</text></g>
+<g data-at="c" data-fx="fade"><picture name="city-crane-project" x="1130" y="490" width="240" height="225" /><text x="1290" y="380" font-weight="500">Capital projects</text><text x="1290" y="430">builds things</text></g>
+<arrow data-at="c" x="430" y="370" width="540" height="60" class="green" /><g data-at="c" data-fx="fade"><text x="690" y="346" text-anchor="middle" font-weight="500" hl="c2">$550,000</text></g>
+text @n The county __@n3 moved its own money__, and nobody __@n1 will pay it back__
+text @o Other financing uses: __@o1* $1,350,000__, under the expenditures
+--- @src
+# Money can come in and be __@ti4=yellow no revenue__
+[left 38]
+image bond-sale 1:1 w=480
+[right]
+list plain
+- @p1 A __@p2 transfer in__ from another fund
+- @p3 Cash from __@p4 selling bonds__
+- @p5 Both are __@p6* other financing sources__
+--- @st
+# Now the year __@ti2 is done__
+statement Grizzly County General Fund ;; Revenues, Expenditures, and Changes in Fund Balance | The year
+- @s1 Revenues | $10,920,000
+- @s2 Expenditures | (8,850,000)
+- (total) @s3 Excess of revenues over expenditures | 2,070,000
+- @s4 Transfers out | ((@s4b=black (1,350,000)))
+- (total) @s5 Net change in fund balance | ((@s5b 720,000))
+- @s6 Fund balance, beginning | ((@s6b=black 2,700,000))
+- (double) @s7 Fund balance, ending | ((@s7b $3,420,000))
+--- @cl
+# Then __@ti3 close the year__
+journal Last day of the year
+- @j1 Dr __@j1b Revenues__ | ((@j1c=black 10,920,000))
+- @j2 Cr __@j2b Expenditures__ | ((@j2c=black 8,850,000))
+- @j3 Cr __@j3b Transfers out__ | ((@j3c=black 1,350,000))
+- @j4 Cr __@j4b* Fund balance__ | ((@j4c 720,000))
+```
+
+Two accounts for the year are left. [g] The general fund sent [d] [d2] $800,000 to the debt service fund, which pays the county's bonds. [c] And it sent [c2] $550,000 to the capital projects fund, which builds things. Nobody outside got paid, so it's [ti1] not spending. [n] The county only [n3] moved its own money, and nobody [n1] will pay it back. So it isn't a loan, either. It's a transfer. [o] It goes lower down, under other financing uses, [o1] $1,350,000 in all. [src] It works the other way, too. Say that a fund gets [p1] [p2] a transfer in, [p3] or it gets cash from [p4] selling bonds. That's [ti4] no revenue. [p5] The fund calls it [p6] an other financing source. [st] So here's the whole statement. [s1] Revenues, [s2] expenditures, [s3] and the excess. [s4] Then the transfers out, [s4b] $1,350,000. [s5] What's left is the net change, [s5b] $720,000. [s6] Add the fund balance from the start of the year, [s6b] $2.7 million. [s7] And the fund balance at the end is [s7b] $3,420,000. That's [ti2] the number we need. [cl] One entry [ti3] closes the year. [j1] Debit [j1b] the revenues, [j1c] [j2] credit [j2b] the expenditures, [j2c] [j3] and credit [j3b] the transfers. [j3c] That takes them all to zero. [j4] The last credit is [j4b] fund balance, for [j4c] $720,000.
+
+## The balance sheet (sheet)
+
+```screen
+# What does the fund __@ti1 have__?
+[left 38]
+image wallet 1:1 w=440
+[right]
+table The last day | Amount
+- @a __@a1 Cash__ | ((@a2=black $3,200,000))
+- @b __@b1 Property taxes receivable__ | ((@b2=black 800,000))
+- @c __@c1 Due from another fund__ | ((@c2=black 150,000))
+- @d __@d1 Inventories__ | ((@d2=black 60,000))
+- (total) @t Total assets | ((@t1 $4,210,000))
+--- @owe
+# What does it __@ti2 owe__?
+[left 38]
+image bills 1:1 w=440
+[right]
+table The last day | Amount
+- @e __@e1 Accounts payable__ | ((@e2=black $420,000))
+- @f __@f1 Due to another fund__ | ((@f2=black 100,000))
+- @g __@g1 Unearned revenue__ | ((@g2=black 90,000))
+- (total) @h Total liabilities | ((@h1 $610,000))
+--- @late
+# Late taxes are __@ti3=yellow not a debt__
+[left 38]
+image hourglass 1:1 w=440
+[right]
+list plain
+- @l1 ((@l2=black $180,000)) will come in after the 60 days
+- @l3 Revenue? __@l4=yellow Not yet__
+- @l5 A liability? __@l6=yellow No, nobody gets it back__
+- @l7 So: __@l8* a deferred inflow of resources__
+--- @all
+# It has to __@ti4 match__
+statement Grizzly County General Fund ;; Balance Sheet | The last day
+- @m1 Total assets | $4,210,000
+- @m2 Liabilities | 610,000
+- @m3 Deferred inflows: late property taxes | 180,000
+- @m4 Fund balance | ((@m4b=black 3,420,000))
+- (double) @m5 Liabilities, deferred inflows, and fund balance | ((@m5b $4,210,000))
+```
+
+Now the last day, and the balance sheet. What does the fund [ti1] have? [a] [a1] Cash, [a2] $3.2 million. [b] [b1] Property taxes that people still owe, [b2] $800,000. [c] [c1] A loan to another fund, which will pay it back, [c2] $150,000. [d] [d1] Inventories, like road salt and office supplies, [d2] $60,000. [t] That's [t1] $4,210,000. [owe] And what does it [ti2] owe? [e] [e1] Bills to pay, [e2] $420,000. [f] [f1] Money owed to another fund, [f2] $100,000. [g] [g1] And money that came in before the county earned it, [g2] $90,000. [h] The liabilities are [h1] $610,000. [late] Next is a line that companies don't have. [l1] Of those property taxes, [l2] $180,000 will come in after the 60 days. [l3] So it isn't revenue [l4] yet. [l5] But it's [ti3] not a debt, either, because [l6] nobody gets it back. [l7] It's called [l8] a deferred inflow of resources, and it has its own place, right under the liabilities. [all] Now put it together. [m1] Here are the assets, [m2] the liabilities, [m3] and the deferred inflows. [m4] You don't have to work out fund balance. It comes from the statement for the year, [m4b] $3,420,000. [m5] Add up the bottom, and it's [m5b] $4,210,000. That has to [ti4] match the assets, and it does.
+
+## Five kinds of fund balance (layers)
+
+```screen
+# How free is the county __@ti1 to spend it__?
+table Kind | What ties it up
+- @a 1. __@a1 Nonspendable__ | @a2 __@a3 It isn't cash__, and won't be
+- @b 2. __@b1 Restricted__ | @b2 __@b3 A law, or somebody outside__
+- @c 3. __@c1 Committed__ | @c2 A formal vote of __@c3 the county's top board__
+- @d 4. __@d1 Assigned__ | @d2 __@d3 A plan__, with no formal vote
+- @e 5. __@e1 Unassigned__ | @e2 __@e3 Nothing__
+--- @gr
+# Grizzly County's general fund has __@ti2 two of them__
+[left 38]
+image warehouse 1:1 w=480
+[right]
+table Fund balance | Amount
+- @g1 __@g1b Nonspendable__: the inventories | ((@g1c=black $60,000))
+- @g2 __@g2b Unassigned__: the rest | ((@g2c=black 3,360,000))
+- (total) @g3 Total fund balance | ((@g3b $3,420,000))
+text @g4 Unassigned and above zero: __@g5* only in a general fund__
+```
+
+There's one more step. The balance sheet also has to say how free the county is [ti1] to spend its fund balance, and there are five kinds. [a] The first is [a1] nonspendable. [a2] You can't spend it, because [a3] it isn't cash, and it won't be. [b] Next is [b1] restricted. [b2] [b3] A law, or somebody outside the county, says what it's for. [c] [c1] Committed means that [c2] [c3] the county's top board decided what it's for, by a formal vote. [d] [d1] Assigned means that the county has [d2] [d3] a plan for it, but there was no formal vote. [e] And [e1] unassigned is whatever's left. [e2] [e3] Nothing ties it up. [gr] So what does Grizzly have? [g1] The inventories are [g1b] nonspendable, [g1c] $60,000. [g2] Nothing in our list ties up the rest, so it's [g2b] unassigned, [g2c] $3,360,000. [g3] Those are its [ti2] two kinds, and they add up to [g3b] $3,420,000. [g4] Remember one thing about unassigned. Only [g5] a general fund can have some above zero. In any other fund, what's left over is called assigned.
+
+## The road fund, with two traps (road)
+
+```screen
+# __@ti0 The road fund__ has __@ti1 one job__
+[left 38]
+image fuel-tax-for-roads 1:1 w=480
+[right]
+table The road fund | Amount
+- @a Fund balance, at the start | ((@a1=black $400,000))
+- @b Fuel taxes | ((@b1=black 2,000,000))
+- @c Spent on roads | ((@c1=black 1,800,000))
+- @d Cash from selling an old truck | ((@d1=black 50,000))
+- @e Asphalt ordered, not here yet | ((@e1=black 120,000))
+--- @en
+# An order is __@ti2=yellow not an expenditure__
+[left 38]
+image ordered-not-arrived 1:1 w=480
+[right]
+list plain
+- @n1 Its name: __@n2* an encumbrance__
+- @n3 It is __@n4 a promise to buy__
+- @n5 Nothing has come, so __@n6=yellow leave it out__
+--- @tr
+# For the truck, count __@ti3 all of the cash__
+[left 38]
+image truck-sale 1:1 w=480
+[right]
+list plain
+- @r1 The truck was __@r2=yellow never an asset__ here
+- @r3 So there is __@r4=yellow no gain or loss__
+- @r5 All $50,000 is __@r6* an other financing source__
+--- @en2
+# So the road fund ends with __@ti4 $650,000__
+bridge h=430 $
+- @z1 (start) At the start | ((@z1b=black 400000))
+- @z2 Fuel taxes | ((@z2b=black +2000000))
+- @z3 Spent on // roads | ((@z3b=black -1800000))
+- @z4 The old // truck | ((@z4b=black +50000))
+- @z5 (total) At the end | ((@z5b 650000))
+text @z6 All of it is __@z7* restricted__: the law says that it is for roads
+```
+
+Let's try one more, and quicker. Grizzly also has [ti0] a road fund. It gets the county's fuel taxes, and by law, that money has [ti1] one job, roads. [a] It started the year with [a1] $400,000. [b] Fuel taxes brought in [b1] $2 million, [c] and [c1] $1.8 million was spent on roads. [d] The fund sold an old truck for [d1] $50,000. [e] And it ordered some asphalt for [e1] $120,000, which isn't here yet. Two of those are traps. [en] The first is the order. [n1] It's called [n2] an encumbrance. [n3] It's only [n4] a promise to buy. [n5] Nothing has come, so it's [ti2] not an expenditure, [n6] and you leave it out. [tr] The second is the truck. [r1] A fund doesn't keep trucks as assets, so this one was [r2] never on its books. [r3] That means there's [r4] no gain or loss. [r5] You count [ti3] all of the cash, as [r6] an other financing source. [en2] So [z1] start with [z1b] $400,000. [z2] Add the taxes, [z2b] [z3] subtract what was spent, [z3b] [z4] and add the truck. [z4b] [z5] The fund ends with [ti4] [z5b] $650,000. [z6] What kind is it? The law says that it's for roads, so all of it is [z7] restricted.
+
+## What to keep (recap)
+
+```screen
+# From __@ti1 one list to two statements__
 recap
-- @r1 :list-ordered: Statement order | Build the __@r1a* operating statement first__ to get ending fund balance
-- @r2 :building-2: Modified accrual | Capital outlay is an __@r2a* expenditure__; no fixed assets or bonds on BS
-- @r3 :arrow-right-left: Other financing | Keep __@r3a* transfers__ and asset sale proceeds below expenditures
-- @r4 :clock: Deferred inflows | Property taxes past __@r4a* 60 days__ sit below liabilities, never inside them
-- @r5 :layers: Five GASB 54 layers | Carve out __@r5a* Nonspendable__ (inventory); positive Unassigned is GF only
-- @r6 :file-check: Open encumbrances | Commitments __@r6a* never reduce__ total ending fund balance
+- @k1 :list-ordered: Where to start | @k1b __@k1c* The year first__, then the last day
+- @k2 :truck: New equipment | @k2b __@k2c* An expenditure__, never an asset here
+- @k3 :arrow-right-left: Transfers | @k3b __@k3c* Under the expenditures__, not with them
+- @k4 :clock: Taxes after 60 days | @k4b __@k4c* A deferred inflow__, not a debt
+- @k5 :package: Orders not here yet | @k5b __@k5c* Leave them out__
 ```
 
-Here's the whole workflow. [r1] Always build the [r1a] operating statement first so ending fund balance flows straight onto the balance sheet. [r2] Under modified accrual, capital outlay is an [r2a] expenditure and long-term capital assets and bonds stay off the fund balance sheet. [r3] Report [r3a] transfers and capital asset sale proceeds in other financing sources and uses, below expenditures. [r4] Present unavailable property taxes past the [r4a] 60-day window as deferred inflows of resources, never liabilities. [r5] Carve out [r5a] Nonspendable fund balance for inventories and prepaids, and keep positive Unassigned fund balance exclusively in the General Fund. [r6] And open encumbrances [r6a] never reduce total ending fund balance.
+Here's [ti1] the way through. [k1] Do [k1b] [k1c] the year first, and carry its fund balance to the last day. [k2] New equipment is [k2b] [k2c] an expenditure, and never an asset in the fund. [k3] Transfers go [k3b] [k3c] under the expenditures, and not with them. [k4] Property taxes that come in after 60 days are [k4b] [k4c] a deferred inflow. They're not a debt. [k5] And for orders that aren't here yet, [k5b] [k5c] leave them out.
 
 ## Where to go next (outro)
 
-[links] Build the operating statement first, close into fund balance, and sort the five layers, and any governmental fund trial balance ties out on the first pass. [next] Next, we convert those same governmental fund trial balances all the way into full-accrual government-wide financial statements. [date] Thanks for studying with us.
+[links] So when you see a long trial balance, don't start adding. Sort it first. Is it the year, or the last day? [next] In the next video, we'll take a list like this one and make the statements for the whole government. [date] Thanks for studying with us.

@@ -291,6 +291,8 @@ cards h=220
 
 Losses reduce stock basis first. Once stock basis reaches zero, further losses reduce debt basis. Losses beyond both are suspended until basis is restored. (Deductible losses must then also clear the at-risk and passive activity limits.)
 
+When more than one kind of loss passes through and basis does not cover them all, the shareholder cannot choose which to deduct. Each loss is allowed in the same proportion, and the rest of each keeps its character while it is suspended. With \$50,000 of basis against a \$60,000 ordinary loss and a \$15,000 long-term capital loss, two-thirds of each is allowed (\$40,000 and \$10,000), and \$20,000 and \$5,000 are suspended.
+
 <MultipleChoice id="MCQ-TCP-00333">
 
 At the start of 2026, Kim, the sole shareholder of Cub Inc., an S corporation, has a stock basis of \$15,000 and holds a \$10,000 note for a 2025 loan to Cub. She has also guaranteed a \$60,000 bank loan to Cub, and in 2026 she pays the bank \$25,000 under the guarantee. Cub's only 2026 item is a \$70,000 ordinary business loss. What amount of the loss can Kim deduct for 2026 under the basis limitation?
@@ -338,6 +340,29 @@ stack max=35000 A $30,000 loss uses her basis
 stack max=35000 Bear Co. repays her $25,000 loan
 - green 5000 $5,000 ;; Tax-free
 - gray 20000 $20,000 ;; Capital gain
+```
+
+Three years of one loan show how the rules fit together. The loss carried in counts as a loss of the next year, so it comes out of the income before the net increase restores anything.
+
+> **Example:** Tessa owns all of Grizzly Inc., an S corporation. At the start of 2026, her stock basis is \$20,000, and she holds Grizzly's \$40,000 note for a loan she made.
+>
+> - **2026, a loss:** Grizzly has \$4,000 of tax-exempt interest, distributes \$12,000 to her, pays a \$2,000 fine, and loses \$75,000. Stock basis is \$20,000 + \$4,000 - \$12,000 - \$2,000 = \$10,000 before the loss. The loss uses that \$10,000 and all \$40,000 of debt basis, and \$25,000 is suspended. Grizzly still owes her \$40,000.
+> - **2027, a profit:** Grizzly earns \$65,000 and distributes \$10,000. The net increase is \$65,000 - \$10,000 - \$25,000 of suspended loss = \$30,000, which restores debt basis to **\$30,000**. The other \$35,000 of income raises stock basis, which then covers the \$10,000 distribution and the \$25,000 loss, so the cash is tax-free, the loss is deducted, and stock basis ends at \$0.
+> - **2028, a repayment:** Grizzly breaks even and repays \$20,000 of the note. Her \$30,000 of basis is 75% of the \$40,000 owed, so \$15,000 is tax-free and **\$5,000** is capital gain, even though the payment is less than her basis. She has \$15,000 of basis in the \$20,000 still owed.
+>
+> Income in 2028 would have reduced the gain, because that year's net increase restores debt basis just before the repayment. With \$6,000 of income, her basis would be \$36,000, or 90% of the note, and the gain only \$2,000. With \$10,000, the basis would be whole again and there would be no gain.
+
+```drawing
+id: FIG-TCP-01174
+# A payment smaller than her basis is still part gain
+text: Tessa's $40,000 note and the $20,000 that Grizzly Inc. repays, on one scale. Three-quarters of the note, $30,000, has basis, and $10,000 does not. So $15,000 of the payment is tax-free, and $5,000 is capital gain.
+slide: tcp/7.10/back/2
+stack max=40000 Tessa's note: $40,000
+- gray 30000 $30,000 ;; With basis
+- green 10000 $10,000 ;; Without basis
+stack max=40000 Repaid in 2028: $20,000
+- gray 15000 $15,000 ;; Tax-free
+- green 5000 $5,000 ;; Capital gain
 ```
 
 :::warning
@@ -494,6 +519,8 @@ AAA starts at \$10,000 and rises by the \$20,000 of income to \$30,000; Jordan's
 An S corporation that distributes appreciated property recognizes **gain** as if it sold the property at FMV, just as a C corporation would. The difference is that the gain passes through to the shareholders and increases their stock basis before the distribution reduces it. Loss on depreciated property is **not** recognized. The shareholder's basis in the property is its **FMV**.
 
 > **Example:** Bear Co., an S corporation owned entirely by Jordan, distributes equipment (FMV \$45,000, adjusted basis \$20,000). Jordan's stock basis before the distribution is \$30,000. Bear Co. recognizes a \$25,000 gain (ordinary §1245 recapture, because the drop in basis came from depreciation), which passes through and raises Jordan's basis to \$55,000. The \$45,000 distribution then reduces it to **\$10,000**. Jordan's basis in the equipment is **\$45,000**.
+>
+> Had Jordan started with a stock basis of only \$15,000, the gain would have raised it to \$40,000, and the last \$5,000 of the distribution would have been a capital gain, as it is when a cash distribution exceeds stock basis. His basis in the equipment would still be \$45,000.
 
 ```drawing
 id: FIG-TCP-00069
@@ -576,6 +603,29 @@ In a complete liquidation, the S corporation recognizes gain and loss on its ass
 
 > **Example:** Polar Inc., an S corporation owned entirely by Alex, liquidates by distributing land (FMV \$300,000, basis \$120,000). Alex's stock basis is \$100,000. Polar's \$180,000 gain passes through and raises Alex's basis to \$280,000. Alex then receives land worth \$300,000 and recognizes a **\$20,000 capital gain**. In total Alex is taxed on \$200,000, which is exactly the land's value minus his original basis. There is one level of tax, not two.
 
+Loss property works the other way around. In a liquidation, unlike an ordinary distribution, the corporation recognizes the loss, which passes through and lowers stock basis first.
+
+> **Example:** Kodiak Corp., an S corporation owned entirely by Tessa, liquidates with \$45,000 of cash and land (FMV \$35,000, basis \$60,000) that it bought eight years ago. Tessa's stock basis is \$90,000. The \$25,000 loss passes through and lowers it to \$65,000. She receives \$80,000 in all, so she has a \$15,000 capital gain on the stock. Together, she has a \$10,000 net loss, which is the \$80,000 she received minus her original \$90,000.
+
+**Watch the character.** The two steps always add up to the same total, but they may not be the same kind of income. The gain that passes through keeps the character it had in the corporation, while the gain or loss on the stock is always capital. When ordinary income passes through and the stock then shows a loss, an individual can set only \$3,000 a year of the capital loss against the ordinary income.
+
+> **Example:** Kodiak Corp. liquidates with \$20,000 of cash and one property (FMV \$240,000, basis \$140,000). Tessa's stock basis is \$180,000, and she has no other capital gains or losses. The \$100,000 gain raises her basis to \$280,000, she receives \$260,000, and she has a \$20,000 capital loss on the stock.
+>
+> - **If the property is land held as an investment,** the \$100,000 is capital gain, the \$20,000 loss offsets it, and she is taxed on \$80,000.
+> - **If the property is a machine** whose whole gain comes from depreciation, the \$100,000 is ordinary income. Only \$3,000 of the loss counts this year, so she is taxed on \$97,000 and carries \$17,000 of capital loss forward.
+
+```drawing
+id: FIG-TCP-01175
+# The same $20,000 loss helps less against a machine
+text: Two bars of $100,000, the gain that passes through to Tessa. With land, the whole $20,000 loss on her stock counts, and $80,000 is taxed. With a machine, only $3,000 of it counts this year, and $97,000 is taxed.
+stack max=100000 Land: a $100,000 capital gain
+- green 80000 $80,000 ;; Taxed
+- (hatch) 20000 $20,000 ;; Offset by the loss
+stack max=100000 A machine: $100,000 of ordinary income
+- green 97000 $97,000 ;; Taxed this year
+- (hatch) 3000 $3,000 ;; Offset
+```
+
 <MultipleChoice id="MCQ-TCP-00341">
 
 In 2026, Bear Co., which has always been an S corporation, liquidates, distributing \$30,000 of cash and land held as an investment for eight years (FMV \$200,000, adjusted basis \$120,000) to Jordan, its sole shareholder, whose stock basis is \$250,000. Bear Co. has no liabilities and no other assets or items for the year. What amounts of gain passed through from Bear Co. and of capital loss on his stock should Jordan report, respectively?
@@ -651,6 +701,20 @@ timeline 0..365 pad=60
 - 182 w=520 July 1, day 182 ;; Marcus sells to Pat
 ```
 
+The daily rule covers every item on Schedule K-1, not only business income. A gain that the corporation has in December is spread over the whole year too, so a shareholder who sold in May reports part of it. Closing the books would leave it with the buyer.
+
+A shareholder who sells only some shares keeps earning on the rest, so count the days for each number of shares held.
+
+> **Example:** Riley owns 60 of the 100 shares of Koala Corp., an S corporation that earns \$730,000 for the year, or \$20 per share, per day. On the 200th day, Riley sells 10 shares.
+>
+> - **Days 1 to 200:** 60 shares × 200 days × \$20 = \$240,000
+> - **Days 201 to 365:** 50 shares × 165 days × \$20 = \$165,000
+> - **Riley's income:** **\$405,000**
+>
+> Riley still owns stock, so the election to close the books when a shareholder's entire interest ends is not available.
+
+When the seller's whole interest does end, the **affected shareholders** who have to agree are the seller and the buyers of the shares. Another shareholder, whose share of the year's income is the same either way, does not have to agree unless the corporation itself bought the seller's shares.
+
 <MultipleChoice id="MCQ-TCP-00343">
 
 Kodiak Corp., a calendar-year S corporation, has 1,000 shares outstanding: Dana owns 500 and Sam owns 500. On April 10, 2026, the 100th day of the year, Sam sells all of his shares to Pat. Kodiak's ordinary business income for 2026 is \$730,000, of which \$150,000 was earned through April 10. Kodiak and its shareholders do not elect to close the books. What amount of Kodiak's 2026 ordinary business income is allocated to Sam?
@@ -686,6 +750,16 @@ The allocation also sets each party's basis. For the seller, the items allocated
 The buyer starts with cost. The items allocated to the buyer's shares for the days after the sale, beginning the day after the sale date, then adjust that basis in the usual way, and the buyer reports them from a K-1 for the year.
 
 > **Example:** Cub Inc. earns \$730,000 for the year. On the 73rd day, Pat, who owns 50 of Cub's 100 shares with a basis of \$30,000, sells all of them for \$120,000. Her shares earn \$1,000 a day, so Pat is allocated \$73,000, her basis rises to \$103,000, and she recognizes a \$17,000 gain. The buyer's \$120,000 cost rises by \$292,000 for the remaining 292 days, to \$412,000.
+
+Closing the books would change the kind of income Pat reports, but not the total. Suppose that only \$40,000 of Cub's \$730,000 was earned through the 73rd day, so that Pat's half of it is \$20,000:
+
+| Pat reports | Per share, per day | Books closed |
+|---|---:|---:|
+| Ordinary business income | \$73,000 | \$20,000 |
+| Gain on the stock | \$17,000 | \$70,000 |
+| **Total** | **\$90,000** | **\$90,000** |
+
+With \$53,000 less income, Pat's basis is \$53,000 lower and the gain is \$53,000 higher. A seller who has held the stock for more than a year therefore usually wants the books closed after a slow start to the year, because the gain is taxed at long-term capital gain rates. The buyer usually does not, because the \$53,000 of business income moves to the buyer, whose allocation rises from \$292,000 to \$345,000. That is why the election takes the agreement of both.
 
 <MultipleChoice id="MCQ-TCP-00344">
 

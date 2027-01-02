@@ -32,10 +32,11 @@ table The charge | In its guilty plea?
 - @br Bribery | ((@no=black No))
 - @brk Its __@brk+0.3* books and records__ | @brk Yes
 - @ctl Its __@ctl+0.3* internal controls__ | @ctl Yes
+text @bad So bad books __@bad2 are a crime by themselves__
 small U.S. Justice Department, December 2008
 ```
 
-The [ti1] Foreign Corrupt Practices Act, [fc] or FCPA, is [y77] a U.S. law about payments abroad. [pay] A company can't pay [off] an official in another country [win] to get business there. [bk] And a company that's listed in the United States has to keep [bk2] books that show where its money really went. [siem] Look at what breaking it cost [ti2] Siemens, the German company. [dec] In [dc2] December 2008, Siemens and three of its subsidiaries were fined [fine] [m1] $450 million, [prof] and Siemens gave up another [m2] $350 million of its profits. [plea] But what did [ti3] the parent company plead guilty to? [br] Was it bribery? [no] No. [brk] It was its books and records, [ctl] and its internal controls. [title] In this video, we'll see [parts] who the law covers, and [payment value official] what makes a payment a bribe. Then we'll look at [allowed defenses] the payments that are allowed, and at [books real] what the books have to say, and at the end, [change] we'll change one fact at a time.
+The [ti1] Foreign Corrupt Practices Act, [fc] or FCPA, is [y77] a U.S. law about payments abroad. [pay] A company can't pay [off] an official in another country [win] to get business there. [bk] And a company that's listed in the United States has to keep [bk2] books that show where its money really went. [siem] Look at what breaking it cost [ti2] Siemens, the German company. [dec] In [dc2] December 2008, Siemens and three of its subsidiaries were fined [fine] [m1] $450 million, [prof] and Siemens gave up another [m2] $350 million of its profits. [plea] But what did [ti3] the parent company plead guilty to? [br] Was it bribery? [no] No. [brk] It was its books and records, [ctl] and its internal controls. [bad] So with this law, bad books [bad2] can be a crime all by themselves. [title] In this video, we'll see [parts] who the law covers, and [payment value official] what makes a payment a bribe. Then we'll look at [allowed defenses] the payments that are allowed, and at [books real] what the books have to say, and at the end, [change] we'll change one fact at a time.
 
 ## Who the law covers (parts)
 
@@ -65,24 +66,24 @@ logo siemens
 [left 38]
 image share-price 1:1 w=480
 [right]
-big @lst Its shares were __@nys listed in New York__
+big @lst From 2001, its shares were // __@nys listed in New York__
 list plain
 - @iss That made it __@iss+0.6* an issuer__
-- @sam So the accounting part // covered it, __@sm2 like any listed company__
+- @sam So __@sm2 both parts__ covered it, // like any listed company
 ```
 
-The law has [ti1] two parts. [b] The first one is about bribery. It asks who you paid, and [b0] what for. [a] The second one is about accounting. It asks what [a0] your books say. [b1] The bribery part [ti2] covers a lot of people. There's [b1a] every U.S. company, [pp] public or private. [b2] There are the people who work for it, [b2b] from its officers to its agents. [b3] And there's anybody else who does something [b3b] inside the United States. [a1] The accounting part is narrower. It covers [ti3] only issuers. [iss0] Those are the companies that have securities [reg] registered with the SEC. [a2] But it covers all of them, even one that has [a3] never sold a thing in another country. [ger] So how did a German company end up in a U.S. court? [lst] From 2001, its shares were [nys] listed on the New York Stock Exchange. [iss] That made it an issuer, [sam] so its books had to follow this law, [sm2] the same as any listed company in the United States.
+The law has [ti1] two parts. [b] The first one is about bribery. It asks who you paid, and [b0] what for. [a] The second one is about accounting. It asks what [a0] your books say. [b1] The bribery part [ti2] covers a lot of people. There's [b1a] every U.S. company, [pp] public or private. [b2] There are the people who work for it, [b2b] from its officers to its agents. [b3] And there's anybody else who does something [b3b] inside the United States. [a1] The accounting part is narrower. It covers [ti3] only issuers. [iss0] Those are the companies that have securities [reg] registered with the SEC. [a2] But it covers all of them, even one that has [a3] never sold a thing in another country. [ger] So how did a German company end up in a U.S. court? [lst] From 2001, its shares were [nys] listed on the New York Stock Exchange. [iss] That made it an issuer, [sam] so it had to follow [sm2] both parts of this law, the same as any company that's listed in the United States.
 
 ## Follow one payment (payment)
 
 ```screen
-# __@ti1 Kodiak Corp.__ wants to sell 200 buses
+# __@ti1 Kodiak Corp.__ wants to sell __@b200 200 buses__
 [left 38]
 image buses 1:1 w=500
 [right]
 list plain
 - @k It is __@usc a U.S. company__, // and __@isr an issuer__
-- @gov A __@gv2 foreign government__ // wants 200 buses
+- @gov A __@gv2 foreign government__ // wants to buy them
 - @min The __@mn2* transport minister__ // will pick the winner
 --- @call
 # Then a consultant __@ti2 offers to help__
@@ -103,6 +104,7 @@ stairs
 - @s2 Is it for a // __@s2x foreign official__? | @s2+1.4 No > Not a bribe
 - @s3 Is it for business or // __@s3x special treatment__? | @s3+1.4 No > Not a bribe
 - @s4 (end) A bribe
+text @cor The law's word is __@cor2* corruptly__: to sway his decision
 --- @nev
 # But Kodiak Corp. __@ti4 never paid him__
 [left 38]
@@ -114,7 +116,7 @@ list plain
 - @kno It __@kno2* knew that some of it // would be passed on__
 ```
 
-Let's follow one payment. [ti1] Kodiak Corp. makes buses. [k] It's [usc] a U.S. company, and it's [isr] an issuer. [gov] A [gv2] foreign government wants 200 buses, [min] and its [mn2] transport minister will pick who makes them. [call] Then a consultant [ti2] calls. I know the minister, he says. [p1] Pay me [p1x] $200,000, and you'll win. [p2] And [p2x] $150,000 of that is for the minister. [know] Kodiak [know2] knows it, and it pays. [ask] Is that a bribe? Ask [ti3] three questions. [s1] Is it [s1x] something of value? Yes, it's cash. [s2] Is it for [s2x] a foreign official? Yes, he's a minister. [s3] And is it to win business, or to keep it, or to get [s3x] special treatment? Yes, 200 buses. [s4] So it's a bribe. [nev] But wait. Kodiak [ti4] never gave the minister a dollar. [thr] The money went to the consultant. [hlp] That [hlp2] doesn't help. [kno] Kodiak knew that [kno2] some of it would be passed on, so the law treats it as if Kodiak had paid him itself.
+Let's follow one payment. [ti1] Kodiak Corp. makes buses. [k] It's [usc] a U.S. company, and it's [isr] an issuer. [gov] A [gv2] foreign government wants [b200] 200 buses, [min] and its [mn2] transport minister will pick who makes them. [call] Then a consultant [ti2] calls. I know the minister, he says. [p1] Pay me [p1x] $200,000, and you'll win. [p2] And [p2x] $150,000 of that is for the minister. [know] Kodiak [know2] knows it, and it pays. [ask] Is that a bribe? Ask [ti3] three questions. [s1] Is it [s1x] something of value? Yes, it's cash. [s2] Is it for [s2x] a foreign official? Yes, he's a minister. [s3] And is it to win business, or to keep it, or to get [s3x] special treatment? Yes, 200 buses. [s4] So it's a bribe. [cor] The law's word for this is [cor2] corruptly. Kodiak pays to sway what the minister decides. [nev] But wait. Kodiak [ti4] never gave the minister a dollar. [thr] The money went to the consultant. [hlp] That [hlp2] doesn't help. [kno] Kodiak knew that [kno2] some of it would be passed on, so the law treats it as if Kodiak had paid him itself.
 
 ## A gift counts, and so does a promise (value)
 
@@ -211,7 +213,7 @@ table What the payment buys | Could they say no? | So it is
 text @amt __@amt2=yellow* The amount__ does not decide it. __@fr What it was for__ does.
 ```
 
-The third question is what the payment was for, and it has [ti1] one narrow exception. [eng] Kodiak's engineer needs [eng2] a routine permit. [has] The clerk [has2] has to issue it, sooner or later. [forty] For $40, it gets done on time. And [tim] that's allowed. [fac] It's called [ti2] a facilitating payment. [x1] It gets a permit stamped, [x2] a visa processed, [x3] or the power turned on. [rou] It only speeds up [rou2] a routine step that the official has to take anyway. [tst] So how do you tell it from a bribe? Ask [ti3] if the official could have said no. [t1] That permit was due, so [t1n] no. The $40 only bought time, [t1a] and it's allowed. [t2] Now say it's a permit that the official can refuse. [t2n] Then even $300 buys a decision, [t2a] and that's a bribe. [t3] And $5,000 to pay a lower import duty? [t3n] Nobody has to give you that. It's special treatment, [t3a] so it's a bribe, too. [amt] The mistake here is to look at [amt2] the amount. Look at [fr] what it was for.
+The third question is what the payment was for, and it has [ti1] one narrow exception. [eng] Kodiak's engineer needs [eng2] a routine permit. [has] The clerk [has2] has to issue it, sooner or later. [forty] For $40, it gets done on time. And [tim] that's allowed. [fac] It's called [ti2] a facilitating payment. [x1] It gets a permit stamped, [x2] a visa processed, [x3] or the power turned on. [rou] It only speeds up [rou2] a routine step that the official has to take anyway. [tst] So how do you tell it from a bribe? Ask [ti3] if the official could have said no. [t1] That permit was due, so [t1n] no. The $40 only bought time, [t1a] and it's allowed. [t2] Now say it's a permit that the official can refuse. [t2n] Then even $300 buys a decision, [t2a] and that's a bribe. [t3] And what about $5,000 to get a lower import duty? [t3n] Nobody has to give you that. It's special treatment, [t3a] so it's a bribe, too. [amt] The mistake here is to look at [amt2] the amount. Look at [fr] what it was for.
 
 ## Two defenses (defenses)
 

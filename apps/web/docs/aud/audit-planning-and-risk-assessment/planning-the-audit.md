@@ -255,6 +255,69 @@ Two documents keep the audit plan practical. The client assistance request list,
 
 </MultipleChoice>
 
+### Writing the Plan for One Account {/* #writing-the-plan-for-one-account */}
+
+The plan for a single account shows how these pieces fit together. Panda Apparel Inc., a private company, makes winter coats and sells them to shops on credit. At the end of Year 2, the shops owe it \$6,000,000. Last year's plan for receivables is in the file. The auditor confirmed 15 balances as of October 31, tested the cutoff of 10 shipments, judged the allowance from past collections, and relied on one control: a clerk matches every invoice to a shipping document before it goes out. The work took 60 hours.
+
+Four things have changed since then. Each one raises a question, and each question belongs to an assertion:
+
+| What Changed | The Question | Assertion | The Step in This Year's Plan |
+|---|---|---|---|
+| Last year's tests found invoices that the clerk had never matched | Is every receivable real? | Existence | Confirm 35 balances as of December 31 |
+| 120 new shops got 90 days to pay, and they owe \$1,500,000 | Will they pay? | Valuation | Review cash collected after year-end, and the credit files |
+| The sales team gets a bonus on sales recorded by December 31 | Was each sale made this year? | Cutoff | Compare shipping and recording dates for 30 shipments on both sides of year-end |
+| A new bank loan is secured by the receivables | Are the receivables pledged? | Rights | Read the loan agreement, and check that the notes disclose the pledge |
+
+Each step names its **nature** (what kind of test), **timing** (when), and **extent** (how much), and the changes in risk move all three:
+
+- **Timing.** Confirming at October 31 left two months uncovered. Last year the auditor relied on the clerk's control for most of that gap. Without the control, the confirmations move to year-end.
+- **Extent.** The confirmations go from 15 to 35, and the cutoff test from 10 shipments to 30.
+- **Nature.** A confirmation stays a confirmation, because a reply from outside the company is already strong evidence. The test of valuation is what changes. The new shops have no payment history, so the auditor looks at the cash they pay after year-end instead. An invoice dated December 20 with 90 days to pay is not due until March 20, so if the report is dated February 28, the fact that it is unpaid proves nothing. For those, the auditor reads the credit files.
+- **What comes out.** The auditor tests a control when it plans to rely on it, or when substantive procedures alone cannot provide enough evidence. Neither is true here, so last year's test of the clerk's matching is dropped, and its hours go to testing the balance.
+
+```drawing
+id: FIG-AUD-01712
+# An early confirmation leaves a gap to cover
+text: A timeline of the last months of Year 2. Last year, the auditor confirmed balances at October 31 and covered November and December by relying on a control. This year the control cannot be relied on, so the confirmations move to December 31.
+timeline 9..13 pad=0
+- year gray 9..13 Year 2
+- 10.9 w=420 October 31 ;; Last year: 15 confirmations, // with two months left to cover
+- 12.9 w=420 December 31 ;; This year: 35 confirmations, // and no gap to cover
+```
+
+Writing the assertion beside each step shows what the old plan would have missed. Last year's plan had no step for rights, because there was no loan. An auditor who copied it forward would never have read the loan agreement. The auditor also asks whether a receivable could be missing. Overstatement is usually the greater risk with receivables, but the same 30 shipments can test completeness when the auditor starts from the shipping document and looks for the invoice.
+
+The time budget follows the plan. It starts from the 60 hours that last year's work really took, and then adds the new work:
+
+```drawing
+id: FIG-AUD-01713
+# The budget grows with the work, from 60 hours to 100
+text: The time budget for receivables. It starts from last year's actual 60 hours and adds 15 for more confirmations, 12 for the new shops, 8 for more shipments, and 5 for the loan, which makes 100 hours this year.
+bridge h=400
+- (start) Last // year | 60
+- Confirm // more | +15
+- New // shops | +12
+- More // shipments | +8
+- The loan | +5
+- (total) green This // year | 100
+[phone]
+table Hours for receivables |
+- Last year, actual | 60
+- More confirmations | 15
+- New shops | 12
+- More shipments | 8
+- The loan | 5
+- (total) This year's budget | 100
+```
+
+### Changing the Strategy and the Plan During the Audit {/* #changing-the-strategy-and-the-plan-during-the-audit */}
+
+Planning does not end when the testing starts. The auditor updates the strategy and the plan whenever the evidence is not what they assumed: a control that the auditor meant to rely on does not work, confirmations come back with differences, or the client buys another business in December. The working papers keep the original strategy and plan and record every **significant change made during the audit, with the reason for it**, so a reviewer can follow both.
+
+**Example:** By the middle of February, the work on Panda Apparel's receivables has taken 140 hours against a budget of 100. Six of the 35 customers replied that they did not owe the amount, and all six had received coats in January that Panda had billed in December. Dropping a test to save hours would be the wrong answer, because the extra hours are a sign that cutoff is riskier than the plan assumed. The auditor finds out why the six replies differ, tests 60 shipments instead of 30, considers whether the sales team's bonus makes this a fraud risk, and raises the budget to 165 hours. The file says what changed, and why.
+
+A time budget is an estimate, not a limit. When the work takes longer than planned, the auditor finishes it, tells the partner, and uses the actual hours to plan next year.
+
 ---
 
 ## Engagement Partner Responsibilities {/* #engagement-partner-responsibilities */}
@@ -517,6 +580,8 @@ Writing the assertion beside each procedure also shows the gaps. A plan with fou
 | **Overall audit strategy** | Scope, reporting objectives and broad calendar, significant factors, resources, and the work of others |
 | **Audit plan** | Specific nature, timing, and extent of risk assessment and further procedures |
 | **Planning materials** | Update the prior-year plan for changes; client assistance request list; time budget |
+| **Plan for one account** | Each change raises a question, each question belongs to an assertion, and each step names its nature, timing, and extent |
+| **Changes during the audit** | Update the strategy and the plan when the evidence calls for it, and document significant changes and the reasons |
 | **Engagement partner** | Overall responsibility for managing and achieving quality on the engagement |
 | **Documentation completion** | 60 days (AICPA) or 14 days (PCAOB) after the report release date; retention 5 or 7 years |
 | **Assertions** | Claims in the financial statements; each procedure in the plan tests one or more of them |

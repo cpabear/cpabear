@@ -34,8 +34,9 @@ small @lo SEC, Release No. 34-99638, February 29, 2024
 # Then it decided __@rd+0.6 to go public__
 logo lordstown
 table | The first audit | The second audit
-- @rd1 The year | __@rd1+2.4 2019__ | 2019, again
-- @rd1 The firm | The same | The same
+- @rd1 Hired in | January 2020 | __@rd1+0.5 July 2020__
+- @rd1a The audit firm | The same one | The same one
+- @rd1b The statements | 2019 | __@rd1b+0.9 2019, again__
 - @rd2 The rules | A private company's | __@rd2+0.4* A public company's__
 --- @qu
 # The firm had __@qu2 checked its own work__
@@ -47,7 +48,7 @@ list plain
 small @qu SEC, Release No. 34-99638, February 29, 2024
 ```
 
-When you audit a company, it often asks you for [ti1] other work, too. Can you say yes? It depends on two things: [h1] what the job is, [h2] and if the client is a private company, or a public one. [lo] Lordstown Motors was a private company that wanted to build electric pickup trucks. [lo2] In January 2020, it hired a firm to audit its 2019 statements, [lo3] and to help prepare them. [rd] Then it decided to go public. [rd1] So in July, the same firm was hired to audit 2019 again, [rd2] this time under the rules for public companies. [qu] One number, for stock pay, was $271,103 too low. [qu1] The SEC said that it was "both prepared and audited by" the same firm. [qu2] The firm had checked its own work, so it wasn't independent. [qu3] It agreed to pay more than $80,000, without admitting or denying it. [title] In this video, we'll meet [tests] two clients of one firm, and take their requests one at a time: [pay] the payroll, [system] a new system, [cfo] a new {CFO|C F O}, and [court] help in court. Then we'll see [add] how small jobs add up, [out] if there's a way around the SEC's list, [public] what happens when a private client goes public, [far] and who else can cost you your independence.
+When you audit a company, it often asks you for [ti1] other work, too. Can you say yes? It depends on two things: [h1] what the job is, [h2] and if the client is a private company, or a public one. [lo] Lordstown Motors was a private company that wanted to build electric pickup trucks. [lo2] In January 2020, it hired a firm to audit its 2019 statements, [lo3] and to help prepare them. [rd] Then it decided to go public. [rd1] So in July, it hired an auditor again, [rd1a] and it was the same firm. [rd1b] It audited the same year, 2019, for a second time, [rd2] but now under the rules for public companies. [qu] One number, for stock pay, was $271,103 too low. [qu1] The SEC said that it was "both prepared and audited by" the same firm. [qu2] The firm had checked its own work, so it wasn't independent. [qu3] It agreed to pay more than $80,000, without admitting or denying it. [title] In this video, we'll meet [tests] two clients of one firm, and take their requests one at a time: [pay] the payroll, [system] a new system, [cfo] a new {CFO|C F O}, and [court] help in court. Then we'll see [add] how small jobs add up, [out] if there's a way around the SEC's list, [public] what happens when a private client goes public, [far] and who else can cost you your independence.
 
 ## Two clients, two questions (tests)
 
@@ -66,6 +67,7 @@ doc Before we start ;; Sun Bear Foods
 - @w1 Who makes the decisions? | __@w1+0.4 Sun Bear Foods__
 - @w2 Who checks our work? | Somebody __@w2+0.5 with the skill__
 - @w3 Who is responsible for the result? | __@w3+0.4 Sun Bear Foods__
+text @w4 All of it __@w4+0.6 in writing__
 --- @li
 # For Grizzly Inc., __@l1=yellow a good answer to that doesn't help__
 [left 38]
@@ -76,7 +78,7 @@ list
 - (v@l2) @l2 Not on it? __@l2+0.5 The audit committee__ // still has to say yes first
 ```
 
-We audit two companies. [c1] Sun Bear Foods makes jam, and it's private. [c2] Grizzly makes ice cream, and it's public. For each one, we start with [q] a different question. [q1] Sun Bear only has the AICPA's rules, and they ask, [q1b] who decides? [q2] Grizzly has the SEC's rules on top, and they ask, [q2b] is this job on the list? [who] So for Sun Bear, [w0] three things have to be true. [w1] Its own people make the decisions. [w2] Somebody there knows enough to check our work. [w3] And it takes responsibility for the result. We put that in writing before we start. [li] For Grizzly, [l1] that doesn't help if the job is banned. [l2] And if it isn't banned, the audit committee still has to approve it first.
+We audit two companies. [c1] Sun Bear Foods makes jam, and it's private. [c2] Grizzly makes ice cream, and it's public. For each one, we start with [q] a different question. [q1] Sun Bear only has the AICPA's rules, and they ask, [q1b] who decides? [q2] Grizzly has the SEC's rules on top, and they ask, [q2b] is this job on the list? [who] So for Sun Bear, [w0] three things have to be true. [w1] Its own people make the decisions. [w2] Somebody there knows enough to check our work. [w3] And Sun Bear takes responsibility for the result. [w4] We put all of that in writing before we start. [li] For Grizzly, [l1] that doesn't help if the job is banned. [l2] And if it isn't banned, the audit committee still has to approve it first.
 
 ## Can we run the payroll? (pay)
 
@@ -115,7 +117,7 @@ svg h=610
 <text x="0" y="578" style="fill:var(--quiet)">Help internal audit</text>
 ```
 
-First, [ti1] the payroll. Every two weeks, [p1] a manager at Sun Bear approves the hours. [p2] We work out the pay, [p3] and we print the checks. [p4] Then the controller reads them over, and signs. [p5] That's fine, because they decide, and they sign. [ln] Now the controller goes on vacation. Could we sign, just this once? [ln1] No, not even in an emergency. [ln2] Signing a check is management's job. [tb] So here's the line. [t1] We can print checks, but [t1b] not sign them. [t2] We can write up entries that they approved, but [t2b] not change one on our own. [t3] We can prepare the statements, but [t3b] not the invoices behind them. [f] Let's start a table. [k1] For Sun Bear, payroll is a yes, if they decide. [g1] For Grizzly, it's a no. The SEC's list bans keeping the books, and payroll is part of them.
+First, [ti1] the payroll. Every two weeks, [p1] a manager at Sun Bear approves the hours. [p2] We work out the pay, [p3] and we print the checks. [p4] Then the controller reads them over, and signs. [p5] That's fine, because they decide, and they sign. [ln] Now the controller goes on vacation. Could we sign, just this once? [ln1] No, not even in an emergency. [ln2] Signing a check is management's job. [tb] So here's the line. [t1] We can print checks, but [t1b] not sign them. [t2] We can write up entries that they approved, but [t2b] not change one on our own. [t3] We can prepare the statements, but [t3b] not the invoices behind them. [f] Let's start a table, with six jobs for two clients. [k1] For Sun Bear, payroll is a yes, if they decide. [g1] For Grizzly, it's a no. The SEC's list bans keeping the books, and payroll is part of them.
 
 ## Can we put in a new system? (system)
 
@@ -133,7 +135,7 @@ image pick-block 1:1 w=500
 [right]
 list plain
 - @wh2 If we __@wh2+0.4=yellow write the code__, // we've built what we audit
-- @dt Software that only __@dt+1.2 plans deliveries__? // We can write it, but not run it
+- @dt Software that only __@dt+1.2 plans deliveries__? // We can __@dt2 write it__, but __@dt3=yellow not run it__
 --- @ho
 # Who has __@ho+2.0 the only copy__?
 [left 38]
@@ -156,7 +158,7 @@ svg h=610
 <text x="0" y="578" style="fill:var(--quiet)">Help internal audit</text>
 ```
 
-Next, Sun Bear needs [ti1] new accounting software. Can we help? [s1] We install a package from a vendor. [s1b] Yes. [s2] We set it up with the accounts that they choose. [s2b] Yes. [s3] We change the vendor's code to add something. [s3b] No. [s4] And we run it for them, every day. [s4b] No. [wh] It's about who decides. They choose, and we type it in. [wh2] But if we write the code, we've built a part of what we audit. [dt] Software that only plans the deliveries is different. We could write that, but we still couldn't run it. [ho] And here's one that's easy to miss. Say that Sun Bear's ledger is on our server, and that's the only copy. [ho2] Then we aren't independent. [ho3] Keeping its own records is the client's job. [f] So, the second row. [k2] For Sun Bear, we can set it up, but not write it. [g2] For Grizzly, it's no. We can't design a financial system, and we can't put one in.
+Next, Sun Bear needs [ti1] new accounting software. Can we help? [s1] We install a package from a vendor. [s1b] Yes. [s2] We set it up with the accounts that they choose. [s2b] Yes. [s3] We change the vendor's code to add something. [s3b] No. [s4] And we run it for them, every day. [s4b] No. [wh] It's about who decides. They choose, and we type it in. [wh2] But if we write the code, we've built a part of what we audit. [dt] Software that only plans the deliveries is different. [dt2] We could write that, because it has nothing to do with the statements. [dt3] But we still couldn't run it. [ho] And here's one that's easy to miss. Say that Sun Bear's ledger is on our server, and that's the only copy. [ho2] Then we aren't independent. [ho3] Keeping its own records is the client's job. [f] So let's fill in the second row, for a new system. [k2] For Sun Bear, we can set it up, but not write it. [g2] For Grizzly, it's no. We can't design a financial system, and we can't put one in.
 
 ## Can we find them a CFO? (cfo)
 
@@ -170,6 +172,7 @@ list
 - (x@n2) @n2 __@n2+0.3=yellow Check the references__ of a CFO
 - (x@n3) @n3 __@n3+0.4=yellow Rank them__, or pick one
 - (v@n4) @n4 __@n4+0.6* Interview__ the client's own candidates
+text @n5 For __@n5+1.2 a clerk__, we can __@n5b search__, // if Sun Bear Foods sets the criteria
 --- @lend
 # Can we __@ti2 lend them somebody__ instead?
 buckets h=200
@@ -192,7 +195,7 @@ svg h=610
 <text x="0" y="578" style="fill:var(--quiet)">Help internal audit</text>
 ```
 
-Sun Bear is also looking for [ti1] a new {CFO|C F O}. [n1] We can't go out and look for people. [n2] We can't check their references. [n3] And we can't rank them, or tell Sun Bear who to hire. [n4] What we can do is interview the people it's thinking about, and say how well each one fits. [lend] So can we [ti2] lend them somebody for now? [m0] Not as the {CFO|C F O}, because that's management. [m1] For other work, Sun Bear can borrow somebody, but only in an emergency that leaves it with no good choice. [m2] It's once, for 30 days at most, [m3] and that person stays off the audit. [m4] For Grizzly, never. [m5] Nobody from our firm can act as its employee, even for a short time. [f] In the table, [k3] it's interview only for Sun Bear, [g3] and interview only for Grizzly. [f2] On this one, they agree.
+Sun Bear is also looking for [ti1] a new {CFO|C F O}. [n1] We can't go out and look for people. [n2] We can't check their references. [n3] And we can't rank them, or tell Sun Bear who to hire. [n4] What we can do is interview the people it's thinking about, and say how well each one fits. [n5] For a smaller job, like a clerk, the AICPA's rules aren't as strict. [n5b] There, we can search, as long as Sun Bear sets the criteria. [lend] So can we [ti2] lend them somebody for now? [m0] Not as the {CFO|C F O}, because that's management. [m1] For other work, Sun Bear can borrow somebody, but only in an emergency that leaves it with no good choice. [m2] It's once, for 30 days at most, [m3] and that person stays off the audit. [m4] For Grizzly, never. [m5] Nobody from our firm can act as its employee, even for a short time. [f] So here's the third row, finding a {CFO|C F O}. [k3] For Sun Bear, we can only interview. [g3] For Grizzly, we can only interview, too, and only if it asks us to. [f2] On this one, they agree.
 
 ## Can we help them in court? (court)
 
@@ -223,7 +226,7 @@ svg h=610
 <text x="0" y="578" style="fill:var(--quiet)">Help internal audit</text>
 ```
 
-Now Sun Bear is suing a supplier, and it wants our help. There are [ti1] two kinds of witness. [e1] An expert witness gives the court an opinion that helps one side. [e1b] We can't do that for a client. An auditor can't be on its side. [e2] But if the court asks what we saw in the audit, we can say it. [e2b] That's a fact witness, and it's fine. [tx] Taxes have a line like that, too. It's the door of the courthouse. [t1] We can prepare a client's tax return. [t2] We can go with Sun Bear to the IRS, for an exam or an appeal. [t3] But we can't speak for either client in court. [f] So we get two more rows. [k4] An expert witness is a no for Sun Bear, [g4] and for Grizzly. [k5] The tax return is a yes for Sun Bear, [g5] and for Grizzly, if the audit committee approves it first.
+Now Sun Bear is suing a supplier, and it wants our help. There are [ti1] two kinds of witness. [e1] An expert witness gives the court an opinion that helps one side. [e1b] We can't do that for a client. An auditor can't be on its side. [e2] But if the court asks what we saw in the audit, we can say it. [e2b] That's a fact witness, and it's fine. [tx] Taxes have a line like that, too. It's the door of the courthouse. [t1] We can prepare a client's tax return. [t2] We can go with Sun Bear to the IRS, for an exam or an appeal. [t3] But we can't speak for either client in court. [f] So we can fill in two more rows. [k4] Being an expert witness is a no for Sun Bear, [g4] and it's a no for Grizzly. [k5] The tax return is a yes for Sun Bear, [g5] and for Grizzly, if the audit committee approves it first.
 
 ## When small jobs add up (add)
 
@@ -256,18 +259,22 @@ fork
 - @q3 (end) Take the job
 ```
 
-So far, we looked at one job at a time. But say that we already do four things for Sun Bear: [j1] the monthly entries, [j2] the payroll, [j3] the tax return, [j4] and the first draft of the statements. [ti1] Each one is allowed. [ia] Now it asks for help with [ti2] internal audit. [k6] That can be fine, too, if Sun Bear runs it, and we only help. [g6] For Grizzly, it's a no if we'd be doing its internal audit for it. [su] So [q1] each job is allowed. But with all five, we'd mostly be auditing our own work. So we look at [su1] all of them together. [q2] If the threat is small enough, [q3] we can take the job. If it isn't, we need another safeguard, or we say no.
+So far, we took one job at a time. But say that we already do four for Sun Bear: [j1] the monthly entries, [j2] the payroll, [j3] the tax return, [j4] and the first draft of the statements. [ti1] Each one is allowed. [ia] Now it asks for help with [ti2] internal audit, the last row in our table. [k6] That can be fine, too, if Sun Bear runs it, and we only help. [g6] For Grizzly, it's a no if we'd be doing its internal audit for it, because that's on the list. [su] So [q1] each job is allowed. But with all five, we'd mostly be auditing our own work. So we look at [su1] all of them together. [q2] If the threat is small enough, [q3] we can take the job. If it isn't, we need another safeguard, or we say no.
 
 ## Is there a way around the list? (out)
 
 ```screen
 # Five banned jobs have __@ti1 one narrow way out__
-cards h=165
-- @a1 ![ledger] __@a1+0.2 The books__
-- @a2 ![servers] __@a2+0.2 Financial systems__
-- @a3 ![scale] __@a3+0.2 Valuations__
-- @a4 ![calculator-tape] __@a4+0.2 Actuarial work__
-- @a5 ![magnifier] __@a5+0.2 Internal audit__
+[left 38]
+image scale 1:1 w=480
+[right]
+list numbers
+- @a1 __@a1+0.2 The books__
+- @a2 __@a2+0.2 Financial systems__
+- @a3 __@a3+0.2 Valuations__
+- @a4 __@a4+0.2 Actuarial work__
+- @a5 __@a5+0.2 Internal audit__
+text @a6 In all five, we'd __@a6+0.5 check our own work__
 --- @wy
 # Would __@wy+0.8 the audit test the result__?
 [left 38]
@@ -278,9 +285,15 @@ list
 - (v@wy2) @wy2 A valuation __@wy2+0.7 only for the tax return__
 - (x@wy3) @wy3 "The amount __@wy3+0.8=yellow is too small"__
 - @wy4 What is small is __@wy4+0.6 an audit question__, too
+--- @pv
+# A valuation for Sun Bear Foods: __@pv+1.8 two other questions__
+table What we'd value | Material? | A lot of judgment? | Can we?
+- @pv3 Its pension plan, // with its own assumptions | @pv3 Yes | @pv3b __@pv3b No__ | @pv3c __@pv3c+0.3* Yes__
+- @pv4 A company that it bought | @pv4 Yes | @pv4b __@pv4b Yes__ | @pv4c __@pv4c+0.3=yellow* No__
+text @pv1 AICPA: the answer is no only if __@pv2* both are a yes__
 ```
 
-Is there any way around the SEC's list? For five of the jobs, there's [ti1] a narrow one. [a1] The books, [a2] financial systems, [a3] valuations, [a4] actuarial work, [a5] and internal audit. They're banned because we'd be checking our own work. [wy] So the question is, would the audit test the result? [wy1] If it's reasonable to conclude that it won't, the job is allowed. [wy2] One example is a valuation that's only for the tax return, like a study that splits up the cost of a building. [wy3] But saying that the amount is too small isn't enough. [wy4] Deciding what's small is a part of the audit, too.
+Is there any way around the SEC's list? For five of the jobs, there's [ti1] a narrow one. [a1] The books, [a2] financial systems, [a3] valuations, [a4] actuarial work, [a5] and internal audit. [a6] They're banned because we'd be checking our own work. [wy] So the question is, would the audit test the result? [wy1] If it's reasonable to conclude that it won't, the job is allowed. [wy2] One example is a valuation that's only for the tax return, like a study that splits up the cost of a building. [wy3] But saying that the amount is too small isn't enough. [wy4] Deciding what's small is a part of the audit, too. [pv] For Sun Bear, a valuation has two other questions. Is the amount material, and does it take a lot of judgment? [pv1] The AICPA's answer is no only if [pv2] both are a yes. [pv3] A pension plan can be a big amount, but if Sun Bear picks the assumptions, [pv3b] the rest is mostly math. [pv3c] So we can do it. [pv4] The value of a company that it bought [pv4b] takes a lot of judgment, [pv4c] so if it's material, we can't.
 
 ## When the client goes public (public)
 
@@ -348,11 +361,12 @@ list plain
 - @ask3 About __@ask3+0.6 the client's whole group__
 ```
 
-One more thing. [o1] We audit Grizzly from Chicago. [o2] But Grizzly also has [ti1] a company in Canada, [o3] and the Toronto firm in our network runs its payroll. Nobody told us. [no] Does that matter? Yes. [no1] We aren't independent of Grizzly. [no2] For the SEC, our firm means the whole network, [no3] and the client means every company that it controls. [no4] It can mean some others, too, like its parent. [rs] The SEC had a case like this with {RSM US|R S M, U S}. [rs1] In 2019, it found banned work by the firm or its network, tied to at least 15 of its audit clients. [rs2] There was payroll, and bookkeeping, and staff on loan. [rs3] And each time, it said, "the audit teams were unaware." [rs4] It agreed to pay $950,000, without admitting or denying it. [ask] So we ask every office, and every firm in the network, [ask1] before we take a client, [ask2] and every year after that, [ask3] what they do for the client's whole group.
+One more thing. [o1] We audit Grizzly from Chicago. [o2] But Grizzly also has [ti1] a company in Canada, [o3] and the Toronto firm in our network runs its payroll. Nobody told us. [no] Does that matter, if we never heard of it? Yes. [no1] We aren't independent of Grizzly. [no2] For the SEC, our firm means the whole network, [no3] and the client means every company that it controls. [no4] It can mean some others, too, like its parent. [rs] The SEC had a case like this with {RSM US|R S M, U S}. [rs1] In 2019, it found banned work by the firm or its network, tied to at least 15 of its audit clients. [rs2] There was payroll, and bookkeeping, and staff on loan. [rs3] And each time, it said, "the audit teams were unaware." [rs4] It agreed to pay $950,000, without admitting or denying it. [ask] So we ask every office, and every firm in the network, [ask1] before we take a client, [ask2] and every year after that, [ask3] what they do for the client's whole group.
 
 ## Before you go (recap)
 
 ```screen
+# Ask __@ti1* who the client is__, before you say yes
 recap
 - @r1 :user-check: Private client | Yes to most jobs, if __@r1+1.6* they decide__
 - @r2 :list-x: Public client | First, __@r2+0.8* is it on the list?__
@@ -361,7 +375,7 @@ recap
 - @r5 :network: Who counts | __@r5+0.6* The whole network__, and the client's group
 ```
 
-Let's go over it. [r1] For a private client, most jobs are a yes, if the client decides, and can check our work. [r2] For a public one, first ask if the job is on the list. [r3] Several small jobs can be too much together. [r4] When a client goes public, the SEC's rules look one full year back. [r5] And it's not only us. It's our whole network, and the client's whole group.
+Let's go over it. Before you say yes, ask [ti1] who the client is. [r1] For a private client, most jobs are a yes, if the client decides, and can check our work. [r2] For a public one, first ask if the job is on the list. [r3] Several small jobs can be too much together. [r4] When a client goes public, the SEC's rules look one full year back. [r5] And it's not only us. It's our whole network, and the client's whole group.
 
 ## See you there (outro)
 

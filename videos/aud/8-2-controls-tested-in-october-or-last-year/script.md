@@ -44,10 +44,11 @@ svg h=400
 image dark-clock 1:1 w=500
 [right]
 text @quo "We did not confirm the accuracy of the // time tracked or __@qa=line test the controls in place__ // __@qb=line during the outage__ since it was // __@qc=line after the audit period__."
-small The county's own auditor. This was not // an audit of financial statements.
+small @qd The county's own auditor. This was not // an audit of financial statements.
+text @qe But __@qe2 the thinking is the same__
 ```
 
-A test of a control covers [ti1] the months that it looked at, and no more. That decides how much work an auditor still has to do. [q1] If you tested a control in October, what about December? [q2] And if you tested it last year, does that still count? [har] Here's what can happen. The auditor of Harford County, in Maryland, checked how the county pays its people. [r1] The test covered two years, through June 2021, [r2] with about 88,000 payments. [r3] The controls [ti2] did well. They were "generally effective." [out] But look at the dates. [t1] The tests stop in June. [t2] In December, hackers attacked the company behind the county's time system, and it [ti3] went down. [t3] The report came out in March, [t4] and a second one, in May, looked at the ten months after June. [quo] The first one says exactly [ti4] where its test ends. The auditor didn't [qa] test the controls in place [qb] during the outage, because it was [qc] after the audit period. This wasn't an audit of financial statements, but the thinking is the same. [title] In this video, we test a control [early] in October, find out [change] what changed, and [more paper] decide what else to do. [asking] We'll see if a question is ever enough. And then, [old sooner plan public] how long can we use last year's test?
+A test of a control covers [ti1] the months that it looked at, and no more. That decides how much work an auditor still has to do. [q1] If you tested a control in October, what about December? [q2] And if you tested it last year, does that still count? [har] Here's what can happen. The auditor of Harford County, in Maryland, checked how the county pays its people. [r1] The test covered two years, through June 2021, [r2] with about 88,000 payments. [r3] The controls [ti2] did well. They were "generally effective." [out] But look at the dates. [t1] The tests stop in June. [t2] In December, hackers attacked the company behind the county's time system, and it [ti3] went down. [t3] The report came out in March, [t4] and a second one, in May, looked at the ten months after June. [quo] The first one says exactly [ti4] where its test ends. The auditor didn't [qa] test the controls in place [qb] during the outage, because it was [qc] after the audit period. [qd] This wasn't an audit of financial statements, [qe] but [qe2] the thinking is the same. [title] In this video, we test a control [early] in October, find out [change] what changed, and [more paper] decide what else to do. [asking] We'll see if a question is ever enough. And then, [old sooner plan public] how long can we use last year's test?
 
 ## Tested in October (early)
 
@@ -69,6 +70,7 @@ buckets h=200
   - @y1 The work is __@y1+0.6 spread out__
 - @y2 ![hourglass] Time to act
   - @y2 A problem in October can // still __@y2+0.8* be dealt with__
+  - @y3 We can test __@y3b more paychecks__
 --- @cnt
 # We tested __@ti3 39 weeks__, and 13 are left
 blocks 52 ;; Week 1 | Week 52
@@ -80,7 +82,7 @@ table | Stores | Weeks | Approvals
 text @c2 We tested __@c2+0.4 40 of the 468__, and found __@c3* no deviations__
 ```
 
-Let's work one out. Moon Bear Grocers [m1] is a private company with 12 stores, so we follow the AICPA's rules. [m2] Its workers use a time clock. [m3] And every Monday, each store's manager [ti1] approves the hours for the week before. [m4] No approval, no pay. We test that control in October. [why] Why don't we wait [ti2] until January? [y1] It spreads the work out, [y2] and if there's a problem, there's still time to do something about it. [cnt] By the end of September, [ti3] 39 weeks have gone by. [c1] So 12 stores, times 39 weeks, is [c1b] 468 approvals. [c2] We test 40 of them, [c3] and there isn't one deviation. [c4] But we want to rely on this control for the whole year, and there are 13 weeks left, with [c4b] 156 more approvals. That's called rolling forward, and it takes two steps.
+Let's work one out. Moon Bear Grocers [m1] is a private company with 12 stores, so we follow the AICPA's rules. [m2] Its workers use a time clock. [m3] And every Monday, each store's manager [ti1] approves the hours for the week before. [m4] No approval, no pay. We test that control in October. [why] Why don't we wait [ti2] until January? [y1] It spreads the work out, [y2] and if there's a problem, there's still time to do something about it. [y3] We could test [y3b] more paychecks, for example. [cnt] By the end of September, [ti3] 39 weeks have gone by. [c1] So 12 stores, times 39 weeks, is [c1b] 468 approvals. [c2] We test 40 of them, [c3] and there isn't one deviation. [c4] But we want to rely on this control for the whole year, and there are 13 weeks left, with [c4b] 156 more approvals. That's called rolling forward, and it takes two steps.
 
 ## Step one: what changed? (change)
 
@@ -99,7 +101,8 @@ text @a3 By itself, an answer // is __@a3+0.7=yellow not enough evidence__
 doc Since September 30 ;; Moon Bear Grocers
 - @d1 Changes to the time system | __@d1+1.2 None__
 - @d2 Changes to who can approve | __@d2+1.0 None__
-- @d3 Store managers | __@d3+0.7=yellow* Two new names__
+- @d3 Store managers | __@d3b=yellow* Two new names__
+text @d4 The head of payroll __@d4b=yellow did not mention them__
 --- @new
 # New people can __@ti3 change a control__
 [left 38]
@@ -112,7 +115,7 @@ list
 text @n3 Look for changes in __@n3+0.8 the system__, // __@n4 the process__, and __@n5* the people__
 ```
 
-Step one is to find out [ti1] what's changed. In January, we ask the head of payroll. [a1] Is anything different since September? [a2] "No, it's the same system." [a3] But by itself, an answer isn't enough evidence. [ins] So we [ti2] inspect something, too. [d1] The log of the time system shows no changes to the program. [d2] And nobody changed who can approve. [d3] But on the list of store managers, there are two new names. The head of payroll didn't think of that. [new] Does it matter? Yes. [ti3] New people can change a control. [n1] They tap the same screen. [n2] But do they look at the hours before they tap? We don't know. So when you ask what changed, ask about [n3] the system, [n4] the process, [n5] and the people.
+Step one is to find out [ti1] what's changed. In January, we ask the head of payroll. [a1] Is anything different since September? [a2] "No, it's the same system." [a3] But by itself, an answer isn't enough evidence. [ins] So we [ti2] inspect something, too. [d1] The log of the time system shows no changes to the program. [d2] And nobody changed who can approve. [d3] But on the list of store managers, there are [d3b] two new names. [d4] The head of payroll [d4b] didn't think of that. [new] Does it matter? Yes. [ti3] New people can change a control. [n1] They tap the same screen. [n2] But do they look at the hours before they tap? We don't know. So when you ask what changed, ask about [n3] the system, [n4] the process, [n5] and the people.
 
 ## Step two: how much more? (more)
 
@@ -154,7 +157,7 @@ list
 text @z3 Maybe nobody looked, // and __@z3+0.8* nobody made a mistake__
 ```
 
-Step two is to decide how much more to do. The rules [ti1] give you factors to weigh, and not a number. [f0] Some point to more work. [f1] There are two new managers, [f2] and we plan to test only a few paychecks. [g0] Others point to less. [g1] Our test found no deviations, [g2] this isn't a significant risk, [g3] and the head office keeps an eye on its stores. [f3] And a quarter of the year is still left. [ext] There are two ways to get more evidence. One is to [ti2] test some more approvals from those months. [e1] Ten stores have the same manager, [e1b] so we take one from each. [e1c] That's 10. [e2] The two new managers get [e2b] three each. [e2c] That's six, [e3] and 16 in all. [mon] The other way is to test [ti3] the person who checks the managers. [o1] Every Tuesday, somebody at the head office makes sure that all 12 approvals came in, [o2] and calls any store where the hours look strange. [o3] If we test that, and it worked through December, it counts, too. [trp] But one thing [ti4] doesn't count. [z1] Say that we check December's pay, and it's all right. [z2] Does that show that the managers did their job? No. [z3] Maybe nobody looked at anything, and nobody happened to make a mistake.
+Step two is to decide how much more to do. The rules [ti1] give you factors to weigh, and not a number. [f0] Some point to more work. [f1] There are two new managers, [f2] and we plan to test only a few paychecks. [g0] Others point to less. [g1] Our test found no deviations, [g2] this isn't a significant risk, [g3] and the control environment is good: the head office keeps an eye on its stores. [f3] And a quarter of the year is still left. [ext] There are two ways to get more evidence. One is to [ti2] test some more approvals from those months. [e1] Ten stores have the same manager, [e1b] so we take one from each. [e1c] That's 10. [e2] The two new managers get [e2b] three each. [e2c] That's six, [e3] and 16 in all. [mon] The other way is to test [ti3] the person who checks the managers. [o1] Every Tuesday, somebody at the head office makes sure that all 12 approvals came in, [o2] and calls any store where the hours look strange. [o3] If we test that, and it worked through December, it counts, too. [trp] But one thing [ti4] doesn't count. [z1] Say that we check December's pay, and it's all right. [z2] Does that show that the managers did their job? No. [z3] Maybe nobody looked at anything, and nobody happened to make a mistake.
 
 ## When the clocks stop (paper)
 
@@ -203,14 +206,14 @@ table | Maybe | Not likely
 small @w1 PCAOB, Staff Audit Practice Alert No. 11, October 24, 2013
 ```
 
-So is it ever enough just to ask? [p0] In a financial statement audit alone, like Moon Bear's, no. The AICPA's rules want more than that. [p1] In an integrated audit, such as for a public company, [ti1] maybe: the PCAOB says that when there's little risk that the control has stopped working, inquiry alone [p1b] might be sufficient to roll a test forward. [p2] That's only for the months after the test, and [p2b] never for the test itself. [two] So when [ti2] could it be enough? [w1] When the control has a low risk, [w1b] and not a higher one. [w2] When October's test gave us nearly everything we need, [w2b] with no exceptions. [w3] When only a short time is left, [w3b] and not a big part of the year. [w4] And when nothing important has changed. [w4b] Two new managers would be a reason to do more.
+So is it ever enough just to ask? [p0] In a financial statement audit alone, like Moon Bear's, no. The AICPA's rules want more than that. [p1] In an integrated audit, such as for a public company, [ti1] maybe: the PCAOB says that when there's little risk that the control has stopped working, inquiry alone [p1b] might be sufficient to roll a test forward. [p2] That's only for the months after the test, and [p2b] never for the test itself. [two] So when [ti2] could it be enough? [w1] First, look at the control. Asking may do if its risk is low, [w1b] but not if it's higher. [w2] Next, October's test. It has to give us nearly everything that we need. [w2b] A small test won't do, and neither will one with exceptions. [w3] Then, the time that's left. It should be short, [w3b] and not a big part of the year. [w4] And last, nothing important has changed. [w4b] Two new managers would be a reason to do more.
 
 ## Can last year's test count? (old)
 
 ```screen
 # AICPA: yes, if __@ti1 all three are true__
 stairs
-- @k1 Is the risk // not significant? | No > Test it now
+- @k1 Is the risk less // than significant? | No > Test it every year
 - @k2 Is the control // still the same? | No > Test it now
 - @k3 Tested in the // last two audits? | No > Test it now
 - @k4 (end) The old test // __@k4+0.6 can count__
@@ -254,7 +257,7 @@ table | A manager's approval | A program, with strong // general IT controls
 - @i2 Wait for the third audit? | @i2 __@i2+0.4=yellow Test it sooner__ | @i2b __@i2b+0.3* It often can__
 ```
 
-And every third audit is [ti1] the longest you can wait. Six things can make it shorter, or mean that you can't use the old test at all. [v1] A weak control environment. [v2] Weak monitoring, so nobody checks that the control works. [v3] A control that a person does by hand. [v4] New people. [v5] A business that has changed, so the control should've changed, too. [v6] And weak general {IT|I T} controls. [cmp] So [ti2] which one can wait? [i1] A manager can be careful one week, and quick the next. [i2] So test that one sooner. [i1b] A program does the same thing every time, if the general {IT|I T} controls around it are strong. [i2b] So it can often wait longer.
+And every third audit is [ti1] the longest you can wait. Six things can make it shorter, or mean that you can't use the old test at all. [v1] A weak control environment, such as owners who tell people to ignore the rules. [v2] Weak monitoring, so nobody checks that the control works. [v3] A control that a person does by hand. [v4] New people. [v5] A business that has changed, so the control should've changed, too. [v6] And weak general {IT|I T} controls. [cmp] So [ti2] which one can wait? [i1] A manager can be careful one week, and quick the next. [i2] So test that one sooner. [i1b] A program does the same thing every time, if the general {IT|I T} controls around it are strong. [i2b] So it can often wait longer.
 
 ## Plan three years of tests (plan)
 
@@ -287,10 +290,10 @@ svg h=490
 <g><icon name="eye" x="700" y="258" size="44" class="gray" /><icon name="flask-conical" x="960" y="255" size="50" class="green" /><icon name="eye" x="1220" y="258" size="44" class="gray" /><icon name="eye" x="1480" y="258" size="44" class="gray" /></g>
 <g><icon name="eye" x="700" y="344" size="44" class="gray" /><icon name="eye" x="960" y="344" size="44" class="gray" /><icon name="flask-conical" x="1220" y="341" size="50" class="green" /><icon name="eye" x="1480" y="344" size="44" class="gray" /></g>
 <g><icon name="eye" x="700" y="430" size="44" class="gray" /></g><g data-at="g2"><icon name="flask-conical" x="960" y="427" size="50" class="green" /></g><g data-at="g3"><icon name="eye" x="1220" y="430" size="44" class="gray" /><icon name="eye" x="1480" y="430" size="44" class="gray" /></g>
-text @g2 Year 2 now has __@g4 four tests__, and Year 3 has __@g5 only two__
+text @g2 Year 2: __@g4 four tests__. Year 3: __@g5 only two__. Then G again, __@g7* by Year 5__.
 ```
 
-So let's plan it. Say that we rely on [ti1] seven of Moon Bear's controls, and none of them has changed since it was last tested. [l1] Control A is for a significant risk, so it's tested every year. [l2] The other six take turns, two a year. B and C in Year 1, [l3] D and E in Year 2, [l4] and F and G in Year 3. [l5] In Year 4, it's B and C again. [l6] And in the years between, we check that nothing changed. [all] Why not test [ti2] all of them in Year 1, [u1] and then only A, [u2] for the next [u3] two years? [u4] Because the rule has a second half: test some of them in every audit. And A alone [u5] tells you nothing new about the other six. [chg] Now say that control G is replaced [ti3] in Year 2. It can't wait for Year 3. [g2] We test the new one right away, so Year 2 has [g4] four tests. [g3] And Year 3 has [g5] only two, A and F.
+So let's plan it. Say that we rely on [ti1] seven of Moon Bear's controls, and none of them has changed since it was last tested. [l1] Control A is for a significant risk, so it's tested every year. [l2] The other six take turns, two a year. B and C in Year 1, [l3] D and E in Year 2, [l4] and F and G in Year 3. [l5] In Year 4, it's B and C again. [l6] And in the years between, we check that nothing changed. [all] Why not test [ti2] all of them in Year 1, [u1] and then only A, [u2] for the next [u3] two years? [u4] Because the rule has a second half: test some of them in every audit. And A alone [u5] tells you nothing new about the other six. [chg] Now say that control G is replaced [ti3] in Year 2. It can't wait for Year 3. [g2] We test the new one right away, so Year 2 has [g4] four tests. And Year 3 has [g5] only two, A and F. [g3] After that, we check each year that the new G hasn't changed. And we test it again [g7] by Year 5, at the latest.
 
 ## If it's a public company (public)
 
@@ -299,10 +302,11 @@ So let's plan it. Say that we rely on [ti1] seven of Moon Bear's controls, and n
 [left 38]
 image two-kinds 1:1 w=490
 [right]
+big @n0 A public company, or any // __@n00 integrated audit__
 list plain
 - @n1 For __@n1+0.2 every control__ that we rely on
 - @n2 What we knew before can only // change __@n2+0.6 how much we do__
-text @n3 So the three-year plan is for // __@n3+0.6=yellow private financial statement audits alone__
+text @n3 So the three-year plan is only for a // private company's __@n3+1.6=yellow financial statement audit__
 --- @srp
 # And don't be __@ti2=yellow easy to predict__
 [left 40]
@@ -316,7 +320,7 @@ list plain
 small @j1 PCAOB standards, for an integrated audit
 ```
 
-If Moon Bear were a public company, or had an integrated audit of internal control, that plan wouldn't work. The PCAOB wants evidence [ti1] every year, [n1] for every control that you rely on. [n2] What you learned before can only change how much you do. [n3] So a three-year plan like this one is for a private company's financial statement audit alone. [srp] And in an integrated audit, you shouldn't be [ti2] easy to predict. If you always come in the first week of October, everybody knows when to be careful. [j1] So come in a different month, [j2] test more or fewer items, [j3] or mix your tests in another way.
+[n0] What if Moon Bear were a public company? Or what if it had [n00] an integrated audit, with an opinion on its internal control? Then that plan wouldn't work. The PCAOB wants evidence [ti1] every year, [n1] for every control that you rely on. [n2] What you learned before can only change how much you do. [n3] So a three-year plan like this one is for a private company's financial statement audit alone. [srp] And in an integrated audit, you shouldn't be [ti2] easy to predict. If you always come in the first week of October, everybody knows when to be careful. [j1] So come in a different month, [j2] test more or fewer items, [j3] or mix your tests in another way.
 
 ## Recap (recap)
 

@@ -5,399 +5,328 @@ subtitle: An adverse opinion and a disclaimer, line by line
 bear: biplane
 voice: Gillian
 spoken: shine
-strip: Adverse | Disclaimer | AICPA vs. PCAOB | Exam traps
-links: Sample Audit Reports: the chapter, practice questions, and simulations
+links: Sample Audit Reports: the chapter and its practice questions
 ---
 
-## Opposite problems at the bottom (hook)
+## Two reports that nobody wants (hook)
 
 ```screen
-# Both sit at the __@ti1 bottom of the scale__
-[left 38]
-image adverse-vs-disclaimer-twin 1:1 w=480
+# There are __@h0 two very bad reports__
+[left 42]
+image adverse-vs-disclaimer-twin 1:1 w=520
 [right]
-big @both Two pervasive reports
-list plain
-- @ad __@ad+0.4* Adverse opinion__ ;; We know the statements // __@ad2=yellow are wrong__
-- @di __@di+0.4* Disclaimer of opinion__ ;; We __@di2=yellow could not find out__
---- @why
-# The same reach, and __@ti2 opposite causes__
-cards h=240
-- @c1 ![torn-report] Adverse ;; __@c1b* Material and pervasive__ // misstatement
-- @c2 ![scope-limitation-locked-door] Disclaimer ;; __@c2b* Material and pervasive__ // lack of evidence
-text @mix Mixing up their words costs __@mix2=yellow easy exam points__
---- @sig
-# Four signals __@ti3 spot them in seconds__
-table Check this line | Adverse opinion | Disclaimer
-- @s1 Opening words | __@s1a=line "We have audited"__ | __@s1b=line "We were engaged to audit"__
-- @s2 Conclusion | __@s2a=line "do not present fairly"__ | __@s2b=line "do not express an opinion"__
-- @s3 Evidence sufficient? | __@s3a* Yes__ | __@s3b=yellow* No__
-- @s4 KAMs or CAMs? | __@s4a=yellow* No__ | __@s4b=yellow* No__
+note @h1 __@h1b* An adverse opinion__ ;; "These statements __@h2=yellow are wrong__"
+note @h3 __@h3b* A disclaimer of opinion__ ;; "We __@h4=yellow can't say__ if they are right"
+--- @pe
+# Both need a problem that is __@p0* pervasive__
+svg h=440
+<text x="330" y="50" text-anchor="middle" font-weight="500" data-at="p1">Not pervasive</text>
+<g data-at="p1"><rect x="120" y="90" width="420" height="300" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" /><path d="M160 140H500M160 190H500M160 240H500M160 290H500M160 340H500" stroke="var(--line)" stroke-width="10" stroke-linecap="round" /></g>
+<path d="M160 240H500" stroke="var(--green)" stroke-width="14" stroke-linecap="round" data-at="p1b" />
+<text x="1110" y="50" text-anchor="middle" font-weight="500" data-at="p2">Pervasive</text>
+<g data-at="p2"><rect x="900" y="90" width="420" height="300" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" /><path d="M940 140H1280M940 190H1280M940 240H1280M940 290H1280M940 340H1280" stroke="var(--line)" stroke-width="10" stroke-linecap="round" /></g>
+<path d="M940 140H1280M940 190H1280M940 290H1280M940 340H1280" stroke="var(--green)" stroke-width="14" stroke-linecap="round" data-at="p2b" />
 ```
 
-An adverse opinion and a disclaimer sit at [ti1] the bottom of the reporting scale. [both] Both happen when a problem is material and pervasive, yet they say opposite things. [ad] An adverse opinion means we finished the audit and know the statements [ad2] are wrong. [di] A disclaimer means we [di2] couldn't find out. [why] They share [ti2] the same reach, with opposite causes. [c1] Adverse answers a [c1b] material and pervasive misstatement. [c2] A disclaimer answers a [c2b] material and pervasive lack of evidence. [mix] Mixing up their wording [mix2] costs easy exam points. [sig] Four quick signals [ti3] spot them in seconds. [s1] Adverse keeps [s1a] "We have audited," while a disclaimer shifts to [s1b] "We were engaged to audit." [s2] Adverse says [s2a] "do not present fairly," while a disclaimer says we [s2b] "do not express an opinion." [s3] Adverse still calls the evidence [s3a] sufficient, while a disclaimer drops that line [s3b] completely. [s4] And both drop key or critical audit matters: [s4a] no on adverse, [s4b] no on a disclaimer. [title] In this video, we'll read [adverse] an adverse report line by line, then [disclaimer] strip down a disclaimer. Next, we'll compare [compare] nonissuer and issuer versions, check [kams] what drops out of both, and finish with [traps] four classic exam traps.
+Most companies get a clean audit report. But there are [h0] two very bad ones. [h1] The first is [h1b] an adverse opinion. It says that these statements [h2] are wrong. [h3] The second is [h3b] a disclaimer of opinion. It says that we [h4] can't say if they're right, because we couldn't get enough evidence. [pe] Both need a problem that's [p0] pervasive. [p1] When a problem is only in [p1b] one line, the opinion is qualified, and the rest can still be trusted. [p2] A pervasive problem reaches [p2b] so much of the statements that there isn't much left to trust. [title] In this video, we'll read both reports, line by line. We'll meet [cub] a client whose statements are wrong, and write [adverse] its adverse opinion. Then we'll meet [canoe] a client that we can't check, and write [disclaimer] its disclaimer. We'll see [issuer] both reports at a public company, [out] and what's left out of both of them. And we'll finish with [choice] the two mistakes to avoid.
 
-## An adverse report, line by line (adverse)
+## A client whose statements are wrong (cub)
 
 ```screen
-strip 1
-# Meet __@ti1 Grizzly Timber Inc.__
+# Grizzly Timber Inc. __@a0 sells lumber__
 [left 38]
-image office 1:1 w=440
+image warehouse 1:1 w=480
 [right]
-big @co Grizzly Timber Inc.
+big @a1 A private company, so __@a1b a nonissuer__
 list plain
-- @lum Sells lumber and // __@lum2 building supplies__
-- @non Private company: __@aicpa AICPA__ // auditing standards (__@gaas GAAS__)
---- @sub
-# A subsidiary __@ti1b left off the statements__
+- @a2 We follow the rules of __@a2b the AICPA__
+- @a3 It owns all of __@a3b Cub Loans Corp.__, // which lends its customers money
+--- @hi
+# What its balance sheet shows is __@b0=yellow one line__
 [left 38]
-image two-books 1:1 w=440
+image parent-child 1:1 w=440
 [right]
-big @cub Cub Credit Corp.
-list plain
-- @own Wholly owned finance subsidiary // since __@own2 Year 1__
-- @cost Carried at cost, // __@noc=yellow* not consolidated__
---- @perv
-# Leaving out a subsidiary __@ti2 touches every statement__
-[left 52]
-svg h=560
-<g style="font-family:'Source Serif 4',serif;font-size:34px">
-<rect x="0" y="0" width="780" height="552" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="40" y="58" font-weight="500">Grizzly Timber Inc.</text><path class="gr" d="M40 82H740" />
-<text x="40" y="140" class="ax">Balance sheet</text>
-<text x="40" y="202" hl="p1=yellow*">Receivables</text>
-<text x="40" y="262">Inventory</text>
-<text x="40" y="322" hl="p2=yellow*">Subsidiary debt</text>
-<text x="40" y="382" hl="p3=yellow*">Stockholders' equity</text>
-<text x="40" y="442" hl="p4=yellow*">Cash flows</text>
-<text x="410" y="140" class="ax">Income statement</text>
-<text x="410" y="202" hl="p5=yellow*">Finance revenue</text>
-<text x="410" y="262" hl="p6=yellow*">Interest expense</text>
-<text x="410" y="322">Operating wages</text>
-<text x="410" y="382" hl="p7=yellow*">Net income</text>
-</g>
+table Grizzly Timber Inc.'s balance sheet | Amount
+- @b1 Investment in // Cub Loans Corp. | ((@b1b=black $5,000,000))
+table What is behind that line | Amount
+- @b2 Loans to customers | ((@b2b=black $40,000,000))
+- @b3 Money that it owes the bank | ((@b3b=black $34,000,000))
+--- @ga
+# GAAP says to __@c0* consolidate__ it
+[left 40]
+image two-halves-one-ticket 1:1 w=440
 [right]
-note @asc Under ASC 810 ;; A controlled subsidiary // __@asc2* must be consolidated__
-note @reach Why it is pervasive ;; Many elements across // __@reach2* every statement__ are wrong
---- @op
-# The nonissuer __@ti3 Adverse Opinion__ section
-[left 58]
+big @c1 One company controls the other, // so they report __@c1b as one company__
+text @c2 Grizzly Timber Inc. __@c2b=yellow* says no__
+--- @re
+# So the mistake __@d0 is everywhere__
+table Statement | What is wrong in it
+- @d1 Balance sheet | __@d1b Loans and debt__ are missing
+- @d2 Income statement | __@d2b Interest__, earned and paid, is missing
+- @d3 Cash flows | __@d3b New loans and payments__ are missing
+text @d4 Material and pervasive: __@d4b* an adverse opinion__
+```
+
+Our first client is Grizzly Timber Inc., which [a0] sells lumber. [a1] It's a private company, so it's [a1b] a nonissuer, [a2] and we follow the rules of [a2b] the American Institute of CPAs, the AICPA. [a3] Grizzly also owns all of [a3b] Cub Loans Corp., which lends money to people who buy its lumber. [hi] But on Grizzly's balance sheet, all that you'll see of Cub Loans is [b0] one line: [b1] an investment of [b1b] $5,000,000, which is what Grizzly paid for it. [b2] Behind that line, there are [b2b] $40,000,000 of loans to customers. [b3] And there are [b3b] $34,000,000 that Cub Loans owes the bank. A reader can't see any of that. [ga] The accounting rules, called GAAP, say that Grizzly has to [c0] consolidate it. [c1] When one company controls another, the two report [c1b] as if they were one company. [c2] We ask Grizzly to do that, and it [c2b] says no. [re] So now, the mistake [d0] is everywhere. [d1] On the balance sheet, [d1b] loans and debt are missing. [d2] On the income statement, it's [d2b] the interest. [d3] On the cash flow statement, it's [d3b] new loans and payments. [d4] That's material and pervasive, and we have the evidence to prove it. So we write [d4b] an adverse opinion.
+
+## An adverse opinion, line by line (adverse)
+
+```screen
+# The first words are __@e0 the same as always__
+[left 62]
+doc Independent Auditor's Report
+- @e1 __@e1b=line Adverse Opinion__
+- @e2 __@e2b=line We have audited__ the financial
+- @e2 statements of Grizzly Timber Inc...
+[right]
+note @e1 The heading ;; It says __@e1c "Adverse"__
+note @e3 The first words ;; __@e3b* We did finish__ our audit
+--- @no
+# Then, one word __@f0 changes everything__
+[left 62]
 doc Adverse Opinion
-- @op1 __@w1=line We have audited__ the financial
-- @op1 statements of Grizzly Timber Inc...
-- @op2 __@w2=line Because of the significance__ of
-- @op3 the matter, they __@w3=line do not present fairly__...
+- @f1 In our opinion, __@f1b=line because of the__
+- @f1 __@f1b+0.5=line significance of the matter__ in the
+- @f1 basis section, the accompanying
+- @f2 financial statements __@f2b=line do not present__
+- @f2 __@f2b+0.5=line fairly__...
 [right]
-note @op1 Still "We have audited" ;; The audit __@op1b* was finished__
-note @op2 Renamed heading ;; __@op2b* "Adverse Opinion"__
---- @subt
-# Two small shifts __@ti3b inside the opinion__
-table Watch this phrase | Unmodified opinion | Adverse opinion
-- @sw1 Materiality phrase | "in all material respects" | __@drop=yellow* Dropped completely__
-- @sw2 Joining the statements | position, __@and1 "and"__ results, // __@and2 "and"__ cash flows | position, __@or1* "or"__ results, // __@or2* "or"__ cash flows
-text @none None of the statements is __@none2* fairly presented__
---- @bas
-# The __@ti4 Basis for Adverse Opinion__ section
-[left 58]
+note @f3 The word ;; __@f3b=yellow* "Not"__
+--- @wo
+# Two small things __@g0 change, too__
+table What it says | Clean opinion | Adverse opinion
+- @g1 "In all material respects" | It is there | __@g1b=yellow* It is gone__
+- @g2 The three statements | position, results, // __@g2b and__ cash flows | position, results, // __@g2c* or__ cash flows
+--- @ba
+# The basis says __@i0 what is wrong__
+[left 62]
 doc Basis for Adverse Opinion
-- @b1 Left out Cub Credit Corp. (carried at cost)...
-- @b2 Effects __@b2a=line have not been determined__.
-- @b3 Audited under GAAS; evidence is
-- @b4 __@b4a=line sufficient and appropriate__ for __@b4b=line adverse__ opinion.
+- @i1 The Company has __@i1b=line not consolidated__
+- @i1 Cub Loans Corp...
+- @i2 The effects on the financial statements
+- @i2 __@i2b=line have not been determined__.
 [right]
-note @b2 No dollar total? ;; Still adverse: state // __@b2c* not determined__
-note @b4 Strong evidence ;; Proof that // __@b4c* statements fail__
---- @stay
-# What __@ti5 stays the same__ in an adverse report
-strip done 1 @st3 Misstated
-cards h=230
-- @st1 ![boss] Management's // Responsibilities ;; __@st1b* Completely unchanged__
-- @st2 ![audit] Auditor's // Responsibilities ;; __@st2b* Completely unchanged__
-text @st3 Only the opinion, its heading, and __@st3b* the basis section__ change
+note @i3 If you know the amounts ;; __@i3b Give them__
+note @i4 If nobody worked them out ;; Say so. It is __@i4b* still adverse__
+--- @en
+# And our evidence is __@j0 good enough__
+[left 62]
+doc Basis for Adverse Opinion
+- @j1 We believe that the audit evidence
+- @j1 we have obtained is __@j1b=line sufficient and__
+- @j1 __@j1b+0.5=line appropriate__ to provide a basis for
+- @j1 our __@j2=line adverse__ audit opinion.
+[right]
+note @j3 Good evidence? ;; Yes. It __@j3b* proves // the mistake__
+--- @st
+# The long sections __@k0 stay the same__
+buckets h=210
+- @k1 ![boss] Management's responsibilities
+  - @k1b The same words
+- @k2 ![audit] The auditor's responsibilities
+  - @k2b The same words
+  - @k3 We did a full audit, // so we __@k3b* describe a full audit__
 ```
 
-Let's follow one client from start to finish. [co] [ti1] Grizzly Timber Inc. [lum] sells lumber and [lum2] building supplies. [non] It's a private company, so our firm, Clover, follows the [aicpa] AICPA's generally accepted auditing standards, or [gaas] GAAS. [sub] Here is the problem: [ti1b] a subsidiary left off the statements. [own] Since [own2] Year 1, Grizzly has owned 100% of [cub] Cub Credit Corp., a customer-financing subsidiary. Management refuses to consolidate it and [cost] [noc] carries it at cost. [perv] [asc] Under ASC 810, a controlled subsidiary [asc2] must be consolidated. Leaving it out [ti2] touches almost every line: [p1] receivables, [p2] debt, [p3] equity, [p4] cash flows, [p5] finance revenue, [p6] interest expense, [p7] and net income. [reach] Spreading across [reach2] every statement makes it material and pervasive. [op] Now read the nonissuer [ti3] Adverse Opinion section. [op1] Even with the [op2b] "Adverse Opinion" heading, the first line still says [w1] "We have audited," because [op1b] we finished the audit. [op2] It says [w2] "because of the significance" of the matter, [op3] the statements [w3] "do not present fairly." [subt] Catch [ti3b] two small shifts inside that sentence. [sw1] First, "in all material respects" is [drop] dropped completely. [sw2] Second, [and1] "and" [and2] "and" turn into [or1] "or" and [or2] "or," [none] because none of the statements is [none2] fairly presented. [bas] Next is [ti4] Basis for Adverse Opinion. [b1] We describe the GAAP departure. [b2] Management never calculated the dollar impact, so we state the effects [b2a] "have not been determined." [b2c] Missing numbers don't make it a disclaimer. [b3] Then we keep the GAAS paragraph, [b4] calling our evidence [b4a] "sufficient and appropriate" for our [b4b] "adverse" opinion. [b4c] We proved the statements fail. [stay] And look at what [ti5] stays the same. [st1] Management's Responsibilities is [st1b] unchanged. [st2] Auditor's Responsibilities is [st2b] unchanged. [st3] Only the opinion, its heading, and [st3b] the basis section change.
+Now let's write it. [e1] The heading says [e1b] [e1c] Adverse Opinion. [e2] And the first words are [e0] the same as always: [e2b] we have audited these statements. [e3] That's true, because [e3b] we did finish our audit. We just don't like what we found. [no] Then comes the opinion. [f1] It says that [f1b] because of the significance of the matter, and the basis will explain which one, [f2] the statements [f2b] do not present fairly. [f3] That one word, [f3b] "not," [f0] changes everything. [wo] And two small things [g0] change, too. [g1] A clean opinion says "in all material respects." Here, [g1b] those words are gone. [g2] And a clean opinion says that the financial position, the results, [g2b] and the cash flows are all fair. Here, it's the position, the results, [g2c] or the cash flows, because not one of them is. [ba] Next is the basis, which says [i0] what is wrong. [i1] Grizzly [i1b] hasn't consolidated Cub Loans. [i2] And what does that do to the statements? Nobody at Grizzly has worked it out, so the report says that the effects [i2b] have not been determined. [i3] If you know the amounts, [i3b] give them. [i4] If nobody does, say so. Missing amounts don't turn this into a disclaimer. It's [i4b] still adverse. [en] Then comes a sentence that may surprise you. [j1] It says that our evidence is [j1b] sufficient and appropriate, so it's [j0] good enough, [j2] for our adverse opinion. [j3] Good evidence doesn't have to support the company. Here, it [j3b] proves the mistake. [st] And the long sections at the end [k0] stay the same: [k1] the one on [k1b] management's job, [k2] and the one on [k2b] ours. [k3] We did a full audit, so we [k3b] describe a full audit. Keep that in mind, because the next report can't do that.
+
+## A client that we can't check (canoe)
+
+```screen
+# Sun Bear Canoe Co. __@l0 never counted its canoes__
+[left 38]
+image canoe-rack 1:1 w=480
+[right]
+big @l1 Canoes at year-end: // ((@l1b=black $9,000,000))
+list
+- (x@l2) @l2 __@l2b Nobody counted them__
+- (x@l3) @l3 The stock records __@l3b=yellow are full of holes__
+--- @sa
+# And it __@m0 lost the papers__ for its sales
+[left 38]
+image lost-records 1:1 w=460
+[right]
+big @m1 What customers owe: // ((@m1b=black $6,000,000))
+list
+- (x@m2) @m2 No orders, no invoices, __@m2b=yellow no shipping papers__
+--- @sh
+# We can't check __@n0=yellow three quarters__ of its assets
+stack max=20 Sun Bear Canoe Co.'s total assets: $20,000,000
+- @n1 green 9 __@n1b $9,000,000__ ;; Canoes
+- @n2 green 6 __@n2b $6,000,000__ ;; What customers owe
+- @n3 gray 5 __@n3b $5,000,000__ ;; The rest: checked
+list plain
+- @n4 Are they wrong? __@n4b Nobody knows__
+- @n5 Material and pervasive: __@n5b* a disclaimer__
+```
+
+Now meet our second client, Sun Bear Canoe Co. It's a nonissuer, too. [l1] At the end of the year, its balance sheet shows [l1b] $9,000,000 of canoes. [l0] But the company never counted them. [l2] [l2b] Nobody did. [l3] And its stock records [l3b] are full of holes, so we can't work it out in another way. [sa] Then there's [m1] the money that customers owe, [m1b] $6,000,000. The company moved to a new building this year, and it [m0] lost the papers for its sales. [m2] There are no orders, no invoices, and [m2b] no shipping papers. [sh] So look at the whole picture. Sun Bear has $20,000,000 of assets. [n1] We can't check [n1b] the $9,000,000 of canoes, [n2] or [n2b] the $6,000,000 from customers. That's [n0] three quarters of everything it has, and its sales, too. [n3] Only [n3b] $5,000,000 is checked. [n4] Are the other numbers wrong? [n4b] Nobody knows. [n5] The effects could be material and pervasive, so this is [n5b] a disclaimer.
 
 ## A disclaimer, line by line (disclaimer)
 
 ```screen
-strip 2
-# Flip the facts: __@ti1 uncounted inventory__
-[left 38]
-image warehouse 1:1 w=440
+# This time, the first words are __@o0 different__
+[left 62]
+doc Independent Auditor's Report
+- @o1 __@o1b=line Disclaimer of Opinion__
+- @o2 We __@o2b=line were engaged to audit__ the financial
+- @o2 statements of Sun Bear Canoe Co...
 [right]
-big @d1 Missing physical counts
-list plain
-- @d1b __@d1b+0.3 $9.6 million__ at Year 2 year-end
-- @d1c __@d1c+0.3 $8.8 million__ at Year 1 year-end
-- @d1d Perpetual records __@d1e=yellow* cannot be verified__
---- @sys
-# Plus a __@ti1b broken receivables system__
-[left 38]
-image servers 1:1 w=440
-[right]
-big @d2 September, Year 2 rollout
-list plain
-- @d2b __@d2b+0.3 $7.4 million__ of receivables // full of system errors
-- @d2c Management still fixing errors // at __@d2d report date__
-- @d3 No other tests can check __@d3b=yellow* either balance__
---- @share
-# Over two-thirds of assets __@ti2=yellow cannot be checked__
-big Grizzly Timber Inc. total assets, Year 2: __@tot $25.0 million__
-stack max=25
-- @i1 (hatch) 9.6 __@i1b=yellow $9.6M__ ;; Uncounted // inventory
-- @i2 (hatch) 7.4 __@i2b=yellow $7.4M__ ;; Unverified // receivables
-- @i3 green 8.0 __@i3b $8.0M__ ;; Verified // assets
-text @pct __@pct2* $17.0 million (68%)__ cannot be verified, plus __@inc revenue and cost of sales__
---- @dop
-# Nonissuer __@ti3 Disclaimer of Opinion__
-[left 58]
+note @o3 "Engaged" is hired ;; We can't say // "We have audited": // __@o3b* we could not finish__
+--- @dn
+# Then it says __@q0=yellow "We do not"__
+[left 62]
 doc Disclaimer of Opinion
-- @do1 We __@do1a=line were engaged to audit__...
-- @do2 __@do2a=line We do not express an opinion__...
-- @do3 We __@do3a=line have not been able to obtain__
-- @do3 sufficient appropriate evidence...
+- @q1 __@q1b=line We do not express an opinion__ on the
+- @q1 accompanying financial statements...
+- @q2 We __@q2b=line have not been able to obtain__
+- @q2 __@q2b+0.5=line sufficient appropriate audit evidence__...
 [right]
-note @do1 Never "We have audited" ;; That wording // __@do1b=yellow* overstates work__
-note @do2 No opinion at all ;; We have __@do2b* no basis__ // to judge
---- @dbas
-# The __@ti4 Basis for Disclaimer__ section
-[left 58]
-doc Basis for Disclaimer of Opinion
-- @db1 No inventory counts ($9.6M and $8.8M)...
-- @db2 Broken receivables system ($7.4M)...
-- @db3 __@db3a=line Unable to determine__ whether any
-- @db3 adjustments were necessary...
+note @q3 Not good, not bad ;; __@q3b* No opinion at all__
+--- @db
+# The basis has the reasons, __@u0=yellow and two holes__
+[left 42]
+image diary-with-gaps 1:1 w=460
 [right]
-note @db4 Dropped completely ;; No GAAS line, // __@db4a=yellow* no "sufficient"__
-note @db5 Why? ;; Would __@db5a=yellow* contradict__ // the disclaimer
---- @daud
-# Auditor's Responsibilities __@ti5 shrinks to two paragraphs__
-[left 58]
-doc Auditor's Responsibilities
-- @da1 Conduct an audit under GAAS and report.
-- @da2 However, we __@da2a=line were not able to obtain__
-- @da2 sufficient appropriate audit evidence...
-- @da3 We are __@da3a=line required to be independent__...
+list
+- (v@u1) @u1 No count: $9,000,000
+- (v@u2) @u2 No sales papers: $6,000,000
+- (x@u3) @u3 "We conducted our audit // in accordance with __@u3b=yellow GAAS__"
+- (x@u4) @u4 "Our evidence is __@u4b=yellow* sufficient__"
+--- @sm
+# The section on our job __@v0 shrinks__
+svg h=520
+<g data-at="v1"><rect x="0" y="4" width="620" height="500" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" /></g>
+<text x="40" y="66" font-weight="500" data-at="v1">An adverse opinion</text>
+<path d="M40 116H560M40 152H540M40 188H560M40 224H380" stroke="var(--line)" stroke-width="10" stroke-linecap="round" data-at="v1" />
+<path d="M76 272H540M76 308H560M76 344H500M76 380H540M76 416H460M40 462H520" stroke="var(--line)" stroke-width="10" stroke-linecap="round" data-at="v1" />
+<path d="M46 272H48M46 308H48M46 344H48M46 380H48M46 416H48" stroke="var(--quiet)" stroke-width="12" stroke-linecap="round" data-at="v1" />
+<g data-at="v2"><rect x="780" y="4" width="620" height="500" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" /></g>
+<text x="820" y="66" font-weight="500" data-at="v2">A disclaimer</text>
+<text x="820" y="146" data-at="v3">1. Our job was to audit,</text><text x="820" y="196" data-at="v3b" hl="v3b">but we could not</text>
+<text x="820" y="286" data-at="v4" hl="v4b">2. We must be independent</text>
+<text x="820" y="376" class="ax" data-at="v5">Gone: "reasonable assurance,"</text><text x="820" y="424" class="ax" data-at="v5b">and what an audit does</text>
+--- @mg
+# Management's section __@w0* does not change__
+[left 38]
+image boss 1:1 w=440
 [right]
-note @da3 Independence moves here ;; GAAS paragraph in // Basis __@da3b* is gone__
-note @da4 Cut out completely ;; No assurance text, // no bullets, // __@da4b=yellow* no governance__
---- @dcut
-# What stays and what gets cut under __@ti6 GAAS__
-strip done 2 @dc4 No evidence
-table Nonissuer disclaimer section | Status
-- @dc1 Management's Responsibilities | __@dc1b* Stays unchanged__
-- @dc2 Independence statement | __@dc2b* Moves__ to Auditor's Responsibilities
-- @dc3 Reasonable assurance and bullets | __@dc3b=yellow* Omitted__
-- @dc4 Other Information section | __@dc4b=yellow* Precluded__
+big @w1 These are still __@w1b management's statements__
+text @w2 It still has to get them right, // __@w2b whatever we say__
 ```
 
-Now flip the facts. Say Grizzly consolidated properly, yet we hit [ti1] uncounted inventory. [d1] Grizzly skipped physical counts at both year-ends: [d1b] $9.6 million at Year 2 [d1c] and $8.8 million at Year 1. [d1d] Its perpetual records [d1e] can't be verified another way. [sys] Add [ti1b] a broken receivables system. [d2] Rolled out in September of Year 2, it produced widespread errors across [d2b] $7.4 million of receivables. [d2c] Management is still fixing them at the [d2d] report date, [d3] and no alternative tests can check [d3b] either balance. [share] Out of [tot] $25.0 million in total assets, [i1] [i1b] $9.6 million in inventory and [i2] [i2b] $7.4 million in receivables [ti2] can't be checked, leaving only [i3] [i3b] $8.0 million verified. [pct] That's [pct2] $17.0 million, or 68% of assets, plus [inc] revenue and cost of sales. The possible effects are material and pervasive, so we disclaim. [dop] Read the nonissuer [ti3] Disclaimer of Opinion section. [do1] The opening shifts to [do1a] "We were engaged to audit," since "We have audited" [do1b] overstates our work. [do2] Next comes [do2a] "We do not express an opinion," because [do2b] we have no basis to judge. [do3] We state we [do3a] "have not been able to obtain" sufficient appropriate evidence. [dbas] Next is [ti4] Basis for Disclaimer of Opinion. [db1] We explain the uncounted inventory [db2] and broken receivables system, [db3] ending with [db3a] "unable to determine" whether adjustments were needed. [db4] Notice what vanishes: no GAAS line and [db4a] no "sufficient and appropriate," [db5] because that would [db5a] contradict the disclaimer. [daud] Now [ti5] Auditor's Responsibilities shrinks to two short paragraphs. [da1] Paragraph one states our duty under GAAS [da2] and explains we [da2a] couldn't get evidence. [da3] Paragraph two states we are [da3a] required to be independent, moved here because the GAAS paragraph in Basis [da3b] is gone. [da4] Reasonable assurance, procedure bullets, [da4b] and the governance line disappear. [dcut] Under [ti6] GAAS, a disclaimer changes more of the report than any other opinion. [dc1] Management's Responsibilities [dc1b] stays unchanged. [dc2] Independence [dc2b] moves to Auditor's Responsibilities. [dc3] Reasonable assurance and bullets are [dc3b] omitted. [dc4] And an Other Information section is [dc4b] precluded.
+So let's write this one. [o1] The heading is [o1b] Disclaimer of Opinion. [o2] And this time, the first words are [o0] different: we [o2b] were engaged to audit these statements. [o3] "Engaged" means hired. We can't write "we have audited," because [o3b] we couldn't finish. [dn] And then it says, [q0] we do not. [q1] We [q1b] do not express an opinion. [q2] It says that we [q2b] haven't been able to obtain sufficient appropriate audit evidence. [q3] So it isn't a good opinion, and it isn't a bad one. It's [q3b] no opinion at all. [db] The basis gives the reasons: [u1] nobody counted the $9,000,000 of canoes, [u2] and there are no papers for the $6,000,000 of sales. But the basis has [u0] two holes in it. [u3] It doesn't say that we conducted our audit in accordance with [u3b] generally accepted auditing standards, or GAAS. [u4] And it doesn't say that our evidence is [u4b] sufficient. It can't. We've just said that it isn't. [sm] Next, look at the section on our own job. [v1] In the adverse report, it was long. It told the reader everything that an audit does. [v2] Here, it [v0] shrinks to two short paragraphs. [v3] One says that our job was to audit these statements, [v3b] but we couldn't. [v4] The other says that we have to be [v4b] independent. That was in the basis, until we took it out. [v5] So "reasonable assurance" is gone, [v5b] and so is the list of what an audit does. [mg] One section [w0] doesn't change: management's. [w1] These are still [w1b] management's statements, [w2] and it still has to get them right, [w2b] whatever we say about them.
 
-## Nonissuer vs. issuer reports (compare)
+## Both reports at a public company (issuer)
 
 ```screen
-strip 3
-# Adverse opinion: __@ti1 AICPA vs. PCAOB__
-svg h=590
-<g style="font-family:'Source Serif 4',serif;font-size:29px">
-<rect x="0" y="0" width="700" height="580" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="350" y="42" text-anchor="middle" class="ax" data-at="na0">Nonissuer (AICPA / GAAS)</text>
-<path class="gr" d="M36 58H664" />
-<text x="36" y="102" font-weight="500" hl="na1*">Adverse Opinion</text>
-<rect x="36" y="124" width="628" height="7" rx="3.5" fill="var(--line)" />
-<text x="36" y="184" font-weight="500" hl="na2*">Basis for Adverse Opinion</text>
-<text x="36" y="226" class="ax" data-at="na2b">Explains departure + GAAS + "sufficient"</text>
-<rect x="36" y="248" width="580" height="7" rx="3.5" fill="var(--line)" />
-<text x="36" y="314" font-weight="500">Responsibilities of Management</text>
-<rect x="36" y="336" width="580" height="7" rx="3.5" fill="var(--line)" />
-<text x="36" y="402" font-weight="500">Auditor's Responsibilities</text>
-<rect x="36" y="424" width="580" height="7" rx="3.5" fill="var(--line)" />
-<text x="36" y="492" class="ax">No Key Audit Matters</text>
-<rect x="820" y="0" width="700" height="580" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1170" y="42" text-anchor="middle" class="ax">Issuer (PCAOB)</text>
-<path class="gr" d="M856 58H1484" />
-<text x="856" y="102" font-weight="500" hl="ia1*">Opinion on the Financial Statements</text>
-<text x="856" y="144" class="ax" data-at="ia1b">"do not present fairly... or... or..."</text>
-<rect x="844" y="170" width="652" height="84" rx="8" fill="var(--tint)" data-at="ia2" />
-<text x="864" y="206" font-weight="500" data-at="ia2" hl="ia2b*">Paragraph right after opinion</text>
-<text x="864" y="242" class="ax" data-at="ia2">Explains the GAAP departure</text>
-<text x="856" y="308" font-weight="500" hl="ia3*">Basis for Opinion</text>
-<text x="856" y="350" class="ax" data-at="ia3">Unchanged: keeps "reasonable basis"</text>
-<rect x="856" y="372" width="580" height="7" rx="3.5" fill="var(--line)" />
-<text x="856" y="440" class="ax" data-at="ia4" hl="ia4b=yellow*">No Critical Audit Matters</text>
-<text x="856" y="502" class="ax">Signature, tenure, city, and date</text>
-</g>
---- @idisc
-# Disclaimer: __@ti2 AICPA vs. PCAOB__
-svg h=590
-<g style="font-family:'Source Serif 4',serif;font-size:29px">
-<rect x="0" y="0" width="700" height="580" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="350" y="42" text-anchor="middle" class="ax">Nonissuer (AICPA / GAAS)</text>
-<path class="gr" d="M36 58H664" />
-<text x="36" y="102" font-weight="500">Disclaimer of Opinion</text>
-<text x="36" y="144" class="ax">"were engaged to audit" + no opinion</text>
-<text x="36" y="204" font-weight="500">Basis for Disclaimer of Opinion</text>
-<text x="36" y="246" class="ax">Reasons only; no GAAS paragraph</text>
-<text x="36" y="310" font-weight="500">Responsibilities of Management</text>
-<text x="36" y="374" font-weight="500">Auditor's Responsibilities</text>
-<text x="36" y="416" class="ax">Two short paragraphs + independence</text>
-<text x="36" y="492" class="ax">No KAMs, no Other Information</text>
-<rect x="820" y="0" width="700" height="580" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1170" y="42" text-anchor="middle" class="ax">Issuer (PCAOB)</text>
-<path class="gr" d="M856 58H1484" />
-<text x="856" y="100" font-weight="500" hl="id1*">Disclaimer of Opinion on</text>
-<text x="856" y="136" font-weight="500" hl="id1*">the Financial Statements</text>
-<text x="856" y="178" class="ax" data-at="id1b">"were engaged to audit" + no opinion</text>
-<rect x="844" y="202" width="652" height="82" rx="8" fill="var(--tint)" data-at="id2" />
-<text x="864" y="238" font-weight="500" data-at="id2" hl="id2b*">Paragraph right after disclaimer</text>
-<text x="864" y="272" class="ax" data-at="id2">Explains all substantive reasons</text>
-<text x="856" y="338" font-weight="500" hl="id3*">Basis for Disclaimer of Opinion</text>
-<text x="856" y="380" class="ax" data-at="id3">Only management duty, PCAOB</text>
-<text x="856" y="416" class="ax" data-at="id3">registration, and independence</text>
-<text x="856" y="476" class="ax" data-at="id4" hl="id4b=yellow*">No audit procedures described</text>
-<text x="856" y="528" class="ax">No CAMs; keeps signature and tenure</text>
-</g>
---- @hdr
-# Watch the __@ti2b PCAOB heading__ trap
-cards h=230
-- @hd1 ![torn-report] Issuer adverse ;; Keeps __@hd1b* "Opinion on the // Financial Statements"__
-- @hd2 ![scope-limitation-locked-door] Issuer disclaimer ;; Renames to __@hd2b* "Disclaimer of // Opinion on..."__
-text @hd3 Both still put reasons __@hd3b* right after__ the opinion or disclaimer
---- @grid
-# Put both reports __@ti3 side by side__
-table tight Feature | Adverse | Disclaimer
-- @g1 Opening line | "We have audited" | __@g1b* "We were engaged to audit"__
-- @g2 Nonissuer reasons | Basis for Adverse | Basis for Disclaimer
-- @g3 Issuer reasons | __@g3a* After opinion__ | __@g3b* After disclaimer__
-- @g4 Procedures & evidence | __@g4a* Kept__ (finished) | __@g4b=yellow* Omitted__ (no basis)
+# An issuer's report follows __@x0 the PCAOB__
+[left 40]
+image pcaob-board 1:1 w=460
+[right]
+big @x1 The Public Company // Accounting Oversight Board
+text @x2 The opinions mean __@x2b the same__
+text @x3 The layout is __@x3b* different__
+--- @hg
+# Only the disclaimer gets __@y0 its own heading__
+table An issuer's report | The first heading
+- @y1 Adverse | __@y1b Opinion on the Financial Statements__
+- @y2 Disclaimer | __@y2b* Disclaimer of__ Opinion on the Financial Statements
+--- @rt
+# The reasons come __@z0 right after the opinion__
+[left 50]
+svg h=500
+<rect x="4" y="4" width="660" height="480" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="40" y="74" data-at="z1">The opinion, or the disclaimer</text>
+<rect x="40" y="102" width="570" height="8" rx="4" fill="var(--line)" /><rect x="40" y="122" width="440" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="214" data-at="z2" hl="z2b">The reasons</text>
+<rect x="40" y="242" width="570" height="8" rx="4" fill="var(--line)" /><rect x="40" y="262" width="440" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="354" data-at="z3">The basis</text>
+<rect x="40" y="382" width="570" height="8" rx="4" fill="var(--line)" /><rect x="40" y="402" width="440" height="8" rx="4" fill="var(--line)" />
+[right]
+note @z4 The basis of an adverse opinion ;; __@z4b The usual words__
+note @z5 The basis of a disclaimer ;; Management's job, and that // __@z5b we are independent__
+text @z6 But __@z6b* not a word__ about // __@z7=yellow what we did in the audit__
 --- @sec
-# Why you rarely see them __@ti4 in a Form 10-K__
-strip done 3 @sc2 Both rulebooks
-[left 38]
-image pcaob-board 1:1 w=440
+# The SEC staff generally __@aa0=yellow won't accept__ either one
+[left 40]
+image government 1:1 w=440
 [right]
-big @sc1 The exam tests __@sc1b PCAOB wording__
-list plain
-- @sc2 In practice, SEC staff generally // __@sc2b=yellow* rejects__ adverse or disclaimed filings
-- @sc3 Issuers fix the problem to earn // an __@sc3b unqualified report__
+big @aa1 The Securities and // Exchange Commission
+text @aa3 At a public company, both are __@aa3b rare__
+text @aa2 So an issuer usually __@aa2b* fixes the problem__ first
 ```
 
-Now suppose Grizzly Timber were an issuer under [ti1] PCAOB standards, the Public Company Accounting Oversight Board. [na0] Watch the adverse layout shift. On the left, the nonissuer report uses [na1] Adverse Opinion and [na2] Basis for Adverse Opinion, [na2b] keeping GAAS and sufficient evidence. On the right, the issuer report keeps [ia1] Opinion on the Financial Statements, [ia1b] saying "do not present fairly... or... or." [ia2] Instead of renaming the basis section, PCAOB places the departure in [ia2b] a paragraph right after the opinion. [ia3] Basis for Opinion stays unchanged, keeping "reasonable basis," [ia4] and [ia4b] Critical Audit Matters drops out. [idisc] Now compare [ti2] the disclaimer. Under PCAOB rules, the issuer report renames its first heading to [id1] Disclaimer of Opinion on the Financial Statements, [id1b] opening with "We were engaged to audit." [id2] The reasons sit in [id2b] a paragraph right after the disclaimer. [id3] Next comes Basis for Disclaimer of Opinion, keeping only management's duty plus PCAOB registration and independence. [id4] Why leave out [id4b] audit procedures? Describing them could overshadow the disclaimer. [hdr] Catch that [ti2b] PCAOB heading trap. [hd1] An issuer adverse report keeps [hd1b] "Opinion on the Financial Statements." [hd2] An issuer disclaimer renames it to [hd2b] "Disclaimer of Opinion." [hd3] Yet both put reasons [hd3b] right after the first paragraph. [grid] Put both [ti3] side by side. [g1] Only a disclaimer says [g1b] "We were engaged to audit." [g2] Nonissuer reports explain reasons in renamed basis sections; [g3] issuer reports put them [g3a] after the opinion [g3b] or after the disclaimer. [g4] Audit procedures and sufficient evidence are [g4a] kept on adverse and [g4b] omitted on a disclaimer. [sec] Why are both rare [ti4] in a Form 10-K? [sc1] The exam tests [sc1b] PCAOB wording, [sc2] yet SEC staff generally [sc2b] rejects adverse or disclaimed filings, [sc3] so issuers resolve the problem for an [sc3b] unqualified report.
+What if these were public companies? [x0] Then we'd follow the PCAOB, [x1] the Public Company Accounting Oversight Board. [x2] An adverse opinion and a disclaimer mean [x2b] the same there. [x3] But the layout is [x3b] different. [hg] Start with the first heading. [y1] An adverse report keeps the usual one, [y1b] Opinion on the Financial Statements. [y0] Only the disclaimer gets its own: [y2] it's [y2b] Disclaimer of Opinion on the Financial Statements. [rt] Now look for the reasons. [z1] First, there's the opinion, or the disclaimer. [z2] And [z0] right after it, in the same section, come [z2b] the reasons. [z3] The basis is after that. [z4] For an adverse opinion, the basis has [z4b] the usual words. [z5] For a disclaimer, it says what management's job is, and that [z5b] we're independent. [z6] But it has [z6b] not a word about what we did in the audit. [z7] That could make a reader think that we know more than we do. [sec] [aa3] At a public company, both of these reports are [aa3b] rare in real life. That's because the staff of the SEC, [aa1] the Securities and Exchange Commission, generally [aa0] won't accept either one. [aa2] So the company usually [aa2b] fixes the problem first.
 
-## What drops out of both (kams)
+## What is left out of both (out)
 
 ```screen
-# Two sections that __@ti1 disappear at the bottom__
-buckets h=190
-- @k1 ![magnifier] Key audit matters (KAMs)
-  - @k1a Nonissuers under __@k1b AICPA__ rules
-  - @k1c Reported __@k1d* only if engaged__
-- @k2 ![three-gates] Critical audit matters (CAMs)
-  - @k2a Issuers under __@k2b PCAOB__ rules
-  - @k2c __@k2d* Required__ for most issuers
---- @ktab
-# Which opinions __@ti2 keep them__, and which drop them?
-table tight Opinion | Nonissuer KAMs (AICPA) | Issuer CAMs (PCAOB)
-- @t1 Clean | If engaged | Required
-- @t2 Qualified | __@t2a* If engaged__ | __@t2b* Required__
-- @t3 Adverse | __@t3a=yellow* Not permitted__ | __@t3b=yellow* Not required__
-- @t4 Disclaimer | __@t4a=yellow* Not permitted__ | __@t4b=yellow* Not required__
---- @kwhy
-# Why __@ti3 KAMs and CAMs__ are left out
+# Many reports describe __@ba0 what mattered most__
+buckets h=210
+- @ba1 ![signs-report] For a nonissuer
+  - @ba1b __@ba1c* Key audit matters__ (KAMs)
+- @ba2 ![stock-exchange-bell] For an issuer
+  - @ba2b __@ba2c* Critical audit matters__ (CAMs)
+--- @bt
+# Two reports __@bb0 leave them out__
+table Opinion | KAMs or CAMs
+- @bb1 Clean | __@bb1b They can be there__
+- @bb2 Qualified | __@bb2b They can be there__
+- @bb3 Adverse | __@bb3b=yellow* Left out__
+- @bb4 Disclaimer | __@bb4b=yellow* Left out__
+--- @wy
+# A list of our work could __@cc0 mislead__
 [left 38]
-image filing-cabinet 1:1 w=440
+image analysis-review-list 1:1 w=460
 [right]
-note @kw1 With an adverse opinion ;; The statements as a whole // __@kw1b=yellow do not present fairly__
-note @kw2 With a disclaimer ;; Listing matters could imply // __@kw2b=yellow* more evidence than obtained__
-text @kw3 Under GAAS, KAMs stay out even if engaged, // __@kw3b* unless law or regulation requires them__
---- @oi
-# One more cut in a __@ti4 nonissuer disclaimer__
-[left 38]
-image notes-check 1:1 w=440
-[right]
-big @oi1 No Other Information section
-list plain
-- @oi2 Suppose Grizzly Timber Inc. prints // a __@oi2b president's letter__ in its annual report
-- @oi3 Under GAAS, a disclaimer __@oi3b=yellow* precludes__ // an Other Information section
-- @oi4 Adding one could __@oi4b overshadow__ // the disclaimer of opinion
+big @cc1 "They looked at all of this, // so __@cc1b=yellow* it must be fine__"
+text @cc2 For a nonissuer, the only exception: // __@cc2b a law requires them__
 ```
 
-Now look at [ti1] two sections that vanish from both reports. [k1] For private companies under [k1b] AICPA rules, [k1a] key audit matters, or KAMs, appear [k1c] [k1d] only if the firm is engaged to report them. [k2] For public companies under [k2b] PCAOB rules, [k2a] critical audit matters, or CAMs, are [k2c] [k2d] required for most issuers. [ktab] Which opinions [ti2] keep them? [t1] Clean reports keep them. [t2] Qualified reports still keep them: [t2a] if engaged for a nonissuer, [t2b] and required for an issuer. [t3] On an adverse opinion, KAMs are [t3a] not permitted under AICPA rules, and CAMs are [t3b] not required under PCAOB rules. [t4] On a disclaimer, the same holds: [t4a] not permitted for KAMs, [t4b] not required for CAMs. [kwhy] Why drop [ti3] KAMs and CAMs? [kw1] With an adverse opinion, the statements as a whole [kw1b] fail, so spotlighting one estimate distracts readers. [kw2] With a disclaimer, listing individual areas could imply [kw2b] more evidence than we got. [kw3] Under GAAS, KAMs stay out even if engaged, [kw3b] unless law or regulation requires them. [oi] And remember [ti4] one more cut in a nonissuer disclaimer. [oi1] Suppose [oi2] Grizzly prints a [oi2b] president's letter in its annual report. [oi3] Under GAAS, a disclaimer [oi3b] precludes an Other Information section, [oi4] so nothing can [oi4b] overshadow the disclaimer.
+There's one more thing that's missing from both reports. Many reports describe [ba0] what mattered most in the audit. [ba1] For a nonissuer, those are [ba1b] [ba1c] key audit matters. [ba2] For an issuer, they're [ba2b] [ba2c] critical audit matters. [bt] [bb1] A clean report [bb1b] can have them, [bb2] and [bb2b] so can a qualified one. [bb3] But with [bb3b] an adverse opinion, [bb4] or [bb4b] a disclaimer, we [bb0] leave them out. [wy] Why? Think of Sun Bear. If our report had a long list of what we looked at, a reader could be [cc0] misled. [cc1] They might think, they looked at all of this, [cc1b] so it must be fine. [cc2] For a nonissuer, there's one exception: [cc2b] when a law requires them.
 
-## Four traps on the exam (traps)
+## Two mistakes to avoid (choice)
 
 ```screen
-strip 4
-# First, trace the __@ti1 two-question split__
+# Don't disclaim __@dd0=yellow what you know is wrong__
+[left 38]
+image shrug 1:1 w=440
+[right]
+big @dd1 "We can't sign this, // so let's give __@dd1b=yellow no opinion__"
+text @dd2 We know about Cub Loans Corp., // so __@dd2b* we have to say it__
+--- @ex
+# And don't use "except for" __@ee0=yellow when it is everywhere__
+[left 38]
+image review-talk 1:1 w=460
+[right]
+big @ee1 "Can't you say that we're fine, // __@ee1b=yellow except for Cub Loans Corp.?__"
+text @ee2 That works only if the rest // of the statements __@ee2b* can be trusted__
+--- @tw
+# When it is pervasive, __@ff0 ask two questions__
 fork
-- @f1 Do we have __@f1b sufficient appropriate evidence__? ;; If not, the problem is scope | @f2 No > Material and pervasive: __@f2b* Disclaimer__
-- @f3 Are the statements __@f3b materially and pervasively misstated__? ;; GAAP departure across statements | @f4 No > Qualified or clean
-- @f5 (end) __@f5b* Adverse opinion__
---- @tr1
-# Trap 1: __@ti2=yellow never disclaim__ a known misstatement
-[left 38]
-image tilted-scale 1:1 w=440
-[right]
-note @x1 The exam setup ;; Grizzly Timber Inc. breaks GAAP // across the statements and // __@x1b refuses to fix it__
-note @x2 The wrong instinct ;; "We can't sign off, so disclaim"
-text @x3 Saying "we can't tell" when you __@x3b* know it is wrong__ // __@x3c=yellow* misleads readers__
---- @tr2
-# Trap 2: __@ti3 unquantified effects__ are still adverse
-[left 38]
-image notes 1:1 w=440
-[right]
-note @y1 The exam setup ;; Management never calculated // the dollar impact of leaving out // __@y1b Cub Credit Corp.__
-note @y2 The right report ;; Still an __@y2b* adverse opinion__
-text @y3 Basis for Adverse Opinion states the effects // __@y3b* have not been determined__
---- @tr3
-# Trap 3: __@ti4 client-imposed__ restrictions (issuer)
-[left 38]
-image cabinet-guard 1:1 w=440
-[right]
-big @z1 Public company (PCAOB)
-list plain
-- @z1a Management bars access to // __@z1b material records__ or counts
-- @z1c Significant client restriction: auditor // generally __@z1d=yellow* disclaims an opinion__
---- @tr3b
-# Client-imposed restrictions: __@ti4b nonissuer steps__
-svg h=390
-<trail y="140" stops="n1 160, n2 555, n3 950, n4 1345" />
-<g data-at="n1"><icon name="message-circle" x="160" y="54" size="56" /><text x="160" y="216" text-anchor="middle" font-weight="500" hl="n1b">Ask management</text><text x="160" y="272" text-anchor="middle" class="ax">Remove the<tspan x="160" dy="46">restriction</tspan></text></g>
-<g data-at="n2"><icon name="users" x="555" y="54" size="56" /><text x="555" y="216" text-anchor="middle" font-weight="500" hl="n2b">Tell governance</text><text x="555" y="272" text-anchor="middle" class="ax">If management<tspan x="555" dy="46">refuses</tspan></text></g>
-<g data-at="n3"><icon name="search" x="950" y="54" size="56" /><text x="950" y="216" text-anchor="middle" font-weight="500" hl="n3b">Try alternatives</text><text x="950" y="272" text-anchor="middle" class="ax">Other audit<tspan x="950" dy="46">procedures</tspan></text></g>
-<g data-at="n4"><icon name="file-x" x="1345" y="54" size="56" /><text x="1345" y="216" text-anchor="middle" font-weight="500" hl="n4b*">Disclaim</text><text x="1345" y="272" text-anchor="middle" class="ax">Or withdraw:<tspan x="1345" dy="46">auditor's choice</tspan></text></g>
-text @gn Under AICPA rules (GAAS), __@gn2* disclaiming or withdrawing__ is the auditor's choice
---- @tr4
-# Trap 4: __@ti5=yellow never put scope limits__ in a footnote
-strip done 4 @w3 Cleared
-[left 38]
-image report 1:1 w=440
-[right]
-note @w1 The client's request ;; "Explain the missing counts // __@w1b=yellow in Note 12__ instead of your report"
-note @w2 The PCAOB and GAAS rule ;; Explaining audit scope is // __@w2b* the auditor's job__, not management's
-text @w3 The reasons belong __@w3b* in the auditor's report__, // never in the notes
+- @ff1 Did we get __@ff1b enough evidence__? | @ff2 No > __@ff2b* A disclaimer__
+- @ff3 Are the statements __@ff3b wrong__? | No > A clean opinion
+- @ff4 (end) __@ff4b* An adverse opinion__
 ```
 
-Finish with four exam traps. [f1] First, trace [ti1] the two-question split. Do we have [f1b] sufficient appropriate evidence? [f2] If not, and the possible effects are material and pervasive, issue a [f2b] disclaimer. [f3] If we do have evidence and the statements are [f3b] materially and pervasively misstated, [f4] it isn't qualified or clean; [f5] it's an [f5b] adverse opinion. [tr1] Trap one: [ti2] never disclaim a known misstatement. [x1] Grizzly breaks GAAP across the statements and [x1b] refuses to fix it. [x2] Don't think "I can't sign off, so I'll disclaim." [x3] Saying "we can't tell" when you [x3b] know they're wrong [x3c] misleads readers. [tr2] Trap two: [ti3] unquantified effects are still adverse. [y1] Management never computed consolidation numbers for [y1b] Cub Credit. [y2] The opinion stays [y2b] adverse, [y3] and Basis for Adverse Opinion states the effects [y3b] have not been determined. [tr3] Trap three: [ti4] client-imposed restrictions. [z1] For an issuer under PCAOB standards, [z1a] if management blocks access to [z1b] material records or counts, [z1c] the auditor generally [z1d] disclaims an opinion. [tr3b] For a nonissuer, follow [ti4b] four steps. [n1] [n1b] Ask management to remove the restriction. [n2] If it refuses, [n2b] tell those charged with governance. [n3] [n3b] Try alternative procedures. [n4] If pervasive gaps remain, [n4b] disclaim or withdraw. [gn] Under AICPA rules, GAAS makes [gn2] disclaiming or withdrawing the auditor's choice. [tr4] Trap four: [ti5] never put scope limits in a footnote. [w1] Management asks to explain missing counts [w1b] in Note 12 instead of your report. [w2] Both PCAOB and GAAS say no: explaining audit scope is [w2b] the auditor's job. [w3] The reasons belong [w3b] in the auditor's report, never in the notes.
+Let's finish with two mistakes. Go back to Grizzly. [dd1] You may think, we can't sign this, so let's give [dd1b] no opinion. But you can't disclaim [dd0] what you know is wrong. [dd2] We know that Cub Loans is missing, so [dd2b] we have to say it. [ex] The second mistake comes from the client. [ee1] Grizzly may ask, can't you say that we're fine, [ee1b] except for Cub Loans? No, not [ee0] when it's everywhere. [ee2] "Except for" works only if the rest of the statements [ee2b] can be trusted. [tw] So when the problem is pervasive, [ff0] ask two questions. [ff1] Did we get [ff1b] enough evidence? [ff2] If not, it's [ff2b] a disclaimer. [ff3] If we did, are the statements [ff3b] wrong? [ff4] Yes? Then it's [ff4b] an adverse opinion.
 
-## Adverse vs. disclaimer on one screen (recap)
+## Both reports on one screen (recap)
 
 ```screen
-strip off
-# __@ti1 Two pervasive reports__, six rules to keep
+# The __@ti1 two worst reports__
 recap
-- @r1 :scale: Adverse | __@z1* Pervasive misstatement__: "do not present fairly"
-- @r2 :lock: Disclaimer | __@z2* Pervasive scope limit__: "were engaged to audit"
-- @r3 :check-circle-2: Evidence | Adverse says __@z3* sufficient__; disclaimer __@z3b=yellow* drops it__
-- @r4 :file-minus: Duties | Adverse __@z4* keeps them__; disclaimer __@z4b* cuts procedures__
-- @r5 :landmark: Reasons | AICPA: __@z5* renamed Basis__; PCAOB: __@z5b* after opinion__
-- @r6 :ban: KAMs & CAMs | __@z6=yellow* Dropped from both__ (kept when qualified)
+- @r1 :circle-x: Adverse | @r1b We __@r1c* know__ that it is wrong
+- @r2 :file-text: The adverse opinion | @r2b They __@r2c* do not present fairly__
+- @r3 :lock: Disclaimer | @r3b We __@r3c* could not get__ enough evidence
+- @r4 :pen-line: Its first words | @r4b "We were __@r4c* engaged__ to audit"
+- @r5 :search: Enough evidence? | @r5b Adverse: __@r5c* yes__. Disclaimer: __@r5d=yellow* no__
+- @r6 :list-x: KAMs and CAMs | @r6b __@r6c* In neither one__
 ```
 
-Here are [ti1] the two pervasive reports on one screen. [r1] Adverse answers a [z1] pervasive misstatement and says "do not present fairly." [r2] A disclaimer answers a [z2] pervasive scope limit and opens with "We were engaged to audit." [r3] Adverse calls the evidence [z3] sufficient; a disclaimer [z3b] drops that line. [r4] Adverse [z4] keeps auditor responsibilities; a disclaimer [z4b] cuts the procedures. [r5] Under AICPA rules, reasons go in a [z5] renamed basis section; under PCAOB rules, right [z5b] after the opinion or disclaimer. [r6] And KAMs and CAMs are [z6] dropped from both, while qualified reports keep them.
+So these are [ti1] the two worst reports. [r1] An adverse opinion means that [r1b] we [r1c] know it's wrong. [r2] It says that the statements [r2b] [r2c] do not present fairly. [r3] A disclaimer means that [r3b] we [r3c] couldn't get enough evidence. [r4] It starts with, [r4b] we were [r4c] engaged to audit. [r5] Do we have enough evidence? [r5b] An adverse report says [r5c] yes. A disclaimer [r5d] can't say that. [r6] And key or critical audit matters [r6b] are in [r6c] neither one.
 
 ## Where to go next (outro)
 
-[links] Knowing which sentences stay and which vanish turns the two worst reports into quick exam points. [next] Next, we'll look at extra paragraphs in a public company's report, and key audit matters for a private company. [date] Happy studying.
+[links] If you can hear the difference between "this is wrong" and "we can't say," you can tell these two apart. [next] In the next video, the opinion is clean, but a public company's report still has something to add. [date] Happy studying.

@@ -67,7 +67,7 @@ svg h=560
 image marked 1:1 w=460
 [right]
 list
-- (x@fa) @fa Was it __@faw=yellow a fair price__?
+- (x@fa) @fa Is $10,000 __@faw=yellow a fair price__?
 - (v@wa) @wa Was there __@waw* a trade__?
 --- @unc
 # In 1869, an uncle promised his nephew __@ti4 $5,000__
@@ -182,7 +182,7 @@ cards h=230
 big @clu "I agree that I owe it" // means __@clw=yellow* an empty pan__
 ```
 
-Now say that Jack finishes the shop, [d1] for the [d1w] $10,000 that they agreed on. The work is good, and Lily says so. But she's short of money. So [d5] on [d5w] May 1, when it's all due, [d2] she gives him a check for [d2w] seven. [d3] Jack takes it, and he writes back, [d3w] "Paid in full." [d4] He even signs the letter. [mon] [mow] A month later, he wants [mox] the other $3,000. [can] Can he [caw] collect it, when he wrote [ti1] that? [pause 1] [wei] Back to the scale. [gj] Jack [gjw] gave up $3,000. [gl] And what did Lily give? She paid $7,000, but [glw] she already owed that, so her pan is [ti2] empty. It's the fishermen again. [bar] [k1] Jack keeps [k1w] the $7,000, [k2] and he [ti3] can still collect [k2w] the other three. [liq] A debt like this is called [ti4] liquidated, and that means three things. [q1] [q1w] It's due. [q2] [q2w] The amount is certain. [q3] And [q3w] nobody disputes it. [clu] So when a question says that somebody agrees that they owe the money, that's your clue. [clw] The pan is empty.
+Now say that Jack finishes the shop, [d1] for the [d1w] $10,000 that they agreed on. The work is good, and Lily says so. But she's short of money. So [d5] on [d5w] May 1, when it's all due, [d2] she gives him a check for [d2w] $7,000. [d3] Jack takes it, and he writes back, [d3w] "Paid in full." [d4] He even signs the letter. [mon] [mow] A month later, he wants [mox] the other $3,000. [can] Can he [caw] collect it, when he wrote [ti1] that? [pause 1] [wei] Back to the scale. [gj] Jack [gjw] gave up $3,000. [gl] And what did Lily give? She paid $7,000, but [glw] she already owed that, so her pan is [ti2] empty. It's the fishermen again. [bar] So his "paid in full" doesn't hold him. [k1] Jack keeps [k1w] the $7,000, [k2] and he [ti3] can still collect [k2w] the other $3,000. [liq] A debt like this is called [ti4] liquidated, and that means three things. [q1] [q1w] It's due. [q2] [q2w] The amount is certain. [q3] And [q3w] nobody disputes it. [clu] So when a question says that somebody agrees that they owe the money, that's your clue. [clw] The pan is empty.
 
 ## One new thing is enough (new)
 
@@ -215,6 +215,7 @@ table What is the job worth? |
 - @e1 Jack says | ((@e1w=black $10,000))
 - @e2 Lily says | ((@e2w=black $5,000))
 - (total) @e3 They settle for | ((@e3w $7,000))
+text @oth Can Jack still collect __@othw=yellow the other $3,000__?
 --- @pan
 # This time, __@ti2 both of them give something__
 svg h=560
@@ -232,7 +233,7 @@ table She pays $7,000, and he takes it | No dispute | An honest dispute
 text @hon A complaint that you __@how=yellow made up to pay less__ does not count
 ```
 
-Now change one fact. This time, [ti1] the paint is peeling, and [ly] Lily won't pay the full price. [e1] [jk] Jack says that he's owed [e1w] $10,000. [e2] Lily honestly thinks that the job is worth [e2w] five. [e3] They settle for [e3w] seven, and she pays it. Can Jack come back for the other $3,000? [pause 1] [pan] Look at the pans. [c1] Jack gives up [c1w] his claim to the full price. [c2] And Lily gives up something, too. She could have [c2w] gone on fighting to pay less. [ti2] Both of them give something, so once she pays, it's over. [cmp] Put the two cases side by side. [t1] [t1a] When nobody disputes it, the debt is liquidated. [t1b] When they honestly disagree, it's [t1w] unliquidated. [t2] And that [ti3] changes the answer. [t2a] In the first case, the $3,000 is [t2x] still owed. [t2b] In the second, it's [t2w] gone. [hon] But it has to be a real dispute, in good faith. You can't [how] make up a complaint just to pay less.
+Now change one fact. This time, [ti1] the paint is peeling, and [ly] Lily won't pay the full price. [e1] [jk] Jack says that he's owed [e1w] $10,000. [e2] Lily honestly thinks that the job is worth [e2w] $5,000. [e3] They settle for [e3w] $7,000, and she pays it. [oth] Can Jack come back for [othw] the other $3,000? [pause 1] [pan] Look at the pans. [c1] Jack gives up [c1w] his claim to the full price. [c2] And Lily gives up something, too. She could have [c2w] gone on fighting to pay less. [ti2] Both of them give something, so once she pays, it's over. [cmp] Put the two cases side by side. [t1] [t1a] When nobody disputes it, the debt is liquidated. [t1b] When they honestly disagree, it's [t1w] unliquidated. [t2] And that [ti3] changes the answer. [t2a] In the first case, the $3,000 is [t2x] still owed. [t2b] In the second, it's [t2w] gone. [hon] But it has to be a real dispute, in good faith. You can't [how] make up a complaint just to pay less.
 
 ## Five checks for $35 (check)
 
@@ -242,7 +243,7 @@ logo con-edison
 [left 38]
 image check 1:1 w=460
 [right]
-big @sum New York, __@suw 1968 to 1970__
+big @sum New York, __@suw summers of 1968 to 1970__
 list plain
 - @wro He wrote to the company, // and __@wrw explained the dispute__
 - @fiv He sent __@fiw five checks for $35__
@@ -275,7 +276,7 @@ buckets h=190
 text @own Do not try it __@onw=yellow with your own bills__
 ```
 
-This really happened to Con Edison, the electric company. [sum] A customer in New York thought that his bills for [suw] three summers were [ti1] far too high. [wro] He wrote to the company's president, and [wrw] explained why. [fiv] And he sent [fiw] five checks, for $35 each. [ful] Every one said that it was [fuw] payment in full. [cas] Con Edison [caw] cashed them, and then it sued him for the rest. [mtr] In 1971, the court found that the meter had been right all along. And Con Edison [ti2] still lost. [quo] The customer [qu1] could be wrong, the court said. It was enough that he [qu2] honestly believed that he was right. [sta] So [ti3] three yeses settled it. [s1] He honestly [s1x] disagreed. [s2] The checks said that they were [s2x] in full. [s3] And Con Edison [s3x] cashed them. [s4] And the debt was gone. [try] So would a check like that [ti4] work for Lily? [l1] Not when she says that the work is good. [l1a] There's [l1x] no dispute, [l1b] so it [l1y] settles nothing. [l2] But when the paint is peeling, [l2a] [l2x] there's an honest one, [l2b] so it [l2y] can. [own] Just don't try this [onw] with your own bills. The law today gives companies ways to protect themselves.
+This really happened to Con Edison, the electric company. [sum] A customer in New York thought that his bills for [suw] three summers were [ti1] far too high. [wro] He wrote to the company's president, and [wrw] explained why. [fiv] And he sent [fiw] five checks, for $35 each. [ful] Every one said that it was [fuw] payment in full. [cas] Con Edison [caw] cashed them, and then it sued him for the rest. [mtr] In 1971, the court found that the meter had been right all along. And Con Edison [ti2] still lost. [quo] The customer [qu1] could be wrong, the court said. It was enough that he [qu2] honestly believed that he was right. [sta] So [ti3] three yeses settled it. [s1] He honestly [s1x] disagreed. [s2] The checks said that they were [s2x] in full. [s3] And Con Edison [s3x] cashed them. [s4] And the debt was gone. Take away any one of the three, and it wouldn't be. [try] So would a check like that [ti4] work for Lily? [l1] Not when she says that the work is good. [l1a] There's [l1x] no dispute, [l1b] so it [l1y] settles nothing. [l2] But when the paint is peeling, [l2a] [l2x] there's an honest one, [l2b] so it [l2y] can. [own] Just don't try this [onw] with your own bills. The law today gives companies ways to protect themselves.
 
 ## A promise with nothing back (estoppel)
 

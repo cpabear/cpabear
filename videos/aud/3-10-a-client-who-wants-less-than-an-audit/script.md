@@ -8,299 +8,300 @@ spoken: shine
 links: Engagement Acceptance and Terms: the chapter, practice questions, and simulations
 ---
 
-## Stepping down from an audit (hook)
+## Can we have something smaller? (hook)
 
 ```screen
-# Midway through an audit, the client __@ti1 wants less__
+# An audit is __@a1 a lot of work__
 [left 38]
-image attestation-three-lenses 1:1 w=480
+image checklist 1:1 w=460
 [right]
-big Changing the engagement
-list plain
-- @lo Management asks for // __@lo1 a lower level of service__
-- @ex A review, a compilation, // or __@ex1 agreed-upon procedures__
-- @ru Agree only with // __@ru1* reasonable justification__
---- @who
-# Three AICPA rulebooks __@ti2 govern these choices__
-cards h=200
-- @ai ![contract] Audits ;; __@ai1 GAAS__
-- @ss ![report] Reviews, compilations ;; __@ss1 SSARS__
-- @at ![magnifier] Agreed procedures ;; __@at1 SSAE__
-small American Institute of CPAs (AICPA): generally accepted auditing standards (GAAS), // Statements on Standards for Accounting and Review Services (SSARS), // Statements on Standards for Attestation Engagements (SSAE).
---- @why
-# Why the standards __@ti3=yellow guard the exit__
-[left 38]
-image scope-limitation-locked-door 1:1 w=480
-[right]
-list
-- (x@h1) @h1 Stop clients from // __@h1b=yellow hiding bad findings__
-- (x@h2) @h2 Keep scope limits // __@h2b=yellow out of the dark__
-- (v@h3) @h3 Let honest changes // __@h3b go forward cleanly__
-```
-
-Halfway through an audit, a client calls and [ti1] asks for less. [lo] Management wants [lo1] a lower level of service, [ex] such as a review, a compilation, or [ex1] agreed-upon procedures. [ru] You agree only with [ru1] reasonable justification. [who] Three AICPA rulebooks [ti2] govern these choices for private companies: [ai] [ai1] GAAS for audits, [ss] [ss1] SSARS for reviews and compilations, [at] and [at1] SSAE for attestation engagements like agreed-upon procedures. [why] Why do the standards [ti3] guard the exit so closely? [h1] To stop a client from [h1b] hiding bad audit findings, [h2] or burying a [h2b] scope limitation under a lighter report. [h3] Yet [h3b] honest changes in need should still go forward. [title] In this video, we'll follow [polar] one client's downgrade request, test [reason cases] what counts as reasonable, see [newrep aup] what the new report says, walk through [refuse] refusing a bad change, and finish with [recurr issuer] recurring engagement letters.
-
-## Polar Supply Co. makes a call (polar)
-
-```screen
-# Polar Supply Co. __@ti1 already started__ its audit
-[left 38]
-image contract 1:1 w=480
-[right]
-big Polar Supply Co.
-list plain
-- @co Private wholesale // __@co1 hardware supplier__
-- @fm Audited by Bear Partners LLP // for __@fm1 Year 1__
-- @st Fieldwork started: __@st1 confirmations__ // and __@st2 inventory count__
---- @step
-# Stepping down gives users __@ti2 less assurance__
-cards h=200
-- @c1 ![audit] Audit ;; __@c1b Reasonable__ // assurance
-- @c2 ![notes-check] Review ;; __@c2b Limited__ // assurance
-- @c3 ![report] Compilation ;; __@c3b=yellow No__ // assurance
---- @ask
-# In February, the CFO asks for __@ti3 a review__
-[left 38]
-image banker 1:1 w=480
-[right]
-big @q0 "Can we switch to a review?"
-list numbers
-- @q1 Is there a __@q1b* reasonable justification__?
-- @q2 How much audit work // is __@q2b still left__?
-```
-
-Meet our client. [co] Polar Supply Co. is a private [co1] hardware supplier, [fm] and Bear Partners is auditing its [fm1] Year 1 financial statements. [st] The letter is signed, and fieldwork is under way. We have sent [st1] customer confirmations and watched [st2] the inventory count. Polar Supply [ti1] already started its audit. [step] Remember what stepping down removes: users get [ti2] less assurance. [c1] An audit gives [c1b] reasonable assurance, a high level. [c2] A review drops to [c2b] limited assurance. [c3] A compilation gives [c3b] no assurance at all. [ask] In February, the CFO calls asking for [ti3] a review. [q0] Before answering, we ask two questions. [q1] First, is there [q1b] reasonable justification? [q2] Second, how much audit work is [q2b] still left to do?
-
-## What counts as reasonable (reason)
-
-```screen
-# Two questions test __@ti1 reasonable justification__
-stairs
-- @r1 Did the client's need change, // or was it misunderstood? | @r1n No > __@r1b=yellow Not justified__
-- @r2 Are records clean and // audit scope open? | @r2n No > __@r2b=yellow Not justified__
-- @r3 (end) __@r3b* Reasonable change__
---- @good
-# Two reasons that __@ti2 pass the test__
-cards h=240
-- @g1 ![banker] A changed need ;; The bank now accepts // __@g1b reviewed statements__
-- @g2 ![client-visit] A misunderstanding ;; Management thought it asked // for __@g2b a review, not an audit__
-text @g3 Neither tries to __@g3b* hide a problem__ from readers
---- @bad
-# What __@ti3=yellow never justifies__ a downgrade
-[left 38]
-image confirmation-refusal-stop 1:1 w=480
-[right]
-list
-- (x@b1) @b1 Avoiding an __@b1b=yellow unfavorable result__ // after a problem turns up
-- (x@b2) @b2 Hiding a __@b2b=yellow scope limitation__ // when evidence is blocked
-- (x@b3) @b3 Walking away from __@b3b=yellow incomplete // or unreliable__ records
-```
-
-Start with [ti1] reasonable justification under auditing standards. [r1] First, did a change in circumstances affect the need for the audit, or was there a misunderstanding about the service? [r1n] If neither, it is [r1b] not justified. [r2] Second, are the records sound and the scope open? [r2n] If not, it is [r2b] not justified. [r3] Pass both, and you have a [r3b] reasonable change. [good] Picture the two reasons that [ti2] pass. [g1] Polar Supply's bank, the lender that wanted an audit, agrees to accept [g1b] reviewed statements instead. The need genuinely changed. [g2] Or management honestly thought it had engaged us for [g2b] a review. [g3] Neither tries to [g3b] hide a problem. [bad] Contrast that with what [ti3] never justifies a switch. [b1] Avoiding an [b1b] unfavorable result after we spot a problem. [b2] Hiding a [b2b] scope limitation when evidence is blocked. [b3] Or escaping [b3b] incomplete or unreliable records that would lead to a modified opinion.
-
-## Four calls and the work left (cases)
-
-```screen
-# Calls 1 and 2 from Polar Supply Co.: __@ti1 yes or no__?
-table What the CFO tells us | Justified?
-- @t1 "Our bank now accepts __@t1b reviewed statements"__ | @t1a! ((@t1r Yes))
-- @t2 "Your adjustments turn our profit __@t2b=yellow into a loss"__ | @t2a! ((@t2r=black No))
---- @t34
-# Calls 3 and 4: __@ti2 scope limits and bad records__
-table What the CFO tells us | Justified?
-- @t3 "Please do not confirm our __@t3b=yellow top customers"__ | @t3a! ((@t3r=black No))
-- @t4 "Our inventory records are __@t4b=yellow incomplete"__ | @t4a! ((@t4r=black No))
---- @eff
-# Also check how much work __@ti3 is already done__
-[left 38]
-image team 3:2 w=520
-[right]
-stack max=100 Year 1 audit of Polar Supply Co.
-- @e1 green 85 __@e1b 85%__ ;; Already completed
-- @e2 gray 15 __@e2b 15%__ ;; Left to finish
-text @e3 Almost no cost is saved, // so __@e3b=yellow why switch now__?
-```
-
-Run [ti1] Polar Supply's calls through that test. [t1] Call one: "Our bank now accepts [t1b] reviewed statements." [t1a] [t1r] Yes. The need for the service changed. [t2] Call two: "Your proposed adjustments turn net income [t2b] into a net loss." [t2a] [t2r] No. A switch right after an unfavorable finding tries to dodge its consequences. [t34] Now look at [ti2] scope limits and bad records. [t3] Call three: "Please do not confirm balances with our [t3b] top customers." [t3a] [t3r] No. That is a management-imposed scope limitation. [t4] Call four: "Our inventory records are [t4b] incomplete and unreliable." [t4a] [t4r] No again. Poor records call for evaluating a modified opinion, not a downgrade. [eff] Even with a plausible reason, check how much work [ti3] is already done. [e1] If Bear Partners has finished [e1b] 85% of the audit [e2] and only [e2b] 15% remains, [e3] stepping down saves very little effort. So ask yourself: [e3b] why switch now?
-
-## When you say yes: the review report (newrep)
-
-```screen
-# First, put the __@ti1 new terms in writing__
-[left 38]
-image contract 1:1 w=480
-[right]
-list numbers
-- @n1 Agree on the __@n1b new scope__
-- @n2 Sign a __@n2b* new engagement letter__
-- @n3 Follow __@n3b SSARS__ for a review // or compilation
---- @rev
-# The review report __@ti2=yellow skips the audit__
-doc Independent Accountant's Review Report ;; Polar Supply Co., Year 1
-- @d1 Content | Standard __@d1b SSARS review wording__
-- @d2 Original audit | __@d2b=yellow* Not mentioned__
-- @d3 Confirmations done | __@d3b=yellow* Not mentioned__
-- @d4 Scope limitation | __@d4b=yellow* Not mentioned__
---- @mis
-# Why __@ti3 leave out__ clean audit tests?
-[left 38]
-image report 1:1 w=460
-[right]
-list plain
-- @m1 We confirmed receivables and // __@m1b observed inventory__ earlier
-- @m2 Naming audit tests in a review // could __@m2b=yellow mislead readers__
-- @m3 Users might assume // __@m3b=yellow* higher assurance__ than a review
-```
-
-Suppose Polar Supply's bank truly accepts a review, so the change is justified. [n1] First, agree on the [n1b] new scope, [n2] and put the [ti1] [n2b] new terms in writing in a new engagement letter. [n3] Then perform the engagement under [n3b] SSARS. [rev] Now watch the classic exam trap: the new review report [ti2] skips the audit completely. [d1] It contains standard [d1b] SSARS review wording. [d2] It makes [d2b] no reference to the original audit engagement. [d3] It makes [d3b] no reference to procedures already done, like receivables confirmations or inventory observation. [d4] And it mentions [d4b] no scope limitation that led to the switch. [mis] Why [ti3] leave out clean tests you already completed? [m1] Even though we confirmed receivables and [m1b] observed inventory, [m2] listing audit tests inside a review report could [m2b] mislead readers. [m3] Users might assume [m3b] higher assurance than a review actually gives.
-
-## Exception: agreed-upon procedures (aup)
-
-```screen
-# One report __@ti1 does list__ prior procedures
-buckets h=190
-- @u1 ![report] Review or compilation
-  - @u1a __@u1b=yellow Never lists__ prior procedures
-  - @u1c Never mentions the audit
-- @u2 ![magnifier] Agreed-upon procedures
-  - @u2a __@u2b* Lists each agreed procedure__ // and its findings
-  - @u2c Still __@u2d=yellow never mentions__ the audit
---- @ap
-# Polar Supply Co.'s bank picks __@ti2 specific tests__
-doc Agreed-Upon Procedures Report ;; Polar Supply Co., Year 1
-- @p1 Receivables | __@p1b Confirmations__ and findings
-- @p2 Inventory | __@p2b Count test__ and findings
-- @p3 Original audit | __@p3b=yellow Not mentioned__
-- @p4 Opinion | __@p4b=yellow* None expressed__
---- @ssae
-# What __@ti3 SSAE__ requires for the new job
-[left 38]
-image contract 1:1 w=480
-[right]
-big Agreed-upon procedures
-list plain
-- @p5 Follows AICPA // __@p5b SSAE__ standards
-- @p6 Written terms signed // with __@p6a the engaging party__
-- @p7 Engaging party agrees tests // are __@p6b* appropriate__ for its purpose
-```
-
-There is one exception to leaving out earlier tests. [u1] A review or compilation report [u1a] [u1b] never lists prior procedures [u1c] and never mentions the audit. [u2] An agreed-upon procedures report [ti1] does list them, [u2a] because reporting [u2b] each agreed procedure and its findings is what that report is. [u2c] Still, it [u2d] never mentions the original audit. [ap] Say Polar Supply's bank asks for [ti2] specific tests on receivables and inventory instead of an audit, and the change is justified. [p1] Because confirming receivables is an agreed test, the report lists the [p1b] confirmations and their findings, even though we did them earlier. [p2] Same for the [p2b] inventory count. [p3] It still does [p3b] not mention the audit or call them audit procedures, [p4] and it expresses [p4b] no opinion. [ssae] Here is what [ti3] SSAE requires for the new engagement. [p5] The job follows AICPA [p5b] SSAE attestation standards, [p6] with written terms agreed with [p6a] the engaging party, [p7] and its acknowledgment that the procedures are [p6b] appropriate for its purpose.
-
-## When you refuse the change (refuse)
-
-```screen
-# No good reason? Follow __@ti1 two questions__
-flow
-- @f1 Is there a reasonable // justification? | Yes > @f1y New terms, in writing
-- @f2 Will Polar Supply Co. let // the audit continue? | Yes > @f2y Finish the audit
-- @f3 (end) __@f3b=yellow* Withdraw__ if permitted, tell governance, and check reporting duties
---- @ex
-# Three steps when __@ti2 management stops the audit__
-svg h=320
-<trail y="155" stops="w1 230, w2 790, w3 1350" />
-<g data-at="w1"><icon name="log-out" x="230" y="68" size="50" /><text class="sm" x="230" y="218" text-anchor="middle" hl="w1b">Withdraw if law<tspan x="230" dy="44">or rules permit</tspan></text></g>
-<g data-at="w2"><icon name="users" x="790" y="68" size="50" /><text class="sm" x="790" y="218" text-anchor="middle" hl="w2b">Tell those charged<tspan x="790" dy="44">with governance</tspan></text></g>
-<g data-at="w3"><icon name="scale" x="1350" y="68" size="50" /><text class="sm" x="1350" y="218" text-anchor="middle" hl="w3b">Check any duty to<tspan x="1350" dy="44">report to others</tspan></text></g>
---- @tr
-# Two exam traps to __@ti3=yellow avoid here__
-cards h=230
-- @x1 ![leaving] Do not compile // and warn ;; Never take an unjustified // compilation to __@x1b=yellow report fraud__
-- @x2 ![board] Do not just disclaim ;; Management stopped the audit: // respond by __@x2b* withdrawing__
-```
-
-Now suppose Bear Partners finds fictitious sales at Polar Supply, and the CFO asks to switch to a compilation. Follow [ti1] two questions. [f1] Is there reasonable justification? [f1y] Only if yes do you write new terms. Here the answer is no, so we refuse. [f2] Next, will Polar Supply let the audit continue? [f2y] If yes, finish the audit. [f3] If management refuses, [f3b] you withdraw where law permits. [ex] Keep all three steps clear when [ti2] management stops the audit. [w1] First, [w1b] withdraw where law or regulation permits. [w2] Second, [w2b] tell those charged with governance what happened. [w3] Third, check whether you have any legal or contractual [w3b] duty to report the circumstances to others, such as owners or regulators. [tr] Dodge [ti3] two exam traps. [x1] Never accept an unjustified compilation just to [x1b] describe the fraud in the report. [x2] And do not simply disclaim an opinion when management halts the audit; the standard calls for [x2b] withdrawing where permitted.
-
-## Returning private clients (recurr)
-
-```screen
-# A private client does __@ti1 not need a new letter__ every year
-[left 38]
-image client-visit 3:2 w=520
-[right]
-big Polar Supply Co. (nonissuer)
-list numbers
-- @k1 Each year, __@k1b assess__ whether // the terms need revising
-- @k2 If unchanged, __@k2b* remind__ // management of existing terms
-- @k3 Give it __@k3b in writing or orally__, // and __@k3c* document__ the reminder
-small AICPA GAAS for recurring nonissuer audits
---- @tr4
-# Four triggers for a __@ti2 new or revised letter__
-table Circumstance | New letter?
-- @y1 New __@y1b senior management__ or board | ((@y1r Yes))
-- @y2 Big change in __@y2b ownership, nature, or size__ | ((@y2r Yes))
-- @y3 New __@y3b legal rules__ or framework | ((@y3r Yes))
-- @y4 Signs management __@y4b misunderstands scope__ | ((@y4r Yes))
---- @no
-# Three events that do __@ti3=yellow not__ need one
-table Event at Polar Supply Co. | Revised letter?
-- @z1 Bear Partners LLP assigns // __@z1b a new audit senior__ | ((@z1r=black No))
-- @z2 Revenue grows __@z2b 4%__, like peers | ((@z2r=black No))
-- @z3 Bank loan renews on __@z3b the same terms__ | ((@z3r=black No))
---- @pre
-# Watch one twist: a __@ti4=yellow missing precondition__
-[left 38]
-image signing-no 1:1 w=480
-[right]
-big @c0 New CFO refuses internal control duty
-list plain
-- @c1 Old signed letter __@c1b=yellow cannot cover__ // new officers who refuse
-- @c2 A precondition for an audit // is __@c2b=yellow missing__
-- @c3 Unless law requires the audit, // __@c3b* decline to continue__
-```
-
-Now look across multiple years. For a returning private client like Polar Supply under AICPA GAAS, you do [ti1] not need a new engagement letter every year. [k1] Each year, you [k1b] assess whether the terms need revising. [k2] If nothing changed, you [k2b] remind management of the existing terms. [k3] That reminder can be [k3b] written or oral, and you must [k3c] document it. [tr4] Four circumstances usually call for a [ti2] new or revised letter. [y1] A change in [y1b] senior management or governance: [y1r] yes. [y2] A significant change in [y2b] ownership, nature, or size, like doubling via acquisition: [y2r] yes. [y3] New [y3b] legal rules or reporting framework: [y3r] yes. [y4] Or signs that management [y4b] misunderstands the scope: [y4r] yes. [no] Now spot three events that do [ti3] not require a new letter. [z1] Assigning [z1b] a new audit senior is firm staffing: [z1r] no. [z2] Ordinary [z2b] 4% revenue growth: [z2r] no. [z3] Renewing a loan on [z3b] the same terms: [z3r] no. [pre] Watch one sharp twist: a [ti4] missing precondition. [c0] Say Polar Supply hires a new CFO who refuses responsibility for internal control. [c1] The old letter [c1b] cannot cover that refusal. [c2] A precondition is [c2b] missing, [c3] so unless law requires the audit, you [c3b] decline to continue.
-
-## Public companies: every year (issuer)
-
-```screen
-# Compare six years: __@ti1 private vs. public__
-timeline 0..6 pad=0
-- @p1 year gray 0..1 Year 1
-- @p2 year gray 1..2 Year 2
-- @p3 year gray 2..3 Year 3
-- @p4 year gray 3..4 Year 4
-- @p5 year gray 4..5 Year 5
-- @p6 year gray 5..6 Year 6
-- @s1 span gray 0..5 Polar Supply Co. (private): letter Year 1, then reminders
-- @s2 span green 5..6 New letter
-- @s3 span green row=2 0..6 Grizzly Foods Inc. (public): letter every year
-text @s4 In Year 6, Polar Supply Co. __@s4b doubles in size__, triggering a new letter
---- @pub
-# For an issuer, the __@ti2 PCAOB__ adds strict rules
-[left 38]
-image boss 1:1 w=480
-[right]
-big Grizzly Foods Inc. (issuer)
 list ticks
-- @u1 Establish terms with // __@u1b* the audit committee__
-- @u2 Provide the letter // __@u2b* every year__
-- @u3 If an officer signs, confirm // committee __@u3b acknowledged and agreed__
-small Public Company Accounting Oversight Board (PCAOB)
---- @cmp
-# Private vs. public, __@ti3 side by side__
-table Feature | AICPA (private) | PCAOB (public)
-- @m1 Who agrees | Management or governance | __@m1b* Audit committee__
-- @m2 Nothing changed | __@m2b Documented reminder__ | __@m2c* New annual letter__
-- @m3 Officer signs | Standard practice | Confirm __@m3b committee agreed__
+- @a2 We __@a2b test__ the records
+- @a3 We __@a3b count__ the inventory
+- @a4 We __@a4b write__ to the customers
+big @a5 So halfway through, some clients __@a5b=yellow ask for less__
+--- @lv
+# A smaller job __@lv1 tells the reader less__
+cards h=250
+- @v1 ![audit] __@v1+0.3 Audit__ ;; We test it // __@v1b* Reasonable assurance__
+- @v2 ![review-talk] __@v2+0.3 Review__ ;; We ask about it // __@v2b* Limited assurance__
+- @v3 ![typewriter] __@v3+0.3 Compilation__ ;; We put it in order // __@v3b=yellow* No assurance__
+--- @qs
+# So we can't __@qs1=yellow just say yes__
+[left 38]
+image signpost 1:1 w=460
+[right]
+big @q1 We need a __@q1b* reasonable justification__
+list plain
+- @q2 In plain words, __@q2b a good reason__
+- @q3 One that __@q3b hides nothing__ from the reader
 ```
 
-Compare Polar Supply with a public issuer, Grizzly Foods Inc., over [ti1] six years. [p1] Both get a letter in Year 1. [p2] In Years 2, [p3] 3, [p4] 4, [p5] and 5, nothing changes. [s1] Private Polar Supply gets documented reminders while nothing changes, [p6] [s2] then a new letter in Year 6 [s4] when it [s4b] doubles in size. [s3] Public Grizzly Foods gets a letter every single year, even when nothing changes. [pub] Under [ti2] PCAOB standards, three issuer rules apply. [u1] Establish the engagement terms with [u1b] the audit committee. [u2] Record them in an engagement letter provided to the committee [u2b] every year. [u3] And if an officer in management signs for the company, confirm the audit committee [u3b] acknowledged and agreed to the terms. [cmp] Put private and public [ti3] side by side. [m1] Private terms go through management or governance; public terms go through the [m1b] audit committee. [m2] When nothing changes, AICPA allows a [m2b] documented reminder, while PCAOB requires a [m2c] new annual letter. [m3] And if an officer signs for an issuer, confirm the [m3b] committee agreed.
+An audit is [a1] a lot of work. [a2] You [a2b] test the records. [a3] You [a3b] count the inventory. [a4] You [a4b] write to the customers. [a5] So halfway through, some clients call and [a5b] ask for less. [lv] Here's the trouble. A smaller job [lv1] tells the reader less. [v1] In an audit, you test the numbers, and then you can say that the statements are fair. That's [v1b] reasonable assurance, which is high. [v2] In a review, you mostly ask questions and compare numbers. At the end, all you can say is that nothing looked wrong. That's [v2b] limited assurance. [v3] And in a compilation, you only put the client's numbers in order. That's [v3b] no assurance at all. [qs] So when a client asks to change, you can't [qs1] just say yes. [q1] The standards want [q1b] a reasonable justification. [q2] That's [q2b] a good reason, [q3] one that [q3b] hides nothing from the reader. [title] In this video, one client asks us to change. We'll see [polar] the request, [good bad] which reasons are good and which aren't, and [left] why the timing matters. Then we'll look at [newrep aup] what the new report says, [refuse] what to do when you say no, and [again] what happens next year.
 
-## Recap (recap)
+## The call from Polar Supply (polar)
 
 ```screen
-# Downgrades and recurring terms, __@ti1 in six lines__
-recap
-- @r1 :scale: Changing terms | Only with __@r1b* reasonable justification__
-- @r2 :ban: Bad reasons | Never hide __@r2b* bad findings__ or scope limits
-- @r3 :file-text: Review report | Makes __@r3b* no reference__ to the original audit
-- @r4 :search-check: Agreed procedures | Lists __@r4b* agreed tests__, still skips the audit
-- @r5 :log-out: Refused change | __@r5b* Withdraw__ if stopped, tell governance
-- @r6 :repeat: Recurring audits | AICPA __@r6b* remind__ until change; PCAOB __@r6c* yearly letter__
+# Polar Supply Co. __@b1 sells tools to stores__
+[left 38]
+image hardware-shop 1:1 w=480
+[right]
+big @b2 It is a __@b2b private company__
+list plain
+- @b3 Its bank __@b3b asked for an audit__ of Year 1
+- @b4 __@b4b Bear Partners LLP__, our firm, is doing it
+--- @tm
+# In February, __@tm1 the phone rings__
+timeline 0..8 pad=0
+- @t1 0.5 w=300 __@t1+0.3 October__ ;; Both sides sign // the audit's terms
+- @t2 3 ^ w=300 __@t2+0.3 December 31__ ;; Year 1 ends, and // we watch the count
+- @t3 5 w=300 __@t3+0.3 February__ ;; "Could you do // a review instead?"
+- @t4 7.5 ^ w=250 __@t4+0.3 March__ ;; The report // is due
+--- @tw
+# We ask __@tw1 two questions__ first
+buckets h=230
+- @w1 ![review-talk] Why?
+  - @w1b Is there __@w1c* a good reason__ for the change?
+- @w2 ![calendar] Why now?
+  - @w2b How much of the audit __@w2c* is still left__?
 ```
 
-Let's sum it up [ti1] in six lines. [r1] Agree to downgrade an audit only with [r1b] reasonable justification, such as a changed lender need or a misunderstanding. [r2] Never agree to hide [r2b] bad findings, incomplete records, or scope limits. [r3] A review or compilation report makes [r3b] no reference to the original audit or earlier tests. [r4] An agreed-upon procedures report lists [r4b] agreed tests and findings, yet still skips the audit and gives no opinion. [r5] When a change is unjustified and management halts the audit, [r5b] withdraw where permitted, tell governance, and check reporting duties. [r6] And for returning clients, AICPA allows a documented [r6b] reminder until circumstances change, while PCAOB requires a [r6c] yearly letter to the audit committee.
+Here's our client. Polar Supply [b1] sells tools to hardware stores. [b2] It's [b2b] a private company. [b3] Its bank [b3b] asked for an audit of Year 1, [b4] and [b4b] Bear Partners, our firm, is doing it. [tm] Now look at the dates. [t1] In October, both sides signed the terms of the audit. [t2] On December 31, the year ended, and we watched Polar count its inventory. [t4] Our report is due in March. [t3] And in February, [tm1] the phone rings. It's the chief financial officer. "Could you do a review instead?" [tw] We don't say yes, and we don't say no. We ask [tw1] two questions first. [w1] Why? [w1b] Is there [w1c] a good reason to change what we all agreed on? [w2] And why now? [w2b] How much of the audit [w2c] is still left? The later it gets, the better the reason has to be.
+
+## Two good reasons (good)
+
+```screen
+# One: __@g1 the need has changed__
+[left 38]
+image banker 1:1 w=460
+[right]
+big @g2 "Our bank __@g2b now accepts a review__"
+list plain
+- @g3 The bank wanted the audit, and __@g3b it changed its mind__
+- @g4 So nobody __@g4b* loses what they were counting on__
+- @g5 Or a buyer wanted it, and __@g5b the sale fell through__
+--- @mu
+# Two: there was __@mu1 a misunderstanding__
+[left 38]
+image shrug 1:1 w=460
+[right]
+big @mu2 "We thought __@mu2b that we had asked for a review__"
+list plain
+- @mu3 They mixed up __@mu3b two kinds of service__
+- @mu4 It is __@mu4b* an honest mistake__, and we can fix it
+--- @ck
+# But don't just __@ck1 take their word for it__
+buckets h=230
+- @ck2 ![bank] The bank changed its mind
+  - @ck3 Ask to see it __@ck3b* in writing__
+- @ck4 ![contract] They misunderstood
+  - @ck5 Look at __@ck5b* the letter that they signed__
+```
+
+There are two kinds of good reasons. The first is that [g1] the need has changed. [g2] Say the chief financial officer tells us, "Our bank [g2b] now accepts a review." [g3] It was the bank that wanted the audit, and [g3b] it changed its mind. [g4] So if we do less, nobody [g4b] loses what they were counting on. [g5] It's the same when somebody wants to buy the company and asks for an audit, and then [g5b] the sale falls through. [mu] The second is [mu1] a misunderstanding. [mu2] "We thought [mu2b] that we had asked for a review." [mu3] People do mix up [mu3b] the two. [mu4] It's [mu4b] an honest mistake, and we can fix it. [ck] But don't just [ck1] take their word for it. [ck2] If the bank changed its mind, [ck3] ask to see that [ck3b] in writing. [ck4] And if they say that they misunderstood, [ck5] look at [ck5b] the letter that they signed. If it says "audit" on every page, they'll have to explain.
+
+## Three reasons that hide something (bad)
+
+```screen
+# A bad reason __@h1=yellow keeps something from the reader__
+table What they say | What it would hide
+- @p1 "Your corrections turn // our profit into a loss" | __@p1b=yellow* A bad result__
+- @p2 "Please don't write to // our biggest customers" | __@p2b=yellow* Evidence we couldn't get__: // a __@p2c scope limitation__
+- @p3 "Our inventory records // are a mess" | __@p3b=yellow* Numbers nobody can trust__
+--- @ex
+# Here is __@ex1 what would happen__
+[left 38]
+image customer-cards 1:1 w=460
+[right]
+big @x1 Nobody can prove __@x1b $200,000__ // that customers are said to owe
+list plain
+- @x2 The audit's report __@x2b* has to say so__
+- @x3 The review's report __@x3b=yellow* would not mention it__
+- @x4 So the bank would __@x4b=yellow never find out__
+```
+
+Now the bad ones. A bad reason [h1] keeps something from the reader. [p1] "Your corrections turn our profit into a loss." That change would hide [p1b] a bad result. [p2] "Please don't write to our biggest customers." That would hide [p2b] evidence that we couldn't get. Auditors call that [p2c] a scope limitation. [p3] And "Our inventory records are a mess." That would hide [p3b] numbers that nobody can trust. [ex] Let me show you [ex1] what would happen. [x1] Say that customers are supposed to owe Polar [x1b] $200,000, and nobody can prove it. [x2] If we finish the audit, our report [x2b] has to say so. The opinion is qualified, or it's a disclaimer, which means that we can't give one. [x3] But if we switch to a review, the new report [x3b] wouldn't mention it. [x4] The bank would [x4b] never find out that we got stuck. So the answer to all three is no.
+
+## How much is left? (left)
+
+```screen
+# A change saves the most __@k1 at the start__
+[left 50]
+stack max=100 Asked in October
+- @m1 gray 15 15% ;; Done
+- @m2 green 85 __@m2b* 85%__ ;; Work saved
+[right]
+stack max=100 Asked in February
+- @m3 gray 85 85% ;; Done
+- @m4 green 15 __@m4b=yellow* 15%__ ;; Work saved
+--- @su
+# If we are almost done, __@su1=yellow why stop now__?
+[left 38]
+image seesaw 1:1 w=460
+[right]
+columns h=330 max=10000 $
+- @n1 Finish // the audit | ((@n1b=black 6000))
+- @n2 Start // a review | ((@n2b=black 10000))
+text @n3 The smaller service __@n3b=yellow costs more__
+--- @wh
+# Then the call may have __@wh1=yellow another reason__
+[left 38]
+image covered-eyes 1:1 w=440
+[right]
+list plain
+- @wh2 Did we just __@wh2b find a big mistake__?
+- @wh3 Did we just ask for __@wh3b something that they can't show us__?
+- @wh4 A late change is not always wrong, // but it needs __@wh4b* a very good reason__
+```
+
+Then there's the second question. Why now? [k1] Say that Polar asks in October, when [m1] 15% of the audit is done. [m2] The change saves [m2b] 85% of the work. That makes sense. [m3] But by February, 85% is done. [m4] Now it saves only [m4b] 15%. [su] So if we're almost done, [su1] why stop now? Think about the cost. [n1] Say that it takes another [n1b] $6,000 to finish the audit. [n2] And say that a review, with its own work and its own report, would cost [n2b] $10,000. [n3] Then the smaller service [n3b] costs more. That makes no sense. [wh] So the call may have [wh1] another reason. [wh2] Did we just [wh2b] find a big mistake? [wh3] Did we just ask for something [wh3b] that they can't show us? [wh4] A late change isn't always wrong, but it needs [wh4b] a very good reason.
+
+## We say yes: the new report (newrep)
+
+```screen
+# A good reason? Then we __@c1 agree on new terms__
+[left 38]
+image contract 1:1 w=460
+[right]
+list numbers
+- @c2 We put the new terms __@c2b* in writing__
+- @c3 We do __@c3b the review__, by the rules for a review
+- @c4 We sign __@c4b a review report__
+--- @dr
+# The review report __@d0* never looks back__
+doc Accountant's Review Report ;; Polar Supply Co.
+- @d1 What we did | "We have __@d1b reviewed__ the financial statements"
+- @d2 What we say | "We are __@d2b* not aware of any material modifications__"
+- @d3 In plain words | We know of __@d3b no big change__ that they need
+--- @no
+# Three things are __@no1=yellow left out of it__
+[left 38]
+image report 1:1 w=440
+[right]
+list
+- (x@o1) @o1 That it __@o1b=yellow started as an audit__
+- (x@o2) @o2 The __@o2b=yellow tests we had already done__
+- (x@o3) @o3 Any __@o3b=yellow limit on our work__ back then
+text @o4 Otherwise, a reader might think // that it is __@o4b more than a review__
+text @o5 __@o5b A compilation report__ leaves them out, too
+```
+
+Say the bank did change its mind, and we say yes. [c1] Then we agree on new terms. [c2] We put them [c2b] in writing, and both sides sign. [c3] We do [c3b] the review, by the rules for a review. [c4] And we sign [c4b] a review report. [dr] That report [d0] never looks back. [d1] It says that we [d1b] reviewed the statements, as if that had been the plan all along. [d2] And it says that we're [d2b] not aware of any material modifications. [d3] In plain words, we know of [d3b] no big change that the statements need. That's limited assurance. [no] And three things are [no1] left out of it. [o1] It doesn't say that it [o1b] started as an audit. [o2] It doesn't list [o2b] the tests that we had already done. [o3] And it doesn't mention [o3b] any limit on our work. Why not brag about those tests? [o4] Because a reader might think that this is [o4b] more than a review. [o5] And if Polar had switched to a compilation, [o5b] that report would leave out the same three things.
+
+## The one report that lists the tests (aup)
+
+```screen
+# __@i0 Agreed-upon procedures__ are different
+[left 38]
+image notes-check 1:1 w=460
+[right]
+big @i1 The client __@i1b chooses the steps__ with us
+list plain
+- @i2 We do them, and __@i2b* report what we find__
+- @i3 We give __@i3b=yellow no opinion__, and no assurance
+- @i4 The client agrees in writing that the steps // are __@i4b right for its purpose__
+--- @rp
+# So this report __@rp1* lists every step__
+table The step | What we found
+- @j1 Write to __@j1b 40 customers__ | 38 agreed. // __@j1c 2 were off, by $600 in all__
+- @j2 Count __@j2b 25 kinds of tools__ | __@j2c All 25__ matched the records
+text @j3 It counts even if we did it __@j3b* before the change__
+text @j4 But the word "audit" __@j4b=yellow is still left out__
+```
+
+One report does list the tests. It's called [i0] agreed-upon procedures. Say the bank tells Polar, "We just want somebody to check a few things." [i1] The client [i1b] chooses the steps with us. [i2] We do them, and [i2b] report what we find. [i3] We give [i3b] no opinion, so the reader decides what it means. [i4] And the client agrees, in writing, that the steps are [i4b] right for its purpose. [rp] So this report [rp1] lists every step. [j1] We wrote to [j1b] 40 customers. 38 of them agreed, and [j1c] 2 were off, by $600 in all. [j2] We counted [j2b] 25 kinds of tools, and [j2c] all 25 matched the records. [j3] And a step goes in even if we did it [j3b] before the change, while it was still an audit. [j4] But the word "audit" [j4b] is still left out.
+
+## We say no (refuse)
+
+```screen
+# Now say that __@u0=yellow some sales are fake__
+[left 38]
+image fake-receipt 1:1 w=460
+[right]
+big @u1 We find sales that __@u1b=yellow never happened__
+list plain
+- @u2 The next day, they ask for __@u2b a compilation__
+- @u3 That is not __@u3b a good reason__
+--- @fk
+# Here is __@fk0 the whole decision__
+fork
+- @q5 Is there a good reason? | @q5y Yes > __@q5b New terms__, in writing
+- @q6 Will they let us finish the audit? | @q6y Yes > __@q6b Finish it__
+- @q7 (end) __@q7b=yellow Leave the audit__
+--- @st
+# They won't let us? Then there are __@st1 three steps__
+cards h=250
+- @s1 ![leaving] __@s1+0.3 Withdraw__ ;; We leave the audit, // __@s1b if the law lets us__
+- @s2 ![board] __@s2+0.3 Tell the board__ ;; It has to know // __@s2b* what happened__
+- @s3 ![government] __@s3+0.3 Anybody else?__ ;; We check if we have to // __@s3b* report it to others__
+--- @wy
+# Two ways out are __@wy1=yellow both wrong__
+[left 38]
+image signing-no 1:1 w=460
+[right]
+list
+- (x@y1) @y1 Do the compilation, and // __@y1b=yellow describe the fraud__ in it
+- (x@y2) @y2 Sign a disclaimer, and // __@y2b=yellow never tell the board__
+```
+
+But what if the reason is bad? Now say that [u0] some of Polar's sales are fake. [u1] We find invoices for sales that [u1b] never happened. [u2] The next day, they ask for [u2b] a compilation instead. [u3] That's not [u3b] a good reason. It hides what we found. [fk] So here's [fk0] the whole decision. [q5] Is there a good reason? [q5y] If yes, [q5b] we write the new terms. Here, the answer is no. [q6] So will they let us finish the audit? [q6y] If yes, [q6b] we finish it, and report what we found. [q7] And if they won't, we [q7b] leave the audit. [st] Leaving takes [st1] three steps. [s1] First, we withdraw from the audit, [s1b] if the law lets us. Sometimes, a law requires the audit, and we can't just walk away. [s2] Then we tell the board [s2b] what happened, because it may not know. [s3] And we check whether we have to [s3b] report it to anybody else, like the owners, or a regulator. [wy] You may be tempted by two other ways out. They're [wy1] both wrong. [y1] One is to do the compilation anyway, and [y1b] describe the fraud in it. [y2] The other is to sign a disclaimer, and [y2b] never tell the board.
+
+## And next year? (again)
+
+```screen
+# Do the old terms __@l0 still fit__?
+table What happened | A new letter?
+- @l1 A new chief, or a new owner | __@l1b* Yes__
+- @l2 The company doubled in size | __@l2b* Yes__
+- @l3 A new law, or new accounting rules | __@l3b* Yes__
+- @l4 They still think that we find every theft | __@l4b* Yes__
+- @l5 Sales grew by 4% | __@l5b=black* No__
+- @l6 We have a new person on our team | __@l6b=black* No__
+--- @rm
+# Nothing changed? __@rm1 Remind them__
+[left 38]
+image bell 1:1 w=420
+[right]
+list plain
+- @e1 In writing, or __@e1b out loud__
+- @e2 And we __@e2b* make a note__ that we did
+--- @nc
+# What if somebody __@nc0=yellow takes back a promise__?
+[left 38]
+image boss 1:1 w=460
+[right]
+big @nc1 "Internal control is __@nc1b=yellow not my job__"
+list plain
+- @nc2 A reminder __@nc2b does not fix that__
+- @nc3 Without that promise, there is __@nc3b* no audit__
+--- @pu
+# A public company gets __@pu1* a letter every year__
+[left 38]
+image board 1:1 w=480
+[right]
+list plain
+- @pu2 It goes to __@pu2b the audit committee__
+- @pu3 The committee __@pu3b* has to agree__ to the terms
+- @pu4 Even if __@pu4b an officer signs__
+```
+
+Say it all works out, and Polar wants us back for Year 2. [l0] Do the old terms still fit? You ask that every year. [l1] There's a new chief executive, or a new owner. [l1b] Yes, send a new letter. [l2] The company doubled in size. [l2b] Yes. [l3] There's a new law, or a new set of accounting rules. [l3b] Yes. [l4] They still think that an audit finds every theft. That's a misunderstanding, so [l4b] yes. [l5] But sales grew by 4%? [l5b] No. [l6] Somebody new is on our team? [l6b] No. [rm] And if nothing changed, you still [rm1] remind them of the terms. [e1] You can do it in writing, or [e1b] out loud, [e2] and you [e2b] make a note that you did. [nc] But what if somebody [nc0] takes back a promise? Say there's a new chief financial officer, who tells us, [nc1] "Internal control is [nc1b] not my job." [nc2] A reminder [nc2b] doesn't fix that. Management has to take responsibility for internal control before any audit can start. [nc3] Without that promise, there's [nc3b] no audit, unless a law requires one. [pu] And a public company is different. It gets [pu1] a letter every year, even if nothing changed. [pu2] The letter goes to [pu2b] the audit committee, [pu3] and the committee [pu3b] has to agree to the terms, [pu4] even if [pu4b] an officer signs for the company.
+
+## The change, in six lines (recap)
+
+```screen
+# A client who wants less
+recap
+- @r1 :check: Good reasons | @r1b __@r1c* The need changed__, or a mix-up
+- @r2 :eye-off: Bad reasons | @r2b They __@r2c=yellow* hide something__ from the reader
+- @r3 :hourglass: Almost done | @r3b Then ask, __@r3c* "Why now?"__
+- @r4 :file-text: The review report | @r4b __@r4c* Says nothing__ about the audit
+- @r5 :list-checks: Agreed-upon procedures | @r5b __@r5c* Lists the steps__, gives no opinion
+- @r6 :log-out: They stop the audit | @r6b __@r6c* Leave, tell the board__, ask who else
+```
+
+So here's the change, in six lines. [r1] A good reason is that [r1b] [r1c] the need changed, or that there was an honest mix-up. [r2] A bad reason [r2b] [r2c] hides something from the reader, like a loss, or evidence that you couldn't get. [r3] If the audit is almost done, [r3b] ask, [r3c] "Why now?" [r4] The review report [r4b] [r4c] says nothing about the audit. [r5] A report on agreed-upon procedures [r5b] [r5c] lists the steps, and gives no opinion. [r6] And if they won't let you finish the audit, [r6b] you [r6c] leave, tell the board, and ask who else has to know.
 
 ## Where to go next (outro)
 
-[links] Clear engagement terms protect both the auditor and every user of the report. [next] Next time, four audit workpapers land on a manager's desk, and we'll see which ones pass review and which ones get sent back. [date] That's one more video behind you.
+[links] So when a client asks for less, think of the person who'll read the report. If they'd want to know why, you have your answer. [next] In the next video, four pages from one audit land on a manager's desk. Some are good enough to keep, and some go straight back.

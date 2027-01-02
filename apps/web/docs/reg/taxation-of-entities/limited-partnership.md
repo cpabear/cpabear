@@ -398,6 +398,8 @@ columns h=340 $
 - Year of the sale | 0
 ```
 
+The same hours can give a general partner and a limited partner different answers. Say that Walter and Rachel open a noodle bar, which is a business and not a rental. Each works there 300 hours during the year, and nobody works more. Walter, the general partner, passes a test that asks for more than 100 hours and at least as many as anyone else, so his share of a loss is not passive. Rachel, the limited partner, cannot use that test. Her 300 hours fall short of the more than 500 that the first of her three tests asks for, so her share is passive unless she meets one of the other two.
+
 <RealExample logos="enterprise-products" title="Losses that wait until the units are sold">
 
 <Picture name="pipeline" />
@@ -503,7 +505,9 @@ Rental real estate losses are passive. An individual who owns at least 10% and a
 
 A limited partner's distributive share of ordinary business income is generally **not** self-employment income, and neither is a guaranteed payment for the **use of capital**. Guaranteed payments to a limited partner for **services** actually performed **are** self-employment income. A general partner's distributive share of ordinary business income is self-employment income (see [General Partnership](./general-partnership.md#self-employment-tax)).
 
-The exclusion is for a partner who is a limited partner in substance, not just in name. The Tax Court and the Fifth Circuit have both held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
+> **Example:** Norman is a limited partner in Black Bear Maple LP, which bottles maple syrup. It pays Norman \$4,000 for painting a new label. It also pays Norman \$6,000 a year, with or without a profit, on extra money left in the business. Both are guaranteed payments, and all \$10,000 is ordinary income. Only the **\$4,000** is self-employment income, because it is pay for work. Norman's share of the profit is not self-employment income either.
+
+The exclusion is for a partner who is a limited partner in substance, not just in name. The Tax Court and two federal appeals courts, the Fifth Circuit and the Second Circuit, have held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
 
 <MultipleChoice id="MCQ-REG-00724">
 

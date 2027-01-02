@@ -23,11 +23,11 @@ list numbers
 # Berkshire Hathaway lists __@ti2* four kinds__
 logo berkshire-hathaway
 statement Balance sheet, Insurance and Other ;; December 31, 2025, in billions |
-- @b1 Short-term investments in U.S. Treasury Bills | __@b1b $321.4__
-- @b2 Investments in fixed maturity securities | __@b2b 17.8__
-- @b3 Investments in equity securities | __@b3b 297.8__
-- @b4 Equity method investments | __@b4b 20.0__
-small Berkshire Hathaway's Form 10-K for 2025
+- @b1 Short-term investments in U.S. Treasury Bills | __@b1b $321__
+- @b2 Investments in fixed maturity securities | __@b2b 18__
+- @b3 Investments in equity securities | __@b3b 298__
+- @b4 Equity method investments | __@b4b 20__
+small Rounded, from Berkshire Hathaway's Form 10-K for 2025
 ```
 
 When a company buys an investment, there's more than one way to put it on the books, and [ti1] three questions pick the method. [w1] [w1b] What is it: a loan, or shares in a company? [w2] [w2b] What's the plan for it? [w3] And [w3b] how much say does it bring over the other company? [brk] Look at Berkshire Hathaway, which is famous for its investments. At the end of 2025, its balance sheet had lines for [ti2] four kinds. [b1] Treasury bills, [b1b] $321 billion. [b2] Fixed maturity securities, such as bonds, [b2b] $18 billion. [b3] Stocks, [b3b] $298 billion. [b4] And equity method investments, [b4b] $20 billion. [title] Why not one line? Because they don't all follow the same rules. In this video, we'll see [kind] what each investment is, [debt] the three plans for a bond, and [same cause] what happens when a bond loses value. Then we'll see [equity clue] how much say comes with shares, and [div] what a dividend tells you. [option] We'll look at two choices that a company can make, and [sort] sort five investments.
@@ -64,15 +64,15 @@ tree
 - @m0 An investment
   - @md Debt ;; __@md2* What is the plan?__
     - @m1 Trading
-    - @m1+0.5 Available for sale
-    - @m1+1 Held to maturity
+    - @m1a Available for sale
+    - @m1b Held to maturity
   - @me Equity ;; __@me2* How much say?__
     - @m2 Fair value
-    - @m2+0.5 Equity method
-    - @m2+1 Consolidate
+    - @m2a Equity method
+    - @m2b Consolidate
 ```
 
-Panda Industries [mk] makes bikes, and it has [ti1] cash to invest. [sp] It has [sp2] more than it needs right now, [by] so it buys investments [by2] in other companies. [two] Start with the first question: did it lend money, or [ti2] buy a part of the company? [d] A bond is a debt security. [d1] Panda [d1b] lent money, [d2] so it gets [d2b] interest, and its money back at the end. [e] A share is an equity security. [e1] Panda [e1b] owns a part of the company, [e2] and it's promised [e2b] nothing. [gov] Debt securities come in [ti4] many forms: [gov2] government bonds, [cor] [cor2] corporate bonds, [com] and [com2] commercial paper, which is a company's short-term debt. [map] [m0] Each kind has [ti3] its own next question. [md] For debt, ask [md2] what the plan is, [m1] and you get one of three methods. [me] For equity, ask [me2] how much say it brings, [m2] and you get one of three others.
+Panda Industries [mk] makes bikes, and it has [ti1] cash to invest. [sp] It has [sp2] more than it needs right now, [by] so it buys investments [by2] in other companies. [two] Start with the first question: did it lend money, or [ti2] buy a part of the company? [d] A bond is a debt security. [d1] Panda [d1b] lent money, [d2] so it gets [d2b] interest, and its money back at the end. [e] A share is an equity security. [e1] Panda [e1b] owns a part of the company, [e2] and it's promised [e2b] nothing. [gov] Debt securities come in [ti4] many forms: [gov2] government bonds, [cor] [cor2] corporate bonds, [com] and [com2] commercial paper, which is a company's short-term debt. [map] [m0] Each kind has [ti3] its own next question. [md] For debt, ask [md2] what the plan is. That gives you one of three methods: [m1] trading, [m1a] available for sale, or [m1b] held to maturity. [me] For equity, ask [me2] how much say it brings. That gives you one of three others: [m2] fair value, [m2a] the equity method, or [m2b] consolidation. We'll take them one at a time.
 
 ## Debt: what is the plan? (debt)
 
@@ -124,11 +124,11 @@ table The bond from Polar Co. |
 text @c4 Why? __@c4b* Interest rates went up__
 --- @cols
 # On the balance sheet, __@ti2 only one stays put__
-columns h=420 max=100 $
-- (legend) gray The bond, in thousands
-- @k1 Trading | ((@k1b 80))
-- @k2 Available for sale | ((@k2b 80))
-- @k3 Held to maturity | ((@k3b=black 100))
+columns h=420 max=100000 $
+- (legend) gray The bond on December 31, Year 1
+- @k1 Trading | ((@k1b 80000))
+- @k2 Available for sale | ((@k2b 80000))
+- @k3 Held to maturity | ((@k3b=black 100000))
 --- @inc
 # Where does __@ti3 the drop go__?
 table The $20,000 drop | Net income | Other comprehensive income
@@ -250,7 +250,7 @@ list plain
 - @ex3 Then its owner __@ex4=yellow* may not control it__
 ```
 
-But the percentage is only a clue. Panda owns [g0] 15% of Grizzly Inc., which makes batteries. That's below 20%, so is it fair value? [g1] Panda has [g1b] two seats on the board, [g2] and the batteries use [g2b] Panda's technology. [ti1] That's enough for significant influence, [g3] so Panda uses [g3b] the equity method. [sg] In a question, look for [ti2] signs like these. [i1] A seat on [i1b] the board. [i2] A say in [i2b] its policies. [i3] Big deals [i3b] between the two companies. [i4] Managers [i4b] who move from one to the other. [i5] Or technology [i5b] that the company needs. [op] It works the other way, too. Panda owns [k0] 25% of Kodiak Corp., which makes tires. [k1] It asks for a board seat, and [k1b] the other owners stop it. [k2] So it has [k2b] no influence, and [ti3] 25% isn't enough. [k3] It uses [k3b] fair value. [ex] Above 50% is [ti4] a clue, too. [ex1] If a court is running [ex2] a bankrupt company, [ex3] its owner [ex4] may not have control.
+But the percentage is only a clue. Panda owns [g0] 15% of Grizzly Inc., which makes batteries. That's below 20%, so is it fair value? [g1] Panda has [g1b] two seats on the board, [g2] and the batteries use [g2b] Panda's technology. [ti1] That's enough for significant influence, [g3] so Panda uses [g3b] the equity method. [sg] On the exam, look for [ti2] signs like these. [i1] A seat on [i1b] the board. [i2] A say in [i2b] its policies. [i3] Big deals [i3b] between the two companies. [i4] Managers [i4b] who move from one to the other. [i5] Or technology [i5b] that the company needs. [op] It works the other way, too. Panda owns [k0] 25% of Kodiak Corp., which makes tires. [k1] It asks for a board seat, and [k1b] the other owners stop it. [k2] So it has [k2b] no influence, and [ti3] 25% isn't enough. [k3] It uses [k3b] fair value. [ex] Above 50% is [ti4] a clue, too. [ex1] If a court is running [ex2] a bankrupt company, [ex3] its owner [ex4] may not have control.
 
 ## What a dividend tells you (div)
 
@@ -267,8 +267,8 @@ list plain
 # The investment follows __@ti3 what Koala Co. earns__
 tacct Investment in Koala Co.
 - @v2 left Cost | 400,000
-- @v2 left 30% of net income | ((@v2b 30,000))
-- @v3 right 30% of dividends | ((@v3b 15,000))
+- @v2 left 30% of its __@v2a $100,000__ profit | ((@v2b 30,000))
+- @v3 right 30% of its __@v3a $50,000__ of dividends | ((@v3b 15,000))
 - @v4 left (total) End of Year 1 | ((@v4b 415,000))
 text @v5 It does not follow __@v5b=yellow* the share price__
 --- @dv
@@ -282,7 +282,7 @@ buckets h=200
   - @j2 The investment __@j2b=yellow does not go down__ for it
 ```
 
-A dividend can tell you which method a company uses. Say that Panda buys [ti1] 30% of Koala Co., which makes helmets, [u1] for [v1b] $400,000. [u2] It has [u3] significant influence, [u4] so it uses [u5] the equity method. [v2] Koala earns $100,000, so Panda adds its 30%, [v2b] $30,000. That's income for Panda. [v3] Koala pays $50,000 of dividends, and Panda takes off its 30%, [v3b] $15,000. [v4] The investment ends the year at [v4b] $415,000. [v5] So the investment follows [ti3] what Koala earns, not [v5b] its share price. [dv] And that's what [ti2] the dividend shows. [f] Under the equity method, Panda has already counted its part of the income. [f1] The dividend is [f1b] some of that, paid out in cash, [f2] so the investment [f2b] goes down. [j] At fair value, [j1] the dividend is [j1b] income, [j2] and you [j2b] don't take it off the investment.
+A dividend can tell you which method a company uses. Say that Panda buys [ti1] 30% of Koala Co., which makes helmets, [u1] for [v1b] $400,000. [u2] It has [u3] significant influence, [u4] so it uses [u5] the equity method. [v2] Koala earns [v2a] $100,000, so Panda adds its 30%, [v2b] $30,000. That's income for Panda. [v3] Koala pays [v3a] $50,000 of dividends, and Panda takes off its 30%, [v3b] $15,000. [v4] The investment ends the year at [v4b] $415,000. [v5] So the investment follows [ti3] what Koala earns, not [v5b] its share price. [dv] And that's what [ti2] the dividend shows. [f] Under the equity method, Panda has already counted its part of the income. [f1] The dividend is [f1b] some of that, paid out in cash, [f2] so the investment [f2b] goes down. [j] At fair value, [j1] the dividend is [j1b] income, [j2] and you [j2b] don't take it off the investment.
 
 ## Two choices a company can make (option)
 
@@ -299,8 +299,8 @@ list plain
 --- @fo
 # On the Polar Co. bond, __@ti3 it changes everything__
 table If the plan is to keep the bond | Held to maturity | Fair value option
-- @fo On the balance sheet | $100,000 | ((@fo1 $80,000))
-- @fo2 Loss in net income | 0 | ((@fo3 20,000))
+- @fo On the balance sheet | ((@fo0=black $100,000)) | @fo1 ((@fo1+0.2 $80,000))
+- @fo2 Loss in net income | 0 | @fo3 ((@fo3+0.2 20,000))
 --- @pv
 # What if there is __@ti2=yellow no market price__?
 [left 38]
@@ -313,7 +313,7 @@ list plain
 - @q3 Take off __@q3b any impairment__
 ```
 
-A company can also choose the fair value option, which puts every change in value [ti1] in net income. [o1] You choose it for [o1b] one investment at a time, [o2] usually on [o2b] the day you get it, [o3] and you [o3b] can't undo it. You can choose it in place of the equity method, [o4] but not for a company that you [o4b] consolidate. [fo] For the Polar bond, [ti3] it would change everything. Even if Panda plans to keep the bond, it's on the books at [fo1] $80,000, [fo2] with a [fo3] $20,000 loss in net income. [pv] The other choice is for shares with [ti2] no market price, such as those of a private company. [q0] It's called the measurement alternative. [q1] You can carry them at [q1b] cost, [q2] change that when [q2b] the same kind of shares are sold, [q3] and take off [q3b] any impairment. There's more on it in the video on equity securities.
+A company can also choose the fair value option, which puts every change in value [ti1] in net income. [o1] You choose it for [o1b] one investment at a time, [o2] usually on [o2b] the day you get it, [o3] and you [o3b] can't undo it. You can choose it in place of the equity method, [o4] but not for a company that you [o4b] consolidate. [fo] For the Polar bond, [ti3] it would change everything. Held to maturity, the bond stays at [fo0] $100,000, [fo2] and there's no loss. With the option, it goes to [fo1] $80,000, with a [fo3] $20,000 loss in net income, even if Panda plans to keep it to the end. [pv] The other choice is for shares with [ti2] no market price, such as those of a private company. [q0] It's called the measurement alternative. [q1] You can carry them at [q1b] cost, [q2] change that when [q2b] the same kind of shares are sold, [q3] and take off [q3b] any impairment. There's more on it in the video on equity securities.
 
 ## Sort five investments (sort)
 

@@ -15,7 +15,8 @@ links: Special-Purpose Frameworks: the full chapter, its practice questions, and
 [left 38]
 image five-books 1:1 w=500
 [right]
-big Special-purpose frameworks
+big __@sp Special-purpose frameworks__
+text @ex Such as counting __@ex1 only cash__, or the __@ex2 tax return's__ rules
 list
 - (v@k1) @k1 Companies __@k1a are allowed__ to use them
 - (v@k2) @k2 We can __@k2a audit__ the statements
@@ -31,7 +32,7 @@ table Sloth Bear Advisors | First year
 text @p3 Both are, __@p3a* by their own rules__
 ```
 
-Most audit reports say GAAP. But some companies use [ti1] other sets of rules, such as counting only cash, or the rules of their tax return. Those are called special-purpose frameworks. [k1] They're [k1a] allowed, [k2] and we can [k2a] audit the statements. [k3] But our report [k3a] has to look different. Here's why. [sl] Sloth Bear Advisors is a small consulting firm. It counts only cash, and in its first year, [p1] it made [p1a] $180,000. [p2] Under GAAP, it would've made [p2a] $290,000. So [ti2] which one is right? [p3] Both are, [p3a] by their own rules. That's why a reader has to know which rules they're looking at. [title] In this video, we'll see [five cash tax] what the five frameworks are, and look closely at two of them. Then we'll see [accept names] what to check first, [report alert] what our report has to say, and [public] when it has two opinions.
+Most audit reports say GAAP. But some companies use [ti1] other sets of rules, [ex] such as counting [ex1] only cash, or following the rules of [ex2] their tax return. Those are called [sp] special-purpose frameworks. [k1] They're [k1a] allowed, [k2] and we can [k2a] audit the statements. [k3] But our report [k3a] has to look different. Here's why. [sl] Sloth Bear Advisors is a small consulting firm. It counts only cash, and in its first year, [p1] it made [p1a] $180,000. [p2] Under GAAP, it would've made [p2a] $290,000. So [ti2] which one is right? [p3] Both are, [p3a] by their own rules. That's why a reader has to know which rules they're looking at. [title] In this video, we'll see [five cash tax] what the five frameworks are, and look closely at two of them. Then we'll see [accept names] what to check first, [report alert] what our report has to say, and [public] when it has two opinions.
 
 ## Five sets of rules (five)
 
@@ -104,7 +105,7 @@ list
 - @y2 The statements use __@y2a the same rules__ // as the tax return
 --- @t1
 # It follows __@ti3 the tax return__, not GAAP
-table  | Tax basis | GAAP
+table Item | Tax basis | GAAP
 - @t1 Depreciation | __@t1a A tax method__, such as MACRS | Over the useful life
 - @t2 Bad debts | __@t2a When written off__ | Expected losses
 - @t3 Deferred taxes | __@t3a None__ | Recorded
@@ -124,7 +125,7 @@ table Honey Entertainment's depreciation | On its tax return | In its statements
 text @h3 If it is material, but not pervasive, the opinion is __@h3a* qualified__
 ```
 
-Now the tax basis. Why would a company [ti1] choose it? [y1] Maybe its owners and its bank mostly care about its [y1a] taxable income. [y2] On the tax basis, the statements use [y2a] the same rules as the tax return. [t1] So [ti3] depreciation follows [t1a] a tax method, such as MACRS. [t2] A bad debt waits until [t2a] it's written off. [t3] And there are [t3a] no deferred taxes. [hon] Honey Entertainment uses the tax basis, and [dp] its depreciation is $150,000 higher than under GAAP. [ti2] Is that a misstatement? [h1] [h1a] No. We measure it by the tax basis, and that's what the tax basis asks for. [h2] When its statements follow its return, that's fine. [g2] But what if its return uses the tax method, and its statements use [g2a] the GAAP one? [h2a] Then it's an error, because it [ti4] breaks its own rules. [h3] If it's material, but not pervasive, our opinion on the tax basis is [h3a] qualified.
+Now the tax basis. Why would a company [ti1] choose it? [y1] Maybe its owners and its bank mostly care about its [y1a] taxable income. [y2] On the tax basis, the statements use [y2a] the same rules as the tax return. [t1] So [ti3] depreciation follows [t1a] a tax method, such as MACRS, which is often faster than GAAP's. [t2] A bad debt isn't an expense until [t2a] it's written off. GAAP would record the loss as soon as you expect it. [t3] And there are [t3a] no deferred taxes, because the books and the tax return already match. [hon] Honey Entertainment uses the tax basis, and [dp] its depreciation is $150,000 higher than under GAAP. [ti2] Is that a misstatement? [h1] [h1a] No. We measure it by the tax basis, and that's what the tax basis asks for. [h2] When its statements follow its return, that's fine. [g2] But what if its return uses the tax method, and its statements use [g2a] the GAAP one? [h2a] Then it's an error, because it [ti4] breaks its own rules. [h3] If it's material, but not pervasive, our opinion on the tax basis is [h3a] qualified.
 
 ## Before you say yes (accept)
 
@@ -225,8 +226,8 @@ list
 doc Restriction on Use ;; From our report on Polar Inc.
 - @r1 This report is __@r1a=line intended solely__ for
 - @r1 the information and use of...
-- @r1 Polar Inc. and First National Bank
-- @r1 and... __@r1b=line should not be used by anyone__
+- @r1 Polar Inc. and First National Bank...
+- @r1 and __@r1b=line should not be used by anyone__
 - @r1 __@r1b+0.6=line other than these specified parties.__
 [right]
 note @r3 It also describes ;; __@r3a* What the statements are for__
@@ -237,7 +238,7 @@ buckets h=190
 - @y1 No restriction
   - @y1 Cash basis
   - @y1+0.5 Tax basis
-  - @y1+1.0 Other basis
+  - @y1c Other basis ;; __@y1d Usually__
 - @y2 Restriction on Use
   - @y2 Contractual basis
   - @y3 Regulatory basis ;; Unless it is for general use
@@ -248,7 +249,7 @@ table The heading | The kind | It is about
 - @j2 Restriction on Use | __@j2a* Other-matter__ | The report itself
 ```
 
-Sometimes that isn't enough. Polar Inc. has a bank loan, [l1] and the agreement has [l1a] its own accounting rules. [l2] For one thing, it leaves out [l2a] some gains that aren't cash. Polar knows that, and so does its bank. So those rules are known to [ti1] only two readers. [l3] Anybody else could [l3a] read it wrong. [re] So we add an other-matter paragraph that [ti2] says who the report is for. [r1] It's [r1a] "intended solely" for Polar and First National Bank, and it [r1b] "should not be used by anyone other than these specified parties." [r3] The report also describes [r3a] what these statements are for. [r2] But we don't have to stop anybody from passing it on. [wh] Which of the five [ti3] need that? [y1] The cash basis, the tax basis, and the other basis don't. [y2] A contractual basis does. [y3] And a regulatory basis does, too, unless the statements are for general use. [kd] The exam may ask [ti4] what kind of paragraph these are. [j1] Basis of Accounting points to a note in the statements, so it's an [j1a] emphasis of matter. [j2] The restriction isn't about the statements. It's about our report, so it's an [j2a] other matter.
+Sometimes that isn't enough. Polar Inc. has a bank loan, [l1] and the agreement has [l1a] its own accounting rules. [l2] For one thing, it leaves out [l2a] some gains that aren't cash. Polar knows that, and so does its bank. So those rules are known to [ti1] only two readers. [l3] Anybody else could [l3a] read it wrong. [re] So we add an other-matter paragraph that [ti2] says who the report is for. [r1] It's [r1a] "intended solely" for the people it names, which here are Polar's board and management, and First National Bank. And it [r1b] "should not be used by anyone other than these specified parties." [r3] The report also describes [r3a] what these statements are for. [r2] And if somebody passes the report on, that isn't ours to control. [wh] Which of the five [ti3] need that? [y1] The cash basis and the tax basis don't. [y1c] The other basis [y1d] usually doesn't, unless its rules only make sense to a few readers. [y2] A contractual basis does. [y3] And a regulatory basis does, too, unless the statements are for general use. [kd] The exam may ask [ti4] what kind of paragraph these are. [j1] Basis of Accounting points to a note in the statements, so it's an [j1a] emphasis of matter. [j2] The restriction isn't about the statements. It's about our report, so it's an [j2a] other matter.
 
 ## When everybody will read it (public)
 
@@ -268,10 +269,10 @@ small Statutory financial statements for 2025
 # So its report has __@ti2=yellow two opinions__
 logo new-york-life | pwc
 table The heading | What it tells you
-- @q1 "Adverse Opinion on U.S. Generally // Accepted Accounting Principles" | __@q1a=yellow* Not fairly presented__, // by GAAP
-- @q2 "Unmodified Opinion on Statutory // Basis of Accounting" | __@q2a* Fairly presented__, // by the state's rules
-text @q3 Adverse here means __@q3a different rules__, and not that it did something wrong
-small New York Life Insurance Company, statutory financial statements for 2025, PwC's report
+- @q1 "__@q1h=line Adverse Opinion__ on U.S. Generally // Accepted Accounting Principles" | __@q1a=yellow* Not fairly presented__, // by GAAP
+- @q2 "__@q2h=line Unmodified Opinion__ on Statutory // Basis of Accounting" | __@q2a* Fairly presented__, // by the state's rules
+text @q3 Adverse here only means __@q3a different rules__
+small PwC's report on the 2025 statutory financial statements
 --- @hw
 # How different? __@ti4 Nobody has to measure it__
 logo new-york-life | pwc
@@ -291,7 +292,7 @@ table On a regulatory basis | For the regulator | For general use
 - @u4 Restriction on Use | Yes | __@u4a* No__
 ```
 
-Here's what general use looks like. New York Life has [g1] [g1a] $259 billion of assets, and these statements follow [ti1] the State of New York's rules, not GAAP. [g2] The cost of selling a policy is [g2a] an expense at once, [g3] and its subsidiaries [g3a] aren't consolidated. [g4] But it publishes them [g4a] for everybody, so a restriction wouldn't work. [tw] Instead, the report from {PwC|P W C} has [ti2] two opinions. [q1] One is adverse, because by GAAP, the statements [q1a] aren't fairly presented. [q2] The other is clean, because by the state's rules, [q2a] they are. [q3] Adverse sounds bad, but here, it only means that [q3a] the rules are different. [hw] How different are they? [ti4] Nobody has to measure it. [i1] The report says that the effects, [i1a] "although not reasonably determinable, [i1b] are presumed to be material." [i2] In the AICPA's sample report, it's "material [i2a] and pervasive," and that's why the opinion is adverse. [no] And with two opinions, [ti3] our two extra sections go away. If only the state read these, the report would have one opinion, and both of those sections. [u1] But for general use, it adds [u1a] an opinion on GAAP, [u2] next to the one on the regulator's rules. [u3] There's [u3a] no Basis of Accounting section, because the adverse opinion already explains it. [u4] And there's [u4a] no restriction.
+Here's what general use looks like. New York Life has [g1] [g1a] $259 billion of assets, and these statements follow [ti1] the State of New York's rules, not GAAP. [g2] The cost of selling a policy is [g2a] an expense at once, [g3] and its subsidiaries [g3a] aren't consolidated. [g4] But it publishes them [g4a] for everybody, so a restriction wouldn't work. [tw] Instead, the report from {PwC|P W C} has [ti2] two opinions. [q1] The first is [q1h] an adverse opinion on GAAP, because by GAAP, the statements [q1a] aren't fairly presented. [q2] The second is [q2h] an unmodified, or clean, opinion on the state's rules, because by those rules, [q2a] they are. [q3] Adverse sounds as if New York Life did something wrong. It didn't. Here, it only means that [q3a] the rules are different. [hw] How different are they? [ti4] Nobody has to measure it. [i1] The report says that the effects, [i1a] "although not reasonably determinable, [i1b] are presumed to be material." [i2] In the AICPA's sample report, it's "material [i2a] and pervasive," and that's why the opinion is adverse. [no] And with two opinions, [ti3] our two extra sections go away. If only the state read these, the report would have one opinion, and both of those sections. [u1] But for general use, it adds [u1a] an opinion on GAAP, [u2] next to the one on the regulator's rules. [u3] There's [u3a] no Basis of Accounting section, because the adverse opinion already explains it. [u4] And there's [u4a] no restriction.
 
 ## When the rules are not GAAP (recap)
 
@@ -310,4 +311,4 @@ So here's what changes when the rules aren't GAAP. [r1] The opinion can be clean
 
 ## Where to go next (outro)
 
-[links] So before you trust a profit, find out which rules it was measured by. [next] In the next video, we'll prepare and compile statements. That's work that gives no assurance at all, and sometimes, there isn't even a report.
+[links] So before you trust a profit, find out which rules it was measured by. [next] In the next video, we'll go back to GAAP, and to a report that covers two years. Each year has its own auditor, and the two don't give the same opinion.

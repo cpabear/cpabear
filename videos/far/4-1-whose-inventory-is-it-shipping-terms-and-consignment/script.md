@@ -11,11 +11,11 @@ links: Inventory: the chapter, practice questions, and simulations
 ## Two questions about inventory (hook)
 
 ```screen
-# Inventory is __@ti1 what a company has to sell__
+# Inventory is __@ti1 goods to sell__
 [left 38]
 image warehouse 1:1 w=500
 [right]
-big @two __@twq Two questions__ at the end of the year
+big @two __@twq Two questions__ at the end of each year
 list plain
 - @who __@w0* Whose is it?__
 - @what And __@c0* what did it cost?__
@@ -33,11 +33,12 @@ logo tjx
 image ship 1:1 w=480
 [right]
 big @own Because it __@own2* already owns them__
+text @mea Title means __@mea2 legal ownership__
 text @rec "TJX records inventory at the time // __@tt=line title transfers__, which is typically at // the time __@shp=line when inventory is shipped__."
 small TJX's Form 10-K for fiscal 2026
 ```
 
-Inventory is [ti1] what a company has to sell, and what it's making to sell. [two] When the year ends, there are [twq] two questions about it. [who] [w0] Whose is it? [what] And [c0] what did it cost? [tjx] Take {TJX|T J X}, the company behind T.J. Maxx and Marshalls. In January 2026, it had [tot2] about $7.3 billion of inventory. [stores] Most of it was in [stc] stores and distribution centers. [way] But [x18] $1.8 billion was [otw] still on the way, and it's in the total, even though it [ti2] hadn't arrived yet. [quo] How can a company count goods [ti3] before they get there? [own] Because it [own2] already owns them. [rec] {TJX|T J X} records inventory when [tt] title transfers, and that's typically [shp] when the goods are shipped. [title] In this video, we'll count [count] one company's goods, and then see who owns what's [buy sell] on a truck, or [consign] on somebody else's shelf. We'll [total] correct the count, and then work out [cost discount] what those goods cost.
+Inventory is the [ti1] goods that a company plans to sell, and the ones that it's still making. [two] When the year ends, there are [twq] two questions about it. [who] [w0] Whose is it? [what] And [c0] what did it cost? [tjx] Take {TJX|T J X}, the company behind T.J. Maxx and Marshalls. In January 2026, it had [tot2] about $7.3 billion of inventory. [stores] Most of it was in [stc] stores and distribution centers. [way] But [x18] $1.8 billion was [otw] still on the way, and it's in the total, even though it [ti2] hadn't arrived yet. [quo] How can a company count goods [ti3] before they get there? [own] Because it [own2] already owns them. Having title to something [mea] means that you're [mea2] the legal owner. [rec] And {TJX|T J X} records inventory when [tt] title transfers, which is typically [shp] when the goods are shipped. [title] In this video, we'll count [count] one company's goods, and then see who owns what's [buy sell] on a truck, or [consign] on somebody else's shelf. We'll [total] correct the count, and then work out [cost discount] what those goods cost.
 
 ## What a count can and cannot see (count)
 
@@ -71,7 +72,7 @@ buckets h=200
   - @ptn Put them __@ptn+0.4* into the count__
 ```
 
-Panda Industries makes tents, so it has [ti1] three kinds of inventory. [raw] Raw materials, like canvas and poles. [wip] Work in process, the tents that are half sewn. [fin] And finished goods, the tents that are ready to sell. [sto] A store just has [mer] merchandise. [night] On December 31, Panda's crew [ti2] counts everything in the warehouse. There are the materials, the tents, [bag] and some sleeping bags. [tt] It comes to $300,000, at cost, and there isn't one mistake in it. [rule] But a count only sees [ti3] what's in the building. [hold] And goods belong to whoever [hol] holds title, which means legal ownership, [wev] wherever they happen to be. [in] So some goods in the building may belong to [in2] somebody else. [tko] Those come out. [out] And some of [out2] Panda's goods may be somewhere else. [ptn] Those go in.
+Panda Industries makes tents, so it has [ti1] three kinds of inventory. [raw] Raw materials, like canvas and poles. [wip] Work in process, the tents that are half sewn. [fin] And finished goods, the tents that are ready to sell. [sto] A store just has [mer] merchandise. [night] On December 31, Panda's crew [ti2] counts everything in the warehouse. There are the materials, the tents, [bag] and some sleeping bags. [tt] It comes to $300,000, at cost, and there isn't one mistake in it. [rule] But a count only sees [ti3] what's in the building. [hold] And goods belong to whoever [hol] holds title, [wev] wherever they happen to be. [in] So some goods in the building may belong to [in2] somebody else. [tko] Those come out. [out] And some of [out2] Panda's goods may be somewhere else. [ptn] Those go in.
 
 ## Goods on their way in (buy)
 
@@ -112,10 +113,11 @@ Start with what's on the road. The shipping papers say FOB, for [ti1] free on bo
 ## Goods on their way out (sell)
 
 ```screen
-# Now the truck __@ti1 is leaving__
+# Now two trucks __@ti1 are leaving__
 [left 38]
 image delivery-truck 1:1 w=480
 [right]
+text @s0 Both trucks left on __@s0b December 30__
 big @s1 Sold, __@sp FOB shipping point__
 text @s1a Title passed at Panda Industries' // own dock: __@s1b the customer's__
 big @s2 Sold, __@sd FOB destination__
@@ -142,7 +144,7 @@ text @tsq "Finished goods inventory includes // __@tsh=line products-in-transit 
 small Tesla's Form 10-K for 2025
 ```
 
-Panda has trucks going out, too. The rule [ti1] stays the same. [s1] It sold some tents [sp] FOB shipping point, and they left on December 30. [s1a] Title passed at Panda's own dock, so they're [s1b] the customer's, and the count is right to leave them out. [s2] Another load left that day, [sd] FOB destination. [s2a] The customer doesn't get title until it arrives, so those tents are [s2b] still Panda's. [cst] They go back in, at [ti2] their cost. [pr] The customer is going to pay [pr2] $22,000. [co] But they cost Panda [co2] $14,000, [ns] and there's no sale yet, so [add] add $14,000. [tes] Tesla is a good example. [tsr] It records a sale [tsd] when the car is delivered. [tsf] So a car that's [ti3] on its way to a buyer [tsg] is still in Tesla's inventory. [tsq] Its finished goods include [tsh] products in transit to customers.
+Panda has trucks [ti1] going out, too. [s0] Two of them left on [s0b] December 30, full of tents for customers. The rule stays the same. [s1] The first load was sold [sp] FOB shipping point. [s1a] So title passed at Panda's own dock, so they're [s1b] the customer's, and the count is right to leave them out. [s2] The second load was sold [sd] FOB destination. [s2a] The customer doesn't get title until it arrives, so those tents are [s2b] still Panda's. [cst] They go back in, at [ti2] their cost. [pr] The customer is going to pay [pr2] $22,000. [co] But they cost Panda [co2] $14,000, [ns] and there's no sale yet, so [add] add $14,000. [tes] Tesla is a good example. [tsr] It records a sale [tsd] when the car is delivered. [tsf] So a car that's [ti3] on its way to a buyer [tsg] is still in Tesla's inventory. [tsq] Its finished goods include [tsh] products in transit to customers.
 
 ## Goods on somebody else's shelf (consign)
 
@@ -199,7 +201,7 @@ text @bait The poles, and the tents sold FOB shipping point, __@bt=yellow change
 journal December 31, Year 1
 - @dr Dr __@dr+0.3 Raw materials inventory__ | 30,000
 - @cr Cr __@cr+0.3 Accounts payable__ | 30,000
-note @why Both sides of the balance sheet go up ;; Panda Industries __@ow owns the canvas__, and __@owe owes for it__.
+note @why Both sides of the balance sheet go up ;; The company __@ow owns the canvas__, and __@owe owes for it__.
 --- @err
 # If the count is wrong, __@ti3 so is the profit__
 table What if... | Inventory | Profit
@@ -215,7 +217,7 @@ table What Panda Industries reports |
 note @e6 The canvas is missing twice ;; __@e6a Not in purchases__, __@e6b and not in ending inventory__: cost of goods sold is right.
 ```
 
-Now correct the count. [b0] It was $300,000. [b1] Take out Kodiak's sleeping bags. [b2] Add the canvas that's coming in, [b3] the tents that are going out FOB destination, [b4] and the tents at the shop. [b5] That's [ti1] $337,000. [bait] The poles, and the tents that went FOB shipping point, [bt] don't change anything. The exam puts them in to tempt you. [ent] And the canvas [ti2] brings a bill with it. If that isn't in the books yet, [dr] debit raw materials, [why] because Panda [ow] owns it now, [cr] and credit accounts payable, because Panda [owe] owes for it. [err] What if nobody had corrected the count? [cg] Any cost that isn't in ending inventory goes to [cg2] cost of goods sold, [ti3] so profit is wrong, too. [e1] Leave out the tents at the shop, [e1b] and inventory is too low. Cost of goods sold is too high, [e1c] and profit is $18,000 too low. [e2] Leave in Kodiak's sleeping bags, [e2b] and it goes the other way. [e2c] Profit is $25,000 too high. [miss] But what if Panda misses the canvas, [ti4] and its bill? [e3] Inventory is $30,000 [e3b] too low, [e4] and so is [e4b] accounts payable. [e5] But profit is [e5b] right. [e6] The canvas isn't [e6a] in purchases, [e6b] and it isn't in ending inventory, so it never touches cost of goods sold.
+Now correct the count. [b0] It was $300,000. [b1] Take out $25,000 for Kodiak's sleeping bags. [b2] Add $30,000 for the canvas that's coming in, [b3] $14,000 for the tents that are going out FOB destination, [b4] and $18,000 for the tents at the shop. [b5] That's [ti1] $337,000. [bait] The poles, and the tents that went FOB shipping point, [bt] don't change anything. The exam gives you goods like those to see if you'll leave them alone. [ent] And the canvas [ti2] brings a bill with it. If Panda hasn't recorded it yet, it makes this entry. [dr] Debit raw materials inventory for $30,000. [cr] And credit accounts payable for $30,000. [why] So both sides of the balance sheet go up. Panda [ow] owns the canvas now, and it [owe] owes the supplier for it. [err] What if nobody had corrected the count? [cg] Any cost that isn't in ending inventory goes to [cg2] cost of goods sold, [ti3] so profit is wrong, too. [e1] Leave out the tents at the shop, [e1b] and inventory is too low. Cost of goods sold is too high, [e1c] and profit is $18,000 too low. [e2] Leave in Kodiak's sleeping bags, [e2b] and it goes the other way. [e2c] Profit is $25,000 too high. [miss] But what if Panda misses the canvas, [ti4] and its bill? [e3] Inventory is $30,000 [e3b] too low, [e4] and so is [e4b] accounts payable. [e5] But profit is [e5b] right. [e6] The canvas isn't [e6a] in purchases, [e6b] and it isn't in ending inventory, so it never touches cost of goods sold.
 
 ## When title is not enough (control)
 
@@ -234,7 +236,7 @@ big @loan This is not a sale. It is __@loan2* a loan__.
 journal December 1, Year 2
 - @j1 Dr __@j1+0.3 Cash__ | 80,000
 - @j2 Cr __@j2+0.3* Liability to buy back the tents__ | 80,000
-note @j3 The tents __@j3b do not move__ in the books ;; They stay in Panda Industries' inventory, at cost.
+note @j3 The tents __@j3b do not move__ in the books ;; They stay in inventory, __@j3c at cost__.
 --- @yend
 # __@ti4 A month later__, it owes a little more
 [left 38]
@@ -255,7 +257,7 @@ cards h=210
 text @one If __@one2=yellow* one fails__, they stay in Panda Industries' inventory
 ```
 
-In two deals, title isn't enough, so ask [ti1] who controls the goods. [rep] In Year 2, on [rp1] December 1, Panda sells tents to a finance company for $80,000. [rp2] But it has to buy them back on March 1, for $83,000. [ye] So whose are they at year-end? [nev2] The finance company has to give them back, so it [nev3] never controls them. [loan] And Panda pays back more than it got, so this is really [loan2] a loan. [lent] So [ti3] there's no revenue. [j1] Debit cash for $80,000, because it came in, [j2] and credit a liability, because it has to go back. [j3] The tents [j3b] don't move in the books. [yend] By year-end, [ti4] a month has gone by. [k2] The liability started at [k80] $80,000. [k2m] The extra $3,000 is interest over 3 months, so December gets [k2n] $1,000, [k2b] and Panda owes [k2c] $81,000. [k1] And the tents are still in its inventory, at the [k1b] $60,000 that they cost. [bill] The other deal is [bh] bill-and-hold. A customer buys tents, and asks Panda to keep them for a while. They're the customer's only if [ti2] four things are true. [t1] There's a real reason, like a shop that isn't finished. [t2] The tents are set aside as the customer's. [t3] They're ready to go. [t4] And Panda can't use them, or send them to anybody else. [one] If [one2] one of those fails, they stay in Panda's inventory.
+In two deals, title isn't enough, so ask [ti1] who controls the goods. [rep] In Year 2, on [rp1] December 1, Panda sells tents to a finance company for $80,000. [rp2] But it has to buy them back on March 1, for $83,000. [ye] So whose are they at year-end? [nev2] The finance company has to give them back, so it [nev3] never controls them. [loan] And Panda pays back more than it got, so this is really [loan2] a loan. [lent] So [ti3] there's no revenue, and no cost of goods sold. [j1] Debit cash for $80,000, because the money came in. [j2] And credit a liability, because the money has to go back. [j3] The tents [j3b] don't move in the books. They stay in Panda's inventory, [j3c] at what they cost. [yend] By year-end, [ti4] a month has gone by. [k2] The liability started at [k80] $80,000. [k2m] The extra $3,000 is interest over 3 months, so December gets [k2n] $1,000, [k2b] and Panda owes [k2c] $81,000. [k1] And the tents are still in its inventory, at the [k1b] $60,000 that they cost. [bill] The other deal is [bh] bill-and-hold. A customer buys tents, and asks Panda to keep them for a while. They're the customer's only if [ti2] four things are true. [t1] There's a real reason, like a shop that isn't finished. [t2] The tents are set aside as the customer's. [t3] They're ready to go. [t4] And Panda can't use them, or send them to anybody else. [one] If [one2] one of those fails, they stay in Panda's inventory.
 
 ## What goes into the cost (cost)
 
@@ -280,13 +282,13 @@ table A tent factory's fixed overhead |
 - @n2 Tents in a normal year | ((@n2b 10,000))
 - @n3 (total) For each tent | ((@n3b $20))
 --- @str
-# A strike __@ti3=yellow does not make each tent cost more__
+# A strike __@ti3=yellow does not make a tent cost $25__
 stack max=200000 The same $200,000, in a year with only __@s8 8,000 tents__
 - @st1 gray 160000 __@st1b $160,000__ ;; Into the tents, // still at __@st20* $20 each__
 - @st2 green 40000 __@st2b $40,000__ ;; An expense // of the year
 ```
 
-So now you know whose goods they are. What did they cost? Cost is what it takes to [ti1] get them ready to sell. [inn] That's [i1] the price, [i1b] less discounts, [i2] the freight to bring them in, [i3] and for a manufacturer, labor and overhead. [exp] What you spend to sell them is an expense right away: [x1] ads and commissions, and [x2] freight to customers. [x3] So is abnormal waste. [nor] Fixed overhead, like the factory's rent, is spread over [ti2] a normal year. [n1] Say it's [n1b] $200,000, [n2] and a normal year is [n2b] 10,000 tents. [n3] That's [n3b] $20 a tent. [str] Then a strike cuts one year to [s8] 8,000 tents. Do they cost $25 each now? [ti3] No. [st1] They still get [st20] $20 each, or [st1b] $160,000. [st2] The other [st2b] $40,000 is an expense of that year.
+So now you know whose goods they are. What did they cost? Cost is what it takes to [ti1] get them ready to sell. [inn] That's [i1] the price, [i1b] less discounts, [i2] the freight to bring them in, [i3] and for a manufacturer, labor and overhead. [exp] What you spend to sell them is an expense right away: [x1] ads and commissions, and [x2] freight to customers. [x3] So is abnormal waste. [nor] Fixed overhead, like the factory's rent, is spread over [ti2] a normal year. [n1] Say it's [n1b] $200,000, [n2] and a normal year is [n2b] 10,000 tents. [n3] That's [n3b] $20 a tent. [str] Then a strike cuts one year to [s8] 8,000 tents. $200,000 over 8,000 tents would be $25 each. [ti3] But you don't do that. [st1] They still get [st20] $20 each, or [st1b] $160,000. [st2] The other [st2b] $40,000 is an expense of that year.
 
 ## If you miss the discount (discount)
 
@@ -315,7 +317,7 @@ journal
 note @l4 The $1,000 is __@l4x* an expense__ ;; It is the cost of __@l5 paying late__, not of the canvas.
 ```
 
-Last, the discount. A supplier may offer one for [ti1] paying early. [trm] {2/10, n/30|two ten, net thirty} means [tw] 2% off if you pay within 10 days, [th] or the full price within 30. [fif] Panda buys [fif2] $50,000 of canvas on those terms, and there are [met] two ways to [ti2] record it. [g0] The gross method starts at [g0b] $50,000. The net method starts at [g0c] $49,000, as if Panda will pay on time. [g1] If it does, [g1b] the gross method takes the discount off the cost, [g1c] and the net method is already there. [g2] If it pays late, [g2b] gross stays at $50,000, [g2c] and net stays at $49,000. [lat] So under the net method, where does the other $1,000 go? Say that Panda [ti3] pays on day 25. [l1] Debit the payable for $49,000. [l2] Debit purchase discounts lost for $1,000. [l3] And credit cash for the full $50,000. [l4] That $1,000 is [l4x] an expense, because it's the cost of [l5] paying late.
+Last, the discount. A supplier may offer one for [ti1] paying early. [trm] {2/10, n/30|two ten, net thirty} means [tw] 2% off if you pay within 10 days, [th] or the full price within 30. [fif] Panda buys [fif2] $50,000 of canvas on those terms. [met] There are two ways to [ti2] record it. [g0] The gross method starts at [g0b] $50,000. The net method starts at [g0c] $49,000, as if Panda will pay on time. [g1] If it does, [g1b] the gross method takes the discount off the cost, [g1c] and the net method is already there. [g2] If it pays late, [g2b] gross stays at $50,000, [g2c] and net stays at $49,000. [lat] So under the net method, where does the other $1,000 go? Say that Panda [ti3] pays on day 25. [l1] Debit the payable for $49,000. [l2] Debit purchase discounts lost for $1,000. [l3] And credit cash for the full $50,000. [l4] That $1,000 is [l4x] an expense, because it's the cost of [l5] paying late.
 
 ## The whole thing on one screen (recap)
 

@@ -1,212 +1,261 @@
 ---
 number: 6.11
 title: How much working capital // is enough?
-subtitle: Conservative, matching, and aggressive strategies, plus cash management
+subtitle: Three ways to run it, and a tool for cash, receivables, and inventory
 bear: piggy
 voice: Boyd
 spoken: shine
+links: Working Capital Management, // and Managing Receivables, Inventory, // and Payables: the chapters, practice questions, and a simulation
 ---
 
-## The liquidity versus profitability trade-off (hook)
+## Too little, or too much (hook)
 
 ```screen
-# Working capital is a __@ti1 risk-return trade-off__
-[left 40]
-image working-capital-pipes 1:1 w=480
+# __@t1 Working capital__ pays for the day to day
+[left 38]
+image camp-gear 1:1 w=480
 [right]
-big @one Hold too much cash and stock, // and __@one2* returns drag__
 list plain
-- @a1 Hold too little, and __@a1a=yellow cash runs dry__
-- @a2 Three strategies set the mix: // __@a2a* conservative__, __@a2b* matching__, __@a2c* aggressive__
-- @a3 Smart __@a3a* cash management__ puts // idle balances to work safely
---- @far
-# Where FAR stops, and __@ti2 BAR manages the cash__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Measures working capital and // current ratio at year-end
-- @b1 ![piggybank] BAR
-  - @b2 Compares __@b3* financing policies__ // and prices __@b4* float and sweep__ tools
+- @a0 __@a0b Panda Industries__ sells camping gear
+- @a1 __@a1b Cash__, in the bank
+- @a2 __@a2b Receivables__: customers will pay soon
+- @a3 __@a3b Inventory__: tents that will sell soon
+- @a4 Less __@a4b=yellow the bills that are due soon__
+--- @tm
+# Is the cupboard __@t2 full, or bare__?
+[left 38]
+image bare-or-full-pantry 1:1 w=480
+[right]
+list plain
+- @b1 Too little: one bad month, // and __@b1b=yellow you can't pay a bill__
+- @b2 Too much: all that money // __@b2b=yellow earns very little__
 ```
 
-Cash sitting in a checking account earns nothing, yet running short of cash can stall a profitable company overnight. [ti1] Working capital management lives right on that risk-return trade-off. [one] Hold too much cash and inventory, and [one2] returns drag. [a1] Hold too little, and [a1a] you risk stockouts or missed bills. [a2] Companies choose among three financing policies: [a2a] conservative, [a2b] matching, or [a2c] aggressive, [a3] and then use [a3a] cash management tools to keep every spare dollar productive. [far] In FAR, [f1] [f2] you calculate working capital and the current ratio from a balance sheet. [b1] In [ti2] BAR, [b2] you compare how [b3] working capital strategies move return on equity and covenant headroom, and price [b4] lockboxes, float, and bank sweeps. [title] In this video, we'll compare [three risks] all three strategies on one balance sheet at Panda Industries and weigh four risks of going aggressive, price [lockbox] a lockbox system, compute [float] net float, contrast [sweeps] concentration banking with zero-balance accounts, and pick [invest] safe short-term investments by after-tax yield.
+How much working capital does a company need? [t1] Working capital is the money that it runs on from day to day. [a0] Take [a0b] Panda Industries, which sells tents and camping gear. It has [a1] [a1b] cash in the bank, [a2] [a2b] receivables that customers will pay soon, [a3] and [a3b] inventory that it will sell soon. [a4] Take away [a4b] the bills that are due soon, and that's working capital. [tm] It's a bit like a cupboard at home. Is it [t2] full, or is it bare? [b1] If you keep too little, then after one bad month, [b1b] you can't pay a bill. [b2] If you keep too much, it's safe, but all that money [b2b] earns very little. [title] In this video, we'll split working capital into [two] two kinds, and compare [ways results] three ways to pay for it. We'll see [risks] what can go wrong. And then we'll take one tool for each part of it: [lock] a faster way to get your cash, [factor] what it costs to sell your receivables, and [abc] which inventory to watch. And we'll see [spare] where the spare cash goes.
 
-## Three strategies on one balance sheet (three)
+## Two kinds of working capital (two)
 
 ```screen
-# Panda Industries faces a __@ti1 $4,000,000 seasonal peak__
-columns h=420 $M stacked
-- (legend) gray Permanent current assets
-- (legend) green Seasonal current assets
-- @q1 Q1 | 10 | 0
-- @q2 Q2 | 10 | 2
-- @q3 Q3 (peak) | 10 | 4
-- @q4 Q4 | 10 | 2
-text @q5 Fixed assets $10M, payables $4M, equity $10M, EBIT $3M, 25% tax // Long-term debt __@r1 8%__, short-term line __@r2 6%__, Treasury bills __@r3 4%__
---- @strat
-# How each policy funds __@ti2 the seasonal peak__
-cards h=185
-- @s1 ![bank] __@s1+0.2* Conservative__ ;; Long-term funds cover // permanent + peak; // park idle cash in T-bills
-- @s2 ![scale] __@s2+0.2* Matching__ ;; Long-term for permanent; // short-term for seasonal // Paid to $0 in Q1
-- @s3 ![tilted-scale] __@s3+0.2* Aggressive__ ;; Cuts current assets $2M; // funds $3M permanent // with short-term debt
---- @nums
-# Annual averages: __@ti3 higher ROE__, __@ti4 thinner cushion__
+# Some of it is __@t1 always there__. Some is __@t2 seasonal__
+columns h=420 $ stacked
+- (legend) gray Always there
+- (legend) green Seasonal
+- @q1 First quarter | 10000000
+- @q2 Second | 10000000 | 2000000
+- @q3 Third | 10000000 | 4000000
+- @q4 Fourth | 10000000 | 2000000
+text @q5 Always there: __@q6* permanent current assets__
+--- @bo
+# Two ways __@t3 to borrow for it__
+buckets h=230
+- @l1 ![hourglass] __@l1b* Long-term__ loan
+  - @l2 Interest of __@l2b=yellow 8%__
+  - @l3 __@l3b Nothing to renew__ for years
+- @s1 ![loan] __@s1b* Short-term__ loan
+  - @s2 Interest of __@s2b 6%__
+  - @s3 You have to __@s3b=yellow pay it back soon__
+```
+
+Start with the current assets. [t1] Some of them are always there. Even in [q1] its slowest quarter, Panda needs 10 million dollars of them. There are some tents on the shelf, and some customers who haven't paid yet. [q5] Those are called [q6] permanent current assets. And [t2] some are seasonal. Panda gets ready for the holidays, so it adds [q2] two million dollars in the second quarter, and [q3] four million in the third. [q4] Then it sells the tents, and the money comes back. [bo] So where does the money come from? There are [t3] two ways to borrow it. [l1] A [l1b] long-term loan [l2] costs Panda [l2b] 8%, [l3] but there's [l3b] nothing to renew for years. [s1] A [s1b] short-term loan [s2] is cheaper, at [s2b] 6%, [s3] but you have to [s3b] pay it back soon, or ask the bank for another one.
+
+## Three ways to pay for it (ways)
+
+```screen
+# Three strategies: __@t1 which loan pays for what?__
+table Strategy | Always there | Seasonal
+- @c1 __@c1b* Conservative__ | Long-term | __@c2b Long-term, too__
+- @m1 __@m1b* Matching__ | Long-term | __@m2b Short-term__
+- @g1 __@g1b* Aggressive__ | __@g2b=yellow Partly short-term__ | Short-term
+--- @ch
+# Who is __@t2=yellow never out of short-term debt__?
+chart h=470 x=1..4 y=0..8000000:2000000 $ xt="1 First quarter, 2 Second, 3 Third, 4 Fourth"
+- @k1 line gray 1,0 2,0 3,0 4,0 at=3.3,700000 ;; Conservative
+- @k2 line dark 1,0 2,2000000 3,4000000 4,2000000 at=2.35,1700000 ;; Matching
+- @k3 line green 1,3000000 2,5000000 3,7000000 4,5000000 at=1.2,5600000 ;; Aggressive
+- @k4 (ring) dot green 1,3000000 at=1.08,2200000 ;; $3,000,000
+```
+
+That gives Panda [t1] three strategies. [c1] The [c1b] conservative one is the careful one. It uses long-term loans for what's always there, and [c2b] for the season, too. When the season's over, the spare money sits in Treasury bills. [m1] Then there's [m1b] matching. You match the loan to what it pays for. Long-term loans pay for what's always there, and [m2b] short-term loans pay for the season. [g1] And the [g1b] aggressive one goes further. It keeps less cash and fewer tents, and it uses [g2b] short-term loans even for part of what's always there. [ch] Look at how much each one borrows short term. [k1] The conservative plan borrows nothing. [k2] Under matching, it goes up for the season, and then back down to zero, because the tents sell and pay off the loan. [k3] But the aggressive plan is higher all year. [t2] It never gets to zero. [k4] Even in the slowest quarter, it still owes three million dollars.
+
+## What each one earns (results)
+
+```screen
+# More return, and __@t1=yellow less safety__
 table Panda Industries | Conservative | Matching | Aggressive
-- @m1 Current assets | $14.0M | $12.0M | $10.0M
-- @m2 Short-term debt | $0 | $2.0M | __@st3=yellow $5.0M__
-- @m3 Long-term debt | $10.0M | $6.0M | $1.0M
-- @m4 Current ratio | ((@cr1=black 3.50)) | 2.00 | ((@cr3=yellow 1.11))
-- @m5 Net interest | $720,000 | $600,000 | ((@ni3 $380,000))
-- (total) @m6 Return on equity | ((@re1=black 17.1%)) | 18.0% | ((@re3 19.7%))
---- @int
-# Where the __@ti5 $340,000 interest savings__ comes from
-bridge h=440 $k
-- @b1 (start) Conservative net int. | 720
-- @b2 gray Move to Matching | -120
-- @b3 green Leaner assets ($2M × 8%) | -160
-- @b4 green Cheaper ST rate ($3M × 2%) | -60
-- @b5 (total) Aggressive net int. | 380
-```
-
-Watch all three strategies on one balance sheet at Panda Industries. [q1] [q2] [q3] [q4] Panda holds $10,000,000 of permanent current assets all year, plus seasonal inventory and receivables climbing from zero in Q1 to [ti1] a $4,000,000 peak in Q3, averaging $2,000,000. [q5] All three plans share $10,000,000 of fixed assets, $4,000,000 of payables, $10,000,000 of equity, $3,000,000 of EBIT, and a 25% tax rate. Long-term debt costs [r1] 8%, short-term borrowing costs [r2] 6%, and Treasury bills earn [r3] 4%. [strat] See how each policy funds [ti2] the seasonal peak. [s1] Conservative borrows long-term for the full $4,000,000 peak and parks unused cash in 4% T-bills between peaks. [s2] Matching funds permanent assets long-term and draws short-term debt only for seasonal needs, paying it to zero every Q1. [s3] Aggressive trims permanent current assets to $8,000,000 and funds $3,000,000 of permanent assets with rolled-over short-term debt. [nums] Look at the annual averages. [m1] Current assets drop from $14 million to $10 million. [m2] [m3] Short-term debt rises from zero to [st3] $5 million as long-term debt falls from $10 million to $1 million. [m4] The current ratio falls from [cr1] 3.50 to [cr3] 1.11, [ti4] a thin safety cushion. [m5] Yet net interest drops from $720,000 to [ni3] $380,000, [m6] lifting [ti3] ROE from [re1] 17.1% to [re3] 19.7%. [int] Trace [ti5] that interest bridge step by step: [b1] conservative pays $800,000 minus $80,000 T-bill interest, or $720,000; [b2] matching saves $120,000; [b3] aggressive saves $160,000 by holding $2,000,000 fewer assets at 8%, [b4] plus $60,000 by paying 6% instead of 8% on $3,000,000, [b5] landing at $380,000.
-
-## Four risks of going aggressive (risks)
-
-```screen
-# Financial risks: __@ti1 refinancing__ and __@ti2 rate hikes__
-buckets h=190
-- @k1 ![bank] __@k1a* Refinancing risk__
-  - @k2 Still owes __@k2a=yellow $3M at Q1 low__ // tied up in permanent assets
-  - @k3 Cannot pass a bank's // __@k3a* clean-up period__ ($0 balance)
-- @k4 ![trend] __@k4a* Interest rate risk__
-  - @k5 +3% short-term rate adds // __@k5a=yellow $150k__ interest (-$112.5k NI)
-  - @k6 Conservative plan is // __@k6a* completely untouched__
---- @ops
-# Operating and __@ti3 covenant__ risks
-buckets h=190
-- @o1 ![warehouse] __@o1a* Operating risk__
-  - @o2 Thin safety stock means // __@o2a=yellow stockouts__ in a busy quarter
-  - @o3 Losing just __@o3a=yellow 3% of sales__ // erases the $165k after-tax gain
-- @o4 ![contract] __@o4a* Covenant risk__
-  - @o5 Current ratio of __@o5a=yellow 1.11__ // breaches a 1.50 minimum
-  - @o6 Matching (2.00) and // Conservative (3.50) clear easily
---- @curve
-# Watch out for an __@ti4=yellow* inverted yield curve__
-[left 40]
-image scale 1:1 w=450
-[right]
-big @v1 Normal curve: short-term (6%) < long-term (8%)
-list plain
-- @v2 Aggressive relies on cheaper // short-term borrowing for part of its gain
-- @v3 If the curve inverts (ST > LT), // short-term debt raises __@v3a=yellow* cost AND risk__
-- @v4 Only holding leaner current assets // still helps when rates invert
-```
-
-On the exam, never praise the aggressive plan without naming the four risks behind its extra return. First, look at the two financing risks: [ti1] refinancing and [ti2] rate hikes. [k1] Under [k1a] refinancing risk, [k2] Panda still owes [k2a] $3,000,000 at its quiet Q1 low, tied up in permanent inventory and receivables that won't liquidate. [k3] It cannot satisfy a bank's annual [k3a] clean-up period requiring a zero balance, and if credit tightens, Panda has to scramble for cash. [k4] Under [k4a] interest rate risk, [k5] a 3-point spike in short-term rates adds [k5a] $150,000 of interest, cutting aggressive net income by $112,500, [k6] while conservative stays [k6a] untouched. [ops] Now check the operating and [ti3] covenant risks. [o1] Under [o1a] operating risk, [o2] lean safety stock invites [o2a] stockouts; [o3] at a 20% contribution margin, losing just [o3a] 3% of sales wipes out the entire $165,000 after-tax advantage over matching. [o4] Under [o4a] covenant risk, [o5] a [o5a] 1.11 current ratio immediately violates a 1.50 loan covenant, [o6] while matching and conservative clear easily. [curve] And catch one favorite exam twist: [ti4] an inverted yield curve. [v1] Normally short-term rates sit below long-term rates. [v2] [v3] If short-term rates climb above long-term rates, financing permanent assets short-term raises [v3a] both interest cost and risk. [v4] Only holding fewer current assets keeps helping when rates invert.
-
-## Float and pricing a lockbox system (lockbox)
-
-```screen
-# Three parts of __@ti1 collection float__
-svg h=320
-<trail y="155" stops="p1 220, p2 790, p3 1360" />
-<g data-at="p1"><icon name="mail" x="220" y="66" size="50" class="green" /><text x="220" y="224" text-anchor="middle" class="sm" font-weight="500">1. Mail time<tspan x="220" dy="42">(lockbox cuts this)</tspan></text></g>
-<g data-at="p2"><icon name="inbox" x="790" y="66" size="50" class="green" /><text x="790" y="224" text-anchor="middle" class="sm" font-weight="500">2. Office processing<tspan x="790" dy="42">(lockbox eliminates)</tspan></text></g>
-<g data-at="p3"><icon name="landmark" x="1360" y="66" size="50" /><text x="1360" y="224" text-anchor="middle" class="sm">3. Bank clearing<tspan x="1360" dy="42">(usually unchanged)</tspan></text></g>
---- @price
-# Does Panda Industries' __@ti2 lockbox__ pay for itself?
-table Panda Industries ($100k/day, 50 checks/day) | Annual amount
-- @l1 Cash freed: 2.5 days × $100,000 | $250,000
-- @l2 Value of cash freed at 6% | ((@b1 +$15,000))
-- @l3 Per-check fees (18,250 × $0.30) | ($5,475)
-- @l4 Fixed annual bank fee | ($6,000)
-- (total) @l5 __@l5a=arrow Net annual benefit__ | ((@net +$3,525))
---- @be
-# Check the __@ti3 break-even__ days saved
-[left 40]
-image postbox 1:1 w=450
-[right]
-eq @e1 $11,475 fees ÷ ($100,000 × 6%) | @e2 = ((@e2a 1.9 days))
-list plain
-- @e3 Freed cash ($250k) happens __@e3a* once__; // annual benefit is the __@e3b* $15k earned__
-- @e4 Bank estimates 2.5 days saved, // leaving comfortable safety margin
-```
-
-Whatever policy you pick, cash management speeds collections and pools idle balances. Start with [ti1] collection float: the days from a customer mailing a check until usable funds sit in your bank account. It has three pieces: [p1] mail time, [p2] processing time inside your own office, [p3] and bank clearing time. A lockbox is a post office box near customers that your bank empties several times a day, cutting mail time and eliminating office processing time while leaving bank clearing unchanged. [price] Now price [ti2] Panda Industries' lockbox. Panda collects $100,000 a day across fifty checks, and the bank estimates a lockbox saves 2.5 days. [l1] Multiplying 2.5 days by $100,000 frees $250,000 of cash. [l2] At a 6% annual rate, that freed cash saves or earns [b1] $15,000 a year. [l3] Subtract the bank's fees: fifty checks times 365 days is 18,250 checks at 30 cents, $5,475, [l4] plus $6,000 fixed, or $11,475 total. [l5] [l5a] The net annual benefit is [net] $3,525. [be] Look at the two quick checks before you move on: [e1] divide $11,475 of fees by $6,000 per day saved [e2] for a [ti3] break-even of [e2a] 1.9 days. [e3] And never subtract annual fees from the $250,000 freed: cash is freed [e3a] once, so compare fees to the [e3b] $15,000 earned each year. [e4] At 2.5 days expected, Panda has clear room for error.
-
-## Disbursement float and net float (float)
-
-```screen
-# Net float = __@ti1* Disbursement__ minus __@ti2* Collection__
+- @i1 Interest for the year | @i2 $720,000 | @i3 $600,000 | @i4 __@i4b* $380,000__
+- @r1 Return on equity | @r2 17.1% | @r3 18.0% | @r4 __@r4b* 19.7%__
+- @u1 Current ratio | @u2 __@u2b* 3.50__ | @u3 2.00 | @u4 __@u4b=yellow 1.11__
+--- @wh
+# Where does __@t2 the saving of $340,000__ come from?
 bridge h=440 $
-- @b1 (start) Book balance | 400,000
-- @b2 green + Disbursement float (5 × $150k) | +750,000
-- @b3 gray - Collection float (3 × $180k) | -540,000
-- @b4 (total) Available bank balance | 610,000
---- @trap
-# Two float traps the exam __@ti3 loves to test__
-[left 40]
-image check 1:1 w=450
+- @b1 (start) Conservative | 720000
+- @b2 green Matching: // __@b2b no idle money__ | -120000
+- @b3 green Holds fewer // tents and less cash | -160000
+- @b4 green Borrows at 6%, // not at 8% | -60000
+- @b5 (total) Aggressive | 380000
+```
+
+So which one is best? Everything else is the same, so look at [i1] the interest. The conservative plan pays [i2] 720,000 dollars for the year. Matching pays [i3] 600,000. And the aggressive plan pays only [i4] [i4b] 380,000. [r1] So its return on equity is the highest. It goes from [r2] 17.1% [r3] to 18 [r4] to [r4b] 19.7%. [u1] But now look at the current ratio. That's current assets divided by current liabilities. It goes the other way, from [u2] [u2b] 3.5, [u3] to 2, [u4] to only [u4b] 1.11. So you get more return, and [t1] less safety. [wh] Where does [t2] that saving come from? [b1] Start with the conservative plan. [b2] Matching saves 120,000, because it doesn't pay for [b2b] money that sits idle. [b3] The aggressive plan then holds two million dollars less in tents and cash, and at 8%, that saves 160,000. [b4] And it pays 6% instead of 8% on three million dollars. That's 60,000 more. [b5] And there's our 380,000.
+
+## What can go wrong (risks)
+
+```screen
+# An aggressive plan has __@t1=yellow four risks__
+[left 38]
+image thin-ice-skater 1:1 w=480
 [right]
 list plain
-- @t1 __@t1a* Mail time stays out__ of net float // (checks are in neither balance yet)
-- @t2 Positive net float means // __@t2a* bank balance exceeds books__ // ($610k vs. $400k = +$210k)
-- @t3 __@t3a=yellow* Check kiting__ (shifting checks // between banks) is bank fraud
+- @a1 __@a1b Refinancing__: the bank says no
+- @a2 __@a2b Interest rates__: they go up
+- @a3 __@a3b Lost sales__: the shelf is empty
+- @a4 __@a4b Covenants__: __@a4c=yellow a ratio gets too low__
+--- @nu
+# What would __@t2 each one cost__ Panda Industries?
+table | The numbers | The damage
+- @n1 Rates go up 3 points | @n2 3% × $5,000,000 | @n3 __@n3b=yellow $150,000 more interest__
+- @n4 The shelf is empty | @n5 3% of sales lost | @n6 __@n6b=yellow The extra profit is gone__
+- @n7 The bank wants a ratio of 1.5 | @n8 It has 1.11 | @n9 __@n9b=yellow It breaks the agreement__
 ```
 
-Float works in reverse when you write checks. A check leaves your books immediately, yet money stays in your bank account until the check clears. That gap is disbursement float. Net float puts both sides together: [ti1] disbursement float minus [ti2] collection float at the bank, which equals available bank balance minus book balance. Follow Grizzly Inc. [b1] Its book cash balance is $400,000. [b2] It writes $150,000 of checks daily taking five days to clear, adding $750,000 of disbursement float to the bank balance. [b3] It deposits $180,000 of customer checks daily taking three days to become available, subtracting $540,000 of collection float. [b4] Net float is plus $210,000, so the bank shows $610,000 available. [trap] Catch [ti3] two classic float traps. [t1] If the problem also mentions four days of mail time before Grizzly receives customer checks, [t1a] leave mail time out of net float: those checks haven't hit the books or the bank yet. [t2] Positive net float always means the [t2a] available bank balance exceeds the book balance. [t3] And moving checks between two bank accounts to manufacture fake cash is [t3a] check kiting, a form of bank fraud.
+An aggressive plan has [t1] four risks, and you should be able to name them. [a1] The first is [a1b] refinancing. Panda keeps asking for a new short-term loan, and one day, the bank says no. [a2] The second is [a2b] interest rates. They could go up before the next loan. [a3] The third is [a3b] lost sales. A customer wants a tent, and the shelf is empty. [a4] And the fourth is [a4b] covenants. Those are the promises in a loan agreement, and one of them is often [a4c] a minimum current ratio. [nu] So [t2] what would that cost? [n1] Say that short-term rates go up by 3 points. [n2] Panda has five million dollars of short-term debt on average, [n3] so that's [n3b] 150,000 dollars more interest a year. [n4] Say that the shelves are empty too often. [n5] If Panda loses just 3% of its sales, [n6] [n6b] the extra profit over matching is gone. [n7] And say that the bank wants a current ratio of at least 1.5. [n8] Panda has 1.11, [n9] so [n9b] it breaks the agreement.
 
-## Cash sweeps and zero-balance accounts (sweeps)
+## Cash: get it sooner (lock)
 
 ```screen
-# Pool idle cash on __@ti1 both sides__ of the bank
-buckets h=190
-- @c1 ![coins] __@c1a* Concentration banking__ (inflows)
-  - @c2 Daily sweeps from regional // banks into __@c2a* one master account__
-  - @c3 Panda Industries frees $500k // × 4% T-bills = __@c3a* $20,000/yr__
-- @z1 ![wallet] __@z1a* Zero-balance accounts__ (ZBA)
-  - @z2 Payroll & division accounts // stay at __@z2a* $0__, funded daily
-  - @z3 Kodiak Partners frees $300k // × 4% - $3k fee = __@z3a* $9,000/yr__
+# __@t1 A check__ takes five days to become cash
+svg h=470
+<trail y="280" stops="p1 220, p2 790, p3 1360" />
+<g data-at="p1"><picture name="postbox" x="220" y="235" width="230" height="230" /></g><text data-at="p1" data-fx="fade" x="220" y="350" text-anchor="middle" font-weight="500">In the mail</text>
+<g data-at="p2"><picture name="office" x="790" y="235" width="200" height="230" /></g><text data-at="p2" data-fx="fade" x="790" y="350" text-anchor="middle" font-weight="500">At the office</text>
+<g data-at="p3"><picture name="bank" x="1360" y="235" width="230" height="220" /></g><text data-at="p3" data-fx="fade" x="1360" y="350" text-anchor="middle" font-weight="500">Clearing at the bank</text>
+<text data-at="p4!" data-fx="fade" x="790" y="440" text-anchor="middle" hl="p4+0.2">This time is called float</text>
+--- @lb
+# __@t0 A lockbox__ makes it shorter
+[left 38]
+image public-mail-slot 1:1 w=480
+[right]
+list plain
+- @x0 A mailbox near your customers, // and __@x0b the bank empties it__
+- @x1 Time in the mail: __@x1b* shorter__
+- @x2 Time at the office: __@x2b* gone__
+- @x3 Time at the bank: __@x3b the same__
+--- @pr
+# Does __@t2 a lockbox__ pay for itself?
+table Panda Industries | Each year
+- @l1 2.5 days × $100,000 = __@l1b $250,000__ of cash | @l2 once
+- @l3 Saved on that cash: $250,000 × 6% | ((@l4 $15,000))
+- @l5 The bank's fees | @l6 ($11,475)
+- (total) What Panda gains | ((@l7 $3,525))
+text @l8 Don't take __@l8b=yellow yearly fees__ from cash that comes only once
 ```
 
-Once cash hits the banking system, stop idle balances from sitting scattered across regional branches. [ti1] Two sweep tools cover inflows and outflows. [c1] [c1a] Concentration banking handles collections: [c2] automated daily transfers sweep deposits from local banks into [c2a] one central master account. [c3] At Panda Industries, pulling four regional balances down from $600,000 to $100,000 frees $500,000, earning [c3a] $20,000 a year at 4% while giving the treasurer one balance to invest or borrow against. [z1] [z1a] Zero-balance accounts, or {ZBAs|Z B A's}, handle disbursements: [z2] payroll and division checking accounts sit at [z2a] zero, and each day the bank transfers exact cash from the master account to cover presented checks. [z3] At Kodiak Partners, freeing $300,000 across five accounts earns $12,000 at 4% minus a $3,000 bank fee, netting [z3a] $9,000 a year while each division keeps its own clean records.
+Now, here's a tool for each part. First, cash. Many customers still pay by [t1] check, and a check takes time. [p1] It sits in the mail. [p2] Then it sits at Panda's office until somebody opens it. [p3] And then the bank has to clear it. That's five days in all. [p4] This time is called float. [lb] [t0] A lockbox makes it shorter. [x0] It's a mailbox close to your customers, and [x0b] the bank empties it. [x1] So the time in the mail is [x1b] shorter. [x2] The time at the office is [x2b] gone. [x3] The time at the bank is [x3b] the same. [pr] Is [t2] a lockbox worth its fee? Say it saves two and a half days. [l1] Panda gets 100,000 dollars a day, so it has [l1b] 250,000 dollars sooner. [l2] That happens once. [l3] But at 6% interest, having that cash saves [l4] 15,000 dollars every year. [l5] The bank's fees are [l6] 11,475, so Panda gains [l7] 3,525 a year. [l8] And there's a trap here. Don't take [l8b] the yearly fees away from the 250,000. Compare them with the 15,000.
 
-## Short-term investments and after-tax yields (invest)
+## Receivables: sell them (factor)
 
 ```screen
-# Short-term cash: __@ti1* safety and liquidity first__
-[left 40]
-image cash-chest 1:1 w=450
+# __@t1 Factoring__ means selling your receivables
+[left 38]
+image note-for-cash 1:1 w=480
 [right]
-list ticks
-- (v@ok) __@ok2* Pick:__ T-bills, commercial paper, // money market funds, negotiable CDs
-- (x@no) __@no2=yellow Avoid:__ 10-yr Treasury bonds, // high-yield funds, common stock
---- @tax
-# Compare taxable vs. municipal yields __@ti2 after tax__
-[left 40]
-image calculator-tape 1:1 w=450
+list plain
+- @a1 The buyer is called __@a1b* a factor__
+- @a2 It pays most of the money __@a2b now__
+- @a3 Then __@a3b it collects__ from the customers
+- @a4 Without recourse: a customer doesn't pay? // __@a4b* The factor loses__, not you
+--- @co
+# What does it __@t2 cost in a year__?
+table Panda Industries | Each year
+- @f1 The fee: __@f1b 1.5%__ × __@f1c $36,500,000__ | @f2 $547,500
+- @f3 Interest: 10% × $4,050,000 | @f4 $405,000
+- @f5 No credit department to pay | @f6 __@f6b* ($200,000)__
+- @f7 No bad debts | @f8 __@f8b* ($365,000)__
+- (total) The real cost | ((@f9 $387,500))
+--- @ra
+# Turn it into __@t3 a yearly rate__
+[left 38]
+image calculator-tape 1:1 w=480
 [right]
-eq @e1 After-tax yield = Taxable × (1 - t)
-eq @e2 Taxable-equiv. = Tax-exempt ÷ (1 - t)
-text @e3 Municipal interest is __@e3a* federal tax-exempt__, // so compare both on one after-tax basis
+eq @g1 $387,500 | @g2 ÷ $4,050,000 | @g3 = ((@g3b 9.57%))
+list plain
+- @g4 Without the two savings, // it looks like __@g5=yellow 23.52%__
+--- @bk
+# Would __@t4 a bank loan__ cost less?
+[left 52]
+list plain
+- @h0 The bank charges __@h0b 6%__
+- @h1 But __@h1b=yellow 10% of the loan__ stays in the bank
+- @h2 So Panda can use only __@h2b 90%__
+eq @h3 6% ÷ 90% | @h4 = ((@h4b 6.67%))
+[right]
+columns h=380 %
+- @j1 gray Factoring | 9.57%
+- @j2 green Bank loan | 6.67%
 ```
 
-Finally, where do you park surplus cash needed in four months for seasonal inventory? [ti1] Safety and liquidity always outrank yield, because the cash must be there on time. [ok] Choose [ok2] Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit. [no] [no2] Reject 10-year Treasury bonds, whose prices swing when interest rates move, along with high-yield bond funds and common stock. [tax] And because short-term instruments are taxed differently, compare their returns [ti2] after tax. [e3] Interest on most municipal securities is [e3a] exempt from federal income tax, while commercial paper and CDs are taxable. [e1] Either multiply the taxable yield by one minus the tax rate, [e2] or divide the tax-exempt yield by one minus the tax rate to put both on an apples-to-apples footing.
+Next, receivables. You don't have to wait for your customers. You can sell what they owe you. That's called [t1] factoring, [a1] and the buyer is [a1b] a factor. [a2] It pays you most of the money [a2b] now, [a3] and then [a3b] it collects from your customers. [a4] If you sell without recourse, and a customer never pays, [a4b] the factor loses, not you. [co] So what does that [t2] cost? [f1] The factor charges a fee on everything that it buys in the year. That's [f1b] one and a half percent of [f1c] 36.5 million dollars, or [f2] 547,500. [f3] It also charges interest on the money that it pays early. That's 10% of 4,050,000, or [f4] 405,000. But Panda saves something, too. [f5] The factor checks the customers, so Panda saves [f6] [f6b] 200,000 on its credit department. [f7] And it has no more bad debts, so that's [f8] [f8b] 365,000. [f9] The real cost is 387,500 dollars. [ra] Now make it [t3] a yearly rate. [g1] Take that cost, [g2] and divide it by the money that Panda can use, 4,050,000. [g3] That's [g3b] 9.57%. [g4] Don't forget those two savings. Without them, it looks like [g5] 23.52%. [bk] Now, would [t4] a bank loan cost less? [h0] The bank charges [h0b] 6%, [h1] but [h1b] 10% of the loan has to stay in the bank. [h2] So Panda pays for the whole loan, and it can use only [h2b] 90% of it. [h3] Divide 6% by 90%, and [h4] that's [h4b] 6.67%. [j1] So factoring costs more, [j2] and the bank loan is cheaper.
+
+## Inventory: watch the right things (abc)
+
+```screen
+# Which one should Panda __@t1 watch more closely__?
+buckets h=230
+- @a1 ![tagged-tents] A tent
+  - @a2 $25 × 40,000 a year
+  - @a3 __@a3b* $1,000,000__
+- @b1 ![kayak-worth-more] A kayak
+  - @b2 $400 × 500 a year
+  - @b3 __@b3b $200,000__
+--- @cl
+# __@t2 ABC analysis__ puts every item in a class
+table Class | How many items | How much money | So
+- @c1 __@c1b* A__ | @c2 A few | @c3 Most of it | @c4 __@c4b Count them often__
+- @d1 __@d1b* B__ | @d2 Some | @d3 Some | @d4 In between
+- @e1 __@e1b* C__ | @e2 Most, like stakes | @e3 Very little | @e4 __@e4b Keep extra, and relax__
+```
+
+And then there's inventory. Panda sells thousands of things, and nobody can watch them all. So [t1] which ones matter? [a1] A tent costs Panda 25 dollars. [b1] A kayak costs 400. You'd think that it's the kayak. But look at how many it sells. [a2] It sells 40,000 tents a year, [a3] and that's [a3b] a million dollars. [b2] It only sells 500 kayaks, [b3] and that's [b3b] 200,000. So watch the tent. [cl] This is called [t2] {ABC|A B C} analysis. You rank every item by the dollars that go through it in a year, not by its price. [c1] The [c1b] A items [c2] are only a few of the items, [c3] but they're most of the money. [c4] So you [c4b] count them often, and you don't hold too many. [d1] The [d1b] B items [d2] [d3] [d4] are in between. [e1] And the [e1b] C items [e2] are most of the items, like tent stakes, [e3] but there's very little money in them. [e4] So [e4b] keep some extra, and don't worry about them.
+
+## Where the spare cash goes (spare)
+
+```screen
+# __@t1 First, bring it together__
+buckets h=230
+- @a1 ![coin-move] Money that comes in
+  - @a2 Move it to one account, every day
+  - @a3 __@a3b* Concentration banking__
+- @b1 ![wallet] Money that goes out
+  - @b2 Keep the account at $0, and fill it as needed
+  - @b3 __@b3b* A zero-balance account__
+--- @in
+# Then put it somewhere __@t2* safe__
+[left 38]
+image cash-chest 1:1 w=480
+[right]
+list plain
+- @c1 __@c1b Treasury bills__
+- @c2 __@c2b Commercial paper__: short loans // to strong companies
+- @c3 __@c3b Money market funds__
+- @c4 Not shares: you need this money __@c4b=yellow soon__
+```
+
+If you do all of this, there's cash left over. [t1] First, bring it together. [a1] When money comes in at many banks, [a2] move it into one account every day. [a3] That's [a3b] concentration banking. [b1] When money goes out, to pay people, for example, [b2] keep that account at zero, and put in only what's needed each day. [b3] That's [b3b] a zero-balance account. [in] Then put the spare cash somewhere [t2] safe. [c1] That means [c1b] Treasury bills, [c2] [c2b] commercial paper, which is short loans to strong companies, [c3] or [c3b] money market funds. [c4] Don't buy shares with it. You'll need this money [c4b] soon, and the price could be down on that day.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# How much working capital is enough?
+# __@ti1 How much__ is enough?
 recap
-- @r1 :scale: Three policies | Aggressive = __@r1a* highest ROE, lowest current ratio__
-- @r2 :alert-triangle: Four risks | Refinancing, __@r2a* rate hikes__, stockouts, covenants
-- @r3 :mail: Lockbox test | __@r3a* Days saved × daily cash × rate__ vs. total fees
-- @r4 :arrow-left-right: Net float | __@r4a* Disbursement - collection__ (no mail time)
-- @r5 :landmark: Sweeps & ZBAs | Concentration = __@r5a* inflows__; ZBA = $0 outflows
-- @r6 :shield-check: Surplus cash | __@r6a* Safety and liquidity first__; compare after tax
+- @r1 :shield: Conservative | @r1b __@r1c* Safe__, and it earns less
+- @r2 :scale: Matching | @r2b The loan __@r2c* lasts as long as the need__
+- @r3 :trending-up: Aggressive | @r3b __@r3c* Earns more__, with four risks
+- @r4 :mail: Lockbox | @r4b Yearly savings __@r4c* against yearly fees__
+- @r5 :banknote: Factoring | @r5b Net cost ÷ __@r5c* the money you can use__
+- @r6 :package: ABC analysis | @r6b Rank by __@r6c* dollars, not by price__
 ```
 
-Here's the whole picture. [r1] Working capital policies follow one clean ranking: aggressive brings the [r1a] highest expected ROE, the lowest current ratio, and the most risk; conservative is the opposite. [r2] Going aggressive exposes the firm to refinancing, [r2a] rising short-term rates, stockouts, and covenant breaches. [r3] A lockbox pays when [r3a] days saved times daily receipts times the return rate exceeds per-check plus fixed bank fees. [r4] Net float equals [r4a] disbursement float minus collection float at the bank, leaving mail time out. [r5] Concentration banking pools [r5a] inflows, while zero-balance accounts fund disbursements daily from zero. [r6] And surplus operating cash belongs in [r6a] safe, liquid securities compared on an after-tax yield basis.
+So, [ti1] how much is enough? [r1] A conservative plan is [r1b] [r1c] safe, and it earns less. [r2] With matching, [r2b] the loan [r2c] lasts as long as the need. [r3] An aggressive plan [r3b] [r3c] earns more, but it has four risks. [r4] For a lockbox, [r4b] put the yearly savings [r4c] against the yearly fees. [r5] For factoring, [r5b] take the net cost, and divide it by [r5c] the money that you can use. [r6] And for inventory, [r6b] rank things by [r6c] dollars, not by price.
 
 ## Where to go next (outro)
 
-[links] Managing working capital isn't about hoarding cash or starving operations; it's picking the policy your balance sheet can safely carry and keeping idle dollars moving. [next] In the final video of Unit 6, we'll look at opportunity cost on special orders and how market forces shape sourcing and strategy. [date] Catch your breath first.
+[links] So there isn't one right amount. It depends on how steady your sales are, and how sure you are of your bank. [next] In the next video, a customer offers to pay less than your normal price. Do you say no? It depends on what you'd have to give up. [date] Catch your breath first.

@@ -10,6 +10,16 @@ spoken: shine
 ## What did the money buy? (hook)
 
 ```screen
+# The accounts __@bt0 hide the differences__
+[left 38]
+image ledger 1:1 w=480
+[right]
+big @bt A __@bt2 trial balance__ lists every account, // with its balance
+list plain
+- @bt3 Somewhere in it are __@bt4* the book-tax differences__
+- @bt5 The books and the return count them differently
+- @bt6 No account is called __@bt7=yellow* "difference"__
+--- @cd
 # Parties around __@ti1 the Kentucky Derby__
 logo churchill-downs
 [left 38]
@@ -31,7 +41,7 @@ list plain
 small Churchill Downs, Inc. v. Commissioner, 6th Cir., 2002
 ```
 
-Churchill Downs runs [ti1] the Kentucky Derby, and around the race, it held parties for [gs] invited guests. [p1] In 1994, they cost [p1b] $131,875, [p2] and in 1995, [p2b] $93,374. [p3] The company deducted [p3b] all of it, because parties, it said, were part of the show. [irs] The IRS asked [ti2] what the money had bought. [q1] It said that the company was "in the horse racing business, [q2] not the business of throwing parties." [h1] So this was [h2] entertainment. [h3] In 2002, an appeals court agreed, and under the law then, only [h4] half was deductible. [h5] Today, entertainment [h6] usually isn't deductible at all. [nm] So the name of an account doesn't settle anything. [nm2] What the money bought does. [title] In this video, nobody gives us a list of differences. We'll [tb] read a trial balance from the top, and stop at the accounts that matter: [move] balances that moved, [dep] depreciation, [early] and money that came early. We'll open the invoices for [meals] parties and tickets, [fines] and for fines and insurance. Then come [bonds] the city bonds, and [loss] two accounts that are easy to miss. And at the end, [list] we'll make the list, and check it.
+[bt] A trial balance is [bt2] a list of every account that a company has, with its balance. [bt3] Somewhere in that list are [bt4] the book-tax differences, [bt5] the items that the books count in one way, and the tax return in another. [bt6] But no account is called [bt7] "difference," so [bt0] you have to find them. [cd] Here's one that was hard to see. Churchill Downs runs [ti1] the Kentucky Derby, and around the race, it held parties for [gs] invited guests. [p1] In 1994, they cost [p1b] $131,875, [p2] and in 1995, [p2b] $93,374. [p3] The company deducted [p3b] all of it, because parties, it said, were part of the show. [irs] The IRS asked [ti2] what the money had bought. [q1] It said that the company was "in the horse racing business, [q2] not the business of throwing parties." [h1] So this was [h2] entertainment. [h3] In 2002, an appeals court agreed, and under the law then, only [h4] half was deductible. [h5] Today, entertainment [h6] usually isn't deductible at all. [nm] So the name of an account doesn't settle anything. [nm2] What the money bought does. [title] In this video, nobody gives us a list of differences. We'll [tb] read a trial balance from the top, and stop at the accounts that matter: [move] balances that moved, [dep] depreciation, [early] and money that came early. We'll open the invoices for [meals] parties and tickets, [fines] and for fines and insurance. Then come [bonds] the city bonds, and [loss] two accounts that are easy to miss. And at the end, [list] we'll make the list, and check it.
 
 ## Read it from the top (tb)
 
@@ -321,7 +331,7 @@ table The tax on the books, __@vc2=yellow with no credits__ | Amount
 text @v5 The same as on the trial balance. If not, // __@v5b=yellow* a permanent one might be missing__
 ```
 
-Now put them on Schedule M-1. [z1] Start from net income, [z1b] $147,000, and [ti1] add. [z2] The federal tax goes on line 2, [z3] the capital loss on line 3, [z4] the service plans on line 4, [z5] and all of those expenses on line 5. [z6] That makes [z6b] $238,000. [t0] Then [ti4] take away. [z7] The interest from the bonds is on line 7, [z8] and the extra depreciation is on line 8. [z9] Taxable income is [z9b] $176,000. [c0] Now check it. First, [ti2] add it up a second way. [g1] Start from income before tax, $189,000. [g2] The permanent differences, without the tax, add $11,000. [g3] The temporary ones take away $24,000. [g4] And you're at [g5] [g5b] $176,000 again. [c1] Second, [ti3] test the tax on the books. With [vc2] no credits or other adjustments, and one tax rate, permanent differences change its total, and temporary ones don't. [v1] So take the $189,000, [v2] and add the permanent $11,000. [v3] That's [v3b] $200,000, [v4] and 21% of it is [v4b] $42,000. [v5] That's the tax on the trial balance. If it didn't match, [v5b] a permanent difference might be missing.
+Now put them on Schedule M-1. [z1] Start from net income, [z1b] $147,000, and [ti1] add. [z2] The federal tax goes on line 2, [z3] the capital loss on line 3, [z4] the service plans on line 4, [z5] and all of those expenses on line 5. [z6] That makes [z6b] $238,000. [t0] Then [ti4] take away. [z7] Line 7 takes off the interest from the city bonds, $7,000, because it isn't taxed. [z8] Line 8 takes off the extra depreciation on the return, $55,000. [z9] Taxable income is [z9b] $176,000. [c0] Now check it. First, [ti2] add it up a second way. [g1] Start from income before tax, $189,000. [g2] The permanent differences, without the tax, add $11,000. [g3] The temporary ones take away $24,000. [g4] And you're at [g5] [g5b] $176,000 again. [c1] Second, [ti3] test the tax on the books. With [vc2] no credits or other adjustments, and one tax rate, permanent differences change its total, and temporary ones don't. [v1] So take the $189,000, [v2] and add the permanent $11,000. [v3] That's [v3b] $200,000, [v4] and 21% of it is [v4b] $42,000. [v5] That's the tax on the trial balance. If it didn't match, [v5b] a permanent difference might be missing.
 
 ## On one screen (recap)
 
@@ -340,4 +350,4 @@ So [ti1] open the papers, and not only the ledger. [r1] For estimates, add back 
 
 ## Where to go next (outro)
 
-[links] You started with a page of balances, and you ended with a list that you can trust. [next] In the next video, somebody else has filled in a Schedule M-1, almost every line of it is wrong, and we have to find out why.
+[links] You started with a page of balances, and you ended with a list that you can trust. [next] In the next video, somebody else has filled in a Schedule M-1, and some of its lines are wrong. We'll find them, and fix them.

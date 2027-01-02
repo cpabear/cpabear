@@ -32,12 +32,12 @@ list plain
 - @cz Together, they __@cz+0.4* almost cancel out__
 --- @up
 # The lines above it are __@ti2 much further off__
-columns h=400 max=156 $
-- (legend) gray The draft, in thousands
+columns h=400 max=156000 $
+- (legend) gray The draft
 - (legend) green The right amount
-- @o1 Operating income | ((@o1+0.4=black 156)) | ((@o2 131))
-- @c1 Income from // continuing operations | ((@c1+0.8=black 126)) | ((@c2 87))
-- @up Net income | 68 | 66
+- @o1 Operating income | ((@o1+0.4=black 156000)) | ((@o2 131000))
+- @c1 Income from // continuing operations | ((@c1+0.8=black 126000)) | ((@c2 87000))
+- @up Net income | 68000 | 66000
 ```
 
 Black Bear [ti1] makes tents. It had [two] some ski shops, too, but it sold them in October. [dr] Now its accountant has drafted the income statement for the year, and net income comes to [n1] $68,000. [rt] The right answer is [n2] $66,000. That's close, but it's luck. [eight] There are eight mistakes in this draft. [cx] Some of them make net income too high, [cy] and others make it too low, [cz] so they almost cancel out. [ti3] You won't catch them by looking at the bottom line. [up] Look at the lines above it. [o1] Operating income says $156,000, and it should be [o2] $131,000. [c1] Income from continuing operations says $126,000, and it should be [c2] $87,000. [ti2] Those are the lines people use to guess how next year will go. [title] In this video, we'll read [draft] the draft, and then ask three questions about it. Which line does each item go on? That covers [line] two ordinary costs, [storm] a storm, [shops] and the shops that were sold. [other] Which statement is it for? [year] And which year? Then [finish] we'll put the statement back together.
@@ -92,14 +92,14 @@ image delivery-truck 1:1 w=480
 big @f1 $20,000 of freight is in cost of goods sold
 list plain
 - (x@f2) @f2 It did not __@f2+0.4 bring the tents in__
-- (v@f3) @f3 It __@f3+0.4 took them to customers__
+- (v@f3) @f3 It __@f3+0.4 took them to customers__: __@f4 freight-out__
 --- @mv
 # It moves __@ti2 below gross profit__
-table Black Bear Inc. | Draft | After
-- @g1 Cost of goods sold | $500,000 | __@g1+0.4 $480,000__
-- @g2 (total) Gross profit | 400,000 | __@g2+0.4 420,000__
-- @g3 Selling expenses | 100,000 | __@g3+0.4 120,000__
-- @g4 (total) Operating income | $156,000 | ((@g4+0.6 $156,000))
+table Black Bear Inc. | Draft | Freight-out | After
+- @g1 Cost of goods sold | $500,000 | __@g1+0.4 ($20,000)__ | $480,000
+- @g2 (total) Gross profit | 400,000 | __@g2+0.4 20,000__ | 420,000
+- @g3 Selling expenses | 100,000 | __@g3+0.4 20,000__ | 120,000
+- @g4 (total) Operating income | $156,000 | $0 | ((@g4+0.6 $156,000))
 --- @int
 # Interest is the cost of __@ti3 borrowing__
 [left 40]
@@ -113,7 +113,7 @@ statement Black Bear Inc. |
 - @i5 (total) Before the gain and tax | ((@i5+0.6=black $156,000))
 ```
 
-First question: which line? [f1] There's $20,000 of freight in cost of goods sold. [f2] If the company had paid it to bring materials in, that would be fine. [f3] But it paid to ship finished tents to its customers, [ti1] and that's a selling expense. [mv] So move it. [g1] Cost of goods sold goes down by $20,000, [g2] so gross profit goes up. [g3] Selling expenses go up by the same $20,000, [ti2] and once you're past those, [g4] operating income is back where it was. [int] Next, the interest. [i1] The draft takes it out before operating income. [ti3] But interest is what it costs to borrow money, not what it costs to sell tents. [i2] So take that $15,000 out of the operating expenses, [i3] and operating income goes up to $171,000. [i4] The interest goes right below it, [i5] and from there on down, nothing changes.
+First question: which line? [f1] There's $20,000 of freight in cost of goods sold. [f2] If the company had paid it to bring materials in, that would be fine. [f3] But it paid to ship finished tents to its customers. That's called [f4] freight-out, [ti1] and it's a selling expense. [mv] So move it. [g1] Cost of goods sold goes down by $20,000, [g2] so gross profit goes up. [g3] Selling expenses go up by the same $20,000, [ti2] and once you're past those, [g4] operating income is back where it was. [int] Next, the interest. [i1] The draft takes it out before operating income. [ti3] But interest is what it costs to borrow money, not what it costs to sell tents. [i2] So take that $15,000 out of the operating expenses, [i3] and operating income goes up to $171,000. [i4] The interest goes right below it, [i5] and from there on down, nothing changes.
 
 ## A storm that nobody expected (storm)
 
@@ -181,7 +181,7 @@ table What each one changes | Operating income | Continuing operations | Net inc
 - @r4 Tax on the ski shops' loss | 0 | 0 | __@r4+0.6 $7,000__
 ```
 
-Now the ski shops. [k1] They were one of the company's two businesses, [k2] selling them was a strategic shift, [k3] and the sale is done. [k4] So they're a discontinued operation, and the draft has them [ti1] in the right place. [k5] It's the amount that's wrong. [tx] They lost $28,000, and that's before tax. [t1] At 25%, the loss saves $7,000 of tax. [t2] So the line should say $21,000. [ti2] Discontinued operations are the only thing on this statement that you show net of tax. [t3] And with that, net income goes up by $7,000. [sum] That's four items. Here's what each one did. [r1] The freight changed gross profit, but none of these three. [r2] The interest only changed operating income. [r3] The storm brought down operating income and continuing operations. [r4] And the ski shops changed nothing but net income.
+Now the ski shops. [k1] They were one of the company's two businesses, [k2] selling them was a strategic shift, which means a big change in what the company does, [k3] and the sale is done. [k4] So they're a discontinued operation, and the draft has them [ti1] in the right place. [k5] It's the amount that's wrong. [tx] They lost $28,000, and that's before tax. [t1] At 25%, the loss saves $7,000 of tax. [t2] So the line should say $21,000. [ti2] Discontinued operations are the only thing on this statement that you show net of tax. [t3] And with that, net income goes up by $7,000. [sum] That's four items. Here's what each one did. [r1] The freight changed gross profit, but none of these three. [r2] The interest only changed operating income. [r3] The storm brought down operating income and continuing operations. [r4] And the ski shops changed nothing but net income.
 
 ## Two items that belong somewhere else (other)
 
@@ -204,28 +204,29 @@ text @b7 It reaches net income __@b7+0.6 when the bonds are sold__
 --- @div
 # A dividend is __@ti2 not an expense__
 [left 40]
-image milk-dividend 1:1 w=480
+image shareholders 1:1 w=480
 [right]
+big @v0 It paid its owners __@v0b $24,000__
 list plain
 - (x@v1) @v1 A cost of __@v1+0.4 earning the profit__
 - (v@v2) @v2 A share of __@v2+0.4 the profit it earned__
-big @v3 It comes out of __@v3+0.4* retained earnings__
+text @v3 It comes out of __@v3+0.4* retained earnings__
 --- @ent
 # Take it off __@ti3 the income statement__
 journal December 31, Year 2
 - @j1 Dr __@j1+0.3 Dividends__ | 24,000
 - @j2 Cr __@j2+0.3 Dividends paid, in operating expenses__ | 24,000
-text @j3 Its new home: the __@j3+0.6 statement of changes in equity__
+text @j3 Its new home: __@j3b the statement of changes in equity__
 --- @sum
 strip done 2 @sum Two items
 # Two items left this statement
 table What each one changes | Operating income | Continuing operations | Net income
 - @r1 Gain on the bonds | 0 | __@r1+0.8 (9,000)__ | __@r1+1.6 (9,000)__
 - @r2 Dividends | __@r2+0.6 24,000__ | __@r3 18,000__ | __@r3+0.8 18,000__
-text @r4 Dividends are not tax-deductible: fixing the draft adds __@r4+1.2 $6,000 of tax__
+text @r4 The draft left out __@r4b $6,000 of tax__, __@r4c 25% of the dividend__. It is __@r5=yellow not a deduction__
 ```
 
-Second question: which statement? Look at the gain on the bonds. [b1] They went up by $12,000 this year. [b2] But the company still owns them, so it hasn't made that money yet. The gain is unrealized. [b3] And because the bonds are available for sale, [ti1] an unrealized gain stays out of net income. [b4] Instead, it goes to [b5] other comprehensive income, net of tax. [b6] That's $9,000, [b6b] after $3,000 of tax. [b7] The gain gets to net income later, in the year the company sells the bonds. [div] Then there's the dividend. The company paid its owners $24,000. [v1] That didn't help it sell any tents. [v2] It's the owners' share of the profit, [ti2] so it's not an expense. [v3] It comes out of retained earnings. [ent] So [ti3] take it off this statement. [j1] Debit dividends, [j2] and credit the line in operating expenses. [j3] You'll see it on the statement of changes in equity. [sum] What did those two do? [r1] Without the gain, continuing operations and net income each drop by $9,000. [r2] Without the dividend, operating income goes up by the whole $24,000. [r3] The other two only go up by $18,000. Dividends aren't a tax deduction, so deducting them in the draft before the 25% tax understated tax expense by $6,000. [r4] Fixing that puts the $6,000 of tax back.
+Second question: which statement? Look at the gain on the bonds. [b1] They went up by $12,000 this year. [b2] But the company still owns them, so it hasn't made that money yet. The gain is unrealized. [b3] And because the bonds are available for sale, and not for trading, [ti1] an unrealized gain stays out of net income. [b4] Instead, it goes to [b5] other comprehensive income, net of tax. [b6] That's $9,000, [b6b] after $3,000 of tax. [b7] The gain gets to net income later, in the year the company sells the bonds. [div] Then there's the dividend. [v0] The company paid its owners [v0b] $24,000. [v1] That didn't help it sell any tents. [v2] It's the owners' share of the profit, [ti2] so it's not an expense. [v3] It comes out of retained earnings. [ent] So [ti3] take it off this statement. [j1] Debit dividends for $24,000, [j2] and credit the line in operating expenses. [j3] Its new home is with everything else between a company and its owners: [j3b] the statement of changes in equity. [sum] What did those two do? [r1] Without the gain, continuing operations and net income each drop by $9,000. [r2] Without the dividend, operating income goes up by the whole $24,000. [r3] The other two only go up by $18,000. Why? [r4] Because the draft also left out [r4b] $6,000 of tax, which is [r4c] 25% of the dividend. It took the dividend off before it worked out the tax, and for tax, [r5] a dividend isn't a deduction.
 
 ## Two items in the wrong year (year)
 
@@ -261,6 +262,12 @@ list plain
 - @c1b Earned on __@c1b+0.4 December's sales__
 - @c2 Paid in January, so __@c2+0.6=yellow nobody recorded them__
 - (v@c3) @c3 __@c3+0.4* Year 2's expense__: that is when // they were earned
+--- @acc
+# So add it __@ti5 before the year closes__
+journal December 31, Year 2
+- @a1 Dr __@a1+0.3 Selling expenses__ | 12,000
+- @a2 Cr __@a2+0.3 Commissions payable__ | 12,000
+text @a3 On December 31, the company __@a3b* already owed it__
 --- @sum
 strip done 3 @sum Two items
 # Each one lowers __@ti4 all three__
@@ -270,7 +277,7 @@ table What each one changes | Operating income | Continuing operations | Net inc
 text @r3 To find a missing expense, look at __@r3+0.8 what was paid in January__
 ```
 
-Third question: which year? [y0] The draft's sales include one that was very close to year-end. [y1] A customer ordered $30,000 of tents in December, [y2] and they were shipped on January 3. The terms were FOB shipping point, which means [ti1] the customer takes over when the tents ship. [y3] On December 31, they were still Black Bear's. [y4] So this is next year's sale. [out] Take out the revenue, [w1] $30,000, [w2] and the receivable. [ti2] But don't stop there. [w3] The tents go back into inventory, [w4] and their $18,000 comes out of cost of goods sold. [w5] Gross profit falls by $12,000. [w6] If you forget the cost, you'd think it fell by $30,000. [com] The last mistake is the hardest, because [ti3] there's nothing to see. [c1] The salespeople earned $12,000 of commissions [c1b] on December's sales. [c2] The company paid them in January, so nobody wrote anything down in December. [c3] But that's when they earned the money, so it's this year's expense. [sum] These two happen to be the same size. [r1] Each one takes $12,000 off operating income, [r2] and $9,000, after tax, [ti4] off the other two. So how do you find something that isn't in a draft? [r3] Look at what the company paid just after year-end, and ask what it was for.
+Third question: which year? [y0] The draft's sales include one that was very close to year-end. [y1] A customer ordered $30,000 of tents in December, [y2] and they were shipped on January 3. The terms were FOB shipping point, which means [ti1] the customer takes over when the tents ship. [y3] On December 31, they were still Black Bear's. [y4] So this is next year's sale. [out] Take out the revenue, [w1] $30,000, [w2] and the receivable. [ti2] But don't stop there. [w3] The tents go back into inventory, [w4] and their $18,000 comes out of cost of goods sold. [w5] Gross profit falls by $12,000. [w6] If you forget the cost, you'd think it fell by $30,000. [com] The last mistake is the hardest, because [ti3] there's nothing to see. [c1] The salespeople earned $12,000 of commissions [c1b] on December's sales. [c2] The company paid them in January, so nobody wrote anything down in December. [c3] But that's when they earned the money, so it's this year's expense. [acc] So add it [ti5] before the year closes. [a1] Debit selling expenses for $12,000, [a2] and credit commissions payable. [a3] It's a liability, too, because on December 31, the company [a3b] already owed the money. [sum] These two happen to be the same size. [r1] Each one takes $12,000 off operating income, [r2] and $9,000, after tax, [ti4] off the other two. So how do you find something that isn't in a draft? [r3] Look at what the company paid just after year-end, and ask what it was for.
 
 ## The finished statement (finish)
 
@@ -301,14 +308,14 @@ statement Black Bear Inc. ;; Income statement, Year 2 |
 --- @br
 # How eight mistakes __@ti3 hid each other__
 bridge h=420 $
-- @br (start) Draft | 68
-- @h1 Tax on // ski shops | +7
-- @h2 Bonds | -9
-- @h3 Dividends | +18
-- @h4 January's // sale | -9
-- @h5 Commissions | -9
-- @h6 (total) Finished | ((@h6+0.6 66))
-small Net income, in thousands
+- @br (start) Draft | 68000
+- @h1 Tax on // ski shops | +7000
+- @h2 Bonds | -9000
+- @h3 Dividends | +18000
+- @h4 January's // sale | -9000
+- @h5 Commissions | -9000
+- @h6 (total) Finished | ((@h6+0.6 66000))
+small Net income
 --- @bk
 # What moved, and __@ti4 what changed__
 buckets h=200
@@ -327,10 +334,10 @@ big Income from continuing operations
 list plain
 - @ny1 In the draft: __@ny1+0.5=yellow $126,000__
 - @ny2 Finished: __@ny2+0.5 $87,000__
-- @ny3 With the storm __@ny3+0.6* on a line of its own__
+- @ny3 The storm is __@ny3+0.6* on a line of its own__, // and it __@ny4 may not come back__
 ```
 
-Now put it back together. [d1] Without January's sale and the freight, [d2] gross profit is $408,000. [d3] Selling expenses have the freight and the commissions in them. [d4] The storm has a line of its own. [d5] That makes [ti1] operating income $131,000. [bot] Below it, [e1] there's the interest. [e2] Income before taxes is $116,000, and only now can you work out the tax, because [e2b] five of the eight corrections changed that number. [e3] It's $29,000. [e4] Income from continuing operations is $87,000. [e5] The ski shops come after it, net of tax, [e6] and [ti2] net income is $66,000. [br] So how did the draft get so close? [h1] The ski shops' tax pushes net income up by $7,000, [h2] the bonds bring it down by $9,000, [h3] and the dividend pushes it up by $18,000. [h4] Then January's sale takes off $9,000, [h5] and so do the commissions. [h6] After all that, [ti3] it's only $2,000 lower. [bk] The other three aren't here. [bk1] The freight, the interest, and the storm only moved to another line, [bk2] so net income is the same. [bk3] It only [ti4] changes when you add something or take it out, [bk4] and that's what we did with these five. [bk5] Each one made it different. [ny] Does it matter which line is wrong? It does to someone who wants [ti5] to buy the company. The ski shops are gone, so they'd look at income from continuing operations. [ny1] The draft says $126,000, [ny2] and it's really $87,000. [ny3] And because the storm has its own line, they can see that part of this year's costs may not come back.
+Now put it back together. [d1] Without January's sale and the freight, [d2] gross profit is $408,000. [d3] Selling expenses have the freight and the commissions in them. [d4] The storm has a line of its own. [d5] That makes [ti1] operating income $131,000. [bot] Below it, [e1] there's the interest. [e2] Income before taxes is $116,000, and only now can you work out the tax, because [e2b] five of the eight corrections changed that number. [e3] At 25%, it's $29,000. [e4] Income from continuing operations is $87,000. [e5] The ski shops come after it, net of tax, [e6] and [ti2] net income is $66,000. [br] So how did the draft get so close? [h1] The ski shops' tax pushes net income up by $7,000, [h2] the bonds bring it down by $9,000, [h3] and the dividend pushes it up by $18,000. [h4] Then January's sale takes off $9,000, [h5] and so do the commissions. [h6] After all that, [ti3] it's only $2,000 lower. [bk] The other three aren't here. [bk1] The freight, the interest, and the storm only moved to another line, [bk2] so net income is the same. [bk3] It only [ti4] changes when you add something or take it out, [bk4] and that's what we did with these five. [bk5] Each one made it different. [ny] Does it matter which line is wrong? It does to someone who wants [ti5] to buy the company. The ski shops are gone, so they'd look at income from continuing operations. [ny1] The draft says $126,000, [ny2] and it's really $87,000. [ny3] And because the storm has its own line, they can see that part of this year's costs [ny4] may not come back.
 
 ## The whole thing on one screen (recap)
 

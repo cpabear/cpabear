@@ -21,11 +21,28 @@ Throughout, the chapter teaches the law as amended by OBBBA. The provisions disc
 
 Both accounts let a client pay medical costs with pretax dollars. When contributions go through an employer's cafeteria plan, they escape both income tax and FICA. The differences lie in what happens to unspent money, who can open an account, and whether the balance can be invested. The blueprint asks you to project the tax savings from using them.
 
+A 401(k) makes a useful comparison, because its pretax deferrals escape income tax but not FICA.
+
+> **Example:** Jordan is in the 22% bracket, earns \$90,000, and can set aside \$2,000 of pay for 2026. FICA takes 7.65% of each dollar at that salary.
+>
+> | Where the \$2,000 goes | Income tax saved | FICA saved | Total |
+> |---|---:|---:|---:|
+> | 401(k), pretax | \$440 | \$0 | \$440 |
+> | Health FSA | \$440 | \$153 | **\$593** |
+> | HSA, through payroll | \$440 | \$153 | **\$593** |
+> | HSA, by Jordan's own check | \$440 | \$0 | \$440 |
+>
+> The last line is a deduction for AGI on the return, which comes too late to change FICA. The difference also shows on the W-2: a 401(k) deferral lowers the wages reported for income tax but not those for Social Security and Medicare, while an FSA or a payroll HSA lowers both.
+
+The 7.65% has two parts, and the 6.2% for Social Security stops at the wage base (\$184,500 for 2026). For an employee who earns more than that, the same \$2,000 saves only the Medicare tax (see [Retirement and Health Accounts](./year-end-planning-for-investments-and-retirement.md#retirement-and-health-accounts)).
+
 ### Flexible Spending Accounts {/* #flexible-spending-accounts */}
 
 <Picture name="use-it-or-lose-it" />
 
-A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
+A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover (up to \$680 from 2026 to 2027) or a grace period of up to two and a half months. It may offer one of the two, not both.
+
+Losing a little money need not make the election a mistake, because the tax saved may be worth more. If Jordan, above, puts \$2,000 in the FSA and spends only \$1,500, the \$500 is lost, but \$593 of tax was saved, so Jordan is still \$93 ahead. Jordan comes out behind only by spending less than \$2,000 - \$593 = \$1,407.
 
 A **dependent care FSA** (a dependent care assistance program under §129) is also funded by salary reduction, and it pays for child care. Unlike a health FSA, it does not have to make the full election available on the first day, so a plan generally reimburses only what the employee has contributed so far. Starting in 2026, the exclusion rises from \$5,000 to **\$7,500** (\$3,750 for married filing separately). This amount is fixed in the statute and not indexed.
 
@@ -255,7 +272,7 @@ These deductions are taken after AGI, so they reduce taxable income but not AGI.
 
 <Picture name="overtime" />
 
-For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
+For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. The car loan deduction has neither rule. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
 
 ```drawing
 id: FIG-TCP-00009
@@ -277,6 +294,17 @@ svg h=720 w=760
 <line x1="0" x2="760" y1="630" y2="630" stroke="var(--text)" stroke-width="3" /><line x1="170" x2="170" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><line x1="340" x2="340" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><text x="340" y="690" text-anchor="middle">$200,000</text><line x1="510" x2="510" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><line x1="680" x2="680" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><text x="680" y="690" text-anchor="middle">$400,000</text>
 small A single filer's modified AGI
 ```
+
+To compute any of the four, find the amount that qualifies, apply the cap, and only then apply the phase-out. The rounding is a common trap. Tips and overtime lose \$100 for each full \$1,000 over the threshold, so a part of \$1,000 costs nothing. Car loan interest loses \$200 for a part of \$1,000 too. The senior deduction has no steps: it loses 6% of whatever is over.
+
+> **Example:** These amounts are for 2026.
+>
+> - **What is a tip:** A diner adds an 18% service charge to the check of a large table, and a customer leaves another \$20. The service charge is part of the server's wages, because the customers could not refuse it. Only the \$20 is a tip.
+> - **Tax on tips:** A server in the 12% bracket deducts \$10,000 of tips. That saves 12% × \$10,000 = \$1,200 of income tax, but the server still pays 7.65% × \$10,000 = **\$765** of Social Security and Medicare tax on them.
+> - **Overtime:** Arlo, who is single with MAGI of \$170,000, earns \$50 an hour and works 400 overtime hours at time and a half, for \$30,000. Only the extra half qualifies: \$25 × 400 = \$10,000, a third of the overtime pay. Arlo is \$20,000 over the threshold and loses 20 × \$100 = \$2,000, so the deduction is **\$8,000**.
+> - **Double time:** If the employer paid \$100 an hour instead, the FLSA would still require only time and a half, so \$25 of each \$100, a fourth of the pay, would qualify.
+> - **Car loan:** Miles, who is single with MAGI of \$104,300, pays \$2,800 of qualifying interest. Being \$4,300 over costs four full steps and a fifth for the last \$300: 5 × \$200 = \$1,000. The deduction is **\$1,800**.
+> - **Seniors:** Spouses who are 75 and 70 file jointly with MAGI of \$170,000. Each one's \$6,000 falls by 6% × \$20,000 = \$1,200, so each deducts \$4,800, and together they deduct **\$9,600**.
 
 <MultipleChoice id="MCQ-TCP-00033">
 
@@ -409,6 +437,15 @@ Most taxpayers take the standard deduction, so the planning question is whether 
 > | **Two-year total** | **\$34,200** | **\$37,600** |
 >
 > Bunching adds \$3,400 of deductions over two years. A donor-advised fund lets Alex take the bunched deduction in Year 1 while the fund makes grants to charities over both years.
+>
+> Three years of gifts in one do better still. Alex deducts \$6,000 + (\$24,000 - \$500) = \$29,500 in Year 1 and \$16,100 in each of the next two years, for \$61,700, against 3 × \$17,100 = \$51,300. That is \$10,400 more, because only one year's gifts lose the floor.
+
+Bunching pays most for a client like Alex, who stops a little short of the standard deduction every year. It does little for the others:
+
+- **Far over the line.** A client with a large mortgage itemizes every year anyway, so each gift already counts, and bunching saves only one year's floor. With AGI of \$400,000 and gifts of \$10,000 a year, two separate years deduct \$20,000 - \$4,000 = \$16,000, and one bunched year deducts \$20,000 - \$2,000 = \$18,000.
+- **Far under the line.** If two years of gifts still leave itemized deductions below the standard deduction, bunching gains nothing, and it gives up the second year's \$1,000 (\$2,000 MFJ) deduction for cash gifts.
+
+When the two years have different tax rates, the bunched year should be the one with the higher rate.
 
 [Year-End Tax Planning](./year-end-tax-planning.md#deductions-itemize-or-take-the-standard-deduction) shows how to combine bunching with a donor-advised fund and gifts of appreciated stock, and [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md#case-planning-for-the-bruins) puts them to work in a full planning case.
 
@@ -462,7 +499,7 @@ Each installment is 25% of the required annual payment, due April 15, June 15, S
 >
 > Morgan needs \$14,000 beyond withholding, or \$3,500 per quarter. Paying under the prior-year safe harbor avoids the penalty even though Morgan will still owe \$16,000 with the return.
 
-Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
+Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. The withholding does not have to come from wages: a retired client can ask for tax to be withheld from a pension payment or a year-end IRA distribution. And when the last paycheck is too small to cover the whole shortfall, withholding what fits still reduces it on all four dates. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
 
 ```drawing
 id: FIG-TCP-00010
@@ -541,6 +578,8 @@ The four equal installments assume that income arrives evenly. A client whose in
 For each installment, the taxpayer annualizes the income and deductions for the months that end before the due date: 3, 5, 8, and 12 months, using factors of 4, 2.4, 1.5, and 1. (A taxpayer who takes the standard deduction subtracts it in full rather than annualizing it.) The taxpayer figures the tax on the annualized income, including any AMT and self-employment tax, multiplies it by 22.5%, 45%, 67.5%, and 90% for the four installments, and subtracts the installments already required. Each required installment is the lesser of this annualized amount or the regular installment, 25% of the required annual payment. When the annualized amount is lower, the difference is added to the next regular installment, so the method helps only while income lags behind.
 
 > **Example:** Blake's required annual payment for 2027 is \$40,000, so the regular installments are \$10,000 each. Blake itemizes, has \$12,000 of taxable income for January through March, and is taxed at an assumed flat 20%. Annualized taxable income is \$12,000 × 4 = \$48,000, the tax on it is \$9,600, and the first installment is 22.5% × \$9,600 = \$2,160 instead of \$10,000.
+>
+> The \$7,840 that Blake did not pay in April is added to the regular June installment, which becomes \$17,840. But Blake runs the test again. Taxable income through May is \$25,000, so annualized income is \$25,000 × 2.4 = \$60,000, and the tax on it is \$12,000. By June, 45% of that is required, or \$5,400, and \$2,160 of it was the April installment. The second installment is \$5,400 - \$2,160 = \$3,240 instead of \$17,840.
 
 <MultipleChoice id="MCQ-TCP-00040">
 
@@ -575,7 +614,7 @@ When a client wants to give, the choice of what to give can matter as much as ho
 | **Ordinary income property** (inventory, property held 1 year or less) | Basis (or FMV if lower) | 50% |
 | **Tangible personal property** the charity does not use in its exempt purpose | Basis (or FMV if lower) | 50% |
 
-Gifts to private nonoperating foundations face lower limits. Deductions over a limit carry forward 5 years. Starting in 2026, the 0.5% floor applies to the year's total itemized gifts, and the 2/37 limit applies to donors whose taxable income plus itemized deductions reaches the 37% bracket. Gifts of property worth more than \$5,000 generally need a qualified appraisal.
+Gifts to private nonoperating foundations face lower limits. Deductions over a limit carry forward 5 years. Starting in 2026, the 0.5% floor applies to the year's total itemized gifts, and the 2/37 limit applies to donors whose taxable income plus itemized deductions reaches the 37% bracket. A deduction of more than \$5,000 for property, other than publicly traded stock, generally needs a qualified appraisal.
 
 <Picture name="shares-instead-of-cash" />
 
@@ -583,6 +622,8 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 
 - **Give appreciated long-term property.** The donor deducts full FMV and never pays tax on the appreciation.
 - **Sell loss property, then give the cash.** A gift of property worth less than its basis is deductible only at FMV, and the built-in loss is lost forever. Selling first lets the donor deduct both the loss and the cash gift.
+
+With a longer list of property, ask three questions about each item. Is it worth more than its basis? If not, sell it. Has it been held more than one year? If not, the deduction is only the basis, so wait or give something else. If it is a thing, such as a violin or a painting, will the charity use it in its own work? If not, the deduction is again only the basis. Among the items that pass, give the one with the largest gain for its value first, since a gift of it avoids the most tax.
 
 > **Example:** Taylor, a Honey Entertainment director, wants to give \$50,000 to a public charity this year. Taylor is in the 35% bracket, pays 15% on long-term capital gains, and has AGI high enough that the percentage limits do not bind. Taylor owns two blocks of stock, each worth \$50,000:
 >
@@ -595,6 +636,8 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 > - **Give Stock A:** the \$50,000 deduction saves \$17,500 (35%), and Taylor avoids the \$6,000 of capital gains tax (15% × \$40,000) a sale would have cost.
 > - **Give Stock B:** the deduction is also \$50,000, but the \$10,000 loss disappears.
 > - **Sell Stock B and give the cash:** a \$50,000 deduction plus a \$10,000 capital loss Taylor can use against other gains.
+>
+> Suppose Taylor also needs \$50,000 of cash and has other long-term gains this year, so one block will be given and the other sold. Giving A and selling B cuts Taylor's tax by \$17,500 + 15% × \$10,000 = \$19,000. Giving B and selling A cuts it by only \$17,500 - \$6,000 = \$11,500.
 >
 > Taylor should give Stock A. If Taylor also wants out of Stock B, Taylor should sell it rather than donate it. The 0.5% floor reduces the deduction by the same amount under every option, so it does not change the choice.
 
@@ -651,6 +694,31 @@ Long-term capital gain stock is deductible at FMV (\$15,000). Tangible personal 
 
 </MultipleChoice>
 
+### Gifts Over the AGI Limit {/* #gifts-over-the-agi-limit */}
+
+A large gift may not fit under its limit in one year. The part that is over the limit carries forward for up to five years and keeps its own percentage, so an amount that was over the 30% limit this year is tested against 30% of AGI next year too.
+
+The 0.5% floor comes off the gifts that fit. In most years, the amount it takes away is gone for good. But when the year's gifts are over a percentage limit, the floor amount joins the carryforward.
+
+A donor of long-term capital gain property can also elect to deduct only the basis of the year's gifts of that property, and the limit then rises from 30% to 50% of AGI. The appreciation is given up for good, so the election makes sense only when the property has gone up very little, or when the donor could not use a carryforward in the next five years.
+
+> **Example:** In 2026, Nico, who is single and itemizes, has AGI of \$200,000 and gives a library Kodiak Corp. stock worth \$80,000, held for 4 years.
+>
+> - **Limit:** 30% × \$200,000 = \$60,000, so \$60,000 fits and \$20,000 does not.
+> - **Floor:** 0.5% × \$200,000 = \$1,000, so the 2026 deduction is **\$59,000**.
+> - **Carryforward:** \$20,000 + \$1,000 = **\$21,000**, for 2027 through 2031.
+>
+> With the election, the limit would be 50% × \$200,000 = \$100,000, and Nico would deduct the stock's basis, less the floor. If the basis were \$72,000, that would be \$71,000 now instead of \$59,000, with nothing left to carry forward. If it were \$24,000, it would be only \$23,000, and the election would waste \$56,000 of value.
+
+```drawing
+id: FIG-TCP-01196
+# $60,000 of the gift fits this year
+text: Nico's $80,000 gift of stock. $60,000 fits under the limit of 30% of AGI. The other $20,000 is over it and carries forward for five years.
+stack max=80000 A gift of stock worth $80,000
+- green 60000 $60,000 ;; Fits this year: 30% of AGI
+- (hatch) 20000 $20,000 ;; Carries forward
+```
+
 ### Bargain Sales to Charity {/* #bargain-sales-to-charity */}
 
 <Picture name="half-price-for-charity" />
@@ -659,7 +727,7 @@ Sometimes a client wants to give appreciated property to a charity but needs som
 
 The surprise is that a client who sells to a charity at cost, expecting no gain, still has a taxable gain. Debt the charity takes over counts as an amount realized, so a gift of mortgaged property is a bargain sale too.
 
-> **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis.
+> **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis. The result is the same if Taylor is paid nothing but the charity takes the land with a \$40,000 mortgage on it.
 
 ```drawing
 id: FIG-TCP-00012

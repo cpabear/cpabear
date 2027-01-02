@@ -54,11 +54,10 @@ list plain
 # Take away __@ti2 what the business costs__
 stack max=750000 Sales of $750,000
 - @m gray 240000 __@m2=black $240,000__ ;; Materials
-- @w gray 190000 __@w2=black $190,000__ ;; Staff, rent*
+- @w gray 190000 __@w2=black $190,000__ ;; Staff, rent, // __@dep depreciation__
 - @h dark 80000 __@h2=yellow* $80,000__ ;; Helen
 - @l green 240000 __@l2* $240,000__ ;; What is left
 text @obi This is __@obi2* ordinary business income__
-small @dep * With $40,000 of regular depreciation
 --- @tst
 # One question __@ti3 for every item__
 [left 38]
@@ -266,7 +265,7 @@ stack max=130000 Land sold in 2028 for $130,000
 - @b2 dark 40000 __@b2b=yellow* $40,000__ ;; Before 2025
 - @b3 green 30000 __@b3b $30,000__ ;; Since then
 list plain
-- @b4 __@b4b=yellow* Built-in gains tax__: // on the $40,000 that was there when it changed
+- @b4 __@b4b=yellow* Built-in gains tax__: // 21% of the $40,000, or __@b4c $8,400__
 - @b5 It stops after __@b5b* five years__
 --- @pas
 # And one more, for __@ti3 passive income__
@@ -276,15 +275,16 @@ image rental 1:1 w=460
 big @pa Tax on __@pa2=yellow excess // net passive income__
 list plain
 - @pb Only while it still has // __@pb2 earnings and profits__ // from its C corporation years
+- @pc And only when __@pc2=yellow more than 25%__ // of gross receipts are passive
 - @sal Salmon Inc. never was one, // so it __@sal2* pays neither tax__
 ```
 
-The corporation itself [ti1] usually pays no federal income tax. But two taxes can still reach a company that used to be a C corporation. [ho] Take Den, a printing company that [ho1] was a C corporation for years. [ho2] It turned into an S corporation on [ho3] January 1, 2025, [ho4] and that day, its land was already worth [ho5] more than it cost. [big] In 2028, it sells the land for $130,000. [b1] The land cost $60,000. [b2] It was worth [b2b] $40,000 more than that when Den changed, and [ti2] that old gain is still taxed. [b4] Den pays [b4b] the built-in gains tax on it. [b3] The last [b3b] $30,000 came later, so this tax leaves it alone. [b5] And after [b5b] five years as an S corporation, this tax is gone. [pas] The other one is for [ti3] passive income. [pa] It's a tax on [pa2] excess net passive income, [pb] and it's only for a company that still has [pb2] earnings and profits from its years as a C corporation. [sal] Salmon never was one, so it [sal2] pays neither tax.
+The corporation itself [ti1] usually pays no federal income tax. But two taxes can still reach a company that used to be a C corporation. [ho] Take Den, a printing company that [ho1] was a C corporation for years. [ho2] It turned into an S corporation on [ho3] January 1, 2025, [ho4] and that day, its land was already worth [ho5] more than it cost. [big] In 2028, it sells the land for $130,000. [b1] The land cost $60,000. [b2] It was worth [b2b] $40,000 more than that when Den changed, and [ti2] that old gain is still taxed. [b4] Den pays [b4b] the built-in gains tax on it, at 21%, and that's [b4c] $8,400. [b3] The last [b3b] $30,000 came later, so this tax leaves it alone. [b5] And after [b5b] five years as an S corporation, this tax is gone. [pas] The other one is for [ti3] passive income. [pa] It's a tax on [pa2] excess net passive income, [pb] and it's only for a company that still has [pb2] earnings and profits from its years as a C corporation, [pc] in a year when [pc2] more than 25% of its gross receipts are passive. [sal] Salmon never was one, so it [sal2] pays neither tax.
 
 ## Three mistakes in a draft (draft)
 
 ```screen
-# Which three lines __@ti1 do not belong__?
+# Three lines __@ti1=yellow do not belong__
 [left 64]
 doc Draft of page 1 ;; Salmon Inc., 2027
 - @e1 Sales | $750,000
@@ -294,7 +294,8 @@ doc Draft of page 1 ;; Salmon Inc., 2027
 - @e1+1.2 __@e5b=yellow Salary: cash paid to Helen__ | ((@e5c (60,000)))
 - (total) @e6 Ordinary business income | ((@e6b=black $171,000))
 [right]
-image marked-return 1:1 w=400
+image marked-return 1:1 w=360
+text @sh It should be // __@sh2* $240,000__
 --- @fx
 # Each one has __@ti3 a place to go__
 cards h=250
@@ -309,7 +310,7 @@ columns h=380 $
 text @x3 8,000 + 1,000 + 60,000 = __@x3b $69,000__ too low
 ```
 
-Last, let's review somebody's draft. [e1] The ordinary income in it is [e6] [e6b] $171,000, and we know that it should be $240,000. So [ti1] which three lines don't belong? [pause 1] [e3b] The loss on the shares, [e4b] the penalty, and this one is easy to miss: [e5b] a second salary for Helen. [e2c] Her real pay is already in the costs. This is [e5c] the $60,000 of cash that she took out. [fx] So where does [ti3] each one go? [f3] A capital loss has a limit on each owner's return, so it gets [f3b] a line of its own. [f4] The penalty is [f4b] not deducted. [f5] And that salary was really [f5b] a distribution. [fin] Put all three back, [x1] and [x1b] $171,000 [x2] becomes [x2b] [ti2] $240,000. [x3] So the draft was [x3b] $69,000 too low. Look for those three mistakes in any draft.
+Last, let's review somebody's draft. [e1] The ordinary income in it is [e6] [e6b] $171,000, and we know that [sh] it should be [sh2] $240,000. That's because three of its lines [ti1] don't belong there. The first is [e3b] the loss on the shares. The second is [e4b] the penalty. And the third is easy to miss. It looks like [e5b] a second salary for Helen, but [e2c] her real pay is already in the costs. This is [e5c] the $60,000 of cash that she took out. [fx] So where does [ti3] each one go? [f3] A capital loss has a limit on each owner's return, so it gets [f3b] a line of its own. [f4] The penalty is [f4b] not deducted. [f5] And that salary was really [f5b] a distribution. [fin] Put all three back, [x1] and [x1b] $171,000 [x2] becomes [x2b] [ti2] $240,000. [x3] So the draft was [x3b] $69,000 too low. Look for those three mistakes in any draft.
 
 ## The whole thing on one screen (recap)
 

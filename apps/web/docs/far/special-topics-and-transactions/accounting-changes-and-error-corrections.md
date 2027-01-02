@@ -75,6 +75,10 @@ chart h=560 x=0..10 y=0..120000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8" right=
 small Depreciation for a year, under each plan
 ```
 
+Two wrong answers are common here. \$120,000 ÷ 8 = \$15,000 forgets that four years have already been depreciated. \$72,000 ÷ 8 = \$9,000 uses the right book value, but spreads it over the whole new life rather than the 4 years that are left.
+
+If the salvage value changes as well, take the new one off the book value first. Suppose that Bear Co. now also expects to sell the equipment for \$6,000 at the end of Year 8. Depreciation from Year 5 on is then (\$72,000 - \$6,000) ÷ 4 = **\$16,500** a year.
+
 <RealExample logos="amazon" title="Servers that last six years, or five">
 
 <Picture name="servers" />
@@ -302,6 +306,8 @@ timeline 0..4 pad=0
 <Picture name="big-washer" />
 
 Whirlpool made this kind of change on January 1, 2021, when it moved its U.S. inventories from LIFO to FIFO and adjusted the earlier years that it presented. Net earnings for 2020, first reported as \$1,081 million, became \$1,075 million, and those for 2019 went from \$1,184 million to \$1,168 million ([Form 8-K of April 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000070/whr-20210422_d2.htm)). It also had to say why FIFO was preferable. One of its reasons was that FIFO "provides better comparability with our peers" ([Form 10-Q for the first quarter of 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000067/whr-20210331.htm)).
+
+Income went down a little in both years, and yet retained earnings at the end of 2020 went up by about \$86 million: \$114 million more inventory, less \$28 million of deferred income taxes. Both are right. Retained earnings holds the effect of every year, and FIFO had added more in the years before 2019 than it took away in 2019 and 2020.
 
 </RealExample>
 
@@ -831,6 +837,33 @@ table | Amount
 ```
 
 </MultipleChoice>
+
+### Restatement or Revision? {/* #restatement-or-revision */}
+
+How an error is corrected depends on whether it is **material**, that is, large or important enough to matter to somebody who relies on the statements. Three cases come up:
+
+- **Material to an earlier year.** The company restates that year's statements. An SEC filer also warns readers not to rely on the ones it issued, and reissues them.
+- **Not material to any one year, but too large to correct all at once.** A small error that repeats for several years adds up, and putting the whole total into this year's income would make this year wrong. The company corrects each old year, but it may wait until the next time that it presents those years. In practice, this is called a **revision**.
+- **Not material in any way.** The company may simply correct it in the current year.
+
+In the first two cases, the numbers work the same way: each year gets its own part of the correction, net of tax, and the part from the years before the earliest one presented goes to beginning retained earnings.
+
+<RealExample logos="macys" title="Three years corrected, and called a revision">
+
+In November 2024, Macy's found that about \$151 million of delivery expense was missing from its books, over about three years. It decided that the error was not material to any one of those years, so it revised them in later filings. Each year took its own part, net of tax ([Form 8-K of December 11, 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/m-20241211xexx991.htm)):
+
+```statement
+Macy's, Inc.
+Net Income
+(In millions)
+
+| As previously reported | Adjustment | As revised
+Fiscal 2021 | $1,430 | ($11) | $1,419
+Fiscal 2022 | 1,177 | (31) | 1,146
+Fiscal 2023 | 105 | (60) | 45
+```
+
+</RealExample>
 
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
 

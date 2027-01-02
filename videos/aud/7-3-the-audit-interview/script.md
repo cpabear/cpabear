@@ -27,7 +27,8 @@ image books-close 1:1 w=470
 [right]
 list plain
 - @w1 The auditor of Weatherford, // an oil services company
-- @w2 Every year, __@w2b from 2007 to 2010__, // Weatherford cut its tax expense // by $100 million or more
+- @w2 Every year, __@w2b from 2007 to 2010__
+- @w2c It cut its income tax expense // by __@w2d $100 million or more__
 - @w3 The entries had __@w3b=yellow no support__
 --- @rev
 # Somebody at its auditor __@ti3 noticed__
@@ -36,7 +37,7 @@ logo ey
 image cracked-record 1:1 w=450
 [right]
 text @q1 "I do not mean to sound like // a broken record, but // __@q2=line I am not following this__"
-small @q1 SEC, order against Ernst & Young, October 18, 2016 (settled without admitting or denying)
+small @q1 SEC order against Ernst & Young, October 18, 2016
 --- @ask
 # They asked, and they __@ti4=yellow stopped there__
 logo ey
@@ -48,7 +49,7 @@ eq @pay EY paid about [g:__@pay2 $11.8 million__] in 2016
 small @pay Settled with the SEC without admitting or denying the findings
 ```
 
-One of the ways that auditors get evidence is [ti1] by asking people questions. [inq] It's called inquiry, and [all] you'll use it [all2] all through an audit. But by itself, an answer is [no] [no2] rarely enough evidence. [ey] {EY|E Y} was the auditor of [w1] Weatherford, an oil services company. [w2] Every year [w2b] from 2007 to 2010, after [ti2] the books were closed, the company made one more entry. It cut its income tax expense by $100 million or more. [w3] And the SEC found that [w3b] nothing supported it. [rev] Somebody at {EY|E Y} [ti3] noticed. They were checking those taxes, and wrote to the company, quote, [q1] "I do not mean to sound like a broken record, but [q2] I am not following this." [ask] So [a1] the auditors [a1b] asked. [a2] And the company explained it, but the SEC found that the explanation [a2b] was misleading. Still, the auditors accepted it, quote, [a3] [a3b] "without any corroborating documents." So they asked, and [ti4] they stopped there. [pay] In 2016, {EY|E Y} paid about [pay2] $11.8 million, settling without admitting or denying the findings. [title] In this video, you'll do an interview of your own. We'll see [who] who to ask, [how] how to ask, and [talk] what to listen for. Then somebody says one thing that doesn't fit, so we'll see [next] what to ask next, [worth] what an answer is worth, [control] and if asking can test a control. We'll see [clash] what to do when your evidence doesn't agree. And at the end, you'll have [check] a way to check any answer.
+One of the ways that auditors get evidence is [ti1] by asking people questions. [inq] It's called inquiry, and [all] you'll use it [all2] all through an audit. But by itself, an answer is [no] [no2] rarely enough evidence. [ey] {EY|E Y} was the auditor of [w1] Weatherford, an oil services company. [w2] Every year [w2b] from 2007 to 2010, after [ti2] the books were closed, the company made one more entry. [w2c] It cut its income tax expense by [w2d] $100 million or more. [w3] And the SEC found that [w3b] nothing supported it. [rev] Somebody at {EY|E Y} [ti3] noticed. They were checking those taxes, and they wrote, quote, [q1] "I do not mean to sound like a broken record, but [q2] I am not following this." And that was the right thing to say. [ask] So [a1] the auditors [a1b] asked. [a2] And the company explained it, but the SEC found that the explanation [a2b] was misleading. Still, the auditors accepted it, quote, [a3] [a3b] "without any corroborating documents." So they asked, and [ti4] they stopped there. [pay] In 2016, {EY|E Y} paid about [pay2] $11.8 million, settling without admitting or denying the findings. [title] In this video, you'll do an interview of your own. We'll see [who] who to ask, [how] how to ask, and [talk] what to listen for. Then somebody says one thing that doesn't fit, so we'll see [next] what to ask next, [worth] what an answer is worth, [control] and if asking can test a control. We'll see [clash] what to do when your evidence doesn't agree. And at the end, you'll have [check] a way to check any answer.
 
 ## Who should you ask? (who)
 
@@ -124,8 +125,8 @@ svg h=514
 <text x="40" y="362" class="ax" data-at="l3">You</text><text x="200" y="362" data-at="l3">Which customers got you there?</text>
 <text x="40" y="454" class="ax" data-at="l4">Sales</text><text x="200" y="454" data-at="l4" hl="l4b">Cub Entertainment and Sloth Security.</text>
 </g>
-<text x="1050" y="270" font-weight="500" data-at="v1">Vague</text><text x="1050" y="318" class="ax" data-at="v1">Ask for names</text>
-<text x="1050" y="454" font-weight="500" data-at="v2">Better</text><text x="1050" y="502" class="ax" data-at="v2">Now you can check</text>
+<text x="1050" y="270" font-weight="500" data-at="v1">Vague</text>
+<text x="1050" y="454" font-weight="500" data-at="v2">Two names</text>
 --- @p2
 # Then comes the answer that __@ti3=yellow does not fit__
 svg h=514
@@ -138,7 +139,7 @@ svg h=514
 <text x="40" y="362" class="ax" data-at="k3">You</text><text x="200" y="362" data-at="k3">Is that in the contract?</text>
 <text x="40" y="454" class="ax" data-at="k4">Sales</text><text x="200" y="454" data-at="k4" hl="k4b">It should be.</text>
 </g>
-<text x="1050" y="270" font-weight="500" data-at="i1">Inconsistent</text><text x="1050" y="318" class="ax" data-at="i1">It doesn't fit Monday</text>
+<text x="1050" y="270" font-weight="500" data-at="i1">Inconsistent</text>
 --- @both
 # Two people, and __@ti4 two answers__
 buckets h=250
@@ -148,7 +149,7 @@ buckets h=250
   - @tue2 "They can __@tue2+0.3=line send back anything__ // they don't sell."
 ```
 
-On Tuesday, you're getting coffee, and you meet [ti1] the sales manager. So you ask, [q1] "How was the year?" [q2] "We hit our target. [q3] We always do." [q4] That sounds [q4b] rehearsed. They've probably said it many times. [q5] So ask about [q5b] one day, because nobody rehearses that. [p1] [l1] "How close was it on December 15?" [l2] "Oh, [l2b] we were getting there." [v1] That's vague. So you ask for something that you can [ti2] look up. [l3] "Which customers got you there?" [l4] "[l4b] Cub and Sloth. They bought a lot." [v2] Good. Now you have names. [p2] And you keep going. [k1] "Can they sell that much?" [k2] "Oh, they can [k2b] send back anything they don't sell." [i1] Did you hear that? It [ti3] doesn't fit. So you don't argue, and you don't stop. [k3] "Is that in the contract?" [k4] "It [k4b] should be." [both] So now you have [ti4] two answers. [mon] On Monday, the controller said that [mon2] all sales are final. [tue] And on Tuesday, the sales manager said that [tue2] two big customers can send things back.
+On Tuesday, you're getting coffee, and you meet [ti1] the sales manager. So you ask, [q1] "How was the year?" [q2] "We hit our target. [q3] We always do." [q4] That sounds [q4b] rehearsed. They've probably said it many times. [q5] So ask about [q5b] one day, because nobody rehearses that. [p1] [l1] "How close was it on December 15?" [l2] "Oh, [l2b] we were getting there." [v1] That's vague. There's no name in it, and no amount. So you ask for something that you can [ti2] look up. [l3] "Which customers got you there?" [l4] "[l4b] Cub and Sloth. They bought a lot." [v2] Good. Now you have two names, and you can look at their sales. [p2] And you keep going. [k1] "Can they sell that much?" [k2] "Oh, they can [k2b] send back anything they don't sell." Did you hear that? The controller said that all sales are final, so this [ti3] doesn't fit. [i1] It's inconsistent. So you don't argue, and you don't stop. [k3] "Is that in the contract?" [k4] "It [k4b] should be." [both] So now you have [ti4] two answers. [mon] On Monday, the controller said that [mon2] all sales are final. [tue] And on Tuesday, the sales manager said that two customers can [tue2] send back anything they don't sell.
 
 ## What do you ask next? (next)
 
@@ -164,9 +165,9 @@ list plain
 --- @fol
 # So __@ti2 follow up__
 list numbers
-- @f1 __@f1b Which customers__ have these terms? ;; Two of them, or all of them?
-- @f2 __@f2b How often__ do they send things back? ;; Is it only on paper?
-- @f3 __@f3b Who approved it__? ;; Did accounting know?
+- @f1 __@f1b Which customers__ have these terms? ;; @f1c Two, or all of them?
+- @f2 __@f2b How often__ do they send things back? ;; @f2c Maybe never
+- @f3 __@f3b Who approved it__? ;; @f3c Did accounting know?
 --- @see
 # What does each one __@ti3 see, and want__?
 table | Sees | Wants
@@ -175,7 +176,7 @@ table | Sees | Wants
 text @lie That __@lie2* does not mean__ that either one is lying
 ```
 
-You don't know yet [ti1] who's right. [m1] The sales manager may [m1b] have it wrong. [m2] The controller [m2b] may not know about it. [m3] Or the controller does know, and [m3b] didn't tell you. [fol] So [ti2] follow up. [f1] [f1b] Which customers have these terms? It matters if it's two of them, or all of them. [f2] [f2b] How often do they send things back? [f3] And [f3b] who approved it? [see] While you listen, think about what each person [ti3] sees, and what they want. [s1] The sales manager sees [s1b] customers, and gets [s1c] a bonus on sales. [s2] The controller sees [s2b] entries, and wants [s2c] to close the books on time. [lie] That [lie2] doesn't mean that either of them is lying. But it helps you see why they'd say what they say.
+You don't know yet [ti1] who's right, and it could be one of three things. [m1] The sales manager may [m1b] have it wrong. [m2] The controller [m2b] may not know about it. [m3] Or the controller does know, and [m3b] didn't tell you. [fol] So [ti2] follow up. [f1] [f1b] Which customers have these terms? [f1c] It matters if it's two of them, or all of them. [f2] [f2b] How often do they send things back? [f2c] Maybe nobody has ever done it. [f3] And [f3b] who approved it? [f3c] If nobody told accounting, then the entries could be wrong. [see] While you listen, think about what each person [ti3] sees, and what they want. [s1] The sales manager sees [s1b] customers, and gets [s1c] a bonus on sales. [s2] The controller sees [s2b] entries, and wants [s2c] to close the books on time. [lie] That [lie2] doesn't mean that either of them is lying. But it helps you see why they'd say what they say.
 
 ## What is an answer worth? (worth)
 
@@ -202,7 +203,9 @@ list plain
 stack max=500000 December sales to Cub Entertainment and Sloth Security
 - @x1 green 150000 __@x1b $150,000__ ;; Already returned
 - @x2 gray 350000 __@x2b=yellow $350,000__ ;; Could still come back
-text @ev Now you have __@ev2* evidence__: two contracts, and the returns
+list plain
+- @kp Record only the sales // that you __@kp2=yellow expect to keep__
+- @ev Your __@ev2* evidence__: // two contracts, and the returns
 --- @same
 # Which of these would __@ti4 back up an answer__?
 [left 38]
@@ -214,7 +217,7 @@ list
 - (v@y3) @y3 __@y3b* The contract__ says it
 ```
 
-So what's the sales manager's answer worth? By itself, not much. But it told you [ti1] where to look. [rd] So you read [rd2] the contracts. [d1] Here's Cub's: 3,000 pairs of headphones, [d2] for $300,000. [d3] And Cub has 90 days to return what it doesn't sell. [sl] Sloth's contract [sl2] says the same. [jan] Then you check [ti2] what came back. [j1] In December, Grizzly recorded [j1b] $500,000 of sales to these two customers. [j2] By the end of January, [j2b] $150,000 of it was back in the warehouse. [st] [x1] So [x1b] that part is gone, [x2] and [x2b] the other $350,000 could still come back. Did Grizzly record this revenue [ti3] too early? [ev] That's a real question now, and you have [ev2] evidence for it. [same] The exam likes to ask what would [ti4] back up an answer. [y1] If the controller says it again, [y1b] in a signed letter, that's the same answer, in writing. [y2] If the controller's [y2b] boss agrees, that's one more answer from the same office. [y3] But [y3b] the contract is something new. It shows the terms, whatever anybody says.
+So what's the sales manager's answer worth? By itself, not much. But it told you [ti1] where to look. [rd] So you read [rd2] the contracts. [d1] Here's Cub's: 3,000 pairs of headphones, [d2] for $300,000. [d3] And Cub has 90 days to return what it doesn't sell. [sl] Sloth's contract [sl2] says the same. [jan] Then you check [ti2] what came back. [j1] In December, Grizzly recorded [j1b] $500,000 of sales to these two customers. [j2] By the end of January, [j2b] $150,000 of it was back in the warehouse. [st] [x1] So [x1b] that part is gone, [x2] and [x2b] the other $350,000 could still come back, because there's time left to return them. [kp] A company can only record the sales that it [kp2] expects to keep. So did Grizzly record this revenue [ti3] too early? [ev] That's a real question now, and you have [ev2] evidence for it. [same] The exam likes to ask what would [ti4] back up an answer. [y1] If the controller says it again, [y1b] in a signed letter, that's the same answer, in writing. [y2] If the controller's [y2b] boss agrees, that's one more answer from the same office. [y3] But [y3b] the contract is something new. It shows the terms, whatever anybody says.
 
 ## Can asking test a control? (control)
 
@@ -230,13 +233,13 @@ list
 - (v@p3) @p3 Pick orders over the limit, // and __@p3b* see if they were stopped__
 --- @nv
 # Is it rarely enough, or __@ti2 never enough__?
-table What you want to know | Is asking enough?
+table You want to know | Is asking enough?
 - @o1 If an amount is right | __@o1b Rarely__
 - @o2 If a control operated effectively | __@o2b=yellow* Never alone__
-text @o3 With a control, you ask, and you also __@o3b watch it__, // __@o3c look at what it left__, or __@o3d do it again yourself__
+text @o3 After you ask, you also __@o3b watch the control__, // __@o3c look at its records__, or __@o3d do it again yourself__
 ```
 
-There's one place where the rule is even stricter. [ct] Say that Grizzly has a control: it stops an order when a customer [ct2] owes it more than a limit. You want to know if that works, so [p1] you ask the clerk, who says, [ti1] "We always check the limit." [p2] And you ask [p2b] a second clerk, who says the same. That's still only asking. [p3] So you pick some orders that were over the limit, and [p3b] see if they were stopped. [nv] Here's how to keep it straight. [o1] To show that an amount is right, inquiry alone is [o1b] rarely enough. [o2] To test whether a control operated effectively, inquiry alone is [ti2] [o2b] never enough. [o3] You ask, and you also [o3b] watch the control, [o3c] look at what it left behind, or, best of all, [o3d] do it again yourself.
+There's one place where the rule is even stricter. [ct] Say that Grizzly has a control: it stops an order when a customer [ct2] owes it more than a limit. You want to know if that works, so [p1] you ask the clerk, who says, [ti1] "We always check the limit." [p2] And you ask [p2b] a second clerk, who says the same. That's still only asking. [p3] So you pick some orders that were over the limit, and [p3b] see if they were stopped. [nv] So there are two rules, and they sound alike. [o1] To show that an amount is right, inquiry alone is [o1b] rarely enough. [o2] To test whether a control operated effectively, inquiry alone is [ti2] [o2b] never enough. People can believe that they do something every time, and be wrong. [o3] So after you ask, you also [o3b] watch the control at work, [o3c] look at its records, or, best of all, [o3d] do it again yourself.
 
 ## When your evidence doesn't agree (clash)
 
@@ -262,7 +265,7 @@ list plain
 - @u2 And what __@u2b* goes against it__
 ```
 
-So here, two pieces of evidence [ti1] don't agree. The standards tell you what to do. [k1] First, you do [k1b] more work, until you know why. That's what you just did. [k2] Then you look at [k2b] the rest of the audit, and ask what else this could change. [k3] And if there's [k3b] no way to find out, that's a scope limitation, which can change your opinion. [mo] So what else did the controller [ti2] tell you on Monday? [n1] All sales are final, [n1b] and [n1c] two contracts say no. [n2] Every December shipment was billed. [n2b] [n2c] Now you check that. [n3] No customer is disputing a bill. [n3b] [n3c] You check that, too. [wei] It's easy to stop as soon as you hear the answer that you expected. But you have to weigh [ti3] both sides: [u1] the evidence that [u1b] agrees with management, [u2] and the evidence that [u2b] goes against it. The second kind is easier to miss, because nobody will hand it to you.
+So here, two pieces of evidence [ti1] don't agree. The standards tell you what to do. [k1] First, you do [k1b] more work, until you know why. That's what you just did. [k2] Then you look at [k2b] the rest of the audit, and ask what else this could change. [k3] And if there's [k3b] no way to find out, that's a scope limitation, which can change your opinion. [mo] So what else did the controller [ti2] tell you on Monday? If one answer was wrong, the others could be wrong, too. [n1] All sales are final, [n1b] and [n1c] two contracts say no. [n2] Every December shipment was billed. [n2b] [n2c] Now you check that. [n3] No customer is disputing a bill. [n3b] [n3c] You check that, too. [wei] It's easy to stop as soon as you hear the answer that you expected. But you have to weigh [ti3] both sides: [u1] the evidence that [u1b] agrees with management, [u2] and the evidence that [u2b] goes against it. The second kind is easier to miss, because nobody will hand it to you.
 
 ## How would you check it? (check)
 
@@ -289,7 +292,7 @@ table They say | You | It is called
 - @h3 "Our new store raised sales" | @h3b Compare stores | @h3c __@h3d Analytical procedure__
 ```
 
-So after every answer, ask yourself how you'd check it. Apart from inquiry, there are [ti1] six ways to get evidence. [w1] You can [w1b] inspect a paper, or a machine. [w2] You can [w2b] observe people while they work. [w3] You can get [w3b] a confirmation from somebody outside. [w4] You can [w4b] recalculate a number, [w5] [w5b] reperform something that the company did, [w6] or use [w6b] analytical procedures, to see if a number is what you'd expect. [t1] So how would you check [ti2] these three? [e1] The warehouse supervisor says, "We count every Friday." [e1b] So go on Friday, and watch. [e1c] That's [e1d] observation. [e2] The lawyer says, "That lawsuit is settled." [e2b] Read the settlement. [e2c] [e2d] Inspection. [e3] "Polar owes us $80,000." [e3b] Ask Polar directly. [e3c] [e3d] Confirmation. [t2] And [ti3] these? [h1] "The interest is right." [h1b] Work it out yourself. [h1c] [h1d] Recalculation. [h2] "We reconcile the bank account every month." [h2b] Do one yourself. [h2c] [h2d] Reperformance. [h3] "Our new store raised sales." [h3b] Compare the sales of each store. [h3c] [h3d] That's an analytical procedure.
+So after every answer, ask yourself how you'd check it. Apart from inquiry, there are [ti1] six ways to get evidence. [w1] You can [w1b] inspect a paper, or a machine. [w2] You can [w2b] observe people while they work. [w3] You can get [w3b] a confirmation from somebody outside. [w4] You can [w4b] recalculate a number, [w5] [w5b] reperform something that the company did, [w6] or use [w6b] analytical procedures, to see if a number is what you'd expect. [t1] So how would you check [ti2] these three? [e1] The warehouse supervisor says, "We count every Friday." [e1b] So go on Friday, and watch. [e1c] That's [e1d] observation. But it only tells you about the day that you were there. [e2] The lawyer says, "That lawsuit is settled." [e2b] Read the settlement. [e2c] [e2d] Inspection. [e3] "Polar owes us $80,000." [e3b] Ask Polar directly. [e3c] [e3d] Confirmation. [t2] And [ti3] these? They're a little harder. [h1] "The interest is right." [h1b] Work it out yourself. [h1c] [h1d] Recalculation. [h2] "We reconcile the bank account every month." [h2b] Do one yourself. [h2c] [h2d] Reperformance. [h3] "Our new store raised sales." [h3b] Compare the sales of each store. [h3c] [h3d] That's an analytical procedure.
 
 ## What is an answer for? (recap)
 

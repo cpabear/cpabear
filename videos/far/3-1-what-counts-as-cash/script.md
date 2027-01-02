@@ -94,16 +94,29 @@ big @nsf An NSF check
 list plain
 - @nsf2 That means __@nsf3 not sufficient funds__
 - @nsf4 Back to __@rec2* receivables__
+--- @hc
+# A check in your own drawer __@hc4 has not paid anybody__
+[left 38]
+image drawer-check 1:1 w=480
+[right]
+big @hc1 Bear Co. writes a check to a supplier
+list plain
+- @hc0 December 31: __@hc0+0.9 still in the drawer__
+- @hc2 Its name: __@hc3 a held check__
+- @hc5 __@hc5+0.2* Put the money back__ in cash
+- @hc6 The supplier __@hc7* is still owed__
 --- @st
-# Stamps in the cash box __@st1=yellow are not cash__
+# Some things in the cash box __@st1=yellow are not cash__
 [left 38]
 image stamps 1:1 w=480
 [right]
 big @st2 You can't pay a supplier with them
-text @st3 They are __@st4* a prepaid expense__
+list plain
+- @st3 Stamps: __@st4* a prepaid expense__
+- @iou An employee's IOU: __@iou1* a receivable__
 ```
 
-So what is cash? [c1] It's bills and coins, and [c2] it's money in the bank. And it's money that nothing [ti1] holds back. [c3] You can take it out [c4] any time, and spend it on [c5] anything you like. [ok] So the $52,500 at First Bank [ok1] is cash, [ok2] and so is the $500 [ok3] in the box. [chk] What about a check from a customer? [chk1] If it's [tod] dated today, Bear can take it to the bank today. That's cash. [jan] But this one is dated January 15, and Bear agreed to wait until then. So [ti2] on December 31, it's still [rec] a receivable. [bnc] What if a check bounces? That's called [nsf] an {NSF|N S F} check, [nsf2] for [nsf3] not sufficient funds. The customer [bnc1] still owes the money, so [nsf4] it goes back to [rec2] receivables. [st] And sometimes there are stamps in the cash box. They [st1] aren't cash either. [st2] You can't pay a supplier with stamps. They're [st3] something you've paid for and haven't used yet, [st4] a prepaid expense.
+So what is cash? [c1] It's bills and coins, and [c2] it's money in the bank. And it's money that nothing [ti1] holds back. [c3] You can take it out [c4] any time, and spend it on [c5] anything you like. [ok] So the $52,500 at First Bank [ok1] is cash, [ok2] and so is the $500 [ok3] in the box. [chk] What about a check from a customer? [chk1] If it's [tod] dated today, Bear can take it to the bank today. That's cash. [jan] But this one is dated January 15, and Bear agreed to wait until then. So [ti2] on December 31, it's still [rec] a receivable. [bnc] What if a check bounces? That's called [nsf] an {NSF|N S F} check, [nsf2] for [nsf3] not sufficient funds. The customer [bnc1] still owes the money, so [nsf4] it goes back to [rec2] receivables. [hc] Now turn it around. [hc1] Bear writes a check to a supplier and takes the money off its books. But [hc0] on December 31, the check is still in Bear's own drawer. That's called [hc2] [hc3] a held check, and it [hc4] hasn't paid anybody yet. So [hc5] the money goes back into cash, and [hc6] the supplier [hc7] is still owed. [st] And some things in the cash box [st1] aren't cash at all. [st2] You can't pay a supplier with postage stamps. [st3] Those are something you've paid for and haven't used yet, [st4] a prepaid expense. And if an employee borrowed from the box and left [iou] an {IOU|I O U}, that's [iou1] a receivable.
 
 ## Three months or less (months)
 
@@ -115,6 +128,7 @@ image calendar 1:1 w=480
 big @m1 It will soon be __@m2 a known amount of cash__
 list plain
 - @m3 __@m3+0.2* Three months or less__ to go
+- @m6 The rules say __@m6+0.3* "original maturity"__
 - @m4 Counted from __@m5* the day you buy it__
 --- @mm
 # A money market fund __@mm1 usually passes__
@@ -148,7 +162,7 @@ list plain
 - @why4 Only __@why5* the day Bear Co. bought it__ counts
 ```
 
-The line isn't only for cash. It's for cash and [m0] cash equivalents. These are [m1] investments that will turn into [m2] a known amount of cash, so soon that a change in interest rates hardly matters. How soon is that? [m3] Three months or less. And here's what people forget: [m4] you count from [m5] the day you buy it. [mm] A money market fund [mm1] usually passes. [mm2] It holds [mm3] very short loans, and [mm4] you can take your money out [mm5] whenever you want. So [mm6] Bear's $10,000 stays. [tb] Now the two Treasury bills. Both of them [ti1] pay on the same day, [tb1] January 31. [a1] Bear bought the $10,000 bill on December 1. That's [a2] two months before it pays, so [a3] it's [a4] a cash equivalent. [b1] Bear bought the $14,000 bill back on August 1. That was [b2] six months before. [b3] So it's [b4] a short-term investment, and it comes off the list. [why] Look at them [why1] on December 31, and you can't tell them apart. They both have [why2] one month left. But [why3] one is a cash equivalent and the other isn't, because what's left today [ti2] doesn't matter. [why4] What counts is [why5] the day Bear bought it.
+The line isn't only for cash. It's for cash and [m0] cash equivalents. These are [m1] investments that will turn into [m2] a known amount of cash, so soon that a change in interest rates hardly matters. How soon is that? [m3] Three months or less. The rules call this [m6] the original maturity. And here's what people forget. [m4] You count it from [m5] the day you buy it. [mm] A money market fund [mm1] usually passes. [mm2] It holds [mm3] very short loans, and [mm4] you can take your money out [mm5] whenever you want. So [mm6] Bear's $10,000 stays. [tb] Now the two Treasury bills. Both of them [ti1] pay on the same day, [tb1] January 31. [a1] Bear bought the $10,000 bill on December 1. That's [a2] two months before it pays, so [a3] it's [a4] a cash equivalent. [b1] Bear bought the $14,000 bill back on August 1. That was [b2] six months before. [b3] So it's [b4] a short-term investment, and it comes off the list. [why] Look at them [why1] on December 31, and you can't tell them apart. They both have [why2] one month left. But [why3] one is a cash equivalent and the other isn't, because what's left today [ti2] doesn't matter. [why4] What counts is [why5] the day Bear bought it.
 
 ## The clock starts when you buy (clock)
 
@@ -200,7 +214,8 @@ stack max=500 h=110 The $500 that should be in the box
 - @n1 gray 120 __@n1+0.4 $120__ ;; Money
 - @n2 green 340 __@n2+0.4 $340__ ;; Receipts
 - (hatch) @n4 gray 40 __@n4+0.4 $40__ ;; Missing
-eq @f0 $500 - $120 = | @f1 ((@f1+0.3 $380)) to fill it up again
+eq @n3 $120 + $340 = ((@n3+0.5=black $460))
+eq @f0 $500 - $120 = ((@f1+0.3 $380)) | @f1 to fill it up again
 --- @ent
 # The expenses go on the books __@ti3 when you fill it__
 journal December 30, Year 1
@@ -220,7 +235,7 @@ list plain
 - @no6 __@no7* Fill it at year-end__, // or the expenses miss the year
 ```
 
-Now the petty cash. It's a small box of money for [ti1] small things, like parking and postage. [cu] One person [cu1] looks after it. [five] Bear's box is always supposed to hold [five1] $500, in money and receipts together. [pay] When somebody takes money out, [pay1] a receipt goes in. And [pay2] nobody makes [pay3] an entry yet. [cnt] On December 30, somebody counts the box. It holds [n1] $120 in money and [n2] $340 in receipts. That's only $460. [n4] So $40 [ti2] is missing. [f0] To get back to $500 in money, Bear writes a check for [f1] $380. [ent] And [ti3] that's when the expenses go on the books. [e1] Debit the expenses for $340, from the receipts. [e2] Debit cash over and short for the missing $40, which is an expense too. [e3] And credit cash for $380. [ov8] If there were too much in the box, cash over and short would be [ov9] a credit, a bit of revenue. [no] Notice that the petty cash account [no1] doesn't move. [no3] It was set up at $500, and [no2] it's still $500. [no4] It only changes if Bear wants [no5] a bigger or a smaller box. [no6] And always [no7] fill the box at year-end, or those expenses miss the year.
+Now the petty cash. It's a small box of money for [ti1] small things, like parking and postage. [cu] One person [cu1] looks after it. [five] Bear's box is always supposed to hold [five1] $500, in money and receipts together. [pay] When somebody takes money out, [pay1] a receipt goes in. And [pay2] nobody makes [pay3] an entry yet. [cnt] On December 30, somebody counts the box. It holds [n1] $120 in money and [n2] $340 in receipts. That's [n3] only $460. [n4] So $40 [ti2] is missing. [f0] To get back to $500 in money, Bear writes a check for [f1] $380. [ent] And [ti3] that's when the expenses go on the books. [e1] Debit the expenses for $340, from the receipts. [e2] Debit cash over and short for the missing $40, which is an expense too. [e3] And credit cash for $380. [ov8] If there were too much in the box, cash over and short would be [ov9] a credit, a bit of revenue. [no] Notice that the petty cash account [no1] doesn't move. [no3] It was set up at $500, and [no2] it's still $500. [no4] It only changes if Bear wants [no5] a bigger or a smaller box. [no6] And always [no7] fill the box at year-end, or those expenses miss the year.
 
 ## Money that is locked away (locked)
 
@@ -242,6 +257,7 @@ big @sv1 A compensating balance
 list plain
 - @sv2 It stays in the bank // __@sv3 for the loan's three years__
 - @sv4 Off the cash line, and onto // __@sv5* a line of its own__
+- @sv6 Only an informal promise? // __@sv7 It stays in cash__, with a note
 --- @cn
 # Current or noncurrent? Ask __@cn0 what it is for__
 cards h=250
@@ -250,7 +266,7 @@ cards h=250
 text @cn5 Even if it is spent __@cn6 in six months__, it turns into __@cn7 a long-term asset__
 ```
 
-Some cash belongs to you, but [ti1] you aren't free to spend it. That's called restricted cash. At the end of 2025, Lyft had about [ly1] $1.1 billion of cash and cash equivalents. And it had another [ly2] $705 million on a separate line, for restricted cash. [ly3] Most of that was held as [ly4] collateral for insurance. [sv] Bear has some too. A bank gave it a three-year loan, and until that loan is paid, Bear [ti2] has to leave $15,000 in a savings account there. That's called [sv1] a compensating balance. [sv2] The money's stuck [sv3] for those three years. [sv4] So it comes off the cash line, and gets [sv5] a line of its own. [cn] Is that line current or noncurrent? Look at [cn0] what the money's for, and when it'll be used. [cn1] If it's for bills that are due next year, [cn2] it's current. [cn3] If it's for a new factory, [cn4] it's noncurrent. [cn5] And that's true even if Bear pays the builder [cn6] in six months, because the money is about to turn into [cn7] a long-term asset.
+Some cash belongs to you, but [ti1] you aren't free to spend it. That's called restricted cash. At the end of 2025, Lyft had about [ly1] $1.1 billion of cash and cash equivalents. And it had another [ly2] $705 million on a separate line, for restricted cash. [ly3] Most of that was held as [ly4] collateral for insurance. [sv] Bear has some too. A bank gave it a three-year loan, and until that loan is paid, Bear [ti2] has to leave $15,000 in a savings account there. That's called [sv1] a compensating balance. [sv2] The money's stuck [sv3] for those three years. [sv4] So it comes off the cash line, and gets [sv5] a line of its own. But say it were [sv6] only an informal promise, and Bear was legally free to take the money out. Then [sv7] it would stay in cash, and a note would tell readers about the promise. [cn] Is that line current or noncurrent? Look at [cn0] what the money's for, and when it'll be used. [cn1] If it's for bills that are due next year, [cn2] it's current. [cn3] If it's for a new factory, [cn4] it's noncurrent. [cn5] And that's true even if Bear pays the builder [cn6] in six months, because the money is about to turn into [cn7] a long-term asset.
 
 ## An account below zero (over)
 
@@ -312,9 +328,10 @@ text @cf6 Bear Co. shows __@cf7 how the two connect__
 table Bear Co.'s cash, on | December 31, Year 1
 - @wh1 The balance sheet | ((@wh1+0.5 $73,000))
 - @wh2 The statement of cash flows | ((@wh2+0.7 $88,000))
+text @wh3 The overdraft is a loan, so a change in it is __@wh4* financing__
 ```
 
-Now let's correct the list. It starts at [z1] $100,000. [z2] The August Treasury bill comes off, and so do [z3] the restricted savings and [z4] the check for January. [z5] The overdraft goes back on, because it was never negative cash. That leaves [z6] $73,000. So the list was [ti1] $27,000 too high. [bs] Here's [bs1] where everything goes. [s1] Cash and cash equivalents are $73,000. [s2] The August bill is a short-term investment. [s3] The check goes back into accounts receivable. [s4] The restricted cash is noncurrent, because Bear's loan runs for three more years. And [s5] the overdraft is down in the current liabilities. [cf] There's one more place to look. The statement of cash flows [cf1] is different, because its total [cf2] counts restricted cash too. So it ends with [cf3] $73,000 [cf4] plus $15,000, which is [cf5] [ti3] $88,000. [cf6] Bear shows its readers [cf7] how the two connect. [wh] So when a question asks for cash, check [wh0] which statement it means. [wh1] On the balance sheet, it's $73,000. [wh2] On the statement of cash flows, it's $88,000. Both are right.
+Now let's correct the list. It starts at [z1] $100,000. [z2] The August Treasury bill comes off, and so do [z3] the restricted savings and [z4] the check for January. [z5] The overdraft goes back on, because it was never negative cash. That leaves [z6] $73,000. So the list was [ti1] $27,000 too high. [bs] Here's [bs1] where everything goes. [s1] Cash and cash equivalents are $73,000. [s2] The August bill is a short-term investment. [s3] The check goes back into accounts receivable. [s4] The restricted cash is noncurrent, because Bear's loan runs for three more years. And [s5] the overdraft is down in the current liabilities. [cf] There's one more place to look. The statement of cash flows [cf1] is different, because its total [cf2] counts restricted cash too. So it ends with [cf3] $73,000 [cf4] plus $15,000, which is [cf5] [ti3] $88,000. [cf6] Bear shows its readers [cf7] how the two connect. [wh] So when a question asks for cash, check [wh0] which statement it means. [wh1] On the balance sheet, it's $73,000. [wh2] On the statement of cash flows, it's $88,000. Both are right. [wh3] And the overdraft is really a loan from the bank, so on the statement of cash flows, a change in it is [wh4] financing.
 
 ## The whole thing on one screen (recap)
 

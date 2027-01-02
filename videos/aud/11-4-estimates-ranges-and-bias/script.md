@@ -37,6 +37,7 @@ columns h=430
 - (legend) green Cents a pound
 - @gs Before | ((@c1 82))
 - @c2 After | ((@c2b+0.2 72))
+- @oth gray What others paid | ((@oth2=black 87))
 [right]
 big @eps A lower cost is __@eps+0.8 a higher profit__
 table Earnings a share |
@@ -53,7 +54,7 @@ list plain
 small @sec SEC, complaint against Diamond Foods, Inc., // January 9, 2014
 ```
 
-An accounting estimate is [what] a guess about something that hasn't happened yet. [e1] Which stores won't pay? [e2] Which skis will break? [e3] And which ones won't sell? [ask] An auditor asks two things about those guesses. [a1] Is each one reasonable? [a2] And do they all lean the same way? [dia] Remember Diamond Foods? It had to [ti1] guess a price, too. [d1] Walnuts were a big part of what it sold. [d2] It bought its walnuts in the fall, [d2b] and it didn't set the price until the next summer. [d3] So every quarter, it had to guess what they cost. [gs] Its books said [c1] 82 cents a pound. [c2] In February 2010, while it was closing the quarter, it changed that to [c2b] 72. [eps] A lower cost means a higher profit. [exp] Analysts expected 47 cents a share, [rep] and it reported 48. [sec] The SEC called it fraud. [set] The company settled for $5 million, [adm] without admitting or denying it. [title] In this video, we'll see [range over] what to do when an estimate misses, [four bias] and what to do when four of them pass, but all lean one way. [signs] Then we'll look for more signs, [clash] deal with evidence that disagrees, [unsure] and ask how wrong a number could be.
+An accounting estimate is [what] a guess about something that hasn't happened yet. [e1] Which stores won't pay? [e2] Which skis will break? [e3] And which ones won't sell? [ask] An auditor asks two things about those guesses. [a1] Is each one reasonable? [a2] And do they all lean the same way? [dia] Take Diamond Foods, a snack company. It had to [ti1] guess a price, too. [d1] Walnuts were a big part of what it sold. [d2] It bought its walnuts in the fall, [d2b] and it didn't set the price until the next summer. [d3] So every quarter, it had to guess what they cost. [gs] Its books said [c1] 82 cents a pound. [c2] In February 2010, while it was closing the quarter, it changed that to [c2b] 72. [oth] Other buyers were paying about [oth2] 87. [eps] A lower cost means a higher profit. [exp] Analysts expected 47 cents a share, [rep] and it reported 48. [sec] The SEC called it fraud. [set] The company settled for $5 million, [adm] without admitting or denying it. [title] In this video, we'll see [range over] what to do when an estimate misses, [four bias] and what to do when four of them pass, but all lean one way. [signs] Then we'll look for more signs, [clash] deal with evidence that disagrees, [unsure] and ask how wrong a number could be.
 
 ## When a number misses the range (range)
 
@@ -66,7 +67,7 @@ big @pol Polar Inc. __@pol+0.4 makes skis__
 list plain
 - @priv It is __@priv+0.3 not a public company__
 - @alw Its allowance for stores // that won't pay is __@m* $180,000__
-small @priv AICPA auditing standards (GAAS) govern estimates for a private company; PCAOB standards apply to a public one.
+small @priv So we use AICPA auditing standards (GAAS)
 --- @rg
 # How far off is it? Measure to __@near2* the nearest end__
 svg h=540
@@ -86,7 +87,7 @@ table What our evidence gives us | Measure | The misstatement
 text @jud Both go on our list as __@jud+0.8 a judgmental misstatement__
 ```
 
-[pol] Polar makes skis, [priv] and it isn't a public company, so we use the AICPA's rules. [alw] It sells to a lot of small stores, and [ti1] some of them won't pay. Its allowance for that is [m] $180,000. [rg] We made our own range, from [lo] $200,000 [hi] to $260,000. [out] So Polar's number is outside it. How big is the misstatement? [far] Is it the distance to the far end, [far2] $80,000? No. [mid] To the middle, [mid2] $50,000? No. [near] We measure to [near2] the nearest end, and that's [near3] $20,000. Any amount inside [fine] our range would be reasonable, so Polar is wrong by [atl] at least that much. [pt] Now change one thing. Say that our evidence gives us [pt1] one number, [pt1b] $230,000, and not a range. Then we measure [pt3] all the way to it, and that's [pt3b] $50,000. [pt4r] So on the exam, check what the auditor has first. A range means [pt4s] the nearest end. [jud] Both of them go on our list of misstatements, as a judgmental one.
+[pol] Polar makes skis, [priv] and it isn't a public company, so we use the AICPA's rules. [alw] It sells to a lot of small stores, and [ti1] some of them won't pay. Its allowance, which is its guess of what it won't collect, is [m] $180,000. [rg] We made our own range, from [lo] $200,000 [hi] to $260,000. [out] So Polar's number is outside it. How big is the misstatement? [far] Is it the distance to the far end, [far2] $80,000? No. [mid] To the middle, [mid2] $50,000? No. [near] We measure to [near2] the nearest end, and that's [near3] $20,000. Any amount inside [fine] our range would be reasonable, so Polar is wrong by [atl] at least that much. [pt] Now change one thing. Say that our evidence gives us [pt1] one number, [pt1b] $230,000, and not a range. Then we measure [pt3] all the way to it, and that's [pt3b] $50,000. [pt4r] So on the exam, check what the auditor has first. A range means [pt4s] the nearest end. [jud] Both of them go on our list of misstatements, as a judgmental one.
 
 ## Too high is wrong, too (over)
 
@@ -116,7 +117,8 @@ list plain
 - @yrs At the end of each year, __@yrs+0.4 1995 to 1998__
 - @m1 Reserves of __@m1+0.6* $200 million to $900 million__
 text @q "...not determined from factually based // __@q1=line formulas, analysis or statistics__"
-small @set It settled without admitting or denying it. The SEC // didn't say __@nsm that it used them to lift a year__. // SEC, order against Microsoft Corporation, // June 3, 2002
+text @set It settled __@set+0.3 without admitting or denying__ it, // and the SEC __@nsm=yellow did not say__ that it used them // to lift a bad year
+small @ms SEC, order against Microsoft Corporation, June 3, 2002
 --- @our
 # What could Kermode Corp. do with __@ti3 an extra reserve__?
 columns h=390 $
@@ -128,7 +130,7 @@ columns h=390 $
 text @flat Three different years, and __@flat+0.6 one flat line__: that is __@nm* smoothing__
 ```
 
-Now the other side. [ker] Kermode Corp. makes snowmobiles, with a warranty. [res] Its reserve for repairs is $500,000. [rg] Our range stops at $470,000. [o30] So it's [o30t] too high, by at least $30,000. [care] You might say that they're just being careful. Why would an auditor mind [ti1] a careful guess? [exp] Because if there's too much in the reserve, [exp2] there's too much expense this year, [low] and too little profit. [ms] The SEC found that Microsoft kept reserves with [ti2] nothing to back them up. [yrs] From 1995 to 1998, [m1] they came to between $200 million and $900 million. [q] They were, quote, "not determined from factually based [q1] formulas, analysis or statistics." [set] It settled, without admitting or denying it. The SEC didn't say [nsm] that it ever used them to lift a bad year. [our] But here's how any company could, with [ti3] an extra reserve. [y1] In Year 1, Kermode earns [y1b] $150,000. It puts [y1d] $40,000 too much in the reserve, and reports [y1c] $110,000. [y2] In Year 2, it earns [y2b] $100,000, takes [y2d] $10,000 out, and reports [y2c] $110,000 again. [y3] In Year 3, it earns only [y3b] $80,000. It takes out [y3d] the last $30,000, and reports [y3c] $110,000. [flat] Three different years, and one flat line. [nm] That's called smoothing, and it hid a decline.
+Now the other side. [ker] Kermode Corp. makes snowmobiles, with a warranty. [res] Its reserve for repairs, which is what it thinks they'll cost, is $500,000. [rg] Our range stops at $470,000. [o30] So it's [o30t] too high, by at least $30,000. [care] You might say that they're just being careful. Why would an auditor mind [ti1] a careful guess? [exp] Because if there's too much in the reserve, [exp2] there's too much expense this year, [low] and too little profit. [ms] The SEC found that Microsoft kept reserves with [ti2] nothing to back them up. [yrs] From 1995 to 1998, [m1] they came to between $200 million and $900 million. [q] They were, quote, "not determined from factually based [q1] formulas, analysis or statistics." [set] It settled, without admitting or denying it. The SEC [nsm] didn't say that it ever used them to lift a bad year. [our] But here's how any company could, with [ti3] an extra reserve. [y1] In Year 1, Kermode earns [y1b] $150,000. It puts [y1d] $40,000 too much in the reserve, and reports [y1c] $110,000. [y2] In Year 2, it earns [y2b] $100,000, takes [y2d] $10,000 out, and reports [y2c] $110,000 again. [y3] In Year 3, it earns only [y3b] $80,000. It takes out [y3d] the last $30,000, and reports [y3c] $110,000. [flat] Three different years, and one flat line. [nm] That's called smoothing, and it hid a decline.
 
 ## Four estimates that all pass (four)
 
@@ -180,7 +182,7 @@ list plain
 - @in It can be there when __@in+0.8 every number passes__
 - @ptn It shows in __@ptn+0.3* a pattern__, not in one estimate
 --- @trap
-# Two answers that __@ti1=yellow are both wrong__
+# Two mistakes that are __@ti1=yellow easy to make__
 buckets h=210
 - @t1 ![stamp] Do nothing
   - @t1b "They are __@t1c=yellow* all inside__, so we are done"
@@ -194,7 +196,7 @@ cards h=220
 - @k3 ![covered-eyes] __@k3+0.7 On purpose?__ ;; It may be __@k3f fraud__
 ```
 
-The name for this is [bias] management bias. [nt] It means that the numbers aren't neutral. [in] It can be there even when every number passes, [ptn] because it shows in a pattern, and not in one estimate. [trap] The exam likes two answers that [ti1] are both wrong. [t1] One is to do nothing, [t1b] because the numbers are [t1c] all inside. [t2] The other is to call it fraud, [t2b] because they [t2c] all lean one way. [do] So what do we [ti2] do about it? [k1] We look at our risks again, since these estimates are riskier than we thought. [k2] We look at the statements as a whole. The four together [k2b] may be a material misstatement, even if no single one is. [k3] And if it looks like somebody did it on purpose, we ask if it's [k3f] fraud.
+The name for this is [bias] management bias. [nt] It means that the numbers aren't neutral. [in] It can be there even when every number passes, [ptn] because it shows in a pattern, and not in one estimate. [trap] There are two mistakes that are [ti1] easy to make here. [t1] One is to do nothing, [t1b] because the numbers are [t1c] all inside. [t2] The other is to call it fraud, [t2b] because they [t2c] all lean one way. [do] So what do we [ti2] do about it? [k1] We look at our risks again, since these estimates are riskier than we thought. [k2] We look at the statements as a whole. The four together [k2b] may be a material misstatement, even if no single one is. [k3] And if it looks like somebody did it on purpose, we ask if it's [k3f] fraud.
 
 ## Four more signs (signs)
 

@@ -229,7 +229,7 @@ Debt is capital-related because of what the borrowed money paid for, not because
 
 **One issue, several purposes.** Governments often sell a single bond issue to finance several things. Only the portion attributable to acquiring, constructing, or improving capital assets is capital-related. If Grizzly County sells \$10,000,000 of general obligation bonds and spends \$8,000,000 on a new jail and \$2,000,000 on a legal settlement, only the \$8,000,000 reduces net investment in capital assets. The other \$2,000,000 bought no capital asset, so it reduces unrestricted net position, like the deficit notes and pension obligation bonds above.
 
-**Refunding bonds.** When a government issues new bonds to pay off old ones, the new bonds take the character of the debt they refund. Bonds that refund capital-related bonds are capital-related, even though their proceeds went to the old bondholders rather than into a building: the building is still financed by debt, now in a different form. Bonds that refund pension obligation bonds are not capital-related. A deferred loss or gain on refunding capital-related debt goes into net investment in capital assets along with the new debt, as in the example above.
+**Refunding bonds.** When a government issues new bonds to pay off old ones, the new bonds take the character of the debt they refund. Bonds that refund capital-related bonds are capital-related, even though their proceeds went to the old bondholders rather than into a building: the building is still financed by debt, now in a different form. Bonds that refund pension obligation bonds are not capital-related. A deferred loss or gain on refunding capital-related debt (see [Refundings Paid from Existing Resources](../governmental-financial-statements/governmental-funds-financial-statements.md#refundings-paid-from-existing-resources)) goes into net investment in capital assets along with the new debt, as in the example above.
 
 Both cases come down to the same question: what did the money ultimately pay for?
 
@@ -584,6 +584,18 @@ small Between them is the restricted cash, also $1,500,000.
 
 ## Journal Entries and Their Effect on the Components {/* #journal-entries-and-their-effect-on-the-components */}
 
+Some events change total net position. Others only move an amount from one component to another. In this table, a hyphen means no change:
+
+| Event | In capital assets | Restricted | Unrestricted | Total |
+|---|---|---|---|---|
+| Bonds sold for a building, and some or all of the money spent on it | - | - | - | - |
+| Restricted grant received and recognized as revenue | - | Up | - | Up |
+| That grant spent on a capital asset | Up | Down | - | - |
+| Depreciation | Down | - | - | Down |
+| Capital debt paid off with unrestricted cash | Up | - | Down | - |
+
+The entries below show why.
+
 ### Borrowing and Building {/* #borrowing-and-building */}
 
 Kodiak County issues \$5,000,000 of bonds to build a courthouse and spends \$4,200,000 by year-end. The bond covenant restricts the unspent proceeds to construction.
@@ -605,6 +617,19 @@ Cr. Cash[a] 4,200,000
 - Unrestricted: **no change**.
 
 That is the right answer, because borrowing and spending the money on an asset does not change total net position at all.
+
+A common mistake is to split the unspent cash from its debt: to put the \$800,000 of cash in restricted, and forget the debt that came with it. Restricted would then look \$800,000 too high. Because unrestricted is whatever is left over, it would look \$800,000 too low. The total would still be right, so nothing in the statement would warn you.
+
+```drawing
+id: FIG-BAR-01523
+# Split the cash from its debt, and two parts are wrong
+text: What Kodiak County's bonds and courthouse do to each component of net position. With the unspent cash and its debt kept together, every component and the total change by $0. With the cash in restricted and its debt forgotten, restricted rises by $800,000 and unrestricted falls by $800,000, while the total still changes by $0.
+table Change in net position | Split up | Together
+- In capital assets | $0 | $0
+- Restricted | __=yellow 800,000__ | 0
+- Unrestricted | __=yellow (800,000)__ | 0
+- (total) Total | $0 | $0
+```
 
 ### A Restricted Grant {/* #a-restricted-grant */}
 

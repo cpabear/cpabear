@@ -404,6 +404,17 @@ Cr. Other Financing Sources (Bond Proceeds)[ofs] 5,000,000
 Cr. Other Financing Sources (Premium on Bonds)[ofs] 100,000
 ```
 
+The costs of issuing bonds, such as the underwriter's and the lawyers' fees, are an **expenditure** of the fund. That is true even when the underwriter keeps its fee and sends the city the rest. The fund still reports the full face amount and the full premium or discount, not the net cash it received. Suppose Polar County sells \$2,000,000 of bonds for \$2,040,000, and the underwriter keeps \$30,000:
+
+```journal
+Dr. Cash[a] 2,010,000
+Dr. Expenditures (Bond Issuance Costs)[xp] 30,000
+Cr. Other Financing Sources (Bond Proceeds)[ofs] 2,000,000
+Cr. Other Financing Sources (Premium on Bonds)[ofs] 40,000
+```
+
+Government-wide, the \$30,000 is an expense of the same year. It is not taken off the bonds or spread over their life, as a business would do.
+
 <MultipleChoice id="MCQ-BAR-01132">
 
 On April 1, Year 1, Bear City issues \$4,000,000 of 6%, 10-year general obligation bonds at 97 and amortizes the discount straight-line. Interest is due each April 1 and October 1, and the debt service fund received no resources in Year 1 for the April 1, Year 2, payment. What amounts should Bear City report as interest expense in its government-wide statement of activities and as interest expenditures of the debt service fund, respectively, for the year ended December 31, Year 1?

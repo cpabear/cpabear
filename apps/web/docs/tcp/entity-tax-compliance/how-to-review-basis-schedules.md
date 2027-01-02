@@ -21,7 +21,7 @@ This page gives you the method and the rules for that review. It starts with how
 
 A basis schedule is a roll-forward: a beginning balance, increases, decreases, and an ending balance. Errors come from three places: a line that does not match its source document, lines applied in the wrong order, and beginning balances or carryforwards that do not match last year's schedule. Work every schedule the same way:
 
-1. **Tie every line to a source document.** The K-1 supports income, loss, deductions, tax-exempt income, nondeductible expenses, and distributions. Everything else needs its own document: the deed and assumption agreement for contributed property, the note or loan agreement for a loan, the guarantee, the partnership agreement for profit shares and debt sharing, and the statement attached to the K-1 for property distributed.
+1. **Tie every line to a source document.** The K-1 supports income, loss, deductions, tax-exempt income, nondeductible expenses, and distributions. Everything else needs its own document: the deed and assumption agreement for contributed property, the note or loan agreement for a loan, the guarantee, the partnership agreement for profit shares and debt sharing, and the statement attached to the K-1 for property distributed. Then go the other way: read down the K-1 and find each item on the schedule. Going from the schedule to the K-1 catches a wrong amount, but only going from the K-1 to the schedule catches an item that was left out, such as a nondeductible fine.
 2. **Rebuild the order.** Basis never goes below zero, so the order of the adjustments decides what is taxable and what is deductible. Recompute the schedule in the order the regulations require and compare.
 3. **Check the carryforwards.** Beginning stock basis, debt basis, outside basis, and the amount at risk should equal last year's ending balances, and each suspended loss should be carried under the limit that suspended it.
 4. **Trace each correction to the return.** A basis error almost always changes something reported: a gain on Form 8949, a loss on Schedule E, a carryforward. Note the form and the amount.
@@ -49,9 +49,9 @@ Kim owns all of the stock of Cub Inc., an S corporation. A reviewer is tying eac
 - Nondividend distributions that reduce stock basis
   > Box 16, code D of the K-1 reports distributions, with an attached statement for any property, so the K-1 supports this line.
 - [o] Debt basis from the loan Kim made to Cub
-  > The K-1 does not report loans from shareholders. Debt basis needs the note or loan agreement, evidence that Kim advanced her own money, and last year's Form 7203 for any reduction.
+  > Item I of the K-1 gives the balance of Kim's loans to Cub, but not her basis in them. Debt basis needs the note or loan agreement, evidence that Kim advanced her own money, and last year's Form 7203 for any reduction.
 
-The K-1 supports the items Cub passes through: income, losses, deductions, tax-exempt income, nondeductible expenses, and distributions. A shareholder loan is a transaction between Kim and Cub, so the reviewer ties debt basis to the note, the bank record showing that Kim made the advance, and the prior-year Form 7203, which shows whether earlier losses reduced it. The K-1 reports repayments of shareholder loans (box 16, code E), but not the loans themselves.
+The K-1 supports the items Cub passes through: income, losses, deductions, tax-exempt income, nondeductible expenses, and distributions. A shareholder loan is a transaction between Kim and Cub, so the reviewer ties debt basis to the note, the bank record showing that Kim made the advance, and the prior-year Form 7203, which shows whether earlier losses reduced it. The K-1 reports the balance of a shareholder's loans (item I) and the repayments (box 16, code E), but it does not show debt basis, which is less than the balance once losses have used part of it.
 
 </MultipleChoice>
 
@@ -161,6 +161,13 @@ A shareholder's stock basis rises with everything the corporation earns and fall
 <Picture name="scorp-basis-waterfall" />
 
 A nondividend distribution in excess of stock basis is capital gain. Losses and deductions in excess of stock basis go to debt basis, and when the two together cannot absorb them all, the allowed amount is spread pro rata over the loss and deduction items and the rest carries forward with its character (Form 7203, Part III). A shareholder can elect to take losses before nondeductible expenses (Reg. §1.1367-1(g)); nondeductible expenses that then exceed stock and debt basis carry over, the election binds later years, and Form 7203 has a checkbox for it (item E).
+
+> **Example:** After income and distributions, Taylor has \$18,000 of stock and debt basis left for the year's losses. The K-1 shows a \$24,000 ordinary business loss and a \$6,000 long-term capital loss, \$30,000 in all. The basis covers 60% of that total, so 60% of each loss is allowed:
+>
+> - **Ordinary business loss:** \$24,000 × 60% = **\$14,400** allowed, and \$9,600 carried forward
+> - **Long-term capital loss:** \$6,000 × 60% = **\$3,600** allowed, and \$2,400 carried forward
+>
+> A schedule that gives all \$18,000 to the ordinary loss has the right total and the wrong return, because only \$14,400 of it belongs on Schedule E.
 
 Two property rules come up in almost every review. Property [contributed](./s-corporations.md#contributions-of-noncash-property) under §351 adds its adjusted basis minus any liabilities the corporation assumes; if the liabilities exceed the basis, the excess is §357(c) gain to the shareholder, and the new stock takes a zero basis rather than a negative one. A [distribution](./s-corporations.md#distributions-of-noncash-property) of appreciated property produces corporate gain under §311(b) that passes through first, and then the distribution reduces basis at the property's **FMV**.
 

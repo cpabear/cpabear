@@ -86,11 +86,56 @@ timeline 0..2
 
 </MultipleChoice>
 
+### What One Infected Computer Can Reach {/* #what-one-infected-computer-can-reach */}
+
+To judge a network's design, pick one computer and count what it can reach. Suppose **Kingfisher Industries** has 24 computers, servers, and machines, and a laptop in sales is infected.
+
+- **On a flat network,** with nothing in between, the laptop can reach all 23 of the others, the factory's machines included.
+- **With zones and no openings,** it can reach only the other 5 laptops in sales. Sales cannot do its work, though, because the order system is in another zone.
+- **With the openings that people need,** it can reach 6: the 5 laptops and the order server.
+
+```drawing
+id: FIG-ISC-00801
+# Zones take the reach from 23 down to 6
+text: What one infected sales laptop can reach. On a flat network, 23 other devices. With zones and no openings, 5. With the openings that people need, 6.
+stack max=23 Flat network
+- gray 23 23 devices
+stack max=23 Zones, no openings
+- green 5 5 laptops
+stack max=23 Zones, with openings
+- green 6 5 laptops, 1 server
+```
+
+Each opening is a firewall rule, and each gives back a little of the protection, so an organization keeps them few and records a reason for each. Segmentation prevents neither the bad attachment nor the infection. It limits how far the problem goes.
+
+Segmentation can also be a **compensating control**. Some factory machines run software that its maker no longer updates, so the usual control, a patch, does not exist. Putting such a machine in a zone of its own, where almost nothing can reach it, makes up for the patch that the company cannot install.
+
+An auditor who wants to know whether the zones work needs more than the network diagram. The diagram shows what was designed, the firewall's rules show what was set up, and a test shows what happens: someone tries to get from one zone to another while the auditor watches. Suppose Kingfisher's guest Wi-Fi reaches the file server, because an opening made for a consultant in March was never closed. The diagram would still show a wall there.
+
 ### Virtual Private Networks (VPNs) {/* #virtual-private-networks-vpns */}
 
 <Picture name="tunnel-through-crowd" />
 
 A **virtual private network (VPN)** creates an encrypted tunnel across a public network, usually the internet. A **remote access VPN** connects an individual user, such as an employee working from home, to the organization's network. A **site-to-site VPN** connects two whole networks, such as headquarters and a branch office. VPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to **split tunneling**, a setting that lets a connected device reach the internet directly instead of through the corporate network, bypassing corporate defenses.
+
+With a **full tunnel**, everything the laptop sends goes to the company first and passes its web filters and intrusion prevention before it goes out to the internet. That is safer, and slower, because the company's own connection carries all of it. With a split tunnel, only the traffic for the company's systems goes through. That traffic is still encrypted, so the company's data on its way is not the weak point. The weak point is the rest: if an unfiltered page puts malware on the laptop, the laptop is also connected to the company's network. A company that allows split tunneling therefore relies on the controls on the laptop itself (see [Endpoint Security](#endpoint-security)).
+
+```drawing
+id: FIG-ISC-00802
+# Split tunneling: only work goes through the tunnel
+text: Two paths from a laptop. Traffic for the company's systems goes through the encrypted tunnel to the company's servers. Web browsing goes straight to the internet, so the company's filters never see it.
+svg h=450
+<picture name="bike-website" x="240" y="348" width="270" height="270" /><text x="240" y="420" text-anchor="middle" font-weight="500">The laptop</text>
+<road curve="390 198 560 198 560 113 760 113" class="green" /><road y="113" from="776" to="1190" class="green" />
+<road curve="390 263 560 263 560 353 760 353" /><road y="353" from="776" to="1190" />
+<text x="800" y="70" class="ax">In the encrypted tunnel</text><text x="800" y="418" class="ax">Past no company filter</text>
+<picture name="servers" x="1310" y="203" width="200" height="200" /><text x="1440" y="128" font-weight="500">Company</text>
+<picture name="globe" x="1310" y="443" width="200" height="200" /><text x="1440" y="368" font-weight="500">Internet</text>
+[phone]
+table From the laptop | Path | Filters see it
+- Work | In the tunnel | Yes
+- Browsing | Straight to the internet | __=yellow No__
+```
 
 <MultipleChoice id="MCQ-ISC-00467">
 
@@ -118,6 +163,8 @@ Wireless signals pass through walls, so wireless networks need extra protection:
 - **Separate guest networks**, which keep visitors off the corporate network.
 - **Hidden network names (SSIDs)** and **MAC address filtering**, which add a little obscurity but are easily defeated (device addresses can be spoofed), so they should never be the main control.
 
+Encryption alone does not settle who can join. When everyone uses one shared password, anyone who has ever known it can connect, from the parking lot as easily as from a desk, and that includes people who have left. Changing the password means telling everyone the new one. With 802.1X each person has a sign-in of their own, so the company removes one account and no one else has to do anything.
+
 <MultipleChoice id="MCQ-ISC-00468">
 
 Polar Inc.'s office Wi-Fi uses WPA2 with one shared password that has not changed in three years. To tighten security, the network administrator hides the network name (SSID) and turns on MAC address filtering so that only registered devices can connect. A consultant says these steps add little. Which of the following changes would most improve the security of Polar's wireless network?
@@ -134,6 +181,14 @@ Polar Inc.'s office Wi-Fi uses WPA2 with one shared password that has not change
 Hidden network names and MAC address filtering add a little obscurity but are easily defeated, so they should never be the main wireless control. Polar's real weaknesses are an older encryption standard and a single password known to everyone who has worked there in three years. Moving to WPA3 and requiring 802.1X authentication fixes both: traffic is better protected, and each person's access can be granted and revoked individually. A separate guest network then keeps visitors off the corporate network.
 
 </MultipleChoice>
+
+### Rogue Access Points {/* #rogue-access-points */}
+
+A **rogue access point** is a wireless access point that someone connects to the company's network without approval. Often the person means no harm: the signal is weak in a back office, so someone plugs an inexpensive router into the wall. It now offers a way into the network that no one has set up securely, and that the company does not know about. (An [evil twin](./threats-and-attacks.md#evil-twin-access-points) is different: it is an attacker's own access point that copies the name of the real network, and it need not be connected to the company's network at all.)
+
+Two controls address it. A wireless survey, done by walking through the building or by sensors that do it all the time, lists every network in range, and someone follows up on each one that is not on the approved list. That is a detective control. The preventive one is to keep unknown equipment off the wired network in the first place: turn off wall ports that no one uses, and require 802.1X there too, so that plugging something in is not enough.
+
+An auditor can repeat the survey, compare it with the company's list of approved access points, and ask for an explanation of each difference.
 
 ### Endpoint Security {/* #endpoint-security */}
 
@@ -189,6 +244,25 @@ System hardening removes everything a system does not need: unused services and 
 
 </MultipleChoice>
 
+### Checking a Server Against Its Baseline {/* #checking-a-server-against-its-baseline */}
+
+<Picture name="it-auditor-at-rack" />
+
+A server that was hardened when it was new may not be hardened today. Someone turns on a service to solve a problem and never turns it off, or an update brings back a default setting. This slow change is called **configuration drift**. So an auditor who tests hardening does not stop at the written baseline, or at the image that new servers are built from. The test compares the baseline with the settings of servers that are in use now.
+
+**Example:** **Polar Inc.**'s auditor picks a server that was built from the hardened image in January and compares it with the baseline in June:
+
+| Setting | Baseline | The Server in June |
+|---|---|---|
+| Default accounts | Removed | Removed |
+| File sharing | Off | **On** |
+| Administrator rights | 2 people | 2 people |
+| Security logging | On | On |
+
+File sharing was turned on for one afternoon in March, with no change request, and no one turned it off. The design of the control is sound, since the image was right. It did not operate effectively, because nothing detected the change. Polar could compare its servers with the baseline automatically every week, and investigate each difference.
+
+The same approach works for a VPN. To test whether departed users are removed promptly, the auditor starts from HR's list of people who left and looks for each of them among the active VPN accounts. Starting from the VPN's own list would show who has access, but not who should have lost it.
+
 ### Intrusion Detection and Prevention {/* #intrusion-detection-and-prevention */}
 
 | Feature | Intrusion Detection System (IDS) | Intrusion Prevention System (IPS) |
@@ -201,6 +275,8 @@ System hardening removes everything a system does not need: unused services and 
 <Picture name="guard-dog-and-camera" />
 
 Both can use **signature-based detection**, which compares traffic with known attack patterns and works well against known threats, and **anomaly-based detection**, which learns normal behavior and flags departures from it, catching some new (zero-day) attacks at the cost of more false positives.
+
+Either kind can be wrong in two ways. A **false positive** is an alert with no attack behind it, such as an employee who signs in from a hotel while on vacation. A **false negative** is an attack with no alert, such as an intruder who signs in with a stolen password that works: no signature matches, because nothing about the sign-in itself is an attack. Too many false positives are a risk of their own, since people who are used to false alarms stop looking.
 
 ```drawing
 id: FIG-ISC-00100
@@ -385,6 +461,40 @@ fork
 
 </MultipleChoice>
 
+### Reviewing a Firewall's Rules {/* #reviewing-a-firewalls-rules */}
+
+<Picture name="magnifier" />
+
+A firewall reads its rules from the top, and **the first rule that fits the traffic decides**. Everything below that rule is ignored. A review compares each rule with the organization's own security standard, and it also asks whether the rules work in the order they are in.
+
+**Example:** **Panda Industries** sells bamboo online. Its standard says that the internet may reach only the web store, that administrators sign in through one controlled computer (a **jump host**), that nothing travels unencrypted, that rules name their source, destination, and service, and that every rule keeps a log. These five of its rules fail:
+
+| Rule | From | To | Service | Action | What Is Wrong |
+|---|---|---|---|---|---|
+| **4** | Internet | Accounting server | Remote desktop | Permit | Anyone can try to sign in to an internal server, and the jump host is bypassed |
+| **5** | Warehouse | File server | FTP | Permit | FTP sends files and passwords unencrypted; SFTP would encrypt them |
+| **6** | Sales laptops | Any | Any | Permit | Sales needs only the order system and email |
+| **7** | Sales laptops | Payroll server | Any | Deny | It never runs, because rule 6 already fits the same traffic |
+| **8** | Any | Any | Any | Deny | The default deny is right, but its log is off, so no one sees who was turned away |
+
+Rule 7 shows why order matters. Read alone, it is a good rule. But when a sales laptop asks for payroll, rule 6 fits first and permits it. Rule 7 is a **shadowed rule**: a wider rule in front of it catches all of its traffic. The firewall's own counts give it away, since rule 6 was used 88,000 times last month and rule 7 not once.
+
+```drawing
+id: FIG-ISC-00803
+# The firewall stops reading at rule 6
+text: Questions in order. A sales laptop asks for the payroll server. Do rules 1 to 5 fit? No, they start somewhere else. Does rule 6 fit, from sales to any place? Yes: Permit. Rule 7, which denies payroll, is never read.
+table A sales laptop asks for payroll | Does it fit? | Result
+- Rules 1 to 5 | No, they start elsewhere | Read on
+- Rule 6: sales to any place | __=yellow Yes__ | __=yellow Permit__
+- Rule 7: sales to payroll, deny | Never read | None
+```
+
+A useful test is to choose a request that should fail, such as a stranger on the internet asking for the accounting server, and walk it down the list. Here rule 4 permits it, and the default deny at the end never gets a chance to refuse.
+
+Findings are ranked by risk rather than by rule number. Rule 4 comes first, because it opens the accounting server to everyone, then rule 6, because one infected sales laptop could go anywhere. Once rule 6 names only the order system and email, rule 7 is no longer needed, since the default deny refuses payroll anyway.
+
+A firewall rule is a change like any other, so the [change management](../information-systems/change-management.md) controls apply. Someone approves it, the ticket says why it is needed, and a temporary rule has an end date. If rule 4 was opened for one day of repairs in May and is still there in September, all three were missing. Organizations also review the whole rule set on a schedule. For those that handle payment cards, the Payment Card Industry Data Security Standard (PCI DSS) requires a review at least every six months.
+
 ---
 
 ## Vulnerability Management {/* #vulnerability-management */}
@@ -542,6 +652,44 @@ svg h=596 w=760
 
 Defense in depth does not mean repeating the same control. Two firewalls from the same vendor with the same rules add little; a firewall plus encryption plus monitoring adds a great deal, because each fails in a different way.
 
+<RealExample logos="equifax" title="One missed patch, and no layer behind it held">
+
+In 2017, attackers reached the personal data of at least 145.5 million people at Equifax, a company that keeps credit histories. The [Government Accountability Office's report](https://www.gao.gov/products/gao-18-559) describes what happened at each layer. A public notice of the weakness came out on March 8, but the company passed it on to an out-of-date list of people, so those who should have installed the patch never got it. A scan about a week later did not find the weakness on the website where people dispute their credit reports. A device that inspected encrypted traffic had not been doing so, because its certificate had expired about 10 months before the breach. The databases were not separated from one another, so the attackers went on from 3 databases to 48 more that had nothing to do with the website. And usernames and passwords for those databases were stored without encryption. The attack lasted for about 76 days, from May 13 until the certificate was replaced in late July and the device caught it.
+
+```drawing
+id: FIG-ISC-00804
+# Every layer had a hole, and the holes lined up
+text: Five layers between the internet and the data at Equifax, each with a hole in it. Patching: the notice went to an old list. Scanning: it missed the site. Inspection: the certificate had expired. Segmentation: the databases were not separated. Encryption: passwords could be read.
+svg h=330
+<picture name="globe" x="90" y="170" width="150" height="150" />
+<picture name="database" x="1590" y="170" width="150" height="150" />
+<path d="M300 0V74M300 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M320 0V74M320 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M340 0V74M340 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M360 0V74M360 124V200" fill="none" stroke="var(--road)" stroke-width="6" />
+<text x="330" y="256" text-anchor="middle" font-weight="500">Patching</text><text x="330" y="302" text-anchor="middle" class="ax sm">Sent to an old list</text>
+<path d="M555 0V74M555 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M575 0V74M575 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M595 0V74M595 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M615 0V74M615 124V200" fill="none" stroke="var(--road)" stroke-width="6" />
+<text x="585" y="256" text-anchor="middle" font-weight="500">Scanning</text><text x="585" y="302" text-anchor="middle" class="ax sm">Missed the site</text>
+<path d="M810 0V74M810 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M830 0V74M830 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M850 0V74M850 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M870 0V74M870 124V200" fill="none" stroke="var(--road)" stroke-width="6" />
+<text x="840" y="256" text-anchor="middle" font-weight="500">Inspection</text><text x="840" y="302" text-anchor="middle" class="ax sm">Certificate expired</text>
+<path d="M1065 0V74M1065 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M1085 0V74M1085 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M1105 0V74M1105 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M1125 0V74M1125 124V200" fill="none" stroke="var(--road)" stroke-width="6" />
+<text x="1095" y="256" text-anchor="middle" font-weight="500">Segmentation</text><text x="1095" y="302" text-anchor="middle" class="ax sm">Not separated</text>
+<path d="M1320 0V74M1320 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M1340 0V74M1340 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M1360 0V74M1360 124V200" fill="none" stroke="var(--road)" stroke-width="6" /><path d="M1380 0V74M1380 124V200" fill="none" stroke="var(--road)" stroke-width="6" />
+<text x="1350" y="256" text-anchor="middle" font-weight="500">Encryption</text><text x="1350" y="302" text-anchor="middle" class="ax sm">Not used</text>
+<path d="M190 99H1480" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round" /><path d="M1468 82L1486 99L1468 116" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="90" y="256" text-anchor="middle" font-weight="500">Internet</text><text x="1590" y="256" text-anchor="middle" font-weight="500">Data</text>
+[phone]
+table Layer | What failed
+- Patching | Notice sent to an old list
+- Scanning | Missed the website
+- Inspection | Certificate had expired
+- Segmentation | Databases not separated
+- Encryption | Passwords were readable
+```
+
+Most of these controls existed, which is the lesson for an auditor: the company had a patch process, a scanner, and an inspection device. Evidence that a control exists, such as the emailed notice, a clean scan report, or the device in its rack, is not evidence that it works. Stronger evidence is the software version on each system, the list of systems that the scan covered, and a recent alert from the device. Any one layer that worked could have stopped the attack, or made it much smaller.
+
+The report also lists what Equifax said it changed afterward, which the GAO did not test. Among the changes are a patching process that confirms each fix, tools that monitor the network continuously, limits on the traffic between its servers, and a chief information security officer who reports to the chief executive.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-ISC-00477">
 
 Panda Industries protects the database that holds its customers' payment data with a perimeter firewall. If the firewall were misconfigured or bypassed, nothing else would stand between an attacker and the data. The security manager has budget for one more measure and wants the one that best applies defense in depth. Which measure should she choose?
@@ -678,6 +826,10 @@ A **technology acceptable use policy (AUP)** sets the rules for how employees an
 | **Monitoring** | Notice that the organization may monitor use of its systems |
 | **Consequences** | Discipline for violations |
 
+The scope decides how far every other section reaches, so a gap there is a gap everywhere. Suppose **Illini Entertainment**'s policy covers "employees, on company computers". The freelancers who film its concerts use its network every night, and none of the rules apply to them. Neither do the rules apply to the work email on a tour manager's personal phone. A good scope names everyone who uses the systems (employees, contractors, and vendors) and every device that holds the organization's data, whoever paid for it.
+
+A signed policy is not a control over the technology itself. The signatures show that people were told the rules, and they support discipline. Whether a rule is followed shows up in the systems: the settings on the devices, the software installed on them, and the records of what happened the last time something went wrong.
+
 <MultipleChoice id="MCQ-ISC-00481">
 
 Kodiak Corp. reviewed an employee's company email. She objects that she never agreed to this and that Kodiak's acceptable use policy, which applies to all employees and contractors, allows limited personal use. Which section of the policy should have told her that Kodiak may review her use of its systems?
@@ -727,6 +879,37 @@ Many Bear Co. employees refuse to enroll their personal phones in mobile device 
 BYOD policies must protect the organization's data on devices it does not own while respecting the owner's privacy. Containerization keeps work email, files, and approved apps in a separate, managed space. The organization controls only that space: it can require a passcode for it, encrypt it, and wipe it remotely, while the employee's personal data stays out of reach. The policy should also say plainly what the organization can and cannot see or erase.
 
 </MultipleChoice>
+
+### Company Phones, Personal Phones, and Remote Wipe {/* #company-phones-personal-phones-and-remote-wipe */}
+
+<Picture name="phone-return" />
+
+What an organization may do to a phone depends on who owns it. NIST's [guidelines on mobile devices](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf) describe several arrangements, and three cover most cases. Some organizations issue phones for work alone. Others issue a phone and allow some personal use of it, which is called **corporate-owned, personally enabled (COPE)**. Under BYOD, the employee owns the phone.
+
+| Arrangement | Who Owns It | Personal Use | What a Remote Wipe Usually Takes |
+|---|---|---|---|
+| **Work use only** | The organization | Little or none | The whole device |
+| **COPE** | The organization | Some, within limits | The whole device |
+| **BYOD** | The employee | It is the employee's phone | Only the work container |
+
+On a COPE phone, both the device and the information on it belong to the organization, and the policy should tell employees so before they store family photos on it. Under BYOD the organization has the least control, so the policy has to do the most.
+
+A **remote wipe** is a command sent over the network, so a phone that is off, out of battery, or out of range does not receive it until it is back on and connected. Someone could also read the data before the command arrives. That makes the wipe one layer among several. Until it happens, the passcode and encryption protect the data, which is why the policy requires both before the phone receives its first work email.
+
+**Example:** A tour manager at **Illini Entertainment** leaves a personal phone in a taxi at 11:00 p.m. and reports it at 11:10. Because the phone is enrolled, IT erases the work container at 11:15. The contracts were exposed for 15 minutes, behind a passcode and encryption, and the family photos are still on the phone when the driver returns it on Sunday. Without enrollment, IT could only have erased everything or nothing, and the employee had never agreed to either.
+
+```drawing
+id: FIG-ISC-00805
+# Agreed ahead of time, done in 15 minutes
+text: A timeline of one night. At 11:00 p.m. the phone is left in a taxi. At 11:10 its owner calls IT. At 11:15 IT erases the work side alone. The contracts were exposed for 15 minutes, and the personal side is untouched.
+timeline 0..20 pad=190
+- 0 11:00 p.m. ;; Left in a taxi
+- 10 11:10 p.m. ;; The owner calls IT
+- 15 ^ 11:15 p.m. ;; Work side erased
+- span green 0..15 The contracts are exposed
+```
+
+To test these rules, look past the signed policies to the MDM system. Suppose it lists 90 phones that receive Illini's email, and 84 meet every requirement. The other 6 run an outdated version, which the policy says must be cut off until they are updated. If those 6 were cut off, the control worked. If they still receive email, the rule is well designed and is not operating.
 
 ---
 
@@ -859,6 +1042,10 @@ Controls are also classified by **when** they act relative to a security event:
 
 A single control can play more than one role. Anti-malware software **prevents** known malware from running, **detects** malware already present, and **quarantines** infected files. When a question asks for the primary classification, choose the control's main purpose. (Patches are listed as corrective because they fix a known flaw; applied before an attack, they also prevent it.)
 
+Two pairs are easy to confuse. An intrusion **detection** system raises an alarm, so it is detective, while an intrusion **prevention** system blocks the traffic, so it is preventive. And one event can set off two controls: when someone enters five wrong passwords in a row, the lockout is preventive, because there is no sixth try, and the alert to the security team is detective.
+
+Each type also leaves different evidence. For a preventive control, look at the settings on every system, not on one. For a detective control, look at who received the alert, when, and what they did about it. For a corrective control, ask for the results of the last restore that someone tested.
+
 **Example:** **Bear Co.** suffers a ransomware attack. Its preventive controls (email filtering and the firewall) fail to stop the phishing email. Its detective controls (EDR and a security information and event management, or SIEM, system) spot the mass encryption within minutes, and its corrective controls (isolating the affected machines and restoring from backups) limit the data loss to less than an hour of transactions.
 
 ```drawing
@@ -969,6 +1156,46 @@ Polar Inc.'s database administrators have full rights on the database server, in
 Logs are evidence only if the people whose actions they record cannot change them. Administrators with full rights on a server can alter its local logs, so the logs should be sent, as they are written, to a central store under someone else's control, such as a SIEM or a write-once log server. Detail, time synchronization, and review all matter, but none of them protects the log from the people it records.
 
 </MultipleChoice>
+
+### Reading an Attack Across Several Logs {/* #reading-an-attack-across-several-logs */}
+
+An entry in a log seldom means much by itself. Put in order with entries from other systems, it can show what happened and what to do next.
+
+**Example:** These six entries are from one Sunday night at **Grizzly Inc.**, where Ivy runs the payroll system:
+
+| Time | Log | Entry |
+|---|---|---|
+| 2:05 a.m. | VPN | Ivy's account: wrong password, six times |
+| 2:13 a.m. | VPN | Ivy's account: signed in, from a country where Grizzly has no employees |
+| 2:18 a.m. | Payroll system | Ivy's account created an account named backup2 |
+| 2:24 a.m. | Payroll system | backup2 copied 4.2 gigabytes of payroll files |
+| 2:27 a.m. | Payroll system | backup2 cleared the local log |
+| 2:28 a.m. | SIEM | Alert |
+
+Three people who each read one log might each find an innocent explanation: a mistyped password, an account that IT needed, and the nightly backup. Together the entries leave little doubt, and each step had a purpose. The purpose of the second account was to keep a way in, and it shows what the response has to cover. If Grizzly only changes Ivy's password, the intruder returns as backup2, so both accounts must be disabled.
+
+```drawing
+id: FIG-ISC-00806
+# Each step of the night had a purpose
+text: A timeline of one night. From 2:05 to 2:13 a.m. the intruder gets in with Ivy's account. At 2:18 they create a second account, to stay in. At 2:24 they copy the payroll files. At 2:27 they clear the log, to hide it.
+timeline 0..10 pad=190
+- 0.4 2:05 to 2:13 ;; Getting in
+- 3.5 ^ 2:18 ;; Staying in
+- 6.6 2:24 ;; Taking the files
+- 9.7 ^ 2:27 ;; Hiding it
+```
+
+The example also shows why logs need the protections listed above. The intruder cleared the payroll system's own log, and the entries survived because each had already been sent to the SIEM. And if the payroll system's clock had been 14 minutes slow, its log would have put the copying at 2:10 a.m., three minutes before anyone signed in.
+
+### Testing Whether Logging Works {/* #testing-whether-logging-works */}
+
+An auditor who relies on logging and monitoring tests more than whether a SIEM has been installed:
+
+- **Is every system included?** Compare the asset inventory with the list of systems that send their logs. If 40 servers are in scope and 37 send logs, an intruder on one of the other three would leave no trace in the SIEM.
+- **Is the right information recorded?** Successful sign-ins matter as much as failed ones, and so do new accounts, changes to access rights, and administrators' actions. If Grizzly had kept only failed sign-ins, it would have had the first entry and none of the rest.
+- **Can anyone change the central copy?** Inspect who has rights to delete or edit entries there. The administrators whose actions the logs record should not be among them.
+- **Do the clocks agree, and are logs kept as long as policy requires?**
+- **Does someone act?** Select a sample of alerts and inspect the record of each investigation: who looked, when, what they found, and what they did. An alert at 2:28 a.m. on Sunday that no one opens until Monday at 9:00 a.m. has waited more than 30 hours. The tool worked, and the control did not.
 
 ---
 
@@ -1121,6 +1348,8 @@ svg h=430 w=760
 <rect x="584" y="0" width="176" height="430" fill="var(--track)" /><picture name="phishing" x="672" y="230" width="160" height="160" /><text x="672" y="290" text-anchor="middle" font-weight="500"><tspan x="672">Fake</tspan><tspan x="672" dy="44">page</tspan></text>
 ```
 
+The second factor also has to stay on. In January 2024, someone took over the account of the Securities and Exchange Commission (SEC) on X and posted a false announcement. According to the [SEC's statement](https://www.sec.gov/secgov-x-account), whoever did it had gained control of the phone number tied to the account, in an apparent SIM swap carried out through the telecom carrier, and then reset the password. Multi-factor authentication would have been the next check, but it had been switched off at the staff's request in July 2023, because of trouble getting into the account, and it stayed off until after the takeover. So an auditor asks which accounts have MFA switched off, who approved that, when it will be switched on again, and what can reset the password. If a phone number alone can, the account is only as safe as the phone number.
+
 <MultipleChoice id="MCQ-ISC-00492">
 
 A Kingfisher Industries employee clicked a link in a phishing email and entered her password and the six-digit code from her authenticator app on a convincing fake sign-in page. Within a minute, an attacker was reading her mailbox. Which authentication method would best prevent this kind of attack?
@@ -1209,6 +1438,35 @@ stack max=168 The 168 hours of a week
 
 </MultipleChoice>
 
+### Testing Access Against the Roles {/* #testing-access-against-the-roles */}
+
+<Picture name="access-list-review" />
+
+Suppose **Polar Inc.** has five people and five important files, which makes 25 possible combinations of a person and a file. While each file's owner decided who could use it (DAC), owners shared files one request at a time, and 19 of the 25 combinations ended up open. No one had decided on 19, because each owner saw only one file. When Polar described the jobs first and gave each job what it needs (RBAC), 9 were enough.
+
+```drawing
+id: FIG-ISC-00807
+# 19 combinations open, or 9 once the roles decide
+text: Of 25 combinations of five people and five files, 19 were open when each owner decided, and 9 once the roles decided.
+stack max=25 Each owner decides
+- gray 19 19 of 25 open
+stack max=25 The role decides
+- green 9 9 of 25 open
+```
+
+Roles drift, however. When an accountant at Polar moves to sales, she asks for the sales role on her first day, because she cannot work without it. She has no reason to ask anyone to remove the accounting role. If no one does, she can make a sale and also record the journal entry for it. Access that builds up this way, one job at a time, is often called **access creep** or **privilege creep**. Periodic reviews and a step in the transfer process that removes the old role both guard against it.
+
+To test access, start with the file rather than with the policy. Have the system produce the access control list while you watch, and compare each line with the roles that management approved:
+
+| Person | Access on the Payroll File | Access in the Approved Role | Exception? |
+|---|---|---|---|
+| Carla, human resources | Change | Change | No |
+| Ben, controller | View | View | No |
+| Dev, sales | View | None | Yes |
+| Eve, chief executive | View | None | Yes |
+
+Both differences are exceptions, even if the chief executive has a good reason to see payroll. In that case someone approves the access and adds it to the role. Until then, the system allows something that no one approved.
+
 ### Rule-Based and Attribute-Based Access Control {/* #rule-based-and-attribute-based-access-control */}
 
 <Picture name="calendar" />
@@ -1282,7 +1540,7 @@ svg h=760 w=820
 
 | Topic | Key Takeaway |
 |---|---|
-| Network protection | Segmentation, VPNs, wireless security, endpoint security, hardening, and IDS/IPS work together |
+| Network protection | Segmentation, VPNs, wireless security, endpoint security, hardening, and IDS/IPS work together; a firewall goes by the first rule that fits, so the order of its rules matters |
 | Vulnerability management | Discover, scan, prioritize, remediate, verify; scanning finds weaknesses, penetration testing exploits them |
 | Defense in depth | Layers of different physical, technical, and administrative controls, so one failure is not fatal |
 | Access principles | Least privilege limits the level of access, need to know limits the information, zero trust verifies every request, allowlisting denies by default |

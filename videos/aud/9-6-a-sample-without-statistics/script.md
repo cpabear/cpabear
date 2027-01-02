@@ -29,19 +29,21 @@ list plain
 - @p1 In 2025, the PCAOB __@p12 fined its auditor__, // a small firm in Texas
 - @p2 Sales at one unit were __@p22=yellow a fraud risk__
 - @p3 The firm tested __@p32 the 35 largest sales__
+small PCAOB: Public Company Accounting Oversight Board
 --- @sh
 # Most of the sales __@ti2=yellow never had a chance__
 [left 40]
 columns h=400 $
 - @s1 green Tested | ((@s12 6.5))
-- @s2 Not tested // in detail | 52.9
+- @s2 All of them | ((@s22=black 59.4))
 [right]
-big China Green Agriculture ;; Sales at one unit in fiscal 2021, in millions
+big Sales at one unit, in millions
 text @q1 "the selection // __@q2=line did not constitute audit sampling__"
-small Public Company Accounting Oversight Board (PCAOB), Release No. 105-2025-002, January 14, 2025. The order lists other failures too. The firm settled without admitting or denying them.
+text @set The firm settled, and __@set2=yellow did not admit__ // or deny anything
+small PCAOB Release No. 105-2025-002, January 14, 2025. Sales are for fiscal 2021.
 ```
 
-You can take [ti0] a sample without any statistics. [n1] It's called [n1b] nonstatistical sampling. [n2] You still [n22] pick items, and you still say what they mean for the whole account. [n3] But your [n32] judgment says how sure you are, and not a formula. [pc] It does have to be [ti1] a real sample, though. [p1] In 2025, the PCAOB [p12] fined a small audit firm in Texas. [p2] The firm audited a company that sells fertilizer, and at one unit, sales were [p22] a fraud risk. [p3] And the firm tested [p32] the 35 largest sales. [sh] [s1] That was [s12] $6.5 million, [s2] out of $59.4 million, and it didn't test the rest in detail. [q1] The PCAOB said that this [q2] wasn't audit sampling, because the other sales [ti2] never had a chance to be picked. [title] In this video, we'll do one right, from start to finish: [big] the big balances, [size] how many to test, and [pick] which ones. Then we'll see [rate bal] what the mistakes mean for the rest, and [judge] when it's too much. And last, [buses] a real one, about school buses.
+You can take [ti0] a sample without any statistics. [n1] It's called [n1b] nonstatistical sampling. [n2] You still [n22] pick items, and you still say what they mean for the whole account. [n3] But your [n32] judgment says how sure you are, and not a formula. [pc] It does have to be [ti1] a real sample, though. [p1] In 2025, the PCAOB, which oversees the auditors of public companies, [p12] fined a small audit firm in Texas. [p2] The firm audited a company that sells fertilizer, and at one unit, sales were [p22] a fraud risk. [p3] And the firm tested [p32] the 35 largest sales. [sh] [s1] That was [s12] $6.5 million, [s2] out of [s22] $59.4 million, and it didn't test the rest in detail. [q1] The PCAOB said that this [q2] wasn't audit sampling, because the other sales [ti2] never had a chance to be picked. [set] The order lists other failures, too, and the firm settled [set2] without admitting or denying them. [title] In this video, we'll do one right, from start to finish: [big] the big balances, [size] how many to test, and [pick] which ones. Then we'll see [rate bal] what the mistakes mean for the rest, and [judge] when it's too much. And last, [buses] a real one, about school buses.
 
 ## Test the big ones in full (big)
 
@@ -127,7 +129,7 @@ svg h=400
 <text x="0" y="40" ring="h1" data-at="each">30 of the 60 shops</text><text x="860" y="40" ring="h2" data-at="each">30 of the 600 small customers</text>
 <many name="store" count="60" across="10" x="0" y="82" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" data-at="h1" />
 <many name="circle" count="600" across="40" x="860" y="82" size="12" step="17" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" data-at="h2" />
-small Kodiak Corp.'s 660 other customers. The green ones are in the sample.
+text @hf We test __@hf1* 1 shop in 2__, and __@hf2* 1 small customer in 20__
 --- @how
 # Pick them __@ti3 without favorites__
 [left 42]
@@ -140,7 +142,7 @@ list
 - (v@x3) @x3 Give every balance __@x32* a chance__
 ```
 
-Before we pick, let's sort these 660 into [ti1] two groups. Inside a group, the balances are more alike, so each one tells you more about the others. [g1] 60 canoe shops owe [g12] between $5,000 and $60,000 each. [g13] That's [g14] $600,000 together. [g2] And 600 small customers owe [g22] less than $5,000 each. [g23] That's [g24] $600,000, too. [each] So each group has half of the money, and we give each one [ti2] half of the sample. [h1] We'll test 30 shops, [h2] and 30 small customers. [how] Now, which 30? [hap] You can pick at random, or [hap2] haphazardly. Haphazard means that you don't have a system, but you do pick [ti3] without favorites. [x1] You don't skip a customer because it's [x12] hard to reach. [x2] You don't always take [x22] the first name on a page. [x3] Every balance needs [x32] a chance, because these 60 speak for all 660.
+Before we pick, let's sort these 660 into [ti1] two groups. Inside a group, the balances are more alike, so each one tells you more about the others. [g1] 60 canoe shops owe [g12] between $5,000 and $60,000 each. [g13] That's [g14] $600,000 together. [g2] And 600 small customers owe [g22] less than $5,000 each. [g23] That's [g24] $600,000, too. [each] So each group has half of the money, and we give each one [ti2] half of the sample. [h1] We'll test 30 shops, [h2] and 30 small customers. [hf] So we test [hf1] one shop out of every two, but only [hf2] one small customer out of every 20, because each of them owes so little. [how] Now, which 30? [hap] You can pick at random, or [hap2] haphazardly. Haphazard means that you don't have a system, but you do pick [ti3] without favorites. [x1] You don't skip a customer because it's [x12] hard to reach. [x2] You don't always take [x22] the first name on a page. [x3] Every balance needs [x32] a chance, because these 60 speak for all 660.
 
 ## Project the percentage (rate)
 
@@ -185,8 +187,8 @@ The answers come back. [sho] Start with the 30 shops. They owe $300,000, on the 
 ```screen
 # Or take __@ti1 the average mistake__
 table Kodiak Corp. | Average mistake | Balances | Projected
-- @j1 60 shops | __@j12 $100__ | @j2 × 60 | @j2+0.6 ((@j22 $6,000))
-- @j3 600 small ones | __@j32 $16__ | @j4 × 600 | @j4+0.6 ((@j42 9,600))
+- @j1 60 shops | $3,000 ÷ 30 = __@j12 $100__ | @j2 × 60 | @j2+0.6 ((@j22 $6,000))
+- @j3 600 small ones | $480 ÷ 30 = __@j32 $16__ | @j4 × 600 | @j4+0.6 ((@j42 9,600))
 text @ne $9,600 is __@ti2=yellow less than the $12,000__ from the percentage
 --- @why
 # Our small ones were __@ti3 smaller than most__
@@ -250,7 +252,7 @@ list plain
 --- @cmp
 # Check it against __@ti5 two numbers__
 cards h=210
-- @e1 ![scale] __@e12 What you can tolerate__ ;; Is it far below?
+- @e1 ![scale] __@e12 What you can tolerate__ ;; Is it far below $60,000?
 - @e2 ![checklist] __@e22 What you expected__ ;; Is it no higher?
 text @e3 If it is more than you expected, // the sample __@e32=yellow* may not be enough__
 --- @rk
@@ -275,7 +277,7 @@ image school-bus-check 1:1 w=520
 [right]
 big New Hampshire's schools
 list plain
-- @b1 In 2012, federal auditors // reported on __@b12 227,553 bills__
+- @b1 In 2012, federal auditors // reported on __@b12 about 228,000 bills__
 - @b2 They tested __@b22* 115 of them__
 - @b3 It was a statistical sample, // but __@b32 the adding up is the same__
 --- @grp
@@ -288,14 +290,14 @@ small Department of Health and Human Services, Office of Inspector General, A-01
 --- @tot
 # The small ones __@ti3 are most of the answer__
 bridge h=430 $
-- @t4 (start) 15 biggest, // as found | 267
-- @t4+0.4 One day // of driving | +5,030
-- @t4+0.8 Several days | +2,067
-- (total) @t5 New Hampshire, // in thousands | ((@t52 7,364))
+- @t4 (start) 15 biggest, // as found | 0.3
+- @t4+0.4 One day // of driving | +5.0
+- @t4+0.8 Several days | +2.1
+- (total) @t5 New Hampshire, // in millions | ((@t52 7.4))
 text @dis Most errors came from the state's __@dis2 misreading of the rules__, and it disputed some of them
 ```
 
-Here's a real one. In New Hampshire, schools billed Medicaid [ti1] for driving students in special education. [b1] In 2012, federal auditors reported on [b12] about 228,000 of those bills. [b2] They tested [b22] 115. [b3] It was a statistical sample, so they could measure the risk, too. But [b32] the adding up is the same as ours. [grp] [r1] They tested all 15 of the biggest bills, and [r12] $267,000 was wrong. [r2] Then they took [ti2] 100 of the rest, from two groups. In one, they found [r22] $1,458, [r3] and in the other, [r32] $4,028. [t1] The big ones count as found. [t2] The first group comes to [t22] about $5 million, [t3] and the second to [t32] about $2 million. [tot] [t4] Put it together, [t5] and it's [t52] about $7.4 million. So nearly all of the dollars that they found were in the big bills, and still, [ti3] the small ones are most of the answer. [dis] Most of the errors came from the state [dis2] misreading the rules, and it disputed some of them.
+Here's a real one. In New Hampshire, schools billed Medicaid [ti1] for driving students in special education. [b1] In 2012, federal auditors reported on [b12] about 228,000 of those bills. [b2] They tested [b22] 115. [b3] It was a statistical sample, so they could measure the risk, too. But [b32] the adding up is the same as ours. [grp] [r1] They tested all 15 of the biggest bills, and [r12] $267,000 was wrong. [r2] Then they took [ti2] 100 of the rest, from two groups. In the bills for one day of driving, they found [r22] $1,458, [r3] and in the bills for several days, [r32] $4,028. So project each group by itself. [t1] The big ones count as found. [t2] The one-day bills come to [t22] about $5 million, [t3] and the others to [t32] about $2 million. [tot] [t4] Put it together, [t5] and it's [t52] about $7.4 million. So nearly all of the dollars that they found were in the big bills, and still, [ti3] the small ones are most of the answer. [dis] Most of the errors came from the state [dis2] misreading the rules, and it disputed some of them.
 
 ## The whole thing on one screen (recap)
 

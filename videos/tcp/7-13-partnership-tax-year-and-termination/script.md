@@ -1,277 +1,242 @@
 ---
 number: 7.13
 title: Choosing a tax year, // and when a partnership ends
-subtitle: Three steps in order, two ways out, and what ends a partnership
+subtitle: Two questions about a partnership's calendar
 bear: hourglass
 voice: Reece
 spoken: shine
-strip: Three-step test | Least deferral | Other years | When it ends
 links: Partnerships: the chapter, practice questions, and a simulation
 ---
 
-## Why a partnership cannot pick its year (hook)
+## Two questions about the calendar (hook)
 
 ```screen
-# Why the law limits a __@ti1 partnership's tax year__
+# A partnership __@ti1 can't just pick its tax year__
+buckets h=230
+- @a1 ![calendar] __@a1b* Which year?__
+  - @a2 The law has a test, // in three steps
+- @a3 ![closed-office] __@a3b* When is it over?__
+  - @a4 Not when most of it is sold
+--- @be
+# Bear Partners owns __@be1 a ski shop__
 [left 38]
-image weigh-dates 1:1 w=460
+image ski-shop 1:1 w=470
 [right]
-big @h0 Partners report income when the // partnership's year __@h0b* ends__
 list plain
-- @h1 Without rules, partners would pick // a __@h1b mismatched fiscal year__
-- @h2 That pushes profits into __@h2b next year's return__
-- @h3 So the Code locks partnerships into // __@h3b* three steps in strict order__
---- @def
-# A January 31 year-end defers __@ti2 11 months of tax__
-timeline pad=0 0..24
-- @d1 year gray 0..12 2026
-- @d2 year green 12..24 2027
-- @d3 span green 1..13 Partnership year: Feb 2026 to Jan 31, 2027
-- @d4 6 w=380 __@d4b Feb to Dec 2026__ ;; 11 months of profit earned
-- @d5 18 w=380 __@d5b 2027 tax return__ ;; All 12 months taxed here
-text @d6 Eleven months of 2026 profits wait until __@d6b* 2027__ to be taxed
---- @both
-# __@ti3 Two compliance rules__ for Bear Partners
-cards h=225
-- @b1 ![calendar] __@b1b Required tax year__ ;; Three strict steps, // or two elections
-- @b2 ![closed-office] __@b2b Partnership termination__ ;; When it ends, and // when a sale does not
+- @b1 __@b1b Two companies__ own a part of it
+- @b2 __@b2b 45 neighbors__ own 1% each
+- @b3 Their tax years __@b3b=yellow don't all end on the same day__
 ```
 
-A partnership cannot simply pick whatever tax year it wants, and [ti1] one timing rule explains why. [h0] Partners report their distributive shares and guaranteed payments in their own tax year in which the partnership's tax year [h0b] ends. [h1] Without guardrails, calendar-year partners would choose [h1b] a mismatched fiscal year [h2] to defer almost a full year of profits into [h2b] next year's tax return. [def] Look at [ti2] a January 31 year-end for calendar-year individuals. [d1] [d3] A partnership tax year running from February 2026 through January 31, 2027 [d4] earns [d4b] eleven months of profit during 2026, [d2] yet ends inside 2027, [d5] so [d5b] all twelve months land on the partners' 2027 return. [d6] Eleven months of 2026 profit wait until [d6b] 2027 to be taxed. [h3] To stop free deferrals, the Code requires partnerships to test their tax year in [h3b] three steps in strict order. [both] We will walk Bear Partners through [ti3] both compliance rules: [b1] first, [b1b] choosing a required tax year and the two exceptions that allow another year, [b2] and second, [b2b] when a partnership actually terminates and why a big sale no longer ends it. [title] We will apply [steps12] majority interest and principal partners, compute [defer] least aggregate deferral step by step, compare [exceptions] business purpose with Section 444, and cover [ends] termination and [sale60] the repealed 50% sale trap.
+A partnership [ti1] can't just pick the tax year that it likes. So here are two questions about a partnership's calendar. [a1] First, [a1b] which year does it have to use? [a2] The law has a test for that, in three steps. [a3] And second, [a3b] when is a partnership over? [a4] It isn't over just because most of it is sold, and a lot of people still think so. [be] Our partnership is called Bear Partners, and it owns [be1] a ski shop. [b1] [b1b] Two companies own a part of it, [b2] and [b2b] 45 neighbors own one percent each. [b3] Their tax years [b3b] don't all end on the same day, and that's the problem. [title] In this video, we'll see [why] why the law cares, and go through [maj] the first step, [pri] the second, [lea] and the third. Then come [oth] two ways to get a different year. After that, we'll see [over] what ends a partnership, [big] and what doesn't.
 
-## Steps 1 and 2: majority and principal partners (steps12)
+## Why does the law care? (why)
 
 ```screen
-strip 1
-# Three tests run in __@ti1* strict order__
-flow
-- @q1 Step 1: Do partners sharing one year own >50%? | @q1b Yes > Majority interest year | No
-- @q2 Step 2: Do all 5%+ partners share one year? | @q2b Yes > Principal partners' year | No
-- @q3 (end) Step 3: Least aggregate deferral
---- @maj
-# Step 1: __@ti2* majority interest__ (more than 50%)
+# Partners pay the tax. __@wy0* On which year__?
 [left 38]
-image team 4:3 w=470
+image books-close 1:1 w=460
 [right]
-table Bear Partners (Case A) | Share | Tax year
-- @m1 Polar Inc. | 35% | June 30
-- @m2 Panda Industries | 20% | June 30
-- @m3 45 individuals (1% each) | 45% | Dec 31
-- (total) @m4 June 30 group | ((@m4b 55%)) | __@m4c* Wins Step 1__
---- @head
-# Count __@ti3* ownership interests__, never headcount
-[left 38]
-image calendar 1:1 w=450
-[right]
-big @hc0 45 of 47 partners use // December 31
+big @wy1 On the partnership's year that ends // __@wy2* inside their own year__
 list plain
-- @hc1 Headcount does __@hc1b=yellow* not decide__ the year
-- @hc2 Only partners' __@hc2b share of profits and capital__ counts
-- @hc3 55% beats 50%, so __@hc3b June 30__ stops the test
---- @exact
-# Exactly __@ti4=yellow* 50%__ fails Step 1
-[left 38]
-image partners 4:3 w=470
-[right]
-big @ex0 Change one share: Polar Inc. // drops to 30%
-list plain
-- @ex1 June 30 group: 30% + 20% = __@ex1b 50%__
-- @ex2 Step 1 needs __@ex2b=yellow* more than 50%__, not exactly 50%
-- @ex3 Step 1 fails, so move to __@ex3b Step 2__
---- @prin
-strip done 1 @s1done Step 2: June 30
-# Step 2: __@ti5* all principal partners__ (5% or more)
-table Bear Partners (Case B) | Share | 5% or more? | Tax year
-- @p1 Polar Inc. | 30% | __@p1a Yes__ | June 30
-- @p2 Panda Industries | 20% | __@p2a Yes__ | June 30
-- @p3 Cub Inc. | 4% | __@p3a=yellow No__ | Sept 30
-- @p4 46 individuals (1% each) | 46% | __@p4a=yellow No__ | Dec 31
-text @p5 Every 5%+ partner uses __@s1done* June 30__, so June 30 wins Step 2
+- @wy3 Their shares __@wy3b of the profit__
+- @wy4 Any __@wy4b guaranteed payments__
+--- @fe
+# What if the year ended __@fe1=yellow in January__?
+timeline 2026..2028 pad=60
+- @c1 span gray 2026..2027 The neighbors' 2026
+- @c2 span gray 2027..2028 The neighbors' 2027
+- @c3 span green row=2 2026.08..2027.08 Bear Partners' year
+text @c4 It ends on __@c4b January 31, 2027__, so it all goes // on __@c4c the 2027 return__
+--- @wa
+# Eleven months __@wa1=yellow are taxed a year late__
+stack max=12 Bear Partners' twelve months of profit
+- @d1 green 11 __@d1b 11 months__ ;; Earned in 2026, taxed in 2027
+- @d2 gray 1 1 month ;; January 2027
+text @d3 So the partnership's year has to __@d3b* fit its partners__
 ```
 
-A partnership must use the first required year that applies across [ti1] three strict steps, and you never skip ahead. [q1] Step one asks whether one or more partners sharing the same tax year own more than 50% of profits and capital. [q1b] If yes, stop immediately and use that majority interest year. [q2] If no, step two asks whether all principal partners, meaning every partner owning 5% or more, share one tax year. [q2b] If yes, stop and use that year. [q3] Only if both fail do you calculate step three, least aggregate deferral. [maj] Try Step 1 on Bear Partners, where each partner's profit share equals its capital share. [m1] Polar Inc. owns 35% with a June 30 year-end. [m2] Panda Industries owns 20%, also June 30. [m3] And 45 individuals own 1% each, 45% total, on December 31. [m4] Combine the June 30 partners: 35% plus 20% is [m4b] 55%, more than 50%, so [ti2] majority interest applies and [m4c] June 30 wins immediately. [head] Watch the headcount trap: [hc0] 45 of the 47 partners use December 31. [hc1] Headcount [hc1b] never decides the test. [hc2] Count strictly [ti3] [hc2b] ownership shares of profits and capital. [hc3] At 55%, [hc3b] June 30 ends the search. [exact] Now change one number: [ex0] Polar drops to 30%, Cub Inc. joins at 4% on September 30, and 46 individuals own 46%. [ex1] June 30 partners now hold [ex1b] exactly 50%. [ex2] Step 1 demands [ti4] [ex2b] more than 50%, so 50% fails. [ex3] Move down to [ex3b] Step 2. [prin] Step 2 checks [ti5] all principal partners owning 5% or more. [p1] Polar at 30% is [p1a] yes, June 30. [p2] Panda at 20% is [p2a] yes, June 30. [p3] Cub owns only 4%, so [p3a] no. [p4] The 46 individuals own 1% each, so [p4a] none qualifies either. [p5] Every principal partner shares [s1done] June 30, so June 30 wins at Step 2 and Step 3 is never reached.
+Why does the law care at all? A partnership doesn't pay income tax. Its partners do, and the question is [wy0] on which year. [wy1] They report the partnership's year that ends [wy2] inside their own year. [wy3] That's true for their shares [wy3b] of the profit, [wy4] and for any [wy4b] guaranteed payments. [fe] So look at the neighbors. [c1] They use the normal calendar year, 2026, [c2] and then 2027. [c3] Now say that Bear Partners picked a year that ends [fe1] in January. [c4] The first one ends on [c4b] January 31, 2027. So all of its profit goes on [c4c] the neighbors' 2027 tax returns. [wa] Look at what that does. [d1] [d1b] Eleven of those months were in 2026, [wa1] but nobody pays tax on them until a year later. [d2] Only one month was really in 2027. Every partnership would love that, every year. [d3] So the law says that the partnership's year has to [d3b] fit its partners.
 
-## Step 3: least aggregate deferral (defer)
+## Step one: is there a majority? (maj)
 
 ```screen
-strip 2
-# Change one partner: __@ti1 Steps 1 and 2 both fail__
-[left 38]
-image weigh-dates 1:1 w=460
-[right]
-table Bear Partners (Case C) | Share | Tax year
-- @c1 Polar Inc. | 40% | __@c1b June 30__
-- @c2 Panda Industries | 30% | __@c2b Sept 30__
-- @c3 30 individuals (1% each) | 30% | Dec 31
-text @c4 Highest group is 40% (no >50%); // 5%+ partners __@c4b=yellow* disagree__
---- @how
-# How to compute __@ti2 least aggregate deferral__
-[left 38]
-image scale 1:1 w=450
-[right]
+# Three steps, and __@mj1* the first one that works wins__
 list numbers
-- @hw1 Test __@hw1b each partner's__ tax year-end
-- @hw2 Count months forward from that test // date to __@hw2b* each partner's year-end__
-- @hw3 Multiply months by each partner's // __@hw3b profit share__ and add them up
-- @hw4 __@hw4b* Lowest total__ is the required year
---- @math
-# Testing all three __@ti3 candidate year-ends__
-table Test year-end | Weighted months of deferral | Score
-- @mt1 June 30 | 40%×0 + __@mt1a 30%×3__ + __@mt1b 30%×6__ | ((@mt1c 2.70))
-- @mt2 Sept 30 | __@mt2a 40%×9__ + 30%×0 + __@mt2b 30%×3__ | ((@mt2c=black 4.50))
-- @mt3 Dec 31 | __@mt3a 40%×6__ + __@mt3b 30%×9__ + 30%×0 | ((@mt3c=black 5.10))
---- @win
-strip done 2 @s2done June 30 (2.70)
-# __@ti4 June 30__ produces the least deferral
-columns h=370
-- (legend) gray Aggregate deferral score
-- @wn1 June 30 | ((@s2done 2.70))
-- @wn2 Sept 30 | ((@wn2b=black 4.50))
-- @wn3 Dec 31 | ((@wn3b=black 5.10))
-text @wn4 When Steps 1 and 2 fail, Step 3 __@wn4b* always picks a required year__
+- @e1 Does one year belong to __@e1b more than 50%__?
+- @e2 Do all __@e2b big partners__ have the same year?
+- @e3 Which year gives __@e3b the least delay__?
+--- @sh
+# Step one: __@sh1 more than half__?
+table Partner | Share | Tax year ends
+- @f1 Grizzly Inc. | __@f1b 30%__ | September 30
+- @f2 Cub Inc. | __@f2b 25%__ | September 30
+- @f3 45 neighbors, 1% each | __@f3b=black 45%__ | December 31
+text @f4 September 30 has __@f4b* 55%__, so that is the year
+--- @hd
+# Don't __@hd1=yellow count heads__
+stack max=100 Who uses September 30?
+- @g1 green 55 __@g1b 55%__ ;; Only 2 partners
+- @g2 gray 45 __@g2b 45%__ ;; 45 partners
+text @g3 It has to be more than 50% of __@g3b* the profits and the capital__
 ```
 
-Now force Step 3. Change Bear Partners again: [c1] Polar owns 40% on [c1b] June 30, [c2] Panda owns 30% on [c2b] September 30, [c3] and 30 individuals own 1% each, 30% total, on December 31. [c4] No group tops 50%, and the two principal partners [c4b] use different years. [ti1] Both Step 1 and Step 2 fail, sending us to Step 3. [how] Run [ti2] least aggregate deferral in four steps. [hw1] Test [hw1b] each partner's year-end as a candidate. [hw2] Always count months forward from the test date to [hw2b] each partner's own year-end, never backward. [hw3] Multiply each partner's deferral months by their [hw3b] profit share and add them up. [hw4] [hw4b] The lowest total wins. [math] Score [ti3] all three candidates. [mt1] First, test June 30: Polar matches at zero; from June 30 forward to Panda's September 30 is [mt1a] three months times 30%, or 0.90; to December 31 is [mt1b] six months times 30%, or 1.80. Total: [mt1c] 2.70. [mt2] Next, test September 30: forward to Polar's next June 30 is [mt2a] nine months times 40%, or 3.60; Panda is zero; forward to December 31 is [mt2b] three months times 30%, or 0.90. Total: [mt2c] 4.50. [mt3] Last, test December 31: Polar is [mt3a] six months times 40%, 2.40; Panda is [mt3b] nine months times 30%, 2.70; individuals zero. Total: [mt3c] 5.10. [win] [wn1] [ti4] June 30 wins clearly at [s2done] 2.70, [wn2] beating [wn2b] 4.50 [wn3] and [wn3b] 5.10. [wn4] Step 3 [wn4b] always yields a required year; a partnership never gets a free choice.
+There are three steps, in order, and [mj1] the first one that works wins. [e1] One: does any year belong to [e1b] more than 50% of the partnership? [e2] Two: do all of [e2b] the big partners have the same year? [e3] And three: which year gives [e3b] the least delay? [sh] So start with [sh1] step one. [f1] Grizzly Inc. owns [f1b] 30%, and its tax year ends on September 30. [f2] Cub Inc. owns [f2b] 25%, and it uses September 30, too. [f3] The neighbors have [f3b] 45%, and they use December 31. [f4] Put the two companies together, and September 30 has [f4b] 55%. That's more than half, so it's the year. We can stop right here. [hd] It's easy to go wrong, because people [hd1] count heads. [g1] Only two partners use September 30, but they have [g1b] 55%. [g2] And 45 partners have only [g2b] 45%. So the number of partners doesn't matter. [g3] What counts is their share of [g3b] the profits and the capital.
 
-## Business purpose and Section 444 (exceptions)
+## Step two: the big partners (pri)
 
 ```screen
-strip 3
-# Two ways to use __@ti1 a different tax year__
-buckets h=205
-- @op1 ![register] Business purpose
-  - @op1a Natural business year: // __@op1b* 25% of gross receipts__ in last 2 months
-  - @op1c __@op1d No IRS deposit__ required
-- @op2 ![safe] Section 444 election
-  - @op2a __@op2b* 3 months maximum__ deferral
-  - @op2c Must pay a __@op2d* Section 7519 deposit__
---- @nat
-# Natural business year: the __@ti2* 25% gross receipts__ test
+# What if it is __@pr1=yellow exactly half__?
 [left 38]
-image register 1:1 w=450
+image seesaw 1:1 w=450
 [right]
-big @nt0 A winter ski-gear partnership // earns $1,000,000 a year
-list plain
-- @nt1 Jan and Feb receipts: __@nt1b $280,000__ (__@nt1c 28%__)
-- @nt2 Meets the __@nt2b* 25% threshold__ in the last 2 months
-- @nt3 Qualifies for a __@nt3b February 28__ fiscal year
---- @s444
-# Section 444: __@ti3* three months__ max deferral
-[left 38]
-image hourglass 1:1 w=450
-[right]
-big @f0 Suppose required year is // __@f0b December 31__
-list plain
-- @f1 Allowed: __@f1b* Sept 30__ (3 mo), Oct 31 (2 mo), // or Nov 30 (1 mo)
-- @f2 Not allowed: __@f2b=yellow June 30__ (6 months deferral)
-- @f3 No business purpose needed
---- @dep
-strip done 3 @s3done 25% / 3 mo
-# The catch: a __@ti4* Section 7519 deposit__
-[left 38]
-image bank 1:1 w=450
-[right]
-big @dp0 Section 444 is __@dp0b=yellow not a free tax loan__
-list plain
-- @dp1 Partnership makes a __@dp1b* required payment__ // to the IRS each year
-- @dp2 Roughly __@dp2b offsets the deferral benefit__
-- @dp3 Held on account, adjusted as __@s3done profits move__
+table Partner | Share | Year ends
+- @h1 Grizzly Inc. | 30% | September 30
+- @h2 Cub Inc. | __@h2b 20%__ | September 30
+- @h3 50 neighbors | 50% | December 31
+text @h4 50% is __@h4b=yellow not more than 50%__
+--- @bi
+# Step two: look only at partners __@bi1 with 5% or more__
+table Partner | Share | 5% or more?
+- @i1 Grizzly Inc. | 30% | __@i1b Yes__
+- @i2 Cub Inc. | 20% | __@i2b Yes__
+- @i3 Each neighbor | 1% | __@i3b=black No__
+text @i4 Both of them use September 30, // so __@i4b* September 30__ is the year
 ```
 
-Two narrow exceptions allow [ti1] a different tax year. [op1] First, prove a business purpose, most often a natural business year where at least [op1a] [op1b] 25% of gross receipts arrive in the final two months of the requested year for three consecutive years, [op1c] with [op1d] no IRS deposit required. [op2] Second, make a Section 444 election, allowing [op2a] [op2b] up to three months of deferral [op2c] paired with a required [op2d] Section 7519 deposit. [nat] Test [ti2] the 25% gross receipts rule. [nt0] A winter ski-gear partnership collects $1,000,000 a year, [nt1] with [nt1b] $280,000, or [nt1c] 28%, arriving in January and February. [nt2] Clearing [nt2b] 25% in the final two months [nt3] qualifies it for [nt3b] a February 28 fiscal year. [s444] Without a seasonal peak, [f3] Section 444 needs no business purpose, [ti3] yet caps deferral at three months from the required year. [f0] Against a [f0b] December 31 required year, [f1] [f1b] September 30, October 31, or November 30 qualify; [f2] [f2b] June 30 fails at six months of deferral. [dep] The catch is [ti4] the Section 7519 deposit. [dp0] Section 444 is [dp0b] not a free tax loan: [dp1] the partnership keeps a [dp1b] required payment on deposit with the IRS [dp2] designed to [dp2b] roughly offset the partners' deferral benefit, [dp3] adjusted up or down each year as [s3done] profits move.
+Now let's change one number. [h1] Grizzly keeps its 30%. [h2] But Cub sells 5% to five new neighbors, and keeps [h2b] 20%. So the two of them have 50% together, [h3] and the neighbors have the other 50%. [pr1] It's exactly half. [h4] But the rule says more than 50%, [h4b] so step one doesn't work for anybody. [bi] Go to step two. Here, you look only at the partners [bi1] with 5% or more. They're called the principal partners. [i1] Grizzly [i1b] is one, [i2] and so [i2b] is Cub. [i3] The neighbors [i3b] aren't, because each of them has only 1%. [i4] So do all the principal partners have the same year? Yes, they both use [i4b] September 30, and that's the answer. The 50 neighbors never get a say.
 
-## When a partnership actually terminates (ends)
+## Step three: the least delay (lea)
 
 ```screen
-strip 4
-# Only two events __@ti1* actually end__ a partnership
-buckets h=210
-- @en1 ![closed-office] Business stops
-  - @en1a No part of the business continues // in __@en1b* a partnership__
-  - @en1c Partnership winds up and distributes assets
-- @en2 ![keys] Only one owner remains
-  - @en2a One owner buys out every other partner
-  - @en2b One person __@en2c=yellow* cannot be a partnership__
---- @one
-# One owner left: __@ti2 the partnership terminates__
+# What if __@le1=yellow nothing fits__?
 [left 38]
-image keys 1:1 w=450
+image weigh-dates 1:1 w=450
 [right]
-big @on0 Sam buys out __@on0b all other partners__ // in Bear Partners
-list plain
-- @on1 Even if the store __@on1b stays open__ every day
-- @on2 Bear Partners __@on2b* ends on that date__
-- @on3 Becomes a sole proprietorship or // __@on3b single-member LLC__
---- @death
-# Selling or dying closes the year __@ti3 only for that partner__
-[left 38]
-image marked-return 1:1 w=450
-[right]
-big @dt0 Leaving does not close __@dt0b the partnership's year__
-list plain
-- @dt1 Full sale: year closes on sale date // __@dt1b* for the seller only__
-- @dt2 Partner's death: income through death on // __@dt2b final return__; rest to estate
-- @dt3 For every remaining partner, the year __@dt3b runs on__
+table Partner | Share | Year ends
+- @j1 Grizzly Inc. | 40% | __@j1b September 30__
+- @j2 Cub Inc. | 20% | __@j2b March 31__
+- @j3 40 neighbors | 40% | __@j3b December 31__
+text @j4 No majority, and the big partners __@j4b don't agree__
+--- @co
+# Step three: how long __@co1* does each partner wait__?
+timeline 0..7 pad=90
+- @k1 0 ^ Bear Partners ;; September 30
+- @k2 3 ^ The neighbors ;; December 31: __@k2b 3 months__
+- @k3 6 ^ Cub Inc. ;; March 31: __@k3b 6 months__
+text @co2 Always count __@co2b forward__
+text @k4 Grizzly Inc. waits __@k4b 0 months__
+--- @sc
+# Months, __@sc1 times the share__
+table If the year ends on September 30 | Months | Share | Score
+- @l1 Grizzly Inc. | 0 | 40% | __@l1b 0.0__
+- @l2 Cub Inc. | 6 | 20% | __@l2b 1.2__
+- @l3 40 neighbors | 3 | 40% | __@l3b 1.2__
+- (total) @l4 Total delay | | | ((@l4b 2.4))
+--- @ab
+# Now the same __@ab1 for the other two years__
+table If the year ends on | __@ac2 December 31__ | __@ac3 March 31__
+- @ac1 Grizzly Inc. waits, 40% | @ac2x 9 months: __@ac2a 3.6__ | @ac3x 6 months: __@ac3a 2.4__
+- @ac4 Cub Inc. waits, 20% | @ac2y 3 months: __@ac2b 0.6__ | @ac3y 0 months: 0.0
+- @ac5 40 neighbors wait, 40% | @ac2z 0 months: 0.0 | @ac3z 9 months: __@ac3b 3.6__
+- (total) @ac6 Total delay | @ac2t ((@ac2c=black 4.2)) | @ac3t ((@ac3c=black 6.0))
+--- @al
+# __@al1* The lowest one__ wins
+columns h=380 max=7
+- @m1 green September 30 | 2.4
+- @m2 gray December 31 | 4.2
+- @m3 gray March 31 | 6.0
+text @m4 This is called __@m4b* the least aggregate deferral__
 ```
 
-Under Section 708, a partnership terminates only when no part of its business continues to be carried on by any of its partners in a partnership. [ti1] Only two events do that. [en1] First, [en1a] the business stops, winding up operations and distributing assets so nothing continues in [en1b] a partnership. [en1c] [en2] Second, [en2a] only one owner remains, [en2b] because one person [en2c] cannot be a partnership. [one] Watch that buyout rule closely. [on0] If Sam buys out [on0b] every other partner in Bear Partners, owning 100%, [on1] even if the store [on1b] stays open without missing a day, [ti2] [on2] Bear Partners [on2b] ends on that date [on3] and converts into a sole proprietorship or a disregarded [on3b] single-member LLC. [death] When one partner exits while at least two partners remain, [dt0] [dt0b] the partnership's own tax year stays open. [dt1] A full sale closes the year on the sale date [ti3] [dt1b] for that selling partner only, so the seller's share of income through then adjusts basis before figuring gain. [dt2] A partner's death works the same way: income through death goes on the partner's [dt2b] final return, and income after death goes to the estate or successor. [dt3] For every other partner, the year [dt3b] keeps running to year-end.
+And what if [le1] nothing fits? [j1] Now Grizzly has 40%, and its year ends on [j1b] September 30. [j2] Cub has 20%, but its year ends on [j2b] March 31. [j3] And 40 neighbors use [j3b] December 31. [j4] No year has a majority, and the two big partners [j4b] don't agree. [co] So we need step three. Try each year, and ask [co1] how long every partner has to wait. [k1] Say that Bear Partners' year ends on September 30. Now count [co2] forward, always [co2b] forward, to the end of each partner's year. [k4] For Grizzly, it's the same day, so that's [k4b] zero. [k2] For the neighbors, it's [k2b] three months, to December. [k3] And for Cub, it's [k3b] six months, to March. [sc] Then take the months [sc1] times the share. [l1] Grizzly is [l1b] zero. [l2] Cub is six times 20%, [l2b] 1.2. [l3] The neighbors are three times 40%, and that's [l3b] 1.2 again. [l4] The total is [l4b] 2.4. [ab] Now do the same [ab1] for the other two years. [ac2] If the year ends on December 31, [ac1] Grizzly waits [ac2x] nine months, until the next September. That's [ac2a] 3.6. [ac4] Cub waits [ac2y] three months, [ac2b] 0.6, [ac5] [ac2z] and the neighbors don't wait at all. [ac6] So that's [ac2t] [ac2c] 4.2. [ac3] And with March 31, [ac3x] Grizzly waits six months, [ac3a] 2.4. [ac3y] Cub doesn't wait, [ac3z] but the neighbors wait nine months, [ac3b] 3.6. That's [ac3t] [ac3c] 6. [al] So here are all three. [m1] September 30, [m2] December 31, [m3] and March 31. [al1] The lowest one wins, so it's September 30. [m4] The name for this step sounds hard, [m4b] the least aggregate deferral. But it only means the smallest total delay.
 
-## The 50% sale trap after TCJA (sale60)
+## Two ways to get another year (oth)
 
 ```screen
-# A __@ti1 60% sale__ does NOT end Bear Partners
-[left 38]
-image handover 1:1 w=470
-[right]
-big @sl0 Calendar-year Bear Partners has // four partners and a __@sl0b Section 754 election__
-list plain
-- @sl1 May 1, 2026: two partners sell // __@sl1b 35%__ and __@sl1c 25%__ to Sam
-- @sl2 Total sold in one day: __@sl2b 60%__
-- @sl3 Two partners stay; business keeps running
---- @tcja
-# The __@ti2 Tax Cuts and Jobs Act__ ended technical terminations
-[left 38]
-image law-books 1:1 w=450
-[right]
-big @tj0 Old rule (before 2018): // 50%+ sale in 12 months __@tj0b=yellow ended the firm__
-list plain
-- @tj1 Repealed by the __@tj1b* TCJA__ for tax years // beginning after 2017
-- @tj2 Selling 60% today causes // __@tj2b* no termination at all__
---- @stay
-strip done 4 @s4done No tech term
-# __@ti3 What stays alive__ at Bear Partners
-table After the May 1 sale of 60% | Result today
-- @st1 Partnership continues? | __@st1b* Yes__ (three partners remain)
-- @st2 Tax year closes on May 1? | __@st2b Only for the two sellers__
-- @st3 Section 754 election | __@st3b* Stays in effect__ for Sam
-- @st4 Depreciation schedules | __@s4done Continue unchanged__
---- @vs
-# Compare the two exits on __@ti4 May 1, 2026__
-[left 38]
-image tax-return 1:1 w=450
-[right]
-table Sam buys | Ends? | Elections & year
-- @vs1 60% (2 stay) | __@vs1a* No__ | Carry on unchanged
-- @vs2 100% (alone) | __@vs2a=yellow* Yes__ | Partnership ends
+# What if Bear Partners __@ot1 wants another year__?
+buckets h=230
+- @n1 ![skis] __@n1b* A business reason__
+  - @n2 The busy season ends, // and so does the year
+- @n3 ![locked-fund] __@n3b* A Section 444 election__
+  - @n4 No reason needed, // but the money has to wait
+--- @na
+# The busy season: __@na1 the 25% test__
+stack max=1000 Sales in a year: $1,000,000
+- @o1 gray 700 $700,000 ;; March to December
+- @o2 green 300 __@o2b $300,000__ ;; January and February
+text @o3 The last two months bring 25% or more, // __@o3b* three years in a row__
+--- @se
+# Section 444: __@se1 at most three months early__
+table The year that it has to use | The years that it can choose
+- @p1 September 30 | __@p1b June 30, July 31, or August 31__
+- @p2 December 31 | __@p2b September 30, October 31, or November 30__
+text @p3 The price: __@p3b=yellow a deposit with the IRS__, // about as big as __@p3c the tax that is delayed__
 ```
 
-Now watch the number one termination exam trap. [sl0] Calendar-year Bear Partners has four partners and [sl0b] a Section 754 election already in effect. [sl1] On May 1, 2026, two partners sell [sl1b] 35% and [sl1c] 25% to Sam, [sl2] shifting [ti1] [sl2b] 60% in a single day, [sl3] while two partners stay and operations continue. Does Bear Partners terminate? [tcja] Before 2018, [tj0] selling 50% or more of partnership capital and profits within 12 months triggered a "technical termination" that [tj0b] ended the firm, closing its year, wiping out elections, and restarting depreciation. [tj1] The [ti2] Tax Cuts and Jobs Act, [tj1b] TCJA, repealed technical terminations for partnership tax years beginning after 2017. [tj2] Selling 60% today causes [tj2b] no termination at all. [stay] Check [ti3] everything that stays alive after May 1. [st1] Bear Partners continues: [st1b] yes, three partners still run the business. [st2] May 1 closes the tax year [st2b] only for the two selling partners; Sam and the staying partners run to December 31. [st3] The Section 754 election [st3b] stays in effect, giving Sam a special basis adjustment under the existing election without making a new one. [st4] And depreciation schedules [s4done] continue right where they were. [vs] Compare [ti4] both May 1 buyouts side by side: [vs1] Sam buys 60% while two partners stay, meaning [vs1a] no termination; [vs2] Sam buys 100% leaving one owner, and [vs2a] Bear Partners terminates.
+But what if Bear Partners [ot1] wants a different year? There are two ways. [n1] The first is [n1b] a business reason. [n2] A ski shop is busy in the winter, so it makes sense to close the books when the season ends. [n3] The second is [n3b] a Section 444 election. [n4] You don't need a reason for that one, but it costs something. [na] The business reason has [na1] a test. [o1] Say that the shop sells $1,000,000 in a year, [o2] and [o2b] $300,000 of that comes in January and February. That's 30%. [o3] If the last two months bring in at least 25%, and they've done that [o3b] three years in a row, the year can end in February. [se] With Section 444, the year can end [se1] at most three months before the one that the law wants. [p1] If that's September 30, then Bear Partners can choose [p1b] June, July, or August. [p2] If it's December 31, the choices are [p2b] September, October, or November. [p3] And here's the price: the partnership keeps [p3b] a deposit with the IRS, and it's about as big as [p3c] the tax that the partners are delaying. So nobody really wins anything.
 
-## The whole thing on one screen (recap)
+## What ends a partnership? (over)
 
 ```screen
-# Partnership tax years and termination, in order
+# Only two things __@en1* end a partnership__
+buckets h=230
+- @q1 ![closed] __@q1b The business stops__
+  - @q2 It pays its bills, // and gives out what is left
+- @q3 ![handover] __@q3b Only one owner is left__
+  - @q4 One person __@q4b=yellow can't be a partnership__
+--- @fo
+# When one partner goes, the year closes __@fo1 only for that partner__
+timeline 0..12 pad=60
+- @r1 span gray 0..12 Bear Partners' year
+- @r2 7 ^ Cub Inc. sells everything ;; May 1
+- @r3 span green row=2 0..7 Cub Inc.'s share
+text @r4 It is the same when a partner dies: // after that day, the income __@r4b goes to the estate__
+```
+
+Now the second question: what ends a partnership? [en1] Only two things do. [q1] The first is that [q1b] the business stops. [q2] It pays its bills, and gives out what's left. [q3] The second is that [q3b] only one owner is left. The ski shop may stay open, and never miss a day. [q4] But one person [q4b] can't be a partnership. So for tax, it's over on that date. [fo] And when one partner goes, and the others stay? [r1] Then the partnership's year keeps running. [r2] Say that Cub sells its whole interest on May 1. [fo1] The year closes only for Cub. [r3] It reports its share of the profit up to that day, and its basis goes up by that before it works out its gain. [r4] It's the same when a partner dies. The income up to that day is on the partner's last tax return, and after that, [r4b] it goes to the estate.
+
+## What if most of it is sold? (big)
+
+```screen
+# Kodiak Corp. buys __@bg1 60% in one day__
+stack max=100 Bear Partners, before May 1, 2027
+- @s1 green 40 40% ;; Grizzly Inc. sells
+- @s2 green 20 20% ;; Cub Inc. sells
+- @s3 gray 40 40% ;; The neighbors stay
+text @s4 Is Bear Partners over? __@s4b* No.__
+--- @ol
+# The old rule __@ol1=yellow is gone__
+timeline 2014..2028 pad=60
+- @t1 span gray 2014..2018 50% sold: it was over
+- @t2 2018 ^ The law changed ;; 2018
+- @t3 span green 2018..2028 It goes on
+text @t4 The old name was __@t4b a technical termination__
+--- @st
+# After May 1, what happens to __@st1 everything else__?
+table Kodiak Corp. buys | 60% | __@u5 100%__
+- @u1 The partnership | __@u1a Goes on__ | __@u1b=yellow It is over__
+- @u2 Its tax year | __@u2a Runs on__ | __@u2b Ends that day__
+- @u3 Its elections, like Section 754 | __@u3a They stay__ | __@u3b They end__
+- @u4 Its depreciation | __@u4a Runs on__ | __@u4b The buyer starts again__
+```
+
+So here's the big one. On May 1, 2027, Kodiak Corp. buys out [s1] Grizzly [s2] and Cub. [bg1] That's 60% in one day. [s3] The neighbors stay. [s4] Is Bear Partners over? [s4b] No. The business goes on, and there's more than one owner. [ol] You may have heard something else, because there was an old rule. [t1] If half or more was sold within 12 months, the partnership was over, at least for tax. [t4] They called that [t4b] a technical termination. [t2] Then the law changed. [t3] For years that begin after 2017, [ol1] that rule is gone. [st] So what happens to [st1] everything else? [u1] With 60%, the partnership [u1a] goes on. [u2] Its tax year [u2a] runs on. [u3] Its elections [u3a] stay, and if it has a Section 754 election, Kodiak gets to use it. [u4] And its depreciation [u4a] runs on, too. But what if Kodiak had bought out the neighbors, too, [u5] all 100%? Then there's one owner, and [u1b] it's over. [u2b] The tax year ends that day, [u3b] the elections end with it, [u4b] and Kodiak starts again with what it paid.
+
+## The whole thing (recap)
+
+```screen
+# A partnership's calendar
 recap
-- @r1 :list-checks: Step 1: Majority | @r1b One year owns __@z1* more than 50%__
-- @r2 :users: Step 2: Principal | @r2b All __@z2* 5%+ partners__ share one year
-- @r3 :scale: Step 3: Deferral | @r3b Weight months by share; __@z3* lowest wins__
-- @r4 :calendar: Business purpose | @r4b __@z4* 25%+ gross receipts__ in last 2 months
-- @r5 :clock: Section 444 | @r5b Max __@z5* 3 months__ deferral + Section 7519 deposit
-- @r6 :power-off: Termination | @r6b Business stops or 1 owner left, __@z6 not a 50% sale__
+- @v1 :users: Step one | @v1b One year has __@z1* more than 50%__
+- @v2 :building-2: Step two | @v2b All partners with 5% or more __@z2* agree__
+- @v3 :clock: Step three | @v3b __@z3* The smallest total delay__
+- @v4 :snowflake: Another year | @v4b A busy season, __@z4* or Section 444__
+- @v5 :door-closed: The end | @v5b The business stops, __@z5* or one owner is left__
 ```
 
-Here it is on one screen. [r1] Step one: majority interest, where partners sharing one year own [r1b] [z1] more than 50% of profits and capital. [r2] Step two: principal partners, where every [r2b] [z2] 5% or more partner shares one year. [r3] Step three: least aggregate deferral, where [r3b] [z3] the lowest weighted score wins. [r4] Escape via business purpose with [r4b] [z4] 25% or more of gross receipts in the last two months, [r5] or Section 444 for up to [r5b] [z5] three months deferral plus a Section 7519 deposit. [r6] And a partnership terminates only when business stops or one owner remains, [r6b] [z6] never from a 50% sale.
+So let's go through it once more. [v1] Step one: [v1b] is there a year that [z1] more than half of the partnership uses? [v2] Step two: [v2b] do all the partners with 5% or more [z2] have the same year? [v3] Step three: [v3b] take the year with [z3] the smallest total delay. [v4] For another year, you need [v4b] a busy season, [z4] or a Section 444 election with a deposit. [v5] And a partnership is over when [v5b] the business stops, [z5] or only one owner is left. A big sale doesn't do it.
 
 ## Where to go next (outro)
 
-[links] That is how partnerships pick a tax year and when they end. [next] In the next video, we move to trusts and see who the parties are and who pays the tax. [date] Take your time.
+[links] You can try the three steps on any partnership that you know. All you need is who owns how much, and when their years end. [next] In the next video, we'll leave partnerships and go to trusts: who's who in a trust, and who pays the tax. [date] Take your time.

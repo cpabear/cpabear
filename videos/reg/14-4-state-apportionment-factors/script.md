@@ -262,7 +262,7 @@ image tax-return 1:1 w=480
 [right]
 big Polar Inc. files in State A, // its home state
 list plain
-- @q0 Federal taxable income: __@q0b $970,000__
+- @q0 Its federal taxable income: __@q0b $970,000__
 - @qa __@qa2* Some things to add back__, // and some to take off
 --- @tbl
 # From federal income to __@ti1 business income__
@@ -280,43 +280,13 @@ image statehouse 1:1 w=480
 [right]
 big State A uses sales alone
 eq @u1 $1,000,000 × 50% | @u2 = ((@u3=black $500,000))
-eq @u4 $500,000 + $30,000 | @u5 = ((@u6 $530,000))
 list plain
 - @u7 The nonbusiness interest // __@u7b* goes to its home state__
 - @u8 It is __@u8b=yellow never shared__, so add it __@u8c last__
+eq @u4 $500,000 + $30,000 | @u5 = ((@u6 $530,000))
 ```
 
-So where does that $1 million come from? Let's do Polar's return in State A, its home state. Start with [ti0] the federal return. [q0] The income there is [q0b] $970,000. [qa] But a state doesn't follow every federal rule, so there are [qa2] some things to add back, and some to take off. [tbl] [q1] [q2] Add back the state income taxes that it [q2b] deducted. [q3] Add the interest on [q3b] other states' bonds, which the federal return leaves out. [q4] Take off the interest on [q4b] U.S. bonds, because a state income tax can't include it. [q5] Then take off the interest that's [q5b] nonbusiness income. [q6] That leaves [q6b] $1 million of [ti1] business income. [fin] Say State A uses sales alone. [u1] Its [ti2] part is 50%, [u2] so that's [u3] $500,000. [u7] And the nonbusiness interest [u7b] goes to the company's home state. [u8] It's [u8b] never shared, so add all of it [u8c] last. [u4] That's $30,000 more, [u5] and State A taxes [u6] $530,000.
-
-## Groups, and partnerships (extra)
-
-```screen
-# Two sister companies, __@ti1 one business__
-svg h=580
-<g data-at="z1"><picture name="factory" x="220" y="350" width="350" height="320" /><text x="220" y="426" text-anchor="middle">Makes the goods, State A</text></g><g data-at="z1b"><text class="ax" x="220" y="476" text-anchor="middle">Reports $300,000</text></g>
-<road y="190" from="430" to="1130" data-at="z2" />
-<g data-at="z2"><picture name="mailbox" x="1330" y="350" width="300" height="290" /><text x="1330" y="426" text-anchor="middle">Sells them, no state income tax</text></g><g data-at="z2b"><text class="ax" x="1330" y="476" text-anchor="middle" hl="z2c=yellow">Reports $1,700,000</text></g>
---- @z3
-# Combined reporting __@ti3 adds them up first__
-eq @z4 $300,000 + $1,700,000 | @z5 = ((@z6=black $2,000,000)) | @z4 The whole group
-eq @z7 $2,000,000 × 25% | @z8 = ((@z9 $500,000)) | @z7 State A's part
-list plain
-- @za Without it, State A // would tax __@zb=yellow only $300,000__
-- @zc Only for a group that works // as one: __@zd* a unitary business__
---- @pt
-# A partnership can __@ti2 pay the tax itself__
-[left 38]
-image partners 1:1 w=500
-[right]
-big $600,000 of income, two equal partners
-list plain
-- @y1 It pays the state __@y1b $30,000__: // a __@y1c* pass-through entity tax__
-- @y2 It __@y2b* deducts the tax__, // so each K-1 shows __@y2c $285,000__
-- @y4 The state usually gives // the partners __@y4b a credit__
-- @y3 Their own deduction // for state taxes __@y3b=yellow has a cap__
-```
-
-Two short things to finish. [z1] Say one company makes goods in State A, [z2] and its sister company sells them from a state with no income tax. [z1b] They set the prices, so the first one shows a profit of only $300,000, [z2b] and the sister shows [z2c] $1.7 million. But really, they work as [ti1] one business. [z3] So some states use combined reporting, which [ti3] adds them up first. [z4] The whole group made [z5] [z6] $2 million. [z7] If State A's part of the group is 25%, [z8] it taxes [z9] $500,000. [za] Without it, State A would tax [zb] only $300,000. [zc] And this is only for a group that really works as one. The rule calls that [zd] a unitary business. [pt] The second is about a partnership, or an S corporation. It can often choose to [ti2] pay the state tax itself. [y1] Here, it pays [y1b] $30,000. That's called [y1c] a pass-through entity tax. [y2] [y2b] It deducts that, so each partner's K-1 shows [y2c] $285,000 in place of $300,000. [y4] And the state usually gives the partners [y4b] a credit for that tax. [y3] Why bother? If the partners paid, their own deduction for state taxes [y3b] has a cap. The partnership's doesn't.
+So where does that $1 million come from? A state return starts with [ti0] the federal one. Let's do Polar's in State A, its home state. [q0] The federal return shows taxable income of [q0b] $970,000. [qa] But a state doesn't follow every federal rule, so there are [qa2] some things to add back, and some to take off. [tbl] [q1] Here they are. [q2] On the federal return, Polar [q2b] deducted $50,000 of state income taxes. State A doesn't allow that, so add it back. [q3] It also got $20,000 of interest on [q3b] other states' bonds. The federal return leaves that out, but State A taxes it, so add that, too. [q4] Then take off $10,000 of interest on [q4b] U.S. bonds, because a state income tax can't include it. [q5] And take off $30,000 of interest that's [q5b] nonbusiness income, because nonbusiness income isn't shared. [q6] That leaves [q6b] $1 million of [ti1] business income. [fin] Say State A counts sales alone. [u1] Then its [ti2] part is 50%, [u2] and that's [u3] $500,000. [u7] Now bring back the nonbusiness interest. It [u7b] goes to the company's home state, and that's State A. [u8] It was [u8b] never shared, so add all of it [u8c] last. [u4] That's $30,000 more, [u5] and State A taxes [u6] $530,000.
 
 ## All of it on one screen (recap)
 
@@ -333,6 +303,6 @@ recap
 
 Here's the whole thing. [r1] Property counts at [r1b] [r1c] its average cost, or [r1d] eight times a year's rent. [r2] Payroll counts [r2b] [r2c] where people work, [r3] and sales [r3b] [r3c] where the goods arrive. [r4] If the state they went to can't tax the company, [r4b] [r4c] throw the sale back, but only if there's a rule for it. [r5] If sales count twice, [r5b] [r5c] divide by four. [r6] And sales alone [r6b] is what [r6c] most states use now.
 
-## The end of the series (outro)
+## Where to go next (outro)
 
-[links] And that's the last video in the REG series. We started with who's allowed to talk to the IRS for a client, and we've ended with a corporation's tax in another state. That's a lot of law, one topic at a time. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [date] Thank you for studying with us, and good luck on the exam.
+[links] So when you get one of these formulas, look first at which parts it counts, and how many times it counts each one. [next] In the next video, we'll go back to the groups that don't pay tax on their income. One kind, the private foundation, still has to send the IRS a check every year. We'll see why, and how much of a gift to one of them you can deduct.

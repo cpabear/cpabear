@@ -18,12 +18,13 @@ big Between a business // and a state
 list plain
 - @can With it, the state // __@can2 can tax the business__
 - @cannot Without it, __@cannot2=yellow it cannot__
+- @mc The law's words: __@mc2* a minimum connection__
 --- @wr
 # Wrigley sold gum in Wisconsin __@ti2 from Chicago__
 logo wrigley
 svg h=560
 <g data-at="wr"><picture name="office" x="190" y="370" width="330" height="340" /><text x="190" y="446" text-anchor="middle">Wrigley, in Chicago</text></g><g data-at="chi"><text class="ax" x="190" y="496" text-anchor="middle" hl="chi2">Approves every order</text></g>
-<g data-at="wr"><picture name="supermarket" x="1330" y="370" width="380" height="320" /><text x="1330" y="446" text-anchor="middle">Stores in Wisconsin</text></g><g data-at="none"><text class="ax" x="1330" y="496" text-anchor="middle" hl="none2">Wrigley has no buildings here</text></g>
+<g data-at="wr"><picture name="supermarket" x="1330" y="370" width="380" height="320" /><text x="1330" y="446" text-anchor="middle">Stores in Wisconsin, <tspan data-at="yr" data-fx="ink">1970s</tspan></text></g><g data-at="none"><text class="ax" x="1330" y="496" text-anchor="middle" hl="none2">Wrigley has no buildings here</text></g>
 <road y="150" from="1100" to="410" class="green" data-at="ask" /><text x="755" y="108" text-anchor="middle" data-at="ask" hl="ask2">Orders</text>
 <road y="310" from="410" to="1100" data-at="shp" /><text x="755" y="268" text-anchor="middle" data-at="shp" hl="shp2">Gum</text>
 --- @stl
@@ -39,7 +40,7 @@ list plain
 small Wisconsin Department of Revenue v. Wrigley, // U.S. Supreme Court, 1992
 ```
 
-Nexus is [ti1] enough of a tie between a business and a state. [can] With a tie, the state [can2] can tax the business, even one based somewhere else. [cannot] Without one, [cannot2] it can't. And sometimes, one small thing decides it. [wr] In the 1970s, Wrigley, the gum company, sold gum in Wisconsin [ti2] from its office in Chicago. [none] It had [none2] no buildings in the state. [ask] Its salespeople went from store to store, and [ask2] asked for orders. [chi] Chicago [chi2] approved them, [shp] and [shp2] the gum was shipped from outside Wisconsin. [stl] But the salespeople also did something else. If the gum on a store's shelf [ti3] was stale, [stl2] they swapped it for fresh gum, for free. [ct] In 1992, the Supreme Court said that Wisconsin [ct2] could tax Wrigley's income. [old] And that stale gum was [old2] one of the reasons. [title] In this video, we'll see [tie] what makes a tie, [wayfair] how Wayfair changed the rule for sales tax, and [shield] which law protects a seller from income tax. Then we'll [trips] send a company across a state line, and [gum] find out why the gum mattered.
+Nexus is [ti1] enough of a tie between a business and a state. [can] With a tie, the state [can2] can tax the business, even one based somewhere else. [cannot] Without one, [cannot2] it can't. [mc] The formal words for it are [mc2] a minimum connection. And sometimes, one small thing decides it. [wr] In the [yr] 1970s, Wrigley, the gum company, sold gum in Wisconsin [ti2] from its office in Chicago. [none] It had [none2] no buildings in the state. [ask] Its salespeople went from store to store, and [ask2] asked for orders. [chi] Chicago [chi2] approved them, [shp] and [shp2] the gum was shipped from outside Wisconsin. [stl] But the salespeople also did something else. If the gum on a store's shelf [ti3] was stale, [stl2] they swapped it for fresh gum, for free. [ct] In 1992, the Supreme Court said that Wisconsin [ct2] could tax Wrigley's income. [old] And that stale gum was [old2] one of the reasons. [title] In this video, we'll see [tie] what makes a tie, [wayfair] how Wayfair changed the rule for sales tax, and [shield] which law protects a seller from income tax. Then we'll [trips] send a company across a state line, and [gum] find out why the gum mattered.
 
 ## What makes a tie (tie)
 
@@ -102,8 +103,10 @@ small Wayfair's advertising, quoted in // South Dakota v. Wayfair, 2018
 table The state's law, as the Court read it in 2018 | In one year
 - @l1 Sales delivered into the state | __@l1b More than $100,000__
 - @l2 Or separate sales there | __@l2b 200 or more__
-text @any __@any2 Either one__ was enough
-text @fact On the exam, __@fact2* use the line in the question__
+list plain
+- @any __@any2 Either one__ was enough
+- @cnt Many states copied it, then __@cnt2 dropped the count__
+- @fact On the exam, __@fact2* use the line in the question__
 --- @ruled
 # 2018: a seller __@ti3* does not have to be there__
 logo wayfair
@@ -117,7 +120,7 @@ list plain
 small South Dakota v. Wayfair, // U.S. Supreme Court, 2018
 ```
 
-Let's start with sales tax. [on] Wayfair sells furniture online, and [ti1] it sold a lot of it in South Dakota. [emp] It had [emp2] no employees there, [est] and [est2] no real estate. [col] And it [col2] didn't collect the state's sales tax. [ad] Its advertising even said that one of the best things about buying there was that [ad2] Wayfair didn't have to charge it. [old] And under the old rule, that was true. For decades, a state couldn't make a seller collect its sales tax unless [old2] the seller was physically in the state. [law] So South Dakota [ti2] drew a line. [l1] A seller had to collect if, in one year, it delivered [l1b] more than $100,000 of goods or services into the state, [l2] or made [l2b] 200 or more separate sales there. [any] [any2] Either one was enough. [fact] Those were the numbers in 2018. A question will give you its own, [fact2] so use those. [ruled] The Supreme Court ruled for the state. It called the old rule [uns] "unsound and incorrect." [ti3] A seller doesn't have to be there anymore. [now] A state can make it collect sales tax [now2] because of its sales alone. [not] Just remember that this case is [not2] about sales tax, not income tax.
+Let's start with sales tax. [on] Wayfair sells furniture online, and [ti1] it sold a lot of it in South Dakota. [emp] It had [emp2] no employees there, [est] and [est2] no real estate. [col] And it [col2] didn't collect the state's sales tax. [ad] Its advertising even said that one of the best things about buying there was that [ad2] Wayfair didn't have to charge it. [old] And under the old rule, that was true. For decades, a state couldn't make a seller collect its sales tax unless [old2] the seller was physically in the state. [law] So South Dakota [ti2] drew a line. [l1] A seller had to collect if, in one year, it delivered [l1b] more than $100,000 of goods or services into the state, [l2] or made [l2b] 200 or more separate sales there. [any] [any2] Either one was enough. [cnt] Many states copied that law, and later [cnt2] dropped the count, so only the dollars matter there. [fact] A question will give you its own line, [fact2] so use that one. [ruled] The Supreme Court ruled for the state. It called the old rule [uns] "unsound and incorrect." [ti3] A seller doesn't have to be there anymore. [now] A state can make it collect sales tax [now2] because of its sales alone. [not] Just remember that this case is [not2] about sales tax, not income tax.
 
 ## A law that protects sellers (shield)
 
@@ -146,18 +149,32 @@ cards h=165
 - @x4 ![register] __@x4b=yellow Sales tax__
 - @x5 ![coins] __@x5b=yellow A tax on // gross receipts__
 --- @web
-# What about __@ti4 online activities__?
-buckets h=220
-- @w1 ![laptop] __@w1b* Protected online__
-  - @w2 Static __@w2b FAQs__ and product lists
-  - @w3 Passive __@w3b online order forms__
-- @w4 ![headphones] __@w4b=yellow* Not protected__
-  - @w5 Interactive __@w5b post-sale chat__
-  - @w6 Cookies for __@w6b market research__
-  - @w7 Selling __@w7b=yellow digital goods__
+# Online, asking for orders is __@ti4 still protected__
+[left 38]
+image laptop 1:1 w=480
+[right]
+list plain
+- @w0 The law is from __@w0b 1959__
+- @wz In several states, using a seller's site counts // as something it does __@wzb in the customer's state__
+list ticks
+- (v@w1) @w1 The site may __@w1b* show and sell goods__
+- (v@w2) @w2 List the products, and __@w2b answer // common questions__
+- (v@w3) @w3 Take __@w3b an order__
+- (v@w8) @w8 Remember what is __@w8b in the cart__
+--- @web2
+# Other online work __@ti5=yellow breaks the protection__
+[left 38]
+image headphones 1:1 w=460
+[right]
+list ticks
+- (x@w5) @w5 __@w5b=yellow* Help after the sale__, by live chat or email
+- (x@w6) @w6 Track visitors for __@w6b=yellow* market research__
+- (x@w9) @w9 Take __@w9b=yellow* job applications__, except for sales jobs
+- (x@w7) @w7 Sell __@w7b=yellow* digital goods__ or streaming
+text @w10 Several states follow this, __@w10b but not all__
 ```
 
-Now income tax. Here, there may be a tie, and the state still can't tax the business, because [ti1] a federal law protects it. It's [pl] [pl2] Public Law {86-272|eighty-six, two seventy-two}. [net] It stops a state from taxing a business's [net2] net income, [who] if the business only [who2] asks for orders of goods there. [four] Ask three questions, and you need [ti2] three yeses. [q2] Are the orders for [q2b] goods, things that you can touch? The exam says [q2c] tangible personal property. [q3] Is asking for orders [q3b] all that the business does there? The law's word for that is [q3c] soliciting. [q4] And are the orders approved, and the goods shipped, [q4b] from outside the state? [q5] Three yeses, and the state can't tax its income. [out] Now look at [ti3] what's left out. [x1] A business that sells [x1b] services, such as consulting, isn't protected. [x2] Neither is one that sells [x2b] the right to use its patent, [x3] or [x3b] land. And whatever it sells, the law doesn't stop [x4] [x4b] a sales tax, [x5] or [x5b] a tax on gross receipts, which is everything that comes in, before any costs. [web] And what about [ti4] online activities? Under modern multistate guidance, [w1] [w1b] static pages stay protected, like [w2] [w2b] frequently asked questions, product lists, and [w3] passive [w3b] online order forms. [w4] Other website activities are [w4b] not protected and can break immunity: [w5] interactive [w5b] post-sale support chat, [w6] cookies that gather non-solicitation data for [w6b] market research, and [w7] selling [w7b] digital goods or streaming, because the law protects only tangible goods.
+Now income tax. Here, there may be a tie, and the state still can't tax the business, because [ti1] a federal law protects it. It's [pl] [pl2] Public Law {86-272|eighty-six, two seventy-two}. [net] It stops a state from taxing a business's [net2] net income, [who] if the business only [who2] asks for orders of goods there. [four] Ask three questions, and you need [ti2] three yeses. [q2] Are the orders for [q2b] goods, things that you can touch? The exam says [q2c] tangible personal property. [q3] Is asking for orders [q3b] all that the business does there? The law's word for that is [q3c] soliciting. [q4] And are the orders approved, and the goods shipped, [q4b] from outside the state? [q5] Three yeses, and the state can't tax its income. [out] Now look at [ti3] what's left out. [x1] A business that sells [x1b] services, such as consulting, isn't protected. [x2] Neither is one that sells [x2b] the right to use its patent, [x3] or [x3b] land. And whatever it sells, the law doesn't stop [x4] [x4b] a sales tax, [x5] or [x5b] a tax on gross receipts, which is everything that comes in, before any costs. [web] What about a website? [w0] The law is from [w0b] 1959, so the states had to work that out. [wz] In several of them, when a customer uses the seller's website, that counts as something the seller does [wzb] in the customer's state. [w1] The site can [w1b] show and sell goods. [w2] It can list the products, and [w2b] answer common questions, [w3] take [w3b] an order, [w8] and remember what's [w8b] in the cart. That's [ti4] all part of asking for orders. [web2] But other online work [ti5] breaks the protection. [w5] One is [w5b] helping customers after the sale, by live chat or email. [w6] Others are tracking visitors for [w6b] market research, [w9] taking [w9b] job applications, except for sales jobs, [w7] and selling [w7b] digital goods or streaming, because those aren't goods that you can touch. [w10] Several states follow this, [w10b] but not all of them, so use the facts that you're given.
 
 ## Four trips across the line (trips)
 
@@ -188,8 +205,8 @@ svg h=600
 <road y="450" from="370" to="940" around="690" data-at="r2" />
 <g data-at="r2"><picture name="canoe-rack" x="1070" y="570" width="250" height="240" /><text x="1230" y="442" hl="r2b">Stores canoes</text></g><g data-at="r2c"><text class="ax" x="1230" y="492" hl="r2d=yellow">Filled inside the state</text></g>
 --- @lose
-# With repairs, __@ti4 the protection is gone__
-stack max=100 All of Kodiak Inc.'s business income
+# Either one, and __@ti4=yellow* the protection is gone__
+stack max=100 Kodiak Inc.'s business income, __@lo2 all of it__
 - @shr green 30 __@shr2* State B's share__
 - @shr+0.6 gray 70 The rest
 text @onl Not only __@onl2=yellow what the repairs earned__
@@ -205,7 +222,7 @@ list plain
 - @tax2 So State C can tax its share, too
 ```
 
-Let's try it on a company. [kod] Kodiak [ti1] makes canoes in State A, and it sells them to summer camps in State B. [over] This year, it sells [over2] $700,000 there, [lin] and State B's line is [lin2] $500,000. [so] So [so2] there's a tie, from the sales alone. Does the federal law protect Kodiak? [safe] It depends on what Kodiak does there. [m1] It sends [m1b] a salesperson, to ask the camps for orders. That's protected. [m2] The orders are approved in State A, and [m2b] a shipping company brings the canoes. Still protected. [m3] It pays for [m3b] radio ads in State B. That's fine, too, because an ad is one more way [ti2] to ask for orders. [work] Now it does [ti3] something else. [r1] It sends people to [r1b] repair canoes. [r1c] That isn't asking for an order. It's [r1d] a service. [r2] Or it [r2b] keeps some canoes in State B, to deliver them faster. [r2c] Now the orders are filled [r2d] from inside the state. [lose] Either one, and [ti4] the protection is gone. And State B taxes [shr] [shr2] its share of all of Kodiak's business income, [onl] not only [onl2] what the repairs earned. [move] Now an easy one to miss. Somebody who designs canoes for Kodiak [ti5] moves to State C, [hom] and [hom2] works from home. That's an employee in the state, so there's [hom3] a tie. [des] And designing canoes [des2] isn't asking for orders, so the federal law doesn't help. [tax2] State C can tax Kodiak, too.
+Let's try it on a company. [kod] Kodiak [ti1] makes canoes in State A, and it sells them to summer camps in State B. [over] This year, it sells [over2] $700,000 there, [lin] and State B's line is [lin2] $500,000. [so] So [so2] there's a tie, from the sales alone. Does the federal law protect Kodiak? [safe] It depends on what Kodiak does there. [m1] It sends [m1b] a salesperson, to ask the camps for orders. That's protected. [m2] The orders are approved in State A, and [m2b] a shipping company brings the canoes. Still protected. [m3] It pays for [m3b] radio ads in State B. That's fine, too, because an ad is one more way [ti2] to ask for orders. [work] Now it does [ti3] something else. [r1] It sends people to [r1b] repair canoes. [r1c] That isn't asking for an order. It's [r1d] a service. [r2] Or it [r2b] keeps some canoes in State B, to deliver them faster. [r2c] Now the orders are filled [r2d] from inside the state. [lose] Either one is enough, and [ti4] the protection is gone. It's gone for [lo2] all of Kodiak's business income. State B taxes [shr] [shr2] its share of the whole, [onl] and not only [onl2] what the repairs earned. [move] Now an easy one to miss. Somebody who designs canoes for Kodiak [ti5] moves to State C, [hom] and [hom2] works from home. That's an employee in the state, so there's [hom3] a tie. [des] And designing canoes [des2] isn't asking for orders, so the federal law doesn't help. [tax2] State C can tax Kodiak, too.
 
 ## Why the gum mattered (gum)
 
@@ -237,10 +254,10 @@ buckets
 - @tog The Court
   - @tog2 It took __@three* the three jobs together__
   - @tog3 Together, they were __@enough* enough__
-small Wisconsin Department of Revenue v. Wrigley, U.S. Supreme Court, 1992
+small Wisconsin v. Wrigley, U.S. Supreme Court, 1992
 ```
 
-So why did a little gum matter? The Court looked at each thing that Wrigley's people did there, and asked [ti1] one question. You can use it on the exam. [qq] Would the company want this done [qq2] even if it had no sales force? [no] If the answer's no, it's only [no2] part of asking for orders, and it's protected. [yes] If it's yes, it's [yes2] a job of its own, and it's not protected. [jobs] So take Wrigley's list. [g1] A company car and [g1c] free samples [g1b] are only there to get orders, so they're protected. [g2] So is [g2c] training the salespeople. [g2b] [g3] But a gum company doesn't want [g3c] stale gum on the shelf, whoever takes it off. [g3b] That's [g3d] a job of its own. [g4] The salespeople also [g4c] sold a little gum from their cars. [g4b] [g4d] That wasn't protected, [g5] and neither was [g5c] storing gum in the state [g5b] for [g5d] those two jobs. [small] Wrigley said that it was all [ti2] too small to matter. [sm] [sm2] By its own count, the gum sold from the cars came to only [pct] several hundred dollars a year. [tog] But the Court [tog2] took [three] the three jobs together, [tog3] and together, they were [enough] enough.
+So why did a little gum matter? The Court looked at each thing that Wrigley's people did there, and asked [ti1] one question. You can use it on the exam. [qq] Would the company want this done [qq2] even if it had no sales force? [no] If the answer's no, it's only [no2] part of asking for orders, and it's protected. [yes] If it's yes, it's [yes2] a job of its own, and it's not protected. [jobs] So take Wrigley's list. [g1] A company car and [g1c] free samples [g1b] are only there to get orders, so they're protected. [g2] So is [g2c] training the salespeople. [g2b] [g3] But a gum company doesn't want [g3c] stale gum on the shelf, whoever takes it off. [g3b] That's [g3d] a job of its own. [g4] The salespeople also [g4c] sold a little gum from their cars. [g4b] [g4d] That wasn't protected, [g5] and neither was [g5c] storing gum in the state [g5b] for [g5d] those two jobs. [small] Wrigley said that it was all [ti2] too small to matter. [sm] [sm2] By its own count, the gum sold from the cars came to only [pct] several hundred dollars a year. [tog] But the Court didn't ask about that one alone. [tog2] It took [three] the three jobs together, [tog3] and together, they were [enough] enough for Wisconsin to tax Wrigley.
 
 ## One company, two answers (both)
 

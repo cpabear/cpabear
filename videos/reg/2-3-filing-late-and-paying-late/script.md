@@ -20,7 +20,7 @@ cards h=250
 table | Penalties | In all
 - @a1 Paying late | ((@a2=black 24.3 million)) | __@a3 $12.1 billion__
 - @b1 Filing late | ((@b2=black 4.0 million)) | __@b3 $6.5 billion__
-small Income tax of individuals, estates, and trusts, fiscal year 2025. IRS Data Book, 2025 (Table 4-2)
+small Income tax, fiscal year 2025. IRS Data Book (Table 4-2)
 --- @avg
 # __@ti3 Filing late__ costs far more each time
 columns h=360
@@ -30,7 +30,7 @@ columns h=360
 small Our arithmetic, from the IRS Data Book, 2025 (Table 4-2)
 ```
 
-You can miss a tax deadline in two ways, and there are [ti1] two penalties. [fil] One is for [fil2] filing late, when the return comes in [fil3] after it's due. [mon] The other is for [mon2] paying late, when the money comes in [mon3] after it's due. Which one is worse? [irs] In [ti2] fiscal year 2025, [a1] the IRS charged people [a2] 24 million penalties for paying late, [a3] about $12 billion. [b1] For filing late, there were only [b2] 4 million, [b3] about $6.5 billion. [avg] So divide. [c1] Paying late cost about [c2] $500 on average, [c3] and [ti3] filing late cost about [c4] $1,600. [title] In this video, we'll find [base] the unpaid tax, and [months] count the months. We'll work out the penalty for [pay] paying late, and for [file] filing late, and see [time] where they go over a year. Then we'll try [small] a small debt, [extend] an extension, and [excuse] an excuse, and put it all together for [whole] a company.
+You can miss a tax deadline in two ways, and there are [ti1] two penalties. [fil] One is for [fil2] filing late, when the return comes in [fil3] after it's due. [mon] The other is for [mon2] paying late, when the money comes in [mon3] after it's due. Which one is worse? [irs] In [ti2] fiscal year 2025, [a1] the IRS charged people [a2] 24.3 million penalties for paying late. They came to [a3] $12.1 billion. [b1] For filing late, there were only [b2] 4 million, and those came to [b3] $6.5 billion. [avg] So divide. [c1] Paying late cost about [c2] $500 on average, [c3] and [ti3] filing late cost about [c4] $1,600. That's more than three times as much. [title] In this video, we'll find [base] the unpaid tax, and [months] count the months. We'll work out the penalty for [pay] paying late, and for [file] filing late, and see [time] where they go over a year. Then we'll try [small] a small debt, [extend] an extension, and [excuse] an excuse, and put it all together for [whole] a company.
 
 ## Start with the unpaid tax (base)
 
@@ -56,7 +56,7 @@ list plain
 - @rf4 Two late penalties on zero: __@rf5* zero__
 ```
 
-[no] This is Lucy. [no2] She files her return on April 15, on time, but she doesn't have the money, so she pays it on [no3] June 25. [th] Theo doesn't have the money, either. But he thinks that he should wait until he does, so [th2] he files on June 25, [th3] and he pays the same day. Each of them owes [ti1] $10,000. [tx] And that's where both penalties start, with [ti2] the unpaid tax. Each of them had [tx2] $30,000 of tax for the year. [wh] [wh2] $20,000 was already taken out of their pay, and that counts as paid on time. [un] So on April 15, [un2] $10,000 wasn't paid. [wr] Don't use [wr2] the whole $30,000. The exam will have that answer waiting for you. [rf] And what if Theo [ti3] had a refund coming? [rf1] Say that $31,000 came out of his pay, so more than his tax. [rf2] Then on April 15, his unpaid tax is [rf3] zero, [rf4] and both penalties are [rf5] zero, too, even with a late return.
+[no] This is Lucy. [no2] She files her return on April 15, on time, but she doesn't have the money, so she pays it on [no3] June 25. [th] Theo doesn't have the money, either. But he thinks that he should wait until he does, so [th2] he files on June 25, [th3] and he pays the same day. Each of them owes [ti1] $10,000. [tx] And that's where both penalties start, with [ti2] the unpaid tax. Each of them had [tx2] $30,000 of tax for the year. [wh] [wh2] $20,000 was already taken out of their pay, and that counts as paid on time. [un] So on April 15, [un2] $10,000 wasn't paid. [wr] Don't use [wr2] the whole $30,000. It's an easy mistake, because that's the tax on the return. [rf] And what if Theo [ti3] had a refund coming? [rf1] Say that $31,000 came out of his pay, so more than his tax. [rf2] Then on April 15, his unpaid tax is [rf3] zero, [rf4] and both penalties are [rf5] zero, too, even with a late return.
 
 ## Count the months (months)
 
@@ -121,7 +121,6 @@ list plain
 - @f2 Theo filed late __@f2b and paid late__
 - @f3 Is that __@f3b=yellow 5.5%__?
 - @f4 No: the 0.5% __@f4b* comes out of the 5%__
-small If failing to file is fraudulent, the rate triples to 15% a month, up to 75%
 --- @sl
 # What one month costs, with __@ti4 both of them__
 stack max=5.5 Right: __@sl2* 5%__
@@ -147,7 +146,7 @@ table | Lucy | Theo
 - (total) @g3 In all | ((@g3+0.3=black $150)) | @g3b ((@g3b+0.3 $1,500))
 ```
 
-Now Theo. [f1] Filing late costs [f1b] 5% a month, so it's [ti1] ten times as fast. If failing to file is fraudulent, that triples to 15% a month, up to 75%. [f2] But Theo filed late [f2b] and paid late. [f3] So is it [f3b] 5.5%? [f4] No. The paying part [f4b] comes out of the filing part. [sl] So in a month with [ti4] both of them, he pays [sl2] 5%. [sl3] That's [sl3b] 4.5% for filing late, [sl4] and [sl4b] 0.5% for paying late. [sl5] The wrong answer adds them up, and gets [sl6] 5.5%. [sm] Now put in the money. [s4] 5% of $10,000 is [s4b] $500. [s1] Of that, [s1b] $50 is for paying late, [s1c] and the other $450 is for filing late. [s2] The second month [ti2] costs the same, [s3] and so does the third. [cm] Now add it up. [g1] For filing late, Lucy has nothing, [g1b] and Theo has $1,350. [g2] For paying late, she has $150, [g2b] and so does he. [g3] So she pays $150, [g3b] and he pays $1,500. [ti3] It's ten times the penalty, for the same debt, paid on the same day.
+Now Theo. [f1] Filing late costs [f1b] 5% a month, so it's [ti1] ten times as fast. [f2] But Theo filed late [f2b] and paid late. [f3] So is it [f3b] 5.5%? [f4] No. The paying part [f4b] comes out of the filing part. [sl] So in a month with [ti4] both of them, he pays [sl2] 5%. [sl3] That's [sl3b] 4.5% for filing late, [sl4] and [sl4b] 0.5% for paying late. [sl5] The wrong answer adds them up, and gets [sl6] 5.5%. [sm] Now put in the money. [s4] 5% of $10,000 is [s4b] $500. [s1] Of that, [s1b] $50 is for paying late, [s1c] and the other $450 is for filing late. [s2] The second month [ti2] costs the same, [s3] and so does the third. [cm] Now add it up. [g1] For filing late, Lucy has nothing, [g1b] and Theo has $1,350. [g2] For paying late, she has $150, [g2b] and so does he. [g3] So she pays $150, [g3b] and he pays $1,500. [ti3] It's ten times the penalty, for the same debt, paid on the same day.
 
 ## What happens over a year (time)
 
@@ -161,6 +160,11 @@ chart h=500 x=0..12 y=0..30:10 % right=110 xt="0 Due, 5 Month 5, 12 Month 12"
 - @h2b (ring@h2c) dot green 5,25 at=4.6,28.5 ;; 25%
 - @h3b (ring@h3c) dot green 12,28.5 at=11.5,24 ;; 28.5%
 small Both penalties, as a part of the unpaid tax, if Theo does not file either
+--- @fr
+# If it is fraud, it __@ti4 is three times as fast__
+table Filing late | Each month | It stops at
+- @fr1 Usually | 5% | 25%
+- @fr2 To cheat on the tax | __@fr3 15%__ | __@fr4=yellow* 75%__
 --- @fa
 # No money? __@ti2 File anyway__
 [left 38]
@@ -179,7 +183,7 @@ table Theo files on | Filing late | Paying late | In all
 text @i4 He pays on June 25 __@i4b every time__
 ```
 
-What if they still hadn't paid after a year? [h1] Lucy's line hardly moves. After 12 months, [h1b] she's at [h1c] 6% of the unpaid tax. [h2] If Theo doesn't file, either, [ti1] his line shoots up. [h2b] After five months, it's at [h2c] 25%. That's where the filing penalty stops growing. [h3] After that, only the slow one goes on, [h3b] and at 12 months, he's at [h3c] 28.5%. [fa] So what do you tell a client who has the return, but not the money? [ti2] File it anyway. [fa3] It [fa4] costs nothing, [fa1] and it [fa2] stops the fast penalty. [fa5] Then there's only [fa6] 0.5% a month. [wd] Go back to Theo, who paid on June 25. [i1] If he'd filed on time, he'd owe [i1b] $150, like Lucy. [i2] What if he'd [ti3] filed on [i2b] May 1? That's one month late, so [i2c] $450 for filing. [i4] He still pays on [i4b] June 25, so there's $150 for paying, [i2d] and it's $600 in all. [i3] Waiting for the money made it [i3b] $1,500.
+What if they still hadn't paid after a year? [h1] Lucy's line hardly moves. After 12 months, [h1b] she's at [h1c] 6% of the unpaid tax. [h2] If Theo doesn't file, either, [ti1] his line shoots up. [h2b] After five months, it's at [h2c] 25%. That's where the filing penalty stops growing. [h3] After that, only the slow one goes on, [h3b] and at 12 months, he's at [h3c] 28.5%. [fr] And all of this is for somebody who's just late. [fr1] They pay 5% a month, and it stops at 25%. [fr2] But if Theo didn't file because he wanted to cheat, that's fraud, and it [ti4] triples. It's [fr3] 15% a month, and it stops at [fr4] 75%. [fa] So what do you tell a client who has the return, but not the money? [ti2] File it anyway. [fa3] It [fa4] costs nothing, [fa1] and it [fa2] stops the fast penalty. [fa5] Then there's only [fa6] 0.5% a month. [wd] Go back to Theo, who paid on June 25. [i1] If he'd filed on time, he'd owe [i1b] $150, like Lucy. [i2] What if he'd [ti3] filed on [i2b] May 1? That's one month late, so [i2c] $450 for filing. [i4] He still pays on [i4b] June 25, so there's $150 for paying, [i2d] and it's $600 in all. [i3] Waiting for the money made it [i3b] $1,500.
 
 ## A small debt, very late (small)
 
@@ -196,12 +200,12 @@ list plain
 [left 38]
 image hourglass 1:1 w=460
 [right]
-big @u4 __@u4b $535__, or all of the unpaid tax, // whichever is __@u4c* less__
+big @u4 __@u4b $535__, or __@u4a all of the unpaid tax__, // whichever is __@u4c* less__
 list plain
 - @u6 Uma owes less than $535
 - @u7 So her minimum is __@u7b all of it, $300__
 - @u8 Paying late still applies __@u8b separately__
-small $535 for returns due in 2027 ($555 in 2028), indexed for inflation
+small @u9 $535 is for returns due in 2027. In 2028, __@u9b it is $555__
 --- @mt
 # When does __@ti2 the minimum__ matter?
 table Unpaid tax | 5% for 3 months | The minimum | Which one counts?
@@ -210,7 +214,7 @@ table Unpaid tax | 5% for 3 months | The minimum | Which one counts?
 - @v3 $10,000 | $1,500 | $535 | @v3c __@v3c+0.2=yellow* The 5% a month__
 ```
 
-[um] Uma's debt is small. She owes only $300, and [ti1] she files three months late. [u1] 5% for three months is [u2] $45. [u5] That's not much of [u5b] a reason to hurry. [u3] So when a return is more than 60 days late, there's [ti3] a minimum. [u4] It moves with inflation: [u4b] $535 for returns due in 2027, $555 in 2028, or all of the unpaid tax, whichever is [u4c] less. [u6] Uma's whole debt is less than $535, [u7] so her minimum filing penalty is [u7b] all of it, $300, [u8] and the paying-late penalty still applies [u8b] separately. [mt] So when does [ti2] the minimum matter? [v1] For Uma, [v1b] $300 is more than $45. [v1c] So the minimum counts, and the penalty is as big as the tax. [v2] Say she'd owed $2,000. Then 5% for three months is $300. [v2b] The minimum is $535, [v2c] so that one counts again. [v3] With a debt like Theo's, $1,500 is already more, [v3c] so the minimum doesn't change anything.
+[um] Uma's debt is small. She owes only $300, and [ti1] she files three months late. [u1] 5% for three months is [u2] $45. [u5] That's not much of [u5b] a reason to hurry. [u3] So when a return is more than 60 days late, there's [ti3] a minimum. [u4] For returns due in 2027, it's [u4b] $535, or [u4a] all of the unpaid tax, whichever is [u4c] less. [u6] Uma's whole debt is less than $535, [u7] so her minimum filing penalty is [u7b] all of it, $300, [u8] and the paying-late penalty still applies [u8b] separately. [u9] The $535 moves with inflation, so in 2028, [u9b] it's $555. [mt] So when does [ti2] the minimum matter? [v1] For Uma, [v1b] $300 is more than $45. [v1c] So the minimum counts, and the penalty is as big as the tax. [v2] Say she'd owed $2,000. Then 5% for three months is $300. [v2b] The minimum is $535, [v2c] so that one counts again. [v3] With a debt like Theo's, $1,500 is already more, [v3c] so the minimum doesn't change anything.
 
 ## More time to file, not to pay (extend)
 
@@ -245,11 +249,17 @@ table With an extension | By the first due date | The rest of the tax
 - @o2 A corporation | __@o2b 90% paid__ | __@o2c By the extended due date__
 ```
 
-Couldn't they just ask for more time? They could. Form 4868 gives a person [ti1] six more months. [x3] But that's more time [x3b] to file. [x1] The money is still due on [x1b] April 15, [x2] even if the return can wait until [x2b] October 15. [x4] Pay after April 15, and there's [x4b] interest, and usually [x4c] the penalty for paying late. [nx] There's one way out, and it needs [ti2] 90% of the tax by April 15. [n1] Lucy had paid $20,000 of $30,000. That's [n2] 67%, [n3] and 90% is $27,000. [n4] So an extension [n4b] wouldn't save her the $150. [ny] But say she'd had [ti3] $27,000 taken out of her pay. [y1] That's exactly [y1b] 90%. [y2] She files with an extension [y2b] on August 1, and pays the last $3,000 with it. [y3] Now the IRS presumes that she had a good reason, and her penalty is [y3b] zero. [y4] Only the interest [y4b] still runs from April 15. [co] A corporation with an extension has [ti4] almost the same way out. [o1] For a person, it's [o1b] 90% on time, and the rest [o1c] with the return. [o2] For a corporation, it's [o2b] 90% on time, and the rest [o2c] by the extended due date.
+Couldn't they just ask for more time? They could. Form 4868 gives a person [ti1] six more months. [x3] But that's more time [x3b] to file. [x1] The money is still due on [x1b] April 15, [x2] even if the return can wait until [x2b] October 15. [x4] Pay after April 15, and there's [x4b] interest, and usually [x4c] the penalty for paying late. [nx] There's one way out, and it needs [ti2] 90% of the tax by April 15. [n1] Lucy had paid $20,000 of $30,000. That's [n2] 67%, [n3] and 90% is $27,000. [n4] So an extension [n4b] wouldn't save her the $150. [ny] But say she'd had [ti3] $27,000 taken out of her pay. [y1] That's exactly [y1b] 90%. [y2] She files with an extension [y2b] on August 1, and pays the last $3,000 with it. [y3] Now the IRS presumes that she had a good reason, and her penalty is [y3b] zero. [y4] Only the interest [y4b] still runs from April 15. [co] A corporation with an extension has [ti4] almost the same way out. [o1] For a person, it's [o1b] 90% on time, and the rest [o1c] with the return. [o2] For a corporation, it's [o2b] 90% on time, and the rest [o2c] by the extended due date, even if the return goes in sooner.
 
 ## When somebody else forgot (excuse)
 
 ```screen
+# __@ti4 Reasonable cause__ can take both away
+cards h=230
+- @ex1 ![house-storm] __@ex1b A storm or a fire__ ;; The records are gone
+- @ex2 ![hospital] __@ex2b A serious illness__ ;; At the time of the deadline
+text @ex3 The taxpayer was careful, __@ex3b* and still could not do it__
+--- @ld
 # A lawyer's office __@ti1 left out the date__
 [left 38]
 image missed-date 1:1 w=480
@@ -269,20 +279,20 @@ list plain
 - @l4 The same penalty applies // to __@l4b* an income tax return__
 small United States v. Boyle, Supreme Court, 1985
 --- @rc
-# What is __@ti2 a good reason__?
+# With a helper, what is __@ti2 reasonable cause__?
 cards h=230
 - @w1 ![calendar] __@w1b=yellow Somebody missed the date__ ;; Not a good reason
 - @w2 ![law-books] __@w2b* Wrong advice about the law__ ;; It can be one, if you relied on it // __@w2c in good faith__
 ```
 
-Both penalties can go away if there's a good reason. So what if it wasn't your fault? [l0] A client had hired a lawyer to file [l0b] an estate tax return. The lawyer's office [ti1] left the date off its calendar, [l1] and the return came in about [l1b] three months late. [l2] The client said that it was [l2b] the lawyer's fault. [l3] But in 1985, the Supreme Court [ti3] let the penalty stand. It said, quote, [w3] "In short, [w3b] tax returns imply deadlines." [l4] And it's the same for [l4b] an income tax return. [rc] So what is [ti2] a good reason? [w1] It isn't that [w1b] somebody else missed the date. [w2] But [w2b] wrong advice about the law can be one, if you told your adviser everything, and relied on it [w2c] in good faith.
+Both penalties can go away if there's a good reason. The law calls that [ti4] reasonable cause. [ex1] Maybe [ex1b] a storm destroyed the records. [ex2] Or maybe it was [ex2b] a serious illness. [ex3] The taxpayer was careful, [ex3b] and still couldn't do it on time. [ld] So what if it was somebody else's mistake? [l0] A client had hired a lawyer to file [l0b] an estate tax return. The lawyer's office [ti1] left the date off its calendar, [l1] and the return came in about [l1b] three months late. [l2] The client said that it was [l2b] the lawyer's fault. [l3] But in 1985, the Supreme Court [ti3] let the penalty stand. It said, quote, [w3] "In short, [w3b] tax returns imply deadlines." [l4] And it's the same for [l4b] an income tax return. [rc] So when somebody else is helping, what's [ti2] reasonable cause? [w1] It isn't that [w1b] somebody else missed the date. [w2] But [w2b] wrong advice about the law can be one, if you told your adviser everything, and relied on it [w2c] in good faith.
 
 ## Now do a whole one (whole)
 
 ```screen
 # Koala Inc. files and pays __@ti1 on August 1__
 [left 54]
-doc Koala Inc. ;; Due April 15, no extension
+doc Koala Inc. ;; __@k0 Due April 15__, no extension
 - @k1 Tax for the year | __@k1b $80,000__
 - @k2 Paid by April 15 | __@k2b $60,000__
 - @k3 Filed and paid | __@k3b August 1__
@@ -295,6 +305,7 @@ stack max=80000 The tax for the year: $80,000
 - @k4+0.6 green 20000 ((@k4b $20,000)) ;; Not paid on April 15
 timeline 0..5 pad=70
 - @k5 0 April 15
+- @k7 3 July 15
 - @k6 3.55 ^ __@k6+0.4 August 1__
 - @k5b span green 0..4 __@k5b+0.4 4 months__
 --- @d0
@@ -310,7 +321,7 @@ table What changes | Paid by April 15 | Filing late | Paying late
 - @z2 And it had paid more | $72,000, or __@z2d 90%__ | @z2b __@z2b+0.2 $0__ | @z2c __@z2c+0.2* $0__
 ```
 
-Let's do a whole one, with a company this time. Koala Inc.'s return is due on April 15, and it has no extension. [k1] Its tax is [k1b] $80,000, [k2] and it paid [k2b] $60,000 during the year. [k3] It files, and pays the rest, [ti1] on [k3b] August 1. [k4] So the unpaid tax is [k4b] $20,000. [k5] And April 15 to [k6] August 1 is three months and 17 days, [k5b] so that's [ti4] four months. [d0] Work out [ti2] the slow one first. [d1] For paying late, take 0.5%, times four, times $20,000, [d1b] and it's $400. [d2] Both together are 5% a month, [d2b] so $4,000. [d3] And what's left is for filing late. [d3b] That's $3,600. [z0] Now [ti3] change the facts. [z1] With an extension, August 1 is on time, [z1b] so there's nothing for filing late. But it had paid only [z1d] 75%, [z1c] so it still owes the $400. [z2] And if it had also paid $72,000 by April 15, that's [z2d] 90%. [z2b] Then there's nothing for filing, [z2c] and nothing for paying, only interest.
+Let's do a whole one, with a company this time. Koala Inc.'s return is [k0] due on April 15, and it has no extension. [k1] Its tax is [k1b] $80,000, [k2] and it paid [k2b] $60,000 during the year. [k3] It files, and pays the rest, [ti1] on [k3b] August 1. [k4] So the unpaid tax is [k4b] $20,000. [k5] Now count from April 15. [k7] July 15 is three months. [k6] August 1 is a little more than that, [k5b] so it's [ti4] four months. [d0] Work out [ti2] the slow one first. [d1] For paying late, take 0.5%, times four, times $20,000, [d1b] and it's $400. [d2] Both together are 5% a month, [d2b] so $4,000. [d3] And what's left is for filing late. [d3b] That's $3,600. [z0] Now [ti3] change the facts. [z1] With an extension, August 1 is on time, [z1b] so there's nothing for filing late. But it had paid only [z1d] 75%, [z1c] so it still owes the $400. [z2] And if it had also paid $72,000 by April 15, that's [z2d] 90%. [z2b] Then there's nothing for filing, [z2c] and nothing for paying, only interest.
 
 ## Both penalties on one screen (recap)
 

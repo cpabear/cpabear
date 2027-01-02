@@ -26,6 +26,30 @@ A change in accounting principle is a change from one generally accepted princip
 
 Under ASC 250, most changes in principle are applied **retrospectively**: the prior periods presented are adjusted as if the new principle had always been used, unless the new standard says otherwise. (ASC 250 reserves the word **restatement** for the correction of an error.)
 
+**Example.** Polar Inc. makes winter coats. Through Year 1, it charged all of its warehouse costs to expense. In Year 2, it starts to include some of them in inventory, and they stay there until the coats are sold. Income was \$500,000 as first reported for Year 1, and it is \$620,000 for Year 2, which looks like growth of \$120,000, or 24%. But \$100,000 of the Year 2 amount is there only because of the new method.
+
+- **Old method in both years:** \$500,000, then \$520,000.
+- **New method in both years:** \$600,000, then \$620,000.
+
+Either way, Polar grew by **\$20,000**, not \$120,000. Retrospective application shows readers the second pair of numbers, so that they compare like with like.
+
+```drawing
+id: FIG-AUD-01739
+# With one method in both years, Polar grew $20,000
+text: Two pairs of columns for Polar Inc.'s income. With the old method, Year 1 is $500,000 and Year 2 is $520,000. With the new method, Year 1 is $600,000 and Year 2 is $620,000. Either pair shows growth of $20,000.
+slide: aud/14.1/grow/4
+columns h=400 $
+- (legend) gray Old method
+- (legend) green New method
+- Year 1 | 500,000 | 600,000
+- Year 2 | 520,000 | 620,000
+[phone]
+table Income | Old method | New method
+- Year 1 | $500,000 | $600,000
+- Year 2 | 520,000 | 620,000
+- (total) Growth | $20,000 | __$20,000__
+```
+
 <RealExample logos="trex" title="From LIFO to FIFO, with a letter from the auditor">
 
 Trex, which makes decking out of recycled wood and plastic, made a voluntary change like that. In the fourth quarter of 2025, it switched its inventory from LIFO to FIFO and [applied the new method to the earlier years](https://www.sec.gov/Archives/edgar/data/1069878/000119312526066985/trex-ex99_1.htm) that it presents, so its net income for 2024 went from \$226.4 million to \$238.4 million. [Its auditor wrote a letter](https://www.sec.gov/Archives/edgar/data/1069878/000119312526068732/trex-ex18_1.htm) that calls FIFO preferable in the company's circumstances. It also says: "There are no authoritative criteria for determining a 'preferable' inventory method based on the particular circumstances." The auditor's report has a paragraph about the change.
@@ -142,7 +166,7 @@ Suppose that Grizzly presents three years of statements and makes its change in 
 id: FIG-AUD-00383
 # How long the paragraph about new depreciation stays
 text: Three reports, each with three years of Grizzly Industries' statements. The report for Year 3 presents two years with the old method and one with the new, so it has the paragraph. The report for Year 4 presents one year with the old method and two with the new, so it still has it. The report for Year 5 presents three years with the new method, so it has none.
-slide: aud/14.1/para/3
+slide: aud/14.1/para/4
 svg h=590
 <text class="ax" x="0" y="34">Report for</text><text class="ax" x="400" y="34">Years presented</text><text class="ax" x="1400" y="34">Paragraph?</text>
 <text x="0" y="132" font-weight="500">Year 3</text><bar x="400" y="78" width="270" class="gray" /><text x="400" y="204">Year 1, old</text><bar x="710" y="78" width="270" class="gray" /><text x="710" y="204">Year 2, old</text><bar x="1020" y="78" width="270" class="green" /><text x="1020" y="204">Year 3, new</text><text x="1400" y="132" font-weight="500">Yes</text>
@@ -234,6 +258,29 @@ When the same auditor audited both years presented, the current report expresses
 | The opinion on the prior period now differs from the one originally issued (for example, a qualification has been resolved because the statements were revised) | Expresses the new opinion and adds an **other-matter paragraph** giving the date and type of the earlier opinion, the substantive reasons for the different opinion, and the fact that the updated opinion differs |
 
 **Example.** Kodiak Partners restates its Year 1 financial statements to correct a material revenue recognition error. The same firm audited both years. The Year 2 report expresses an opinion on the restated Year 1 statements and includes an emphasis-of-matter paragraph about the restatement.
+
+The second and third rows of the table can apply separately or together, so ask two questions about the prior year. Did the opinion change? If so, the report needs an other-matter paragraph. Were the numbers changed to correct an error? If so, it needs an emphasis-of-matter paragraph. Under PCAOB standards, both are explanatory paragraphs.
+
+**Example.** One firm audits Kodiak Marine Co., which sells motorboats, in both years. At the end of Year 1, \$600,000 of its boats were with a dealer overseas that did not let the auditor in, and there was no other evidence for them, so the opinion on Year 1 was qualified. Here is what the Year 2 report needs in three cases:
+
+- **The evidence comes.** The dealer opens its doors and its records, and the boats were there. The opinion on Year 1 becomes unmodified, and no number changed, so the report has only an **other-matter** paragraph.
+- **A missed error is fixed.** Suppose instead that the opinion on Year 1 was unmodified, but it had missed an error, which Kodiak Marine now corrects. The opinion stays unmodified, and the numbers changed, so the report has only an **emphasis-of-matter** paragraph.
+- **A known error is fixed.** Suppose that the opinion on Year 1 was qualified for an error, and Kodiak Marine now corrects it. The opinion changed, and so did the numbers, so the report has **both** paragraphs.
+
+```drawing
+id: FIG-AUD-01740
+# One paragraph, the other, or both
+text: A table of three things that can happen to Year 1 when the same firm audits Year 2. When missing evidence is obtained, the report needs an other-matter paragraph and no emphasis of matter. When an error that the auditor had missed is fixed, it needs an emphasis of matter and no other matter. When an error that the auditor had qualified for is fixed, it needs both.
+slide: aud/14.5/which/2
+table What happened to Year 1 | Other matter | Emphasis of matter
+- We got the missing evidence | __Yes__ | No
+- An error we had missed was fixed | No | __Yes__
+- An error we had qualified for was fixed | __Yes__ | __Yes__
+```
+
+Each year gets its own opinion, and the two need not be the same. Both AICPA and PCAOB standards allow one report to express, say, a qualified opinion on one year and an unmodified opinion on the other.
+
+**Example.** In Year 2, Kodiak Marine Co. went to its first boat shows. It recorded the \$240,000 that they cost as an asset, although under GAAP that is an advertising expense, and it will not correct the error, which is material but not pervasive. There were no boat shows in Year 1. So the report expresses an unmodified opinion on Year 1 and a qualified opinion on Year 2, and the paragraph that explains the \$240,000 is about Year 2 only.
 
 If the auditor learns that previously issued statements are materially misstated and management will not correct them, the auditor takes steps to prevent future reliance on the earlier report, as described in [Subsequent Events](./subsequent-events.md).
 
@@ -371,6 +418,8 @@ small Honeycomb gives the date and the opinion of the other firm's report, and n
 
 Sometimes the successor's work turns up evidence that the statements the predecessor reported on are wrong. Under AICPA auditing standards, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the information and try to resolve the matter. The successor also gives the predecessor any information the predecessor may need to decide whether its report can still be relied on. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw from the engagement, and it may consult legal counsel.
 
+**Example.** While auditing Year 2, the successor finds that Kodiak Marine Co. recorded the sale of a boat for \$150,000 on December 20, Year 1, but the customer did not get the boat until January 8, Year 2. The sale belongs in Year 2, so Year 1, which the predecessor audited, may need to be revised. The successor does not call the predecessor on its own. It asks management to tell the predecessor and to bring the three of them together.
+
 ```drawing
 id: FIG-AUD-00385
 # When the successor thinks the prior period is wrong
@@ -490,6 +539,43 @@ In its first audit of Polar Inc., a nonissuer, the auditor needs evidence about 
 In an initial audit, the auditor needs evidence that opening balances are free of misstatements that materially affect the current period and that accounting policies were applied consistently. When a predecessor audited the prior year, reviewing its audit documentation is usually the most efficient source of that evidence. The successor adds procedures in the current year, such as testing the collection of opening receivables or the use of opening inventory, and does not rely on the predecessor's report or on management's representations alone.
 
 </MultipleChoice>
+
+### Testing Opening Balances {/* #testing-opening-balances */}
+
+How the auditor gets its evidence depends first on whether the prior year was audited. If it was, the auditor usually starts with the predecessor's working papers and adds tests of its own where they are needed. If the prior year was only compiled or reviewed, or nobody reported on it, there are no audit working papers to read, and the auditor tests the balances itself. Either way, much of the evidence comes from work on the current year:
+
+- **Receivables and payables.** Cash that customers pay in the new year for old invoices shows that they owed it at the start of the year. Payments to suppliers early in the year show the same for opening payables.
+- **Inventory.** The auditor observes a count in the current year and works back from it to the quantities at the start of the year, then tests the prices and the cutoff.
+- **Long-term assets and debt.** These change little from year to year, so the records behind the opening balance, or a confirmation from the lender, may be enough.
+
+<Picture name="forklift" />
+
+**Example.** Panda Logistics Inc. sells forklifts, and its books show \$300,000 of inventory on January 1, Year 2. Bear Partners LLP takes over the audit in March and observes a count of 42 forklifts on March 31.
+
+- **Quantity:** Panda has sold 25 forklifts since January 1 and bought 17, so it had 42 + 25 - 17 = **50** on January 1.
+- **Amount:** The purchase invoices show a cost of \$6,000 each, and 50 × \$6,000 = **\$300,000**, which agrees with the books.
+
+```drawing
+id: FIG-AUD-01710
+# Count now, and work back to January 1
+text: Working back from a count of 42 forklifts on March 31, Year 2. Adding the 25 sold since January 1, and taking out the 17 bought since January 1, gives 50 forklifts on January 1.
+slide: aud/3.9/test/3
+bridge h=420
+- (start) Counted on // March 31 | 42
+- Sold since // January 1 | +25
+- Bought since // January 1 | -17
+- (total) There on // January 1 | 50
+[phone]
+bridge h=420
+- (start) March 31 | 42
+- Sold | +25
+- Bought | -17
+- (total) January 1 | 50
+```
+
+Three things are not enough by themselves. The predecessor's report gives its conclusion, not the evidence for it. Management's written representations support other evidence but do not replace it. And a confirmation as of the end of the current year says what was owed then, not at the start.
+
+If the work turns up an error in an opening balance, the correction belongs to the earlier year: the company restates the prior period, or, when it presents only the current one, adjusts opening retained earnings. Charging the error to this year's cost of sales would leave this year's income wrong as well.
 
 ### When the Predecessor's Opinion Was Modified {/* #when-the-predecessors-opinion-was-modified */}
 

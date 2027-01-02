@@ -5,7 +5,7 @@ subtitle: Can you get it back, and if not, how much is lost?
 bear: balloons
 voice: Gillian
 spoken: shine
-links: Property, Plant, and Equipment: the chapter and its practice questions
+links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---
 
 ## What impairment means (hook)
@@ -60,11 +60,11 @@ list plain
 [left 38]
 image lone-rider 1:1 w=500
 [right]
-columns h=380 max=95
-- (legend) gray Riders, in thousands
-- @v1 Year 1 | ((@r1=black 90))
-- @v2 Year 2 | ((@r2=black 85))
-- @v3 green Year 3 | ((@r3 40))
+columns h=380 max=95000
+- (legend) gray Riders in a year
+- @v1 Year 1 | ((@r1=black 90000))
+- @v2 Year 2 | ((@r2=black 85000))
+- @v3 green Year 3 | ((@r3 40000))
 --- @ev
 # A __@ti3* triggering event__ starts the test
 cards h=230
@@ -74,7 +74,7 @@ cards h=230
 text @nt No triggering event, __@nt2=yellow* no test__
 ```
 
-[ti1] Cub Entertainment runs a theme park, and [cst] one of its rides is a roller coaster. [nev] Does it have to test the coaster for impairment [nev2] every year? No. [sg] It tests the ride only [sg2] when something goes wrong, and the cost may not come back. [v1] Look at the riders. In Year 1, [r1] 90,000 people rode the coaster. [v2] In Year 2, [r2] 85,000. [v3] Then a bigger park opened nearby, and [ti2] in Year 3, only [r3] 40,000 came. [ev] That's called [ti3] a triggering event, and there are other kinds. [t1] The asset's [m1] market price could drop a lot. [t2] Its use could [m2] change for the worse, like a ski lift with no snow. [t3] Or it could [m3] keep losing money, year after year. [nt] So in a question, look for a sentence like that. With no triggering event, there's [nt2] no test.
+[ti1] Cub Entertainment runs a theme park, and [cst] one of its rides is a roller coaster. [nev] Does it have to test the coaster for impairment [nev2] every year? No. [sg] It tests the ride only [sg2] when something goes wrong, and the cost may not come back. [v1] Look at the riders. In Year 1, [r1] 90,000 people rode the coaster. [v2] In Year 2, [r2] 85,000. [v3] Then a bigger park opened nearby, and [ti2] in Year 3, only [r3] 40,000 came. [ev] That's called [ti3] a triggering event, and there are other kinds. [t1] The asset's [m1] market price could drop a lot. [t2] Its use could [m2] change for the worse, like a ski lift with no snow. [t3] Or it could [m3] keep losing money, year after year. [nt] So look for an event like one of these first. Without a triggering event, there's [nt2] no test.
 
 ## Step 1: will the cost come back? (step1)
 
@@ -98,6 +98,7 @@ image register 1:1 w=460
 big @un __@un0* Undiscounted cash flows__
 list plain
 - @un1 All of the cash that the ride // is __@un1b expected to bring in__
+- @un4 And what it __@un4b would sell for__ at the end
 - @un2 Simply __@un2b added up__
 - @un3 __@un3b=yellow Nothing taken off__ for the wait
 --- @cs
@@ -139,7 +140,7 @@ table The cash, undiscounted | Carrying amount | Is there a loss?
 - @x3 $600,000 | $800,000 | __@x3b=yellow Yes__
 ```
 
-There are two steps, and [ti1] step one asks if there's a loss at all. [q0] Something has gone wrong at the park. [q1] So compare [q1c] the cash that the ride will bring in with [q1d] the amount on the books, which the exam calls the carrying amount. [q2] You write the ride down only if the cash is less. [two] Fewer people are coming to the whole park, so Cub tests [ti2] two rides: [car] a carousel, which is on the books at [c8] $800,000, [coa] and the coaster, which is also at [c9] $800,000. [ca] That [ca2] carrying amount is the cost, less all of the depreciation so far. [un] If Cub just keeps running the ride, will [ti3] the cash cover that? For this step, use [un0] the undiscounted cash flows. [un1] Take all the cash that the ride is [un1b] expected to bring in, [un2] and [un2b] add it up. [un3] You [un3b] don't take anything off for the wait. [cs] Start with the carousel. [cf] It should bring in $170,000 a year for five more years. [c85] That's $850,000, [ti4] so the cost comes back, [stp] and [stp2] you stop. There's no loss. [f6] But a buyer would pay only [f6c] $600,000 for the carousel today. Isn't that a loss? No, [ti7] that isn't enough. [kp] The carousel [kp2] passed step one, [f6b] so Cub records [f0] nothing. [rc] Now the coaster. [cc] It should bring in $150,000 a year, for four more years. [c60] That's $600,000, [ti5] which doesn't cover $800,000. [go] So the coaster [go2] goes on to step two. [ex] In short, only [ti6] a shortfall counts. [x1] With $850,000 of cash, there was [x1b] no loss. [x3] With $600,000, [x3b] there was. [x2] And with exactly $800,000? The cost still comes back, so there's [x2b] no loss.
+There are two steps, and [ti1] step one asks if there's a loss at all. [q0] Something has gone wrong at the park. [q1] So compare [q1c] the cash that the ride will bring in with [q1d] the amount on the books, which is called the carrying amount. [q2] You write the ride down only if the cash is less. [two] Fewer people are coming to the whole park, so Cub tests [ti2] two rides: [car] a carousel, which is on the books at [c8] $800,000, [coa] and the coaster, which is also at [c9] $800,000. [ca] That [ca2] carrying amount is the cost, less all of the depreciation so far. [un] If Cub just keeps running the ride, will [ti3] the cash cover that? For this step, use [un0] the undiscounted cash flows. [un1] Take all the cash that the ride is [un1b] expected to bring in, [un4] and anything that it [un4b] would sell for at the end, [un2] and [un2b] add it up. Cub's two rides won't sell for anything by then. [un3] You [un3b] don't take anything off for the wait. [cs] Start with the carousel. [cf] It should bring in $170,000 a year for five more years. [c85] That's $850,000, [ti4] so the cost comes back, [stp] and [stp2] you stop. There's no loss. [f6] But a buyer would pay only [f6c] $600,000 for the carousel today. Isn't that a loss? No, [ti7] that isn't enough. [kp] The carousel [kp2] passed step one, [f6b] so Cub records [f0] nothing. [rc] Now the coaster. [cc] It should bring in $150,000 a year, for four more years. [c60] That's $600,000, [ti5] which doesn't cover $800,000. [go] So the coaster [go2] goes on to step two. [ex] In short, only [ti6] a shortfall counts. [x1] With $850,000 of cash, there was [x1b] no loss. [x3] With $600,000, [x3b] there was. [x2] And with exactly $800,000? The cost still comes back, so there's [x2b] no loss.
 
 ## Step 2: how much is lost? (step2)
 
@@ -209,6 +210,7 @@ timeline 0..4.6
 - @p1+0.8 3 $150,000 ;; Year 6
 - @p1+1.2 4 $150,000 ;; Year 7
 - @wt span gray 0..4 __@wt2 Four years to wait__
+eq 4 × $150,000 = __@p6* $600,000__
 text @by A buyer pays __@by2 less today__ for cash that __@by3 comes later__
 --- @ez
 # So step one is __@ti4 easier to pass__
@@ -220,9 +222,9 @@ list plain
 - @fl An asset has to be __@fl2* in real trouble__ // to fail it
 ```
 
-So why does [ti1] each step have a number of its own? [q1] Step one only asks if there's a loss. [q1a] It uses [q1b] the undiscounted cash flows. [q2] Step two asks how big it is, [q2a] and it uses [q2b] fair value. [tr] A common mistake is to [ti2] mix them up. If you subtract the cash flows, [tr6] $600,000, [bad] you get a loss of $200,000. That's wrong. [rt] Subtract fair value, [rt5] $500,000, and the loss is [rt3] $300,000. [wh] But the coaster will bring in $600,000. Why is it worth [ti3] only $500,000? [p1] Because the cash comes in slowly, [p15] $150,000 a year, [wt] and the last of it is [wt2] four years away. [by] Money is worth less when you have to wait for it, so a buyer pays [by2] less today for cash that [by3] comes later. [ez] Step one [ez2] ignores the wait, and that makes it [ti4] easier to pass. [fl] An asset has to be [fl2] in real trouble to fail it.
+So why does [ti1] each step have a number of its own? [q1] Step one only asks if there's a loss. [q1a] It uses [q1b] the undiscounted cash flows. [q2] Step two asks how big it is, [q2a] and it uses [q2b] fair value. [tr] A common mistake is to [ti2] mix them up. If you subtract the cash flows, [tr6] $600,000, [bad] you get a loss of $200,000. That's wrong. [rt] Subtract fair value, [rt5] $500,000, and the loss is [rt3] $300,000. [wh] But the coaster will bring in [p6] $600,000. Why is it worth [ti3] only $500,000? [p1] Because the cash comes in slowly, [p15] $150,000 a year, [wt] and the last of it is [wt2] four years away. [by] Money is worth less when you have to wait for it, so a buyer pays [by2] less today for cash that [by3] comes later. [ez] Step one [ez2] ignores the wait, and that makes it [ti4] easier to pass. [fl] An asset has to be [fl2] in real trouble to fail it.
 
-## A problem with five numbers (kart)
+## A case with five numbers (kart)
 
 ```screen
 # The go-kart track __@ti1 loses half its customers__
@@ -242,14 +244,14 @@ list numbers
 - @s1 Is there a loss? __@s1b Yes__: $350,000 is less than $400,000
 - @w5 How big is it? $400,000 - __@w5b $280,000__ = __@w12* $120,000__
 --- @ms
-# Each wrong answer is __@ti3 one mistake__
-table What went wrong | The answer
-- @m1 It used __@m1b=yellow the cash flows__ to measure the loss | ((@m5=black $50,000))
-- @m2 It took off __@m2b=yellow the costs to sell__ | ((@m13=black 135,000))
-- @m3 It __@m3b=yellow forgot the depreciation__ so far | ((@m42=black 420,000))
+# Three ways to __@ti3=yellow get it wrong__
+table The mistake | The loss would be
+- @m1 Use __@m1b=yellow the cash flows__ to measure the loss | ((@m5=black $50,000))
+- @m2 Take off __@m2b=yellow the costs to sell__ | ((@m13=black 135,000))
+- @m3 __@m3b=yellow Forget the depreciation__ so far | ((@m42=black 420,000))
 ```
 
-Now a problem the way that the exam gives it, with more numbers than you need. [ti1] Cub's go-kart track loses half of its customers, and Cub plans to [kp] keep it. [n1] It cost [n1b] $700,000, [n2] with [n2b] $300,000 of accumulated depreciation. [n3] The undiscounted cash flows are [n3b] $350,000. [n4] The fair value is [n4b] $280,000, [n5] and selling it would cost [n5b] $15,000. [wk] First, find [ti2] the carrying amount. [w1] Take the depreciation off the cost, [w2] and that's [w4] $400,000. [s1] Step one: is there a loss? [s1b] Yes, because the cash is only $350,000. [w5] Step two: subtract [w5b] the fair value, and the loss is [w12] $120,000. [ms] And [ti3] each wrong answer comes from one mistake. [m1] Use [m1b] the cash flows, and you get [m5] $50,000. [m2] Take off [m2b] the costs to sell, and you get [m13] $135,000. But Cub is keeping the track, so it won't pay those. [m3] And if you [m3b] forget the depreciation so far, you get [m42] $420,000.
+Now a case with more numbers than you need. [ti1] Cub's go-kart track loses half of its customers, and Cub plans to [kp] keep it. [n1] It cost [n1b] $700,000, [n2] with [n2b] $300,000 of accumulated depreciation. [n3] The undiscounted cash flows are [n3b] $350,000. [n4] The fair value is [n4b] $280,000, [n5] and selling it would cost [n5b] $15,000. [wk] First, find [ti2] the carrying amount. [w1] Take the depreciation off the cost, [w2] and that's [w4] $400,000. [s1] Step one: is there a loss? [s1b] Yes, because the cash is only $350,000. [w5] Step two: subtract [w5b] the fair value, and the loss is [w12] $120,000. [ms] There are three easy ways to [ti3] get this wrong. [m1] Use [m1b] the cash flows, and you get [m5] $50,000. [m2] Take off [m2b] the costs to sell, and you get [m13] $135,000. But Cub is keeping the track, so it won't pay those. [m3] And if you [m3b] forget the depreciation so far, you get [m42] $420,000.
 
 ## The years after a loss (after)
 
@@ -262,17 +264,18 @@ table The roller coaster | Before the loss | After the loss
 small @d1 Straight-line, with no salvage value
 --- @sm
 # The expense comes __@ti2 sooner__, and adds up the same
-stack max=800 With no loss
+stack max=800 __@tot $800,000__, with no loss
 - @e1 gray 200 $200,000 ;; Year 4
 - @e1+0.3 gray 200 $200,000 ;; Year 5
 - @e1+0.6 gray 200 $200,000 ;; Year 6
 - @e1+0.9 gray 200 $200,000 ;; Year 7
-stack max=800 With the loss
+stack max=800 $800,000, with the loss
 - @e2 green 300 __@e23 $300,000__ ;; Year 3, the loss
-- @e3 gray 125 $125,000 ;; Year 4
+- @e3 gray 125 __@e125 $125,000__ ;; Year 4
 - @e3+0.3 gray 125 $125,000 ;; Year 5
 - @e3+0.6 gray 125 $125,000 ;; Year 6
 - @e3+0.9 gray 125 $125,000 ;; Year 7
+text @mv No new cost: __@mv2* the expense comes earlier__
 --- @pop
 # What if the riders __@ti3 come back__?
 [left 38]
@@ -285,11 +288,12 @@ text @nv Write it back up? __@nv2=yellow* Never__
 --- @cht
 # On the books, it __@ti4 only goes down__
 chart h=520 x=0..4 y=0..600:200 $ xt="0 Year 3, 1 Year 4, 2 Year 5, 3 Year 6, 4 Year 7"
-- @cht line dark 0,500 1,375 2,250 3,125 4,0 at=0.35,140 ;; On the books, in thousands
+- @cht (hl@yr) line dark 0,500 1,375 2,250 3,125 4,0 at=0.35,140 ;; $125 less a year
 - @dot (hl@nou) dot green 1,550 at=1.2,560 ;; Fair value: $550
+small @cht On the books, in thousands of dollars
 ```
 
-What happens in Year 4? The coaster has [ti1] a new cost, and depreciation goes on from there. [d1] Before the loss, it was $800,000 over four more years, [d2] or [d20] $200,000 a year. [d3] Now it's [d5] $500,000 over four years, [d4] so [d12] $125,000 a year. [sm] In the end, the same $800,000 gets expensed. [e1] Without a loss, it's four equal years. [e2] With one, [e23] $300,000 comes [ti2] sooner, [e3] and each later year has less. [pop] Now say that [ti3] the riders come back. [f5] At the end of Year 4, the coaster is worth [f55] $550,000, [f3] and it's on the books at [f37] $375,000. [nv] Can Cub write it back up? [nv2] Never. That's the rule in U.S. GAAP for an asset that you're keeping. [cht] On the books, [ti4] it only goes down. [dot] So if a question gives you a fair value from a later year, [nou] leave it alone.
+What happens in Year 4? The coaster has [ti1] a new cost, and depreciation goes on from there. [d1] Before the loss, it was $800,000 over four more years, [d2] or [d20] $200,000 a year. [d3] Now it's [d5] $500,000 over four years, [d4] so [d12] $125,000 a year. [sm] In the end, [tot] the same $800,000 becomes an expense. [e1] Without a loss, it takes four equal years of $200,000. [e2] With the loss, [e23] $300,000 of it comes [ti2] sooner, in Year 3, [e3] and each of the four years after that has only [e125] $125,000. [mv] So impairment adds no new cost. It only makes [mv2] the expense come earlier. [pop] Now say that [ti3] the riders come back. [f5] At the end of Year 4, the coaster is worth [f55] $550,000, [f3] and it's on the books at [f37] $375,000. [nv] Can Cub write it back up? [nv2] Never. That's the rule in U.S. GAAP for an asset that you're keeping. [cht] So on the books, [ti4] it only goes down. Every year takes off [yr] another $125,000, until there's nothing left. [dot] A higher fair value in a later year [nou] changes none of that, so leave it alone.
 
 ## When assets work together (group)
 
@@ -309,11 +313,10 @@ buckets h=200
   - @fl Never below __@fl2=yellow their own fair value__
 - @iv ![soda-crate] Current assets
   - @iv2 __@iv3=yellow* No share__ of the loss
-  - @iv4 Measured under __@iv5 their own rules__ first
-text @nxt We work a full asset group step by step in the lesson on asset groups
+  - @iv4 Measured first, under // __@iv5 their own rules__
 ```
 
-Some assets can't be tested alone. The coaster sells its own tickets, so Cub can test it by itself. But at Cub's [ti1] water park, one ticket pays for everything: [g1] the slides, [g2] the wave pool, [g3] and the drinks it sells inside. Nobody buys a ticket just for the wave pool, so Cub tests them together as [ag] [ag2] an asset group, the lowest level with [ag3] cash flows of its own. [kg] At Kroger, each automated warehouse was its own asset group, too. [sh] The group uses the same two steps, and if there's a loss, [ti2] only the long-lived assets share it. [ll] The slides and wave pool [ll2] split the loss [ll3] in proportion to their carrying amounts, [fl] though no asset goes [fl2] below its own fair value when that can be found without undue cost or effort. [iv] Current assets like the drinks take [iv2] [iv3] no share of the loss, [iv4] because they're [iv5] measured under their own rules first. [nxt] In our lesson on impairment of an asset group, we'll walk through a full plant step by step.
+Some assets can't be tested alone. The coaster sells its own tickets, so Cub can test it by itself. But at Cub's [ti1] water park, one ticket pays for everything: [g1] the slides, [g2] the wave pool, [g3] and the drinks it sells inside. Nobody buys a ticket just for the wave pool, so Cub tests them together as [ag] [ag2] an asset group, the lowest level with [ag3] cash flows of its own. [kg] At Kroger, each automated warehouse was its own asset group, too. [sh] The group uses the same two steps, and if there's a loss, [ti2] only the long-lived assets share it. [ll] The slides and wave pool [ll2] split the loss [ll3] in proportion to their carrying amounts, [fl] though no asset goes [fl2] below its own fair value when that can be found without undue cost or effort. [iv] Current assets like the drinks take [iv2] [iv3] no share of the loss, [iv4] because they're [iv5] measured under their own rules first. That has a lesson of its own, coming up soon.
 
 ## The whole thing on one screen (recap)
 

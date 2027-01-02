@@ -3,213 +3,371 @@ number: 4.1
 title: A star with a sale in the middle: // warehouses and schemas
 subtitle: Where the data goes when somebody asks a big question
 bear: shooting-star
+spoken: shine
 links: Data Management: the chapter, its practice questions, and a simulation
 ---
 
 ## Two o'clock on a Monday (hook)
 
 ```screen
-# At 2 o'clock, every register slows down
-[left 60]
-chart h=560 x=9..17 y=0..600:200 xt="9 9 a.m., 11 11, 14 2 p.m., 17 5"
-- @day line dark 9,310 10,420 11,470 12,520 13,500 14,140 15,450 16,480 17,430 at=9.3,570 ;; Sales rung up each hour
-- @two dot green 14,140 at=14.4,60 ;; 140
+# A __@ti1* data warehouse__ is a second copy of the data
+cards h=260
+- @a ![register] The first copy ;; Runs the stores
+- @b ![warehouse] The second copy ;; __@b2* Answers big questions__
+--- @day
+# At Koala Inc., it's __@ti2=yellow slow at 2 o'clock__
+[left 62]
+chart h=470 x=9..17 y=0..600:200 xt="9 9 a.m., 11 11, 14 2 p.m., 17 5"
+- @day (hl@forty) line dark 9,310 10,420 11,470 12,520 13,500 14,140 15,450 16,480 17,430 at=9.3,575 ;; Sales each hour, in 40 stores
+- @slow (ring@slow) dot green 14,140 at=14.4,60 ;; 140
+- @hr (hl@hr) dot dark 15,450 at=15.6,570 ;; Fine again
 [right]
-image register 1:1 w=430
-text @asked One question, about five years
+image waiting-line 4:3 w=480
+--- @asked
+# Somebody asked __@ti3 one big question__
+[left 40]
+image head-office-not-included 1:1 w=440
+[right]
+big @big How much have we sold?
+list plain
+- @reg In every __@reg2 region__
+- @qua In every __@qua2 quarter__
+- @yrs For the last __@yrs2 five years__
 ```
 
-It's the first Monday of the month, and Koala Inc. is selling bikes in 40 stores. [day] All morning, the registers are quick. [two] Then it's 2 o'clock, and they all slow to a crawl. There are people standing in line, holding helmets. An hour later, everything's fine. It did the same thing last month, and the month before that. Nothing's broken. At 2 o'clock, somebody at the head office asked a question. [asked] How much have we sold, in every region, in every quarter, for the last five years? [title] In this video, you'll see why a question like that needs a database of its own, and why the data in it is laid out like a star.
+[ti1] A data warehouse is a second copy of a company's data. [a] The first copy runs the business. [b] The second one is there to [b2] answer big questions. Why would anybody need two? [day] Take Koala Inc. It sells bikes in [forty] 40 stores, and on the first Monday of the month, the registers are quick all morning. [slow] Then it's 2 o'clock, and [ti2] they all slow to a crawl. There are people standing in line, holding helmets. [hr] An hour later, everything's fine. Nothing's broken. [asked] At 2 o'clock, somebody at the head office [ti3] asked a question. [big] How much have we sold, [reg] in every [reg2] region, [qua] in every [qua2] quarter, [yrs] for the last [yrs2] five years? [title] In this video, we'll see [two] why a question like that needs a database of its own, [load] how the data gets into it, [pull] and how you check data that somebody took out. Then [lake] come lakes and marts. After that, we'll look inside, [sale] at one sale, [ask] one question, [snow] and a star that turns into a snowflake. Last, [grain] what does one row stand for?
 
 ## Two databases, two jobs (two)
 
 ```screen
-# One row at a time, or all of them at once
-svg h=650
-<g data-at="shop" data-fx="fade"><icon name="shopping-cart" x="30" y="0" size="60" /><icon name="shopping-cart" x="200" y="0" size="60" /><icon name="shopping-cart" x="370" y="0" size="60" /><icon name="shopping-cart" x="540" y="0" size="60" /><icon name="shopping-cart" x="710" y="0" size="60" /></g>
-<rect x="0" y="100" width="740" height="22" rx="3" fill="var(--building)" /><rect x="0" y="136" width="740" height="22" rx="3" fill="var(--building)" /><rect x="0" y="172" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="row" data-fx="fade" data-hide="1"><rect x="0" y="172" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="0" y="208" width="740" height="22" rx="3" fill="var(--building)" /><rect x="0" y="244" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="row+1" data-fx="fade" data-hide="1"><rect x="0" y="244" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="0" y="280" width="740" height="22" rx="3" fill="var(--building)" /><rect x="0" y="316" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="row+0.5" data-fx="fade" data-hide="1"><rect x="0" y="316" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="0" y="352" width="740" height="22" rx="3" fill="var(--building)" /><rect x="0" y="388" width="740" height="22" rx="3" fill="var(--building)" />
-<g data-at="head" data-fx="fade"><icon name="monitor" x="970" y="0" size="60" /></g>
-<rect x="940" y="100" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.00" data-fx="fade" data-hide="1"><rect x="940" y="100" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="136" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.12" data-fx="fade" data-hide="1"><rect x="940" y="136" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="172" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.24" data-fx="fade" data-hide="1"><rect x="940" y="172" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="208" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.36" data-fx="fade" data-hide="1"><rect x="940" y="208" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="244" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.48" data-fx="fade" data-hide="1"><rect x="940" y="244" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="280" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.60" data-fx="fade" data-hide="1"><rect x="940" y="280" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="316" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.72" data-fx="fade" data-hide="1"><rect x="940" y="316" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="352" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.84" data-fx="fade" data-hide="1"><rect x="940" y="352" width="740" height="22" rx="3" fill="var(--marker)" /></g><rect x="940" y="388" width="740" height="22" rx="3" fill="var(--building)" /><g data-at="all+0.96" data-fx="fade" data-hide="1"><rect x="940" y="388" width="740" height="22" rx="3" fill="var(--marker)" /></g>
-<g data-at="shop" data-fx="fade"><text x="0" y="500" font-weight="500">Runs the business</text><text x="0" y="552">Lots of people, one row at a time</text></g><g data-at="tp" data-fx="fade"><text x="0" y="616" class="ax">OLTP: online transaction processing</text></g>
-<g data-at="head" data-fx="fade"><text x="940" y="500" font-weight="500">Answers questions</text><text x="940" y="552">A few people, millions of rows</text></g><g data-at="ap" data-fx="fade"><text x="940" y="616" class="ax">OLAP: online analytical processing</text></g>
-<road y="255" from="768" to="912" class="green" data-at="dw" />
+# The registers work on __@ti1 one row at a time__
+[left 38]
+image register 1:1 w=430
+[right]
+list plain
+- @shop Every sale is __@shop2 a small job__
+- @row __@row2 Add a row__, or __@row3 change a row__
+- @hun __@hun2 Hundreds of people__ at once
+- @tp __@tp2* OLTP__ ;; Online transaction processing
+--- @head
+# The head office wants __@ti2 everything at once__
+[left 38]
+image boss 1:1 w=440
+[right]
+list plain
+- @one __@one2 One person__, with one question ;; Five years of sales
+- @all The database reads __@all2 millions of rows__
+- @wai And __@wai2=yellow people are waiting__ at the registers
+- @ap __@ap2* OLAP__ ;; Online analytical processing
+--- @dw
+# So keep __@ti3 two databases__
+[left 44]
+image orders-and-archive-halls 3:2 w=600
+[right]
+list plain
+- @cop __@cop2 Copy the data__ into the second one
+- @dwn The second one is __@dwn2* a data warehouse__
+- @his __@his2 Years of history__, from every system
+- @typ __@typ2=yellow Nobody types__ into it
+--- @cmp
+# The two, __@ti4 side by side__
+table  | <Registers (OLTP) | <Warehouse (OLAP)
+- @c0 What it's for | <@c1 __@c1b Record__ what happens | <@c2 __@c2b Answer__ questions
+- @c3 The work | <@c3 Many __@c3b small changes__ | <@c4 A few __@c4b big questions__
+- @c5 The data | <@c5 __@c5b Current__, from one system | <@c6 __@c6b History__, from many systems
+- @c7 When it changes | <@c7 __@c7b All day__ | <@c8 __@c8b In batches__, often overnight
 ```
 
-Koala's registers all write to one database. [shop] Every sale is a small job. [row] Add a row here. Change a row there. Hundreds of people are doing that at once, and each of them needs it to be quick. [tp] That's called online transaction processing, or {OLTP|O L T P}. It keeps the business running. [head] Now somebody at the head office asks about five years of sales. That's one person, with one question. [all] But to answer it, the database has to read millions of rows, while people are waiting at the registers. [ap] That kind of work is online analytical processing, or {OLAP|oh-lap}. So you don't want both jobs in one place. [dw] You copy the data into a second database, built for questions, and ask it there. That one's called a data warehouse. It keeps years of history, from all of the company's systems, and nobody types into it.
+Koala's registers all write to [ti1] one database. [shop] Every sale is [shop2] a small job. [row] [row2] Add a row here. [row3] Change a row there. [hun] [hun2] Hundreds of people are doing that at once, and each of them needs it to be quick. [tp] That's called online transaction processing, or [tp2] {OLTP|O L T P}. It keeps the business running. [head] Now [ti2] somebody at the head office asks about five years of sales. [one] That's [one2] one person, with one question. [all] But to answer it, the database has to read [all2] millions of rows, [wai] while [wai2] people are waiting at the registers. [ap] That kind of work is online analytical processing, or [ap2] {OLAP|oh-lap}. [dw] So you don't want [ti3] both jobs in one place. [cop] You [cop2] copy the data into a second database, built for questions, and ask it there. [dwn] That one's called [dwn2] a data warehouse. [his] It keeps [his2] years of history, from all of the company's systems, [typ] and [typ2] nobody types into it. [pause 0.8] [cmp] Let's put the two [ti4] side by side. [c0] What are they for? [c1] The registers' database [c1b] records what happens. [c2] The warehouse [c2b] answers questions about it. [c3] One gets [c3b] many small changes. [c4] The other gets [c4b] a few big questions. [c5] One has [c5b] what's current, from one system. [c6] The other has [c6b] years of history, from many. [c7] And one changes [c7b] all day, [c8] while the other is loaded [c8b] in batches, often overnight.
 
 ## How the data gets there (load)
 
 ```screen
-# The data gets cleaned on the way in
-svg h=690
-<trail y="126" stops="ex 230, tr 840, lo 1450" />
-<g data-at="ex" data-fx="fade"><icon name="shopping-cart" x="230" y="12" size="72" /><text x="230" y="194" text-anchor="middle" font-weight="500">Extract</text><text x="230" y="244" text-anchor="middle" class="ax">Take it out</text></g>
-<g data-at="tr" data-fx="fade"><icon name="brush-cleaning" x="840" y="12" size="72" /><text x="840" y="194" text-anchor="middle" font-weight="500">Transform</text><text x="840" y="244" text-anchor="middle" class="ax">Clean it up</text></g>
-<g data-at="lo" data-fx="fade"><icon name="warehouse" x="1450" y="12" size="72" /><text x="1450" y="194" text-anchor="middle" font-weight="500">Load</text><text x="1450" y="244" text-anchor="middle" class="ax">Put it in</text></g>
-<g data-at="ex" data-fx="fade"><rect x="0" y="306" width="460" height="342" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="dup" data-fx="sweep" data-hide="1" x="35" y="493.4" width="103.4" height="14.8" fill="var(--marker)" /><rect data-at="dup" data-fx="sweep" data-hide="1" x="35" y="549.4" width="103.4" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="374" class="ax">Sale</text><text x="230" y="374" class="ax">State</text><path class="gr" d="M40 396H420" />
-<text x="40" y="450">40218</text><text x="230" y="450">Colorado</text>
-<text x="40" y="506">40219</text><text x="230" y="506">Colo.</text>
-<text x="40" y="562">40219</text><text x="230" y="562">Colo.</text>
-<text x="40" y="618">40220</text><text x="230" y="618">CO</text></g>
-</g><g data-at="tr2" data-fx="fade"><rect x="610" y="306" width="460" height="286" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="650" y="374" class="ax">Sale</text><text x="840" y="374" class="ax">State</text><path class="gr" d="M650 396H1030" />
-<text x="650" y="450">40218</text><text x="840" y="450">CO</text>
-<text x="650" y="506">40219</text><text x="840" y="506">CO</text>
-<text x="650" y="562">40220</text><text x="840" y="562">CO</text></g>
-</g><g data-at="cnt" data-fx="fade"><text x="1450" y="420" text-anchor="middle">4 rows came out</text><text x="1450" y="472" text-anchor="middle">1 was a copy</text><text x="1450" y="524" text-anchor="middle" font-weight="500">3 went in</text></g>
---- @some
-# Each night, it takes only what changed
-[left 62]
-table Sale | <Changed today? | <Date on the row | <Picked up?
-- 38110 | <@n1 No | <@n1 March 2 | <@n1 No
-- 38111 | <@n2 Yes | <@n2 March 14 | <@n2 Yes
-- (hl@n4) 38112 | <@n3 Yes | <@n3 March 2 | <@n4 Missed
+# The data gets there __@ti1 in three steps__
+cards h=230
+- @ex ![database] __@ex2* Extract__ ;; Take the rows out
+- @tr ![messy-to-clean-text] __@tra* Transform__ ;; Clean them
+- @tr2 ![warehouse] Load ;; Put them in the warehouse
+--- @tr2
+# Transform: __@ti2 three spellings become one__
+table Sale | <How it came | <After it's cleaned
+- 40218 | <Colorado | <@co1 __@co1b* CO__
+- 40219 | <Colo. | <@co1 __@co1b* CO__
+- @dup 40219 | <@dup Colo. | <@dup __@dup2=yellow* A copy, so it goes__
+- 40220 | <CO | <@co1 __@co1b* CO__
+--- @lo
+# Load it, and __@ti3 count what went in__
+[left 40]
+image watched-count 1:1 w=440
 [right]
-note @chk Compare with the registers ;; The number of rows, and the total
-image sql-table-join 1:1 w=280
+text __@etl* ETL__: extract, transform, load
+table Koala Inc.'s four sales | Rows
+- @cnt Came out | @cnt ((@q1 4))
+- @q2 A copy | @q2 ((@q2b -1))
+- @q3 (total) Went in | @q3 ((@q3b 3))
+--- @some
+# Each night, it takes __@ti4 only what changed__
+table Sale | <Changed today? | <Date on the row | <Picked up?
+- @n1 38110 | <@n1 __@n1a No__ | <@n1 March 2 | <@n1 __@n1b No__
+- @n2 38111 | <@n2 Yes | <@n2 __@n2a March 14__ | <@n2 __@n2b Yes__
+- @n3 38112 | <@n3 __@n3a Yes__ | <@n3 __@n3b=yellow March 2__ | <@n4 __@n4b=yellow* Missed__
+--- @cdc
+# A __@ti5 safer way__, and a check
+[left 36]
+image log-lumber-reader 1:1 w=420
+[right]
+list plain
+- @cd1 __@cd2* Change data capture__ ;; Reads the database's own list of changes
+- @chk Compare __@chk1* the count__ and __@chk2* the total__ // with the source
+--- @inc
+# Take __@ti6 all of it, or what changed__
+buckets
+- @full __@full2* Full extraction__ ;; Every row, every time
+  - @f1 Simple and __@f1b complete__
+  - @f2 But it is __@f2b=yellow slow__
+- @part __@part2* Incremental extraction__ ;; Only what changed
+  - @i1 It is __@i1b fast__
+  - @i2 But it can __@i2b=yellow miss a row__
+text @both Many companies run the __@both2 quick one every night__, and the __@both3 full one now and then__
 ```
 
-So how does it get there? In three steps, usually overnight. [ex] First, you extract it. You take the rows out of the registers, the website, and anything else you've got. [tr] Then you transform it, which means that you clean it. [tr2] Three systems wrote Colorado three ways, so now it's one. [dup] And this sale came over twice, so one of them goes. [lo] Then you load it into the warehouse. Extract, transform, load, or ETL. And as an auditor, you'd want to see [cnt] that somebody counted. Four rows came out, one was a copy, and three went in. [some] Now, Koala doesn't copy five years of sales every night. It takes only the rows that changed. How does it know? It looks at the date on each row. [n1] This one hasn't changed, so leave it. [n2] This one has a new date, so take it. [n3] But somebody fixed this one with a program that didn't update the date. [n4] So it gets left behind. A safer way is change data capture, which reads the database's own list of changes. And either way, [chk] compare the count and the total with the source.
+So how does it get there? [ti1] In three steps, usually overnight. [ex] First, you [ex2] extract it. You take the rows out of the registers, the website, and anything else you've got. [tr] Then you [tra] transform it, [tr2] which means that you clean it. [ti2] Three systems wrote Colorado three ways, [co1] so now [co1b] it's one. [dup] And this sale came over twice, [dup2] so one of them goes. [lo] Then you [ti3] load it into the warehouse. Extract, transform, load, or [etl] ETL. And as an auditor, you'd want to see [cnt] that somebody counted. [q1] Four rows came out, [q2] [q2b] one was a copy, [q3] and [q3b] three went in. [some] Now, Koala doesn't copy five years of sales every night. It takes [ti4] only the rows that changed. How does it know? It looks at the date on each row. [n1] This one [n1a] hasn't changed, [n1b] so leave it. [n2] This one has [n2a] a new date, [n2b] so take it. [n3] But somebody [n3a] fixed this one with a program that [n3b] didn't update the date. [n4] So it gets [n4b] left behind. [cdc] A [ti5] safer way is [cd1] [cd2] change data capture, which reads the database's own list of changes. [chk] And either way, compare [chk1] the count and [chk2] the total with the source. [pause 0.8] [inc] There's a name for [ti6] each way. [full] Taking every row, every time, is [full2] a full extraction. [f1] It's simple, and it's [f1b] complete, [f2] but it's [f2b] slow. [part] Taking only what changed is [part2] an incremental extraction. [i1] It's [i1b] fast, [i2] but as you just saw, it can [i2b] miss a row. [both] So many companies run [both2] the quick one every night, and [both3] the full one now and then, as a check.
+
+## Can you trust the file? (pull)
+
+```screen
+# There are four ways to __@ti1 get data out__
+list numbers
+- @m1 __@m1b* Manual export__ ;; Save a report as a spreadsheet
+- @m2 __@m2b* A query__ ;; Ask the database for certain rows
+- @m3 __@m3b* An API__ ;; One program asks another program
+- @m4 __@m4b* ETL__ ;; The three steps that we just saw
+small An API is an application programming interface.
+--- @ck
+# Check the file __@ti2 before you use it__
+table To compare | The file | The registers
+- @k1 How many sales | @k1b ((@k1c 3)) | @k1d ((@k1e 3))
+- @k2 The amounts | @k2b ((@k2c $1,890)) | @k2b $1,890
+- @k3 The sale numbers, added up | @k3b ((@k3c 120,657)) | @k3b 120,657
+text @k3d A __@k3e* hash total__ means nothing by itself: it only has to match
+--- @ask4
+# And see __@ti3 what was asked for__
+[left 38]
+image analysis-review-list 1:1 w=440
+[right]
+list plain
+- @p1 Which __@p1b months__?
+- @p2 Which __@p2b stores__?
+- @p3 Any __@p3b=yellow filters__? ;; They leave rows out
+```
+
+An auditor often needs the data too, and there are [ti1] four ways to get it out. [m1] Somebody saves a report as a spreadsheet. That's [m1b] a manual export. [m2] Somebody writes [m2b] a query, which asks the database for certain rows. [m3] One program asks another program for it, through something called [m3b] an {API|A P I}. [m4] Or it comes by [m4b] {ETL|E T L}, as we just saw. [ck] But however it came, check the file [ti2] before you use it. Here are our three sales from Colorado. [k1] Count the rows. [k1b] [k1c] Three in the file, [k1d] [k1e] and three in the registers. [k2] Add up the amounts. [k2b] [k2c] $1,890, both times. [k3] And you can even add up [k3b] [k3c] the sale numbers. [k3d] That's called [k3e] a hash total. It means nothing by itself. But if the two don't match, a row is missing. [ask4] Then look at [ti3] what somebody asked the system for. [p1] Which [p1b] months? [p2] Which [p2b] stores? [p3] Were there any [p3b] filters? A file can look complete, and still have a whole store missing.
 
 ## The lake, the warehouse, and the mart (lake)
 
 ```screen
-# Raw, clean, or just your part
-svg h=640
-<g data-at="lk" data-fx="fade"><path d="M10 330C10 200 160 170 270 190C400 150 560 210 560 320C560 440 420 470 300 450C150 480 10 450 10 330Z" fill="var(--building)" /><icon name="file-text" x="150" y="270" size="72" /><icon name="image" x="285" y="230" size="72" /><icon name="table-2" x="410" y="290" size="72" /><icon name="mic" x="280" y="350" size="72" /></g>
-<g data-at="wh" data-fx="fade"><building x="700" y="60" width="440" height="396" /><rect x="748" y="176" width="74" height="74" rx="4" fill="var(--road)" /><rect x="838" y="176" width="74" height="74" rx="4" fill="var(--road)" /><rect x="928" y="176" width="74" height="74" rx="4" fill="var(--road)" /><rect x="1018" y="176" width="74" height="74" rx="4" fill="var(--road)" /><rect x="748" y="266" width="74" height="74" rx="4" fill="var(--road)" /><rect x="838" y="266" width="74" height="74" rx="4" fill="var(--road)" /><rect x="928" y="266" width="74" height="74" rx="4" fill="var(--ahead)" /><rect x="1018" y="266" width="74" height="74" rx="4" fill="var(--ahead)" /><rect x="748" y="356" width="74" height="74" rx="4" fill="var(--road)" /><rect x="838" y="356" width="74" height="74" rx="4" fill="var(--road)" /><rect x="928" y="356" width="74" height="74" rx="4" fill="var(--ahead)" /><rect x="1018" y="356" width="74" height="74" rx="4" fill="var(--ahead)" /></g>
-<g data-at="mt" data-fx="fade"><building x="1330" y="214" width="260" height="242" /><rect x="1378" y="266" width="74" height="74" rx="4" fill="var(--ahead)" /><rect x="1468" y="266" width="74" height="74" rx="4" fill="var(--ahead)" /><rect x="1378" y="356" width="74" height="74" rx="4" fill="var(--ahead)" /><rect x="1468" y="356" width="74" height="74" rx="4" fill="var(--ahead)" /></g>
-<g data-at="lk" data-fx="fade"><text x="285" y="534" text-anchor="middle" font-weight="500">Data lake</text><text x="285" y="586" text-anchor="middle" class="ax">Raw, just as it came</text></g>
-<g data-at="wh" data-fx="fade"><text x="920" y="534" text-anchor="middle" font-weight="500">Data warehouse</text><text x="920" y="586" text-anchor="middle" class="ax">Cleaned, then stored</text></g>
-<g data-at="mt" data-fx="fade"><text x="1460" y="534" text-anchor="middle" font-weight="500">Data mart</text><text x="1460" y="586" text-anchor="middle" class="ax">One department's part</text></g>
---- @order
-# Load first, and you have to watch what's raw
-[left 68]
-table  | <ETL | <ELT
-- Cleaned | <@e1 Before it goes in | <@e2 After it's in
-- What's inside | <@e3 Clean data | <@e4 Clean data, and raw data
-- Reports use | <@e5 All of it | <@e6 Only ==@e6+1 what's been checked==
+# A __@ti1* data lake__ takes everything as it is
+[left 42]
+image raw-data-lake 1:1 w=520
 [right]
-image data-center 1:1 w=340
+list plain
+- @lk1 __@lk1b Web logs, photos, phone calls__
+- @lk2 __@lk2b=yellow Nobody cleans it__
+- @lk3 You decide what it's for __@lk3b later__
+--- @wh
+# A __@ti2* data mart__ is one department's part
+cards h=250
+- @wha ![warehouse] __@wh2* Data warehouse__ ;; @wh3 Cleaned first, so // reports can count on it
+- @mt ![market-stall] __@mt2* Data mart__ ;; @mt3 One part of it, // for one department
+text @fin Finance gets only __@fin2 the sales and the budget__, so its reports __@fin3 run faster__
+--- @order
+# In a lake, the steps __@ti3 change places__
+table  | <First | <Second | <Third
+- @et ETL | <@et Extract | <@et Transform | <@et Load
+- @el __@el2* ELT__ | <@el Extract | <@el1 __@el1b* Load__ | <@el3 __@el3b* Transform__
+text @raw The __@raw2 raw data is still there__, to try something new
+--- @mis
+# So are __@ti4=yellow its mistakes__
+[left 36]
+image locked-files 1:1 w=420
+[right]
+list numbers
+- @e1 Keep the raw tables __@e1b apart__
+- @e2 Limit __@e2b who can open them__
+- @e3 Reports use __@e3b only what's been checked__
 ```
 
-A warehouse isn't the only place to put it. [lk] A data lake takes everything just as it is. Web logs, photos, recordings of phone calls. You don't clean it, and you don't decide what it's for until somebody uses it. [wh] In a warehouse, you do that work first, so the reports can count on it. [mt] And a data mart is one part of the warehouse, for one department. If finance only needs the sales and the budget, it gets those, and its reports run faster. [order] In a lake, the steps come in a different order. You load first, and transform later. So it's {ELT|E L T}. [e1] [e2] That's handy when you want to try something new, because the raw data's still there. [e3] [e4] But so are its mistakes. [e5] [e6] So you keep the raw tables apart, you limit who can open them, and you let the reports use only what's been checked.
+A warehouse isn't the only place to put it. A [ti1] data lake takes everything just as it is. [lk1] [lk1b] Web logs, photos, recordings of phone calls. [lk2] You [lk2b] don't clean it, [lk3] and you don't decide what it's for until [lk3b] somebody uses it. [wh] [wha] In [wh2] a warehouse, [wh3] you do that work first, so the reports can count on it. [mt] And [mt2] [ti2] a data mart is [mt3] one part of the warehouse, for one department. [fin] If finance only needs [fin2] the sales and the budget, it gets those, and its reports [fin3] run faster. [order] In a lake, the steps come in [ti3] a different order. [et] [el] You [el1] [el1b] load first, [el3] and [el3b] transform later. So it's [el2] {ELT|E L T}. [raw] That's handy when you want to try something new, because [raw2] the raw data's still there. [mis] But so are [ti4] its mistakes. [e1] So you keep the raw tables [e1b] apart, [e2] you limit [e2b] who can open them, [e3] and you let the reports use [e3b] only what's been checked.
 
 ## One sale (sale)
 
 ```screen
-# Two of these lines are numbers that you'd add up
-svg h=590
-<rect x="0" y="0" width="860" height="580" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="add" data-fx="sweep" data-hide="1" x="51" y="449.4" width="157.6" height="14.8" fill="var(--marker)" /><rect data-at="add" data-fx="sweep" data-hide="1" x="780.3" y="449.4" width="28.7" height="14.8" fill="var(--marker)" /><rect data-at="add" data-fx="sweep" data-hide="1" x="51" y="517.4" width="147.3" height="14.8" fill="var(--marker)" /><rect data-at="add" data-fx="sweep" data-hide="1" x="695.5" y="517.4" width="113.5" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="56" y="76" font-weight="500">One sale at Koala Inc.</text><path class="gr" d="M56 108H804" /><g data-at="s1+0.0" data-fx="fade"><text x="56" y="180">Day</text><text x="804" y="180" text-anchor="end">March 14</text></g><g data-at="s1+0.5" data-fx="fade"><text x="56" y="248">Customer</text><text x="804" y="248" text-anchor="end">Juniper</text></g><g data-at="s1+1.0" data-fx="fade"><text x="56" y="316">Product</text><text x="804" y="316" text-anchor="end">Trail bike</text></g><g data-at="s1+1.5" data-fx="fade"><text x="56" y="384">Store</text><text x="804" y="384" text-anchor="end">Main Street, Denver</text></g><g data-at="s2+0.0" data-fx="fade"><text x="56" y="462">Quantity</text><text x="804" y="462" text-anchor="end">2</text></g><g data-at="s2+0.8" data-fx="fade"><text x="56" y="530">Amount</text><text x="804" y="530" text-anchor="end">$1,200</text></g></g>
-<g data-at="des!" data-fx="fade"><path d="M940 146V396" stroke="var(--road)" stroke-width="4" /><text x="984" y="260" font-weight="500">These describe the sale</text><text x="984" y="312" class="ax">Who, what, when, and where</text></g><g data-at="add!" data-fx="fade"><path d="M940 428V542" stroke="var(--green)" stroke-width="4" /><text x="984" y="474" font-weight="500">You'd add these up</text><text x="984" y="526" class="ax">How many, and how much</text></g>
+# Here's __@ti1 one sale__, line by line
+[left 54]
+doc One sale ;; Koala Inc.
+- @s1 Day | @s1a __@s1b March 14__
+- @s2 Customer | @s2a __@s2b Juniper__
+- @s3 Product | @s3a __@s3b Trail bike__
+- @s4 Store | @s4a __@s4b Denver__
+- (hl@add) @s5 Quantity | @s5a ((@s5b 2))
+- (hl@add) @s6 Amount | @s6a ((@s6b $1,200))
+[right]
+list plain
+- @add __@add2* Add these up__ ;; How many, and how much
+- @des __@des2* These describe the sale__ ;; When, who, what, and where
 --- @fact
-# The numbers go in the middle, and the rest goes around it
-svg h=690
-<g data-at="d1" data-fx="fade"><rect x="0" y="0" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="58" font-weight="500">Date</text><text x="40" y="114" class="ax">314</text><text x="150" y="114">March 14</text><text x="150" y="162">Quarter 1</text></g></g>
-<path data-at="d1" data-fx="draw" data-d="0.6" d="M446 150L574 214" fill="none" stroke="var(--text)" stroke-width="4" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<g data-at="d2" data-fx="fade"><rect x="1250" y="0" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="key+0.8" data-fx="sweep" data-hide="1" x="1285" y="101.4" width="47.3" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="1290" y="58" font-weight="500">Customer</text><text x="1290" y="114" class="ax"><tspan data-at="key+0.8" data-fx="ink" data-hide="1">88</tspan></text><text x="1400" y="114">Juniper</text><text x="1400" y="162">West</text></g></g>
-<path data-at="d2" data-fx="draw" data-d="0.6" d="M1234 150L1106 214" fill="none" stroke="var(--text)" stroke-width="4" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<g data-at="d3" data-fx="fade"><rect x="0" y="490" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="548" font-weight="500">Product</text><text x="40" y="604" class="ax">12</text><text x="150" y="604">Trail bike</text><text x="150" y="652">Bikes</text></g></g>
-<path data-at="d3" data-fx="draw" data-d="0.6" d="M446 540L574 476" fill="none" stroke="var(--text)" stroke-width="4" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<g data-at="d4" data-fx="fade"><rect x="1250" y="490" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="1290" y="548" font-weight="500">Store</text><text x="1290" y="604" class="ax">3</text><text x="1400" y="604">Main Street</text><text x="1400" y="652">Denver</text></g></g>
-<path data-at="d4" data-fx="draw" data-d="0.6" d="M1234 540L1106 476" fill="none" stroke="var(--text)" stroke-width="4" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<g data-at="fact" data-fx="fade"><rect x="590" y="90" width="500" height="510" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="key" data-fx="sweep" data-hide="1" x="1007.7" y="285.4" width="47.3" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="630" y="152" font-weight="500">Sales</text><path class="gr" d="M630 180H1050" /><text x="630" y="235" class="ax">Date</text><text x="1050" y="235" text-anchor="end" class="ax">314</text><text x="630" y="298" class="ax">Customer</text><text x="1050" y="298" text-anchor="end" class="ax"><tspan data-at="key" data-fx="ink" data-hide="1">88</tspan></text><text x="630" y="361" class="ax">Product</text><text x="1050" y="361" text-anchor="end" class="ax">12</text><text x="630" y="424" class="ax">Store</text><text x="1050" y="424" text-anchor="end" class="ax">3</text><text x="630" y="487">Quantity</text><text x="1050" y="487" text-anchor="end">2</text><text x="630" y="550">Amount</text><text x="1050" y="550" text-anchor="end">$1,200</text></g></g>
-<g data-at="ft" data-fx="fade"><text x="840" y="56" text-anchor="middle" font-weight="500">Fact table</text></g><g data-at="dt" data-fx="fade"><text x="215" y="354" text-anchor="middle" font-weight="500">Dimension table</text><text x="1465" y="354" text-anchor="middle" font-weight="500">Dimension table</text></g>
+# The numbers go __@ti2 in the middle__
+svg h=570
+<g data-at="d1"><path d="M430 100L560 190" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="0" y="0" width="430" height="196" fill="var(--track)" /><text x="36" y="54" font-weight="500">Date</text><text x="36" y="112">March 14</text><text x="36" y="164">Quarter 1</text></g>
+<g data-at="d2"><path d="M1150 100L1020 190" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="1150" y="0" width="430" height="196" fill="var(--track)" /><text x="1186" y="54" font-weight="500">Customer</text><text x="1186" y="112">Juniper</text><text x="1186" y="164">West</text></g>
+<g data-at="d3"><path d="M430 466L560 376" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="0" y="366" width="430" height="196" fill="var(--track)" /><text x="36" y="420" font-weight="500">Product</text><text x="36" y="478">Trail bike</text><text x="36" y="530">Bikes</text></g>
+<g data-at="d4"><path d="M1150 466L1020 376" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="1150" y="366" width="430" height="196" fill="var(--track)" /><text x="1186" y="420" font-weight="500">Store</text><text x="1186" y="478">Main Street</text><text x="1186" y="530">Denver</text></g>
+<g data-at="fact"><rect x="560" y="120" width="460" height="326" fill="var(--tint)" /><text x="600" y="186" font-weight="500">Sales</text><text x="600" y="276">Quantity</text><text x="980" y="276" text-anchor="end">2</text><text x="600" y="346">Amount</text><text x="980" y="346" text-anchor="end">$1,200</text></g>
+<text data-at="ft" x="790" y="510" text-anchor="middle" font-weight="500" hl="ft2*">Fact table</text>
+<text data-at="dt" x="790" y="60" text-anchor="middle" font-weight="500" hl="dt2*">Dimension tables</text>
+--- @kn
+# The sale keeps __@ti3 a number__ for each point
+[left 46]
+doc Sales
+- Date | 314
+- @ku Customer | @ku ((@ku2 88))
+- Product | 12
+- Store | 3
+- Amount | $1,200
+[right]
+doc Customer
+- @kf Number | @kf ((@kf2 88))
+- @ju Name | @ju __@ju2 Juniper__
+- @we Region | @we __@we2 West__
+--- @sh
+# Look at __@ti4 the shape__ of it
+[left 42]
+image star-schema-model 1:1 w=520
+[right]
+list plain
+- @sh1 This is __@sh2* a star schema__ ;; The sale in the middle, a table on each point
+- @sh3 __@sh4* A schema__ ;; The plan of a database
 ```
 
-Now let's look inside the warehouse. Here's one sale. [s1] On March 14, Juniper bought trail bikes at the Denver store. [s2] There were two of them, for $1,200. Which of those would you ever add up? [pause 1.5] [add] The quantity and the amount. That's all. You'd never add up a customer. [des] Everything else tells you about the sale. When was it? Who, what, and where? So that's how you split it. [fact] The sale goes in the middle, with its numbers. [ft] That's the fact table, and it gets one row for each product on each sale. [d1] Then there's a table for the dates, [d2] one for the customers, [d3] one for the products, [d4] and one for the stores. [dt] Those are the dimension tables. How does the sale know which customer it was? It keeps a number. [key] It says 88, you find 88 in the customer table, and that's Juniper, in the West. Now look at the shape of it. That's a star schema. A schema is just the plan of a database.
+Now let's look inside the warehouse. Here's [ti1] one sale. [s1] [s1a] On [s1b] March 14, [s2] [s2a] [s2b] Juniper bought [s3] [s3a] [s3b] trail bikes [s4] [s4a] at the [s4b] Denver store. [s5] [s5a] There were [s5b] two of them, [s6] [s6a] for [s6b] $1,200. Which of those would you ever add up? [pause 1.5] [add] [add2] The quantity and the amount. That's all. You'd never add up a customer. [des] Everything else [des2] tells you about the sale. When was it? Who, what, and where? So that's how you split it. [fact] The sale goes [ti2] in the middle, with its numbers. [ft] That's [ft2] the fact table, and it gets one row for each product on each sale. [d1] Then there's a table for the dates, [d2] one for the customers, [d3] one for the products, [d4] and one for the stores. [dt] Those are [dt2] the dimension tables. [kn] How does the sale know which customer it was? It keeps [ti3] a number. [ku] It says [ku2] 88, [kf] you find [kf2] 88 in the customer table, [ju] and that's [ju2] Juniper, [we] in the [we2] West. [sh] Now look at [ti4] the shape of it. [sh1] That's [sh2] a star schema. [sh3] A [sh4] schema is just the plan of a database.
 
 ## Ask it a question (ask)
 
 ```screen
-# The points pick the rows, and the middle adds up
-svg h=690
-<rect x="0" y="0" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="q" data-fx="sweep" data-hide="1" x="145" y="149.4" width="167.8" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="58" font-weight="500">Date</text><text x="40" y="114" class="ax">314</text><text x="150" y="114">March 14</text><text x="150" y="162">Quarter 1</text></g>
-<path d="M446 150L574 214" fill="none" stroke="var(--text)" stroke-width="4" />
-<rect x="1250" y="0" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="w" data-fx="sweep" data-hide="1" x="1395" y="149.4" width="93.5" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="1290" y="58" font-weight="500">Customer</text><text x="1290" y="114" class="ax">88</text><text x="1400" y="114">Juniper</text><text x="1400" y="162">West</text></g>
-<path d="M1234 150L1106 214" fill="none" stroke="var(--text)" stroke-width="4" />
-<rect x="0" y="490" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="548" font-weight="500">Product</text><text x="40" y="604" class="ax">12</text><text x="150" y="604">Trail bike</text><text x="150" y="652">Bikes</text></g>
-<path d="M446 540L574 476" fill="none" stroke="var(--text)" stroke-width="4" />
-<rect x="1250" y="490" width="430" height="196" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="1290" y="548" font-weight="500">Store</text><text x="1290" y="604" class="ax">3</text><text x="1400" y="604">Main Street</text><text x="1400" y="652">Denver</text></g>
-<path d="M1234 540L1106 476" fill="none" stroke="var(--text)" stroke-width="4" />
-<rect x="590" y="90" width="500" height="510" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="sum" data-fx="sweep" data-hide="1" x="941.5" y="537.4" width="113.5" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="630" y="152" font-weight="500">Sales</text><path class="gr" d="M630 180H1050" /><text x="630" y="235" class="ax">Date</text><text x="1050" y="235" text-anchor="end" class="ax">314</text><text x="630" y="298" class="ax">Customer</text><text x="1050" y="298" text-anchor="end" class="ax">88</text><text x="630" y="361" class="ax">Product</text><text x="1050" y="361" text-anchor="end" class="ax">12</text><text x="630" y="424" class="ax">Store</text><text x="1050" y="424" text-anchor="end" class="ax">3</text><text x="630" y="487">Quantity</text><text x="1050" y="487" text-anchor="end">2</text><text x="630" y="550">Amount</text><text x="1050" y="550" text-anchor="end">$1,200</text></g>
+# West, quarter 1: __@ti1 pick with the points__
+svg h=570
+<path d="M430 100L560 190" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="0" y="0" width="430" height="196" fill="var(--track)" /><text x="36" y="54" font-weight="500">Date</text><text x="36" y="112">March 14</text><text x="36" y="164" hl="q2*">Quarter 1</text>
+<path d="M1150 100L1020 190" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="1150" y="0" width="430" height="196" fill="var(--track)" /><text x="1186" y="54" font-weight="500">Customer</text><text x="1186" y="112">Juniper</text><text x="1186" y="164" hl="w2*">West</text>
+<path d="M430 466L560 376" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="0" y="366" width="430" height="196" fill="var(--track)" /><text x="36" y="420" font-weight="500">Product</text><text x="36" y="478">Trail bike</text><text x="36" y="530">Bikes</text>
+<path d="M1150 466L1020 376" fill="none" stroke="var(--road)" stroke-width="5" /><rect x="1150" y="366" width="430" height="196" fill="var(--track)" /><text x="1186" y="420" font-weight="500">Store</text><text x="1186" y="478">Main Street</text><text x="1186" y="530">Denver</text>
+<rect x="560" y="120" width="460" height="326" fill="var(--tint)" /><text x="600" y="186" font-weight="500">Sales</text><text x="600" y="276">Quantity</text><text x="980" y="276" text-anchor="end">2</text><text x="600" y="346">Amount</text><text x="980" y="346" text-anchor="end" hl="sum2*">$1,200</text>
+--- @try
+# Then __@ti2 add up the middle__
+table Customer | <Region | <Quarter | Amount
+- @x0 Juniper | <@x0 __@x1* West__ | <@x0 __@x2* Quarter 1__ | @x0 ((@x3 $1,200))
+- @x0 Fern | <@x0 East | <@x0 Quarter 1 | @x0 90
+- @x0 Reed | <@x0 __@x1* West__ | <@x0 __@x2* Quarter 1__ | @x0 ((@x4 600))
+- @x0 Reed | <@x0 __@x1* West__ | <@x0 Quarter 2 | @x0 30
+- @x5 (total) West, quarter 1 | < | < | @x5 ((@x6 $1,800))
 ```
 
-So let's ask a piece of our question. How much did we sell in the West, in the first quarter? [w] You find the West in the customer table. [q] You find the first quarter in the date table. Those two tell you which sales you want. [sum] Then you go to the middle, and add up the amounts. It's always like that. You pick with the points, and you add up the middle.
+So let's ask a piece of our question. How much did we sell [ti1] in the West, in the first quarter? You find [w2] the West in the customer table. You find [q2] the first quarter in the date table. Those two tell you which sales you want. Then you go to the middle, and add up [sum2] the amounts. It's always like that. You pick with the points, and you add up the middle. [pause 0.8] [try] Let's [ti2] do it. [x0] Here are four sales. [x1] Three of them are in the West. [x2] And of those three, two are in the first quarter. [x3] There's $1,200, [x4] and there's $600. [x5] So the answer is [x6] $1,800.
 
 ## The star or the snowflake (snow)
 
 ```screen
-# The same word, over and over
-svg h=600
-<rect x="0" y="60" width="530" height="438" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="rep" data-fx="sweep" data-hide="1" x="265" y="261.4" width="100.8" height="14.8" fill="var(--marker)" /><rect data-at="rep" data-fx="sweep" data-hide="1" x="265" y="323.4" width="100.8" height="14.8" fill="var(--marker)" /><rect data-at="rep" data-fx="sweep" data-hide="1" x="265" y="385.4" width="195.1" height="14.8" fill="var(--marker)" /><rect data-at="rep" data-fx="sweep" data-hide="1" x="265" y="447.4" width="195.1" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="128" font-weight="500">Product</text><text x="40" y="198" class="ax">Product</text><text x="270" y="198" class="ax">Category</text><path class="gr" d="M40 220H490" />
-<text x="40" y="274">Trail bike</text><text x="270" y="274">Bikes</text>
-<text x="40" y="336">Road bike</text><text x="270" y="336">Bikes</text>
-<text x="40" y="398">Helmet</text><text x="270" y="398">Safety gear</text>
-<text x="40" y="460">Gloves</text><text x="270" y="460">Safety gear</text></g>
-<g data-at="cut" data-fx="fade"><rect x="680" y="60" width="420" height="438" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="720" y="128" font-weight="500">Product</text><text x="720" y="198" class="ax">Product</text><text x="1060" y="198" text-anchor="end" class="ax">Category</text><path class="gr" d="M720 220H1060" />
-<text x="720" y="274">Trail bike</text><text x="1060" y="274" text-anchor="end">1</text>
-<text x="720" y="336">Road bike</text><text x="1060" y="336" text-anchor="end">1</text>
-<text x="720" y="398">Helmet</text><text x="1060" y="398" text-anchor="end">2</text>
-<text x="720" y="460">Gloves</text><text x="1060" y="460" text-anchor="end">2</text></g>
-</g><g data-at="cut" data-fx="fade"><rect x="1200" y="60" width="480" height="314" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="1240" y="128" font-weight="500">Category</text><text x="1240" y="198" class="ax">Category</text><text x="1430" y="198" class="ax">Name</text><path class="gr" d="M1240 220H1640" />
-<text x="1240" y="274">1</text><text x="1430" y="274">Bikes</text>
-<text x="1240" y="336">2</text><text x="1430" y="336">Safety gear</text></g>
-</g><path data-at="cut+0.6" data-fx="draw" data-d="0.6" d="M1116 232H1184" fill="none" stroke="var(--text)" stroke-width="4" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<g data-at="cut" data-fx="fade"><text x="680" y="570" font-weight="500">Each name is there once</text></g><g data-at="rep" data-fx="fade"><text x="0" y="570" font-weight="500">Every bike says Bikes</text></g>
+# The product table __@ti1=yellow repeats itself__
+[left 58]
+table Product | <Category
+- @rep Trail bike | <@rep __@rep2* Bikes__
+- @rep Road bike | <@rep __@rep2* Bikes__
+- @rp3 Helmet | <@rp3 __@rp4* Safety gear__
+- @rp3 Gloves | <@rp3 __@rp4* Safety gear__
+[right]
+image bike-shop 1:1 w=440
+--- @cut
+# So __@ti2 move the categories__ out
+[left 50]
+table Product | Category
+- @num Trail bike | @num ((@num2 1))
+- Road bike | 1
+- Helmet | 2
+- Gloves | 2
+[right]
+table Number | <Category
+- @own ((@own1 1)) | <@own __@own2* Bikes__
+- @own 2 | <@own __@own2* Safety gear__
+text @spl Do that on __@spl2 every point__
 --- @st
-# Fewer tables, or less repeating
-svg h=640
-<g data-at="st" data-fx="fade"><path d="M400 230L522 336.1" stroke="var(--road)" stroke-width="5" /><circle cx="522" cy="336.1" r="26" fill="var(--quiet)" /><path d="M400 230L278 336.1" stroke="var(--road)" stroke-width="5" /><circle cx="278" cy="336.1" r="26" fill="var(--quiet)" /><path d="M400 230L278 123.9" stroke="var(--road)" stroke-width="5" /><circle cx="278" cy="123.9" r="26" fill="var(--quiet)" /><path d="M400 230L522 123.9" stroke="var(--road)" stroke-width="5" /><circle cx="522" cy="123.9" r="26" fill="var(--quiet)" /><circle cx="400" cy="230" r="44" fill="var(--green)" /></g>
-<g data-at="sn" data-fx="fade"><path d="M1280 230L1402 336.1" stroke="var(--road)" stroke-width="5" /><path d="M1402 336.1L1530 350.1" stroke="var(--road)" stroke-width="5" /><circle cx="1530" cy="350.1" r="17" fill="var(--road)" /><path d="M1402 336.1L1423.3 419.9" stroke="var(--road)" stroke-width="5" /><circle cx="1423.3" cy="419.9" r="17" fill="var(--road)" /><circle cx="1402" cy="336.1" r="26" fill="var(--quiet)" /><path d="M1280 230L1158 336.1" stroke="var(--road)" stroke-width="5" /><path d="M1158 336.1L1136.7 419.9" stroke="var(--road)" stroke-width="5" /><circle cx="1136.7" cy="419.9" r="17" fill="var(--road)" /><path d="M1158 336.1L1030 350.1" stroke="var(--road)" stroke-width="5" /><circle cx="1030" cy="350.1" r="17" fill="var(--road)" /><circle cx="1158" cy="336.1" r="26" fill="var(--quiet)" /><path d="M1280 230L1158 123.9" stroke="var(--road)" stroke-width="5" /><path d="M1158 123.9L1030 109.9" stroke="var(--road)" stroke-width="5" /><circle cx="1030" cy="109.9" r="17" fill="var(--road)" /><path d="M1158 123.9L1136.7 40.1" stroke="var(--road)" stroke-width="5" /><circle cx="1136.7" cy="40.1" r="17" fill="var(--road)" /><circle cx="1158" cy="123.9" r="26" fill="var(--quiet)" /><path d="M1280 230L1402 123.9" stroke="var(--road)" stroke-width="5" /><path d="M1402 123.9L1423.3 40.1" stroke="var(--road)" stroke-width="5" /><circle cx="1423.3" cy="40.1" r="17" fill="var(--road)" /><path d="M1402 123.9L1530 109.9" stroke="var(--road)" stroke-width="5" /><circle cx="1530" cy="109.9" r="17" fill="var(--road)" /><circle cx="1402" cy="123.9" r="26" fill="var(--quiet)" /><circle cx="1280" cy="230" r="44" fill="var(--green)" /></g>
-<g data-at="st" data-fx="fade"><text x="400" y="540" text-anchor="middle" font-weight="500">Star</text></g><g data-at="st2" data-fx="fade"><text x="400" y="592" text-anchor="middle" class="ax">Fewer tables, so it's faster</text></g><g data-at="sn" data-fx="fade"><text x="1280" y="540" text-anchor="middle" font-weight="500">Snowflake</text></g><g data-at="sn2" data-fx="fade"><text x="1280" y="592" text-anchor="middle" class="ax">Less repeated, so it's smaller</text></g>
+# __@ti3 Which one__ is better?
+svg h=430
+<g data-at="st"><path d="M240 200L346 288" stroke="var(--road)" stroke-width="5" /><circle cx="346" cy="288" r="26" fill="var(--quiet)" /><path d="M240 200L134 288" stroke="var(--road)" stroke-width="5" /><circle cx="134" cy="288" r="26" fill="var(--quiet)" /><path d="M240 200L134 112" stroke="var(--road)" stroke-width="5" /><circle cx="134" cy="112" r="26" fill="var(--quiet)" /><path d="M240 200L346 112" stroke="var(--road)" stroke-width="5" /><circle cx="346" cy="112" r="26" fill="var(--quiet)" /><circle cx="240" cy="200" r="42" fill="var(--green)" /></g>
+<g data-at="sn"><path d="M1000 200L1106 288" stroke="var(--road)" stroke-width="5" /><path d="M1106 288L1210 297" stroke="var(--road)" stroke-width="5" /><circle cx="1210" cy="297" r="15" fill="var(--road)" /><path d="M1106 288L1119 358" stroke="var(--road)" stroke-width="5" /><circle cx="1119" cy="358" r="15" fill="var(--road)" /><circle cx="1106" cy="288" r="26" fill="var(--quiet)" /><path d="M1000 200L894 288" stroke="var(--road)" stroke-width="5" /><path d="M894 288L881 358" stroke="var(--road)" stroke-width="5" /><circle cx="881" cy="358" r="15" fill="var(--road)" /><path d="M894 288L790 297" stroke="var(--road)" stroke-width="5" /><circle cx="790" cy="297" r="15" fill="var(--road)" /><circle cx="894" cy="288" r="26" fill="var(--quiet)" /><path d="M1000 200L894 112" stroke="var(--road)" stroke-width="5" /><path d="M894 112L790 103" stroke="var(--road)" stroke-width="5" /><circle cx="790" cy="103" r="15" fill="var(--road)" /><path d="M894 112L881 42" stroke="var(--road)" stroke-width="5" /><circle cx="881" cy="42" r="15" fill="var(--road)" /><circle cx="894" cy="112" r="26" fill="var(--quiet)" /><path d="M1000 200L1106 112" stroke="var(--road)" stroke-width="5" /><path d="M1106 112L1119 42" stroke="var(--road)" stroke-width="5" /><circle cx="1119" cy="42" r="15" fill="var(--road)" /><path d="M1106 112L1210 103" stroke="var(--road)" stroke-width="5" /><circle cx="1210" cy="103" r="15" fill="var(--road)" /><circle cx="1106" cy="112" r="26" fill="var(--quiet)" /><circle cx="1000" cy="200" r="42" fill="var(--green)" /></g>
+<text data-at="st" x="450" y="170" font-weight="500" hl="stb*">Star</text><text data-at="st2" x="450" y="232" hl="st3*">Fewer tables:</text><text data-at="st2" x="450" y="282" hl="st3*">faster answers</text>
+<text data-at="sn" x="1270" y="170" font-weight="500" hl="snb*">Snowflake</text><text data-at="sn2" x="1270" y="232" hl="sn3*">Less repeating:</text><text data-at="sn2" x="1270" y="282" hl="sn3*">takes less room</text>
+--- @why
+# Repeating is __@ti4=yellow a risk__ when people type
+[left 40]
+image two-address-books 1:1 w=440
+[right]
+list plain
+- @ri They __@ri2=yellow change one copy__, // and forget the other
+- @bu But __@bu2* nobody types__ into a warehouse
+--- @nm
+# The exam has __@ti5 a word for each__
+buckets
+- @no __@no2* Normalized__ ;; Nothing is repeated
+  - @no3 __@no4 The snowflake's__ points
+- @de __@de2* Denormalized__ ;; Repeated on purpose
+  - @de3 __@de4 The star's__ points
 ```
 
-Now look at one of those points. [rep] In the product table, every bike says bikes, and the helmet and the gloves both say safety gear. It's the same word, over and over. [cut] You could move the categories into a table of their own, and keep a number instead. Do that all the way around, and the points of the star start to split. [st] So this is a star, [sn] and this is a snowflake. Which one's better? [sn2] The snowflake doesn't repeat itself, so it takes less room. [st2] The star has fewer tables to match up, so it answers faster. For a warehouse, that's often worth it. Repeating something is risky when people are typing, because they'll change it in one place and forget the other. But nobody types into a warehouse.
+Now look at one of those points. [rep] In [ti1] the product table, every bike says [rep2] bikes, [rp3] and the helmet and the gloves both say [rp4] safety gear. It's the same word, over and over. [cut] You could [ti2] move the categories into a table of their own, [num] and keep [num2] a number instead. [own] [own1] [own2] Do that all the way around, [spl] and [spl2] the points of the star start to split. [st] So this is [stb] a star, [sn] and this is [snb] a snowflake. [ti3] Which one's better? [sn2] The snowflake doesn't repeat itself, so it takes [sn3] less room. [st2] The star has fewer tables to match up, so it [st3] answers faster. For a warehouse, that's often worth it. [why] Repeating something is [ti4] risky when people are typing, [ri] because they'll [ri2] change it in one place and forget the other. [bu] But [bu2] nobody types into a warehouse. [pause 0.8] [nm] The exam has [ti5] a word for each of these. [no] When a table doesn't repeat anything, it's [no2] normalized. [no3] That's [no4] the snowflake's points. [de] When it repeats things on purpose, it's [de2] denormalized. [de3] That's [de4] the star's.
 
 ## What one row means (grain)
 
 ```screen
-# You can add rows up, but you can't take them apart
-svg h=660
-<g data-at="fine" data-fx="fade"><rect x="0" y="0" width="720" height="438" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="40" y="68" font-weight="500">One product on one sale</text><text x="40" y="138" class="ax">Customer</text><text x="270" y="138" class="ax">Product</text><text x="680" y="138" text-anchor="end" class="ax">Amount</text><path class="gr" d="M40 160H680" />
-<text x="40" y="214">Juniper</text><text x="270" y="214">Trail bike</text><text x="680" y="214" text-anchor="end">$1,200</text>
-<text x="40" y="276">Moss</text><text x="270" y="276">Helmet</text><text x="680" y="276" text-anchor="end">90</text>
-<text x="40" y="338">Wren</text><text x="270" y="338">Trail bike</text><text x="680" y="338" text-anchor="end">600</text>
-<text x="40" y="400">Sage</text><text x="270" y="400">Gloves</text><text x="680" y="400" text-anchor="end">30</text></g>
-</g><g data-at="day" data-fx="fade"><rect x="1000" y="0" width="680" height="376" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="tot" data-fx="sweep" data-hide="1" x="1531.5" y="201.4" width="113.5" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="1040" y="68" font-weight="500">A row for each store, each day</text><text x="1040" y="138" class="ax">Store</text><text x="1260" y="138" class="ax">Day</text><text x="1640" y="138" text-anchor="end" class="ax">Amount</text><path class="gr" d="M1040 160H1640" />
-<text x="1040" y="214">Denver</text><text x="1260" y="214">March 14</text><text x="1640" y="214" text-anchor="end">$1,920</text>
-<text x="1040" y="276">Boulder</text><text x="1260" y="276">March 14</text><text x="1640" y="276" text-anchor="end">2,310</text>
-<text x="1040" y="338">Denver</text><text x="1260" y="338">March 15</text><text x="1640" y="338" text-anchor="end">1,480</text></g>
-</g><road y="200" from="752" to="968" class="green" data-at="up" />
-<g data-at="up" data-fx="fade"><text x="0" y="520" font-weight="500">Add the sales up, and you get the day</text></g><g data-at="no" data-fx="fade"><text x="1000" y="520" font-weight="500">The day can't tell you</text><text x="1000" y="572" class="ax">Who bought, or what they bought</text></g><g data-at="gr" data-fx="fade"><text x="0" y="644" font-weight="500">Grain</text><text x="130" y="644">How much detail there is in one row</text></g>
+# What does __@ti1 one row__ stand for?
+table Customer | <Product | Amount
+- @r1 Juniper | <@r1 Trail bikes | @r1 $1,200
+- @r1 Moss | <@r1 Helmet | @r1 90
+- @r1 Wren | <@r1 Trail bike | @r1 600
+- @r1 Sage | <@r1 Gloves | @r1 30
+text @fine Here, it's __@fine2* one product on one sale__
+--- @day
+# A __@ti2 row for the whole day__ has less in it
+table Denver, March 14 | The sales | The day
+- @up Juniper | @up $1,200 | @no2 __@no3=yellow gone__
+- @up Moss | @up 90 | @no2 __@no3=yellow gone__
+- @up Wren | @up 600 | @no2 __@no3=yellow gone__
+- @up Sage | @up 30 | @no2 __@no3=yellow gone__
+- @tot (total) __@same2 Total__ | @tot $1,920 | @tot ((@tot2 $1,920))
+--- @gr
+# __@ti3* Grain__: how much detail one row has
+[left 40]
+image coarse-and-fine-sieve 1:1 w=480
+[right]
+list plain
+- (v@g1) @g1 You can __@g1b add up__ // to something bigger
+- (x@g2) @g2 You __@g2b=yellow can't go back__ down
+- @g3 So ask __@g3b what one row means__
 ```
 
-One more thing, and it's the one that catches people. What does one row stand for? [fine] In our star, it's one product on one sale. [day] But another table might keep one row for each store, each day. [up] Add up Denver's sales for March 14, [tot] and you get $1,920. That's the same number, in one row instead of four. [no] But now ask that row who bought something. It can't tell you. Somebody added it up before it was loaded, and the customers are gone. [gr] How much detail one row has is called the grain. You can always add up to something bigger. You can't go back down. So before you use a table from a warehouse, ask what one row means.
+One more thing, and it's the one that catches people. What does [ti1] one row stand for? [r1] [fine] In our star, it's [fine2] one product on one sale. [day] But another table might keep [ti2] one row for each store, each day. [up] Add up Denver's sales for March 14, [tot] and you get [tot2] $1,920. That's [same2] the same number, in one row instead of four. But now ask that row who bought something. [no2] It [no3] can't tell you. Somebody added it up before it was loaded, and the customers are gone. [gr] How much detail one row has is called [ti3] the grain. [g1] You can always [g1b] add up to something bigger. [g2] You [g2b] can't go back down. [g3] So before you use a table from a warehouse, ask [g3b] what one row means.
 
 ## The whole path (recap)
 
 ```screen
-# Where the data goes, and how it's laid out
-[left 66]
+# Where the data goes, and __@ti1 how it's laid out__
 recap
-- @r1 Runs the business | One row at a time
-- @r2 Answers questions | A warehouse, loaded and counted
-- @r3 In the middle | The numbers that you add up
-- @r4 On the points | What describes them
-- @r5 The grain | What one row stands for
-[right]
-image tracker 1:1 w=360
+- @r1 :store: The registers | __@r1b* One row at a time__
+- @r2 :warehouse: The warehouse | Big questions, and __@r2b* a count of what was loaded__
+- @r3 :sigma: In the middle | __@r3b* The numbers__ that you add up
+- @r4 :star: On the points | __@r4b* What describes__ them
+- @r5 :rows-3: The grain | __@r5b* What one row stands for__
 ```
 
-So here's the path. [r1] The registers write one row at a time. [r2] The big questions go to a warehouse, and somebody counts what was loaded. [r3] In the middle are the numbers that you'd add up. [r4] Around it is everything that describes them. [r5] And before you use a table, know what one row stands for, because you can't take it apart.
+So [ti1] here's the path. [r1] The registers write [r1b] one row at a time. [r2] The big questions go to a warehouse, and [r2b] somebody counts what was loaded. [r3] In the middle are [r3b] the numbers that you'd add up. [r4] Around it is everything that [r4b] describes them. [r5] And before you use a table, know [r5b] what one row stands for, because you can't take it apart.
 
 ## Where to go next (outro)
 

@@ -8,323 +8,274 @@ spoken: shine
 links: Sampling for Tests of Controls: the chapter, practice questions, and a simulation
 ---
 
-## When one failure changes everything (hook)
+## Some things should never happen (hook)
 
 ```screen
-# When __@ti1 one failure__ is too many
+# For some controls, __@a0=yellow one failure is too many__
+buckets h=230
+- @a1 ![stamp] A missing signature
+  - @a1b A few in a year // __@a1c may be fine__
+- @a2 ![moves-cash] Money sent to a thief
+  - @a2b __@a2c=yellow Even once__ is serious
+text @a3 To look for it, you use __@a3b* discovery sampling__
+--- @k0
+# It happened __@k0b=yellow at Koss__
+logo koss
 [left 38]
-image audit 1:1 w=480
+image headphones 1:1 w=480
 [right]
-big Two control-testing problems
-list numbers
-- @p1 __@p1b* Discovery sampling__: even one failure // stops the test
-- @p2 __@p2b* Failed controls__: the upper rate // __@p2c beats your limit__
---- @co
-# Grizzly Electronics Inc. sends __@ti2 9,000 wires__
-[left 38]
-image moves-cash 1:1 w=480
-[right]
-big @co Grizzly Electronics Inc. ;; Year 1 audit by Bear Partners LLP
+big @k0 Koss makes headphones
 list plain
-- @c1 Every wire transfer needs __@c1b CFO approval__
-- @c2 Every vendor bill needs __@c2b a manager's review__
-- @c3 Both leave __@c3b documentary evidence__
---- @cmp
-# Two controls, __@ti3 two different questions__
-buckets h=200
-- @b1 ![checklist] Regular attribute sample
-  - @b1a Estimates __@b1b how often__ a control fails
-  - @b1c Allows a __@b1d small rate__ of errors
-- @b2 ![lottery-balls] Discovery sample
-  - @b2a Looks for __@b2b* at least one__ failure
-  - @b2c Expects __@b2d=yellow* zero__ errors
+- @k1 A senior accounting officer stole // __@k1b more than $30 million__
+- @k2 The SEC said that the CEO was supposed // to approve __@k2b big invoices__
+- @k3 But a wire transfer __@k3b=yellow is not an invoice__
+small @k0 SEC, complaints against Koss and its former officer, // 2010 and 2011
+--- @w0
+# In October 2009, __@w1 17 wires__ went out
+logo koss
+svg h=300
+<many name="landmark" count="17" across="17" x="0" y="40" size="60" step="88" green="1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17" data-at="w1" />
+<text x="0" y="180" data-at="w2">Together: about <tspan font-weight="500">$1.5 million</tspan></text>
+<text x="0" y="250" data-at="w4">Each one: almost <tspan font-weight="500">$90,000</tspan>, on average</text>
+text @w3 __@w3b* Find just one__, and you have a thread to pull
+small @w0 SEC, complaints against Koss and its former officer, 2010 and 2011
 ```
 
-Most tests of controls allow a few mistakes. Sometimes, [ti1] one failure is too many. This lesson solves two exam problems. [p1] First, [p1b] discovery sampling, where even one failure stops the test. [p2] Second, [p2b] failed controls, where the upper rate [p2c] beats your limit and reshapes the audit. [co] We'll follow Grizzly Electronics Inc. in its Year 1 audit by Bear Partners. [c1] Grizzly sends [ti2] 9,000 wire transfers a year, and each one needs [c1b] CFO approval. [c2] Every vendor bill also needs [c2b] a manager's review. [c3] Both leave [c3b] documentary evidence we can sample. [cmp] Yet they ask [ti3] two different questions. [b1] A regular attribute sample [b1a] estimates [b1b] how often a control fails, [b1c] allowing a [b1d] small rate of errors. [b2] A discovery sample [b2a] hunts for [b2b] at least one failure, [b2c] when you expect [b2d] zero. [title] In this video, we'll see [fit] when discovery sampling fits, [size] how to size it, and [found] what happens if one fails. Then we'll walk through [fail] a control that fails, [risk] how it expands your substantive work, [more] reporting and extra items, [nature] and why even a passing rate can fail.
+Most controls can fail now and then. For a few of them, [a0] one failure is too many. [a1] Say that a manager forgets to sign a bill. [a1b] If it happens a few times in a year, [a1c] that may be fine. [a2] But what if somebody sends the company's money to a thief? [a2b] Then [a2c] even once is serious. [a3] So auditors have a special kind of sample for this, called [a3b] discovery sampling. [k0] It has happened. Koss makes headphones, and [k0b] for years, [k1] a senior accounting officer stole [k1b] more than $30 million from it. [k2] The SEC said that the CEO was supposed to approve [k2b] big invoices. [k3] But a wire transfer [k3b] isn't an invoice, so that rule never saw them. [w0] In October 2009 alone, the officer sent [w1] 17 wires. [w2] Together, they took about $1.5 million. [w4] That's almost $90,000 each, on average. [w3] So if you [w3b] find just one wire like that, you pull on it, and the rest can come out. [title] In this video, we'll see [fit] when discovery sampling fits, [size] how many items it takes, and [zero] what it means if you find nothing, [one] or if you find one. Then, when a control does fail, we'll see [chain] what that does to your other work, [other] if another control can help, and [tell] who has to know.
 
-## When discovery sampling fits (fit)
+## Did it ever happen? (fit)
 
 ```screen
-# Discovery sampling hunts for __@ti1 at least one__
-[left 38]
-image lottery-balls 1:1 w=480
+# Grizzly Electronics Inc. __@b1 sends 12,000 wires__
+[left 40]
+image television 1:1 w=520
 [right]
-big @ds A special form of __@dsb* attribute sampling__
-list ticks
-- (v@d1) @d1 Expected rate is __@d1b* near zero__
-- (v@d2) @d2 Even __@d2b* one failure__ is critical
-text @d3 Used for __@d3b unauthorized wires__, // __@d3c unapproved vendors__, or suspected fraud
---- @pick
-# Match __@ti2 the right method__ to the job
-table Audit task | Best method
-- @m1 Find any __@m1b unauthorized wire transfers__ | __@m1c* Discovery sampling__
-- @m2 Estimate __@m2b missing order approvals__ | @m2c Regular attribute sampling
-- @m3 Estimate __@m3b dollar errors__ in inventory | @m3c Variables sampling
-- @m4 Test a control expected to __@m4b=yellow fail 4%__ | @m4c __@m4d=yellow Not discovery sampling__
---- @why4
-# Why __@ti3=yellow 4% expected__ rules it out
-columns h=320
-- @w1 gray 50 items tested | ((@w1b=black 2))
-- @w2 gray 100 items tested | ((@w2b=black 4))
-- @w3 green 150 items tested | ((@w3b 6))
-text @w4 Expected failures at 4%: discovery sampling adds __@w4b=yellow nothing__ when errors are routine
+list plain
+- @b1 It sells televisions, and // __@b1b pays its suppliers by wire__
+- @b2 The chief financial officer (CFO) // __@b2b approves every wire__
+- @b3 One wire without that could be __@b3b=yellow theft__
+--- @c0
+# You can ask __@c0b two different questions__
+buckets h=210
+- @c1 ![checklist] How often does it fail?
+  - @c1b You expect __@c1d a few failures__
+  - @c1c Ordinary __@c1e* attribute sampling__
+- @c2 ![magnifier] Does it ever happen?
+  - @c2b You expect __@c2d none__
+  - @c2c __@c2e* Discovery sampling__
+--- @d0
+# It doesn't fit a control that __@d0b=yellow fails a lot__
+svg h=330
+<text x="0" y="40" data-at="d1">A control fails 4% of the time. You test 50.</text>
+<many name="file-text" count="50" across="25" x="0" y="80" size="42" step="60" green="18 37" data-at="d2" />
+text @d3 You will almost always find one, // so finding one __@d3b=yellow tells you nothing new__
+--- @dd
+# And it doesn't __@ddb=yellow count dollars__
+buckets h=210
+- @dd1 ![stamp] Was it approved?
+  - @dd1b Yes or no
+  - @dd1c __@dd1c+0.2* Discovery sampling__ can help
+- @dd2 ![cash] How much is wrong?
+  - @dd2b An amount
+  - @dd2c You need __@dd2d* variables sampling__
 ```
 
-[ds] Discovery sampling is a special form of [dsb] attribute sampling built to catch [ti1] at least one failure at a very low rate. Two conditions apply. [d1] First, the expected deviation rate is [d1b] near zero. [d2] Second, even [d2b] one failure is critical. [d3] Use it for [d3b] unauthorized wires, [d3c] unapproved vendors, or suspected fraud. [pick] Match [ti2] the right method to the task. [m1] Checking for [m1b] unauthorized wire transfers calls for [m1c] discovery sampling. [m2] Estimating [m2b] missing purchase order approvals is [m2c] regular attribute sampling. [m3] Estimating [m3b] dollar misstatements in inventory requires [m3c] variables sampling. [m4] And testing a control expected to [m4b] fail 4% of the time is [m4c] [m4d] not discovery sampling. [why4] Why does [ti3] 4% expected rule it out? At 4%, you expect [w1] [w1b] 2 failures in 50 items, [w2] [w2b] 4 in 100, [w3] and [w3b] 6 in 150. [w4] Because almost every sample turns up failures, discovery sampling adds [w4b] nothing when errors are routine.
+Let's use it. Grizzly Electronics Inc. [b1] sells televisions, and [b1b] it pays its suppliers by wire, 12,000 times a year. [b2] The chief financial officer, or CFO, has to [b2b] approve every wire before it goes. [b3] A wire that skips that step [b3b] could be theft. [c0] Now, you can ask [c0b] two different questions about a control. [c1] One is, how often does it fail? [c1b] You expect [c1d] a few failures, and you want to know the rate. [c1c] That's ordinary [c1e] attribute sampling. [c2] The other question is, does it ever happen? [c2b] You expect [c2d] none, and one would matter a lot. [c2c] That's [c2e] discovery sampling. [d0] So it doesn't fit a control that [d0b] fails a lot. [d1] Say that one fails 4% of the time, and you test 50 items. [d2] On average, two of them will be failures. [d3] You'll almost always find at least one, so finding one [d3b] tells you nothing new. [dd] And discovery sampling doesn't [ddb] count dollars, either. [dd1] Was this wire approved? [dd1b] That's a yes or a no, [dd1c] so discovery sampling can help. [dd2] But how much is the inventory overstated? [dd2b] That's an amount, [dd2c] and for that, you need [dd2d] variables sampling.
 
-## Sizing a discovery sample (size)
+## How many do you test? (size)
 
 ```screen
-# Two judgments set __@ti1 the sample size__
+# You __@e0 set two numbers__
+cards h=230
+- @e1 ![lottery-balls] __@e1+0.3 The critical rate__ ;; @e1b The lowest rate that // you want to catch: __@e1c* 1%__
+- @e2 ![target] __@e2+0.3 Confidence__ ;; @e2b How sure you are // to catch it: __@e2c* 95%__
+--- @f0
+# If 1 wire in 100 is bad, __@f0b will you catch one__?
+table tight You test | The chance of catching at least one
+- @f1 1 | ((@f1b=black 1%))
+- @f2 100 | ((@f2b=black 63%))
+- @f3 299 | ((@f3b 95%))
+--- @f4
+# Why only 63%, when you test __@f4b 100 wires__?
 [left 38]
-image sample-selection-jar 1:1 w=480
+image covered-eyes 1:1 w=480
 [right]
-list numbers
-- @j1 __@j1b* Confidence level__ ;; 100% minus risk of missing one
-- @j2 __@j2b* Critical rate__ ;; Lowest rate you must catch
-text @j3 Same math as attribute sampling // with __@j3b* zero expected deviations__
---- @tbl
-# Published __@ti2 discovery sample sizes__
+big @f5 Each wire has a __@f5b 99%__ chance of being fine
+eq @f6 99% | @f6+0.5 × 99% | @f6+1 × 99%... | @f7 = __@f7b=yellow 37%__
+text @f8 So you miss every bad wire __@f8b=yellow 37% of the time__
+text @f9 And you catch one __@f9b* the other 63%__
+--- @g0
+# The chance __@g1 climbs, and then slows down__
+chart h=520 x=0..350 y=0..100:25 % left=130 xt="0 0, 100 100, 200 200, 300 300"
+- @g1 line green 0,0.0 10,9.6 20,18.2 30,26.0 45,36.4 60,45.3 80,55.2 100,63.4 120,70.1 140,75.5 160,80.0 180,83.6 200,86.6 230,90.1 260,92.7 299,95.0 330,96.4 350,97.0 dur=2.2
+- @g2! (ring@g2+0.3) dot dark 230,90.1 at=170,72 ;; 230 for 90%
+- @g3! (ring@g3+0.3) dot dark 299,95.0 at=280,76 ;; 299 for 95%
+text Wires tested, if 1% of all the wires are bad. The last 5 points take __@g4* 69 more__
+--- @h0
+# A table __@h0b gives you the size__
 table Critical rate | 90% confidence | 95% confidence
-- @t1 5% | 45 | 59
-- @t2 3% | 76 | ((@t2b 99))
-- @t3 2% | 114 | ((@t3b 149))
-text @t4 Lower critical rate or higher confidence // means __@t4b* a larger sample__
-small @t5 Large population size has little effect
---- @crv
-# How the odds __@ti3 climb with sample size__
-chart h=520 x=0..200 y=0..100:25 % left=130 xt="0 0, 50 50, 100 100, 150 150, 200 200"
-- @c0 line green 0,0.0 10,18.3 20,33.2 30,45.5 40,55.4 50,63.6 60,70.2 75,78.0 90,83.8 100,86.7 114,90.0 130,92.8 149,95.1 175,97.1 200,98.2 dur=2.2
-- @c1! (ring@c1+0.3) dot dark 114,90.0 at=72,72 ;; 114 for 90%
-- @c2! (ring@c2+0.3) dot dark 149,95.1 at=140,78 ;; 149 for 95%
-small @c0 Wire transfers tested, if 2% of all transfers are unauthorized
---- @trp
-# Plan __@ti4 Grizzly Electronics Inc.'s sample__
-[left 56]
-doc Discovery plan ;; 9,000 wire transfers
-- @g1 Management guess | __@g1b=yellow Under 2%__
-- @g2 Critical rate | __@g2b* 3%__
-- @g3 Risk of missing one | __@g3b* 5%__
-- (total) @g4 Sample size | ((@g4b 99))
-[right]
-note @g5 95% confidence at 3% ;; Gives __@g5b* 99 transfers__
---- @trp2
-# Three __@ti5=yellow table traps__ to avoid
-table Wrong answer | Why it is wrong
-- @x1 59 | Confuses __@x1b=yellow 5% risk__ with critical rate
-- @x2 76 | Uses __@x2b=yellow 90% confidence__ instead of 95%
-- @x3 149 | Uses __@x3b=yellow management's 2%__ guess
-text @x4 The critical rate is always __@x4b* the auditor's judgment__
+- @h1 5% | 45 | __@h1b 59__
+- @h2 2% | 114 | __@h2b 149__
+- @h3 1% | 230 | ((@h3b 299))
+text @h4 To catch something rarer, __@h4b* you test more__
+--- @i0
+# The critical rate is __@i0b* your decision__
+list
+- (x@i1) @i1 Management says that bad wires // are __@i1b=yellow close to zero__
+- (x@i2) @i2 Grizzly Electronics Inc. // has __@i2b=yellow 12,000 wires__
+- (v@i3) @i3 You want to catch a rate // __@i3b of 1% or more__, and be 95% sure
 ```
 
-Two judgments set [ti1] the sample size. [j1] First, your [j1b] confidence level, which is 100% minus the risk of missing a deviation. [j2] Second, the [j2b] critical rate, the lowest rate you must catch. [j3] Because no deviations are expected, it uses the attribute sample size for [j3b] zero expected deviations. [tbl] Published tables give [ti2] these sizes. [t1] At a 5% critical rate, it's 45 items at 90% confidence, or 59 at 95%. [t2] At 3%, it's 76, or [t2b] 99. [t3] At 2%, it's 114, or [t3b] 149. [t4] Lowering the critical rate or raising confidence means [t4b] a larger sample, [t5] while a large population's size barely matters. [crv] See how the odds [ti3] climb if 2% of wires are unauthorized. [c0] Each transfer tested raises the chance of catching at least one, [c1] hitting 90% at 114 [c2] and 95% at 149. [trp] Now plan [ti4] Grizzly's sample of 9,000 wires. [g1] Management guesses bad wires are [g1b] under 2%. [g2] Bear Partners sets a [g2b] 3% critical rate [g3] and a [g3b] 5% risk of missing one. [g4] [g5] That's 95% confidence at 3%, calling for [g4b] [g5b] 99 transfers. [trp2] Avoid [ti5] three table traps. [x1] 59 confuses [x1b] 5% risk with the critical rate. [x2] 76 uses [x2b] 90% confidence. [x3] And 149 follows [x3b] management's 2% guess, [x4] when the critical rate is always [x4b] the auditor's judgment.
+So how many wires do you test? [e0] You set two numbers. [e1] The first is the critical rate. [e1b] That's the lowest rate of failure that you want to be sure to catch. Let's say [e1c] 1%. [e2] The second is [e2b] how sure you want to be of catching it. That's the confidence level, and we'll take [e2c] 95%. [f0] Why does the sample have to be big? Say that 1 wire in 100 is bad, [f0b] and see if you'd catch one. [f1] Test a single wire, and your chance is [f1b] 1%. [f2] Test 100, and it's still only [f2b] 63%. [f3] It takes 299 wires to get to [f3b] 95%. [f4] Why is it only 63%, when you test [f4b] 100 of them? [f5] Well, each wire that you pick has a [f5b] 99% chance of being fine. [f6] So multiply 99% by 99%, and again, 100 times. [f7] You get [f7b] 37%. [f8] That's how often [f8b] every wire you pick is a good one, and you miss the bad ones. [f9] The other 63% of the time, [f9b] you catch at least one. [g0] Here's the same thing as a picture, with every size of sample. [g1] The chance climbs quickly at first, and then it slows down. [g2] You reach 90% at 230 wires. [g3] You reach 95% at 299. So those last 5 points take you [g4] 69 more wires. [h0] You don't have to work that out. [h0b] A table gives you the size. [h1] At 95% confidence, a critical rate of 5% takes [h1b] 59 items. [h2] 2% takes [h2b] 149. [h3] And 1% takes [h3b] 299. [h4] So to catch something rarer, [h4b] you test more. [i0] And the critical rate is [i0b] your decision. [i1] Management may tell you that bad wires are [i1b] close to zero. That doesn't set it. [i2] Having [i2b] 12,000 wires hardly changes the sample, either. [i3] What counts is the rate that [i3b] you want to catch, and how sure you want to be.
 
-## Zero found, or one found? (found)
+## What if you find nothing? (zero)
 
 ```screen
-# Two ways __@ti1 the sample can end__
+# All 299 wires __@j0* were approved__
+[left 38]
+image authorization-signed 1:1 w=500
+[right]
+big @j1 You are 95% confident
+list plain
+- @j2 Fewer than __@j2b* 1 in 100__ wires are bad
+- @j3 That does __@j3b=yellow not__ mean that there are none
+--- @l0
+# There could still be __@l0b=yellow a few__
+big @l1 Grizzly Electronics Inc. sent __@l1b 12,000__ wires
+stack max=12000 h=130
+- @l1 gray 11880 ;; The other wires
+- @l2 green 120 __@l2b 120__ ;; 1% of all of them
+text @l3 The sample says that there are __@l3b* fewer than 120__ // It can't say that there are __@l3c=yellow zero__
+```
+
+Say that you test all 299, and [j0] the CFO approved every one. What do you know now? [j1] You can be 95% confident [j2] that fewer than [j2b] 1 wire in 100 is bad. [j3] But that does [j3b] not mean that there are none. [l0] There could still be [l0b] a few. [l1] Grizzly sent [l1b] 12,000 wires. [l2] And 1% of that is [l2b] 120. [l3] So your sample tells you that there are [l3b] fewer than 120 bad ones. It can't tell you that there are [l3c] zero.
+
+## What if you find one? (one)
+
+```screen
+# Wire 187 was __@m0=yellow never approved__
+[left 54]
+doc Wire 187 ;; Grizzly Electronics Inc.
+- @m1 Amount | __@m1b $38,500__
+- @m2 CFO approval | __@m2b=yellow None__
+- @m3 Paid to | __@m3b=yellow Unknown company__
+- @m4 What came back | __@m4b=yellow Nothing__
+[right]
+text @m5 Now you __@m5b=yellow can't say__ // "fewer than 1 in 100"
+--- @n0
+# So __@n0b* stop, and investigate__
+[left 38]
+image follow-one-case 1:1 w=500
+[right]
+list numbers
+- @n1 Who __@n1b sent it__, and where did it go?
+- @n2 What else did __@n2b that person__ send?
+- @n3 Think again about the __@n3b* risk of fraud__
+- @n4 Tell __@n4b the managers above__ that person
+- @n5 Was it a manager? Then tell __@n5b the board__
+--- @o0
+# What you __@o0b=yellow don't do__
+list
+- (x@o1) @o1 Finish the sample, and say that // __@o1b 1 in 299__ is less than 1%
+- (x@o2) @o2 __@o2b=yellow Replace it__ with another wire
+- (x@o3) @o3 Ask for the signature __@o3b=yellow now__
+```
+
+Now say that you get to wire 187, and [m0] nobody approved it. [m1] It's for [m1b] $38,500. [m2] The CFO [m2b] never saw it. [m3] It went to [m3b] a company that nobody at Grizzly knows, [m4] and [m4b] nothing ever came back for it. [m5] Your plan only works if the sample has no failures at all. So now you [m5b] can't say that fewer than 1 in 100 are bad. [n0] You [n0b] stop sampling, and investigate. [n1] Find out who [n1b] sent this wire, and where the money went. [n2] Look at everything else that [n2b] that person sent. [n3] Think again about [n3b] the risk of fraud, in the whole audit. [n4] And tell [n4b] the managers above that person. [n5] If the person is a manager, then tell [n5b] the people who oversee the company, such as the board. [o0] There are also things that you [o0b] don't do. [o1] You don't finish the sample, and say that [o1b] 1 in 299 is less than 1%. [o2] You don't [o2b] replace the wire with another one. [o3] And a signature that you ask for [o3b] now proves nothing about the day it was sent.
+
+## When an ordinary control fails (chain)
+
+```screen
+# A manager checks __@p0 every bill__ before it's paid
+[left 38]
+image clerk 1:1 w=500
+[right]
+table tight Ordinary attribute sample |
+- @p1 Bills tested | 90
+- @p2 Not checked | 3, or __@p2b 3.3%__
+- @p3 Upper deviation rate | ((@p3b=black 8.4%))
+- @p4 We can tolerate | 7%
+text @p5 8.4% is more than 7%: // __@p5b=yellow* we can't rely on it__
+--- @q0
+# One failure __@q0b knocks over the next thing__
+[left 38]
+image dominoes 1:1 w=520
+[right]
+list numbers
+- @q1 The control failed, so control risk // __@q1b goes up__
+- @q2 A misstatement in the bills // is now __@q2b more likely__
+- @q3 So you can accept __@q3b* less risk // of missing it__
+- @q4 So you do __@q4b* more testing yourself__
+--- @s0
+# You can change __@s0b three things__
+cards h=230
+- @s1 ![letter] __@s1+0.3 Nature__ ;; @s1b Ask the suppliers, // not only the company
+- @s2 ![calendar] __@s2+0.3 Timing__ ;; @s2b Test at year-end, // not in October
+- @s3 ![filing-pile] __@s3+0.3 Extent__ ;; @s3b Test 75 balances, // not 25
+```
+
+Now take an ordinary control, where a few failures are fine. At Grizzly, a manager checks [p0] every supplier's bill before it's paid. [p1] You test 90 bills, [p2] and 3 of them were never checked. That's [p2b] 3.3%. [p3] But with an allowance for bad luck, the real rate could be as high as [p3b] 8.4%. [p4] You can only tolerate 7%, [p5] so you [p5b] can't rely on this control. What happens next? [q0] One thing [q0b] knocks over another. [q1] The control failed, so control risk, the risk that the controls miss a mistake, [q1b] goes up. [q2] That makes it [q2b] more likely that what Grizzly owes is misstated. [q3] So you can accept [q3b] less risk of missing it. That's called detection risk. [q4] And to get it lower, you do [q4b] more testing yourself. [s0] You can change [s0b] three things about that testing. [s1] Nature is the kind of test. [s1b] You could write to the suppliers, and not only look at Grizzly's own papers. [s2] Timing is when you do it. [s2b] You could test at year-end, and not in October. [s3] And extent is how much you do. [s3b] Say that you planned to test 25 balances. Now it's 75.
+
+## Could another control help? (other)
+
+```screen
+# Look for __@t0* a compensating control__
+[left 38]
+image bookkeeper 1:1 w=500
+[right]
+big @t1 Another control __@t1b over the same risk__
+list plain
+- @t2 Every Friday, an accountant // __@t2b matches each payment__ with its bill
+- @t3 Would it catch a mistake __@t3b* that matters__?
+- @t4 Does it work? __@t4b* You have to test it__, too
+--- @u0
+# The first control __@u0b=yellow still failed__
+buckets h=230
+- @u1 ![checklist] The Friday check works
+  - @u1+0.8 You may be able // to rely on __@u1c* that one__
+- @u2 ![broken-drill] The first one doesn't
+  - @u2b You still have to judge // __@u2c=yellow how serious that is__
+```
+
+Before you do all that, [t0] look for a compensating control. [t1] That's another control that covers [t1b] the same risk. [t2] Say that every Friday, an accountant who doesn't pay the bills [t2b] matches each payment with its bill. [t3] Ask two things. Would it catch a mistake that's [t3b] big enough to matter? [t4] And does it really work? You [t4b] have to test it, like any other control. [u0] And the first control [u0b] still failed. [u1] If the Friday check works, you may be able to rely on [u1c] that one. [u2] But the company still has a control that doesn't work, so you [u2b] judge [u2c] how serious that is.
+
+## Who has to know? (tell)
+
+```screen
+# How serious __@v0 is the failure__?
 fork
-- @f1 Did all 99 transfers pass? ;; Zero unauthorized wires | @f2 No > __@f2b=yellow* Stop sampling__ // and investigate
-- @f3 (end) 95% confident the true rate // is __@f3b* below 3%__
---- @w40
-# Transfer 40 has __@ti2=yellow no CFO approval__
-[left 54]
-doc Wire Transfer #40 ;; Grizzly Electronics Inc.
-- @w1 Amount | __@w1b $85,000__
-- @w2 CFO approval | __@w2b=yellow Blank__
-- @w3 Recipient | __@w3b=yellow Treasurer's relative__
-[right]
-image moves-cash 1:1 w=420
---- @act
-# What you __@ti3 do next__
-[left 38]
-image magnifier 1:1 w=440
-[right]
-big @a0 Treat it as __@a0b=yellow possible fraud__
+- @v1 Could a __@v1b material misstatement__ get through? | @v1y Yes > __@v1c=yellow* Material weakness__
+- @v2 Should __@v2b the board__ hear about it? | @v2y Yes > __@v2c* Significant deficiency__
+- @v3 (end) __@v3b Control deficiency__
+--- @x0
+# The more serious it is, __@x0b the more people hear__
+table tight How serious | Who you tell
+- @x1 Control deficiency | __@x1b Management__, if it deserves // their attention
+- @x2 Significant deficiency, or // material weakness | Management __@x2b and the board__, // __@x2c* in writing__
+--- @y0
+# Two things __@y0b=yellow don't make it go away__
 list
-- (v@a1) @a1 __@a1b* Stop sampling__ and investigate directly
-- (v@a2) @a2 Reassess __@a2b* fraud risk__ and drop reliance
---- @act2
-# What you __@ti4=yellow never do__
-list
-- (x@a3) @a3 Finish 99 and claim __@a3b=yellow 1% is under 3%__
-- (x@a4) @a4 __@a4b=yellow Replace Transfer 40__ with another wire
-text @a5 Replacement is strictly for __@a5b* voided items__
+- (x@y1) @y1 You found __@y1b no wrong amounts__. // What counts is what __@y1c* could__ get through.
+- (x@y2) @y2 You did __@y2b more testing__. // That helps your audit, and not their control.
 ```
 
-There are two ways [ti1] the sample can end. [f1] If all 99 transfers pass, [f3] you conclude at 95% confidence that the true rate is [f3b] below 3%. [f2] If even one fails, that conclusion disappears, so you [f2b] stop sampling and investigate directly. [w40] At Grizzly, Transfer 40 has [ti2] no CFO approval. [w1] It's for [w1b] $85,000, [w2] the approval line is [w2b] blank, [w3] and it went to an account tied to the [w3b] assistant treasurer's relative. [act] Here is what you [ti3] do next. [a0] Treat Transfer 40 as [a0b] possible fraud. [a1] You [a1b] stop sampling and investigate it directly. [a2] You reassess [a2b] fraud risk across the audit and do not rely on the control. [act2] And here is what you [ti4] never do. [a3] Never finish all 99 and claim [a3b] 1% is under 3%: discovery sampling supports that limit only with zero failures. [a4] And never [a4b] replace Transfer 40. [a5] Replacement is strictly for [a5b] properly voided items.
+So [v0] how serious is it? [v1] Is there a reasonable chance that [v1b] a material misstatement gets through, and nobody catches it in time? [v1y] If so, it's [v1c] a material weakness, the most serious kind. [v2] If not, is it still important enough that [v2b] the board should hear about it? [v2y] Then it's [v2c] a significant deficiency. [v3] Anything else is just [v3b] a control deficiency. [x0] And that decides [x0b] who you tell. [x1] You tell [x1b] management about a control deficiency, if it deserves their attention. [x2] For the two serious kinds, you tell management [x2b] and those who oversee the company, such as the board, and you do it [x2c] in writing. [y0] Two things [y0b] don't make a deficiency go away. [y1] One is that you found [y1b] no wrong amounts. What counts is what [y1c] could get through. [y2] The other is that you did [y2b] more testing. That helps your audit. It doesn't fix their control.
 
-## When a control does not pass (fail)
-
-```screen
-# Now test __@ti1 vendor invoice approvals__
-[left 38]
-image checklist 1:1 w=480
-[right]
-big @vc Grizzly Electronics Inc.
-table tight Attribute sample | Value
-- @v1 Invoices tested | 80
-- @v2 Tolerable rate | ((@v2b=black 5%))
-- @v3 Confidence level | 95%
-- @v4 Approvals missing | ((@v4b 2))
---- @udr
-# Compare __@ti2 the upper rate__, not 2.5%
-stack max=9 80 invoices tested
-- @u1 green 2.5 __@u1b 2.5%__ ;; Sample rate: 2 ÷ 80
-- @u2 gray 5.2 __@u2b 5.2%__ ;; Allowance
-- (mark) @u3 5 5% tolerable
-text @u4 Upper deviation rate: __@u4b=yellow* 7.7%__ // exceeds 5%, so __@u4c=yellow* do not rely__
---- @exp
-# What if you __@ti3=yellow already expect failure__?
-timeline 0..10 pad=40
-- @e0 0 0%
-- @e1 5 ^ __@e1b 5%__ ;; Tolerable rate
-- @e2 6 __@e2b=yellow* 6%__ ;; Expected rate
-list plain
-- @e3 Expected rate is __@e3b=yellow at or above__ tolerable rate
-- @e4 __@e4b* Skip the test__: set control risk at maximum
---- @four
-# __@ti4 Four required steps__ when a control fails
-[left 36]
-image clear 1:1 w=440
-[right]
-list numbers
-- @s1 __@s1b* Raise control risk__ for the related assertions
-- @s2 __@s2b* Expand substantive work__ to cover the risk
-- @s3 Look for __@s3b* another control__ over the same risk
-- @s4 Evaluate as a __@s4b* control deficiency__
-```
-
-Now test Grizzly's second control: [ti1] vendor invoice approvals before payment. [vc] We draw a regular attribute sample of [v1] 80 invoices, [v2] with a [v2b] 5% tolerable rate [v3] at 95% confidence. [v4] We find [v4b] 2 invoices missing approval. [udr] Always compare [ti2] the upper rate, not the sample rate. [u1] Two divided by 80 is [u1b] 2.5%, which looks fine. [u2] Add the [u2b] 5.2% allowance for sampling risk, [u4] and the upper deviation rate hits [u4b] 7.7%. [u3] That beats our 5% tolerable limit, so we [u4c] cannot rely on this control. [exp] What if you [ti3] already expect failure before starting? Say last year's unchanged control failed 6% of the time, [e0] [e1] while you tolerate [e1b] 5%. [e2] Because [e2b] 6% [e3] is [e3b] at or above your limit, no sample can support reliance. [e4] You [e4b] skip the test, set control risk at the maximum, and rely on substantive tests. [four] When a tested control fails, take [ti4] four required steps. [s1] First, [s1b] raise control risk. [s2] Second, [s2b] expand substantive work. [s3] Third, look for [s3b] another control over the same risk. [s4] Fourth, evaluate the failures as a [s4b] control deficiency.
-
-## How failure hits your other work (risk)
+## One failure, and what you do (recap)
 
 ```screen
-# One failure moves __@ti1 the whole risk chain__
-[left 38]
-image dominoes 1:1 w=480
-[right]
-list numbers
-- @k1 Control fails: __@k1b control risk rises__
-- @k2 Risk of material misstatement __@k2b rises__
-- @k3 Acceptable detection risk __@k3b* drops__
-- @k4 Risk of incorrect acceptance __@k4b* drops__
---- @sub
-# Watch __@ti2 the substantive sample__ triple
-columns h=360
-- @sb1 gray Control works // (factor 1.0) | ((@sb1b=black 20))
-- @sb2 green Control fails // (factor 3.0) | ((@sb2b 60))
-text @sb3 Grizzly Electronics Inc.: $2,000,000 payables // ÷ $100,000 tolerable misstatement = 20
---- @nte
-# Change __@ti3 nature, timing, and extent__
-cards h=190
-- @nt1 :search: __@nt1b Nature__ ;; Cutoff bank statement // from the bank
-- @nt2 :calendar-days: __@nt2b Timing__ ;; Shift testing from interim // to __@nt2c* year-end__
-- @nt3 :layers: __@nt3b Extent__ ;; Test __@nt3c* 60 balances__ // instead of 20
---- @not
-# A deviation is __@ti4=yellow not a dollar error__
-table | Control deviation | Dollar misstatement
-- @n1 What it shows | __@n1b Control was skipped__ | __@n1c Balance is wrong__
-- @n2 Propose entry? | __@n2b=yellow* No__ | __@n2c* Yes, if material__
-- @n3 Found by | Tests of controls | __@n3b Substantive tests__
---- @comp
-# Look for __@ti5 a compensating control__
-[left 38]
-image compensating-control-bridge 1:1 w=480
-[right]
-big @cp Another control over __@cpb the same risk__
-list plain
-- @cp1 Independent __@cp1b three-way match__ // before check release
-- @cp2 Must be __@cp2b* precise enough__ for the risk
-- @cp3 You must __@cp3b* test it__ before relying
-```
-
-Look at how a failed control moves [ti1] the whole risk chain. [k1] When the control fails, [k1b] control risk rises. [k2] That pushes the risk of material misstatement [k2b] higher. [k3] So acceptable detection risk [k3b] drops, [k4] and your substantive tests allow a lower [k4b] risk of incorrect acceptance. [sub] Watch [ti2] the substantive sample triple at Grizzly Electronics. [sb3] Payables of $2,000,000 divided by $100,000 tolerable misstatement gives 20. [sb1] With low risk and an assurance factor of 1.0, you test [sb1b] 20 balances. [sb2] When the control fails and the factor hits 3.0, you test [sb2b] 60. [nte] You can adjust [ti3] nature, timing, and extent. [nt1] For [nt1b] nature, get outside evidence like a cutoff bank statement directly from the bank. [nt2] For [nt2b] timing, move tests to [nt2c] year-end. [nt3] For [nt3b] extent, test [nt3c] 60 balances instead of 20. [not] Watch this exam trap: a control deviation is [ti4] not a dollar error. [n1] It means [n1b] the control was skipped, not that [n1c] the balance is wrong. [n2] So you [n2b] do not propose an adjusting entry for each missing signature. [n3] [n2c] Actual dollar errors come from [n3b] substantive tests. [comp] Also look for [ti5] a compensating control: [cp] another control over [cpb] the same risk, [cp1] like an independent [cp1b] three-way match. [cp2] It must be [cp2b] precise enough to catch the misstatement, [cp3] and you must [cp3b] test it first.
-
-## Deficiencies, reporting, and extra items (more)
-
-```screen
-# Judge __@ti1 how serious__ the failure is
-stairs
-- @st1 Could it miss a // material error? | @st1n No > __@st1b Control deficiency__
-- @st2 Reasonable chance // it happens? | @st2n No > __@st2b* Significant deficiency__
-- @st3 (end) __@st3b=yellow* Material weakness__
---- @who
-# Who has to __@ti2 hear about it__?
-[left 32]
-image board 1:1 w=420
-[right]
-table tight Severity | Who hears
-- @h1 Control deficiency | __@h1b Management__, if worth // their attention
-- @h2 Significant deficiency // or material weakness | __@h2b* Governance and // management, in writing__
-small @h3 Extra substantive work never erases a deficiency
---- @ext
-# Can you __@ti3 test more items__?
-[left 42]
-table tight | Tested | Failed
-- @x1 Initial | 60 | 3
-- @x2 Added | 40 | 1
-- (total) @x3 Together | 100 | ((@x3b 4))
-[right]
-list
-- (v@ex1) @ex1 Judge __@ex1b* all 100 together__: // 8.9% upper rate fails
-- (x@ex2) @ex2 Judge only __@ex2b=yellow 1 of 40__
-- (x@ex3) @ex3 Keep testing __@ex3b=yellow* until it passes__
---- @mis
-# Voided versus __@ti4=yellow missing documents__
-[left 38]
-image lost-records 1:1 w=480
-[right]
-list
-- (v@ms1) @ms1 Properly __@ms1b* voided__ ;; Replace it: // the control never applied
-- (x@ms2) @ms2 __@ms2b=yellow* Cannot be found__ ;; Count as // a deviation: no evidence
-```
-
-Next, judge [ti1] how serious the control deficiency is. [st1] Could it allow a material misstatement to go uncaught? [st1n] If not, it's a [st1b] control deficiency. [st2] If yes, is there a reasonable possibility it happens? [st2n] If less severe, yet important to oversight, it's a [st2b] significant deficiency. [st3] If a reasonable possibility exists, it's a [st3b] material weakness. [who] Severity decides [ti2] who hears about it. [h1] Lesser deficiencies go to [h1b] management when worth attention. [h2] Significant deficiencies and material weaknesses go to [h2b] management and those charged with governance, in writing. [h3] Extra substantive work never erases the deficiency. [ext] Can you [ti3] test more items when an initial sample fails? [x1] Say your first 60 bills had 3 failures, [x2] and 40 added bills had 1. [x3] Together, that's [x3b] 4 in 100. [ex1] You must evaluate [ex1b] all 100 together; here, an 8.9% upper rate still fails. [ex2] Never discard the first 60 to judge only [ex2b] 1 of 40, [ex3] and never keep testing [ex3b] until it passes. [mis] Last, handle [ti4] unusable items properly. [ms1] A properly [ms1b] voided bill is replaced because the control never applied. [ms2] A bill that [ms2b] cannot be found counts as a deviation.
-
-## Even a passing rate can fail (nature)
-
-```screen
-# The rate passes, __@ti1=yellow and it still fails__
-stack max=8 100 vendor payments
-- @p1 green 1 1% ;; Found
-- @p2 gray 3.7 3.7% ;; Allowance
-- (mark) @p3 6 6% tolerable
-big @p4 Upper deviation rate: __@p4b 4.7%__
-text @p5 Below 6%, yet __@p5b=yellow* we cannot stop here__
---- @frg
-# Look at __@ti2 that one failure__
-[left 54]
-doc Payment #742 ;; Grizzly Electronics Inc.
-- @q1 Approval | __@q1b=yellow Forged by manager__
-- @q2 Address | __@q2b=yellow Manager's own home__
-[right]
-image fake-receipt 1:1 w=440
---- @nat
-# Always ask __@ti3 why it failed__
-cards h=190
-- @na1 :shield-alert: __@na1b* Fraud or override__ ;; Investigate at once, // whatever the rate
-- @na2 :calendar-range: __@na2b* One period or person__ ;; Vacation gap, or // one untrained clerk
-- @na3 :clipboard-check: __@na3b* Reassess the audit__ ;; Integrity and other // accounts at risk
-```
-
-Numbers are never the whole story. Look at a sample where [ti1] the rate passes, and it still fails. [p1] We test 100 payments and find 1 failure, or 1%. [p2] Adding the 3.7% allowance [p4] gives [p4b] 4.7%, [p3] safely under our 6% limit. [p5] Yet [p5b] we cannot stop here. [frg] Look at [ti2] that one failure, Payment 742. [q1] The purchasing manager [q1b] forged the approver's name [q2] on a payment mailed to the [q2b] manager's own home. [nat] Even with a passing rate, always ask [ti3] why every failure occurred. [na1] Any sign of [na1b] fraud or override demands direct investigation, whatever the rate says. [na2] Watch for failures clustered in [na2b] one period or with one person. [na3] And whenever fraud appears, [na3b] reassess management's integrity, your fraud risks, and the rest of the audit.
-
-## Everything on one screen (recap)
-
-```screen
-# When one failure is __@ti1 too many__
+# One failure, and __@ti1 what you do about it__
 recap
-- @r1 :search: Discovery sampling | Expected rate __@r1b* near zero__; hunt for __@r1c* at least one__
-- @r2 :calculator: Sample size | Driven by __@r2b* confidence__ and your __@r2c* critical rate__
-- @r3 :octagon-x: One found | __@r3b=yellow* Stop sampling__ and investigate directly
-- @r4 :trending-up: Control fails | Raise __@r4b* control risk__ and expand __@r4c* substantive work__
-- @r5 :triangle-alert: Deficiency | Always __@r5b* evaluate severity__ and tell __@r5c* governance__ if serious
-- @r6 :shield-alert: Nature matters | Fraud or override __@r6b=yellow* overrides a passing rate__
+- @r1 :search: When to use it | You expect __@r1b* none__, and one matters
+- @r2 :calculator: The size | The __@r2b* critical rate__, and how sure you are
+- @r3 :shield-check: You find none | It is __@r3b* below__ the critical rate, not zero
+- @r4 :octagon-x: You find one | __@r4b=yellow* Stop__, and investigate
+- @r5 :trending-up: A control fails | Do __@r5b* more testing yourself__
+- @r6 :megaphone: And always | Judge __@r6b* how serious__ it is, and tell them
 ```
 
-So remember when one failure is [ti1] too many. [r1] Use discovery sampling when the expected rate is [r1b] near zero and you want to catch [r1c] at least one failure. [r2] Size it from your [r2b] confidence level and your own [r2c] critical rate. [r3] If one turns up, [r3b] stop sampling and investigate. [r4] When any control fails, raise [r4b] control risk, expand [r4c] substantive work, and look for compensating controls. [r5] Always [r5b] evaluate severity and tell [r5c] governance in writing if serious. [r6] And check every failure's nature, because fraud [r6b] overrides even a passing rate.
+So [r1] use discovery sampling when you expect [r1b] no failures, and even one would matter. [r2] The size comes from the [r2b] critical rate, and how sure you want to be. [r3] If you find none, the real rate is probably [r3b] below the critical rate, but it may not be zero. [r4] If you find one, [r4b] stop, and investigate. [ti1] [r5] When any control fails, you do [r5b] more testing yourself. [r6] And you always judge [r6b] how serious it is, and tell the people who need to know.
 
 ## Where to go next (outro)
 
-[links] A passing sample rate can hide sampling risk, and even a passing upper rate can hide fraud, so always look behind the numbers. [next] In the next video, we follow cash fraud schemes where money seems to be in two places at once, called lapping and kiting. [date] Let's keep going.
+[links] That's the end of our unit on sampling. A few items can speak for thousands, if you pick them well, and listen when one of them is wrong. [next] In the next video, we'll turn to cash, and look for money that seems to be in two places at once. [date] See you over there.

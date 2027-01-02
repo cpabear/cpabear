@@ -88,8 +88,8 @@ bridge h=400 $
 image sale-day 1:1 w=500
 [right]
 table Ivy's house |
-- @g1 The price | $560,000
-- @g2 The agent's commission | (30,000)
+- @g1 The price | __@g1b $560,000__
+- @g2 The agent's commission | __@g2b (30,000)__
 - @g3 Her basis | (230,000)
 - (total) @g4 Gain | ((@g4b $300,000))
 --- @cut
@@ -105,7 +105,7 @@ stack @two max=300000 Her gain: $300,000
 - @c5 dark 50000 $50,000 ;; Taxed
 stack @c5 max=50000 A closer look at the $50,000
 - @c6 dark 20000 $20,000 ;; Depreciation: at up to __@c6b 25%__
-- @c7 green 30000 $30,000 ;; Long-term gain: at __@c7b 0%, 15%, or 20%__
+- @c7 green 30000 $30,000 ;; __@c7a Long-term gain__: at __@c7b 0%, 15%, or 20%__
 --- @low
 # What if her gain were __@ti7 only $200,000__?
 table | A gain of $300,000 | A gain of $200,000
@@ -124,7 +124,7 @@ list plain
 - @f3 Only __@f3b* the depreciation__ is
 ```
 
-Now let's work out [ti1] Ivy's gain. [b1] She paid [b1b] $220,000, [b2] and she put in a new kitchen for [b2b] $30,000. [b3] She also has an office at home for her business, and over the years, she took [b3b] $20,000 of depreciation on it. [b4] So her basis is [b4b] $230,000. [gain] [g1] A buyer pays her $560,000. [g2] The agent's commission is $30,000, and that comes off. [g3] Take off her basis, too, [g4] and [ti2] the whole gain is [g4b] $300,000. [cut] How much of that is taxed? Take [ti3] the depreciation first. [c1] She's already deducted that [c1b] $20,000, so she can't exclude it. [c1c] It's taxed. [c2] From the rest, she takes [c2b] $250,000, [c2c] and that's excluded. [c3] The last [c3b] $30,000 is over the limit, [c3c] so it's taxed, too. [two] That makes [ti6] $50,000 in all, [c5] and it's in two pieces. [c6] The depreciation is taxed at up to [c6b] 25%. [c7] The rest is a regular long-term gain, [c7b] so it gets the lower rates. [low] Now, what if her gain were [ti7] only $200,000? That's under the limit, so is any of it taxed? [w1] The [w1b] depreciation still is. [w2] Nothing is [w2b] over the limit. [w3] So she'd pay tax on [w3b] $20,000, [w4] and exclude the other [w4b] $180,000. [off] And don't [ti5] split the gain for her office. [f1] It's [f1b] a room inside the house. [f2] If it's a tenth of the floor, you might want to tax a tenth of the gain, [f2b] but you don't. [f3] It's only [f3b] the depreciation.
+Now let's work out [ti1] Ivy's gain. [b1] She paid [b1b] $220,000, [b2] and she put in a new kitchen for [b2b] $30,000. [b3] She also has an office at home for her business, and over the years, she took [b3b] $20,000 of depreciation on it. [b4] So her basis is [b4b] $230,000. [gain] [g1] A buyer pays her [g1b] $560,000. [g2] The agent's commission is [g2b] $30,000, and that comes off. [g3] Take off her basis, too, [g4] and [ti2] the whole gain is [g4b] $300,000. [cut] How much of that is taxed? Take [ti3] the depreciation first. [c1] She's already deducted that [c1b] $20,000, so she can't exclude it. [c1c] It's taxed. [c2] From the rest, she takes [c2b] $250,000, [c2c] and that's excluded. [c3] The last [c3b] $30,000 is over the limit, [c3c] so it's taxed, too. [two] That makes [ti6] $50,000 in all, [c5] and it's in two pieces. [c6] The $20,000 of depreciation has a rate of its own, and it's at most [c6b] 25%. [c7] The other $30,000 is a regular [c7a] long-term gain. So it gets the same rates as a stock that she's held for years, [c7b] which are 0%, 15%, or 20%. [low] Now, what if her gain were [ti7] only $200,000? That's under the limit, so is any of it taxed? [w1] The [w1b] depreciation still is. [w2] Nothing is [w2b] over the limit. [w3] So she'd pay tax on [w3b] $20,000, [w4] and exclude the other [w4b] $180,000. [off] And don't [ti5] split the gain for her office. [f1] It's [f1b] a room inside the house. [f2] If it's a tenth of the floor, you might want to tax a tenth of the gain, [f2b] but you don't. [f3] It's only [f3b] the depreciation.
 
 ## A couple, and $500,000 (joint)
 
@@ -290,7 +290,7 @@ image landlord 1:1 w=440
 table | Rented first | Rented last
 - @h1 Depreciation | $40,000 | $40,000
 - @h2 The 2 years | 52,000 | @h2 __@h2b* 0__
-- @h3 Over the limit | 0 | @h3 ((@h3b=black 10,000))
+- @h3 $260,000 - $250,000, over the limit | 0 | @h3 ((@h3b=black 10,000))
 - (total) @h4 Taxed | $92,000 | @h4 ((@h4b $50,000))
 ```
 

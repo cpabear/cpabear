@@ -11,305 +11,311 @@ links: Sales Article of the UCC: the chapter, its practice questions, and a simu
 ## Two sets of contract rules (hook)
 
 ```screen
-# Every contract starts with __@ti1 one threshold question__
+# Contracts follow __@ti1* two sets of rules__
 [left 46]
 image goods-vs-services-split 16:9 w=640
 [right]
-big @h1 Common law, or __@h1b* UCC Article 2__?
-list plain
-- @h2 UCC: Uniform Commercial Code
-- @h3 The same facts can give // __@h3b* opposite answers__
+big @h1 The __@h1b* common law__
+text @h2 Made by judges, // __@h2b one case at a time__
+big @h3 The __@h3b* Uniform // Commercial Code__ (UCC)
+text @h4 Its Article 2 is about // __@h4b sales of goods__
 --- @two
-# What each body of law __@ti2 governs__
-buckets h=210
+# First, ask __@ti2* what somebody is buying__
+buckets h=220
 - @t1 ![builder] __@t1b* Common law__
-  - @t2 Services and employment
-  - @t3 Real estate and intangibles
-- @t4 ![packages] __@t4b* UCC Article 2__
-  - @t5 Sales of __@t5b* goods__
-  - @t6 Tangible, movable personal property
+  - @t2 __@t2b Services__ and jobs
+  - @t3 __@t3b Land__ and buildings
+- @t4 ![packages] __@t4b* Article 2 of the UCC__
+  - @t5 Goods: __@t5b things you can move__
+--- @dl
+# Bear Co. opens a store, and __@ti3 signs two contracts__
+cards h=250
+- @d1 ![jack] __@d1b Grizzly Inc.__ ;; Paints the store for // __@d1c $20,000__: __@d1d* a service__
+- @d2 ![packages] __@d2b Kodiak Inc.__ ;; 1,000 bins at $20, // __@d2c $20,000__: __@d2d* goods__
 ```
 
-Every contract question starts with [ti1] one threshold question: [h1] does common law govern, or does [h1b] UCC Article 2? [h2] UCC stands for the Uniform Commercial Code. [h3] Pick the wrong rulebook, and the exact same facts give [h3b] the opposite answer. [two] Look at what each one [ti2] governs. [t1] [t1b] Common law covers [t2] services and employment, [t3] plus real estate and intangibles like stock. [t4] [t4b] UCC Article 2 covers sales of [t5] [t5b] goods: [t6] tangible, movable personal property. [title] In this video, we'll sort [mixed] mixed contracts, then run two $20,000 deals side by side through [offers] firm offers and open terms, [forms] the battle of the forms, [modify] price raises, [writing] the Statute of Frauds and parol evidence, and [perform] small mistakes at the finish. Then we'll check [merchants] the four UCC rules for merchants only.
+Contracts in this country follow [ti1] two sets of rules. [h1] One is [h1b] the common law, [h2] which judges have made, [h2b] one case at a time. [h3] The other is [h3b] the Uniform Commercial Code, or {UCC|U C C}. [h4] Its Article 2 is about [h4b] sales of goods. [two] So first, ask [ti2] what somebody is buying. [t1] The [t1b] common law governs [t2] [t2b] services and jobs, [t3] and [t3b] land. [t4] [t4b] Article 2 governs [t5] goods, which are [t5b] things that you can move. [dl] It matters, because the same facts can have opposite answers. Say that Bear Co. opens a store, and [ti3] signs two contracts. [d1] [d1b] Grizzly Inc. will paint the store, for [d1c] $20,000. That's [d1d] a service. [d2] And [d2b] Kodiak Inc. will sell it 1,000 storage bins, at $20 each. That's [d2c] $20,000, too, and they're [d2d] goods. [title] In this video, we'll take the two deals through every step. But first, [mixed] a deal that's both. Then we'll see [offers] who can take an offer back, [forms] what a new line in the answer does, and [modify] when a higher price counts. After that, there's [writing] a deal on the phone, and [perform] a small mistake. And at the end, [merchants] do you have to be a merchant?
 
-## When a deal mixes both (mixed)
+## When a deal is both (mixed)
 
 ```screen
-# Mixed deal? Use the __@ti1* predominant purpose test__
-fork
-- @q1 Is the buyer mainly paying // for __@q1b* goods__? | @q1c Yes > __@q1d* UCC governs all__
-- @q2 Is the buyer mainly paying // for __@q2b* services__? | @q2c Yes > __@q2d* Common law__ (plus 2022 rule)
-- @q3 (end) Check both parts carefully
---- @cam
-# Cameras and installation: __@ti2 mostly goods__
-stack @s1 max=50000 Cub Systems Inc. security system: $50,000
-- @s2 green 40000 __@s2b* $40,000__ ;; Cameras and panels (80%)
-- @s3 gray 10000 $10,000 ;; One-day installation (20%)
-text @s4 Goods predominate, so __@s4b* UCC Article 2__ governs the whole contract
---- @kit
-# Kitchen remodel: __@ti3 mostly services__
-stack @k1 max=40000 Panda Remodeling Inc. remodel: $40,000
-- @k2 gray 32000 __@k2b $32,000__ ;; Design and labor (80%)
-- @k3 green 8000 __@k3b* $8,000__ ;; Stock cabinets (20%)
-text @k4 Services predominate, so __@k4b* common law__ governs the remodel
---- @amd
-# The __@ti4* 2022 UCC amendments__ protect the goods part
+# A bowling alley __@ti1 orders its lanes__
 [left 38]
-image half-kitchen 1:1 w=480
+image bowling 1:1 w=490
 [right]
 list plain
-- @a1 Before 2022, a mixed deal // was __@a1b=yellow all or nothing__
-- @a2 Under the 2022 hybrid rule, // services still follow __@a2b common law__
-- @a3 Yet Article 2's goods rules // still cover __@a3b* the $8,000 cabinets__
-big @a4 If the cabinet doors warp, // __@a4b* UCC warranties apply__
+- @b1 A fire gutted it in __@b1b 1968__
+- @b2 The owners ordered // used lanes and pin machines
+- @b3 Delivered, and __@b3b* installed__
+- @b4 For __@b4b $55,000__ in all
+big @b5 A job, or __@b5b* a sale of goods__?
+--- @ct
+# The __@ti2* predominant purpose__ test
+[left 38]
+image courthouse 1:1 w=480
+[right]
+text @q The court looked at the deal's // "__@qq=line predominant factor__"
+big @qm What are you // __@qmb* mainly paying for__?
+small Bonebrake v. Cox, // federal appeals court, 1974
+--- @ex
+# The work, or __@tx the things__?
+table What they buy | Mainly for | So it is
+- @e1 A picture, painted for them | @e1a __@e1b* The work__ | @e1c The common law
+- @e2 A water heater, installed | @e2a __@e2b* The heater__ | @e2c Article 2
+- @e3 The bowling alley's order | @e3a __@e3b* The machines__ | @e4 __@e4b* Article 2__
+text @e5 Article 2 governed the installation, too
+--- @kit
+# Bear Co. __@ti3 remodels its break room__
+stack @k1 max=40000 The contract: $40,000
+- @k2 green 32000 __@k2b $32,000__ ;; Design and labor
+- @k3 gray 8000 __@k3b $8,000__ ;; Cabinets
+text @k4 It pays mainly for the work: __@k4b* the common law__
+--- @amd
+# And what about __@ti4 the cabinets__?
+[left 38]
+image half-kitchen 1:1 w=490
+[right]
+list plain
+- @a1 The old rule: __@a1b=yellow all or nothing__
+- @a2 The UCC __@a2b changed in 2022__, // and most states have adopted that
+- @a3 The work follows __@a3b the common law__
+- @a4 The cabinets get // __@a4b* Article 2's rules about goods__
+big @a5 If a door warps, // __@a5b* the UCC's warranties__ cover it
 ```
 
-What if one contract mixes goods and services? Courts apply [ti1] the predominant purpose test. [q1] Is the buyer mainly paying for [q1b] goods? [q1c] Yes means [q1d] UCC Article 2 governs the whole contract. [q2] Mainly for [q2b] services? [q2c] [q2d] Common law governs, [q3] with one modern twist. [cam] Compare two projects for Bear Co. [s1] Cub Systems Inc. charges $50,000 for a security system: [s2] [s2b] $40,000 for cameras and panels, [s3] and $10,000 for a one-day install. [s4] At 80% goods, [ti2] [s4b] UCC Article 2 governs everything. [kit] [k1] Panda Remodeling Inc. charges $40,000 to remodel Bear Co.'s break room: [k2] [k2b] $32,000 for design and labor, [k3] and [k3b] $8,000 for stock cabinets. [k4] At 80% labor, [ti3] [k4b] common law governs. [amd] Now add [ti4] the 2022 UCC amendments. [a1] Before 2022, mixed deals were [a1b] all or nothing. [a2] Now, when services predominate in a hybrid deal, labor follows [a2b] common law, [a3] while Article 2's goods rules still reach [a3b] the $8,000 cabinets. [a4] If cabinet doors warp, [a4b] UCC warranties still apply.
+What if a deal is both? In [b1] [b1b] 1968, a fire gutted a bowling alley in Iowa. [b2] So its owners [ti1] ordered used lanes and pin machines, [b3] delivered and [b3b] installed, [b4] for [b4b] $55,000 in all. [b5] Was that a job, or [b5b] a sale of goods? [ct] The court used what's called [ti2] the predominant purpose test. [q] It looked at the deal's [qq] "predominant factor." [qm] In plain words, what are you [qmb] mainly paying for? [ex] Is it the work, or [tx] the things? [e1] If an artist paints a picture for you, [e1a] it's [e1b] the work, [e1c] so the common law governs. [e2] If somebody installs a water heater, [e2a] it's [e2b] the heater, [e2c] so it's Article 2. [e3] And the bowling alley was mainly paying for [e3a] [e3b] the machines. [e4] So [e4b] Article 2 governed the whole order, [e5] even the installation. [kit] Now Bear Co. [ti3] remodels its break room, [k1] for $40,000. [k2] [k2b] $32,000 is for design and labor, [k3] and [k3b] $8,000 is for cabinets. [k4] It's mainly paying for the work, so [k4b] the common law governs. [amd] And [ti4] the cabinets? [a1] The old rule was [a1b] all or nothing, so Article 2 didn't touch them. [a2] But the {UCC|U C C} was [a2b] changed in 2022, and most states have adopted that. [a3] Now the work still follows [a3b] the common law, [a4] but the cabinets get [a4b] Article 2's rules about goods. [a5] So if a door warps, [a5b] the {UCC|U C C}'s warranties cover it.
 
-## Holding an offer open (offers)
+## Who can take the offer back? (offers)
 
 ```screen
-# Now run two $20,000 deals __@ti1 side by side__
-cards h=240
-- @d1 ![builder] __@d1b Grizzly Painting Inc.__ ;; Paint Bear Co.'s warehouse // for __@d1c $20,000__ (common law)
-- @d2 ![packages] __@d2b Kodiak Corp.__ ;; 1,000 storage bins at $20 // (__@d2c $20,000__, UCC)
---- @let
-# Both sign a __@ti2 four-month promise__ on March 1
-[left 48]
-doc Signed quote ;; March 1
-- (hl@l1b) @l1 Total price | $20,000
-- (hl@l2b) @l2 Open to | July 1
-- (hl@l3b) @l3 Option paid | $0
+# Both send Bear Co. __@ti1 a signed quote__
+[left 50]
+doc The quote ;; March 1
+- (hl@l1b) @l1 The price | $20,000
+- (hl@l2b) @l2 Good until | July 1
+- (hl@l3b) @l3 Paid for that promise | $0
 [right]
+text @l4 On __@l4b=yellow April 15__, both want to // __@l5 take it back__
+--- @gr
+# The painter __@ti2* can take it back__
+[left 38]
+image jack 1:1 w=470
+[right]
+cap @g0 The common law
 list plain
-- @l4 Both sellers want to revoke // on __@l4b April 15__
-- @l5 Can they take the offer back // before Bear Co. accepts?
+- @g1 You can __@g1b* take an offer back__ // until somebody accepts it
+- @g2 Even if you promised // __@g2b=yellow to keep it open__
+- @g3 Unless they __@g3b* paid for that__: // an __@g3c option__
 --- @tim
-# Common law revokes now; UCC holds __@ti3* three months__
+# The seller of the bins __@ti3=yellow can't__
 timeline pad=40 0..16
-- @t1 1 w=240 __@t1b March 1__ ;; Signed quote
-- @t2 6 w=260 __@t2b April 15__ ;; Revoke?
-- @t3 11 w=260 __@t3b June 1__ ;; 3-month UCC cap
-- @t4 15 w=240 July 1 ;; 4 months
-- @s1 span row=2 gray 1..15 Common law: revocable anytime ($0 paid)
-- @s2 span row=1 green 1..11 __@s2b* UCC firm offer: firm to June 1__
---- @frm
-# Three ingredients of a __@ti3b* UCC firm offer__
-cards h=210
-- @r1 ![warehouse] __@r1b* Merchant__ ;; Must be a merchant // offering goods
-- @r2 ![signing] __@r2b* Signed writing__ ;; Signed by // the merchant
-- @r3 ![hourglass] __@r3b* Assurance__ ;; Promises to hold open // (capped at __@r3c 3 months__)
+- @t1 1 w=240 __@t1b March 1__ ;; The quote
+- @t2 6 w=260 __@t2b April 15__ ;; Too early
+- @t3 11 w=260 __@t3b June 1__ ;; 3 months
+- @t4 15 w=240 __@t4b=yellow July 1__ ;; 4 months
+- @s1 span green 1..11 __@s1b* A firm offer__
+text @s2 A __@s2b* merchant__ signed it, // so __@s3b nothing has to be paid__
 --- @opn
-# What if the signed deal __@ti4 leaves out the price__?
-buckets h=190
+# What if the deal __@ti4=yellow leaves out the price__?
+buckets h=200
 - @o1 ![torn-contract] __@o1b* Common law__
-  - @o2 Essential terms must be definite
-  - @o3 Blank price: __@o3b=yellow* no contract__
-- @o4 ![scale] __@o4b* UCC Article 2__
-  - @o5 Gap-fillers supply price at delivery
-  - @o6 Only __@o6b* quantity__ must be stated
+  - @o2 The price is a main term
+  - @o3 Usually, __@o3b=yellow no contract__
+- @o4 ![contract] __@o4b* Article 2__
+  - @o5 It fills in __@o5b* a reasonable price__
+  - @o6 But it needs __@o6b* the quantity__
 ```
 
-Now put two $20,000 contracts for Bear Co. [ti1] side by side. [d1] [d1b] Grizzly Painting Inc. will paint Bear Co.'s warehouse for [d1c] $20,000: services, common law. [d2] [d2b] Kodiak Corp., a merchant, will sell 1,000 storage bins at $20 each, also [d2c] $20,000: goods, UCC. [let] On March 1, both send Bear Co. a [ti2] signed quote [l1] for [l1b] $20,000, [l2] held open until [l2b] July 1, four months away, [l3] with [l3b] zero paid. [l4] On [l4b] April 15, costs spike and both try to revoke. [l5] Can they? [tim] Check the calendar. [t1] [t1b] March 1 to July 1 is four months. [s1] Under common law, Grizzly Painting can revoke on [t2] [t2b] April 15, because Bear Co. paid nothing for an option. [s2] Under the UCC, Kodiak's promise holds without payment, [t3] [s2b] capped at [ti3] three months [t3b] to June 1. [t4] Only after June 1 can Kodiak revoke the fourth month. [frm] Remember the three ingredients of a [ti3b] UCC firm offer: [r1] a [r1b] merchant, [r2] a [r2b] signed writing, [r3] and an [r3b] assurance to stay open, never beyond [r3c] three months without consideration. [opn] What if both signed deals [ti4] left the price blank? [o1] Under [o1b] common law, [o2] essential terms must be definite, [o3] so a blank price means [o3b] no contract. [o4] Under [o4b] the UCC, [o5] gap-fillers supply a reasonable price at delivery; [o6] only [o6b] quantity is required, with output and requirements contracts as the exception.
+Back to our two deals. On March 1, both companies send Bear Co. [ti1] a signed quote [l1] for [l1b] $20,000. [l2] Each one says that it's [l2b] good until July 1, [l3] and Bear Co. pays [l3b] nothing for that promise. [l4] On [l4b] April 15, costs go up, and both want to [l5] take it back. [gr] The painter [ti2] can. [g0] Under the common law, [g1] you can [g1b] take an offer back until somebody accepts it. [g2] That's true even if you promised [g2b] to keep it open, [g3] unless they [g3b] paid you for that, which is called [g3c] an option. [tim] But the seller of the bins [ti3] can't. [s2] It's [s2b] a merchant, which means that it deals in these goods, and it signed. So [s1] this is [s1b] a firm offer, and [s3b] nothing has to be paid for it. [t1] But it only holds for three months, from [t1b] March 1 [t3] to [t3b] June 1. [t2] So [t2b] April 15 is too early to take it back. [t4] And it isn't firm until [t4b] July 1, whatever the quote says. [opn] And what if a deal [ti4] leaves out the price? [o1] Under [o1b] the common law, [o2] that's one of the main terms, [o3] so there's usually [o3b] no contract. [o4] [o4b] Article 2 [o5] fills in [o5b] a reasonable price, at the time of delivery. [o6] But it needs [o6b] the quantity.
 
-## Saying yes with a new term (forms)
+## Yes, and one more line (forms)
 
 ```screen
-# Bear Co. accepts and __@ti1 adds one line__
-[left 46]
-doc The offer ;; March 1
-- @f1 Price | $20,000
-- @f2 Standard terms | Yes
+# Bear Co. says yes, and __@ti1=yellow adds a line__
+[left 38]
+image letter 1:1 w=480
 [right]
-doc Bear Co.'s reply ;; March 20
-- @f3 We accept | $20,000
-- (hl@f4b) @f4 Added | Arrive by 8 a.m.
+doc Bear Co.'s answer ;; To both, on March 20
+- @f1 We accept your quote | $20,000
+- (hl@f2b) @f2 Please come before | 8 a.m.
 --- @mir
-# __@ti2* Mirror image__ versus __@ti2b* battle of the forms__
-buckets h=200
-- @m1 ![builder] __@m1b* Common law (painting)__
-  - @m2 Acceptance must match exactly
-  - @m3 Added line is a __@m3b=yellow* counteroffer__
-  - @m4 __@m4b=yellow No contract__ yet
-- @m5 ![packages] __@m5b* UCC Article 2 (bins)__
-  - @m6 Definite yes __@m6b* forms a contract__
-  - @m7 Between merchants, minor term joins // unless an exception blocks it
---- @cnd
-# Between merchants, __@ti3 three rules__ keep a term out
-list ticks
-- (x@x1) @x1 Offer __@x1b=yellow expressly limited__ acceptance to its own terms
-- (x@x2) @x2 Added term __@x2b=yellow* materially alters__ the deal (like dropping warranties)
-- (x@x3) @x3 Offeror __@x3b=yellow objects__ within a reasonable time
---- @non
-# Watch two __@ti4 common-sense limits__ under the UCC
-buckets h=200
-- @n1 ![owner] __@n1b* Either side not a merchant__
-  - @n2 A contract still forms
-  - @n3 Added term is only a __@n3b=yellow proposal__ // (needs agreement)
-- @n4 ![torn-contract] __@n4b* Conditional acceptance__
-  - @n5 "We accept __@n5b=yellow only if__ you // agree to our terms"
-  - @n6 Counteroffer, __@n6b=yellow no contract__ yet
+# Is there __@ti2 a contract__?
+buckets h=210
+- @m1 ![jack] __@m1b* The painting__
+  - @m2 A yes has to __@m2b match exactly__: // the __@m2c* mirror image rule__
+  - @m3 So this is __@m3b=yellow a counteroffer__: // no contract yet
+- @m4 ![packages] __@m4b* The bins__
+  - @m5 A clear yes __@m5b* makes a contract__, // even with a new line in it
+--- @nw
+# Does the new line __@ti3 become part of the deal__?
+fork
+- @x1 Are both sides __@x1b merchants__? | @x1c No > It's only __@x1d=yellow a proposal__
+- @x2 Is it __@x2b a big change__? | @x2c Yes > It __@x2d=yellow stays out__
+- @x3 Did the other side __@x3b rule it out__? | @x3c Yes > It __@x3d=yellow stays out__
+- @x4 (end) __@x4b* It's in__: come before 8 a.m.
 ```
 
-On March 20, Bear Co. writes back to both quotes. [f1] [f2] Both were $20,000. [f3] Bear Co. replies, "We accept," [f4] and [ti1] adds one line: [f4b] arrive by 8 in the morning. [mir] Here the two laws split cleanly: [ti2] mirror image versus [ti2b] battle of the forms. [m1] Under [m1b] common law for painting, [m2] acceptance must match the offer exactly. [m3] Adding 8 a.m. turns the reply into a [m3b] counteroffer rejecting the offer, [m4] so [m4b] no contract exists yet. [m5] Under [m5b] the UCC for bins, [m6] Bear Co.'s definite yes [m6b] forms a contract at once. [m7] Because both sides are merchants and 8 a.m. is minor, it joins the deal unless blocked. [cnd] Between merchants, [ti3] three rules keep an added term out: [x1] the offer [x1b] expressly limited terms, [x2] the term [x2b] materially alters the deal like disclaiming warranties, [x3] or the offeror [x3b] objects in a reasonable time. [non] Watch [ti4] two more limits. [n1] If [n1b] either side is not a merchant, [n2] a contract still forms, [n3] but the added term is only a [n3b] proposal. [n4] And a [n4b] conditional reply saying [n5] [n5b] "only if you agree to our terms" [n6] is a counteroffer with [n6b] no contract yet.
+Now say that nobody takes anything back. On March 20, Bear Co. writes to both of them. [f1] It accepts, [f2] and it [ti1] adds a line: please come [f2b] before 8 a.m. [mir] Is there [ti2] a contract now? [m1] For [m1b] the painting, no. [m2] Under the common law, a yes has to [m2b] match the offer exactly. That's [m2c] the mirror image rule. [m3] This one doesn't match, so it's [m3b] a counteroffer, and there's no contract yet. [m4] For [m4b] the bins, yes. [m5] Under Article 2, a clear yes [m5b] makes a contract, even with a new line in it. [nw] But does that line [ti3] become part of the deal? [x1] First, are both sides [x1b] merchants? [x1c] If not, it's only [x1d] a proposal. [x2] Is it [x2b] a big change, such as taking away a warranty? [x2c] Then it [x2d] stays out. [x3] And did the other side [x3b] rule it out, in the offer, or soon after hearing of it? [x3c] Then it [x3d] stays out, too. [x4] If it's none of those, [x4b] it's in. So the bins have to come before 8 a.m.
 
-## Raising the price halfway through (modify)
+## Paying more for the same thing (modify)
 
 ```screen
-# Costs rise, so both sides agree to __@ti1 $24,000__
+# Both want __@ti1 $24,000__ now
 [left 38]
 image scale 1:1 w=480
 [right]
 list plain
-- @p1 Original price on both deals: // __@p1b $20,000__
-- @p2 Paint and plastic costs jump mid-job
-- @p3 Bear Co. agrees in good faith // to pay __@p3b $24,000__ on both deals
-- @p4 Neither seller adds any // __@p4b=yellow extra work or extra bins__
-big @p5 Bear Co. later pays only $20,000: // __@p5b who collects $4,000?__
+- @p1 Paint and plastic __@p1b cost more__
+- @p2 Bear Co. __@p2b agrees to pay more__
+- @p3 But it gets __@p3b=yellow nothing more__ for that
+big @p4 Who can collect // __@p4b the extra $4,000__?
 --- @mod
-# Preexisting duty versus __@ti2* good-faith modification__
-stack @b1 max=24000 Common law: Grizzly Painting Inc.
-- @b2 gray 20000 __@b2b $20,000__ ;; Enforceable
-- @b3 (hatch) 4000 __@b3b=yellow $4,000__ ;; No new consideration
-stack @b4 max=24000 UCC Article 2: Kodiak Corp.
-- @b5 green 24000 __@b5b* $24,000__ ;; Enforceable in good faith
---- @sof
-# Two traps on __@ti3 contract modifications__
-buckets h=190
-- @u1 ![builder] __@u1b* Common law trap__
-  - @u2 Even a __@u2b=yellow signed writing__ does not // cure missing consideration
-  - @u3 Adding new work (painting the trim) // supplies consideration
-- @u4 ![contract] __@u4b* UCC trap__
-  - @u5 Needs __@u5b* good faith__, not coercion
-  - @u6 Modified deal of __@u6b* $500 or more__ // still needs a writing
-```
-
-Now both contracts are under way, and material costs jump. [p1] Both started at [p1b] $20,000. [p2] [p3] Bear Co. agrees in good faith to raise both prices to [ti1] [p3b] $24,000, [p4] with [p4b] no extra work and no extra bins. [p5] Later, Bear Co. pays only $20,000 on each. [p5b] Who collects the extra $4,000? [mod] Compare the two stacks. [b1] Under common law's preexisting duty rule, Grizzly Painting already owed the paint job for [b2] [b2b] $20,000. [b3] Without new consideration, the [b3b] $4,000 raise is unenforceable. [b4] Under the UCC, [ti2] a good-faith modification needs no new consideration, [b5] so Kodiak Corp. enforces the full [b5b] $24,000. [sof] Watch two traps on [ti3] modifications. [u1] Under [u1b] common law, [u2] even a [u2b] signed writing fails without consideration; [u3] the painter must add a new duty, like extra trim. [u4] Under [u4b] the UCC, [u5] the raise must be in [u5b] good faith, [u6] and because $24,000 is [u6b] $500 or more, the modified deal still needs a writing.
-
-## When a writing is needed (writing)
-
-```screen
-# Both $20,000 deals are made __@ti1 by phone__
-table Four-month deal, no writing | Statute of Frauds | Enforceable?
-- @w1 Grizzly Painting Inc. ($20,000) | Can finish within 1 year | @w1b! __@w1c* Yes__
-- @w2 Kodiak Corp. ($20,000 bins) | UCC goods ($500 or more) | @w2b! __@w2c=yellow* No__
-text @w3 Price never triggers a writing for __@w3b services__; only the 1-year rule does
---- @swp
-# Without a signature, UCC checks __@ti2* SWAP__
-cards h=180
-- @s1 ![packages] __@s1b* Specially // made__ ;; Not suited for // other buyers
-- @s2 ![invoice] __@s2b* Written // confirmation__ ;; Between merchants, // 10 days to object
-- @s3 ![gavel] __@s3b* Court // admission__ ;; Admitted in // testimony
-- @s4 ![delivery-truck] __@s4b* Part // performance__ ;; Paid for or // accepted only
---- @cnf
-# How the __@ti2b* 10-day merchant confirmation__ works
-timeline pad=40 0..16
-- @c1 1 w=260 __@c1b March 1__ ;; Phone order for // 1,000 bins ($20,000)
-- @c2 5 w=280 __@c2b March 2__ ;; Kodiak Corp. sends // signed email
-- @c3 14 w=280 __@c3b March 12__ ;; 10 days pass, // no objection
-- @c4 span green 5..14 __@c4b* Bear Co. is bound__ without signing
---- @par
-# Parol evidence is wider under __@ti3 the UCC__
-buckets h=200
-- @r1 ![contract] __@r1b* Common law__
-  - @r2 Complete final writing bars prior // promises that contradict or add
-  - @r3 Allows fraud, ambiguity, or // later modifications
-- @r4 ![warehouse] __@r4b* UCC Article 2__
-  - @r5 Still cannot contradict the writing
-  - @r6 Always allows __@r6b* course of performance, // dealing, and usage of trade__
-```
-
-Suppose both $20,000 deals were agreed [ti1] by phone, with nothing signed, to finish in four months. [w1] Grizzly Painting's service deal can finish within one year, so under common law, [w1b] [w1c] yes, no writing is needed. [w3] Dollar size never triggers the Statute of Frauds for [w3b] services, only the one-year rule does. [w2] Kodiak Corp.'s bins are goods of $500 or more, so under the UCC, [w2b] [w2c] no, an oral deal is unenforceable unless an exception fits. [swp] Those four UCC exceptions spell [ti2] {SWAP|swap}. [s1] [s1b] Specially made goods once work starts. [s2] A [s2b] written confirmation between merchants. [s3] A [s3b] court admission. [s4] Or [s4b] part performance, up to what is paid for or accepted. [cnf] Trace the [ti2b] 10-day merchant confirmation rule. [c1] [c1b] March 1: phone order for $20,000 of bins. [c2] [c2b] March 2: Kodiak sends a signed confirming email. [c3] By [c3b] March 12, Bear Co. has not objected in writing, [c4] so [c4b] Bear Co. is bound even without its signature. [par] Once written, parol evidence runs wider under [ti3] the UCC. [r1] [r1b] Common law [r2] bars prior terms that contradict or add to a complete writing, [r3] allowing fraud, ambiguity, or later edits. [r4] [r4b] The UCC [r5] bars contradictions too, [r6] yet always lets in [r6b] course of performance, course of dealing, and usage of trade.
-
-## A small mistake at the finish (perform)
-
-```screen
-# Both finish with a __@ti1 $1,000 honest mistake__
+# Only __@ti2* the seller of the bins__
+stack @b1 max=24000 The painting, under the common law
+- @b2 gray 20000 __@b2b $20,000__ ;; Owed
+- @b3 (hatch) 4000 __@b3b=yellow $4,000__ ;; Not owed
+stack @b4 max=24000 The bins, under Article 2
+- @b5 green 24000 __@b5b* $24,000__ ;; Owed
+--- @fix
+# Why __@ti3 not the painter__?
 [left 38]
-image delivery-truck 1:1 w=480
+image jack 1:1 w=470
 [right]
 list plain
-- @e1 Grizzly Painting Inc. uses a slightly // off shade on one trim wall (__@e1b $1,000__ to fix)
-- @e2 Kodiak Corp. delivers 50 bins // in the wrong color (__@e2b $1,000__ value)
-- @e3 Can Bear Co. __@e3b reject the whole job__ // and pay nothing?
+- @y1 It __@y1b=yellow already had to__ paint the store: // the __@y1c* preexisting duty rule__
+- @y2 __@y2b=yellow A signature__ does not help
+- @y3 Painting __@y3b* the back door, too__, would: // that is __@y3c new consideration__
+--- @gf
+# Article 2 asks for __@ti4* good faith__
+[left 38]
+image radar 1:1 w=470
+[right]
+list plain
+- @r1 1966: a company called Loral // makes radar sets __@r1b for the Navy__
+- @r2 Its supplier of gears stops, // until Loral __@r2b=yellow agrees to pay more__
+- @r3 __@r3b Nobody else__ can deliver in time
+--- @dur
+# The court called it __@r4b=yellow duress__
+[left 38]
+image courthouse 1:1 w=480
+[right]
+big @r5 Loral could __@r5b* get the extra back__
+list ticks
+- (v@r6) @r6 Costs that __@r6a really went up__
+- (x@r7) @r7 __@r6b=yellow A threat__
+small Austin Instrument v. Loral, // New York's highest court, 1971
+--- @wr
+# And a big change needs __@ti5* a writing__
+[left 38]
+image signing 1:1 w=480
+[right]
+big @v1 Is the new price __@v1b* $500 or more__?
+list plain
+- @v2 Then the change // has to be __@v2b in writing__
+- @v3 Here, it is __@v3b $24,000__
+```
+
+Say that the painter agrees in the end, so both deals are on. [p1] Then paint and plastic start to [p1b] cost more, so both companies ask for [ti1] $24,000, [p2] and Bear Co. [p2b] agrees. [p3] But it gets [p3b] nothing more for that. [p4] So who can collect [p4b] the extra $4,000? [mod] Only [ti2] the seller of the bins. [b1] For the painting, [b2] Bear Co. owes [b2b] $20,000, [b3] and the other [b3b] $4,000 isn't owed. [b4] For the bins, [b5] it owes all [b5b] $24,000, because under Article 2, a change needs no new consideration. [fix] And why [ti3] not the painter? [y1] Because it [y1b] already had to paint the store. So it gives nothing for the extra money. That's [y1c] the preexisting duty rule. [y2] [y2b] A signature doesn't help. [y3] But if it also paints [y3b] the back door, that's something new, [y3c] new consideration, and then the higher price counts. [gf] Article 2 asks for something else: [ti4] good faith. [r1] In 1966, a company called Loral was making radar sets [r1b] for the Navy. [r2] Its supplier of gears stopped sending them, until Loral [r2b] agreed to pay more. [r3] [r3b] Nobody else could deliver in time, so it did. [dur] In 1971, New York's highest court called that [r4b] duress, which means that a threat made Loral agree. [r5] So Loral could [r5b] get the extra back. [r6] Asking for more because costs [r6a] really went up is fine. [r7] Asking with [r6b] a threat isn't. [wr] And one more thing: a big change needs [ti5] a writing. [v1] If the new price is [v1b] $500 or more, [v2] the change has to be [v2b] in writing. [v3] Here, it's [v3b] $24,000, so get it signed.
+
+## A deal on the phone (writing)
+
+```screen
+# Nobody signed anything. __@ti1 Is it binding__?
+table Agreed on the phone | What counts | Binding?
+- @w1 The painting, done in 2 months | @w1a __@w1b Over a year?__ No | @w1c __@w1d* Yes__
+- @w2 The bins, for $20,000 | @w2a __@w2b $500 or more?__ Yes | @w2c __@w2d=yellow* No__
+text @w3 This is the __@w3b* statute of frauds__
+--- @ex
+# For goods, there are __@ti2 four ways around it__
+cards h=200
+- @s1 ![chair-factory] __@s1b* Made specially__ ;; Nobody else // wants them
+- @s2 ![letter] __@s2b* Confirmed__ ;; No objection // in 10 days
+- @s3 ![judge] __@s3b* Admitted__ ;; In court
+- @s4 ![cash] __@s4b* Paid for__ ;; Or accepted
+```
+
+Now say that both deals were made on the phone, and nobody signed anything. [ti1] Are they binding? [w3] That's up to [w3b] the statute of frauds, which says which contracts need a writing. [w1] For a service, the price doesn't matter. [w1a] It needs a writing only if it can't be done [w1b] within a year. This job takes two months, [w1c] so [w1d] yes, it's binding. [w2] For goods, the price is what matters. [w2a] At [w2b] $500 or more, they need a writing, [w2c] so the bins are [w2d] not binding. [ex] But for goods, there are [ti2] four ways around it. [s1] They were [s1b] made specially for this buyer, and nobody else wants them. [s2] One merchant [s2b] confirmed the deal to another in writing, and heard no objection in 10 days. [s3] The other side [s3b] admits the deal in court. [s4] Or the goods were [s4b] paid for, or accepted.
+
+## A small mistake at the end (perform)
+
+```screen
+# Both make __@ti1 a $1,000 mistake__
+buckets h=220
+- @e1 ![jack] __@e1b The painter__
+  - @e2 One wall is in the wrong green: // __@e2b $1,000__ to fix
+- @e3 ![packages] __@e3b The seller of the bins__
+  - @e4 50 of 1,000 are the wrong color: // 50 at $20 is __@e4b $1,000__
 --- @sub
-# Common law: __@ti2* substantial performance__
-bridge h=410 $
-- @b1 (start) Painting contract | ((@b1b=black 20,000))
-- @b2 Minor trim defect | ((@b2b -1,000))
-- @b3 (total) Bear Co. still owes | ((@b3b 19,000))
-text @b4 Bear Co. __@b4b=yellow cannot reject__ a substantially performed service contract
+# The painting: __@ti2* substantial performance__
+bridge h=390 $
+- @c1 (start) The price | ((@c1b=black 20,000))
+- @c2 To fix the wall | ((@c2b=black -1,000))
+- @c3 (total) Bear Co. owes | ((@c3b 19,000))
+text @c4 It __@c4b=yellow can't refuse__ the whole job
 --- @per
-# UCC Article 2: __@ti3* perfect tender__
-svg h=380
-<trail y="190" stops="p1 220, p2 760, p3 1300" />
-<g data-at="p1"><icon name="package" x="220" y="96" size="60" /><text x="220" y="246" text-anchor="middle" class="sm">50 wrong</text><text x="220" y="288" text-anchor="middle" class="sm" hl="p1b">bins arrive</text></g>
-<g data-at="p2"><icon name="undo-2" x="760" y="96" size="60" /><text x="760" y="246" text-anchor="middle" class="sm" hl="p2b*">Bear Co. may</text><text x="760" y="288" text-anchor="middle" class="sm">reject all or part</text></g>
-<g data-at="p3"><icon name="clock" x="1300" y="96" size="60" /><text x="1300" y="246" text-anchor="middle" class="sm" hl="p3b*">Right to cure</text><text x="1300" y="288" text-anchor="middle" class="sm">before due date</text></g>
---- @ins
-# One exception: __@ti3b* installment contracts__
-[left 38]
-image calendar 1:1 w=460
-[right]
-list plain
-- @i1 Goods delivered in __@i1b separate lots__ // (such as monthly shipments)
-- @i2 A tiny flaw __@i2b=yellow does not let__ // the buyer reject automatically
-- @i3 Buyer may reject only if the defect // __@i3b* substantially impairs__ the lot's value
+# The bins: __@ti3* perfect tender__
+table Bear Co. can... | It pays
+- @i1 __@i1b* Send them all back__ | @i1c __@i1d $0__
+- @i2 __@i2b* Keep them all__ | @i2c __@i2d $20,000__, less its damages
+- @i3 __@i3b* Keep the 950__ that are right | @i3c 950 at $20 = __@i3d $19,000__
+text @i4 If the bins were not due yet, the seller can __@i4b* cure__
 --- @lim
-# How long to sue under __@ti4 the UCC__?
+# How long can you __@ti4 wait to sue__?
 [left 38]
 image hourglass 1:1 w=460
 [right]
-big @l1 __@l1b* 4 years__ from the breach
+big @j1 For goods, __@j1b* 4 years__
 list plain
-- @l2 For warranties, breach happens // __@l2b* on delivery__, not discovery
-- @l3 Parties may shorten to __@l3b* 1 year__
-- @l4 They may __@l4b=yellow never lengthen__ it
+- @j2 With a warranty, usually // from __@j2b* the delivery__
+- @j3 The contract can say less, // but __@j3b at least 1 year__
+- @j4 It __@j4b=yellow can't say more__
+- @j5 For services, __@j5b each state__ has its own limit
 ```
 
-Jump to the finish line. Both contracts end on time, each with an honest [ti1] $1,000 mistake. [e1] Grizzly Painting used a slightly off shade on one trim wall, [e1b] $1,000 to redo. [e2] Kodiak Corp. sent 950 blue bins and 50 green ones, [e2b] $1,000 worth. [e3] Can Bear Co. [e3b] reject the whole job? [sub] Under common law, no: [ti2] substantial performance. [b1] Start with [b1b] $20,000, [b2] deduct [b2b] $1,000 for the minor defect, [b3] and Bear Co. still owes [b3b] $19,000. [b4] A small good-faith slip allows damages, [b4b] not rejection. [per] Under the UCC, the rule flips to [ti3] perfect tender. [p1] When 50 wrong [p1b] bins arrive, [p2] [p2b] Bear Co. may reject all 1,000, keep all, or keep the 950 blue bins and reject the 50 green ones. [p3] Kodiak still gets a [p3b] right to cure before the delivery due date. [ins] Watch one exception: [ti3b] installment contracts. [i1] When goods arrive in [i1b] separate monthly lots, [i2] a tiny flaw [i2b] does not justify rejection. [i3] The buyer can reject a lot only if the defect [i3b] substantially impairs its value. [lim] One last UCC clock: how long to sue? [l1] [ti4] [l1b] Four years from breach, [l2] starting [l2b] on delivery for warranties. [l3] Parties may shorten it to [l3b] one year, [l4] and can [l4b] never lengthen it.
+Both finish, and both make an honest [ti1] $1,000 mistake. [e1] [e1b] The painter [e2] uses the wrong green on one wall, and it costs [e2b] $1,000 to fix. [e3] [e3b] The seller of the bins [e4] sends 50 in the wrong color. At $20 each, that's [e4b] $1,000, too. [sub] For the painting, [ti2] substantial performance is enough, which means nearly all of it, done honestly. [c4] So Bear Co. [c4b] can't refuse the whole job. [c1] It owes the [c1b] $20,000, [c2] less [c2b] $1,000 for the wall, [c3] so [c3b] $19,000. [per] For goods, the rule is [ti3] perfect tender: they have to be exactly right. So with even one wrong bin, Bear Co. has three choices. [i1] It can [i1b] send them all back, [i1c] and pay [i1d] nothing. [i2] It can [i2b] keep them all, [i2c] and pay [i2d] $20,000, less its damages. [i3] Or it can [i3b] keep the 950 that are right, [i3c] and pay [i3d] $19,000. [i4] But if the bins weren't due yet, the seller gets time to [i4b] cure, which means to bring the right ones. [lim] And how long can you [ti4] wait to sue? [j1] For goods, it's [j1b] four years from the breach. [j2] With a warranty, that's usually from [j2b] the delivery, even if you find the problem later. [j3] The contract can say less, but [j3b] at least one year. [j4] And it [j4b] can't say more. [j5] For services, [j5b] each state has its own limit.
 
-## When merchant status matters (merchants)
+## Do you have to be a merchant? (merchants)
 
 ```screen
-# Who counts as a __@ti0* UCC merchant__?
-buckets h=200
-- @u1 ![packages] __@u1b* Deals in the goods__
-  - @u2 Regularly buys or sells // goods of that kind
-- @u3 ![audit] __@u3b* Special knowledge__
-  - @u4 Holds out skill in the goods // or business practices involved
+# Article 2 covers __@ti1* every sale of goods__
+[left 38]
+image living-room 1:1 w=480
+[right]
+list plain
+- @n1 You sell __@n1b your old couch__ to a neighbor
+- @n2 __@n2b=yellow Neither of you__ is a merchant
+big @n3 It is __@n3b* still Article 2__
 --- @mch
-# Article 2 covers __@ti1 every sale of goods__
-table Special UCC rule | Merchant only?
-- @m1 Firm offer without consideration | __@m1b* Yes__
-- @m2 Added acceptance terms join automatically | __@m2b* Yes__ (both merchants)
-- @m3 Written confirmation beats Statute of Frauds | __@m3b* Yes__ (both merchants)
-- @m4 Implied warranty of merchantability | __@m4b* Yes__ (merchant seller)
-text @m5 Everything else in Article 2 applies to __@m5b non-merchants too__
+# Only __@ti2 four rules__ ask for a merchant
+table The rule | Who has to be one?
+- @m1 A firm offer | @m1a __@m1b* The one who makes it__
+- @m2 A new line that gets in | @m2a __@m2b* Both__
+- @m3 A confirmation that nobody answers | @m3a __@m3b* Both__
+- @m4 The warranty of merchantability | @m4a __@m4b* The seller__
 --- @van
-# One company can wear __@ti2 two hats__
-cards h=240
-- @v1 ![packages] __@v1b Kodiak Corp. sells bins__ ;; Deals in bins: // __@v1c* merchant__
-- @v2 ![van] __@v2b Kodiak Corp. sells its old van__ ;; Does not deal in vans: // __@v2c=yellow* non-merchant__
+# One company can be __@ti3 both__
+cards h=250
+- @v1 ![packages] __@v1b It sells bins__ ;; Its business: // __@v1c* a merchant__
+- @v2 ![truck-sale] __@v2b It sells its old truck__ ;; Not its business: // __@v2c=yellow not a merchant__
 ```
 
-Clear away one last trap: students often think UCC Article 2 applies only to merchants. First, who is a [ti0] merchant? [u1] Someone who [u1b] deals in goods [u2] of that kind, [u3] or holds out [u3b] special knowledge or skill [u4] in those goods or practices. [mch] Yet Article 2 covers [ti1] every sale of goods, consumer or business. Only four special rules require a merchant. [m1] The firm offer rule: [m1b] merchant offeror. [m2] Added acceptance terms joining automatically: [m2b] both merchants. [m3] The 10-day written confirmation exception: [m3b] both merchants. [m4] And the implied warranty of merchantability: [m4b] merchant seller. [m5] Everything else, including good-faith modifications and perfect tender, covers [m5b] non-merchants too. [van] Remember one business can wear [ti2] two hats. [v1] When [v1b] Kodiak Corp. sells bins, it is a [v1c] merchant. [v2] When [v2b] Kodiak Corp. sells its old delivery van, it does not deal in vehicles, so for that sale it is a [v2c] non-merchant.
+So do you have to be a merchant, for Article 2? No. It covers [ti1] every sale of goods. [n1] Say that you sell [n1b] your old couch to a neighbor. [n2] [n2b] Neither of you is a merchant, [n3] and it's [n3b] still Article 2. [mch] But [ti2] four of its rules ask for one. [m1] For a firm offer, [m1a] it's [m1b] the one who makes it. [m2] For a new line that gets into the deal, [m2a] it's [m2b] both. [m3] For a confirmation that nobody answers, [m3a] it's [m3b] both again. [m4] And for the warranty of merchantability, which says that the goods are fit for normal use, [m4a] it's [m4b] the seller. [van] And one company can be [ti3] both. [v1] When Kodiak [v1b] sells bins, that's its business, so it's [v1c] a merchant. [v2] When it [v2b] sells its old truck, it isn't, because [v2c] trucks aren't its business.
 
-## Common law vs. UCC, on one screen (recap)
+## Two sets of rules, on one screen (recap)
 
 ```screen
-# Six rules that flip from __@ti1 services to goods__
-recap
-- @r1 :layers: Mixed deals | __@r1b* Predominant purpose__ (2022 keeps goods)
-- @r2 :calendar: Holding an offer | Option needs pay; UCC __@r2b* holds 3 months__
-- @r3 :files: Added term | Counteroffer vs. __@r3b* UCC contract__
-- @r4 :scale: Modification | Preexisting duty vs. __@r4b* UCC good faith__
-- @r5 :pencil: Writing needed | Over 1 year vs. __@r5b* $500+ goods (SWAP)__
-- @r6 :check: Minor defect | Pay less defect vs. __@r6b* perfect tender__
+# __@ti1 The common law__, or __@ti2* Article 2__?
+table | The common law | Article 2
+- @r1 What are you mainly paying for? | @r1a __@r1b* The work__ | @r1c __@r1d* The goods__
+- @r2 To keep an offer open | @r2a __@r2c Pay for it__ | @r2d __@r2b* A merchant signs__
+- @r3 A new line in the yes | @r3a __@r3c No contract yet__ | @r3d __@r3b* A contract__
+- @r4 A higher price | @r4a __@r4c Something new__ | @r4d __@r4b* Good faith__
+- @r5 Needs a writing | @r5a __@r5c Over a year__ | @r5d __@r5b* $500 or more__
+- @r6 A small mistake | @r6a __@r6c Pay, less the damage__ | @r6d __@r6b* Can send it back__
 ```
 
-Keep these six flips ready whenever a question shifts from [ti1] services to goods. [r1] Mixed deals follow the [r1b] predominant purpose test, with the 2022 rule keeping Article 2 warranties on the goods part. [r2] Common law needs an option payment to hold an offer open; a UCC merchant's firm offer [r2b] holds up to three months free. [r3] An added term makes a counteroffer under mirror image, yet still forms a [r3b] UCC contract. [r4] Raising the price needs new consideration under common law, and only [r4b] good faith under the UCC. [r5] Services trigger the Statute of Frauds over one year, while goods trigger it at [r5b] $500 or more unless {SWAP|swap} applies. [r6] And minor defects bring substantial performance for services, versus [r6b] perfect tender and the right to cure for goods.
+So here are [ti1] the common law and [ti2] Article 2, side by side. [r1] First, ask what you're mainly paying for: [r1a] [r1b] the work, [r1c] or [r1d] the goods. [r2] To keep an offer open, [r2a] the common law wants [r2c] you to pay for it. [r2d] For goods, [r2b] a merchant's signature is enough, for up to three months. [r3] A new line in the yes [r3a] means that there's [r3c] no contract yet, [r3d] but for goods, [r3b] there is one. [r4] A higher price [r4a] needs [r4c] something new, [r4d] but for goods, only [r4b] good faith. [r5] A writing is needed [r5a] for work that takes [r5c] over a year, [r5d] and for goods at [r5b] $500 or more. [r6] And after a small mistake, [r6a] you [r6c] pay for the work, less the damage. [r6d] But goods, [r6b] you can send back.
 
 ## Where to go next (outro)
 
-[links] Before you pick an answer on any contract question, label the deal first: goods or services. Half the traps disappear in that one step. [next] In the next video, we turn to secured transactions under UCC Article 9, where a lender locks in rights to a borrower's collateral.
+[links] So whenever you read about a deal, ask that one question first: is somebody buying work, or things? [next] In the next video, a company can't pay back its loan, and three people have signed for it. We'll see how much each one of them owes.

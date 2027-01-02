@@ -38,7 +38,7 @@ A flowchart is a drawing of [what] how a process works. [shp] Each shape is a st
 
 ```screen
 # Start with __@big a number that matters__
-table The number | The process that makes it
+table __@sig+0.2* Significant account__ | The process that makes it
 - @otc Sales and receivables | __@otc+1.6* Order to cash__
 - @ptp Purchases and payables | __@ptp+1.6* Purchase to pay__
 - @pay Wages | __@pay+0.6* Payroll__
@@ -56,7 +56,7 @@ list plain
 - @snd They __@snd+0.3=yellow sound fine__ when you read them
 ```
 
-You don't draw everything that a company does. You start with [big] a number that matters, and ask which process makes it. [otc] Sales and receivables come from order to cash. [ptp] Purchases and payables come from purchase to pay. [pay] Wages come from payroll. [cls] And one process touches every account, the close at the end of the year. That one matters in every audit. [svc] And if another company does part of the work, like a payroll service, [svc2] that part belongs in your drawing, too. [bbb] Our client is Black Bear Bikes. [sel] It sells bikes to bike shops, so sales is the number that we're after. [pgs] It gave us six pages that describe how it sells a bike. [snd] And they sound fine when you read them. So let's draw them.
+You don't draw everything that a company does. You start with [big] a number that matters, which auditors call [sig] a significant account, and ask which process makes it. [otc] Sales and receivables come from order to cash. [ptp] Purchases and payables come from purchase to pay. [pay] Wages come from payroll. [cls] And one process touches every account, the close at the end of the year. That one matters in every audit. [svc] And if another company does part of the work, like a payroll service, [svc2] that part belongs in your drawing, too. [bbb] Our client is Black Bear Bikes. [sel] It sells bikes to bike shops, so sales is the number that we're after. [pgs] It gave us six pages that describe how it sells a bike. [snd] And they sound fine when you read them. So let's draw them.
 
 ## The order comes in (draw)
 
@@ -255,7 +255,7 @@ cards h=230
 - @t3 ![gus] One person with // __@t3+0.8* the goods and the records__
 ```
 
-Now look at the whole thing for a few seconds. Does anything bother you? [h1] Look at the diamond. There's a "yes." [qn1] Where's the "no"? What happens when a shop is over its limit? [ask] We ask [an] Ana. [q1] "I let it through, and tell the owner later." [q2] So the bikes go to a shop that might never pay for them. [six] The six pages never mentioned that. The drawing made us ask. [h2] Now follow the shipping document. An arrow goes in, [qn2] and nothing comes out. [bxd] We ask Gus, and it goes in a box by the door. Rosa never sees it. Does that matter? [o12] A shop orders 12 bikes, at $900 each. [s10] The warehouse only has 10, so Gus ships 10. [b12] But Rosa bills from the order, so the bill says 12. [dif] That's $1,800 of sales, for two bikes that never left. [wk] And the hole is open all year. [one] One order is $1,800. [wk2] But if it happens once a week, that's [yrr] $93,600 by the end of the year, in sales that [nvr] never happened. [h3] The third hole isn't a shape. It's a name. Gus has [bks] the bikes, and Gus also [cnt] keeps the count of them. [mis] If a bike goes missing, [chg] the same person could change the count, [nob] and nobody else would know. That's a problem with [sod] segregation of duties. [thr] So on any chart, look for these three. [t1] A question with only one way out. [t2] A document that goes nowhere. [t3] And one person who has the goods, and the records of them.
+Now look at the whole thing for a few seconds. Does anything bother you? [h1] Look at the diamond. There's a "yes." [qn1] Where's the "no"? What happens when a shop is over its limit? [ask] We ask [an] Ana. [q1] "I let it through, and tell the owner later." [q2] So the bikes go to a shop that might never pay for them. [six] The six pages never mentioned that. The drawing made us ask. [h2] Now follow the shipping document. An arrow goes in, [qn2] and nothing comes out. None of the six pages says where it goes next. [bxd] We ask Gus, and it goes in a box by the door. Rosa never sees it. Does that matter? [o12] A shop orders 12 bikes, at $900 each. [s10] The warehouse only has 10, so Gus ships 10. [b12] But Rosa bills from the order, so the bill says 12. [dif] That's $1,800 of sales, for two bikes that never left. [wk] And the hole is open all year. [one] One order is $1,800. [wk2] But if it happens once a week, that's [yrr] $93,600 by the end of the year, in sales that [nvr] never happened. [h3] The third hole isn't a shape. It's a name. Gus has [bks] the bikes, and Gus also [cnt] keeps the count of them. [mis] If a bike goes missing, [chg] the same person could change the count, [nob] and nobody else would know. That's a problem with [sod] segregation of duties. [thr] So on any chart, look for these three. [t1] A question with only one way out. [t2] A document that goes nowhere. [t3] And one person who has the goods, and the records of them.
 
 ## What could go wrong? (wrong)
 

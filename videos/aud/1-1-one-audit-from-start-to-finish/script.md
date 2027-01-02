@@ -42,11 +42,11 @@ small @fee Walmart, Form 10-K for fiscal 2026, // and 2026 proxy statement
 --- @tim
 # EY signed __@ti4 41 days__ after the year ended
 logo walmart | ey
-timeline 0..60 pad=0
-- @tim year gray 0..60 2026
-- @jan 4 ^ w=340 __@jan+0.3 January 31__ ;; The year ends
-- @mar 45 ^ w=340 __@mar+0.3 March 13__ ;; EY signs its report
-- @d41 span green 4..45 41 days
+timeline 0..90 pad=0
+- @tim year gray 0..90 2026
+- @jan 31 ^ w=340 __@jan+0.3 January 31__ ;; The year ends
+- @mar 72 ^ w=340 __@mar+0.3 March 13__ ;; EY signs its report
+- @d41 span green 31..72 41 days
 text @long An audit starts __@long2* long before__ the year ends
 ```
 
@@ -77,9 +77,9 @@ buckets h=190
 --- @op
 # The whole audit leads to __@ti3 one sentence__
 doc Independent Auditor's Report ;; Opinion
-- @op "In our opinion, the accompanying financial statements
-- @fa __@fa=line present fairly__, __@mt=line in all material respects__, ... in accordance with
-- @gp __@gp=line accounting principles generally accepted__ in the United States..."
+- @op "In our opinion, the ... financial statements
+- @fa __@fa=line present fairly__, __@mt=line in all material respects__, ...
+- @gp in accordance with __@gp=line accounting principles generally accepted__..."
 --- @wds
 # Two words __@ti4 in that sentence__
 cards h=210
@@ -219,10 +219,10 @@ blocks 25 ;; Sale 1 | Sale 25
 - @all green 25
 list
 - (v@rel) @rel It works, so we can do __@rel2 fewer tests__ of sales later
-- (!@nev) @nev But for anything material, __@nev2=yellow* never none__
+- (!@nev) @nev But for __@mat anything material__, __@nev2=yellow* never none__
 ```
 
-[oct] In October, we look at how Bear Co. [ti1] catches its own mistakes. That's called [ic] internal control. [c1] When tents leave the warehouse, somebody fills out [c1b] a shipping paper. [c2] And without that paper, the computer [c2b] won't send the customer a bill. [c3] So with no shipment, there should be [c3b] no sale. [t25] Does it work? We pick [ti2] 25 sales, and look for the paper. [all] All 25 have one. [rel] So we can rely on that control, and do [rel2] fewer tests of sales later. [nev] But fewer never means [nev2] none. Any control can fail, so we always test the numbers themselves when they're material.
+[oct] In October, we look at how Bear Co. [ti1] catches its own mistakes. That's called [ic] internal control. [c1] When tents leave the warehouse, somebody fills out [c1b] a shipping paper. [c2] And without that paper, the computer [c2b] won't send the customer a bill. [c3] So with no shipment, there should be [c3b] no sale. [t25] Does it work? We pick [ti2] 25 sales, and look for the paper. [all] All 25 have one. [rel] So we can rely on that control, and do [rel2] fewer tests of sales later. [nev] But fewer never means [nev2] none. Any control can fail, so we always test the numbers themselves [mat] when they're material.
 
 ## Test the numbers (bal)
 
@@ -239,7 +239,7 @@ list plain
 --- @let
 # In January, we __@ti2 ask the customers__
 [left 52]
-doc Sun Bear Sporting ;; Reply to our letter, January 14
+doc __@sun Sun Bear Sporting__ ;; Reply to our letter, January 14
 - @s1 Your books say that we owe | ((@s1b=black $34,000))
 - @s2 40 tents we sent back in December | __@s2b (7,400)__
 - (total) @s3 What we really owe | ((@s3b $26,600))
@@ -259,7 +259,7 @@ list plain
 - @en Now we have evidence that is // __@suf* sufficient__ and __@ap* appropriate__
 ```
 
-On December 31st, Bear Co. [ti1] counts everything in its warehouse. [wa] They count, and [wa2] we watch. [so] And we count [so2] some of it ourselves. [on] By March, [on2] these tents will be gone. [let] In January, we [ti2] ask the customers what they owe. [con] That's called [con2] confirmation. We write to them, and they [ans] write back to us. This one is from a store called Sun Bear Sporting. [s1] Bear Co.'s books say that it owes [s1b] $34,000. [s2] But in December, the store sent back 40 tents, [s2b] and nobody took them off its bill. [s3] So it really owes [s3b] $26,600. [one] Now a good auditor asks, is it [ti3] only one mistake? [th] We check the other tents that came back, and find [th2] three more like it. [tw] In all, sales are [tw2] $21,000 too high. [fix] We tell management, and it [fix2] corrects the books. [en] Now we have our evidence. The exam says that it has to be [suf] sufficient, which means enough of it, [ap] and appropriate, which means the right kind.
+On December 31st, Bear Co. [ti1] counts everything in its warehouse. [wa] They count, and [wa2] we watch. [so] And we count [so2] some of it ourselves. [on] By March, [on2] these tents will be gone. [let] In January, we [ti2] ask the customers what they owe. [con] That's called [con2] confirmation. We write to them, and they [ans] write back to us. This one is from a store called [sun] Sun Bear Sporting. [s1] Bear Co.'s books say that it owes [s1b] $34,000. [s2] But in December, the store sent back 40 tents, [s2b] and nobody took them off its bill. [s3] So it really owes [s3b] $26,600. [one] Now a good auditor asks, is it [ti3] only one mistake? [th] We check the other tents that came back, and find [th2] three more like it. [tw] In all, sales are [tw2] $21,000 too high. [fix] We tell management, and it [fix2] corrects the books. [en] Now we have our evidence. The exam says that it has to be [suf] sufficient, which means enough of it, [ap] and appropriate, which means the right kind.
 
 ## Finish, and sign (sign)
 
@@ -284,16 +284,16 @@ list plain
 strip off
 # Most of the steps came __@ti3 before the year ended__
 timeline 0..8.2
-- @map 0 July ;; Accept
-- @map+0.5 2 September ;; Plan
-- @map+1 3.5 October ;; Test controls
-- @map+1.5 6 w=340 __@ye December 31__ ;; Watch the count
-- @map+2 8.2 ^ March 5 ;; Sign
+- @t1 0 w=200 __@t1 July__ ;; Accept
+- @t2 2 __@t2 September__ ;; Plan
+- @t3 3.5 __@t3 October__ ;; Test controls
+- @t4 6 w=340 __@t4 December 31__ ;; Watch the count
+- @t5 8.2 ^ __@t5 March 5__ ;; Sign
 - @ye span green 0..6 Before the year ends
-- @ye+0.6 span gray 6..8.2 Test balances
+- @aft span gray 6..8.2 Test balances
 ```
 
-Before [ti1] we sign, we ask three more questions. [l1] Did anything important [l1b] happen after December 31st? Those are called [l1c] subsequent events. [l2] Has management [l2b] put its answers in writing? It signs a letter that says, we gave you everything, and these statements are our job. That's [l2c] the representation letter. [l3] And when we look back at all of it, do we have [l3b] enough evidence? [mar] We do. So on March 5th, we sign the report, and the bank has it [ti2] in time. [un] It's an unmodified opinion, [cl] which most people call [cl2] a clean one. [fair] It says that the statements [fair2] present fairly, and it doesn't add a "but." [map] So here's the whole audit on one line. [ti3] Most of the steps came [ye] before the year ended. That's how an auditor can sign so soon after it.
+Before [ti1] we sign, we ask three more questions. [l1] Did anything important [l1b] happen after December 31st? Those are called [l1c] subsequent events. [l2] Has management [l2b] put its answers in writing? It signs a letter that says, we gave you everything, and these statements are our job. That's [l2c] the representation letter. [l3] And when we look back at all of it, do we have [l3b] enough evidence? [mar] We do. So on March 5th, we sign the report, and the bank has it [ti2] in time. [un] It's an unmodified opinion, [cl] which most people call [cl2] a clean one. [fair] It says that the statements [fair2] present fairly, and it doesn't add a "but." [map] So here's the whole audit on one line. [ti3] Most of the steps came [ye] before the year ended. That's how an auditor can sign [aft] so soon after it. [pause 0.8] We took the job in [t1] July, planned in [t2] September, and tested the controls in [t3] October. Then we watched the count on [t4] December 31st, tested the balances, and signed on [t5] March 5th.
 
 ## What if the evidence is gone? (stuck)
 
@@ -340,10 +340,10 @@ cards h=200
 - @o1 ![checklist] __@o1b A compliance audit__ ;; Did you follow // the law, or the terms // of a grant?
 - @o2 ![government] __@o2b A single audit__ ;; $1 million or more // of federal awards // in a year
 - @o3 ![piggybank] __@o3b A benefit plan audit__ ;; A retirement plan, // under ERISA
-small @o3 ERISA is the Employee Retirement Income Security Act
+small @er ERISA is the __@er+0.3 Employee Retirement Income Security Act__
 ```
 
-There are other kinds of audits, too. [int] Walmart gets an integrated audit, which means that it [ti1] has two opinions. [k1] One is on [k1b] the statements. [k2] And one is on [k2b] its internal control. The Sarbanes-Oxley Act asks for that at larger public companies. [oth] And here are [ti2] three more. [o1] A [o1b] compliance audit asks if somebody followed a law, or the terms of a grant. [o2] When a city or a charity spends $1 million or more of federal awards in a year, it needs [o2b] a single audit. [o3] And a company's retirement plan can need [o3b] an audit of its own.
+There are other kinds of audits, too. [int] Walmart gets an integrated audit, which means that it [ti1] has two opinions. [k1] One is on [k1b] the statements. [k2] And one is on [k2b] its internal control. The Sarbanes-Oxley Act asks for that at larger public companies. [oth] And here are [ti2] three more. [o1] A [o1b] compliance audit asks if somebody followed a law, or the terms of a grant. [o2] When a city or a charity spends $1 million or more of federal awards in a year, it needs [o2b] a single audit. [o3] And a company's retirement plan can need [o3b] an audit of its own. [pause 0.8] The law behind that one is called [er] ERISA, and it protects the people who are counting on the plan.
 
 ## One audit, start to finish (recap)
 

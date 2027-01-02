@@ -60,7 +60,7 @@ list plain
 --- @c0
 # Why is it __@c1 an operating lease__?
 stack max=100000 Truck 8 is worth $100,000
-- @c2 gray 84247 $84,247 ;; The payments, in today's money
+- @c2 gray 84247 $84,247 ;; The payments, in today's money: __@c2b 84%__
 - (mark) @c3 90000 90%
 text @c4 Panda Industries guarantees nothing, // so it meets __@c5* none of the five tests__
 --- @b0
@@ -72,7 +72,7 @@ text @b5 The exam calls it __@b6* a straight-line cost__
 text @b7 For truck 8, it is __@b8 the same as the rent__
 ```
 
-Panda Industries makes bamboo chairs, and it rents [a1] truck 8 [a2] from Kodiak Corporation for five years. [a3] The rent is [a3b] $20,000 at the end of each year. [a4] At 6%, those payments are worth [a4b] $84,247 today. [a6] The lease liability and the right-of-use asset [a6b] both start there. [c0] Why is this [c1] an operating lease? [c2] The payments are worth 84% of the truck, [c3] and the line is at 90%. It was a guarantee that took truck 7 over that line. [c4] For truck 8, Panda guarantees nothing. So the lease meets [c5] none of the five tests. [b0] Now find the cost. Take [b1] the whole rent, and spread it over the whole lease. [b3] That's $100,000, over [b2] five years, [b4] or $20,000 a year. [b5] The exam calls that [b6] a straight-line cost. [b7] For truck 8, it's [b8] the same as the rent, because the rent never changes.
+Panda Industries makes bamboo chairs, and it rents [a1] truck 8 [a2] from Kodiak Corporation for five years. [a3] The rent is [a3b] $20,000 at the end of each year. [a4] At 6%, those payments are worth [a4b] $84,247 today. [a6] The lease liability and the right-of-use asset [a6b] both start there. [c0] Why is this [c1] an operating lease? [c2] The payments are worth [c2b] 84% of the truck, [c3] and the line is at 90%. It was a guarantee that took truck 7 over that line. [c4] For truck 8, Panda guarantees nothing. So the lease meets [c5] none of the five tests. [b0] Now find the cost. Take [b1] the whole rent, and spread it over the whole lease. [b3] That's $100,000, over [b2] five years, [b4] or $20,000 a year. [b5] The exam calls that [b6] a straight-line cost. [b7] For truck 8, it's [b8] the same as the rent, because the rent never changes.
 
 ## The first year, in two entries (year1)
 
@@ -119,7 +119,7 @@ eq @fx2 $84,247 ÷ 5 = | @fx3 $16,849
 text @fx4 That is for __@fx5* a finance lease__
 text @fx6 Here, start with the cost: // __@fx7* $20,000 less the interest__
 --- @g0
-# One part shrinks, the other grows, __@g1* and the total stays__
+# One part shrinks, the other grows: __@g1* always $20,000__
 columns h=430 $ stacked
 - (legend) green Off the asset
 - (legend) gray Interest
@@ -131,14 +131,14 @@ columns h=430 $ stacked
 --- @s0
 # After five years, __@s1 both balances are zero__
 table tight At year-end | Interest | Off the asset | Cost | Liability and asset
-- @s2 Year 1 | $5,055 | $14,945 | $20,000 | $69,302
+- @s2 Year 1 | __@s2a $5,055__ | __@s2c $14,945__ | __@s2d $20,000__ | __@s2b $69,302__
 - @s3 Year 2 | 4,158 | 15,842 | 20,000 | 53,460
 - @s3+0.6 Year 3 | 3,208 | 16,792 | 20,000 | 36,668
 - @s3+1.2 Year 4 | 2,200 | 17,800 | 20,000 | 18,868
 - @s4 Year 5 | 1,132 | 18,868 | 20,000 | __@s5 0__
 ```
 
-Look at the order of that. In an operating lease, you fix the cost first, and [f1] the rest follows. [f2] The cost is $20,000, and the interest takes $5,055 of it. [f3] The other $14,945 comes off the asset. [f4] So the asset takes [f5] whatever the interest leaves. [fx] A common mistake is [fx1] dividing the asset by five. [fx2] $84,247, over five years, [fx3] is $16,849 a year. [fx4] That's right for [fx5] a finance lease. [fx6] For an operating lease, always start with the cost, [fx7] and take away the interest. [g0] Here are all five years. [g2] In Year 1, the interest is at its highest. [g3] Then Panda owes less each year, so the interest shrinks, and more comes off the asset. [g4] By Year 5, almost all of it does. [g1] But the total is $20,000 every time. [s0] In a schedule, [s2] both balances are $69,302 after Year 1. [s3] They go down together, since the rent is level, [s4] and at the end of Year 5, [s5] nothing is left, so [s1] both are zero.
+Look at the order of that. In an operating lease, you fix the cost first, and [f1] the rest follows. [f2] The cost is $20,000, and the interest takes $5,055 of it. [f3] The other $14,945 comes off the asset. [f4] So the asset takes [f5] whatever the interest leaves. [fx] A common mistake is [fx1] dividing the asset by five. [fx2] $84,247, over five years, [fx3] is $16,849 a year. [fx4] That's right for [fx5] a finance lease. [fx6] For an operating lease, always start with the cost, [fx7] and take away the interest. [g0] Here are all five years. [g2] In Year 1, the interest is at its highest. [g3] Then Panda owes less each year, so the interest shrinks, and more comes off the asset. [g4] By Year 5, almost all of it does. [g1] But the total is $20,000 every time. [s0] Here's the same thing as a schedule. [s2] In Year 1, [s2a] $5,055 of interest [s2c] and $14,945 off the asset [s2d] make $20,000, and both balances end at [s2b] $69,302. [s3] They go down together, since the rent is level, [s4] and at the end of Year 5, [s5] nothing is left, so [s1] both are zero.
 
 ## What else goes in the cost? (extra)
 
@@ -190,6 +190,7 @@ chart h=500 x=0.7..5 y=0..40000:10000 $ xt="1 Year 1, 2 Year 2, 3 Year 3, 4 Year
 - @s2 line dark 1,10000 5,30000 at=3.6,35500 to=4.5 dur=1.5 ;; Rent paid
 - @s3 line green 1,20000 5,20000 at=4.1,9000 to=4.4 dur=1.5 ;; Cost
 - @s4! ring 1,20000
+- @s5! ring 3,20000
 --- @q0
 # In Year 1, the cost __@q1 is more than the rent__
 table Truck 9 in Year 1 | Liability | Asset
@@ -226,7 +227,7 @@ table At the end of Year 1 | Amount
 - @w15 (total) Right-of-use asset | ((@w15+0.5 $71,900))
 ```
 
-Now meet truck 9. Its rent [p1] goes up each year, [p2] from $10,000 in Year 1 [p3] to $30,000 in Year 5. [p4] In all, it's [p4b] still $100,000. [s0] So the rent [s2] climbs, [s3] and the cost [s1] stays flat, at $20,000 a year. [s4] At first, that's more than the rent. Later, it's less. [q0] Take Year 1, when the cost [q1] is more than the rent. [q2] Both balances start at $81,796. [q3] On the liability, interest adds $4,908, [q4] and Panda pays only $10,000. [q5] The asset loses $20,000 less the interest. [q6] So the liability ends at $76,704, [q7] and the asset at $66,704. [r0] The gap is $10,000, and it's called [r1] accrued rent: a cost that Panda has recorded, and hasn't paid yet. [r2] Here's the liability over five years, [r3] and here's the asset below it. [r4] After Year 1, they're $10,000 apart. At the end, [r5] they meet at zero. [u0] If the rent goes down, it's [u1] the opposite. [u2] When it goes up, [u3] the cost runs ahead of the cash, so there's [u3b] accrued rent, [u4] and the asset is [u4b] below the liability. [u5] When it goes down, [u6] the cash runs ahead, so there's [u6b] prepaid rent, [u7] and the asset is [u7b] above. [w10] That gives you a shortcut on the exam: find the asset [w11] from the liability. [w12] Say the rent on a van starts at $30,000, and the cost is $20,000 a year. [w13] After Year 1, Panda still owes $61,900. [w14] It's paid $10,000 ahead of the cost. [w15] So the asset is $71,900.
+Now meet truck 9. Its rent [p1] goes up each year, [p2] from $10,000 in Year 1 [p3] to $30,000 in Year 5. [p4] In all, it's [p4b] still $100,000. [s0] So the rent [s2] climbs, [s3] and the cost [s1] stays flat, at $20,000 a year. [s4] At first, that's more than the rent. [s5] In Year 3, the two are equal, and after that, the cost is less. [q0] Take Year 1, when the cost [q1] is more than the rent. [q2] Both balances start at $81,796. [q3] On the liability, interest adds $4,908, [q4] and Panda pays only $10,000. [q5] The asset loses $20,000 less the interest. [q6] So the liability ends at $76,704, [q7] and the asset at $66,704. [r0] The gap is $10,000, and it's called [r1] accrued rent: a cost that Panda has recorded, and hasn't paid yet. [r2] Here's the liability over five years, [r3] and here's the asset below it. [r4] After Year 1, they're $10,000 apart. At the end, [r5] they meet at zero. [u0] If the rent goes down, it's [u1] the opposite. [u2] When it goes up, [u3] the cost runs ahead of the cash, so there's [u3b] accrued rent, [u4] and the asset is [u4b] below the liability. [u5] When it goes down, [u6] the cash runs ahead, so there's [u6b] prepaid rent, [u7] and the asset is [u7b] above. [w10] That gives you a shortcut on the exam: find the asset [w11] from the liability. [w12] Say the rent on a van starts at $30,000, and the cost is $20,000 a year. [w13] After Year 1, Panda still owes $61,900. [w14] It's paid $10,000 ahead of the cost. [w15] So the asset is $71,900.
 
 ## Where it all lands (sheet)
 
@@ -247,14 +248,14 @@ list ticks
 - (x@w3) @w3 Amortization expense ;; So is that
 - (x@w4) @w4 A financing cash flow ;; All of the rent is in operating activities
 --- @y0
-# A choice that splits the cost __@y1=yellow is usually wrong__
-table A choice for Year 1 of truck 8 | Right?
+# Two costs? __@y1=yellow That is a finance lease__
+table The cost of truck 8 in Year 1 | Right?
 - @y2 $20,000 of lease expense | __@y2+0.8 Yes__
 - @y3 $5,055 of interest, // and $14,945 of amortization | __@y3+2=yellow No__
 text @y4 One time, it really has two parts: // __@y5* after a write-down__
 ```
 
-So where does truck 8 land at the end of Year 1? Leave out the broker and the miles. It's on [v1] all three statements. [v2] The asset [v3] and the liability are on the balance sheet, at $69,302. [v4] The income statement has one line, $20,000 of lease expense. [v5] And the statement of cash flows shows all $20,000 in operating activities. [w0] Now notice three things that [w1] aren't there. [w2] There's no interest expense. [w3] There's no amortization expense. [w4] And nothing is in financing activities. [y0] So when a choice in a question splits the cost in two, [y1] it's usually wrong. [y2] Truck 8 has $20,000 of lease expense, [y3] and not two smaller costs. [y4] There's one time when the cost really is made of two parts, [y5] after a write-down, and that's next.
+So where does truck 8 land at the end of Year 1? Leave out the broker and the miles. It's on [v1] all three statements. [v2] The asset [v3] and the liability are on the balance sheet, at $69,302. [v4] The income statement has one line, $20,000 of lease expense. [v5] And the statement of cash flows shows all $20,000 in operating activities. [w0] Now notice three things that [w1] aren't there. [w2] There's no interest expense, because it's inside the lease expense. [w3] There's no amortization expense, for the same reason. [w4] And nothing is in financing activities, because all of the rent is in operating. [y0] So if you ever split this cost in two, stop. [y1] Those are the rules for a finance lease. [y2] Truck 8 has $20,000 of lease expense, [y3] and not two smaller costs. [y4] There's one time when the cost really is made of two parts, [y5] after a write-down, and that's next.
 
 ## When the asset loses its value (impair)
 
@@ -307,10 +308,10 @@ columns h=400 $
 - @l5 Year 3 | ((@l5+0.4 13208))
 - @l6 Year 4 | 12200
 - @l6+0.5 Year 5 | 11132
-eq @l3 Year 3: $10,000 | @l4 + $3,208 | @l5 = $13,208
+eq @l3 $30,000 ÷ 3 years | @l4 + $3,208 of interest | @l5 = $13,208
 ```
 
-A right-of-use asset can lose its value, like any other long-lived asset. Late in 2020, Dropbox [x1] needed less office space, [x2] because working from home became the main way to work there. [x3] It planned to rent out [x3b] part of its offices, [x4] and its lease assets [x4b] were worth less. [y0] So it wrote down [y1] $398 million. [y2] $216 million of that was right-of-use assets, [y3] and the rest was things like furniture in those offices. [y4] But at the end of the year, it still owed [y5] $848 million on its operating leases. [e10] Now say Panda loses some big customers, and truck 8 [e11] mostly stands still. [e12] At the end of Year 2, [e13] the asset is on the books at $53,460. [e14] But the truck will only bring in [e14b] $40,000 more, before any discounting. That's less, so the asset is impaired. [e15] Then it goes down to its fair value, [e15b] $30,000. [z0] And the write-down [z1] leaves the liability alone. [z2] Before it, both balances were $53,460. [z3] The loss takes $23,460 off the asset, [z4] and nothing off the liability, [z5] since the rent is still owed. [j0] The loss is [j1] recorded at once. [j2] Debit an impairment loss, [j3] and credit the asset, [j4] which is now at [j5] its fair value. [l0] And from then on, the cost [l1] isn't flat. [l2] It was $20,000 a year. [l3] In Year 3, it's $30,000 over the three years left, or $10,000, [l4] plus $3,208 of interest on the liability. [l5] That's $13,208, still in one line. [l6] It falls each year, as the interest does.
+A right-of-use asset can lose its value, like any other long-lived asset. Late in 2020, Dropbox [x1] needed less office space, [x2] because working from home became the main way to work there. [x3] It planned to rent out [x3b] part of its offices, [x4] and its lease assets [x4b] were worth less. [y0] So it wrote down [y1] $398 million. [y2] $216 million of that was right-of-use assets, [y3] and the rest was things like furniture in those offices. [y4] But at the end of the year, it still owed [y5] $848 million on its operating leases. [e10] Now say Panda loses some big customers, and truck 8 [e11] mostly stands still. [e12] At the end of Year 2, [e13] the asset is on the books at $53,460. [e14] But the truck will only bring in [e14b] $40,000 more, before any discounting. That's less, so the asset is impaired. [e15] Then it goes down to its fair value, [e15b] $30,000. [z0] And the write-down [z1] leaves the liability alone. [z2] Before it, both balances were $53,460. [z3] The loss takes $23,460 off the asset, [z4] and nothing off the liability, [z5] since the rent is still owed. [j0] The loss is [j1] recorded at once. [j2] Debit an impairment loss, because Panda won't get that value back. [j3] Credit the asset for the same $23,460. [j4] It's now at [j5] its fair value. [l0] And from then on, the cost [l1] isn't flat. [l2] It was $20,000 a year. [l3] In Year 3, it's the $30,000 over the three years left, [l4] plus $3,208 of interest on the liability. [l5] That's $13,208, still in one line. [l6] It falls each year, as the interest does.
 
 ## The whole thing on one screen (recap)
 

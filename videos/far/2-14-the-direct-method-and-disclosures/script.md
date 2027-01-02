@@ -58,12 +58,13 @@ image glasses-shop 1:1 w=470
 statement Its income statement
 - @l1 __@l1b Sales__ | $500,000
 - @l2 __@l2b Cost of goods sold__ | (300,000)
-- @l2 Operating expenses | (90,000)
-- @l2 Depreciation | (40,000)
+- @l2c Operating expenses | (90,000)
+- @l2c+0.3 Depreciation | (40,000)
 - @l3 Interest expense | (12,000)
 - @l3 Gain on equipment | 2,000
 - @l3 Income tax expense | (15,000)
 - @l4 (double) __@l4b* Net income__ | $45,000
+text @l5 It does not say __@l5b=yellow when anybody paid__
 --- @one
 # Follow __@ti2 one sale__ to its cash
 svg h=440
@@ -91,7 +92,7 @@ buckets h=190
 text @u3 If it went down, __@u3b turn it around__
 ```
 
-Our company is [ti1] Spectacled Frame Co., which sells eyeglasses. [l1] Its income statement has [l1b] sales of $500,000, [l2] then [l2b] cost of goods sold, expenses, [l3] interest, a small gain, and taxes, [l4] and [l4b] net income of $45,000. These are accrual numbers, so they don't say when anybody paid. [one] So [ti2] follow one sale. [t1] In December, a customer picks up [t1w] new glasses. That's a sale. [t3] In January, [t3w] the customer pays. [t2] In between, on December 31, it's [t2w] a receivable. So the balance sheet holds the difference between the line and the cash. [btw] For every line, ask what's [ti3] in between. [m1] For [m1a] sales, [m1b] it's receivables, and customers' deposits. [m2] For [m2a] cost of goods sold, [m2b] inventory and accounts payable. [m3] [m3a] Operating expenses have [m3b] prepaid and accrued expenses. [m4] [m4a] Interest has [m4b] a payable. [m5] And [m5a] taxes have [m5b] a payable, and deferred taxes. [rul] Then [ti4] one rule works for all of them. [u1] If [u1b] an asset went up, [u1c] something hasn't been collected yet, or was paid early, [u1d] so there's [u1e] less cash. [u2] If [u2b] a liability went up, [u2c] something was collected early, or hasn't been paid yet, [u2d] so there's [u2e] more cash. [u3] And if the account went down, [u3b] turn it around.
+Our company is [ti1] Spectacled Frame Co., which sells eyeglasses. [l1] Its income statement has [l1b] sales of $500,000, [l2] then [l2b] cost of goods sold, [l2c] expenses, [l3] interest, a small gain, and taxes, [l4] and [l4b] net income of $45,000. [l5] These are accrual numbers, so they don't say [l5b] when anybody paid. [one] So [ti2] follow one sale. [t1] In December, a customer picks up [t1w] new glasses. That's a sale. [t3] In January, [t3w] the customer pays. [t2] In between, on December 31, it's [t2w] a receivable. So the balance sheet holds the difference between the line and the cash. [btw] For every line, ask what's [ti3] in between. [m1] For [m1a] sales, [m1b] it's receivables, and customers' deposits. [m2] For [m2a] cost of goods sold, [m2b] it's inventory, and accounts payable. [m3] [m3a] Operating expenses can be [m3b] prepaid, which means paid early, or accrued, which means not paid yet. [m4] For [m4a] interest expense, [m4b] it's interest payable. [m5] And for [m5a] income tax, [m5b] it's taxes payable, and deferred taxes. [rul] Then [ti4] one rule works for all of them. [u1] If [u1b] an asset went up, [u1c] something hasn't been collected yet, or was paid early, [u1d] so there's [u1e] less cash. [u2] If [u2b] a liability went up, [u2c] something was collected early, or hasn't been paid yet, [u2d] so there's [u2e] more cash. [u3] And if the account went down, [u3b] turn it around.
 
 ## Cash from customers (cust)
 
@@ -105,15 +106,26 @@ cards h=290
 strip 1
 strip done 1 @tot $485,000
 # Spectacled Frame Co. collected __@ti2 $485,000__
-bridge h=430 min=440 max=505 $
-- @s (start) Sales | ((@s1=black 500))
-- @ar Receivables | ((@ar1 -20))
-- @un Deposits | ((@un1 +5))
-- @tot (total) From customers | ((@tot1 485))
-small In thousands of dollars. The columns start at $440.
+bridge h=430 min=440000 max=505000 $
+- @s (start) Sales | ((@s1=black 500,000))
+- @ar Receivables | ((@ar1 -20,000))
+- @un Deposits | ((@un1 +5,000))
+- @tot (total) From customers | ((@tot1 485,000))
+small The columns start at $440,000.
+--- @wof
+strip done 1
+# If a customer __@ti3=yellow never pays__
+[left 40]
+image erase-one-customer 1:1 w=450
+[right]
+list plain
+- @wa The company writes the debt off
+- @wb Receivables __@wb2 go down__
+- @wc But __@wc2=yellow no cash__ came in
+- @wd So __@wd2* subtract the write-off__, too
 ```
 
-Let's start with customers. Sales were [ti1] $500,000. [r1] Receivables went up by $20,000. [r1b] Those glasses were sold, but nobody has paid for them yet, so [r1c] subtract. [r2] Customers' deposits went up by $5,000. That's unearned revenue. [r2b] People have paid for glasses that aren't ready, so [r2c] add. [br] So start with [s] [s1] $500,000 of sales. [ar] Take away [ar1] the 20, [un] add [un1] the 5, [tot] and Spectacled [ti2] collected [tot1] $485,000 from its customers.
+Let's start with customers. Sales were [ti1] $500,000. [r1] Receivables went up by $20,000. [r1b] Those glasses were sold, but nobody has paid for them yet, so [r1c] subtract. [r2] Customers' deposits went up by $5,000. That's unearned revenue. [r2b] People have paid for glasses that aren't ready, so [r2c] add. [br] So start with [s] [s1] $500,000 of sales. [ar] Take away [ar1] $20,000, [un] add [un1] $5,000, [tot] and Spectacled [ti2] collected [tot1] $485,000 from its customers. [wof] One thing would change that. Sometimes a customer [ti3] never pays, [wa] and the company writes the debt off. [wb] Then receivables [wb2] go down, [wc] but [wc2] no cash came in. [wd] So you'd [wd2] subtract the write-off, too.
 
 ## Cash to suppliers (supp)
 
@@ -166,7 +178,7 @@ table Cash paid to suppliers | Amount
 - @f4 (double) __@f4b* Paid to suppliers__ | $320,000
 ```
 
-Suppliers take [ti1] two questions. [k1] How much did Spectacled [k1b] buy this year? [k2] And how much of that did it [k2b] pay for? [k3] Cost of goods sold answers neither one, because some of what it sold, it [k3b] bought last year. [inv] So [ti2] what did it buy? [i1] Inventory started at $60,000, [i2] and ended at $90,000. [i3] It sold [i3b] $300,000 of glasses, [i6] and it still has [i6b] $30,000 more than before. [i4] So it bought [i5] $330,000. [pay] And [ti3] what did it pay for? [p1] It owed $40,000 at the start. [p2] With this year's purchases, that makes [p2b] $370,000. [p3] At the end, it still owes [p3b] $50,000. [p4] So it paid its suppliers [p5] $320,000. [sho] Once you've seen why, you can do it [ti4] in one line. [f1] Start with cost of goods sold. [f2] Inventory [f2b] went up, so more was bought: add. It paid more, so that's still less cash. [f3] Accounts payable [f3b] went up, so less was paid: subtract. [f4] You get [f4b] the same $320,000.
+Suppliers take [ti1] two questions. [k1] How much did Spectacled [k1b] buy this year? [k2] And how much of that did it [k2b] pay for? [k3] Cost of goods sold answers neither one, because some of what it sold, it [k3b] bought last year. [inv] So [ti2] what did it buy? [i1] Inventory started at $60,000, [i2] and ended at $90,000. [i3] It sold [i3b] $300,000 of glasses, [i6] and it still has [i6b] $30,000 more than before. [i4] So it bought [i5] $330,000. [pay] And [ti3] what did it pay for? [p1] It owed $40,000 at the start. [p2] With this year's purchases, that makes [p2b] $370,000. [p3] At the end, it still owes [p3b] $50,000. [p4] So it paid its suppliers [p5] $320,000. [sho] Once you've seen why, you can do it [ti4] in one line. [f1] Start with cost of goods sold. [f2] Inventory [f2b] went up, so more was bought: add. That makes the payment bigger, so it's still less cash. [f3] Accounts payable [f3b] went up, so less was paid: subtract. [f4] You get [f4b] the same $320,000.
 
 ## Cash for operating expenses (opex)
 
@@ -174,7 +186,7 @@ Suppliers take [ti1] two questions. [k1] How much did Spectacled [k1b] buy this 
 strip 3
 # Leave out what __@ti1 nobody was paid__
 cards h=280
-- @d1 ![lens-machine] __@d1+0.3 Depreciation__ ;; @d1b $40,000, and __@d1c=yellow* no line at all__
+- @d1 ![lens-machine] __@d1+0.3 Depreciation__ ;; @d1b $40,000: // __@d1c=yellow* no line at all__
 - @d2 ![cash] __@d2+0.3 The gain on equipment__ ;; @d2b That cash __@d2c=yellow* is in investing__
 --- @ins
 strip 3
@@ -197,7 +209,7 @@ table Spectacled Frame Co. | Amount
 image pay-stubs 1:1 w=380
 ```
 
-Next are the operating expenses. [d1] Spectacled has $40,000 of depreciation on a machine that cuts lenses. With the indirect method, you add that back. [d1b] Here, it has [d1c] no line at all, because [ti1] nobody was paid. [d2] The gain on equipment is left out, too. [d2b] The cash from that sale [d2c] is in investing. [ins] But watch how the question puts it. [g1] It may say that operating expenses were $130,000, including depreciation. Then depreciation is [ti3] inside the number, [g4] so [g4b] take it out first. [g3] Without [g3b] the $40,000, [g2] you're left with [g2b] $90,000 for wages, rent, and so on. [exp] Then adjust [ti2] what's left. [x1] Start with the $90,000. [x2] Prepaid expenses [x2b] went down by $2,000. Some of this year's expense was paid for last year, so subtract. [x3] Accrued expenses [x3b] went up by $3,000. That part hasn't been paid yet, so subtract it, too. [x4] The [x4b] cash paid was $85,000.
+Next are the operating expenses. [d1] A machine that cuts lenses had [d1b] $40,000 of depreciation. With the indirect method, you add that back. Here, it has [d1c] no line at all, because [ti1] nobody was paid. [d2] The gain on equipment is left out, too. [d2b] The cash from that sale [d2c] is in investing. [ins] But watch how the number is given. [g1] A company may say that its operating expenses were $130,000, including depreciation. Then depreciation is [ti3] inside the number, [g4] so [g4b] take it out first. [g3] Without [g3b] the $40,000, [g2] you're left with [g2b] $90,000 for wages, rent, and so on. [exp] Then adjust [ti2] what's left. [x1] Start with the $90,000. [x2] Prepaid expenses [x2b] went down by $2,000. Some of this year's expense was paid for last year, so subtract. [x3] Accrued expenses [x3b] went up by $3,000. That part hasn't been paid yet, so subtract it, too. [x4] The [x4b] cash paid was $85,000.
 
 ## Cash paid for interest (inte)
 
@@ -240,7 +252,7 @@ list
 - (v@g3) @g3 An __@g3b* investing__ outflow, // with the rest of the building
 ```
 
-Interest needs one extra step, because [ti1] some of the expense was never cash. [n0] Of the $12,000, [n1] [n1b] $2,000 is the amortization of a bond discount. Nobody gets a check for that. [n2] So only [n2b] $10,000 was owed in cash. [n3] [n3b] Take out the noncash part first, and then look at the payable. [prem] [m1] Amortizing a discount makes the expense [m1b] more than the cash, so you [m1c] subtract it. A premium works [ti4] the other way. [m2] It makes the expense [m2b] less than the cash, so you'd [m2c] add it. [ip] [v1] Interest payable started at $4,000. [v2] This year added $10,000, [v3] and it ended at $3,000. [v4] So Spectacled paid [v5] $11,000. [ti2] That's more than this year's interest. [v6] The payable went down by [v6b] $1,000, [v7] so it paid all of this year's, and [v7b] some of last year's. [cap] There's one more trap. When a company builds something for itself, some of the interest can become part of [ti3] the building's cost. [g1] That interest is capitalized. [g2] It's [g2b] not in the interest paid that you disclose. [g3] It's an [g3b] investing outflow, like the rest of the building.
+Interest needs one extra step, because [ti1] some of the expense was never cash. [n0] Of the $12,000, [n1] [n1b] $2,000 is the amortization of a bond discount. Nobody gets a check for that. [n2] So only [n2b] $10,000 was owed in cash. [n3] [n3b] Take out the noncash part first, and then look at the payable. [prem] What if the bond had a premium? That works [ti4] the other way. [m1] With a discount, interest expense is [m1b] more than the cash interest, so you [m1c] subtract the amortization. [m2] With a premium, the expense is [m2b] less than the cash interest, so you'd [m2c] add the amortization. [ip] [v1] Interest payable started at $4,000. [v2] This year added $10,000, [v3] and it ended at $3,000. [v4] So Spectacled paid [v5] $11,000. [ti2] That's more than this year's interest. [v6] The payable went down by [v6b] $1,000, [v7] so it paid all of this year's, and [v7b] some of last year's. [cap] There's one more trap. When a company builds something for itself, some of the interest can become part of [ti3] the building's cost. [g1] That interest is capitalized. [g2] It's [g2b] not in the interest paid that you disclose. [g3] It's an [g3b] investing outflow, like the rest of the building.
 
 ## Cash paid for income taxes (taxs)
 
@@ -248,12 +260,11 @@ Interest needs one extra step, because [ti1] some of the expense was never cash.
 strip 5
 strip done 5 @y4 $10,000
 # Taxes work __@ti1 the same way__
-bridge h=420 max=16.5 $
-- @y1 (start) Tax // expense | ((@y1b=black 15))
-- @y2 Deferred tax // liability | ((@y2b -4))
-- @y3 Taxes // payable | ((@y3b -1))
-- @y4 (total) Taxes // paid | ((@y4b 10))
-small In thousands of dollars
+bridge h=420 max=16500 $
+- @y1 (start) Tax // expense | ((@y1b=black 15,000))
+- @y2 Deferred tax // liability | ((@y2b -4,000))
+- @y3 Taxes // payable | ((@y3b -1,000))
+- @y4 (total) Taxes // paid | ((@y4b 10,000))
 --- @sgn
 strip done 5
 # Four accounts, and __@ti2 the same rule__
@@ -272,7 +283,7 @@ columns h=400 $
 small In millions of dollars, from CVS Health's Form 10-K for 2025
 ```
 
-Taxes work [ti1] the same way. [y1] The expense was [y1b] $15,000. [y2] The deferred tax liability went up by [y2b] $4,000. That's tax expense now, but no cash yet, so subtract. [y3] Income taxes payable went up by [y3b] $1,000, so subtract that, too. [y4] Spectacled paid [y4b] $10,000. [sgn] A tax question can use four accounts, and they all follow [ti2] the same rule. [w1] Taxes payable up: [w1b] subtract. [w2] Deferred tax liability up: [w2b] subtract. [w3] Deferred tax asset up: [w3b] add, because it made the expense smaller, and saved no cash. [w4] And prepaid taxes up: [w4b] add. [cvs] So the expense and the cash can be [ti3] far apart. [o1] In 2025, {CVS|C V S} Health's income tax expense was [o1b] $408 million. [o2] The income taxes that it paid came to [o2b] $2,166 million.
+Taxes work [ti1] the same way. [y1] The expense was [y1b] $15,000. [y2] The deferred tax liability went up by [y2b] $4,000. That's tax expense now, but no cash yet, so subtract. [y3] Income taxes payable went up by [y3b] $1,000, so subtract that, too. [y4] Spectacled paid [y4b] $10,000. [sgn] A tax question can use four accounts, and they all follow [ti2] the same rule. [w1] If taxes payable went up, [w1b] subtract. It isn't paid yet. [w2] If the deferred tax liability went up, [w2b] subtract. It isn't due yet. [w3] If a deferred tax asset went up, [w3b] add. It made the expense smaller, but it saved no cash. [w4] And if prepaid taxes went up, [w4b] add, because those were paid early. [cvs] So the expense and the cash can be [ti3] far apart. [o1] In 2025, {CVS|C V S} Health's income tax expense was [o1b] $408 million. [o2] The income taxes that it paid came to [o2b] $2,166 million.
 
 ## The same total, and what goes with it (same)
 
@@ -292,14 +303,14 @@ image register 1:1 w=380
 --- @rec
 strip off
 # It has to bring __@ti2 a reconciliation__ with it
-bridge h=370 max=100 $
-- @e1 (start) Net // income | ((@e1b=black 45))
-- @e2 Noncash // expenses | ((@e2b +46))
-- @e3 Gain | ((@e3b -2))
-- @e4 Operating // accounts | ((@e4b -30))
-- @e5 (total) From // operations | ((@e5b 59))
+bridge h=370 max=100000 $
+- @e1 (start) Net // income | ((@e1b=black 45,000))
+- @e2 Noncash // expenses | ((@e2b +46,000))
+- @e3 Gain | ((@e3b -2,000))
+- @e4 Operating // accounts | ((@e4b -30,000))
+- @e5 (total) From // operations | ((@e5b 59,000))
 text @e6 It is __@e6b* the indirect method__ again
-small In thousands. Noncash: depreciation, amortization of the discount, and deferred taxes.
+small Noncash: depreciation, amortization of the discount, and deferred taxes.
 --- @must
 # Each method has __@ti3 its own extra__
 table If you use | You also show
@@ -319,6 +330,7 @@ cards h=250
 - @h2 ![bond] __@h2+0.3 Bonds converted__ ;; @h2b Debt becomes // common stock
 - @h3 ![land-deal] __@h3+0.3 Stock for land__ ;; @h3b The seller becomes // an owner
 text @h4 Off the statement, and __@h4b* in a schedule or a note__
+text @h5 Part cash? __@h5b Only the cash__ goes on the statement
 --- @tes
 # Tesla had equipment that it __@ti2 had not paid for__
 logo tesla
@@ -330,7 +342,7 @@ buckets h=210
 small Rounded, from Tesla's Form 10-K for 2025
 ```
 
-Now, those noncash deals. Some big investing and financing deals [ti1] use no cash at all. [h1] With a finance lease, [h1b] a company gets a machine, and takes on a lease liability. [h2] When bonds are converted, [h2b] debt becomes common stock. [h3] And when stock is issued for land, [h3b] the seller becomes an owner. [h4] None of them goes on the statement. If they're significant, they go [h4b] in a schedule, or a note. [tes] Here's a real one, from Tesla in 2025. [i1] Its investing section shows [i1b] $8.5 billion [i1c] of [i1d] purchases of property and equipment. [i2] But at the foot of the statement, there's another [i2b] $1.9 billion. [i2c] That's equipment that it already had, and [ti2] hadn't paid for, [i2d] so it's only disclosed.
+Now, those noncash deals. Some big investing and financing deals [ti1] use no cash at all. [h1] With a finance lease, [h1b] a company gets a machine, and takes on a lease liability. [h2] When bonds are converted, [h2b] debt becomes common stock. [h3] And when stock is issued for land, [h3b] the seller becomes an owner. [h4] None of them goes on the statement. If they're significant, they go [h4b] in a schedule, or a note. [h5] And when a deal is part cash, [h5b] only the cash goes on the statement. [tes] Here's a real one, from Tesla in 2025. [i1] Its investing section shows [i1b] $8.5 billion [i1c] of [i1d] purchases of property and equipment. [i2] But at the foot of the statement, there's another [i2b] $1.9 billion. [i2c] That's equipment that it already had, and [ti2] hadn't paid for, [i2d] so it's only disclosed.
 
 ## Work one backwards (back)
 
@@ -359,7 +371,7 @@ list plain
 - @b8 Not __@b8b=yellow $530,000__: wrong way
 ```
 
-Now try one backwards. Say it's the next year, and this time, the question gives you the cash, and [ti1] the sales are missing. [a1] Spectacled collected [a1b] $520,000 from its customers. [a2] Receivables went from [a2b] $70,000 to [a2c] $60,000, [a3] and deposits [a3b] didn't change. What were its sales? [sol] Use [ti2] the same T account. [b1] Start with $70,000. [b2] The $520,000 comes off, [b3] and $60,000 is left. [b4] So sales must be [b5] $510,000. [b6] Does that make sense? Yes. Receivables went down, so it collected more than it [b6b] sold, [b7] and sales have to be [b7b] below $520,000. [b8] If you got [b8b] $530,000, you moved the change the wrong way.
+Now try one backwards. Say it's the next year, and this time, you have the cash, and [ti1] the sales are missing. [a1] Spectacled collected [a1b] $520,000 from its customers. [a2] Receivables went from [a2b] $70,000 to [a2c] $60,000, [a3] and deposits [a3b] didn't change. What were its sales? [sol] Use [ti2] the same T account. [b1] Start with $70,000. [b2] The $520,000 comes off, [b3] and $60,000 is left. [b4] So sales must be [b5] $510,000. [b6] Does that make sense? Yes. Receivables went down, so it collected more than it [b6b] sold, [b7] and sales have to be [b7b] below $520,000. [b8] If you got [b8b] $530,000, you moved the change the wrong way.
 
 ## The whole thing on one screen (recap)
 

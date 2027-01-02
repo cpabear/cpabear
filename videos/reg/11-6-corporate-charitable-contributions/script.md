@@ -14,6 +14,7 @@ spoken: shine
 [left 40]
 image toy-ward 1:1 w=500
 [right]
+big A corporation can __@h0 deduct a gift__ to charity
 list plain
 - @h1 The first __@h1b* 1% of its income__: // __@h1c=yellow no deduction__
 - @h2 Between 1% and __@h2b* 10%__: // __@h2c deducted this year__
@@ -44,7 +45,7 @@ text @f2 "...would receive __@f2b=line no deduction at 2025 levels__"
 small CECP, Giving in Numbers, 2026 Edition
 ```
 
-A corporation can give to charity, and deduct the gift. But only part of it may count, because the tax law draws [ti1] two lines on the corporation's income. [h1] The first [h1b] 1% of its income is a floor. What it gives under that line [h1c] isn't deductible. [h2] What it gives between 1% and [h2b] 10% [h2c] comes off this year. [h3] And anything above that [h3b] doesn't. [h4] The 1% line is new. It [h4b] starts in 2026. [tg] How much do big companies give? Target says that it has [ti2] given 5% of [t1] its profits to communities since 1946. [t3] That's [t3b] its own count, with products included. [t2] But 5% would sit between the two lines. [sv] Most big companies [ti3] give much less. One survey asked 152 large companies about their giving in 2025. [s1] For the company in the middle, the gifts that it could deduct came to an estimated [s1b] 0.39% of its profit. [s2] The new floor is at [s2b] 1%. [s3] That's a rough comparison, because the survey uses [s3b] profit on the books. [ff] But at that level, [f1] roughly [ti4] four in five of them [f2] would get [f2b] no deduction at all. [title] In this video, we'll [base] find the right income, and [lines] draw the two lines on it. Then we'll see [small] some gifts that stay under the cap, [over] and one that goes over it. After that come [property] gifts that aren't cash, [soup] a better deal for some of them, and [when] a promise that's paid next year.
+When a corporation gives to charity, it can [h0] deduct the gift. But only part of it may count, because the tax law draws [ti1] two lines on the corporation's income. [h1] The first [h1b] 1% of its income is a floor. What it gives under that line [h1c] isn't deductible. [h2] What it gives between 1% and [h2b] 10% [h2c] comes off this year. [h3] And anything above that [h3b] doesn't. [h4] The 1% line is new. It [h4b] starts in 2026. [tg] How much do big companies give? Target says that it has [ti2] given 5% of [t1] its profits to communities since 1946. [t3] That's [t3b] its own count, with products included. [t2] But 5% would sit between the two lines. [sv] Most big companies [ti3] give much less. One survey asked 152 large companies about their giving in 2025. [s1] For the company in the middle, the gifts that it could deduct came to an estimated [s1b] 0.39% of its profit. [s2] The new floor is at [s2b] 1%. [s3] That's a rough comparison, because the survey uses [s3b] profit on the books. [ff] But at that level, [f1] the survey says that roughly [ti4] four in five of them [f2] would get [f2b] no deduction at all. Everything they gave would be under the floor. [title] In this video, we'll [base] find the right income, and [lines] draw the two lines on it. Then we'll see [small] some gifts that stay under the cap, [over] and one that goes over it. After that come [property] gifts that aren't cash, [soup] a better deal for some of them, and [when] a promise that's paid next year.
 
 ## Which income? (base)
 
@@ -215,6 +216,14 @@ Now a bigger one. [p1] Koala gives [p1b] $75,000, and this gift [ti1] goes over 
 ## When the gift is not cash (property)
 
 ```screen
+# When the gift is not cash, __@ti5 add a step__
+[left 38]
+image shares-instead-of-cash 1:1 w=480
+[right]
+list numbers
+- @g1 How much does the gift __@g1b* count for__?
+- @g2 Then the floor and the cap, __@g2b* as before__
+--- @sa
 # What would __@ti1* a sale__ have brought?
 buckets h=200
 - @s1 ![shop] Ordinary income, or // a short-term gain
@@ -248,7 +257,7 @@ stack max=60000 What Koala Inc. gives in a year
 eq @ad4 $45,000 - $6,000 | @ad5 = ((@ad5b $39,000)) deducted
 ```
 
-So far, Koala gave cash. When it gives property, there's a step before the two lines. How much does the gift count for? Ask [ti1] what a sale would have brought. [s1] If Koala sold [s1b] its soup, it would have ordinary income. Stock that it's held [s1c] for a year or less would bring a short-term gain. [s2] So both count at [s2b] their basis, or their value, if that's lower. [s3] Stock that it's held [s3b] for over a year would bring a long-term gain. [s4] That counts at [s4b] its full value, and Koala pays no tax on the growth. [ex2] But two gifts like that count [ti2] only at basis. [e1] One is an object, such as a painting, if the hospital [e1b] just sells it. [e2] That has nothing to do with its work, so it's [e2b] an unrelated use. [e3] The other is a gift to a private foundation, one that's [e3b] nonoperating, so it mostly gives money to others. [e4] There, only stock that [e4b] trades publicly still gets its full value. [pt] So take [ti3] three gifts. [r1] The soup counts for [r1b] $8,000. [r2] The stock counts for [r2b] $25,000. [r3] The painting that's sold counts for [r3b] $5,000. [r4] Then you go on to [r4b] the floor and the cap. [ad] And you do that once, for the whole year. Say that Koala gives [ad1] the soup, [ad2] the stock, [ad3] and $12,000 of cash. Add them up first. [ad4] That's $45,000, and there's [ti4] only one floor. [ad5] So it deducts [ad5b] $39,000.
+So far, Koala gave cash. When it gives property, [ti5] there's a step before the two lines. [g1] First, ask how much the gift [g1b] counts for. [g2] Then draw the floor and the cap, [g2b] the same way as before. [sa] To find what it counts for, ask [ti1] what a sale would have brought. [s1] If Koala sold [s1b] its soup, it would have ordinary income. Stock that it's held [s1c] for a year or less would bring a short-term gain. [s2] So both count at [s2b] their basis, or their value, if that's lower. [s3] Stock that it's held [s3b] for over a year would bring a long-term gain. [s4] That counts at [s4b] its full value, and Koala pays no tax on the growth. [ex2] But two gifts like that count [ti2] only at basis. [e1] One is an object, such as a painting, if the hospital [e1b] just sells it. [e2] That has nothing to do with its work, so it's [e2b] an unrelated use. [e3] The other is a gift to a private foundation, one that's [e3b] nonoperating, so it mostly gives money to others. [e4] There, only stock that [e4b] trades publicly still gets its full value. [pt] So take [ti3] three gifts. [r1] The soup counts for its basis, [r1b] $8,000. [r2] Koala held the stock for three years, so it counts for its full value, [r2b] $25,000. [r3] And the hospital sells the painting, so that one counts for its basis, [r3b] $5,000. [r4] Then you go on to [r4b] the floor and the cap. [ad] And you do that once, for the whole year. Say that Koala gives [ad1] the soup, [ad2] the stock, [ad3] and $12,000 of cash. Add them up first. [ad4] That's $45,000, and there's [ti4] only one floor. [ad5] So it deducts [ad5b] $39,000.
 
 ## A better deal for some soup (soup)
 
@@ -266,7 +275,7 @@ list plain
 # It counts for basis, plus __@ti2* half of the growth__
 stack max=15000 Soup for a shelter, worth $14,000
 - @u1 green 8000 __@u1b $8,000__ ;; Basis
-- @u2 green 3000 __@u2b $3,000__ ;; Half the growth
+- @u2 green 3000 __@u2b $3,000__ ;; Half of $6,000
 - @u3 (hatch) 3000 $3,000 ;; Not counted
 eq @u4 $8,000 + $3,000 | @u4b = ((@u4c $11,000))
 --- @v0

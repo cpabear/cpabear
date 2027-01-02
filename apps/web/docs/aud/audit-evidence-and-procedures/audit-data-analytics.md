@@ -35,7 +35,9 @@ The AICPA's guidance describes five steps:
 | **4. Perform the ADA** | Run the analysis | Is the technique appropriate for the objective? |
 | **5. Evaluate the results and conclude** | Investigate notable items and decide whether the objective was met | Is the evidence sufficient and appropriate? Are more procedures needed? |
 
-The planning step is where many analytics go wrong. An analysis without a clear objective produces a list of oddities, not audit evidence.
+The planning step is where many analytics go wrong. An analysis without a clear objective produces a list of oddities, not audit evidence. The plan also says, before anyone sees a result, what will count as a notable item. An auditor who decides that afterward is tempted to draw the line wherever the follow-up is easiest.
+
+**Example:** The objective is to find out whether the sales that Grizzly Inc. recorded in Year 2 belong in Year 2. The population is every recorded sale, the technique is to match each sale to its shipment, and a notable item is a sale with no shipment or with one that left after December 31. [Putting It Together](#putting-it-together-auditing-revenue-at-grizzly-inc) follows this plan from start to finish.
 
 <MultipleChoice id="MCQ-AUD-00540">
 
@@ -481,6 +483,8 @@ table Cash |
 - (total) Not explained | __=yellow $60,000__
 ```
 
+Do not judge a difference by its size. It is only what is left after the missing debits and credits offset each other. A difference of \$6,000 in accrued expenses could be \$96,000 of missing credits, for December's bills, and a missing debit of \$90,000 that someone has to explain. One common cause is a file that stops on December 31. Some of the year's entries are made in January, so the auditor asks for every entry that affects the year, whatever day it was made.
+
 **Second, use both dates.** Each entry carries an **effective date**, the period it affects, and a **posting date**, the day it was entered, often with the user and time. Entries posted after the books were closed but dated back into the year under audit change that year's results after the fact, and post-closing entries are among the fraud characteristics the auditor looks for. A filter on either date alone cannot find them; the auditor selects entries whose posting date falls after the close and whose effective date falls in the year under audit.
 
 Say that a company closes its Year 2 books on January 14, Year 3. Of the three entries below, only the sale was posted after the close and dated back into Year 2:
@@ -489,7 +493,7 @@ Say that a company closes its Year 2 books on January 14, Year 3. Of the three e
 id: FIG-AUD-00201
 # Only one entry changes Year 2 after the close
 text: Three entries, with the books closed on January 14, Year 3. A sale dated December 31 was posted on January 22, after the close, so it changes Year 2, and the auditor selects it. January's rent, dated January 6 and posted on January 20, belongs to Year 3. Depreciation dated December 31 was posted that same day, before the close. The filter leaves both of them out.
-slide: aud/7.7/dates/3
+slide: aud/7.7/dates/2
 svg h=580
 <text x="480" y="32" text-anchor="middle" class="ax">December 31</text><text x="816" y="32" text-anchor="middle" class="ax">Books closed</text>
 <text x="0" y="133" font-weight="500">A sale</text>
@@ -588,6 +592,21 @@ table Effective in | By January 10 | After it
 ```
 
 </MultipleChoice>
+
+#### Following Up the Entries That Stand Out {/* #following-up-the-entries-that-stand-out */}
+
+An entry that stands out is a question, not a misstatement. For each one, the auditor asks what should be behind it, such as a bill, a contract, or a shipping document, and looks at that. The auditor also asks the people who make entries about any request that seemed inappropriate or unusual, because a manager may have someone else make the entry.
+
+**Example:** Panda Tents Inc.'s file holds 24,060 entries for Year 2, and its books closed on January 12, Year 3. The auditor tests four entries that stand out:
+
+| Entry | Why it stands out | What is behind it |
+|---|---|---|
+| \$40,000 of advertising | A round amount, with no description | A contract for exactly \$40,000, for ads that ran in December. It is right. |
+| A \$120,000 sale | Posted January 18, dated December 31 | The tents shipped on December 29, and only the invoice was late. It is right. |
+| \$60,000 moved from repairs expense to equipment | Made by the controller, on a Sunday night | Bills for ordinary repairs of old machines. Income is \$60,000 too high. |
+| \$90,000 taken out of shipping expense | Posted January 20, dated December 31 | Only a phone call from the controller, and then a \$90,000 bill for December's shipping. Income is \$90,000 too high. |
+
+Both misstatements raise income, and both lead back to the controller. Corrected, income before tax falls from \$1,050,000 to \$900,000, and Panda Tents' bank requires at least \$1,000,000. None of that proves intent, but the auditor has to consider whether the misstatements are fraud. So the work grows. The auditor tells managers above the controller and those charged with governance, asks the company to correct both entries, looks for more like them in the rest of the year, and thinks again about whatever else the controller has said during the audit.
 
 ---
 
@@ -861,6 +880,67 @@ Grizzly Inc., a midsize manufacturer, reports revenue of \$48 million.
 - **Testing (full-population matching):** The auditor matches all 32,000 sales to shipping records. It finds 112 sales totaling \$1.3 million that were recorded in December but not shipped until January. The five large orders did ship before year-end.
 - **Evaluation:** The \$1.3 million cutoff error exceeds tolerable misstatement of \$500,000. The auditor proposes moving the revenue to January, and management records the correction. Because the errors cluster at year-end, the auditor also considers whether they were intentional and evaluates the weakness in cutoff controls as a possible deficiency.
 - **Documentation:** The workpapers record the objective, the data source and the reliability testing, the technique, the results, and the conclusion, linked to the **occurrence** and **cutoff** assertions for revenue.
+
+The bullets make the analytic look simple. The rest of this section looks at the three places where it could have gone wrong.
+
+### Getting the Two Files Right {/* #getting-the-two-files-right */}
+
+The match needs two files that share an order number: the year's sales, and the shipments with their dates. The sales file covers Year 2, but the shipments file has to run on into January of Year 3. Without those January days, a sale that shipped late would look like a sale that never shipped at all.
+
+The auditor then agrees the sales file to Grizzly's general ledger. Here, the file is too long:
+
+| Sales file | Rows | Amount |
+|---|---:|---:|
+| As received | 32,014 | \$48,021,000 |
+| Rows that are in the file a second time | (14) | (21,000) |
+| **Without the copies** | **32,000** | **\$48,000,000** |
+| General ledger | 32,000 | \$48,000,000 |
+
+Before deleting the 14 rows, the auditor finds out where they came from. Here, the export made copies, so the auditor takes them out and documents the change. If Grizzly's books held the same sales twice, the 14 rows would be a \$21,000 misstatement of revenue, and deleting them would have hidden it.
+
+The shipping dates matter most, because the whole conclusion rests on them. The auditor tests who can change them and agrees a sample of them to receipts signed by the trucking company. If the billing staff could type a December date over a January shipment, the match would find nothing wrong, and a clean result from bad data proves nothing.
+
+### Matching the Dates, Not Only the Order Numbers {/* #matching-the-dates-not-only-the-order-numbers */}
+
+A match on the order number shows only that a shipment exists. Two orders show why that is not enough:
+
+| Order | Sale recorded | Shipped | Order number matches? | Recorded in the right year? |
+|---|---|---|---|---|
+| 6120 | December 29, Year 2 | December 29, Year 2 | Yes | Yes |
+| 6135 | December 30, Year 2 | January 3, Year 3 | Yes | **No** |
+
+So the software asks two questions about each sale. If there is no shipment, the sale may not be real (**occurrence**). If the shipment left after December 31, the sale was recorded too early (**cutoff**). At Grizzly, every sale has a shipment, 31,888 sales for \$46.7 million shipped by year-end, and the other 112 shipped from January 2 to January 5.
+
+The match runs from the recorded sales to the shipments, so it says nothing about **completeness**. To find shipments that were never billed, the auditor runs it the other way, from the shipments to the sales.
+
+### From a Notable Item to a Misstatement {/* #from-a-notable-item-to-a-misstatement */}
+
+A sale that the software picks out is not yet an error. When the auditor follows it up, it can turn out to be one of three things:
+
+- **A misstatement,** such as the 112 sales. The trucking company's receipts confirm that the goods left in January.
+- **Unusual but valid,** such as the five large orders of the last week. They looked the most suspicious, and they shipped from December 28 to December 30.
+- **A data problem,** such as a shipping date that somebody typed wrong.
+
+Because the test covered every sale, the \$1.3 million is the misstatement itself. The auditor does not project it, as it would an error found in a sample. Grizzly's correction moves the sales out of Year 2, and puts the goods, which had not left yet, back into inventory at their cost:
+
+```journal
+Dec 31, Year 2
+Dr. Sales Revenue[r] 1,300,000
+Cr. Accounts Receivable[a] 1,300,000
+```
+
+```drawing
+id: FIG-AUD-01724
+# Without the January sales, December is an ordinary month
+text: Three columns of monthly revenue at Grizzly. An average month has $4,000,000. December had $5,400,000 as it was recorded, and has $4,100,000 after $1,300,000 of sales moves to January.
+slide: aud/7.8/judge/6
+columns h=330 $
+- gray Average month | 4000000
+- gray December, // as recorded | 5400000
+- green December, // corrected | 4100000
+```
+
+The results also lead to work that the match cannot do. It does not show whether the 31,888 other sales have the right price, or whether a customer may send the goods back. It does not show whether the customer that accounts for 22% of revenue will pay, so the auditor looks at cash received after year-end and at the allowance for credit losses.
 
 ---
 

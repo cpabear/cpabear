@@ -39,6 +39,8 @@ $$
 
 The yield variance is (10,500 - 10,000) × \$4.00 = **\$2,000 U**. Together they equal the materials quantity variance of **\$625 F**: oats (6,825 - 6,000) × \$2 = \$1,650 U, and honey (3,675 - 4,000) × \$7 = \$2,275 F.
 
+To see why the split works, change one thing at a time and price each step at standard. The input allowed, at the recipe, costs 10,000 × \$4.00 = \$40,000. The input used, still at the recipe, would cost 10,500 × \$4.00 = \$42,000, so the extra pounds alone add \$2,000: the yield variance. The input used, in the proportions used, costs 6,825 × \$2 + 3,675 × \$7 = \$39,375, so the change of recipe alone takes off \$2,625: the mix variance. Every step uses standard prices. What Sun Bear really paid for each pound belongs in the materials price variance.
+
 Sun Bear saved \$2,625 by using less honey than the recipe calls for, but it took 500 more pounds of input to make the same granola, which cost \$2,000. The net saving is \$625, before asking whether customers notice the difference. The same split works for labor: a labor mix variance for staffing a job with more senior workers than planned, and a labor yield variance for the total hours.
 
 ```drawing
@@ -254,6 +256,8 @@ The budgeted mix was 60% Alpha and 40% Beta. The actual mix was 50% of each.
 <Picture name="two-product-display" />
 
 To check the result, budgeted CM was (6,000 × \$16) + (4,000 × \$30) = \$216,000. Actual CM was 5,500 × (\$42 - \$24) + 5,500 × (\$58 - \$30) = \$99,000 + \$154,000 = \$253,000, where \$24 and \$30 are the budgeted variable costs. The \$37,000 increase equals the price variance (\$0) plus the volume variance (\$37,000). A shortcut confirms the quantity variance: the budgeted average CM was \$216,000 ÷ 10,000 = \$21.60 per unit, and 1,000 extra units × \$21.60 = \$21,600.
+
+If a question asks for the volume variance in revenue terms, keep the same change in units and multiply by the budgeted price: 500 fewer Alpha × \$40 = \$20,000 U and 1,500 more Beta × \$60 = \$90,000 F, or \$70,000 F in all. The two measures can even point in opposite directions. Suppose a ski shop sells 360 more snowshoes than planned (budgeted price \$80, budgeted CM \$30) and 160 fewer skis (budgeted price \$200, budgeted CM \$55). Its volume variance is \$10,800 F - \$8,800 U = \$2,000 F in contribution margin, but \$28,800 F - \$32,000 U = \$3,200 U in revenue.
 
 The story is now clear. The price changes canceled out. Bear Co. sold 1,000 more units than planned, worth \$21,600, and it shifted its sales toward Beta, the product with the higher margin, worth another \$15,400.
 
@@ -879,6 +883,8 @@ For cost variances, a positive result is unfavorable. For sales variances, a pos
 | Sales volume | (Actual quantity - Budgeted quantity) × Budgeted CM per unit |
 | Sales mix | (Actual mix % - Budgeted mix %) × Total actual units × Budgeted CM per unit |
 | Sales quantity | (Total actual units - Total budgeted units) × Budgeted mix % × Budgeted CM per unit |
+| Market size | (Actual market units - Budgeted market units) × Budgeted share % × Budgeted average CM per unit |
+| Market share | (Actual share % - Budgeted share %) × Actual market units × Budgeted average CM per unit |
 
 ---
 

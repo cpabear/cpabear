@@ -16,7 +16,7 @@ links: Consolidated Financial Statements: the chapter, practice questions, and s
 image park-cake 4:3 w=600
 [right]
 list plain
-- @h1 The parent owns most of a subsidiary, // but __@h1b not all of it__
+- @h1 The parent may own 80% of // a subsidiary, but __@h1b not all of it__
 - @h2 The rest is __@h2b* the noncontrolling interest__ (NCI)
 - @h3 Those owners have // __@h3b a part of its income__
 - @h4 And __@h4b a line in the group's equity__
@@ -73,6 +73,7 @@ list plain
 - @a1 In its own books, // Cub Entertainment earned __@a1b=black $90,000__
 - @a2 20% of that is __@a2b=yellow $18,000__
 - @a3 But the group says __@a3b* $15,000__
+- @a4 So where did __@a4b $3,000__ go?
 --- @two
 # First, take out __@ti2 the extra depreciation__
 [left 38]
@@ -104,7 +105,7 @@ table What was taken out | Amount | Their 20%
 - @i3 (total) Together | $15,000 | ((@i3b $3,000))
 ```
 
-So the whole job is to get one number right: what the park earned. And it's not the number in Cub's own books. [a1] Those say [ti1] [a1b] $90,000, [a2] and 20% of that would be [a2b] $18,000. [a3] The right answer was [a3b] $15,000. So where did $3,000 go? [two] There are two things to take out first. [b1] One goes back to the day that Grizzly bought the park. Its rides were worth [b1b] $100,000 more than its books said. [b1y] They had [b1z] 10 years left, [b1c] so the group has [b1d] $10,000 a year of [ti2] extra depreciation that Cub's own books don't show. [shelf] The other one is from this year. [b2] Cub paints wooden animals, [b2b] and sold some [b2x] to Grizzly. [b2c] A few are still on Grizzly's shelf, [b2e] with [b2d] $5,000 of Cub's profit in them. The group hasn't earned that yet, so [ti4] it has to wait. [br] [c1] So start with $90,000, [c2] take off $10,000, [c3] and take off $5,000. [c4] That leaves [ti3] [c4b] $75,000. [msg] And there's [tm] your missing $3,000. [i1] The other owners take 20% of the depreciation, [i1b] $2,000, [i2] and 20% of the profit that has to wait, [i2b] another $1,000. [i3] Together, that's [i3b] $3,000 less for them.
+So the whole job is to get one number right: what the park earned. And it's not the number in Cub's own books. [a1] Those say [ti1] [a1b] $90,000, [a2] and 20% of that would be [a2b] $18,000. [a3] The right answer was [a3b] $15,000. [a4] So where did [a4b] $3,000 go? [two] There are two things to take out first. [b1] One goes back to the day that Grizzly bought the park. Its rides were worth [b1b] $100,000 more than its books said. [b1y] They had [b1z] 10 years left, [b1c] so the group has [b1d] $10,000 a year of [ti2] extra depreciation that Cub's own books don't show. [shelf] The other one is from this year. [b2] Cub paints wooden animals, [b2b] and sold some [b2x] to Grizzly. [b2c] A few are still on Grizzly's shelf, [b2e] with [b2d] $5,000 of Cub's profit in them. The group hasn't earned that yet, so [ti4] it has to wait. [br] [c1] So start with $90,000, [c2] take off $10,000, [c3] and take off $5,000. [c4] That leaves [ti3] [c4b] $75,000. [msg] And there's [tm] your missing $3,000. [i1] The other owners take 20% of the depreciation, [i1b] $2,000, [i2] and 20% of the profit that has to wait, [i2b] another $1,000. [i3] Together, that's [i3b] $3,000 less for them.
 
 ## What changes their share? (which)
 
@@ -126,7 +127,7 @@ image rainy-park 1:1 w=480
 [right]
 list plain
 - @l1 It loses __@l1b=yellow $50,000__
-- @l2 The other owners take __@l2b* $10,000 of it__
+- @l2 The other owners take 20% // of the loss: __@l2b* $10,000__
 - @l3 Even if their line in equity // __@l3b* goes below zero__
 ```
 
@@ -156,18 +157,18 @@ table Change in the park's income | Year 1 | Year 2 | Year 3 | Year 4
 - The part that comes back | 5,000 | @t4 __@t4b 5,000__ | @t4 5,000 | @t4 5,000
 - (total) Change | ($15,000) | @t6 $5,000 | @t6 $5,000 | @t6 $5,000
 - Change in their 20% | ($3,000) | @t6 __@t6b* $1,000__ | @t6 $1,000 | @t6 $1,000
-text @t7 Do not __@t7b=yellow* forget the other three years__
+text @t7 Do not forget __@t7b=yellow* the other three years__
 ```
 
-An upstream sale can also be equipment. So here's another case. On January 1, the park [ti1] sells Grizzly a machine that paints toys, [m1] at a gain of [m1b] $20,000. [m2] It has [m2b] four years left. That gain isn't real for the group on the first day. [m3] It comes back as Grizzly uses the machine, [m3b] $5,000 a year. [y1] So in the year of the sale, [z1] take [z1b] the whole gain out of the park's income, [z2] and add back [z2b] the first $5,000. [z3] That's [z3b] $15,000 less, so [ty] the other owners have [z3c] $3,000 less. [mt] [t4] Now look at the next year. There's no new gain, but [t4b] $5,000 comes back, [t6] so [ti2] their part [t6b] goes up by $1,000. And it does that every year until the whole gain is back. [t7] Most people remember the first year, and [t7b] forget the other three.
+An upstream sale can also be equipment. So here's another case. On January 1, the park [ti1] sells Grizzly a machine that paints toys, [m1] at a gain of [m1b] $20,000. [m2] It has [m2b] four years left. That gain isn't real for the group on the first day. [m3] It comes back as Grizzly uses the machine, [m3b] $5,000 a year. [y1] So in the year of the sale, [z1] take [z1b] the whole gain out of the park's income, [z2] and add back [z2b] the first $5,000. [z3] That's [z3b] $15,000 less, so [ty] the other owners have [z3c] $3,000 less. [mt] [t4] Now look at the next year. There's no new gain, but [t4b] $5,000 comes back, [t6] so [ti2] their part [t6b] goes up by $1,000. And it does that in Year 3 and in Year 4, too, until the whole gain is back. [t7] Most people remember that their part went down in the first year, and [t7b] forget that it goes up in the other three.
 
 ## Their line in equity (equity)
 
 ```screen
 # Their balance goes __@ti0 up with income__, __@ti1 down with dividends__
 tacct Noncontrolling interest
-- @e1 right January 1 | __@e1b 120,000__
-- @e2 right Share of income | __@e2b 15,000__
+- @e1 right January 1, fair value of 20% | __@e1b 120,000__
+- @e2 right Their part of the income | __@e2b 15,000__
 - @e3 left Dividends to them | __@e3b 6,000__
 - @e4 right (total) December 31 | ((@e4b 129,000))
 --- @dv
@@ -204,7 +205,7 @@ stack max=200000 Year 1: $200,000
 - @w1 gray 185000 $185,000 ;; Grizzly Inc.'s stockholders
 - @w3 (hatch) 15000 __@w3b=yellow* $15,000__ ;; NCI
 text @w2 $200,000 ÷ 100,000 shares = __@w2b=yellow $2.00__
-text @w3 Too high: Grizzly Inc.'s stockholders do not get the $15,000
+text @w3 Too high: __@w4 part of it is not theirs__
 --- @cnt
 # Whose shares __@tc do you count__?
 buckets h=230
@@ -227,7 +228,7 @@ list plain
 small From Disney's Form 10-K for fiscal 2026
 ```
 
-Earnings per share is a number [ti1] for the parent's own stockholders. [p1] So start with the income that belongs to them, [p1b] $185,000. [p2] Then divide by [p2b] Grizzly's 100,000 common shares. [p3] That's [p3b] $1.85. [p4] If Grizzly had preferred stock, you'd [p4b] take off its dividends first. [wrg] [w1] What if you start with [w1b] the whole $200,000? [w2] You get [w2b] $2.00, [w3] and that's too high, because [w3b] $15,000 of it belongs to the other owners. [cnt] And watch [tc] the shares. [u1] [u1b] Grizzly's 100,000 shares [u1c] are the ones [u1d] that count. [u2] A question may tell you that the park has [u2b] 50,000 shares of its own. [u2c] [u2d] Leave them out, because this number isn't for the park's owners. [deps] Disney does [ti2] the same. [y1] The whole group earned $10.6 billion, [y2] but Disney's own shareholders have [y2b] $9.9 billion of that, [y3] and that's the number behind [y3b] $5.63 a share.
+Earnings per share is a number [ti1] for the parent's own stockholders. [p1] So start with the income that belongs to them, [p1b] $185,000. [p2] Then divide by [p2b] Grizzly's 100,000 common shares. [p3] That's [p3b] $1.85. [p4] If Grizzly had preferred stock, you'd [p4b] take off its dividends first. [wrg] [w1] What if you start with [w1b] the whole $200,000? [w2] Divide that by the same shares, and you get [w2b] $2.00. [w3] That's too high, because [w3b] $15,000 of it belongs to the other owners, and [w4] Grizzly's stockholders never get it. [cnt] And watch [tc] the shares. [u1] [u1b] Grizzly's 100,000 shares [u1c] are the ones [u1d] that count. [u2] A question may tell you that the park has [u2b] 50,000 shares of its own. [u2c] [u2d] Leave them out, because this number isn't for the park's owners. [deps] Disney does [ti2] the same. [y1] The whole group earned $10.6 billion, [y2] but Disney's own shareholders have [y2b] $9.9 billion of that, [y3] and that's the number behind [y3b] $5.63 a share.
 
 ## Buying a little more (more)
 
@@ -237,6 +238,7 @@ Earnings per share is a number [ti1] for the parent's own stockholders. [p1] So 
 image buy-back 1:1 w=480
 [right]
 list plain
+- @n0 It pays the other owners __@n0b $70,000__
 - @n1 It already __@n1b has control__
 - @n2 So this is __@n2b* a deal between owners__
 - @n3 The group has __@n3b* no gain and no loss__
@@ -246,6 +248,7 @@ journal In the consolidated statements
 - @j1 Dr __@j1b Noncontrolling interest__ | 64,500
 - @j2 Dr __@j2b* Additional paid-in capital__ | 5,500
 - @j3 Cr __@j3b Cash__ | 70,000
+text @j0 Half of the noncontrolling interest: __@j4 $129,000 ÷ 2 = $64,500__
 --- @wal
 # Walmart bought more __@ti3 of Flipkart__
 logo walmart
@@ -261,9 +264,9 @@ small Rounded, from Walmart's Form 10-K for fiscal 2024
 --- @pho
 # Selling a piece __@tp is not a gain__, either
 logo walmart
-table New investors in PhonePe, also in India | Change
-- @o1 Cash that came in | __@o1b $0.7 billion__
-- @o2 Walmart's part | From about 89% to about 84%
+table PhonePe, another company in India | Change
+- @o1 Cash from new investors | __@o1b $0.7 billion__
+- @o2 Walmart's part | __@o2b About 89% to 84%__
 - @o3 Its paid-in capital | __@o3b* Up $0.6 billion__
 - @o4 Gain in its income | __@o4b* None__
 small Rounded, from Walmart's Form 10-K for fiscal 2024
@@ -276,7 +279,7 @@ buckets h=230
   - @c2b The subsidiary leaves the statements: // __@c2c=yellow* a gain or a loss__
 ```
 
-What if Grizzly wants more of the park? Say that it pays $70,000 for [ti1] half of the other owners' shares. [n1] It [n1b] already has control, so it isn't buying a business. [n2] It's [n2b] a deal between owners, [n3] and that means [n3b] no gain, and no loss. [ment] Their balance was $129,000. [j1] Debit [j1b] half of it, $64,500, because those shares aren't theirs anymore. [j3] Credit [j3b] cash for $70,000. [j2] And the other $5,500 goes to [ti2] Grizzly's [j2b] additional paid-in capital. [wal] Walmart did this in India. [k1] It had [k1a] about 75% of [ti3] Flipkart, an online store, and in its fiscal year 2024, it went [k1b] to about 85%. [k2] The noncontrolling interest [k2b] went down by $1.4 billion, [k3] and paid-in capital [k3b] by $1.1 billion. [k4] And in its income, there was [k4b] no loss from the deal. [pho] It also works [tp] the other way. [o1] That same year, new investors put [o1b] $0.7 billion into PhonePe, another Walmart company in India, [o2] and Walmart's part went down to about 84%. [o3] That raised [o3b] its paid-in capital, [o4] and there was [o4b] no gain. [ctl] [c1] So as long as the parent keeps control, [c1b] the difference goes to [c1c] paid-in capital. But what if [tl] it loses control? [c2] [c2b] Then the subsidiary leaves the group's statements, and there is [c2c] a gain or a loss.
+What if Grizzly wants more of the park? Say that it pays the other owners [n0] [n0b] $70,000 for [ti1] half of their shares. [n1] It [n1b] already has control, so it isn't buying a business. [n2] It's [n2b] a deal between owners, [n3] and that means [n3b] no gain, and no loss. [ment] [j0] Their balance was $129,000. [j1] Debit [j1b] half of it, [j4] $64,500, because those shares aren't theirs anymore. [j3] Credit [j3b] cash for $70,000. [j2] And the other $5,500 goes to [ti2] Grizzly's [j2b] additional paid-in capital. [wal] Walmart did this in India. [k1] It had [k1a] about 75% of [ti3] Flipkart, an online store, and in its fiscal year 2024, it went [k1b] to about 85%. [k2] The noncontrolling interest [k2b] went down by $1.4 billion, [k3] and paid-in capital [k3b] by $1.1 billion. [k4] And in its income, there was [k4b] no loss from the deal. [pho] It also works [tp] the other way. [o1] That same year, new investors put [o1b] $0.7 billion into PhonePe, another Walmart company in India, [o2] and Walmart's part went down, [o2b] from about 89% to about 84%. [o3] That raised [o3b] its paid-in capital by about $0.6 billion, [o4] and there was [o4b] no gain. [ctl] [c1] So as long as the parent keeps control, [c1b] the difference goes to [c1c] paid-in capital. But what if [tl] it loses control? [c2] [c2b] Then the subsidiary leaves the group's statements, and there is [c2c] a gain or a loss.
 
 ## Where the cash goes (cash)
 

@@ -1,358 +1,328 @@
 ---
 number: 16.11
 title: Prepare income tax basis // statements
-subtitle: One set of books on two bases, with the right titles
+subtitle: One dental company, by the rules of its tax return
 bear: journal
 voice: Boyd
 spoken: shine
-strip: Titles & notes | Timing items | Permanent & tax | Full statements
 links: Modified Cash Basis: the chapter, practice questions, and a simulation
 ---
 
-## One set of books, two bases (hook)
+## Statements from the tax return (hook)
 
 ```screen
-# Income tax basis follows __@ti1 the tax return__
+# Can the tax return's numbers do __@a0 both jobs__?
 [left 38]
 image tax-return 1:1 w=480
 [right]
-big A special purpose framework // __@spf other than GAAP__
+big @a1 Yes, on __@a2* the income tax basis__
 list plain
-- @tx1 Uses the methods on the // __@tx1b* federal tax return__
-- @tx2 Can use tax __@tx2b cash__ // or tax __@tx2c accrual__
-- @tx3 Popular because it is // __@tx3b* faster and cheaper__
---- @ch
-# Two traps decide __@ti2 most exam questions__
-buckets h=200
-- @c1 ![report] Presentation
-  - @c1a __@c1b* Non-GAAP titles__
-  - @c1c __@c1d=yellow No cash flow statement__
-- @c2 ![marked-return] Measurement
-  - @c2a Tax timing rules
-  - @c2c __@c2d* No deferred taxes__
---- @kp
-# One set of books, __@ti3 two different answers__
+- @a3 Every item counts when, // and if, __@a4 the tax return counts it__
+--- @b
+# It is __@b0 a special purpose framework__
 [left 38]
-image ledger 1:1 w=460
+image readers-by-name 1:1 w=480
 [right]
 list plain
-- @kp1 Timing items move __@kp1b between years__
-- @kp2 Permanent items __@kp2b* stay on the statement__
-- @kp3 Every dollar still ties to __@kp3b equity__
+- @b1 A set of rules __@b1b other than GAAP__
+- @b2 For readers who __@b2b accept it__, such as // a company's owners and its bank
+- @b3 It costs less, since the work is __@b3b done once__
+--- @c
+# Three things __@c0 make it different__
+cards h=240
+- @c1 ![report] The names ;; They can't __@c1b look like GAAP__
+- @c2 ![calendar] The year ;; Some items move __@c2b to another year__
+- @c3 ![city-bond] The tax return ;; Some items are __@c3b never on it__
 ```
 
-A small private company does not always need a full GAAP audit when its owners and lender only care about [ti1] the tax return. Income tax basis statements are a special purpose framework [spf] outside GAAP that [tx1] apply the exact accounting methods used on the [tx1b] federal tax return. [tx2] Depending on how the business files, that can be the tax [tx2b] cash method or the tax [tx2c] accrual method. [tx3] Owners and banks often prefer this basis because it ties directly to the return and is [tx3b] faster and cheaper to prepare. [ch] On the exam, [ti2] two big traps decide almost every single question. [c1] First, presentation: you must use [c1a] [c1b] non-GAAP titles, [c1c] and [c1d] no cash flow statement is required. [c2] Second, measurement: [c2a] follow the return's timing rules, [c2c] record [c2d] zero deferred taxes, [kp] and still keep [ti3] one clean set of books. [kp1] Timing items shift income [kp1b] between years, [kp2] permanent items [kp2b] stay on the statement, [kp3] and every dollar flows cleanly into [kp3b] equity. [title] In this video, we'll prepare a full set of income tax basis statements for Grizzly Dental Incorporated. We'll check [titles] titles and footnotes, inspect [facts] its Year 2 records, adjust [depreciation] depreciation and credit losses, handle [timing] advance rent and a lawsuit, sort [permanent] permanent items and taxes, and finish with [statements] the complete statements and equity tie-out.
+A company has to fill in a tax return anyway. So can it use [a0] the same numbers for its financial statements? [a1] A private company often can, on [a2] the income tax basis. [a3] Its statements count things the way that [a4] its tax return does. [b] This isn't GAAP. It's [b0] a special purpose framework, [b1] which just means a set of rules [b1b] other than GAAP. [b2] It works when the people who read the statements [b2b] accept it, like the owners and the bank. [b3] And it costs less, because the work is [b3b] done once. [c] Three things [c0] make it different. [c1] The statements have other names, [c1b] so that nobody takes them for GAAP. [c2] Some items count [c2b] in another year, earlier or later. [c3] And some items are in the statements, [c3b] but they're never on the tax return. [title] In this video, we'll go through [names] the names and the notes, and then meet [facts] a dental company. We'll look at [chairs] its chairs, [unpaid] its unpaid bills, [rent] some rent, [lawsuit] and a lawsuit. Then we'll see [never] what the tax return leaves out, [tax] work out the tax, [done] and finish the statements.
 
-## Statement titles and footnote rules (titles)
+## New names, and the notes (names)
 
 ```screen
-strip 1
-# Never use __@ti1=yellow* unmodified GAAP titles__
-table Statement | Avoid (GAAP) | Income tax basis title
-- @tt1 Position | __@tt1b=yellow Balance Sheet__ | __@tt1c* Statement of Assets, Liabilities, // and Equity - Income Tax Basis__
-- @tt2 Performance | __@tt2b=yellow Income Statement__ | __@tt2c* Statement of Revenues and // Expenses - Income Tax Basis__
---- @nc
-# No __@ti3=yellow statement of cash flows__ is required
+# The names must say that __@h0 it is not GAAP__
+table GAAP's name | On the income tax basis
+- @h1 __@h1b=yellow Balance sheet__ | @h2 Statement of Assets, Liabilities, and Equity, // __@h2b Income Tax Basis__
+- @h3 __@h3b=yellow Income statement__ | @h4 Statement of Revenues and Expenses, // __@h4b Income Tax Basis__
+--- @i
+# One statement is __@i0 missing__
 [left 38]
-image report 1:1 w=460
+image blank-box-on-form 1:1 w=460
 [right]
+big @i1 No statement of cash flows __@i1b* is required__
 list plain
-- @nc1 Present a balance sheet // and income statement __@nc1b equivalent__
-- @nc2 Explain __@nc2b* equity changes__ // in a statement or note
-- @nc3 Cash flow statement: __@nc3b=yellow not required__
---- @fn
-# Three footnote rules for __@ti2 income tax basis__
+- @i2 Did equity change? Did the owners // __@i2b take a dividend__, for example?
+- @i3 Explain it in __@i3b a statement or a note__
+--- @j
+# The notes explain __@j0 the basis__
 [left 38]
 image notes 1:1 w=460
 [right]
-list
-- (v@fn1) @fn1 Describe the __@fn1b* basis__ // and GAAP differences
-- (x@fn2) @fn2 __@fn2b=yellow* No need to quantify__ // the dollar differences
-- (v@fn3) @fn3 Give __@fn3b GAAP-like notes__ // for debt or leases
---- @cm
-strip done 1 @cm2 Clear basis
-# Tax cash method vs. __@ti4 tax accrual method__
+list plain
+- @j1 Name the basis, and say __@j2 how it differs from GAAP__
+- @j3 __@j3b=yellow No dollar amounts__ are needed for that
+- @j4 For debt or leases, tell readers // __@j4b about as much as GAAP would__
+```
+
+Start with the names. A reader has to see at once that [h0] this isn't GAAP. [h1] So the name [h1b] balance sheet won't do. [h2] Write statement of assets, liabilities, and equity, and then add [h2b] income tax basis. [h3] And in place of [h3b] income statement, [h4] write statement of revenues and expenses, [h4b] income tax basis. [i] One statement [i0] is missing. [i1] A statement of cash flows [i1b] isn't required. [i2] But if equity changed, because the owners [i2b] took a dividend, for example, [i3] explain that in [i3b] a statement or a note. [j] The notes explain [j0] the basis. [j1] They name it, [j2] and say how it differs from GAAP. [j3] But they don't have to put [j3b] a dollar amount on the difference. [j4] And for things like debt or leases, they tell a reader [j4b] about as much as GAAP would.
+
+## A dental company's first year (facts)
+
+```screen
+# Grizzly Dental Inc. opens __@k1 on January 1, Year 1__
+[left 38]
+image joan 1:1 w=480
+[right]
+big @k2 Its tax return uses __@k2b* the accrual method__
+list plain
+- @k3 Patients' bills: __@k3b $500,000__
+- @k4 Wages and supplies: __@k4b $400,000__
+- @k5 Both are __@k5b the same under GAAP__
+--- @km
+# The statements use __@km0 the tax return's method__
 buckets h=200
-- @cm1 ![register] Tax cash method
-  - @cm1a Revenue when collected, bills when paid
-  - @cm1b Equipment still uses __@cm1c* tax depreciation__
-- @cm2 ![preparer] Tax accrual method
-  - @cm2a Looks closer to GAAP
-  - @cm2b Still follows __@cm2c* tax timing rules__
+- @km1 ![register] Cash method
+  - @km2 Revenue when __@km2b the cash comes in__
+  - @km3 Equipment is __@km3b still depreciated__
+- @km4 ![invoice] Accrual method
+  - @km5 Revenue when __@km5b the work is done__
+  - @km6 Closer to GAAP, but __@km6b* not the same__
+--- @l
+# Six other items __@l0 are not the same__
+buckets h=210
+- @l1 ![calendar] Counted in another year
+  - @l2 Equipment, and unpaid bills
+  - @l3 Rent, and a lawsuit
+- @l4 ![form] Never on the tax return
+  - @l5 Interest on a city's bonds
+  - @l6 A fine
 ```
 
-First, get the titles right. Special purpose statements must never look like GAAP, so [ti1] avoid unmodified GAAP titles. [tt1] Replace [tt1b] Balance Sheet with [tt1c] Statement of Assets, Liabilities, and Equity, Income Tax Basis. [tt2] Replace [tt2b] Income Statement with [tt2c] Statement of Revenues and Expenses, Income Tax Basis. [nc] Also remember: [ti3] no statement of cash flows is required. [nc1] Present those two main [nc1b] equivalents, [nc2] explain [nc2b] equity changes in a statement or note, [nc3] and leave the cash flow statement [nc3b] out. [fn] Three rules govern the [ti2] footnotes. [fn1] Describe the [fn1b] income tax basis and how it differs from GAAP. [fn2] Watch the exam trap: there is [fn2b] no need to quantify the dollar gap from GAAP. [fn3] And for debt or leases, give [fn3b] disclosures similar to GAAP. [cm] Also check which tax method the firm uses. [cm1] On the tax cash method, [cm1a] cash drives routine items, yet [cm1b] equipment still gets capitalized under [cm1c] tax depreciation. [cm2] On the [ti4] tax accrual method, [cm2a] books look closer to GAAP [cm2b] while still following [cm2c] tax timing rules.
+Here's our company. [k1] Grizzly Dental opened on January 1, Year 1. [k2] Its tax return uses [k2b] the accrual method. [k3] In Year 1, it billed its patients [k3b] $500,000, [k4] and its wages and supplies were [k4b] $400,000. [k5] Under GAAP, both of those would be [k5b] the same. [km] Why does it matter [km0] which method the tax return uses? Because the statements use it, too. [km1] Some smaller companies use the cash method. [km2] Then revenue waits until [km2b] the cash comes in. [km3] But equipment is [km3b] still an asset, with depreciation, because the tax law says so. [km4] On the accrual method, [km5] revenue counts when [km5b] the work is done. [km6] That's closer to GAAP, but it's [km6b] not the same. [l] For Grizzly, six items [l0] are different. [l1] Four of them count in another year: [l2] the equipment, the unpaid bills, [l3] some rent, and a lawsuit. [l4] Two are never on the tax return at all: [l5] interest on a city's bonds, [l6] and a fine.
 
-## Grizzly Dental Inc.'s Year 2 records (facts)
+## The chairs (chairs)
 
 ```screen
-# Grizzly Dental Inc. uses the __@ti1 tax accrual method__
-[left 42]
-image dentist-chair 4:3 w=500
+# The equipment uses __@m0 tax depreciation__
+[left 40]
+image dentist-chair 4:3 w=520
 [right]
-big C corporation at a // __@gd0 21% federal tax rate__
+big @m1 Chairs and machines: __@m1b $100,000__
 list plain
-- @gd1 Dental revenue: __@gd1b $800,000__
-- @gd2 Salaries, supplies, rent: __@gd2b $475,000__
-- @gd3 Paid __@gd3b $30,000__ dividends // and __@gd3c $50,000__ estimated taxes
---- @ov1
-# Four __@ti2 timing items__ differ from GAAP
-table Grizzly Dental Inc., Year 2 | GAAP | Tax return
-- @a1 Equipment depreciation | $30,000 | __@a1b $60,000__
-- @a2 Patient credit losses | 15,000 | __@a2b 5,000__
-- @a3 Advance rent collected | 20,000 | __@a3b 40,000__
-- @a4 Probable lawsuit loss | 40,000 | __@a4b 0__
---- @ov2
-# Two __@ti3 permanent items__ stay off Form 1120
-table Grizzly Dental Inc., Year 2 | GAAP | Tax return
-- @p1 Tax-exempt municipal bond interest | $12,000 | __@p1b=yellow $0__
-- @p2 Nondeductible regulatory fine | 5,000 | __@p2b=yellow 0__
-text @p3 Both still appear on __@p3b* income tax basis statements__
+- @m2 GAAP: __@m2b over ten years__, in equal parts
+- @m4 The tax return: __@m4b MACRS__, // the tax law's own tables
+small @m5 MACRS: Modified Accelerated Cost Recovery System
+--- @n
+# The tax return counts __@n0 more of it in Year 1__
+columns h=380 $ lines=1
+- @n1 GAAP, // one tenth | ((@n1b=black 10000))
+- @n2 green MACRS, // 20% in the first year | ((@n2b 20000))
+--- @nn
+# Year 1 can even take __@nn0 the whole cost__
+text @nn1 MACRS, after Year 1
+stack max=100000
+- @nn1 green 20000 $20,000 ;; Used up
+- @nn2 gray 80000 $80,000 ;; Still __@nn2b an asset__
+text @nn3 Bonus depreciation, after Year 1
+stack max=100000
+- @nn4 green 100000 $100,000 ;; All used up, so the asset is __@nn4b at $0__
 ```
 
-Meet Grizzly Dental Incorporated, a C corporation on the [ti1] tax accrual method at [gd0] a 21% flat tax rate. [gd1] In Year 2, dental revenue was [gd1b] $800,000 [gd2] and routine operating expenses were [gd2b] $475,000. Both match across both bases. [gd3] It paid [gd3b] $30,000 in dividends and [gd3c] $50,000 in estimated federal taxes. [ov1] Four [ti2] timing items separate GAAP from the return. [a1] Depreciation doubles to [a1b] $60,000. [a2] Credit losses drop to [a2b] $5,000 of write-offs. [a3] Advance rent climbs to [a3b] $40,000, [a4] and a probable lawsuit is [a4b] zero on the return. [ov2] Two [ti3] permanent items stay off Form 1120: [p1] municipal bond interest is [p1b] zero on the return, [p2] and a regulatory fine is [p2b] zero. [p3] Yet both stay on the [p3b] income tax basis statements.
+First, the chairs. [m1] They cost [m1b] $100,000, with all the machines. [m2] Under GAAP, you'd spread that [m2b] over the ten years that they should last. [m4] But the statements [m0] follow the tax return, and it uses [m4b] MACRS. [m5] Those are the tax law's own depreciation tables, and they're usually faster than GAAP. [n] Look at Year 1. [n1] GAAP takes one tenth, [n1b] $10,000. [n2] For a dentist's equipment, MACRS takes 20% in the first year, [n0] [n2b] $20,000. So that's the depreciation in the statements. [nn] [nn1] After the first $20,000, [nn2] the equipment is [nn2b] an asset of $80,000 on December 31. [nn3] Sometimes the tax law lets a company take [nn0] the whole cost in the first year. That's called bonus depreciation. [nn4] Then the equipment would be at [nn4b] zero, though the patients still sit in it every day. Either way, use what the tax return used.
 
-## Depreciation and patient credit losses (depreciation)
+## Patients who don't pay (unpaid)
 
 ```screen
-strip 2
-# Equipment uses __@ti1 MACRS__, not straight-line
+# The tax return __@o0 doesn't guess__
 [left 38]
-image marked-return 1:1 w=460
+image bills 1:1 w=460
 [right]
-big Equipment cost __@dp0 $300,000__ // on January 1, Year 1
+big @o1 Patients still owe __@o1b $50,000__
 list plain
-- @dp1 GAAP straight-line: __@dp1b $30,000__ // ($60,000 accumulated)
-- @dp2 Tax __@dp2b* MACRS__: __@dp2c $60,000__ // ($110,000 accumulated)
-small @dp4 MACRS: Modified Accelerated Cost Recovery System
---- @dc
-# Higher MACRS lowers Year 2 income by __@ti4 $30,000__
-columns h=370 $ lines=1
-- (legend) green Year 2 depreciation expense
-- @dc1 GAAP straight-line | ((@dc1b=black $30,000))
-- @dc2 Tax MACRS | ((@dc2b $60,000))
-text @dc3 Cumulative MACRS is __@dc3b $50,000 higher__ by December 31, Year 2
---- @cl
-# Credit losses use __@ti2 specific write-offs__
-[left 38]
-image closed-store 1:1 w=460
-[right]
-big Gross patient A/R: __@cl0 $90,000__
-list plain
-- @cl1 GAAP allowance: __@cl1b $15,000__ expense // ($10,000 ending allowance)
-- @cl2 Tax write-offs: __@cl2b* $5,000__ // (__@cl2c=yellow* no allowance__)
-- @cl3 From GAAP: __@cl3b* add $10,000__
---- @ba
-# Compare both assets on __@ti3 December 31__
-table Grizzly Dental Inc., Dec. 31, Year 2 | GAAP | Income tax basis
-- @ba1 Patient receivables | $80,000 net | __@ba1b* $90,000 gross__
-- @ba2 Equipment, net | $240,000 | __@ba2b* $190,000 (MACRS)__
-text @ba3 Both differences show straight up on __@ba3b the balance sheet equivalent__
+- @o2 GAAP: __@o2b estimate__ what will never be paid
+- @o3 The tax return: wait until a bill // is __@o3b written off__
+--- @p
+# So the statements have __@p0 no allowance__
+table Grizzly Dental Inc., Year 1 | GAAP | Income tax basis
+- @p1 Written off in Year 1 | $4,000 | __@p1b $4,000__
+- @p2 Estimate, for the allowance | __@p2b 8,000__ | @p3 __@p3b=yellow None__
+- (total) @p4 Credit loss expense | __@p4a $12,000__ | __@p4b $4,000__
+- @p5 Receivables on December 31 | @p6 $42,000 | __@p5b $50,000__
 ```
 
-Start with depreciation. Dental equipment bought in Year 1 cost [dp0] $300,000. [dp1] GAAP straight-line is [dp1b] $30,000 a year, or $60,000 accumulated. [dp2] Tax law uses [dp4] the Modified Accelerated Cost Recovery System, or [ti1] [dp2b] MACRS: $50,000 in Year 1 and [dp2c] $60,000 in Year 2, totaling $110,000. [dc] [dc1] Comparing [dc1b] $30,000 [dc2] to [dc2b] $60,000, MACRS cuts Year 2 income by [ti4] $30,000 [dc3] and opens a [dc3b] $50,000 cumulative asset gap. [cl] Next, credit losses. Gross receivables are [cl0] $90,000. [cl1] GAAP uses an allowance, recording [cl1b] $15,000 expense and a $10,000 ending allowance. [cl2] Tax law uses [ti2] specific charge-off: [cl2b] $5,000 written off and [cl2c] zero allowance. [cl3] Deducting less expense [cl3b] adds $10,000 to Year 2 tax-basis income. [ba] On [ti3] December 31, [ba1] receivables report at $80,000 net under GAAP versus [ba1b] $90,000 gross on the tax basis, [ba2] while net equipment falls to [ba2b] $190,000 under MACRS, [ba3] flowing straight into [ba3b] the balance sheet equivalent.
+Next, the patients who don't pay. [o1] On December 31, patients still owe [o1b] $50,000. [o2] Under GAAP, you'd [o2b] estimate how much of that will never be paid. [o0] The tax return doesn't guess. [o3] It waits until one patient's bill is clearly worthless, and [o3b] written off. [p] In Year 1, [p1] the company wrote off [p1b] $4,000 of bills. [p2] GAAP would add [p2b] $8,000 more, as an allowance. [p3] The tax basis adds [p3b] nothing. [p4] So the expense would be [p4a] $12,000 under GAAP, but it's only [p4b] $4,000 here. [p5] And since there's [p0] no allowance, the receivables are at the full [p5b] $50,000, [p6] and not at $42,000.
 
-## Advance rent and the lawsuit loss (timing)
+## Rent that came early (rent)
 
 ```screen
-# Advance rent counts __@ti1 when cash arrives__
+# The company __@q0 rents out__ the rooms upstairs
 [left 42]
-image landlord 4:3 w=500
+image landlord 4:3 w=540
 [right]
-big Collected __@rt0 $40,000__ on July 1 // for 12 months of upstairs rent
+big @q1 On July 1, a tenant pays // __@q1b $24,000__ for a whole year
 list plain
-- @rt1 GAAP: __@rt1b $20,000__ earned, // __@rt1c $20,000__ deferred
-- @rt2 Tax basis: all __@rt2b* $40,000__ // in Year 2, __@rt2c=yellow no liability__
-- @rt3 From GAAP: __@rt3b* add $20,000__
---- @lw
-# Estimated lawsuit losses wait __@ti2 until paid__
+- @q2 GAAP: count it as __@q2b it is earned__
+- @q3 The tax return: count it when // __@q3b the cash comes in__
+--- @r
+# All of the rent is __@r0 in Year 1__
+text @r1 GAAP: $12,000 is revenue, and $12,000 is __@r2b a liability__
+blocks 12
+- @r1b green 6
+- @r2 gray 6
+text @r3 Income tax basis: __@r4b $24,000__ is revenue, and there is __@r5b=yellow no liability__
+blocks 12 ;; July 1, Year 1 | June 30, Year 2
+- @r4 green 12
+text @r6 So in Year 2, GAAP has revenue, and the tax basis __@r6b has none__
+```
+
+Third, the rent. The company [q0] rents out the rooms over its office, which it doesn't need. [q1] On July 1, a tenant pays [q1b] $24,000 for the next twelve months. [q2] Under GAAP, you count rent as [q2b] it's earned, month by month. [q3] The tax return counts it when [q3b] the cash comes in, and it does that even on the accrual method. [r] So compare the two. [r1] Under GAAP, [r1b] six months of it, $12,000, is revenue in Year 1. [r2] The other $12,000 is unearned rent, which is [r2b] a liability. [r3] On the tax basis, [r4] all twelve months are [r0] in Year 1. [r4b] That's $24,000 of revenue, [r5b] with no liability at all. [r6] In Year 2 it turns around. GAAP still has six months to count, and the tax basis [r6b] has none.
+
+## A lawsuit (lawsuit)
+
+```screen
+# An estimated loss __@s0 has to wait__
 [left 38]
 image gavel 1:1 w=460
 [right]
-big Probable claim in __@lw0 December, Year 2__
+big @s1 In December, a patient sues
 list plain
-- @lw1 GAAP (ASC 450): accrues // __@lw1b $40,000__ loss and liability
-- @lw2 Tax basis: __@lw2b* $0__ in Year 2, // deducts __@lw2c when paid in Year 3__
-- @lw3 From GAAP: __@lw3b* add $40,000__
---- @sub
-# The subsequent-event trap: __@ti3=yellow* settled before issue__
-timeline 0..10 pad=0
-- @sb0 year gray 0..4 Year 2
-- @sb1 year green 4..10 Year 3
-- @sb2 3 Dec. Year 2 ;; Estimated $40,000
-- @sb3 6.5 Mar. Year 3 ;; Settled and paid // __@sb3b $35,000__
-- @sb4 9 Apr. 15 ;; Year 2 issued
-buckets
-- @sb5 GAAP: recognized event ;; Year 2 = __@sb5b $35,000__; Year 3 = $0
-- @sb6 Tax basis: payment decides ;; Year 2 = __@sb6b* $0__; Year 3 = __@sb6c* $35,000__
---- @rv
-# Watch both items __@ti5 reverse in Year 3__
-table Rent + lawsuit effect (Tax vs. GAAP) | Year 2 | Year 3
-- @rv1 Advance rent ($20k deferred) | __@rv1b +$20,000__ | __@rv1c=yellow -$20,000__
-- @rv2 Lawsuit ($40k paid in Year 3) | __@rv2b +$40,000__ | __@rv2c=yellow -$40,000__
-- (total) @rv3 Combined timing shift | ((@rv3b +$60,000)) | ((@rv3c=black -$60,000))
---- @br
-strip done 2 @br5 $307,000
-# Bridge from GAAP pretax to __@ti4 income tax basis__
-bridge h=410 $ min=225000 max=320000
-- @br0 (start) GAAP // pretax | 267,000
-- @br1 Extra // MACRS | __@br1b=yellow -30,000__
-- @br2 Credit // losses | +10,000
-- @br3 Advance // rent | +20,000
-- @br4 Lawsuit // unpaid | +40,000
-- @br5 (total) Tax basis // pretax | ((@br5b 307,000))
+- @s2 The company will __@s2b probably lose__, // and pay about __@s2c $30,000__
+- @s3 GAAP: a loss __@s3b in Year 1__
+- @s4 The tax return: a loss // __@s4b when it is paid__
+--- @t
+# The loss goes __@t0 in the year it is paid__
+timeline 0..12 pad=90
+- @t1 year gray 0..4 Year 1
+- @t2 year green 4..12 Year 2
+- @t1b 2 w=480 December ;; Estimate: $30,000 // __@t1c=yellow* No loss yet__
+- @t3 8.5 w=480 June ;; Settled, and paid // __@t3b* A loss of $28,000__
+--- @wa
+# A warranty __@wa0 waits, too__
+buckets h=210
+- @wa1 ![report] GAAP
+  - @wa2 Estimates the cost __@wa2b when the work is done__
+- @wa3 ![tax-return] The tax return
+  - @wa4 Waits until the company __@wa4b* pays for a repair__
+--- @u
+# Four items move the income __@u0 by $40,000__
+bridge h=420 $ min=40000 max=115000
+- @u1 (start) GAAP, // before tax | 62000
+- @u2 Chairs | -10000
+- @u3 Unpaid // bills | +8000
+- @u4 Rent | +12000
+- @u5 Lawsuit | +30000
+- @u6 (total) Tax basis, // before tax | ((@u6b 102000))
 ```
 
-Two more timing items raise Year 2 tax-basis income. [rt0] On July 1, Grizzly collected $40,000 cash for a full year of upstairs rent. [rt1] GAAP earns [rt1b] half in Year 2 and defers [rt1c] $20,000 as unearned rent. [rt2] Tax law counts advance rent [ti1] when cash arrives, reporting all [rt2b] $40,000 with [rt2c] zero liability. [rt3] From GAAP, [rt3b] add only the $20,000 deferred, never the whole check. [lw] Next, a patient lawsuit became probable in [lw0] December, estimated at $40,000. [lw1] Under ASC 450, GAAP accrues [lw1b] $40,000 in Year 2. [lw2] Tax law waits [ti2] until payment: [lw2b] zero in Year 2, deducted [lw2c] in Year 3 when paid. [lw3] From GAAP, [lw3b] add $40,000. [sub] Watch [ti3] the subsequent-event trap. [sb0] [sb1] Suppose Grizzly estimated $40,000 in [sb2] December, [sb3] settled and paid [sb3b] $35,000 in March of Year 3, [sb4] before issuing Year 2 statements on April 15. [sb5] GAAP treats that as a recognized event, adjusting Year 2 to [sb5b] $35,000. [sb6] On the tax basis, payment rules: Year 2 stays [sb6b] zero and Year 3 reports [sb6c] $35,000. [rv] Both items [ti5] reverse in Year 3. [rv1] Rent adds [rv1b] $20,000 in Year 2 and flips [rv1c] negative in Year 3; [rv2] the lawsuit adds [rv2b] $40,000 and flips [rv2c] negative, [rv3] shifting [rv3b] plus $60,000 then [rv3c] minus $60,000. [br] Bridge our base case to [ti4] tax-basis pretax income: [br0] start at GAAP $267,000, [br1] subtract [br1b] extra MACRS, [br2] add credit losses, [br3] add rent, [br4] and add the lawsuit, [br5] hitting [br5b] $307,000.
+The fourth one is a lawsuit. [s1] In December, a patient sues. [s2] The company will [s2b] probably lose, and it expects to pay about [s2c] $30,000. [s3] For GAAP, that's enough. The loss is probable, and you can estimate it, so it goes [s3b] in Year 1. [s4] But on the tax return, [s0] it has to wait until [s4b] the money is paid. [t] [t1] [t1b] So in Year 1, [t1c] there's no loss, and nothing that the company owes. [t2] [t3] In June of Year 2, they settle, and the company pays $28,000. [t0] So Year 2 has [t3b] the loss, at what was really paid. [wa] A warranty [wa0] works the same way. Say that the company promises to fix a bad filling for free. [wa1] GAAP [wa2] estimates what that will cost [wa2b] when it does the first job. [wa3] The tax return [wa4] waits until [wa4b] it pays for a repair. [u] You may also have to start [u1] from GAAP's income, here $62,000, and change it. [u2] Take off $10,000, the extra depreciation. [u3] Add back the $8,000 allowance. [u4] Add $12,000 of rent, [u5] and add back the whole lawsuit, $30,000. [u6] On the tax basis, that's [u6b] $102,000, [u0] or $40,000 more.
 
-## Permanent items and zero deferred taxes (permanent)
+## Never on the tax return (never)
 
 ```screen
-strip 3
-# Tax-exempt interest __@ti1* stays on the statement__
+# The city's interest __@v0 is never taxed__
 [left 38]
-image city-bond 1:1 w=460
+image city-bond 1:1 w=480
 [right]
-big Municipal bond interest: __@pm1 +$12,000__
+big @v1 Interest on city bonds: __@v1b $3,000__
 list plain
-- @pm1a Excluded from __@pm1b Form 1120__ taxable income
-- @pm1c Still reported on the statement so // __@pm1d* every receipt enters retained earnings__
---- @pf
-# Nondeductible fines __@ti5* stay on the statement__, too
+- @v2 On the tax return: __@v2b=yellow not income__
+- @v3 In the statements: __@v3b still revenue__
+--- @w
+# And the fine __@w0 is never deducted__
 [left 38]
-image fine-notice 1:1 w=460
+image fine-notice 1:1 w=480
 [right]
-big Regulatory fine paid: __@pm2 -$5,000__
+big @w1 A fine, paid to the state: __@w1b $1,000__
 list plain
-- @pm2a Never deductible on __@pm2b Form 1120__
-- @pm2c Still reported as an expense so // __@pm2d* cash and equity stay in balance__
---- @ti
-# Taxable income on Form 1120 is __@ti2 $300,000__
-table Grizzly Dental Inc., Year 2 | Amount
-- @txa Tax-basis pretax income | $307,000
-- @txb Less: municipal bond interest | (12,000)
-- @txc Plus: nondeductible fine | 5,000
-- (total) @txd Taxable income (Form 1120) | ((@txdb $300,000))
-eq @txe $300,000 × 21% | @txf = ((@txfb **$63,000**)) current tax
---- @tp
-# Estimated payments leave __@ti6 $13,000__ payable
-bridge h=390 $ min=0 max=75000
-- @tp1 (start) Year 2 // tax owed | 63,000
-- @tp2 Estimated // payments | __@tp2b -50,000__
-- @tp3 (total) Taxes // payable | ((@tp3b 13,000))
-text @tp4 Accrual taxpayers record the __@tp4b* full $63,000__ expense, not just cash paid
---- @dti
-# No book-tax timing gap means __@ti4=yellow* no deferred taxes__
-[left 42]
-image deferred-tax-rate-staircase 4:3 w=500
-[right]
-list plain
-- @di1 Statements already match // __@di1b the tax return's timing__
-- @di2 Zero temporary differences // under __@di2b ASC 740__
-- @di3 No __@di3b* deferred tax asset__ // or __@di3c* deferred tax liability__
---- @dt
-strip done 3 @dt4 $63,000
-# Compare Year 2 __@ti3 income tax expense__
-table Grizzly Dental Inc., Year 2 | GAAP | Income tax basis
-- @dt1 Current federal tax | $63,000 | $63,000
-- @dt2 Deferred tax benefit | (8,400) | __@dt2b=yellow* 0__
-- (total) @dt3 Income tax expense | $54,600 | ((@dt4 $63,000))
+- @w2 On the tax return: __@w2b=yellow not a deduction__
+- @w3 In the statements: __@w3b still an expense__
+- @w4 The cash __@w4b* really came in, and went out__
 ```
 
-Notice two items we left alone on that bridge. First, Grizzly earned [pm1] $12,000 of municipal bond interest. [pm1a] It stays off [pm1b] Form 1120 taxable income, [pm1c] yet [ti1] stays on the statement so [pm1d] every real receipt reaches retained earnings. [pf] Second, Grizzly paid a [pm2] $5,000 fine. [pm2a] It is never deductible on [pm2b] Form 1120, [pm2c] yet [ti5] stays on the statement so [pm2d] cash and equity balance. [ti] Both drop out only when computing [ti2] taxable income. [txa] Start at $307,000, [txb] strip out the exempt interest, [txc] add back the fine, [txd] and taxable income is [txdb] $300,000. [txe] At 21%, [txf] current federal tax is [txfb] $63,000. [tp] [tp1] Against that bill, [tp2] Grizzly paid [tp2b] $50,000 in estimates, [tp3] leaving [ti6] [tp3b] $13,000 payable. [tp4] Because Grizzly uses the tax accrual method, its expense is the [tp4b] full $63,000 owed, not just cash paid. [dti] Now for the biggest trap: [ti4] zero deferred taxes. [di1] Because the statements match [di1b] the return's timing, [di2] there are zero temporary gaps under [di2b] ASC 740, [di3] so no [di3b] deferred tax asset and no [di3c] deferred tax liability exist. [dt] Compare Year 2 [ti3] tax expense. [dt1] Current tax matches. [dt2] GAAP subtracts an $8,400 deferred tax benefit, [dt3] reporting $54,600, [dt4] while the tax basis records [dt2b] zero deferred tax and reports $63,000.
+Now the two items that are never on the tax return. [v1] The company owns some city bonds, and they paid [v1b] $3,000 of interest. [v0] That's never taxed, [v2] so on the tax return, [v2b] it isn't income. [v3] But the statements [v3b] still show it as revenue. [w] The company also paid [w1] the state [w1b] a fine of $1,000, for the way that it threw away its waste. [w0] You can never deduct that, [w2] so the tax return [w2b] leaves it out. [w3] But in the statements, it's [w3b] still an expense. [w4] Why? Because the cash [w4b] really did come in, and really did go out. If you left them out, the statements wouldn't balance.
 
-## The finished statements and equity tie-out (statements)
+## The tax itself (tax)
 
 ```screen
-strip 4
-# Statement of Revenues and Expenses - __@ti1 Income Tax Basis__
-statement Grizzly Dental Inc., Year 2 | Amount
-- @sr1 Dental revenue ($800k) and advance rent ($40k) | $840,000
-- @sr2 Op. expenses ($475k), MACRS ($60k), write-offs ($5k) | (540,000)
-- (total) @sr3 Operating income (taxable income) | $300,000
-- @sr4 Tax-exempt interest ($12k) less fine ($5k) | __@sr4b 7,000__
-- @sr5 Federal income tax (current only) | (63,000)
-- (double) @sr6 __@sr6b=arrow Net income - income tax basis__ | ((@sr6c $244,000))
---- @ni
-# Tax-basis net income beats GAAP by __@ti7 $31,600__
-columns h=370 $ lines=1
-- (legend) green Year 2 net income
-- @ni1 GAAP ($267k - $54.6k tax) | ((@ni1b=black $212,400))
-- @ni2 Income tax basis ($307k - $63k tax) | ((@ni2b $244,000))
-text @ni3 Driven by $40k net timing items less $8.4k deferred benefit
---- @re
-# Roll __@ti5 retained earnings__ to December 31
-bridge h=410 $ min=80000 max=390000
-- @re1 (start) Retained // Jan. 1 | 126,000
-- @re2 Tax-basis // net income | __@re2b +244,000__
-- @re3 Dividends // paid | -30,000
-- @re4 (total) Retained // Dec. 31 | ((@re4b 340,000))
-text @re5 Plus $100,000 common stock equals __@re5b* $440,000__ equity
---- @sa
-# Assets on December 31 - __@ti2 Income Tax Basis__
-statement Grizzly Dental Inc., Dec. 31, Year 2 | Amount
-- @sa1 Cash | $170,000
-- @sa2 Patient receivables, gross (no allowance) | __@sa2b* 90,000__
-- @sa3 Municipal bonds, at cost | 200,000
-- @sa4 Equipment ($300k) less MACRS dep. ($110k) | __@sa4b* 190,000__
-- (double) @sa5 Total assets | ((@sa5b $650,000))
---- @sl
-# Liabilities and Equity - __@ti6 Income Tax Basis__
-statement Grizzly Dental Inc., Dec. 31, Year 2 | Amount
-- @sl1 Accounts payable ($47k) and taxes payable ($13k) | $60,000
-- @sl2 Long-term note payable | 150,000
-- (total) @sl3 Total liabilities (no unearned, lawsuit, or DTL) | $210,000
-- @sl4 Common stock ($100k) and retained earnings ($340k) | __@sl4b* 440,000__
-- (double) @sl5 Total liabilities and equity | ((@sl5b $650,000))
---- @bs2
-# Compare total assets and liabilities __@ti8 across both bases__
-table Grizzly Dental Inc., Dec. 31, Year 2 | GAAP | Income tax basis
-- @b2a Total assets | $694,200 | __@b2ab $650,000__
-- @b2b Total liabilities | $270,000 | __@b2bb $210,000__
-- (total) @b2c Stockholders' equity | $424,200 | ((@b2cb $440,000))
---- @er
-strip done 4 @er6 $440,000
-# Reconcile GAAP equity to __@ti3 tax-basis equity__
-bridge h=410 $ min=360000 max=455000
-- @er0 (start) GAAP // equity | 424,200
-- @er1 Extra // MACRS | -50,000
-- @er2 No // allow. | +10,000
-- @er3 No un- // earned | +20,000
-- @er4 No law- // suit | +40,000
-- @er5 No net // DTA | __@er5b=yellow -4,200__
-- @er6 (total) Tax // equity | ((@er6b 440,000))
-small @er7 DTA: deferred tax asset; DTL: deferred tax liability ($14,700 DTA - $10,500 DTL)
---- @ck
-# Five checks on __@ti4 every tax-basis set__
+# The tax is on __@x0 $100,000__
+table Grizzly Dental Inc., Year 1 | Amount
+- @x1 Income before tax, in the statements | $102,000
+- @x2 Interest on city bonds | __@x2b (3,000)__
+- @x3 The fine | __@x3b 1,000__
+- (total) @x4 Taxable income | ((@x4b $100,000))
+eq @x5 $100,000 | @x5+0.4 × 21% | @x6 = ((@x6b $21,000))
+--- @y
+# There is no __@y0=yellow deferred tax__
 [left 38]
-image ledger 1:1 w=460
+image two-forms 1:1 w=480
 [right]
-list ticks
-- @ck1 Titles name __@ck1b the income tax basis__
-- @ck2 A/R is __@ck2b gross__; equipment uses __@ck2c MACRS__
-- @ck3 Zero __@ck3b deferred taxes__ anywhere
-- @ck4 Permanent items __@ck4b hit retained earnings__
-- @ck5 No cash flow statement; __@ck5b basis note attached__
+big @y1 It comes from counting an item // __@y1b in two different years__
+list plain
+- @y2 GAAP has one year, and the tax return another
+- @y3 Here, they both have __@y3b the same year__
+- @y4 So there's no deferred tax __@y4b=yellow asset or liability__
 ```
 
-Now inspect the finished statements. First, the Statement of Revenues and Expenses, [ti1] Income Tax Basis. [sr1] Dental services plus all advance rent give $840,000. [sr2] Subtract operating costs, MACRS, and write-offs, [sr3] leaving $300,000 of taxable income. [sr4] Add the [sr4b] net $7,000 from exempt interest and the fine, [sr5] deduct current tax, [sr6] and [sr6b] tax-basis net income is [sr6c] $244,000. [ni] Compare the bottom line: [ni1] GAAP reports [ni1b] $212,400 [ni2] while tax basis reports [ni2b] $244,000, [ti7] $31,600 higher [ni3] after timing items and deferred taxes. [re] Roll [ti5] retained earnings forward: [re1] open at $126,000, [re2] add [re2b] net income, [re3] subtract dividends, [re4] and end at [re4b] $340,000. [re5] Plus common stock gives [re5b] $440,000 equity. [sa] On the asset half of the Statement of Assets, Liabilities, and Equity, [ti2] Income Tax Basis, [sa1] cash, [sa2] [sa2b] $90,000 gross receivables, [sa3] municipal bonds, [sa4] and [sa4b] $190,000 net MACRS equipment [sa5] total [sa5b] $650,000. [sl] On the [ti6] liabilities and equity half, [sl1] payables [sl2] and the note [sl3] total $210,000, with no unearned rent, lawsuit accrual, or deferred tax liability, DTL. [sl4] Equity is [sl4b] $440,000, [sl5] balancing at [sl5b] $650,000. [bs2] Side by side [ti8] across both bases, [b2a] assets drop to [b2ab] $650,000, [b2b] liabilities drop to [b2bb] $210,000, [b2c] and equity climbs from $424,200 to [b2cb] $440,000. [er] Tie GAAP equity to [ti3] tax-basis equity directly: [er0] start at $424,200, [er1] subtract extra MACRS, [er2] add back the allowance, [er3] unearned rent, [er4] and lawsuit, [er5] and remove [er7] the net GAAP deferred tax asset, or DTA, [er5b] minus $4,200, [er6] landing right on [er6b] $440,000. [ck] Run [ti4] five final checks: [ck1] [ck1b] tax-basis titles, [ck2] [ck2b] gross receivables and [ck2c] MACRS equipment, [ck3] zero [ck3b] deferred taxes, [ck4] permanent items [ck4b] in retained earnings, [ck5] and no cash flow statement, with a [ck5b] basis note.
+So how much is the tax? [x1] The statements have $102,000 of income before tax. [x2] Take out the bond interest, [x2b] $3,000, [x3] and put back the fine, [x3b] $1,000. [x4] Taxable income is [x0] [x4b] $100,000. [x5] At 21%, [x6] the tax is [x6b] $21,000. That's the current tax, and it's an expense in the statements. [y] What about [y0] deferred tax? There isn't any. [y1] You get deferred tax when the same item counts [y1b] in two different years, [y2] one for GAAP, and another for the tax return. [y3] Here, both use [y3b] the same year. [y4] So there's nothing to put off, and no deferred tax [y4b] asset or liability.
 
-## The whole framework on one screen (recap)
+## The finished statements (done)
 
 ```screen
-strip off
-# Income tax basis, __@ti1 on one screen__
+# Here is __@z0 Year 1__, on the income tax basis
+statement Grizzly Dental Inc. ;; Statement of Revenues and Expenses, Income Tax Basis | Year 1
+- @z1 Patients' bills | $500,000
+- @z2 Rent, and interest | 27,000
+- @z3 Wages and supplies | (400,000)
+- @z4 Depreciation, and bills written off | (24,000)
+- @z5 The fine | (1,000)
+- (total) @z6 Income before tax | 102,000
+- @z7 Income tax | (21,000)
+- (double) @z8 Net income | ((@z8b $81,000))
+--- @aa
+# And here is __@aa0 the last day__
+statement Grizzly Dental Inc. ;; Statement of Assets, Liabilities, and Equity, Income Tax Basis | December 31
+- @aa1 Cash | $77,000
+- @aa2 Receivables | __@aa2b 50,000__
+- @aa3 City bonds | 60,000
+- @aa4 Equipment, less depreciation | __@aa4b 80,000__
+- (double) @aa5 Total assets | $267,000
+--- @ab
+# The other side __@ab0 comes to the same__
+statement Grizzly Dental Inc. ;; Statement of Assets, Liabilities, and Equity, Income Tax Basis | December 31
+- @ab1 Accounts payable | $30,000
+- @ab2 Income tax payable | 6,000
+- @ab3 Common stock | 150,000
+- @ab4 Retained earnings | __@ab4b 81,000__
+- (double) @ab5 Total liabilities and equity | $267,000
+--- @bb
+# Check __@bb0 what is not there__
+[left 38]
+image marked-return 1:1 w=480
+[right]
+list plain
+- @bb1 No __@bb1b=yellow allowance__ for bills that aren't paid
+- @bb2 No __@bb2b=yellow unearned rent__
+- @bb3 No __@bb3b=yellow lawsuit__ that is only an estimate
+- @bb4 No __@bb4b=yellow deferred tax__
+```
+
+Now put it together. [z0] Here's Year 1. [z1] The patients' bills are $500,000. [z2] All of the rent, and the bond interest, come to $27,000. [z3] Take off $400,000 for wages and supplies, [z4] $24,000 for the chairs and the unpaid bills, [z5] and the fine. [z6] That's the $102,000, [z7] less $21,000 of tax. [z8] So net income is [z8b] $81,000. [aa] And here's [aa0] December 31. [aa1] There's $77,000 of cash, [aa2] the receivables [aa2b] in full, [aa3] the bonds, at their cost, [aa4] and the equipment, [aa4b] after the tax return's depreciation. [aa5] The assets come to $267,000. [ab] On the other side, [ab1] the company owes its suppliers $30,000. [ab2] It paid most of its tax during the year, so it owes $6,000 more. [ab3] The owners put in $150,000, [ab4] and they've kept [ab4b] all $81,000 of the net income. [ab5] That's [ab0] $267,000, too. [bb] Before you finish, check [bb0] what isn't there. [bb1] There's no [bb1b] allowance for the patients' bills. [bb2] There's no [bb2b] unearned rent, [bb3] no [bb3b] lawsuit that's only an estimate, [bb4] and no [bb4b] deferred tax.
+
+## Six rules for the income tax basis (recap)
+
+```screen
+# The statements __@rt follow the tax return__
 recap
-- @rc1 :file-text: Titles & notes | @rc1b Name the basis; __@z1* no need to quantify__ GAAP gaps
-- @rc2 :trending-down: Equipment & A/R | @rc2b Use __@z2* MACRS__ and specific write-offs
-- @rc3 :calendar-clock: Advance rent | @rc3b Revenue __@z3* when received__, no liability
-- @rc4 :gavel: Lawsuit losses | @rc4b Deduct __@z4* only when paid__
-- @rc5 :landmark: Permanent items | @rc5b On statements, __@z5* off Form 1120__
-- @rc6 :shield-off: Deferred taxes | @rc6b Always __@z6* zero__ (no DTA or DTL)
+- @r1a :file-text: Names | @r1c Add __@r1d* Income Tax Basis__
+- @r2a :armchair: Equipment | @r2c Use __@r2d* the tax return's__ depreciation
+- @r3a :receipt: Unpaid bills | @r3c Count them when __@r3d* written off__
+- @r4a :key: Rent, and lawsuits | @r4c Count them when __@r4d* the cash moves__
+- @r5a :landmark: Bond interest, and fines | @r5c __@r5d* Still__ in the statements
+- @r6a :ban: Deferred tax | @r6c __@r6d* None__
 ```
 
-Here is the income tax basis, [ti1] on one screen. [rc1] Use tax-basis titles, skip the cash flow statement, and describe GAAP gaps in the notes with [rc1b] [z1] no need to quantify them. [rc2] Use [rc2b] [z2] MACRS depreciation and specific bad-debt write-offs. [rc3] Record advance rent [rc3b] [z3] when received, with no liability. [rc4] Deduct lawsuit losses [rc4b] [z4] only when paid. [rc5] Keep municipal interest and fines on the statements, [rc5b] [z5] off Form 1120. [rc6] And deferred taxes are always [rc6b] [z6] zero, with no DTA or DTL.
+Here's all of it. The statements [rt] follow the tax return. [r1a] The names [r1c] end with [r1d] income tax basis. [r2a] Equipment [r2c] uses [r2d] the tax return's depreciation. [r3a] Unpaid bills count [r3c] when they're [r3d] written off. [r4a] Rent that comes early and lawsuits count [r4c] when [r4d] the cash moves. [r5a] Bond interest and fines are [r5c] [r5d] still in the statements. [r6a] And deferred tax? [r6c] [r6d] There's none.
 
-## Where to go next (outro)
+## Ask two questions (outro)
 
-[links] Match the tax return's timing, keep permanent items on the statements, and skip deferred taxes, and every tax-basis statement will balance. [next] Next, we'll switch to financial ratios and test what paying a bill, buying back stock, switching inventory methods, or signing a lease does to a ratio.
+[links] So for every item, ask two things. In which year is it on the tax return? And is it on the tax return at all? [next] In the next video, one thing happens to a company, and you'll say which way a ratio moves.

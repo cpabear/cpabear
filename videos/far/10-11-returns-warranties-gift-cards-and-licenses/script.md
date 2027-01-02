@@ -56,6 +56,8 @@ journal The cost, at $120 each
 - @c1 Dr Cost of goods sold | 11,400
 - @c2 Dr Right of return asset | 600
 - @c3 Cr Inventory | 12,000
+text @c1 95 speakers at $120: $11,400
+text @c2b The other five: __@c2b+0.4 $600__
 --- @c4
 # Don't __@c4+0.3=yellow net the two__
 buckets h=190
@@ -63,6 +65,7 @@ buckets h=190
   - @c4b+0.3 $1,000, at __@c4b+1.4 the selling price__
 - @c5 ![packages] Right of return asset
   - @c5+0.3 $600, at __@c5+1.4 cost__
+text @c6 Two lines __@c6+0.7 on the balance sheet__, and not one
 --- @nk
 # Nike has __@nk+0.4 one of each__
 logo nike
@@ -75,7 +78,7 @@ table May 31, 2026 | Amount
 small Nike's Form 10-K for fiscal 2026
 ```
 
-Polar Co. makes wireless speakers. [r0] It sells 100 of them for $200 each, and customers [r0b] can send them back for a refund. [r2] From experience, Polar expects that [ti1] five will come back. [r3] So its revenue is 95 times $200, or $19,000. [j0] What about the other $1,000? [j1] Customers owe the full $20,000. [j2] Only $19,000 is sales revenue. [j3] Polar expects to give the rest back, so it's [ti2] a refund liability. [c0] The cost splits the same way. Each speaker cost $120. [c1] Cost of goods sold is for 95 speakers, $11,400. [c2] The other five cost $600. Polar expects to get them back, so that's an asset, called [ti3] a right of return asset. [c3] And all 100 speakers leave inventory. [c4] Don't net the two. [c4b] One's a liability, at the selling price, [c5] and one's an asset, at cost. [nk] Nike has one of each. In May 2026, [n1] it had a reserve of $1.1 billion for returns. [n2] And for the cost of the goods it expects back, it had an asset of about half a billion dollars.
+Polar Co. makes wireless speakers. [r0] It sells 100 of them for $200 each, and customers [r0b] can send them back for a refund. [r2] From experience, Polar expects that [ti1] five will come back. [r3] So its revenue is 95 times $200, or $19,000. [j0] What about the other $1,000? [j1] Customers owe the full $20,000. [j2] Only $19,000 is sales revenue. [j3] Polar expects to give the rest back, so it's [ti2] a refund liability. [c0] The cost splits the same way. Each speaker cost $120. [c1] Cost of goods sold is for 95 speakers, $11,400. [c2] The other five cost [c2b] $600. Polar expects to get them back, so that's an asset, called [ti3] a right of return asset. [c3] And all 100 speakers leave inventory. [c4] Don't net the two against each other. [c4b] The refund is a liability, at the selling price. [c5] The speakers that come back are an asset, at cost. [c6] So they're two lines on the balance sheet, and not one. [nk] Nike has one of each. In May 2026, [n1] it had a reserve of $1.1 billion for returns. [n2] And for the cost of the goods it expects back, it had an asset of about half a billion dollars.
 
 ## A warranty or points with the sale (extras)
 
@@ -136,6 +139,7 @@ big @d1 That part is called breakage
 list plain
 - @d2 Expected to be used: __@d2+1.6 $45,000__
 - @d3 Expected breakage: __@d3+0.4 $5,000__
+- @d4 On the day of the sale: __@d4+0.5=yellow not revenue yet__
 --- @e0
 # Breakage __@ti3 follows the cards that are used__
 svg h=420
@@ -160,13 +164,13 @@ tacct Contract liability
 - @y4 right (total) Ending | ((@y4+0.5 30,000))
 --- @yy
 # What about __@ti5 next year__?
-table | Used | Share | Breakage | Revenue
+table | Used | Share of $45,000 | Breakage | Revenue
 - @yy1 Year 1 | $18,000 | 40% | $2,000 | $20,000
 - @yy2 Year 2 | ((@yy2+0.8=black 13,500)) | ((@yy3 30%)) | ((@yy4 1,500)) | ((@yy5 15,000))
 text @yy6 The other 30% __@yy6+0.6 comes later__, with the last of the cards
 ```
 
-Next, a gift card. It's [ti1] money in advance. [g1] Polar sells $50,000 of them, [g2] and all of it is a contract liability. [g3] There's no revenue, because Polar still owes the speakers. [d0] But some of that money will [ti2] never be used. Maybe the card is in a drawer. [d1] That part is called breakage. [d2] Of the $50,000, Polar expects customers to use $45,000. [d3] The other $5,000 is breakage. When is it revenue? Not on the day of the sale. [e0] Breakage [ti3] follows the cards that are used. [e1] This year, customers use [e1b] $18,000. [e2] That's 40% of what Polar expects them to use. So it recognizes [e3] 40% of the breakage, too, which is [e3b] $2,000. [e4] The revenue is $18,000 plus $2,000, or $20,000. [x0] The hard part is what to [ti4] divide by. [x1] If you divide by all the cards sold, you get 36%, [x2] and only $1,800. That's the common mistake. [x3] Divide by the cards that will be used, [x4] and it's $2,000. [y0] So what does Polar still owe? [y1] Start with $50,000. [y2] Take out what was used, [y3] and the breakage, [y4] and $30,000 is left. [yy] What about [ti5] next year? [yy1] So far, 40% is done. [yy2] In Year 2, customers use $13,500 more. [yy3] That's 30% of the $45,000, [yy4] so 30% of the breakage is $1,500, [yy5] and the revenue is $15,000. [yy6] The last 30% comes with the rest of the cards.
+Next, a gift card. It's [ti1] money in advance. [g1] Polar sells $50,000 of them, [g2] and all of it is a contract liability. [g3] There's no revenue, because Polar still owes the speakers. [d0] But some of that money will [ti2] never be used. Maybe the card is in a drawer. [d1] That part is called breakage. [d2] Of the $50,000, Polar expects customers to use $45,000. [d3] The other $5,000 is breakage. When is it revenue? [d4] Not on the day of the sale. [e0] Breakage [ti3] follows the cards that are used. [e1] This year, customers use [e1b] $18,000. [e2] That's 40% of what Polar expects them to use. So it recognizes [e3] 40% of the breakage, too, which is [e3b] $2,000. [e4] The revenue is $18,000 plus $2,000, or $20,000. [x0] The hard part is what to [ti4] divide by. [x1] If you divide by all the cards sold, you get 36%, [x2] and only $1,800. That's the common mistake. [x3] Divide by the cards that will be used, [x4] and it's $2,000. [y0] So what does Polar still owe? [y1] Start with $50,000. [y2] Take out what was used, [y3] and the breakage, [y4] and $30,000 is left. [yy] What about [ti5] next year? [yy1] So far, 40% is done. [yy2] In Year 2, customers use $13,500 more. [yy3] That's 30% of the $45,000, [yy4] so 30% of the breakage is $1,500, [yy5] and the revenue is $15,000. [yy6] The last 30% comes with the rest of the cards.
 
 ## Can you keep the unused money? (keep)
 
@@ -216,7 +220,8 @@ logo planet-fitness
 image gym-weights 1:1 w=480
 [right]
 big @pf1 At the clubs that it owns
-text @pf2 "The Company recognizes enrollment // fees ratably over the estimated duration // of the membership life, which is // __@pf3=line generally two years__."
+text @pf2 The fee becomes revenue // over the time that __@pf2b it expects // a member to stay__
+text @pf3 That is __@pf3+0.5=line "generally two years"__
 small Planet Fitness's Form 10-K for 2025
 --- @u0
 # Does a renewal cost __@ti3 the fee again__?
@@ -234,7 +239,7 @@ table Does a renewal cost the fee again? | Spread over | Fee | Month
 - @u3 No: customers stay two years | 24 months | $25 | ((@u4 $125))
 ```
 
-A new customer often pays a fee to join, and can't get it back. Is that [ti1] revenue on day one? [a1] Somebody fills in a form, and opens an account. [a2] That usually gives the customer nothing by itself. [a3] So the fee is an advance for what comes later. [pf] Planet Fitness [ti2] spreads its fee. [pf1] At the clubs that it owns, [pf2] it recognizes the fee over the time that it expects a member to stay, [pf3] which is "generally two years." [u0] How do you know how long? Ask if a renewal costs [ti3] the fee again. [ua] If it does, spread the fee over the contract. [ub] If it doesn't, spread it over the time that you expect customers to stay, [uc] as long as skipping the fee is a material right, like the points. [ud] Say that Polar plays music in shops, for a $600 setup fee and $100 a month. [u1] If every one-year renewal costs the fee again, that's 12 months, at $50. [u2] So a month's revenue is $150. [u3] If renewals skip the fee, and customers stay two years, it's 24 months, at $25. [u4] Then a month is $125.
+A new customer often pays a fee to join, and can't get it back. Is that [ti1] revenue on day one? [a1] Somebody fills in a form, and opens an account. [a2] That usually gives the customer nothing by itself. [a3] So the fee is an advance for what comes later. [pf] Planet Fitness [ti2] spreads its fee. [pf1] At the clubs that it owns, [pf2] it recognizes the fee over the time that [pf2b] it expects a member to stay, [pf3] which is "generally two years." [u0] How do you know how long? Ask if a renewal costs [ti3] the fee again. [ua] If it does, spread the fee over the contract. [ub] If it doesn't, spread it over the time that you expect customers to stay, [uc] as long as skipping the fee is a material right, like the points. [ud] Say that Polar plays music in shops, for a $600 setup fee and $100 a month. [u1] If every one-year renewal costs the fee again, that's 12 months, at $50. [u2] So a month's revenue is $150. [u3] If renewals skip the fee, and customers stay two years, it's 24 months, at $25. [u4] Then a month is $125.
 
 ## A patent, or a brand (licenses)
 
@@ -257,6 +262,7 @@ svg h=480
 <text x="860" y="36" font-weight="500" data-at="k2">The brand name</text><g data-at="k2b"><column x="860" y="344" width="116" height="56" class="green" /><column x="1006" y="344" width="116" height="56" class="green" /><column x="1152" y="344" width="116" height="56" class="green" /><column x="1298" y="344" width="116" height="56" class="green" /><column x="1444" y="344" width="116" height="56" class="green" /><text x="860" y="322" hl="k2b">$10,000</text></g>
 <text class="ax" x="58" y="456" text-anchor="middle">Year 1</text><text class="ax" x="204" y="456" text-anchor="middle">Year 2</text><text class="ax" x="350" y="456" text-anchor="middle">Year 3</text><text class="ax" x="496" y="456" text-anchor="middle">Year 4</text><text class="ax" x="642" y="456" text-anchor="middle">Year 5</text>
 <text class="ax" x="918" y="456" text-anchor="middle">Year 1</text><text class="ax" x="1064" y="456" text-anchor="middle">Year 2</text><text class="ax" x="1210" y="456" text-anchor="middle">Year 3</text><text class="ax" x="1356" y="456" text-anchor="middle">Year 4</text><text class="ax" x="1502" y="456" text-anchor="middle">Year 5</text>
+text @k3 Renewed early? That revenue waits until __@k3+3.2 the new term begins__
 --- @di
 # When is __@ti3 a film__ revenue for Disney?
 logo disney
@@ -265,10 +271,11 @@ image projector 1:1 w=480
 [right]
 big @di1 A broadcaster pays a fixed fee
 text @di2 Revenue "when the content is // __@di3=line available for use by the licensee__"
+text @di4 The licensee is __@di4+0.6 the broadcaster__
 small Disney's Form 10-K for fiscal 2026
 ```
 
-A license lets somebody use what you've created. When is it revenue? It depends on what [ti1] the customer gets. [l1] Functional property is something like [l1b] software, a patent, or a film. [l2] It works as it is. [l3] So the revenue comes at once, when the customer can first use it. [l4] Symbolic property is [l4b] a brand, a logo, or a franchise. [l5] It has value because you keep supporting it. [l6] So the revenue is spread over the license. [k0] Say that Polar licenses a patent and its brand name for five years, at [ti2] $50,000 each. [k1] The patent is [k1b] $50,000 of revenue in Year 1, and nothing after that. [k2] The brand is [k2b] $10,000 a year. [di] What about [ti3] a film? [di1] When a broadcaster pays Disney a fixed fee to show one, [di2] Disney's report says it's revenue when the film is [di3] "available for use by the licensee."
+A license lets somebody use what you've created. When is it revenue? It depends on what [ti1] the customer gets. [l1] Functional property is something like [l1b] software, a patent, or a film. [l2] It works as it is. [l3] So the revenue comes at once, when the customer can first use it. [l4] Symbolic property is [l4b] a brand, a logo, or a franchise. [l5] It has value because you keep supporting it. [l6] So the revenue is spread over the license. [k0] Say that Polar licenses a patent and its brand name for five years, at [ti2] $50,000 each. [k1] The patent is [k1b] $50,000 of revenue in Year 1, and nothing after that. [k2] The brand is [k2b] $10,000 a year. [k3] And if somebody renews a license early, that revenue waits until the new term begins. [di] What about [ti3] a film? [di1] When a broadcaster pays Disney a fixed fee to show one, [di2] Disney's report says it's revenue when the film is [di3] "available for use by the licensee." [di4] The licensee is the customer, so here, that's the broadcaster.
 
 ## A share of the customer's sales (royalty)
 
@@ -298,9 +305,20 @@ timeline pad=0 6..14
 - @z2 13 January 30 ;; The royalty is paid
 eq @z3 5% × $60,000 = ((@z3+0.5 $3,000))
 text @z4 Revenue in __@z4+0.2* Year 1__, and __@z5 a receivable__ until January
+--- @gg
+# What if some of it __@ti4 is guaranteed__?
+[left 38]
+image handshake 1:1 w=480
+[right]
+big @gg1 At least __@gg1b $25,000__ over the five years
+list plain
+- @gg2 That part is __@gg2b* a fixed fee__
+- @gg3 A brand: __@gg3b $5,000 a year__
+- @gg4 A patent: __@gg4b all at once__
+- @gg5 Only the rest __@gg5b waits for the sales__
 ```
 
-A license can also pay a royalty. [ti1] Do you estimate it? [o1] No, you wait for the sale, [o2] because a royalty is a share of what the customer sells. [o3] That's different from a bonus, which you do estimate. [o4] And if the license hasn't started yet, wait for that, too. [t0] So go back to the brand. What's the revenue in [ti2] Year 1? [t1] The fixed fee is $10,000. [t2b] The customer also sells $200,000 of goods [t2c] with the brand on them, and pays 5%. [t2] That's another $10,000. [t3] The total is $20,000. [z0] What if some of the money comes [ti3] in January? [z1] In the last three months of Year 1, the customer sells $60,000. [z2] It pays that royalty on January 30. [z3] The $3,000 is still revenue [z4] in Year 1, because that's when the sales happened. Until January, it's [z5] a receivable.
+A license can also pay a royalty. [ti1] Do you estimate it? [o1] No, you wait for the sale, [o2] because a royalty is a share of what the customer sells. [o3] That's different from a bonus, which you do estimate. [o4] And if the license hasn't started yet, wait for that, too. [t0] So go back to the brand. What's the revenue in [ti2] Year 1? [t1] The fixed fee is $10,000. [t2b] The customer also sells $200,000 of goods [t2c] with the brand on them, and pays 5%. [t2] That's another $10,000. [t3] The total is $20,000. [z0] What if some of the money comes [ti3] in January? [z1] In the last three months of Year 1, the customer sells $60,000. [z2] It pays that royalty on January 30. [z3] The $3,000 is still revenue [z4] in Year 1, because that's when the sales happened. Until January, it's [z5] a receivable. [gg] One more twist. What if some of the royalty is [ti4] guaranteed? [gg1] Say that the customer promises to pay [gg1b] at least $25,000 of royalties over the five years, whatever it sells. [gg2] Then that part doesn't depend on sales. It's [gg2b] a fixed fee, so it follows the license. [gg3] For a brand, that's [gg3b] $5,000 a year. [gg4] For a patent, it's [gg4b] all at once. [gg5] Only what comes on top of that [gg5b] waits for the customer's sales.
 
 ## All of it on one screen (recap)
 
@@ -319,4 +337,4 @@ So [ti1] what's revenue today? [y5] When goods can come back, it's [y5b] what yo
 
 ## Where to go next (outro)
 
-[links] Whenever a customer pays, ask what you still owe, and the revenue is what's left. [next] In the next video, we'll work through a simulation with two long-term contracts, and one of them will lose money.
+[links] Whenever a customer pays, ask what you still owe, and the revenue is what's left. [next] In the next video, we'll follow two long-term contracts, year by year, and one of them will lose money.

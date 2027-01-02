@@ -221,6 +221,8 @@ For each significant risk, management chooses a response. COSO 2017 lists five:
 
 Sharing usually means insurance, hedging, or outsourcing. The risk does not disappear; a counterparty bears it in exchange for a premium or fee.
 
+On a heat map, each response moves the risk its own way. Accepting leaves it where it is, and avoiding takes it off the map, along with whatever the activity would have earned. Pursuing moves it toward the critical corner, on purpose. Reducing usually lowers its likelihood, as a second approval on payments does, but it may lower the impact instead, as a backup of the data does. Sharing leaves the likelihood alone and lowers the impact: a fire is as likely after Kodiak buys insurance as before, but it costs Kodiak less.
+
 <MultipleChoice id="MCQ-BAR-00334">
 
 Kodiak Partners must pay a Canadian supplier 5,000,000 Canadian dollars in six months. To stay within its CFO's tolerance for currency exposure, it enters into a forward contract with its bank to buy the Canadian dollars at a fixed rate. Under the COSO Enterprise Risk Management framework, which of the following risk responses has Kodiak chosen?
@@ -253,6 +255,8 @@ Every response has a cost. COSO lists the factors management weighs when it sele
 | Share (insurance) | 230,000 | 10,000 | 240,000 | 100,000 |
 
 The upgrades have the lowest expected cost. The insurance costs more than accepting the risk, which is normal: the premium must cover the insurer's expected payouts, \$190,000 here (10% × \$1,900,000), plus its own costs and profit. But expected cost is not the whole test. After the upgrades, Bear still faces a 4% chance of a \$2,000,000 loss. If its tolerance for any single loss is \$500,000, only a response that caps the loss, such as the insurance, brings the residual risk within it. In practice Bear might combine the two, since an insurer charges less to cover a company with stronger security.
+
+**If Bear combines them:** Once the upgrades are in place, the insurer expects to pay only 4% × \$1,900,000 = \$76,000 a year, so suppose it lowers the premium to \$85,000. Bear's total is then \$70,000 for the upgrades, \$85,000 for the insurance, and an expected loss of 4% × \$100,000 = \$4,000, or **\$159,000**. That is \$9,000 more than the upgrades alone, and the largest possible loss is now \$100,000, within the tolerance.
 
 ```drawing
 id: FIG-BAR-00069
@@ -389,6 +393,60 @@ timeline 0..2
 
 </MultipleChoice>
 
+### One ESG Risk, from the Board to the Report {/* #one-esg-risk-from-the-board-to-the-report */}
+
+Panda Soda Inc. has one factory, beside a river that runs a little lower each summer. Here is how the company takes that risk through the framework.
+
+**Governance and Culture.** The board puts water on its agenda and makes one manager responsible for it. The company's code of conduct says that it will not take water the town needs. Writing such a code sets the company's values, so it belongs here, although telling the staff about it later is communication.
+
+**Strategy and Objective-Setting.** Before anyone measures the risk, the company sets its limits. It could survive a loss of \$5,000,000 in one year (its risk capacity). The board wants to risk no more than \$4,000,000 a year across the whole company (its risk appetite). For the objective of keeping the factory open, management accepts at most 10 days a year of closure (its tolerance).
+
+**Performance.** In any one year, there is a 30% chance that the river falls too low. The factory would then close for 60 days, at a cost of \$50,000 a day, or \$3,000,000. That is within the appetite, but 60 days is far over the tolerance, so Panda Soda has to respond. It can reduce the risk with equipment that cleans and reuses water, which costs \$350,000 a year and would cut the closure to 8 days.
+
+| | Do Nothing | Recycle the Water |
+|---|---:|---:|
+| Equipment, each year | \$0 | \$350,000 |
+| Days closed if the river falls too low | 60 | 8 |
+| Loss if it happens | \$3,000,000 | \$400,000 |
+| Expected loss (30%) | \$900,000 | \$120,000 |
+| **Expected cost each year** | **\$900,000** | **\$470,000** |
+
+Recycling costs less on average and brings the closure within the tolerance, so Panda Soda buys the equipment.
+
+The last step in this component is the portfolio view. A dry summer also makes sugar \$1,500,000 more expensive and power \$1,000,000 more expensive. Each of the three losses is within the appetite by itself. Without the equipment, though, they add up to \$5,500,000, more than the company could survive. With it, the total is \$2,900,000, which is within the appetite.
+
+```drawing
+id: FIG-BAR-01489
+# Three losses that arrive in the same summer
+text: What one dry summer costs Panda Soda Inc. Without recycling, $3,000,000 at the factory, $1,500,000 for sugar, and $1,000,000 for power add up to $5,500,000. With recycling, the factory loses $400,000 and the total is $2,900,000, under the appetite of $4,000,000.
+slide: bar/6.10/port/2
+stack max=6000000 Do nothing: $5,500,000
+- gray 1500000 $1,500,000 ;; Sugar
+- green 1000000 $1,000,000 ;; Power
+- dark 3000000 $3,000,000 ;; The factory
+stack max=6000000 Recycle: __$2,900,000__
+- gray 1500000 $1,500,000 ;; Sugar
+- green 1000000 $1,000,000 ;; Power
+- dark 400000 $400,000 ;; The factory
+- (mark) 4000000 Appetite: $4,000,000
+[phone]
+stack max=5500000 Do nothing: $5,500,000
+- gray 1500000 $1,500,000 ;; Sugar
+- green 1000000 $1,000,000 ;; Power
+- dark 3000000 $3,000,000 ;; Factory
+stack max=5500000 Recycle: __$2,900,000__
+- gray 1500000 $1,500,000 ;; Sugar
+- green 1000000 $1,000,000 ;; Power
+- dark 400000 $400,000 ;; Factory
+small The appetite is $4,000,000 a year
+```
+
+**Review and Revision.** A year later, the company asks three questions. Has anything important changed? A new farm upstream now takes water too, so the 30% has to be estimated again. Is performance within the limits? The factory closed for 8 days, so it is. Could the process be better? Next time, Panda Soda will talk to the farms sooner.
+
+**Information, Communication, and Reporting.** A gauge at the river supplies the data, managers and the board receive it regularly, and investors and the town read about it in the company's sustainability report.
+
+Two of the five are easy to confuse. "We will accept 10 days of closure" says how much risk the company is willing to take, which is Strategy and Objective-Setting. "A closure would last 60 days" says how large the risk is, which is Performance.
+
 ---
 
 ## Mitigating Financial Risks {/* #mitigating-financial-risks */}
@@ -439,7 +497,7 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 | **Variable-rate borrowing** | Interest cost moves with the market | Rates are expected to fall |
 | **Interest rate swap** | Exchanges fixed payments for variable payments, or the reverse | To change existing exposure without refinancing |
 
-**Example (Bear Co.):** Bear Co. has a \$10,000,000 variable-rate loan at SOFR + 2%. Worried about rising rates, it enters into a pay-fixed, receive-variable swap: it pays 5% fixed and receives SOFR. Whatever SOFR does, Bear's net cost is fixed at 7%:
+**Example (Bear Co.):** Bear Co. has a \$10,000,000 variable-rate loan at SOFR + 2%. Worried about rising rates, it enters into a pay-fixed, receive-variable swap: it pays 5% fixed and receives SOFR, both on a **notional amount** of \$10,000,000. The notional amount never changes hands; it is only what the two rates are multiplied by. Whatever SOFR does, Bear's net cost is fixed at 7%:
 
 | | SOFR at 3% | SOFR at 4% |
 |---|---|---|
@@ -534,6 +592,8 @@ A swap fixes the borrower's rate, so the borrower gives up the benefit if rates 
 <Picture name="currency-option-floor" />
 
 With SOFR at 6%, the cap pays Bear 1% (\$100,000), so Bear pays 8% on the loan, less 1%, plus the 0.6% premium: 7.6%. With SOFR at 2%, the cap pays nothing, but under the collar Bear must pay the floor's buyer 1% (3% - 2%), which brings its cost to 5%. The cap costs a premium and keeps all of the benefit of falling rates; the collar costs nothing up front and keeps the benefit only down to the floor. As with swaps, add every rate the borrower pays, including the premium, and subtract every rate it receives.
+
+No tool is cheapest at every rate, so the choice depends on what the borrower fears. One that cannot stand any change in its interest cost fits the swap. One that fears a large rise but hopes for a fall fits the cap, because it is willing to pay a premium to keep the benefit of lower rates. One that fears a large rise and will not pay a premium fits the collar, and gives up the lowest rates instead.
 
 ```drawing
 id: FIG-BAR-00071
@@ -764,6 +824,18 @@ SWOT sorts factors on two dimensions: internal or external, and favorable or unf
 
 </MultipleChoice>
 
+#### Facts That Are Easy to Misplace {/* #facts-that-are-easy-to-misplace */}
+
+The four boxes look simple, but three kinds of facts often end up in the wrong one.
+
+**Weaknesses and threats** are both bad news. Ask who can change the fact. "Our engineers are unhappy" is a weakness, because the company can do something about it. "Rivals are hiring engineers" is a threat, because the company cannot stop them. The two often appear together, which is why they have to be told apart.
+
+**Plans** are not opportunities. "Hire more salespeople" is something the company might do. "Spending on cybersecurity grows 12% a year" is a fact about the market, and it stays true whether the company acts or not. Only the second belongs in the table. The first comes later, as a strategy.
+
+**The same event** can be an opportunity for one company and a threat to another. A new security rule helps a company that already follows it, because its rivals have to spend money to catch up. It hurts a company that does not.
+
+A SWOT table also has limits. It does not say which fact matters most, it is only as reliable as the evidence behind each entry, and it describes a single moment. A good analysis ranks the facts, asks where each one came from, and is repeated as conditions change.
+
 ### From SWOT to Strategy: The TOWS Matrix {/* #from-swot-to-strategy-the-tows-matrix */}
 
 <Picture name="board" />
@@ -816,6 +888,24 @@ small Low costs are a strength, and the price cuts are a threat.
 ```
 
 </MultipleChoice>
+
+#### Choosing Among the Strategies {/* #choosing-among-the-strategies */}
+
+A company can rarely carry out every strategy in its matrix at once. Two checks help it decide where to start.
+
+**What blocks the rest?** A weakness that stands between the company and its best opportunity usually has to be fixed first. Sloth Security can begin right away to cross-train its engineers and to sign its commercial clients to longer contracts, which protects what it already has. It should find its partner next, and bid after that.
+
+**Do the numbers support it?** Suppose a government contract would earn Sloth a profit of \$2,000,000. Bidding alone, with no experience, Sloth has a 20% chance of winning. With an experienced partner, it has a 60% chance, but it keeps only half of the profit.
+
+| | Bid Alone | Bid with a Partner |
+|---|---:|---:|
+| Sloth's profit if it wins | \$2,000,000 | \$1,000,000 |
+| Chance of winning | 20% | 60% |
+| **Expected profit** | **\$400,000** | **\$600,000** |
+
+The partner takes half of the profit, and the strategy is still worth \$200,000 more on average. Management would also check that it has the cash to carry out the plan and that it stays within its loan covenants.
+
+A good recommendation then names the move and the two facts behind it: "Sloth should find an experienced partner, because it has never worked for the government, and because that market is growing 12% a year." A recommendation such as "Sloth should grow in the government market" names neither, so nobody can act on it or argue with it.
 
 ---
 

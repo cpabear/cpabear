@@ -17,6 +17,7 @@ cards h=250
 - @rec ![packages] The receiving report ;; __@rec+0.6 What came__
 - @inv ![invoice] The bill ;; __@inv+0.3 What they want__
 big @agr All three have to __@agr+0.5* agree__
+text @onl Then it pays only for __@onl+0.9 what it ordered and got__
 --- @am
 # Prosecutors said that __@ti2=yellow something else__ came
 logo amazon
@@ -24,7 +25,7 @@ logo amazon
 image toothbrushes 1:1 w=480
 [right]
 big @am0 In 2020, prosecutors in New York // charged __@am0+2.4 four people__
-table One example, they said
+table @amx One example, they said
 - @am1 Promised | __@am1+0.2 Disinfectant spray__
 - @am2 Sent | __@am2+0.2=yellow 7,000 toothbrushes__
 - @am3 Billed | __@am3+0.5 $94.03__ each
@@ -32,7 +33,7 @@ table One example, they said
 small @am0 The Register, August 20, 2020, on the indictment
 ```
 
-The [ti1] three-way match is what a company does before it pays a bill. [ord] It takes the order, [rec] the receiving report, [inv] and the bill, [agr] and all three have to agree. Then it pays only for what it ordered and got, at the price it agreed to. [am] Here's what that's meant to catch. [am0] In 2020, prosecutors in New York charged four people who sold goods to Amazon. In one example, they said, the sellers had promised [am1] disinfectant spray, [ti2] and sent something else: [am2] 7,000 toothbrushes. [am3] The bill, they said, was for $94.03 each, [am4] and Amazon paid [am5] $658,210. [title] In this video, we'll see [people] who does what when a bakery buys flour. We'll put [three] the three papers side by side, [pay] work out what to pay, [try] and decide on three more bills. Then we'll look at what the match can't see: [twice] a bill that was already paid, [vendor] and a wrong bank account. [auto] And we'll see what an auditor asks about the match, [which] and what it leaves out.
+The [ti1] three-way match is what a company does before it pays a bill. [ord] It takes the order, [rec] the receiving report, [inv] and the bill, [agr] and all three have to agree. [onl] Then it pays only for what it ordered and got, at the price it agreed to. [am] Here's what that's meant to catch. [am0] In 2020, prosecutors in New York charged four people who sold goods to Amazon. [amx] In one example, they said, the sellers had promised [am1] disinfectant spray, [ti2] and sent something else: [am2] 7,000 toothbrushes. [am3] The bill, they said, was for $94.03 each, [am4] and Amazon paid [am5] $658,210. [title] In this video, we'll see [people] who does what when a bakery buys flour. We'll put [three] the three papers side by side, [pay] work out what to pay, [try] and decide on three more bills. Then we'll look at what the match can't see: [twice] a bill that was already paid, [vendor] and a wrong bank account. [auto] And we'll see what an auditor asks about the match, [which] and what it leaves out.
 
 ## Five jobs for one bag of flour (people)
 
@@ -49,11 +50,11 @@ list plain
 # Who __@ti2 writes which paper__?
 svg h=400
 <trail y="190" stops="p1 130, p2 460, p3 790, p4 1120, p5 1450" />
-<g data-at="p1"><icon name="hand" x="130" y="102" size="50" /><text x="130" y="256" text-anchor="middle">The kitchen</text><text x="130" y="306" text-anchor="middle" class="ax" hl="p1b">Requisition</text></g>
-<g data-at="p2"><icon name="clipboard-list" x="460" y="102" size="50" /><text x="460" y="256" text-anchor="middle">Purchasing</text><text x="460" y="306" text-anchor="middle" class="ax" hl="p2b">Purchase order</text></g>
-<g data-at="p3"><icon name="package" x="790" y="102" size="50" /><text x="790" y="256" text-anchor="middle">Receiving</text><text x="790" y="306" text-anchor="middle" class="ax" hl="p3b">Receiving report</text></g>
-<g data-at="p4"><icon name="files" x="1120" y="102" size="50" /><text x="1120" y="256" text-anchor="middle">Payables</text><text x="1120" y="306" text-anchor="middle" class="ax" hl="p4b">Voucher</text></g>
-<g data-at="p5"><icon name="signature" x="1450" y="102" size="50" /><text x="1450" y="256" text-anchor="middle">The treasurer</text><text x="1450" y="306" text-anchor="middle" class="ax" hl="p5b">Payment</text></g>
+<g data-at="p1"><picture name="baking" x="130" y="160" width="220" height="190" /><text x="130" y="256" text-anchor="middle">The kitchen</text><text x="130" y="306" text-anchor="middle" class="ax" hl="p1b">Requisition</text></g>
+<g data-at="p2"><picture name="contract" x="460" y="160" width="200" height="170" /><text x="460" y="256" text-anchor="middle">Purchasing</text><text x="460" y="306" text-anchor="middle" class="ax" hl="p2b">Purchase order</text></g>
+<g data-at="p3"><picture name="flour-count" x="790" y="160" width="220" height="190" /><text x="790" y="256" text-anchor="middle">Receiving</text><text x="790" y="306" text-anchor="middle" class="ax" hl="p3b">Receiving report</text></g>
+<g data-at="p4"><picture name="invoice" x="1120" y="160" width="200" height="170" /><text x="1120" y="256" text-anchor="middle">Payables</text><text x="1120" y="306" text-anchor="middle" class="ax" hl="p4b">Voucher</text></g>
+<g data-at="p5"><picture name="check" x="1450" y="160" width="200" height="170" /><text x="1450" y="256" text-anchor="middle">The treasurer</text><text x="1450" y="306" text-anchor="middle" class="ax" hl="p5b">Payment</text></g>
 --- @why
 # What can __@ti3* one person not do__ alone?
 [left 38]
@@ -154,18 +155,18 @@ text @g4 All three agree: __@g4+0.8* pay $1,200__
 [left 48]
 image butter 1:1 w=360
 list
-- (v@u1) @u1 25 cases __@u1+0.2 came__
+- (v@u1) @u1 25 cases __@u1+0.2 came, and were billed__
 - (x@u3) @u3 __@u3+0.3=yellow No order__
 text @u4 __@u4+0.2* Hold it__
 [right]
 image vanilla 1:1 w=360
 list
-- (v@v1) @v1 6 boxes were __@v1+0.2 ordered__
+- (v@v1) @v1 6 boxes were __@v1+0.6 ordered, and billed__
 - (x@v3) @v3 __@v3+0.3=yellow Nothing came__ yet
 text @v4 __@v4+0.2* Hold it__
 ```
 
-Here are three more bills. The first one is for sugar. Do you [ti1] pay it, or hold it? [g1] We ordered 40 bags at $30, [g2] we got 40, [g3] and the bill is for 40 at $30. [g4] All three agree, so you pay $1,200. [two] Now look at [ti2] these two. The butter [u1] came, 25 cases of it, and the bill is for 25. [u3] But nobody can find an order. [u4] So you hold it. It's here, but did anybody agree to buy it, and at that price? [v1] The vanilla was ordered, and it was billed. [v3] But receiving has nothing. [v4] So you hold that one until it comes.
+Here are three more bills. The first one is for sugar. Do you [ti1] pay it, or hold it? [g1] We ordered 40 bags at $30, [g2] we got 40, [g3] and the bill is for 40 at $30. [g4] All three agree, so you pay $1,200. [two] Now look at [ti2] these two. The butter [u1] came, 25 cases of it, and the bill is for 25. [u3] But nobody can find an order. [u4] So you hold it. It's here, but did anybody agree to buy it, and at that price? [v1] Six boxes of vanilla were ordered, and we got the bill. [v3] But receiving has nothing. [v4] So you hold that one until it comes.
 
 ## The same bill, a month later (twice)
 
@@ -178,7 +179,7 @@ svg h=430 w=1680
 list
 - (v@agree) @agree All three __@still still agree__
 - (x@asks) @asks The match doesn't ask if it's __@paid=yellow already paid__
---- @stop
+--- @stx
 # So __@ti4* cancel the documents__ when you pay
 svg h=430 w=1680
 <rect x="0" y="0" width="500" height="380" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><text x="40" y="78" font-weight="500" style="font-size:1.2em">Purchase order</text><path class="gr" d="M40 114H460" /><text x="40" y="196" style="font-size:1.15em">Sugar, 40 at $30</text>
@@ -202,14 +203,14 @@ text @db5 And it says that __@db5+1.0=yellow a control failed__
 --- @scan
 # The auditor can __@ti3 look for more__
 table tight Paid | Supplier | Invoice | Amount
-- May 6 | Sweet River Sugar | 2207 | $1,200
+- __@dup+0.7=yellow* May 6__ | Sweet River Sugar | 2207 | $1,200
 - May 9 | Prairie Mills | 8816 | 4,000
-- June 10 | Sweet River Sugar | 2207 | 1,200
+- __@dup2=yellow* June 10__ | Sweet River Sugar | 2207 | 1,200
 - June 12 | Cold Creek Dairy | 5140 | 2,250
 text @sc The same __@sc+0.4* supplier__, __@sc2* invoice number__, and __@sc3* amount__
 ```
 
-A month later, [ti1] a second copy of the sugar bill comes in the mail. So you get out the order, and the receiving report, [agree] and all three [still] still agree. Of course they do. They agreed the first time. [asks] The match asks if a bill is right. It doesn't ask if you've [paid] already paid it. [stop] So what stops this one? When the treasurer signs a payment, [stamp] the papers get stamped as paid. That's called [ti4] canceling the documents. [cancel] A second copy then has [can2] nothing left to match. [db] And if we [ti2] did pay it twice? [db1] Then the supplier owes us $1,200. [db2] That's a debit balance in accounts payable. [db3] We show it as a receivable, [db4] and we don't net it against what we owe other suppliers. [db5] To an auditor, it also says that a control failed. [scan] So the auditor [ti3] looks for more, in every payment of the year: [sc] the same supplier, [sc2] the same invoice number, [sc3] and the same amount.
+A month later, [ti1] a second copy of the sugar bill comes in the mail. So you get out the order, and the receiving report, [agree] and all three [still] still agree. Of course they do. They agreed the first time. [asks] The match asks if a bill is right. It doesn't ask if you've [paid] already paid it. [stx] So what stops this one? When the treasurer signs a payment, [stamp] the papers get stamped as paid. That's called [ti4] canceling the documents. [cancel] A second copy then has [can2] nothing left to match. [db] And if we [ti2] did pay it twice? [db1] Then the supplier owes us $1,200. [db2] That's a debit balance in accounts payable. [db3] We show it as a receivable, [db4] and we don't net it against what we owe other suppliers. [db5] To an auditor, it also says that a control failed. [scan] So the auditor [ti3] looks for more, in every payment of the year: [sc] the same supplier, [sc2] the same invoice number, [sc3] and the same amount. [dup] Here's one, paid on May 6, and again on [dup2] June 10.
 
 ## Where does the money go? (vendor)
 
@@ -233,7 +234,7 @@ cards h=240
 - @re1 ![factory] The supplier ;; __@re1+0.4 Real__
 - @re2 ![handshake] The business between them ;; __@re2+0.6 Real__
 - @re3 ![bank] Where the money went ;; __@re3+0.9=yellow* Not to the supplier__
-text @re4 So a match can agree, and __@re4+1.4=yellow the money can still go wrong__
+text @re4 So __@re4+1 a match can agree__, and __@re5=yellow* the money can still go wrong__
 --- @vf
 # So __@ti2 the vendor master file__ needs a control
 doc A change to the vendor master file ;; Moon Bear Bakery
@@ -257,7 +258,7 @@ table tight Employees | Bank account
 text @e3 The same address or account can be __@e3+0.8 a sign of a fake supplier__
 ```
 
-Here's something else that the match doesn't check: [ti1] the bank account that the money goes to. Google and Facebook were both victims of that. [go1] They bought from a hardware maker in Taiwan. [go2] A man in Lithuania set up a company with the same name, [go3] and from 2013 to 2015, his side sent them [go3b] fake bills. [go4] They paid [go5] more than $100 million. He pleaded guilty, and [go6] both companies said that they got back all or most of it. [real] So what was [ti4] false? [re1] The supplier was real, [re2] and so was the business between them. [re3] What was false was where the money went. [re4] So the order, the goods, and the bill can all agree, and the money can still go to the wrong place. [vf] That's why [ti2] the vendor master file, the list of who gets paid, needs its own control. [c0] Say that Prairie Mills [c1] asks us, by e-mail, to use a new bank account. [c2] We call to check, at a number that we already had. [c3] And somebody who doesn't pay the bills approves the change. [cmp] The auditor has a test for this, too: [ti3] compare two lists, the suppliers and the employees. [e2] Do any two share a bank account, or an address? [e3] That can be a sign of a supplier that doesn't exist.
+Here's something else that the match doesn't check: [ti1] the bank account that the money goes to. Google and Facebook were both victims of that. [go1] They bought from a hardware maker in Taiwan. [go2] A man in Lithuania set up a company with the same name, [go3] and from 2013 to 2015, his side sent them [go3b] fake bills. [go4] They paid [go5] more than $100 million. He pleaded guilty, and [go6] both companies said that they got back all or most of it. [real] So what was [ti4] false? [re1] The supplier was real, [re2] and so was the business between them. [re3] What was false was where the money went. [re4] So the order, the goods, and the bill can all agree, [re5] and the money can still go to the wrong place. [vf] That's why [ti2] the vendor master file, the list of who gets paid, needs its own control. [c0] Say that Prairie Mills [c1] asks us, by e-mail, to use a new bank account. [c2] We call to check, at a number that we already had. [c3] And somebody who doesn't pay the bills approves the change. [cmp] The auditor has a test for this, too: [ti3] compare two lists, the suppliers and the employees. Do any two share a bank account, or an address? [e2] Here, a supplier and somebody in accounts payable have the same one. [e3] That can be a sign of a supplier that doesn't exist.
 
 ## When a computer does the match (auto)
 
@@ -332,8 +333,8 @@ text @nb4 So somebody goes through // receiving reports with __@nb4+1.4* no bill
 --- @as2
 # What could __@ti3 go wrong__, and which assertion?
 table What could go wrong | Assertion
-- @w1 We pay for goods that never came | __@w1+2.6* Occurrence__
-- @w2 We pay the wrong price | __@w2+2.0* Accuracy__
+- @w1 We pay for goods that never came: 20 bags | __@w1+2.6* Occurrence__
+- @w2 We pay the wrong price: $2 too much | __@w2+2.0* Accuracy__
 - @w3 The goods came, and nobody recorded them | __@w3+2.0* Completeness__
 text @w4 In accounts payable, __@w4b completeness__ is the main risk
 ```

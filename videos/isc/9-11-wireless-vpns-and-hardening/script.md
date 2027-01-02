@@ -1,215 +1,314 @@
 ---
 number: 9.11
 title: Wireless networks, VPNs, // and hardened machines
-subtitle: Closing a network one opening at a time
+subtitle: Three ways in that the front door doesn't cover
 bear: laptop
 voice: Brendon
 spoken: shine
-strip: Wireless | VPNs | Hardening | Allowlist
-links: Security Mitigation: the chapter, practice questions, and a simulation
+links: Security Mitigation: the chapter, its practice questions, and simulations
 ---
 
-## Three openings past the firewall (hook)
+## A chair in the waiting room (hook)
 
 ```screen
-# A perimeter firewall __@ti1 cannot close every opening__
+# A network has __@ti1 more ways in__ than the front door
+buckets h=230
+- @w1 ![router] __@w1+0.3 The wireless network__
+- @w2 ![tunnel-through-crowd] __@w2+0.3 The connection from home__
+- @w3 ![servers] __@w3+0.3 The machines themselves__
+--- @sit
+# You sit down, and __@ti2 you sign in to the Wi-Fi__
 [left 38]
-image firewall-shield-wall 1:1 w=460
+image who-got-my-file 1:1 w=450
 [right]
-big Beyond the perimeter
 list plain
-- @air Wi-Fi signals __@b1 pass through walls__
-- @rem Remote laptops cross __@b2 public networks__
-- @srv New servers ship with __@b3 extra services__ on
-- @all All three need __@b4* preventive controls__
---- @three
-# __@ti2 Three layers__ that close a network step by step
-cards h=210
-- @c1 ![phone-tower] __@c1+0.2 Wireless security__ ;; WPA3, 802.1X, and // guest VLAN isolation
-- @c2 ![two-key-encryption] __@c2+0.2 VPN tunnels__ ;; Encrypted links for // remote staff and branches
-- @c3 ![servers] __@c3+0.2 Hardened machines__ ;; Baseline images, CIS rules, // and allowlisting
-text @job Ask as an auditor: does each setting __@job+0.3* truly block__ intruders or only hide?
+- @s1 The password is __@s1b on a card__ on the front desk
+- @s1c So now you are __@s1d on the clinic's network__
+--- @xr
+# What else is __@s2=yellow on the same network__?
+[left 38]
+image servers 1:1 w=440
+[right]
+list plain
+- @s2b The server with __@s2c every patient's X-rays__
+- @s3 It still takes __@s3b=yellow the factory password__
+big @s4 You didn't __@s4b break anything__
 ```
 
-A perimeter firewall guards the main gate, but [ti1] it cannot close every opening on a modern network. [air] Wireless signals [b1] cross office walls into hallways and parking lots. [rem] Remote laptops travel across [b2] hotel and home networks every day. [srv] And brand-new servers arrive from vendors with [b3] extra services and default accounts switched on. [all] Every control we cover here is a [b4] preventive control: it closes an opening before an attack arrives. [three] We will lock down [ti2] three layers in order. [c1] First, wireless security: strong encryption, per-user sign-in, and guest isolation. [c2] Second, virtual private networks, or VPNs: encrypted tunnels for remote staff and branch offices, plus the split-tunnel trap. [c3] Third, system hardening and allowlisting: stripping unneeded services off new servers and denying unknown apps by default. [job] Throughout, separate controls that genuinely block intruders from shortcuts that only hide. [title] In this video, we secure [wifi] office Wi-Fi, spot [rogue] wireless traps and rogue access points, and configure [vpn] remote and site-to-site VPNs. Then we compare [split] split versus full tunneling, apply [hardening] system hardening and baseline images, and finish with [allowlist] allowlisting and endpoint defenses.
+A company's network has [ti1] more ways in than the front door. [w1] There's the wireless network, [w2] there's the connection from home, and [w3] there are the machines themselves. So let's try one of them, sitting down. [sit] You're in a dentist's waiting room, [ti2] and you'd like to check your email. [s1] The Wi-Fi password's [s1b] on a little card on the front desk, so you sign in, [s1c] and [s1d] you're on. [xr] But there's something else [s2] on the same network. It's [s2b] the server with [s2c] every patient's X-rays. [s3] It asks for a password, and it still takes [s3b] the one that it came with, from the factory. [s4] You didn't [s4b] break anything. You just sat down. Luckily for Panda Dental, you're the one that they hired to look. [title] So we'll close all three. First, [air] the Wi-Fi. Then [vpn] the connection from home, which is called a VPN. And then we'll make [hard] the machines harder to get into. That's called hardening.
 
-## WPA3, 802.1X, and guest VLANs (wifi)
+## Wi-Fi goes through the wall (air)
 
 ```screen
-strip 1
-# Upgrade Wi-Fi from shared passwords to __@ti1 WPA3__
+# A wireless signal __@ti1 doesn't stop at the wall__
 [left 38]
-image phone-tower 1:1 w=460
+image router 1:1 w=450
 [right]
-big Polar Inc.'s office Wi-Fi
 list plain
-- @wep __@wep+0.2 WEP__: obsolete and __@w2=yellow broken__
-- @wpa2 __@wpa2+0.2 WPA2__ with one shared password: // __@yr3=yellow three years__ of former staff know it
-- @wpa3 __@wpa3+0.2* WPA3__: current, stronger // encryption standard
---- @auth
-# Authenticate __@ti2 each person__, and isolate guests
-buckets h=180
-- @x1 ![zero-trust-keycard] __@x1+0.2* 802.1X authentication__
-  - @x1a Each user or device signs in // to a __@x1a+0.2 central server__
-  - @x1b Revoke access __@x1b+0.3 person by person__ // when staff leave
-  - @x1c Certificates let laptops verify // the __@x1c+0.3 real office network__
-- @gst ![keys] __@gst+0.2* Separate guest VLAN__
-  - @g1 Visitors get internet access // on a __@g1+0.2 separate segment__
-  - @g2 Blocked from reaching // __@g2+0.3 corporate servers__
-  - @g3 Keeps infected guest devices // __@g3+0.3 off internal systems__
+- @a1 A cable __@a1b ends at the wall__
+- @a2 A signal reaches __@a2b=yellow the parking lot__
+big @a3 So it has to be __@a3b* encrypted__
+text @a4 Scrambled, so it is no use __@a4b without the key__
+--- @enc
+# Which kind of __@ti2 encryption__ does the Wi-Fi use?
+table Name | <Where it stands
+- @e1 WEP | <@e1a __@e1b=yellow Broken__
+- @e2 WPA2 | <@e2a __@e2b Still common__
+- @e3 WPA3 | <@e3a __@e3b* The newest, and the strongest__
+--- @pw
+# But everybody has __@ti3 the same key__
+list plain
+- @p1 ((@p1b 18)) people, and one password
+- @p2 It hasn't changed __@p2b=yellow in three years__
+- @p3 Since then, ((@p3b=black 6)) people have left
+text @p5 How many can still get on, __@p5b from the parking lot__?
+big @p6 __@p6b* All six__
 ```
 
-Follow Polar Inc. as it closes its network one layer at a time. Radio signals travel straight through walls, so someone parked outside Polar's office can probe its Wi-Fi. [ti1] Start with encryption. [wep] Wired Equivalent Privacy, or {WEP|wep}, is completely [w2] broken and obsolete. [wpa2] Polar runs {WPA2|W P A two} with one shared password unchanged for [yr3] three years, meaning every employee and contractor who left still knows it. [wpa3] Polar should upgrade to {WPA3|W P A three}, the current, stronger encryption standard. [auth] Better encryption still fails if hundreds of people share one password, so add [ti2] two more controls. [x1] First, {802.1X|eight oh two dot one X} authentication. [x1a] Every user or device authenticates individually to a central server before joining. [x1b] When someone leaves, IT revokes that one login without touching anyone else. [x1c] With certificates, each laptop also verifies it is joining Polar's real network. [gst] Second, a separate guest virtual local area network, or VLAN. [g1] Visitors get internet access on an isolated segment, [g2] blocked by firewall rules from corporate servers and accounting systems. [g3] Even an infected guest laptop stays safely off Polar's internal network.
+[a1] A cable [a1b] ends at the wall. [a2] A wireless signal [ti1] doesn't. It goes on through, and out to [a2b] the parking lot, and anybody out there can listen. [a3] So it has to be [a3b] encrypted. [a4] That means it's scrambled, and it's no use to you [a4b] without the key. [enc] On Wi-Fi, [ti2] there are three names to know. [e1] The oldest is {WEP|wep}, [e1a] and it's [e1b] broken. Somebody can get past it in minutes. [e2] Then came {WPA2|W P A two}, [e2a] and [e2b] you'll still see it everywhere. [e3] And {WPA3|W P A three} is [e3a] [e3b] the newest one, and the strongest, so that's the one you hope to find. [pw] But look at how the clinic uses it. [p1] There are [p1b] 18 people, and [ti3] they all share one password. [p2] And it hasn't changed [p2b] in three years. [p3] In that time, [p3b] six people have left. [p5] So how many of them can still get on, [p5b] from the parking lot? [pause 1.5] [p6] [p6b] All six. The lock's fine. It's just that everybody's got the key.
 
-## Obscurity traps and rogue access points (rogue)
+## Everybody signs in as themselves (own)
 
 ```screen
-# __@ti1 Hidden SSIDs and MAC filters__ add only obscurity
-[left 38]
-image dark-office 1:1 w=460
+# __@ti1 802.1X__: each person has a sign-in of their own
+svg h=430
+<g data-at="f1" data-fx="fade"><picture name="laptop" x="210" y="270" width="260" height="260" /><text x="210" y="350" text-anchor="middle" font-weight="500">The laptop</text><text x="210" y="402" text-anchor="middle" class="sm ax" hl="f1b">Says who it is</text></g>
+<road y="160" from="370" to="620" data-at="f2" />
+<g data-at="f2" data-fx="fade"><picture name="router" x="790" y="270" width="260" height="260" /><text x="790" y="350" text-anchor="middle" font-weight="500">The access point</text><text x="790" y="402" text-anchor="middle" class="sm ax" hl="f2b">Passes it on</text></g>
+<road y="160" from="960" to="1200" data-at="f3" />
+<g data-at="f3" data-fx="fade"><picture name="servers" x="1370" y="270" width="260" height="260" /><text x="1370" y="350" text-anchor="middle" font-weight="500">A server</text><text x="1370" y="402" text-anchor="middle" class="sm ax" hl="f3b*">Says yes or no</text></g>
+text @o3 Somebody leaves? __@o3b Take one name off the list__
+--- @gu
+# And the patients get __@ti2 a guest network__
+svg h=430
+<g><picture name="joan" x="190" y="180" width="190" height="190" /><text x="330" y="106" font-weight="500">Staff Wi-Fi</text></g>
+<road y="92" from="590" to="1100" class="green" data-at="g1" />
+<g data-at="g1" data-fx="fade"><picture name="servers" x="1240" y="180" width="190" height="190" /><text x="1370" y="106">X-rays</text></g>
+<g data-at="g0" data-fx="fade"><picture name="who-got-my-file" x="190" y="400" width="190" height="190" /></g>
+<g data-at="g2" data-fx="fade"><text x="330" y="336" font-weight="500" hl="g2+0.3">Guest Wi-Fi</text></g>
+<road y="322" from="590" to="1100" data-at="g3" />
+<g data-at="g3" data-fx="fade"><picture name="globe" x="1240" y="400" width="190" height="190" /><text x="1370" y="336" hl="g3b*">Internet</text></g>
+```
+
+So give each person a sign-in of their own. The standard for that is called [ti1] {802.1X|eight oh two dot one X}. [f1] When a laptop wants to join, [f1b] it has to say who it is. [f2] The Wi-Fi box, which is called an access point, doesn't decide. It [f2b] passes that on [f3] to a server, and the server [f3b] says yes or no. [o3] Now when somebody leaves, you [o3b] take one name off the list, and nobody else has to change a thing. [gu] And what about the patients? [g1] The staff need the X-rays. [g0] The patients only want the internet. [g2] So give them [ti2] a guest network, all to themselves. [g3] It goes out to [g3b] the internet, and nowhere else. If you sit in the waiting room now, you can read your email, and the X-rays aren't there.
+
+## A curtain is not a lock (hide)
+
+```screen
+# __@ti1 Two cheap ideas__ that don't help much
+[left 36]
+image privacy-curtain 1:1 w=430
 [right]
-big What fails on the exam
-list
-- (x@ssid) @ssid __@ssid+0.2=yellow* Hidden SSID__: devices still // broadcast the name
-- (x@mac) @mac __@mac+0.2=yellow* MAC address filtering__: // addresses are easily __@spf spoofed__
-- (x@wall) @wall Moving access points inward: // shared password __@in2 still works__
+big @h1 Hide __@h1b the network's name__
+text @h2 Laptops __@h2b=yellow say it out loud__ when they look for it
+big @m1 Only let in __@m1b devices on a list__
+text @m2 An address can be __@m2b=yellow seen, and copied__
+--- @cur
+# What are these two __@ti2 called__?
+table Idea | <On the exam | <What it is
+- @x1 Hide the name | <@x1a __@x1b Hidden SSID__ | <@x1c A curtain
+- @x2 List the devices | <@x2a __@x2b MAC address filtering__ | <@x2c A curtain
+text @x3 Fine to have, __@x3b* behind a real lock__
 --- @rog
-strip done 1 @rctl WPA3 + 802.1X
-# __@ti2 Rogue access points__ and evil twins bypass Wi-Fi
-svg h=430
-<building x="20" y="16" width="660" height="310" />
-<text x="56" y="70" font-weight="500">Polar Inc. office</text>
-<g data-at="corp" data-fx="fade"><icon name="wifi" x="210" y="114" size="58" class="green" /><text x="210" y="212" text-anchor="middle" class="sm">Official AP</text><text x="210" y="250" text-anchor="middle" class="ax sm">802.1X cert</text></g>
-<g data-at="rap" data-fx="fade"><icon name="radio" x="500" y="114" size="58" /><text x="500" y="212" text-anchor="middle" class="sm" hl="rap">Rogue AP</text><text x="500" y="250" text-anchor="middle" class="ax sm">Unapproved jack</text></g>
-<g data-at="ev" data-fx="fade"><icon name="wifi" x="1160" y="114" size="58" /><text x="1160" y="212" text-anchor="middle" class="sm" hl="ev">Evil twin</text><text x="1160" y="250" text-anchor="middle" class="ax sm">Outside, same SSID</text></g>
-<road y="144" from="720" to="1040" data-at="ev" />
-<arrow x="20" y="346" width="1540" height="76" class="green" data-at="rctl" text="Stop both ;; Port security & wireless IDS spot rogue APs; 802.1X certs beat evil twins" />
-```
-
-Now watch the wireless shortcuts the exam loves to test. Polar's administrator suggests two quick fixes on the old {WPA2|W P A two} network. [ti1] Both add thin obscurity, not real protection. [ssid] First, hiding the network name, or {SSID|S S I D}. Configured laptops still call out the hidden {SSID|S S I D}, so an attacker spots it right away. [mac] Second, Media Access Control, or {MAC|mack}, address filtering, which lists approved device addresses. Attackers easily copy an approved address and [spf] spoof it, and registering visitor devices only adds paperwork. [wall] Even moving access points away from exterior walls fails if anyone within range who knows the shared password [in2] can still connect. [rog] Wireless networks also face [ti2] two unauthorized access point threats. [corp] Polar's official access points run {802.1X|eight oh two dot one X} certificates. [rap] A rogue access point is an unapproved router plugged straight into an office wall jack, opening an unmonitored back door. [ev] An evil twin sits outside broadcasting Polar's {SSID|S S I D} to intercept laptops. [rctl] Switch port security and wireless intrusion detection, or IDS, catch rogue devices inside, while {802.1X|eight oh two dot one X} certificates stop laptops from trusting an evil twin.
-
-## VPN tunnels: remote and site-to-site (vpn)
-
-```screen
-strip 2
-# A __@ti1 VPN__ builds an encrypted tunnel across public links
-[left 42]
-image two-key-encryption 3:2 w=520
-[right]
-big Virtual Private Network (VPN)
-list plain
-- @enc Strong encryption: __@ipsec* IPsec__ or __@tls* TLS__
-- @mfa __@mfa+0.2* MFA__ required on every VPN sign-in
-- @off __@off+0.2* Revoke promptly__ when staff // or contractors leave
---- @kinds
-# __@ti2 Two VPN designs__ for two different jobs
-cards h=220
-- @rem ![laptop] __@rem+0.2* Remote access VPN__ ;; One employee from // home or a hotel
-- @s2s ![office] __@s2s+0.2* Site-to-site VPN__ ;; Whole branch office // linked to headquarters
-text @br Opening a 30-person branch? Use a __@br+0.3* site-to-site VPN__, not 30 manual clients
-```
-
-Next, secure traffic crossing the public internet. [ti1] A virtual private network, or VPN, creates an encrypted tunnel across an untrusted network so outsiders see only scrambled packets. [enc] Strong VPN security rests on three rules. First, use strong encryption protocols: [ipsec] Internet Protocol Security, or {IPsec|I P sec}, or [tls] Transport Layer Security, or TLS. [mfa] Second, require multi-factor authentication, or MFA, on every login so a phished password never opens a tunnel. [off] Third, revoke VPN access immediately when an employee or contractor leaves, closing a classic insider gap. [kinds] Distinguish [ti2] two VPN designs on the exam. [rem] A remote access VPN installs client software on one laptop or phone so an employee working from home or a hotel reaches headquarters safely. [s2s] A site-to-site VPN runs between network gateways, linking two entire offices continuously across the internet. [br] So when Polar opens a branch office for 30 employees who use headquarters' accounting system all day, deploy a site-to-site VPN rather than asking 30 people to connect manually every morning.
-
-## Split tunnel vs. full tunnel (split)
-
-```screen
-# __@ti1 Split tunneling__ lets web browsing skip corporate defenses
-svg h=430
-<text x="0" y="30" font-weight="500" data-at="full">Full tunnel: all traffic flows through Polar Inc.'s VPN</text>
-<g data-at="full" data-fx="fade"><icon name="laptop" x="95" y="64" size="56" class="green" /><text x="95" y="152" text-anchor="middle" class="sm">Remote laptop</text></g>
-<road y="92" from="210" to="740" class="green" data-at="f1" />
-<g data-at="f1" data-fx="fade"><icon name="shield" x="860" y="64" size="56" class="green" /><text x="860" y="152" text-anchor="middle" class="sm">Polar Inc. VPN</text><text x="860" y="188" text-anchor="middle" class="ax sm">Filter + IPS</text></g>
-<road y="92" from="980" to="1380" class="green" data-at="f2" />
-<g data-at="f2" data-fx="fade"><icon name="database" x="1475" y="64" size="56" /><text x="1475" y="152" text-anchor="middle" class="sm">ERP & web</text></g>
-<wave y="218" data-at="sp" />
-<text x="0" y="272" font-weight="500" data-at="sp">Split tunnel: corporate stays in tunnel; browsing goes direct</text>
-<g data-at="sp" data-fx="fade"><icon name="laptop" x="95" y="314" size="56" /><text x="95" y="402" text-anchor="middle" class="sm">Remote laptop</text></g>
-<road y="316" from="220" to="740" class="green" data-at="sp1" />
-<g data-at="sp1" data-fx="fade"><icon name="server" x="860" y="286" size="52" class="green" /><text x="1035" y="324" class="sm">Corporate tunnel</text></g>
-<road y="384" from="220" to="740" data-at="sp2" />
-<g data-at="sp2" data-fx="fade"><icon name="alert-triangle" x="860" y="356" size="52" /><text x="1035" y="394" class="sm" hl="sp2">Direct open web</text></g>
---- @cmp
-strip done 2 @comp Compensate on device
-# Comparing __@ti2 full tunnel__ and __@ti3 split tunnel__
-table tight Feature | Full tunnel | Split tunnel
-- @t1 Corporate data | __@t1a Encrypted in tunnel__ | __@t1b Encrypted in tunnel__
-- @t2 Web browsing | Checked by web filter // & IPS | __@t2b=yellow* Bypasses corporate__ // __@t2c=yellow network defenses__
-- @t3 Trade-off | Uses more VPN // bandwidth | Saves bandwidth; // __@t4b=yellow malware rides tunnel in__
-text @comp If split tunneling is allowed, compensate with __@comp+0.3* EDR and a host-based firewall__
-```
-
-Now watch the favorite VPN trap: [ti1] split tunneling. Compare two ways to route a remote laptop. [full] Under a full tunnel, every packet enters the encrypted tunnel. [f1] Both corporate traffic and general web browsing pass through Polar's VPN gateway, web filters, and intrusion prevention system, or IPS, [f2] before reaching ERP servers or websites. [sp] Under a split tunnel, the paths fork right at the laptop. [sp1] Corporate traffic still travels encrypted inside the tunnel, [sp2] while all other web browsing goes directly to the open internet. [cmp] Put [ti2] full tunnel and [ti3] split tunnel side by side. [t1] Notice what is not the problem: [t1a] in both designs, [t1b] corporate data stays encrypted inside the tunnel. [t2] The danger is general web browsing: under split tunneling, browsing [t2b] completely bypasses [t2c] Polar's web filters, IPS, and monitoring. [t3] Companies allow split tunneling to save bandwidth, but if a laptop picks up malware on an unfiltered website, [t4b] it can carry that infection straight through the open tunnel into Polar's network. [comp] When split tunneling is permitted, compensate with controls on the laptop itself: endpoint detection and response, or {EDR|E D R}, and a host-based firewall.
-
-## Hardening servers before launch (hardening)
-
-```screen
-strip 3
-# __@ti1 System hardening__ strips away everything unneeded
-[left 34]
-image servers 1:1 w=420
-[right]
-doc Polar Inc. ;; New portal server checklist
-- @h1 (hl@h1) Unused ports | Disable file sharing & RDP
-- @h2 (hl@h2) Default logins | Remove default accounts
-- @h3 (hl@h3) Extra apps | Uninstall; restrict admin
-- @h4 (hl@h4) Logs & patches | Enable logs; patch first
---- @base
-strip done 3 @cis CIS Benchmarks
-# Build servers from a __@ti2 hardened baseline image__
-[left 42]
-image cicd-release-gate 3:2 w=520
-[right]
-big Standardized, not configured by hand
-list plain
-- @img Deploy from one __@img+0.3* hardened golden image__
-- @cis Follow a secure standard such as // the __@cis+0.3* CIS Benchmarks__
-- @not Not hardening: IDS __@n1 detects__, // second server adds __@n2 availability__, // encrypted backups protect __@n3 data at rest__
-```
-
-Move from the network to the machines themselves. Suppose Polar unboxes a new web server for its customer portal. From the vendor, file sharing, remote desktop, sample apps, and default accounts are all switched on. [ti1] System hardening shrinks a system's attack surface by removing everything it does not need before it ever joins production. Walk down Polar's pre-launch checklist. [h1] Disable unused services and close open ports like file sharing and remote desktop, or {RDP|R D P}. [h2] Remove default accounts and change every factory password. [h3] Uninstall unneeded software and restrict administrator rights. [h4] Turn on security logging and apply current patches. [base] Doing this manually on dozens of servers invites mistakes. [img] Instead, Polar deploys every new server from one [ti2] hardened baseline image already stripped and patched. [cis] IT matches that image to a recognized secure configuration guide like the Center for Internet Security Benchmarks, or CIS Benchmarks. [not] Watch the exam distinction: hardening shrinks attack surface before launch. Adding an IDS [n1] detects traffic, adding a backup server improves [n2] availability, and encrypting backups protects [n3] data at rest. All useful controls, but none of them is system hardening.
-
-## Allowlisting and endpoint hardening (allowlist)
-
-```screen
-strip 4
-# __@ti1 Allowlisting__ blocks unknown malware by default
+# Who plugged in __@ti3 that box__?
 [left 38]
-image shield 1:1 w=460
+image router 1:1 w=440
 [right]
-big Default deny vs. default allow
+big @r1 __@r1b A rogue access point__
 list plain
-- @deny __@deny+0.2 Denylisting__: blocks known bad, // lets __@d2=yellow everything else run__
-- @miss Misses __@m2=yellow brand-new ransomware__ // with no signature yet
-- @allw __@allw+0.2* Allowlisting__: runs only approved apps; // __@def* unknown apps denied__
---- @endp
-strip done 4 @ep Five endpoint controls
-# Five __@ti2 endpoint controls__ for laptops on the road
-table tight Endpoint control | Main job
-- @e1 __@e1+0.2* Host-based firewall__ | Blocks unwanted __@e1b incoming connections__ on hotel Wi-Fi
-- @e2 __@e2+0.2* Application allowlisting__ | Stops unapproved or __@e2b brand-new programs__
-- @e3 __@e3+0.2* EDR__ | Monitors __@e3b behavior live__ and responds automatically
-- @e4 __@e4+0.2* Device encryption__ | Protects stored files if laptop is __@e4b lost or stolen__
-- @e5 __@e5+0.2* MDM__ | Enforces settings and __@e5b remote wipe__ on phones
+- @r2 Nobody approved it, and __@r2b=yellow nobody locked it__
+- @r3 Walk around, and __@r3b list every network__
+- @r4 Make the wall sockets __@r4b* ask for a sign-in__
 ```
 
-One last preventive control locks down what can execute on hardened machines: [ti1] allowlisting, also called whitelisting. [deny] Traditional antivirus relies on denylisting: it blocks known-bad signatures and lets [d2] everything else run. [miss] When [m2] brand-new ransomware arrives before any vendor catalogs it, a denylist lets it run. [allw] Application allowlisting flips the default: IT approves a set of trusted programs, and [def] anything else is denied by default, stopping malware nobody has ever seen. [endp] Finish by keeping all [ep] five [ti2] endpoint controls distinct for Polar's traveling sales laptops. [e1] If a laptop on hotel Wi-Fi already has encryption and antivirus and now needs IT rules that block [e1b] incoming connections from strangers on that network, that is a host-based firewall. [e2] Stopping [e2b] unknown or unapproved software from executing is application allowlisting. [e3] Watching [e3b] live suspicious behavior and isolating the endpoint automatically is {EDR|E D R}. [e4] Protecting stored files if a laptop is [e4b] lost or stolen is full-disk device encryption. [e5] And enforcing passcodes, updates, and [e5b] remote wipe on mobile devices is mobile device management, or {MDM|M D M}.
+The clinic has [ti1] two cheaper ideas. [h1] One is to hide [h1b] the network's name, so your phone doesn't show it. [h2] But the staff's own laptops [h2b] say that name out loud, every time they look for it. [m1] The other idea is to only let in [m1b] devices that are on a list. Every device has an address, so they'd write down the ones they know. [m2] But those addresses go through the air, too, and they aren't scrambled. So somebody can [m2b] see one that works, and copy it. [cur] On the exam, [ti2] the first one's called [x1] [x1a] [x1b] a hidden {SSID|S S I D}, and [x2] the second is [x2a] [x2b] {MAC|mack} address filtering. [x1c] They're both a curtain. [x2c] Neither one's a lock. [x3] You can have them, as long as [x3b] there's a real lock behind them. [rog] And then one day, the signal's weak in the back room. So somebody buys a box like this, and plugs it into the wall. It works! [r1] [ti3] It's also called [r1b] a rogue access point. [r2] Nobody approved it, and [r2b] nobody locked it, and now it's a way in. [r3] So every so often, you walk around with a laptop, and [r3b] list every network that you can see. [r4] And the sockets in the wall can [r4b] ask for a sign-in, too, before they let any box on.
 
-## Closing every opening on one screen (recap)
+## A tunnel from the kitchen table (vpn)
 
 ```screen
-# Wireless, VPNs, and hardening, layer by layer
-recap
-- @r1 :wifi: Office Wi-Fi | @r1b __@z1* WPA3__, __@z1b* 802.1X__ per user, and guest VLAN
-- @r2 :ban: Obscurity traps | @r2b Hidden __@z2=yellow* SSIDs__ & __@z2b=yellow* MAC filters__ fail
-- @r3 :lock: VPN tunnels | @r3b __@z3* IPsec__ or __@z3b TLS__ with MFA; site-to-site branches
-- @r4 :git-branch: Split tunnel | @r4b Browsing __@z4=yellow* skips web filters & IPS__
-- @r5 :server: Hardening | @r5b Strip unused ports; use __@z5* CIS baseline images__
-- @r6 :shield: Endpoints | @r6b __@z6* Allowlisting__, host firewall, EDR, encryption, MDM
+# The X-rays have to __@i0 cross the internet__
+svg h=380
+<g data-at="i1" data-fx="fade"><picture name="servers" x="200" y="260" width="250" height="250" /><text x="200" y="345" text-anchor="middle" font-weight="500">The clinic</text></g>
+<road y="150" from="360" to="630" data-at="i2" />
+<g data-at="i2" data-fx="fade"><picture name="globe" x="790" y="260" width="250" height="250" /><text x="790" y="345" text-anchor="middle" font-weight="500" hl="i2+0.5=yellow">Anybody can listen</text></g>
+<road y="150" from="950" to="1220" data-at="i2+0.6" />
+<g data-at="i3" data-fx="fade"><picture name="joan" x="1380" y="260" width="250" height="250" /><text x="1380" y="345" text-anchor="middle" font-weight="500">Dana, at home</text></g>
+--- @tu
+# __@ti1 A VPN__ is an encrypted tunnel
+[left 42]
+image tunnel-through-crowd 1:1 w=500
+[right]
+big @v1 Virtual private network
+list plain
+- @v2 People on the way see __@v2b that something goes past__
+- @v3 They __@v3b* can't read it__
+- @v4 Encryption to look for: __@v4b IPsec__ or __@v4c TLS__
+--- @two
+# One laptop, or __@ti2 a whole office__?
+buckets h=230
+- @k1 ![joan] __@k1+0.3 One person, at home__
+  - @k1b __@k1c* Remote access VPN__
+- @k2 ![twin-data-centers] __@k2+0.3 Two offices, all day__
+  - @k2b __@k2c* Site-to-site VPN__
+--- @who
+# Who is allowed __@ti3 into the tunnel__?
+[left 38]
+image left-but-still-has-keys 1:1 w=440
+[right]
+list plain
+- @t1 Ask for __@t1b a second factor__, every time
+- @t2 A stolen password __@t2b is not enough__
+- @t3 Somebody leaves? Take them off __@t3b* the same day__
 ```
 
-Here is the whole network closed on one screen. [r1] On office Wi-Fi, [r1b] pair [z1] {WPA3|W P A three} with [z1b] {802.1X|eight oh two dot one X} per-user authentication and an isolated guest VLAN. [r2] Never rely on [r2b] hidden [z2] {SSIDs|S S I Ds} or [z2b] {MAC|mack} filters, which attackers bypass easily. [r3] Across public links, [r3b] build VPN tunnels with [z3] {IPsec|I P sec} or [z3b] TLS plus MFA, using site-to-site tunnels for branch offices. [r4] Watch split tunneling: [r4b] direct browsing [z4] skips corporate web filters and IPS unless device controls travel with the laptop. [r5] Before servers go live, [r5b] strip unused ports, services, and defaults using [z5] CIS Benchmarks baseline images. [r6] And lock down endpoints with [r6b] [z6] allowlisting by default, host-based firewalls, {EDR|E D R}, device encryption, and {MDM|M D M}.
+On Fridays, [i3] Dana, the dentist, works at the kitchen table. So the X-rays have to get from [i1] the clinic to the house, and in between, [i0] [i2] there's the whole internet. [tu] [ti1] That's what a VPN is for. [v1] It stands for virtual private network, and it makes an encrypted tunnel. [v2] People on the way can see [v2b] that something's going past, [v3] but they [v3b] can't read it. [v4] The encryption's usually [v4b] {IPsec|I P sec} or [v4c] {TLS|T L S}, so those are the names to look for. [two] There are two kinds. [k1] When it's one person with one laptop, [k1b] that's [k1c] a remote access VPN. [k2] But the clinic has a second office, across town, and everybody there uses the same server, all day long. [ti2] You don't want each of them starting a tunnel every morning, so there's one between the two buildings, and it's always on. [k2b] That's called [k2c] a site-to-site VPN. [who] And a tunnel's only as good as [ti3] who you let into it. [t1] So ask for [t1b] a second factor at every sign-in. [t2] Then a stolen password [t2b] isn't enough. [t3] And when somebody leaves, take them off [t3b] the same day.
+
+## What about the bicycle? (split)
+
+```screen
+# __@ti1 Full tunnel__: everything goes to the clinic first
+svg h=360
+<g data-at="d0" data-fx="fade"><picture name="bike-website" x="200" y="260" width="240" height="240" /><text x="200" y="330" text-anchor="middle" font-weight="500">Dana's laptop</text></g>
+<road y="150" from="350" to="630" class="green" data-at="fa" />
+<g data-at="fa" data-fx="fade"><picture name="firewall" x="790" y="260" width="240" height="240" /><text x="790" y="330" text-anchor="middle" font-weight="500" hl="fa2">The clinic's filters</text></g>
+<road y="150" from="950" to="1220" data-at="fb" />
+<g data-at="fb" data-fx="fade"><picture name="globe" x="1380" y="260" width="240" height="240" /><text x="1380" y="330" text-anchor="middle" font-weight="500">The bicycle</text></g>
+text @fc __@fc+0.2* Safer__, but __@fd slower__
+--- @sp
+# __@ti2 Split tunnel__: only the clinic's work goes through
+svg h=420
+<g><picture name="bike-website" x="200" y="310" width="240" height="240" /><text x="200" y="380" text-anchor="middle" font-weight="500">Dana's laptop</text></g>
+<road curve="330 170 500 170 500 90 700 90" class="green" data-at="sb" />
+<road y="90" from="716" to="1110" class="green" data-at="sb+0.4" />
+<g data-at="sb" data-fx="fade"><picture name="servers" x="1230" y="170" width="180" height="180" /><text x="1350" y="106" font-weight="500">X-rays</text></g>
+<road curve="330 230 500 230 500 310 700 310" data-at="sa" />
+<road y="310" from="716" to="1110" data-at="sa+0.4" />
+<g data-at="sa" data-fx="fade"><picture name="globe" x="1230" y="395" width="180" height="180" /><text x="1350" y="326" font-weight="500">Bicycle</text></g>
+<text x="880" y="56" text-anchor="middle" class="sm ax" data-at="sb" data-fx="fade" hl="sb+0.3">In the tunnel</text>
+<text x="880" y="374" text-anchor="middle" class="sm ax" data-at="sa" data-fx="fade" hl="sa+0.3=yellow">Straight to the internet</text>
+--- @risk
+# So what is __@ti3 the risk__?
+list ticks
+- (v@y1) @y1 The X-rays? No, they are __@y1b still encrypted__
+- (x@y2) @y2 The bicycle: __@y2b=yellow the filters never see that page__
+text @y3 Something bad gets on the laptop, and the laptop __@y3b=yellow is connected to the clinic__
+big @y4 If you allow it, the laptop has to __@y4b* protect itself__
+```
+
+Here's a choice that people get wrong. At noon, [d0] Dana goes shopping for a bicycle, on the same laptop. Does that go through the tunnel, too? It can. [fa] Then everything goes to the clinic first, [fa2] past the clinic's filters, [fb] and out to the internet from there. That's [ti1] a full tunnel. [fc] It's safer, [fd] but it's slower, because the clinic's connection has to carry all of it. [sp] Or, [sa] the bicycle can go straight out to the internet, [sb] and only the X-rays go through the tunnel. That's called [ti2] split tunneling. It's quicker. [risk] So what's [ti3] the risk? [y1] It isn't the X-rays. They're in the tunnel, and [y1b] they're still scrambled. [y2] It's the bicycle, because [y2b] the clinic's filters never see that page. [y3] If it puts something bad on the laptop, well, that laptop [y3b] is connected to the clinic. [y4] So if you allow it, the laptop has to [y4b] protect itself.
+
+## The laptop on its own (laptop)
+
+```screen
+# The laptop needs __@ti1 controls of its own__
+buckets h=210
+- @l1 ![stolen-but-scrambled] __@l1+0.3 It is stolen__
+  - @l1b __@l1b+0.3* Device encryption__
+  - @l1c The thief can't read it
+- @l2 ![laptop] __@l2+0.3 A stranger tries to connect__
+  - @l2b __@l2b+0.3* Host-based firewall__
+  - @l2c The laptop says no
+--- @mo
+# And __@ti3 two more__, for a laptop on the road
+buckets h=210
+- @l3 ![siren] __@l3+0.3 It does something strange__
+  - @l3b Something like 1,000 files changed in a minute
+  - @l3c __@l3c+0.3* Endpoint detection and response__, EDR
+- @l4 ![smartphone] __@l4+0.3 It has to be managed__
+  - @l4b Set its rules, or erase it
+  - @l4c __@l4c+0.3* Mobile device management__, MDM
+--- @al
+# __@ti2 Two lists__, and two answers to something new
+table | <On the list | <Not on the list
+- @z1 Denylist | <@z1b __@z1b+0.2 Blocked__ | <@z1c __@z1c+0.3=yellow* It runs__
+- @z2 Allowlist | <@z2b __@z2b+0.2 It runs__ | <@z2c __@z2c+0.3* Blocked__
+text @z3 Nobody has seen a brand-new virus, so it is __@z3b on neither list__
+```
+
+[ti1] So give it controls of its own, and each one has a job. [l1] If the laptop's stolen, [l1b] device encryption means that [l1c] the thief can't read the files. [l2] If a stranger on a hotel's Wi-Fi tries to connect to it, a firewall on the laptop itself [l2c] says no. That's [l2b] a host-based firewall. [mo] And there are [ti3] two more. [l3] If the laptop starts to do something strange, like [l3b] changing 1,000 files in a minute, a program notices, and cuts it off. That's [l3c] endpoint detection and response, or {EDR|E D R}. [l4] And if you want to [l4b] set its rules from the office, or erase it once it's lost, that's [l4c] mobile device management. [al] Then there's the program that nobody's ever heard of. [ti2] There are two ways to deal with that. [z1] A denylist is a list of bad programs. [z1b] Those get blocked, [z1c] and everything else runs. [z2] An allowlist is the other way around. [z2b] The good ones are on it, [z2c] and everything else gets blocked. [z3] So when a virus is brand-new, [z3b] it's on neither list. The denylist lets it run, and the allowlist doesn't.
+
+## Take out what nobody uses (hard)
+
+```screen
+# A new server is set up __@ti1 to be easy, not safe__
+[left 38]
+image computer-box 1:1 w=440
+[right]
+list plain
+- @n1 A password that is __@n1b=yellow printed in the manual__
+- @n2 Sharing that __@n2b=yellow nobody asked for__
+- @n3 Programs that __@n3b=yellow nobody uses__
+text @n4 Each of them is a way in: __@n4b* the attack surface__
+--- @ha
+# __@ti2 Hardening__ makes it smaller
+table On the new server | <Before it is connected
+- @j1 Factory accounts and passwords | <@j1b __@j1b+0.2 Removed, or changed__
+- @j2 Services and ports nobody uses | <@j2b __@j2b+0.2 Turned off__
+- @j3 Programs nobody needs | <@j3b __@j3b+0.2 Taken out__
+- @j4 Administrator rights | <@j4b __@j4b+0.2 Only for a few people__
+- @j5 Updates and logging | <@j5b __@j5b+0.2 Installed, and switched on__
+--- @ba
+# Write it down once: __@ti3 a baseline__
+[left 42]
+image test-once-machine 1:1 w=490
+[right]
+list plain
+- @b1 Use __@b1b the CIS Benchmarks__
+- @b2 Set up __@b2b one machine__ that way
+- @b3 Then copy it, for every new one
+big @b4 That copy is __@b4b* a hardened image__
+```
+
+Now for the server. When a new one comes out of the box, it's been set up [ti1] to be easy, not safe. [n1] There's an account with a password that's [n1b] printed in the manual. [n2] It shares files, and [n2b] nobody asked it to. [n3] And it comes with a few programs that [n3b] nobody's going to use. [n4] Each of those is a way in, and all of them together are called [n4b] the attack surface. [ha] Hardening [ti2] makes that smaller, and you do it before the machine's connected to anything. [j1] Factory accounts and passwords [j1b] are removed, or changed. [j2] Services and ports that nobody uses [j2b] are turned off. [j3] Extra programs [j3b] come out. [j4] Administrator rights [j4b] go to only a few people. [j5] And you install the updates, [j5b] and switch on the log. [ba] That's a lot to remember, so write it down once. The list's called [ti3] a baseline. [b1] You don't have to invent it, either. The Center for Internet Security publishes some, and they're called [b1b] the {CIS|C I S} Benchmarks. [b2] Then you set up [b2b] one machine that way, [b3] and copy it for every new one. [b4] That copy's called [b4b] a hardened image.
+
+## Go and look (check)
+
+```screen
+# How do you know that __@ti1 it all works__?
+table Left the clinic | VPN account
+- @c2 Ana | @c3 Off
+- @c2+0.2 Ben | @c3+0.2 Off
+- @c2+0.4 Carla | @c3+0.4 Off
+- @c2+0.6 Hugo | @c4 __@c4+0.3=yellow* On__
+- @c2+0.8 Ines | @c3+0.6 Off
+- @c2+1 Walt | @c3+0.8 Off
+--- @dr
+# Machines __@ti2 change after you set them up__
+[left 38]
+image it-auditor-at-rack 1:1 w=450
+[right]
+list plain
+- @d1 Somebody turns on sharing __@d1b for one afternoon__
+- @d2 And __@d2b=yellow forgets__
+big @d3 So compare the baseline with __@d3b* the server as it is today__
+--- @last
+# And then, __@ti3 sit down again__
+[left 38]
+image who-got-my-file 1:1 w=450
+[right]
+list plain
+- @q1 Sign in __@q1b as a guest__
+- @q2 Try to open __@q2b the X-rays__
+big @q3 You __@q3b* shouldn't be able to__
+```
+
+So how do you know that [ti1] it works? You don't ask. You go and look. [c2] Take HR's list of the six people who left, and [c3] look for them on the VPN. They should all be off. [c4] But here's Hugo, and that account's still on. So that's a finding. [dr] Next, take the baseline, and a server. Machines [ti2] change after you set them up. [d1] Somebody turns on file sharing [d1b] for one afternoon, [d2] and [d2b] forgets about it. [d3] So you compare the baseline with [d3b] the server as it is today, and not as it was when it was new. [last] And then you go back to the waiting room, and [ti3] sit down. [q1] You sign in [q1b] as a guest, [q2] and you try to open [q2b] the X-rays. [q3] This time, you [q3b] shouldn't be able to.
+
+## Three ways in, closed (recap)
+
+```screen
+# __@ti1 Three ways in__, and what closes them
+recap
+- @r1 :wifi: Wi-Fi | @r1b __@r1c* WPA3__, and __@r1d* 802.1X__ for each person
+- @r2 :users: Visitors | @r2b A guest network __@r2c* of their own__
+- @r3 :eye-off: Hidden name, MAC list | @r3b A curtain, __@r3c=yellow* not a lock__
+- @r4 :lock: VPN | @r4b An encrypted tunnel, with __@r4c* a second factor__
+- @r5 :git-branch: Split tunneling | @r5b Browsing __@r5c=yellow* skips the filters__
+- @r6 :server: Hardening | @r6b Take out __@r6c* what nobody uses__
+```
+
+So here are [ti1] the three ways in again. [r1] For the Wi-Fi, [r1b] you want [r1c] {WPA3|W P A three}, and [r1d] {802.1X|eight oh two dot one X}, so that everybody signs in as themselves. [r2] Visitors [r2b] get a network [r2c] of their own. [r3] Hiding the name, or listing {MAC|mack} addresses, [r3b] is a curtain, [r3c] and not a lock. [r4] The VPN's [r4b] an encrypted tunnel, and you ask for [r4c] a second factor at the door. [r5] With split tunneling, [r5b] it's the browsing that [r5c] skips the filters. [r6] And hardening means you [r6b] take out [r6c] what nobody uses.
 
 ## Where to go next (outro)
 
-[links] Every control we covered tries to stop intruders at the door. [next] In the next video, we watch what happens when someone gets past those doors: intrusion detection, intrusion prevention, SIEM correlation, and reading a real attack from the logs. [date] Good work today.
+[links] Next time you're in a waiting room, have a look at how many networks your phone can see. [next] In the next video, somebody signs in with a password that really works, so none of this stops them. But they leave a trail in the logs, and we'll follow it. [date] Bye for now.

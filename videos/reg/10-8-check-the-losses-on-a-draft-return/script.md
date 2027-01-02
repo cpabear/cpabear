@@ -97,18 +97,19 @@ buckets h=210
   - @b1b His loss: ((@b1c=black $6,000))
 - @b2 ![shares] The second broker
   - @b2 December 18: buys 100 back
-  - @b2b That is __@b2c=yellow* a wash sale__
+  - @b2b Within __@b2d 30 days__: __@b2c=yellow* a wash sale__
 --- @box
 # Why was there __@ti2 no message__?
 [left 36]
-image laptops 1:1 w=460
+image laptops 1:1 w=420
 [right]
-doc Form 1099-B ;; The first broker
+doc Form 1099-B, from the first broker
 - @x1 Proceeds | $24,000
 - @x1 Cost | 30,000
 - @x2 Box 1g, wash sale loss disallowed | __@x2b=yellow* blank__
 [full]
 text @x3 A broker has to report it only for __@x3b the same account__
+text @x4 So ask about __@x4b* all of his accounts__, even an IRA
 --- @part
 # Only the shares he __@ti3 bought back__
 stack max=6000 His loss on 300 shares: $6,000
@@ -126,7 +127,7 @@ doc Form 8949, Part I ;; 300 shares of Panda Industries
 - @w4 Loss | ((@w4b (4,000)))
 ```
 
-The first mistake is one that the software never mentioned. [b1] On December 4, Clement sold 300 shares of Panda Industries, [b1b] and lost [b1c] $6,000. [b2] Two weeks later, he bought 100 of them back, [ti1] at another broker. [b2b] That's within 30 days, so it's [b2c] a wash sale. [box] So why was there [ti2] no message? [x1] The first broker sent a Form 1099-B with the sale on it. [x2] The box for a wash sale [x2b] is blank. [x3] A broker only has to report one when both trades are in [x3b] the same account. So ask the client what else he bought, and where. [part] He bought back [ti3] 100 of the 300, a third of them. [p1] So a third of the loss, [p1b] $2,000, doesn't count now. [p2] The other [p2b] $4,000 does. [p3] And the new shares cost $8,000, [p3b] so with the $2,000, [p4] their basis is [p4b] $10,000. [wform] On the form, [w1] the sale stays as the broker reported it. [w2] You add [ti4] code [w2b] W, [w3] and put back [w3b] $2,000. [w4] That leaves a loss of [w4b] $4,000.
+The first mistake is one that the software never mentioned. [b1] On December 4, Clement sold 300 shares of Panda Industries, [b1b] and lost [b1c] $6,000. [b2] Two weeks later, he bought 100 of them back, [ti1] at another broker. [b2b] That's within [b2d] 30 days, so it's [b2c] a wash sale. [box] So why was there [ti2] no message? [x1] The first broker sent a Form 1099-B with the sale on it. [x2] The box for a wash sale [x2b] is blank. [x3] A broker only has to report one when both trades are in [x3b] the same account. [x4] So ask the client what else he bought, and where. [x4b] All of his accounts count, even an IRA. [part] He bought back [ti3] 100 of the 300, a third of them. [p1] So a third of the loss, [p1b] $2,000, doesn't count now. [p2] The other [p2b] $4,000 does. [p3] And the new shares cost $8,000, [p3b] so with the $2,000, [p4] their basis is [p4b] $10,000. [wform] On Form 8949, [w1] the sale stays as the broker reported it, with what he got and what he paid. [w2] Then you add [ti4] code [w2b] W, for a wash sale, [w3] and put back [w3b] $2,000 of the loss. [w4] That leaves a loss of [w4b] $4,000.
 
 ## A loss on his own home (home)
 
@@ -211,7 +212,8 @@ list plain
 # Two limits stop it, __@ti2 one after the other__
 stack max=14000 His share of the loss: $14,000
 - @r1 (hatch) 6000 __@r1b $6,000__ ;; Over his basis
-- @r2 gray 8000 __@r2b $8,000__ ;; Within it, but passive
+- @r2 gray 8000 __@r2b $8,000__ ;; Within it, but __@r5 passive__
+text @r4 It is his own cash, so it is __@r4b at risk__
 big @r3 His deduction for 2026 is __@r3b $0__
 --- @wait
 # They wait __@ti3 in two different places__
@@ -221,7 +223,7 @@ table | Where it is kept | What sets it free
 - @v3 $8,000 | __@v3b Form 8582__ | @v4 Passive income, or // __@v4b selling all of his share__
 ```
 
-Now the orchard. [q0] Clement is a limited partner, [ti1] and he doesn't work there. [q1] His K-1 shows a loss of [q1b] $14,000, and the draft took all of it. [q2] He put in [q2b] $8,000 of his own money, [q3] and he has [q3b] no share of its debts. [two] So the loss runs into two limits, [ti2] one after the other. [r1] The first is basis. His is $8,000, and [r1b] $6,000 of the loss is over that. [r2] The other [r2b] $8,000 gets through. But he doesn't work there, so it's passive, and he has no passive income for it to cancel. [r3] So for 2026, he deducts [r3b] nothing. [wait] Keep the two amounts apart, because they wait [ti3] in different places. [v1] The $6,000 stays in [v1b] his record of his basis, [v2] until he has more basis. [v3] The $8,000 goes on [v3b] Form 8582, for passive losses. [v4] It's free when he has passive income, [v4b] or sells all of his share. [v5] On this return, the line is zero.
+Now the orchard. [q0] Clement is a limited partner, [ti1] and he doesn't work there. [q1] His Schedule K-1, the form that gives him his share, shows a loss of [q1b] $14,000, and the draft took all of it. [q2] He put in [q2b] $8,000 of his own money, [q3] and he has [q3b] no share of its debts. [two] So the loss runs into two limits, [ti2] one after the other. [r1] The first is basis. His is $8,000, and [r1b] $6,000 of the loss is over that. [r2] The other [r2b] $8,000 gets through. [r4] It also has to be [r4b] at risk, money that he could really lose, and it is, because it's his own cash. But he doesn't work there, so it's [r5] passive. And he has no passive income for it to cancel. [r3] So for 2026, he deducts [r3b] nothing. [wait] Keep the two amounts apart, because they wait [ti3] in different places. [v1] The $6,000 stays in [v1b] his record of his basis, [v2] until he has more basis. [v3] The $8,000 goes on [v3b] Form 8582, for passive losses. [v4] It's free when he has passive income, [v4b] or sells all of his share. [v5] On this return, the line is zero.
 
 ## How one loss let in another (cottage)
 
@@ -233,8 +235,8 @@ image clement-cottage 1:1 w=520
 [right]
 list plain
 - @c1 The cottage lost __@c1b $18,000__
-- @c2 He __@c2b approves the tenants__, // and sets the rent
-- @c3 So up to __@c3b $25,000__ can count, // but __@c3c less at a higher income__
+- @c2 He approves the tenants and // sets the rent: __@c2b active participation__
+- @c3 So up to __@c3b $25,000__ can count, // but __@c3c less above $100,000__ of income
 --- @magi
 # How much is his __@ti2 allowance__?
 table Clement's 2026 |
@@ -249,18 +251,19 @@ eq @e6 $25,000 | - $10,000 | @e7 = ((@e7b $15,000))
 strip done 3 @j3 ($15,000)
 stack max=18000 The cottage's loss: $18,000
 - @j1 green 15000 __@j1b $15,000__ ;; Deducted
-- @j2 (hatch) 3000 __@j2b $3,000__ ;; Waits
+- @j2 (hatch) 3000 __@j2b $3,000__ ;; Waits, on Form 8582
 --- @let
 # Why did the draft take __@ti4 all $18,000__?
-columns h=330 $
+columns h=230 $
 - (legend) gray His allowance, figured three ways
 - @u1 The draft: // after the orchard | ((@u1b=black 22000))
 - @u2 The right way | ((@u2b 15000))
 - @u3 From his // wages alone | ((@u3b=black 13500))
+text @u5 The draft took off the orchard's __@u5b=yellow $14,000__ first
 text @u4 One wrong loss __@u4b=yellow let in part of another__
 ```
 
-The last loss is the cottage. [c1] It lost [c1b] $18,000. A rental loss is passive too. [c2] But Clement [c2b] approves the tenants, and he sets the rent, [ti1] so he gets an allowance. [c3] Up to [c3b] $25,000 can count, [c3c] and less at a higher income. [magi] So how much is [ti2] his? [e1] Start with his wages, [e2] and take off the $3,000 from Schedule D. [e3] His modified AGI is [e3b] $120,000. Passive losses stay out of it. [e4] That's $20,000 over $100,000, [e5] and half of that is [e5b] $10,000. [e6] Take it from $25,000, [e7] and he has [e7b] $15,000. [cs] [j1] So [j1b] $15,000 of the loss counts, [j2] and [j2b] $3,000 [ti3] has to wait. [j3] Now that line is right. [let] So why did the draft take [ti4] all of it? [u1] It had subtracted the orchard's $14,000 first. That made his income look lower, and his allowance came out at [u1b] $22,000. [u4] One wrong loss [u4b] let in part of another. [u3] If you use his wages alone, you get [u3b] $13,500, which is wrong the other way. [u2] The right allowance is [u2b] $15,000.
+The last loss is the cottage. [c1] It lost [c1b] $18,000. A rental loss is passive too. [c2] But Clement approves the tenants, and he sets the rent. That's called [c2b] active participation, [ti1] and it gets him an allowance. [c3] Up to [c3b] $25,000 can count, [c3c] and less once his income is over $100,000. [magi] So how much is [ti2] his? [e1] Start with his wages, [e2] and take off the $3,000 from Schedule D. [e3] His modified AGI is [e3b] $120,000. Passive losses stay out of it. [e4] That's $20,000 over $100,000, [e5] and half of that is [e5b] $10,000. [e6] Take it from $25,000, [e7] and he has [e7b] $15,000. [cs] The cottage lost $18,000. [j1] So [j1b] $15,000 of that counts this year, [j2] and the other [j2b] $3,000 [ti3] has to wait, on the same Form 8582. [j3] Now that line is right. [let] So why did the draft take [ti4] all of it? [u5] It had subtracted the orchard's [u5b] $14,000 first. That made his income look lower. [u1] So his allowance came out at [u1b] $22,000. [u4] One wrong loss [u4b] let in part of another. [u3] If you use his wages alone, you get [u3b] $13,500, which is wrong the other way. [u2] The right allowance is [u2b] $15,000.
 
 ## The corrected return (total)
 
@@ -316,14 +319,16 @@ doc For Clement's 2027 return ;; Losses that go on
 --- @if
 # What if he worked __@ti3 600 hours__ in the orchard?
 table | He does not | He does
+- @f0 Is the orchard passive? | Yes | __@f0b No: over 500 hours__
 - @f1 The orchard's loss | $0 | ((@f1b=black ($8,000)))
 - @f2 Modified AGI | $120,000 | ((@f2b=black $112,000))
 - @f3 Allowance | $15,000 | ((@f3b=black $19,000))
 - @f4 The cottage's loss | (15,000) | ((@f4b=black (18,000)))
 - (total) @f5 AGI | $105,000 | ((@f5b $94,000))
+text @f6 The other __@f6b $6,000__ still waits for basis
 ```
 
-Before you finish, check that you can account for [ti1] every loss on his papers. [z1] He used [z1b] $25,000 in 2026. [z2] Another [z2b] $20,000 is waiting. [z3] [z3b] $2,000 is in the basis of his new shares, [z4] and the [z4b] $20,000 on his home never counts. [z5] Together, that's [z5b] $67,000, so nothing is missing. [used] Where did he use [ti4] $25,000? [s1] His gain on Bear Co. canceled [s1b] $7,000. [s2] Line 7a took [s2b] $3,000, [s3] and the cottage [s3b] $15,000. [s4] That makes [s4b] $25,000. [list] The last job is to write down [ti2] what waits, for whoever prepares the next return. [n1] There's [n1b] a short-term capital loss, [n2] [n2b] two passive losses, [n3] [n3b] one for the orchard and one for the cottage, [n4] and [n4b] the loss over his basis. [if] Now change one fact. What if he worked [ti3] 600 hours in the orchard? More than 500 is enough, so that loss isn't passive. [f1] He could deduct the [f1b] $8,000. [f2] That lowers his modified AGI [f2b] to $112,000, [f3] and his allowance rises to [f3b] $19,000. [f4] So [f4b] all of the cottage's loss gets through, too, [f5] and his AGI is [f5b] $94,000. The $6,000 still waits for basis.
+Before you finish, check that you can account for [ti1] every loss on his papers. [z1] He used [z1b] $25,000 in 2026. [z2] Another [z2b] $20,000 is waiting. [z3] [z3b] $2,000 is in the basis of his new shares, [z4] and the [z4b] $20,000 on his home never counts. [z5] Together, that's [z5b] $67,000, so nothing is missing. [used] Where did he use [ti4] $25,000? [s1] His gain on Bear Co. canceled [s1b] $7,000. [s2] Line 7a took [s2b] $3,000, [s3] and the cottage [s3b] $15,000. [s4] That makes [s4b] $25,000. [list] The last job is to write down [ti2] what waits, for whoever prepares the next return. [n1] There's [n1b] a short-term capital loss, [n2] [n2b] two passive losses, [n3] [n3b] one for the orchard and one for the cottage, [n4] and [n4b] the loss over his basis. [if] Now change one fact. What if he worked [ti3] 600 hours in the orchard? [f0] More than [f0b] 500 is enough, even for a limited partner, so that loss isn't passive. [f1] He could deduct the [f1b] $8,000. [f2] That lowers his modified AGI [f2b] to $112,000, [f3] and his allowance rises to [f3b] $19,000. [f4] So [f4b] all of the cottage's loss gets through, too, [f5] and his AGI is [f5b] $94,000. [f6] The other [f6b] $6,000 still waits for basis.
 
 ## Five checks for a draft with losses (recap)
 
@@ -341,4 +346,4 @@ So here are [ti1] five checks for the losses on a draft. [r1] For a stock sale, 
 
 ## Where to go next (outro)
 
-[links] This was our last video on individuals. [next] In the next video, we'll start on corporations, and see why their taxable income isn't the same as the income on their books. [date] We'll meet you there.
+[links] A loss isn't wrong because it's big. It's wrong when it's on the return too early, or when it never belonged there. [next] In the next video, we'll go through what a small business can deduct on its Schedule C, and what it can't. [date] We'll meet you there.

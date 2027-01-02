@@ -251,14 +251,21 @@ image factory 1:1 w=480
 [right]
 big @qpp Where products are made: // __@qn* qualified production property__
 list plain
-- @fa Elective __@fa+0.2* 100% special allowance__, // not regular bonus
-- @fb Construction starts after // January 19, 2025, and __@fb+1.6 before 2029__
-- @fe In use __@fe+0.6 before 2031__
+- @fa It is not automatic, like regular bonus
+- @fa2 The owner has to __@fa2+0.3* elect it__
+--- @fb
+# It has dates to meet, and limits
+[left 38]
+image ski-build 1:1 w=480
+[right]
+list plain
+- @fb2 Construction starts // after January 19, 2025, and __@fb3* before 2029__
+- @fe In use __@fe+0.9* before 2031__
 - @fc __@fc+0.3=yellow Offices and retail food__ do not count
-- @fd Use it for something else // within 10 years? __@fd+1.8* Recapture__
+- @fd A new use __@fd2=yellow within 10 years__? // The deduction __@fd3* comes back as income__
 ```
 
-Section 179 doesn't go by years. It has [ti1] a list. [l1] Equipment is on it, if more than half of its use is for business. [l2] So is off-the-shelf software, [l3] and work inside a business building. Then come four things that the building needs: [l4] roofs, [l5] heating and air conditioning, [l6] fire protection and alarms, [l7] and security systems. [buy] And you have to have [ti2] bought the property. [by1] A gift doesn't count, [by2] an inheritance doesn't, [by3] and neither does something that you buy from your parent, your child, or your spouse. [fac] There's also a separate rule for manufacturing and production real property. [qpp] The part of a new building where products are made can get [ti3] a separate 100% special depreciation allowance. It's called [qn] qualified production property. [fa] Unlike regular bonus depreciation, the owner has to elect it. [fb] Construction has to start after January 19, 2025, and before 2029, [fe] and the building has to be in use before 2031. [fc] Offices and retail food or beverage spaces don't count. [fd] And if the building stops being used that way within ten years, the deduction comes back as income.
+Section 179 doesn't go by years. It has [ti1] a list. [l1] Equipment is on it, if more than half of its use is for business. [l2] So is off-the-shelf software, [l3] and work inside a business building. Then come four things that the building needs: [l4] roofs, [l5] heating and air conditioning, [l6] fire protection and alarms, [l7] and security systems. [buy] And you have to have [ti2] bought the property. [by1] A gift doesn't count, [by2] an inheritance doesn't, [by3] and neither does something that you buy from your parent, your child, or your spouse. [fac] There's also a separate rule for manufacturing and production real property. [qpp] The part of a new building where products are made can get [ti3] a separate 100% special depreciation allowance. It's called [qn] qualified production property. [fa] Unlike regular bonus depreciation, [fa2] the owner has to elect it. [fb] Construction has to start [fb2] after January 19, 2025, [fb3] and before 2029, [fe] and the building has to be in use before 2031. [fc] Offices and retail food or beverage spaces don't count. [fd] And if the building stops being used that way [fd2] within ten years, [fd3] the deduction comes back as income.
 
 ## When the business makes less (income)
 
@@ -271,7 +278,8 @@ buckets h=240
   - @lm2+0.5 How much it buys
 --- @i0
 # Section 179 stops __@ti1* at zero__
-bridge h=330 $
+text @el Grizzly Inc. elects __@el2 $400,000__ of Section 179
+bridge h=300 $
 - @inc (start) Income before Section 179 | ((@inc+1.4=black 250000))
 - @d1 green Section 179 | ((@d1+0.6 -250000))
 - @z (total) Income left | 0
@@ -291,10 +299,11 @@ table The owner's income for the limit | Amount
 - @w1 The farm | ((@w1+0.4=black $250,000))
 - @w2 __@w2+0.2* Wages__ from another job | ((@w2+0.9 50,000))
 - (total) @w3 Section 179 can take | ((@w3+0.8 $300,000))
+- @w5 Carries forward, of $400,000 | ((@w5+0.3 100,000))
 text @w4 __@w4+0.2=yellow Interest and dividends__ do not count
 ```
 
-Section 179 also has [ti0] two limits, and bonus has neither. [lm1] One looks at how much the business makes, [lm2] and the other at how much it buys. [i0] Start with income. Say that Grizzly elects Section 179 for the whole $400,000, [inc] but its business made only $250,000 this year. [d1] Section 179 can take that income down [ti1] to zero, [z] and there it stops. [cf] The other $150,000 [cf2] carries forward, for as long as it takes. [two] Now give the same year to bonus. [d2] It takes the whole $400,000, so it goes [ti2] below zero, [ls] and Grizzly has a loss of $150,000. [own] Next, say that the farm belongs to [ti3] one person, as a sole proprietor. [w1] The farm still makes $250,000. [w2] But wages from another job count, too, and this farmer earns $50,000. [w3] So the limit goes up to $300,000, and only $100,000 carries forward. [w4] Interest and dividends don't count, because they aren't from working in a business.
+Section 179 also has [ti0] two limits, and bonus has neither. [lm1] One looks at how much the business makes, [lm2] and the other at how much it buys. [i0] Start with income. Say that Grizzly [el] elects Section 179 for [el2] the whole $400,000, [inc] but its business made only $250,000 this year. [d1] Section 179 can take that income down [ti1] to zero, [z] and there it stops. [cf] The other $150,000 [cf2] carries forward, for as long as it takes. [two] Now give the same year to bonus. [d2] It takes the whole $400,000, so it goes [ti2] below zero, [ls] and Grizzly has a loss of $150,000. [own] Next, say that the farm belongs to [ti3] one person, as a sole proprietor. [w1] The farm still makes $250,000. [w2] But wages from another job count, too, and this farmer earns $50,000. [w3] So the limit goes up to $300,000, and [w5] only $100,000 carries forward. [w4] Interest and dividends don't count, because they aren't from working in a business.
 
 ## When the business buys more (dollar)
 
@@ -312,9 +321,10 @@ list plain
 chart h=560 x=0..7 y=0..3:1 $ left=130 right=60 xt="0 $0, 4.09 $4.09 million, 6.65 $6.65 million"
 - @dn line green 0,2.56 4.09,2.56
 - @fl line green 4.09,2.56 6.65,0
+- @fl! arrow 2.9,1.25 4.02,2.47 ;; Over $4,090,000: // a dollar less for each dollar
 - @bg dot dark 4.29,2.36 at=4.75,2.78 ;; Grizzly Inc.: $2.36 million
 - @bg! ring 4.29,2.36 w=44 h=44
-small The most that Section 179 can take, in millions, by the equipment bought in 2026
+small The most that Section 179 can take in 2026, in millions
 --- @cal
 # What can Grizzly Inc. __@ti3 deduct__?
 table Section 179 in 2026 | Amount

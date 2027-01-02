@@ -1,352 +1,311 @@
 ---
 number: 14.5
 title: Charities, foundations, // and everyone else
-subtitle: Which gifts are deductible, and what each kind may not do
+subtitle: What a giver can deduct, and what each group still owes
 bear: globe
 voice: Gillian
 spoken: shine
 links: Tax-Exempt Organizations: the chapter, its practice questions, and a simulation
 ---
 
-## Exempt is only the first question (hook)
+## One gift, two deductions (hook)
 
 ```screen
-# Tax-exempt leaves __@ti1 two exam questions__ open
+# A gift of __@h0 $200,000__, and __@ti1 two deductions__
+cards h=300
+- @h1 ![many-small-givers] To a public charity ;; He deducts __@h1b* $197,500__
+- @h2 ![family-foundation-board] To his family's foundation ;; He deducts __@h2b=yellow* $147,500__
+--- @tx
+# Exempt does not mean __@ti2=yellow no tax at all__
 [left 38]
-image donation-jar 1:1 w=500
-[right]
-list numbers
-- @h1 Is a gift __@h1b* deductible__, // and under __@h1c* which limit__?
-- @h2 What is the group __@h2b=yellow* forbidden__ // to do once exempt?
-text @h3 Every exempt type has // __@h3b its own answers__
---- @map
-# One section, __@ti2 very different rules__
-cards h=210
-- @m1 ![animal-rescue] __@m1b* Public // charity__ ;; Broad support, // higher limits
-- @m2 ![foundation-grant] __@m2b* Private // foundation__ ;; One donor, // six excise rules
-- @m3 ![civic-league] __@m3b* Other // 501(c)__ ;; Lobby freely, // no gift deduction
-- @m4 ![campaign-stage] __@m4b* Section // 527__ ;; Campaigns, // interest taxed
---- @why
-# Why __@ti3 one detail__ flips the answer
-[left 38]
-image charitable-floor-lanes 3:2 w=540
+image bills 1:1 w=470
 [right]
 list plain
-- @w1 Same $200,000 cash: __@w1b $197,500__ // or only __@w1c=yellow $147,500__
-- @w2 Same stock gift: __@w2b $120,000__ // or only __@w2c=yellow $30,000__
-- @w3 One candidate endorsement: // __@w3b=yellow* exemption at risk__
+- @k1 A private foundation: // __@k1b 1.39%__ of its investment income
+- @k2 A civic league that backs // a candidate: __@k2b 21%__
+- @k3 A charity with a side business: // __@k3b 21%__ of the profit
 ```
 
-Calling a group tax-exempt only starts the analysis. It leaves [ti1] two big exam questions open. [h1] First, is a donor's gift [h1b] deductible, and under [h1c] which limits? [h2] Second, what is the organization [h2b] forbidden to do? [h3] Every exempt type has [h3b] its own answers. [map] Look across the map, where one code section holds [ti2] very different rules. [m1] A [m1b] public charity gets broad support and the highest donor limits. [m2] A [m2b] private foundation is usually funded by one family and surrounded by six excise rules. [m3] [m3b] Other Section 501(c) groups, like civic leagues and business leagues, can lobby freely, yet gifts aren't charitable. [m4] And a [m4b] Section 527 political group backs candidates, paying tax on investment income. [why] [ti3] One detail flips the numbers fast. [w1] The same $200,000 cash gift deducts [w1b] $197,500 or [w1c] $147,500. [w2] The same stock counts at [w2b] $120,000 or [w2c] $30,000. [w3] One candidate endorsement puts a charity's [w3b] exemption at risk. [title] In this video, we'll unpack [private] the six rules on private foundations, compare [limits] donor limits across charities, foundations, and donor-advised funds, and check [outside] gifts outside Section 501(c)(3). Then we'll cover [politics] politics, lobbying, and insider sanctions, compute [ubit] unrelated business income tax, and finish with [large] two 2026 excise taxes.
+When you give to an exempt organization, the kind of organization matters. Say that Marcus has [h0] $200,000 of cash to give. [h1] If it goes to a public charity, he can deduct [h1b] $197,500 this year. [h2] If it goes to his own family's foundation, he can deduct only [h2b] $147,500. It's the same money, and [ti1] two different deductions. [tx] The groups have their own side to this. They're called exempt, but that [ti2] doesn't mean no tax at all. [k1] A private foundation pays [k1b] 1.39% of its investment income. [k2] A civic league can owe [k2b] 21% if it backs a candidate, [k3] and a charity can owe [k3b] 21% of the profit from a side business. [title] In this video, we'll start with the giver. [gift] First comes cash, [stock] then stock, [fund] and then a special kind of account. After that, we'll see what [pays] a foundation owes, [civic] what a civic league owes, [side] and how a side business is taxed. [large] And we'll finish with two taxes on very large groups.
 
-## Six excise rules on private foundations (private)
+## A gift of cash (gift)
 
 ```screen
-# Private foundation is __@ti1 the default__
+# Marcus gives __@ti1 $200,000 of cash__ in 2026
+[left 38]
+image donation-jar 1:1 w=470
+[right]
+big His adjusted gross income, // or AGI, is __@a1 $500,000__
+list plain
+- @a2 Two rules decide his deduction
+- @a3 __@a3b A limit__, for a large gift
+- @a4 __@a4b A floor__, for every gift
+--- @lim
+# The limit depends on __@ti2 who gets it__
+table Cash gift to | Limit | For Marcus
+- @b1 A public charity | __@b1b* 60% of AGI__ | __@b1c $300,000__
+- @b2 A private foundation // that makes grants | __@b2b=yellow* 30% of AGI__ | __@b2c=yellow $150,000__
+text @b3 Only __@b3b the foundation's limit__ is less than $200,000
+--- @flo
+# The floor is __@ti3=yellow 0.5% of AGI__
+eq @c1 $500,000 × 0.5% | @c2 = ((@c2b $2,500))
+list plain
+- @c3 The first $2,500 of his gifts __@c3b=yellow does not count__
+- @c4 It is new for __@c4b 2026__, for people who itemize
+--- @pub
+# To a public charity: __@ti4* $197,500__
+eq @d1 $200,000 - $2,500 | @d2 = ((@d2b $197,500))
+list plain
+- @d3 The gift is __@d3b under the limit__ of $300,000
+- @d4 The $2,500 __@d4b=yellow is lost__. He cannot use it later.
+--- @fnd
+# To his foundation: __@ti5=yellow* $147,500__
+stack max=200000 His gift of $200,000, with a limit of $150,000
+- @e1 green 147500 __@e1b $147,500__ ;; $150,000 - $2,500
+- @e2 gray 52500 __@e2b $52,500__ ;; Carried forward
+list plain
+- @e3 He can use the rest in the __@e3b next 5 years__
+- @e4 __@e4b The $2,500 floor__ is in there, // so it is __@e4c* not lost__
+```
+
+Let's start with the cash. In 2026, [ti1] Marcus gives $200,000, and he itemizes his deductions. His adjusted gross income, or AGI, is [a1] $500,000. [a2] Two rules decide how much he can deduct. [a3] There's [a3b] a limit, which matters for a large gift, [a4] and there's [a4b] a floor, which matters for every gift. [lim] The limit depends on [ti2] who gets it. [b1] For a public charity, he can deduct cash up to [b1b] 60% of his AGI. That's [b1c] $300,000. [b2] For a private foundation that makes grants, it's only [b2b] 30%, [b2c] or $150,000. [b3] His gift is $200,000, so only [b3b] the foundation's limit gets in his way. [flo] Next is the floor. It's [ti3] half a percent of his AGI. [c1] Half a percent of $500,000 [c2] is [c2b] $2,500. [c3] So the first $2,500 of his gifts [c3b] doesn't count. [c4] This is a new rule for [c4b] 2026. [pub] So what can he deduct? If the cash goes to a public charity, [d3] it's [d3b] under the limit. [d1] Just take off the floor, [d2] and he deducts [d2b] [ti4] $197,500. [d4] The $2,500 [d4b] is lost. He can't use it later. [fnd] If it goes to his foundation, the gift is over the limit, so start from $150,000. [e1] Take off the floor, and he deducts [e1b] [ti5] $147,500. [e2] The other [e2b] $52,500 carries forward, [e3] and he can use it in [e3b] the next five years. [e4] Now look at what's in that amount. It has [e4b] the $2,500 floor in it. Because this gift was over the limit, he [e4c] doesn't lose the floor.
+
+## A gift of stock (stock)
+
+```screen
+# What if he gives __@ti1 stock__ instead?
+[left 38]
+image shares 1:1 w=470
+[right]
+big Shares in a company // that is __@f0 not publicly traded__
+list plain
+- @f1 He paid __@f1b $30,000__. That is his basis.
+- @f2 Now they are worth __@f2b $120,000__
+- @f3 He has held them for __@f3b six years__
+--- @cmp
+# His foundation counts __@ti2=yellow only the basis__
+columns h=370 $
+- (legend) green The amount that counts, before the floor
+- @g1 To his // foundation | ((@g1b=black 30000))
+- @g2 To a // public charity | ((@g2b* 120000))
+--- @low
+# Property has __@ti3 lower limits__, too
+table Stock or land | Limit | What counts
+- @i1 To a public charity | __@i1b 30% of AGI__ | __@i1c* Its value__
+- @i2 To a foundation like his | __@i2b 20% of AGI__ | __@i2c=yellow* Usually its basis__
+text @i3 Publicly traded stock: __@i3b its value__, for both
+```
+
+What if Marcus gives [ti1] stock instead? Say that he has shares in a small company that's [f0] not publicly traded. [f1] He paid [f1b] $30,000 for them, and that's his basis. [f2] Now they're worth [f2b] $120,000, [f3] and he's had them for [f3b] six years. [cmp] [g1] If he gives them to his foundation, [ti2] only his basis counts, [g1b] $30,000. [g2] If he gives them to a public charity, the full value counts, [g2b] $120,000. That's four times as much, for the same shares. [low] When it's stock or land that you've held for more than a year, there are [ti3] lower limits, too. [i1] To a public charity, it's [i1b] 30% of AGI, [i1c] at its value. [i2] To a foundation like his, it's [i2b] 20%, [i2c] usually at the basis. [i3] There's one exception. If the stock is publicly traded, it counts [i3b] at its full value, even at the foundation.
+
+## An account at a charity (fund)
+
+```screen
+# A __@ti1 donor-advised fund__ gets the higher limit
+[left 38]
+image locked-fund 1:1 w=470
+[right]
+big An account for Marcus, // inside __@j0 a public charity__
+list plain
+- @j1 He puts the money in, // and __@j1b the charity owns it__
+- @j2 He can __@j2b=yellow only advise__ on the grants
+- @j3 He gets __@j3b* the higher limits__
+--- @when
+# He deducts it __@ti2 when he gives__
+timeline pad=0 0..36
+- @m0 year gray 0..12 2026
+- @m0 year gray 12..24 2027
+- @m0 year gray 24..36 2028
+- @m1 6 w=400 $200,000 into the fund ;; __@m1b* Deducted in 2026__
+- @m2 18 w=330 $50,000 in grants ;; __@m2b No deduction__
+- @m3 30 w=330 $150,000 in grants ;; __@m3b No deduction__
+--- @els
+# What if the gift goes __@ti3 somewhere else__?
+table The gift | Deductible?
+- @q1 To a lodge, for its scholarships | __@q1b* Yes__
+- @q2 To the same lodge, for its dinner | __@q2b=yellow* No__
+- @q3 Straight to a charity in another country | __@q3b=yellow* Generally no__
+```
+
+So can Marcus get the higher limit, and still have a say in where the money goes? Yes, with [ti1] a donor-advised fund. That's an account for him, inside [j0] a public charity. [j1] He puts the money in, and from then on, [j1b] the charity owns it. [j2] He can [j2b] only advise on the grants. The charity has the last word. [j3] And because it's a public charity, he gets [j3b] the higher limits. [when] So when does he deduct it? [m0] [m1] Say that he puts in the $200,000 in 2026. He deducts it [ti2] when he gives, [m1b] so that's 2026. [m2] In 2027, the fund sends $50,000 to some schools, and he gets [m2b] no deduction for that. [m3] The other $150,000 goes out in 2028, and there's [m3b] no deduction then, either. [els] What about a gift that goes [ti3] somewhere else? Take a fraternal lodge. [q1] If the money is for its scholarships, [q1b] it's deductible. [q2] If it's for the members' annual dinner, [q2b] it isn't. [q3] And a gift that goes straight to a charity in another country [q3b] generally isn't, either.
+
+## What a foundation owes (pays)
+
+```screen
+# One family __@ti1 makes every decision__
+[left 38]
+image family-foundation-board 1:1 w=500
+[right]
+big The Bear Family Foundation
+list plain
+- @n1 Marcus gives the money, and // his family decides __@n1b who gets it__
+- @n2 So there are __@n2b* extra rules__, // and a tax behind each one
+--- @nii
+# It pays tax on its __@ti2* net investment income__
+table Bear Family Foundation | This year
+- @o1 Interest and dividends | $80,000
+- @o2 Gains on its investments | 50,000
+- @o3 The cost of managing them | (30,000)
+- (total) @o4 Net investment income | __@o4b* $100,000__
+--- @owe
+# The tax is __@ti3 1.39%__ of that
+eq @p1 $100,000 × 1.39% | @p2 = ((@p2b $1,390))
+list ticks
+- (x@p3) @p3 Marcus's gifts __@p3b are not income here__
+- (x@p4) @p4 Grants to schools __@p4b do not reduce it__
+- (x@p5) @p5 A public charity __@p5b does not pay it__
+--- @out
+# It has to pay out __@ti4* about 5%__ a year
 [left 38]
 image foundation-grant 1:1 w=480
 [right]
-big @d1 Every Section 501(c)(3) starts // as __@d1b a private foundation__
+big It has __@r0 $3,000,000__ invested
+eq @r1 $3,000,000 × 5% | @r1a = ((@r1b $150,000))
 list plain
-- @d2 Unless it proves __@d2b* public charity__ status
-- @d3 Usually funded and run by // __@d3b one family or company__
---- @six1
-# Three financial rules on __@ti1b private foundations__
+- @r2 It pays this out, mostly as __@r2b grants__
+- @r3 The rest __@r3b can stay invested__
+--- @no
+# Four things that __@ti5=yellow it may not do__
+table Called | For example
+- @s1 __@s1b Self-dealing__ | @s1c Buying a building from Marcus
+- @s2 __@s2b Excess business holdings__ | @s2c Owning too much of one company
+- @s3 __@s3b Jeopardizing investments__ | @s3c One very risky deal
+- @s4 __@s4b Taxable expenditures__ | @s4c Lobbying, or a campaign
+--- @dir
+# A public charity has __@ti6 one big rule on pay__
 [left 38]
-image coins 1:1 w=480
+image overpaid-director 1:1 w=480
 [right]
-list numbers
-- @p1 __@p1b* 1.39% tax__ on net investment income
-- @p2 __@p2b=yellow* Self-dealing__ with insiders banned
-- @p3 Minimum payout: about __@p3b* 5%__ a year
---- @six2
-# Three investment and __@ti1c spending rules__
+big The director gets __@t0 $400,000__
+list plain
+- @t1 Fair pay for the job is __@t1b $250,000__
+- @t2 The director pays a tax on __@t2b=yellow the extra__, // and has to __@t2c pay it back__
+- @t3 The charity __@t3b* can stay exempt__
+```
+
+Now let's look at the other side, starting with the Bear Family Foundation. [n1] Marcus gives the money, and his family decides [n1b] who gets it. One family [ti1] makes every decision. [n2] So the law has [n2b] extra rules for private foundations, and there's a tax behind each one. [nii] First, every year, it pays tax on its [ti2] net investment income. [o1] This year, it got $80,000 of interest and dividends. [o2] It had $50,000 of gains on its investments, [o3] and it paid $30,000 to have them managed. [o4] So its net investment income is [o4b] $100,000. [owe] The tax is [ti3] 1.39%. [p1] So on $100,000, [p2] it's [p2b] $1,390. [p3] Marcus's gifts [p3b] aren't part of that income, [p4] and the grants that it makes to schools [p4b] don't reduce it. [p5] A public charity [p5b] doesn't pay this tax at all. [out] Second, the foundation can't just keep the money. Each year, it has to pay out [ti4] about 5% of its investments. Say that it has [r0] $3 million invested. [r1] 5% of that [r1a] is [r1b] $150,000. [r2] Most of it goes out as [r2b] grants, to schools and other charities. [r3] The rest [r3b] can stay invested. [no] And there are [ti5] four things that it may not do. [s1] It may not do business with its insiders. [s1c] So it can't buy a building from Marcus, even at a fair price. That's [s1b] self-dealing. [s2] [s2c] It may not own too much of one company. Those are [s2b] excess business holdings. [s3] [s3c] It may not risk its money on one wild deal. That's [s3b] a jeopardizing investment. [s4] [s4c] And it may not pay for lobbying, or for a campaign. Those are [s4b] taxable expenditures. [dir] A public charity doesn't have those four, but it has [ti6] one big rule on pay. Say that a charity pays its director [t0] $400,000, [t1] and fair pay for that job is [t1b] $250,000. [t2] The director owes a tax on [t2b] the extra, and has to [t2c] pay it back. [t3] That's called an intermediate sanction, because the charity itself [t3b] can stay exempt.
+
+## When a civic league backs a candidate (civic)
+
+```screen
+# A civic league __@ti1 can back a candidate__
 [left 38]
-image law-scale 1:1 w=480
+image campaign-stage 1:1 w=470
 [right]
-list numbers
-- @p4 Limits on __@p4b excess business holdings__
-- @p5 No __@p5b jeopardizing investments__
-- @p6 Penalties on __@p6b=yellow taxable expenditures__
---- @nii
-# Bear Family Foundation: __@ti2 net investment income__
-table Bear Family Foundation, 2026 | Amount | In base?
-- @n1 Family contributions received | $500,000 | __@n1b=yellow No__
-- @n2 Interest and dividends | 300,000 | __@n2b Yes__
-- @n3 Net investment capital gains | 100,000 | __@n3b Yes__
-- @n4 Investment management costs | (40,000) | __@n4b Subtract__
-- @n5 Grants paid to local schools | 250,000 | __@n5b=yellow No__
-- (total) @n6 Net investment income | ((@n6b* $360,000)) |
+big But not as __@u0=yellow its main activity__
+list plain
+- @u1 The Maple Civic League buys // ads for a candidate: __@u1b $30,000__
+- @u2 Its net investment income: __@u2b $12,000__
+--- @les
+# It pays tax on __@ti2* the smaller one__
+stack max=30000 Ads for the candidate
+- @v1 gray 30000 $30,000
+stack max=30000 Net investment income
+- @v2 green 12000 __@v2b $12,000__
 --- @tax
-# Multiply by __@ti3 1.39%__, never 21%
-eq @t1 $360,000 × 1.39% | @t2 = ((@t2b* $5,004))
-list plain
-- @t3 Contributions are __@t3b not investment income__
-- @t4 Grants are __@t4b charitable payouts__, not expenses
-- @t5 Public charities owe __@t5b* none__ of these six taxes
---- @five
-# The __@ti4 5% payout__ and self-dealing
-buckets h=210
-- @f1 ![coins] __@f1b* Minimum distribution__
-  - @f2 About __@f2b 5%__ of investment assets // each year
-  - @f3 Stops hoarding of endowment
-- @f4 ![handshake] __@f4b=yellow* Self-dealing ban__
-  - @f5 No deals with __@f5b disqualified persons__
-  - @f6 Major donors, managers, // and their families
-```
-
-In Section 501(c)(3), [d1] [ti1] private foundation is the default [d1b] status, [d2] unless a group proves [d2b] public charity support. [d3] Because [d3b] one family or company usually controls it, tax law adds six excise rules. [six1] First, three financial rules on [ti1b] private foundations: [p1] a [p1b] 1.39% tax on net investment income, [p2] a ban on [p2b] self-dealing with insiders, [p3] and a minimum payout of about [p3b] 5% a year. [six2] Next, three investment and [ti1c] spending rules: [p4] limits on [p4b] excess business holdings, [p5] no [p5b] jeopardizing investments, [p6] and penalties on [p6b] taxable expenditures like lobbying or campaigns. [nii] Compute [ti2] net investment income for Bear Family Foundation in 2026. [n1] Family gifts of $500,000? [n1b] No. [n2] $300,000 of interest and dividends? [n2b] Yes. [n3] $100,000 of investment capital gains? [n3b] Yes. [n4] $40,000 of investment costs? [n4b] Subtract. [n5] $250,000 of school grants? [n5b] Left out. [n6] Net investment income is [n6b] $360,000. [tax] [t1] Multiply by [ti3] 1.39%, never 21%, [t2] for a tax of [t2b] $5,004. [t3] Gifts aren't [t3b] investment income, [t4] and grants are [t4b] charitable payouts. [t5] Public charities owe [t5b] none of these taxes. [five] Also remember [f1] the [ti4] [f1b] 5% payout, [f2] paying out [f2b] 5% of investment assets yearly [f3] so funds reach charity, [f4] and the [f4b] self-dealing ban blocking deals with [f5] [f5b] disqualified persons: [f6] major donors, managers, and their families.
-
-## Donor limits: charities, foundations, and DAFs (limits)
-
-```screen
-# Marcus gives __@ti1 $200,000 cash__ in 2026
-[left 38]
-image charitable-floor-lanes 3:2 w=540
-[right]
-big @m1 Adjusted gross income (AGI): // __@m1b $500,000__
-list plain
-- @m2 Marcus itemizes in __@m2b 2026__
-- @m3 New 2026 floor: 0.5% of AGI = __@m3b* $2,500__
---- @caps
-# Public charity vs. __@ti1b=yellow foundation caps__
-buckets h=210
-- @k1 ![animal-rescue] __@k1b* Public charity__
-  - @k2 Cash cap: __@k2b* 60% of AGI__
-  - @k3 For Marcus: __@k3b $300,000__
-- @k4 ![foundation-grant] __@k4b=yellow* Nonoperating foundation__
-  - @k5 Cash cap: __@k5b=yellow* 30% of AGI__
-  - @k6 For Marcus: __@k6b=yellow $150,000__
---- @pub
-# To a public charity: __@ti2 $197,500__
-stack max=200000 $200,000 cash to a public charity (60% cap = $300,000)
-- @b1 green 197500 __@b1b $197,500__ ;; Deducted in 2026
-- @b2 (hatch) 2500 __@b2b=yellow $2,500__ ;; 0.5% floor lost
-text @b2c Because $200,000 is under the $300,000 cap, the __@b2d=yellow $2,500 floor__ is permanently lost
---- @priv
-# To a nonoperating foundation: __@ti2b=yellow $147,500__
-stack max=200000 $200,000 cash to a nonoperating foundation (30% cap = $150,000)
-- @b3 green 147500 __@b3b $147,500__ ;; Deducted in 2026
-- @b4 gray 52500 __@b4b $52,500__ ;; Carried forward 5 years
-text @b5 Exceeding the 30% cap lets the __@b5b* $2,500 floor__ carry forward too
---- @op
-# A __@ti3 private operating foundation__ runs its own work
-[left 38]
-image museum-cafe 1:1 w=480
-[right]
-big @o1 Kodiak Museum Foundation
-list plain
-- @o2 Spends __@o2b* 85%__ directly on its // own museum programs
-- @o3 Donors get __@o3b* public-charity limits__
-- @o4 Marcus gives closely held stock: // basis __@o4b $30,000__, value __@o4c $120,000__
---- @stk
-# Closely held stock: __@ti4 basis or fair value__
-columns h=370 $
-- (legend) green 2026 deduction after $2,500 floor
-- @s1 Nonoperating // foundation | ((@s1b=black 27500))
-- @s2 Operating // foundation | ((@s2b* 117500))
-text @s3 Nonoperating foundations limit non-public stock // to __@s3b=yellow* basis__ (and 20% of AGI)
---- @daf
-# A __@ti5 donor-advised fund__ (DAF) acts like a public charity
-timeline pad=0 0..36
-- @d0 year gray 0..12 2026
-- @d1 year gray 12..24 2027
-- @d2 year gray 24..36 2028
-- @d3 6 w=340 __@d3b Dec 2026: $100k gift__ ;; Deducted in 2026 (60% cap)
-- @d4 18 w=290 2027: $20k grants ;; __@d4b No deduction__
-- @d5 30 w=290 2028: $80k grants ;; __@d5b No deduction__
-text @d6 Donor only __@d6b* advises__; no non-itemizer deduction for DAF gifts
-```
-
-Now check the donor's side. Marcus gives [ti1] $200,000 cash. [m1] His adjusted gross income, or AGI, is [m1b] $500,000, [m2] and he itemizes in [m2b] 2026. [m3] Starting in 2026, itemized gifts face a 0.5%-of-AGI floor: [m3b] $2,500. [caps] Next compare [ti1b] the two AGI caps. [k1] A [k1b] public charity allows cash up to [k2] [k2b] 60% of AGI, [k3] or [k3b] $300,000 here. [k4] A private [k4b] nonoperating foundation caps cash at [k5] [k5b] 30% of AGI, [k6] or [k6b] $150,000. [pub] At a public charity, [b1] Marcus deducts [ti2] [b1b] $197,500, [b2] and [b2c] because $200,000 fits under the cap, the [b2b] [b2d] $2,500 floor is lost. [priv] At a nonoperating foundation, [b3] the 30% cap trims him to [ti2b] [b3b] $147,500, [b4] carrying [b4b] $52,500 forward five years. [b5] Passing the cap lets the [b5b] $2,500 floor carry forward too. [op] Now meet [ti3] a private operating foundation. [o1] Kodiak Museum Foundation runs a museum instead of writing grants. [o2] Because it spends [o2b] 85% directly on its programs, [o3] donors get [o3b] public-charity limits. [o4] Say Marcus gives closely held stock held six years: [o4b] $30,000 basis and [o4c] $120,000 value. [stk] Compare [ti4] basis versus fair value. [s1] At a nonoperating foundation, non-public stock counts at basis, leaving [s1b] $27,500 after the floor. [s2] At the operating foundation, full value fits under 30% of AGI, giving [s2b] $117,500. [s3] Nonoperating foundations cap property at 20% and limit non-public stock to [s3b] basis. [daf] [d0] [d1] [d2] And a [ti5] donor-advised fund, or {DAF|D A F}, sits inside a public charity. [d3] [d3b] A $100,000 gift in December 2026 is deducted in 2026, [d4] while 2027 grants give [d4b] no deduction, [d5] and 2028 grants give [d5b] no deduction. [d6] The donor only [d6b] advises, with no non-itemizer deduction for {DAF|D A F} gifts.
-
-## Deductible gifts outside Section 501(c)(3) (outside)
-
-```screen
-# Four other groups take __@ti1 deductible gifts__
-cards h=200
-- @o1 ![statehouse] __@o1b* Governments__ ;; U.S., state, or city // for public use
-- @o2 ![shield] __@o2b* Veterans' // posts__ ;; Qualifying // veterans' groups
-- @o3 ![new-library] __@o3b* Fraternal // lodges__ ;; Only for charitable // or school funds
-- @o4 ![law-books] __@o4b* Nonprofit // cemeteries__ ;; Whole cemetery, // not family plot
---- @traps
-# Three __@ti2=yellow gift traps__ that get zero deduction
-[left 38]
-image product-test 1:1 w=480
-[right]
-list ticks
-- (x@x1) @x1 __@x1b=yellow* Foreign charity__ ;; Must be domestic
-- (x@x2) @x2 __@x2b=yellow* One specific family__ ;; Must benefit the group
-- (x@x3) @x3 __@x3b=yellow* Public safety testing__ ;; 501(c)(3) exempt, // yet no deduction
---- @sort
-# Test four payments __@ti3 side by side__
-table Payment by an individual who itemizes | Charitable?
-- @q1 $5,000 to Cedar City for a public park | __@q1b* Yes__
-- @q2 $1,000 to a fraternal lodge for scholarships | __@q2b* Yes__
-- @q3 $1,000 to the same lodge for a banquet | __@q3b=yellow No__
-- @q4 $2,000 to a children's hospital in France | __@q4b=yellow No__
-```
-
-Exempt and deductible aren't identical lists. Outside Section 501(c)(3), four domestic groups take [ti1] deductible gifts. [o1] [o1b] Governments, for public uses like parks. [o2] Qualifying [o2b] veterans' posts. [o3] Domestic [o3b] fraternal lodges, only when used for charitable or school funds. [o4] And [o4b] nonprofit cemeteries, for the whole cemetery, not a family plot. [traps] Spot [ti2] three gift traps. [x1] A direct gift to a [x1b] foreign charity fails. [x2] Money earmarked for [x2b] one specific family fails. [x3] And [x3b] public safety testing groups are 501(c)(3) exempt, yet gifts aren't deductible. [sort] Test four payments [ti3] side by side. [q1] $5,000 to Cedar City for a park? [q1b] Yes. [q2] $1,000 to a lodge for scholarships? [q2b] Yes. [q3] $1,000 for its banquet? [q3b] No. [q4] $2,000 directly to a French hospital? [q4b] No.
-
-## Politics, lobbying, and insider limits (politics)
-
-```screen
-# Campaigns and lobbying: __@ti1=yellow very different limits__
-table Activity | 501(c)(3) charity | 501(c)(4) civic league
-- @a1 Back a candidate | __@a1b=yellow* Never (zero)__ | __@a1c Allowed if not primary__
-- @a2 Lobby for laws | __@a2b Insubstantial only__ | __@a2c* Unlimited__
---- @sanc
-# Excess insider pay brings __@ti1b* intermediate sanctions__
-[left 38]
-image fine-notice 1:1 w=480
-[right]
-big @i1 Applies to 501(c)(3) charities // and __@i1b 501(c)(4) civic leagues__
-list plain
-- @i2 Taxes __@i2b* insiders__ and // __@i2c* approving managers__
-- @i3 Used instead of // __@i3b automatic revocation__
---- @pol
-# Campaign spending by a civic league __@ti2 triggers tax__
+# The tax is __@ti3* $2,520__
 [left 38]
 image civic-league 1:1 w=480
 [right]
-big @c1 Maple Civic League, // a 501(c)(4) group
+eq @v3 $12,000 × 21% | @v4 = ((@v4b $2,520))
 list plain
-- @c2 Ads backing a candidate: __@c2b $40,000__
-- @c3 Lobbying for a tax bill: __@c3b $15,000__ (ignored)
-- @c4 Net investment income: __@c4b $25,000__
---- @calc
-# Taxed at 21% on the __@ti3* lesser of the two__
-eq @e1 Lesser of $40,000 and $25,000 | @e2 = ((@e2b $25,000))
-eq @e3 $25,000 × 21% | @e4 = ((@e4b* $5,250))
-list plain
-- @e5 Lobbying for a bill is __@e5b* not campaign spending__
-- @e6 Keeps exemption while __@e6b social welfare stays primary__
---- @biz
-# Business league dues: __@ti4 expense, minus lobbying__
-[left 38]
-image shops 1:1 w=480
-[right]
-stack max=20000 Dues to a 501(c)(6) trade group: $20,000
-- @u1 green 15000 __@u1b* $15,000__ ;; Business expense
-- @u2 (hatch) 5000 __@u2b=yellow $5,000__ ;; 25% lobbying
-text @u3 Deductible as a __@u3b business expense__, never a charitable gift
---- @s527
-# Political groups (__@ti4b Section 527__): zero deduction
-[left 38]
-image campaign-stage 1:1 w=480
-[right]
-big @v1 Parties, candidates, // and __@v1b political committees__
-list plain
-- @v2 Contributions are __@v2b=yellow* never deductible__
-- @v3 Exempt on __@v3b political donations__
-- @v4 Pays __@v4b 21% tax__ on investment income
+- @v5 Lobbying for a law __@v5b does not count__
+- @v6 The league __@v6b can stay exempt__
 ```
 
-Now look at campaigns and lobbying, which have [ti1] very different limits. [a1] A 501(c)(3) charity may [a1b] never back or oppose a candidate. A 501(c)(4) civic league, union, or business league [a1c] can do some campaign work if not primary. [a2] Lobbying must stay [a2b] insubstantial for a 501(c)(3), while a 501(c)(4) gets [a2c] unlimited lobbying for its mission. [sanc] What if an insider takes unreasonable pay? Tax law imposes [ti1b] intermediate sanctions. [i1] They cover public charities and [i1b] 501(c)(4) civic leagues, [i2] taxing [i2b] the insider and [i2c] approving managers [i3] instead of [i3b] automatic revocation. [pol] Campaign spending by a 501(c)(4) [ti2] triggers tax. [c1] Maple Civic League [c2] spends [c2b] $40,000 on candidate ads, [c3] spends [c3b] $15,000 lobbying on a tax bill, [c4] and has [c4b] $25,000 of net investment income. [calc] Tax hits the [ti3] lesser of campaign spending or net investment income. [e1] Lesser of $40,000 and $25,000 is [e2] [e2b] $25,000. [e3] At 21%, [e4] tax is [e4b] $5,250. [e5] Lobbying is [e5b] not campaign spending, [e6] and exemption holds while [e6b] social welfare stays primary. [biz] For [ti4] 501(c)(6) business league dues, [u1] $20,000 with 25% lobbying gives a [u1b] $15,000 [u3] [u3b] business expense, [u2] cutting off [u2b] $5,000. [s527] And for [ti4b] Section 527 groups, [v1] parties, candidates, and [v1b] political committees: [v2] gifts are [v2b] never deductible, [v3] [v3b] political donations are exempt, [v4] and investment income pays [v4b] 21%.
+A charity can never back a candidate. A civic league [ti1] can, and so can a union or a business league, [u0] as long as that isn't its main activity. But it can cost some tax. [u1] Say that the Maple Civic League spends [u1b] $30,000 on ads for a candidate. [u2] It also has [u2b] $12,000 of net investment income. [les] It pays tax on [ti2] the smaller one. [v1] The ads were $30,000, [v2] and the investment income was only [v2b] $12,000. [tax] [v3] So take 21% of $12,000, [v4] and the tax is [v4b] [ti3] $2,520. [v5] If it spends money on lobbying for a law, that [v5b] doesn't count here. [v6] And the league [v6b] can stay exempt.
 
-## Unrelated business income tax (ubit)
+## When a charity runs a side business (side)
 
 ```screen
-# Three tests trigger __@ti1 UBIT__
-svg h=380
-<trail y="180" stops="b1 190, b2 790, b3 1390" />
-<g data-at="b1"><icon name="store" x="190" y="50" size="82" /><text x="190" y="250" text-anchor="middle" font-weight="500" hl="b1b">1. Business</text><text class="ax" x="190" y="298" text-anchor="middle">Activity run</text><text class="ax" x="190" y="343" text-anchor="middle">for profit</text></g>
-<g data-at="b2"><icon name="repeat" x="790" y="50" size="82" /><text x="790" y="250" text-anchor="middle" font-weight="500" hl="b2b">2. Regular</text><text class="ax" x="790" y="298" text-anchor="middle">Regularly</text><text class="ax" x="790" y="343" text-anchor="middle">carried on</text></g>
-<g data-at="b3"><icon name="unlink" x="1390" y="50" size="82" /><text x="1390" y="250" text-anchor="middle" font-weight="500" hl="b3b=yellow*">3. Unrelated</text><text class="ax" x="1390" y="298" text-anchor="middle">Not tied to</text><text class="ax" x="1390" y="343" text-anchor="middle">exempt purpose</text></g>
---- @f990
-# Filing __@ti1b* Form 990-T__ for UBIT
+# A side business is taxed if it is __@ti1=yellow unrelated__
 [left 38]
-image tax-return 1:1 w=480
+image cafe 1:1 w=470
 [right]
-big @f1 Gross unrelated income // of __@f1b* $1,000 or more__
-list plain
-- @f2 File __@f2b* Form 990-T__
-- @f3 Taxed at the __@f3b 21%__ corporate rate
---- @comp
-# Computing __@ti2 UBIT__ from gross to tax
-bridge h=380 $
-- @c1 (start) Gross UBI | ((@c1b=black 50000))
-- @c2 Direct costs | -29000
-- @c3 Specific // deduction | ((@c3b=black -1000))
-- @c4 (total) UBTI | ((@c4b 20000))
-eq @c5 $20,000 × 21% | @c6 = ((@c6b* $4,200))
---- @excl
-# Four core activities __@ti3* excluded from UBIT__
-cards h=190
-- @x1 ![food-volunteers] __@x1b* Volunteers__ ;; Mostly unpaid // workers
-- @x2 ![hospital] __@x2b* Convenience__ ;; Hospital cafe, // school laundry
-- @x3 ![donation] __@x3b* Donated // goods__ ;; Charity thrift // shop sales
-- @x4 ![coins] __@x4b* Passive // income__ ;; Dividends, interest, // real estate rent
---- @debt
-# Watch the __@ti4=yellow debt-financed__ catch
+big An animal rescue opens a cafe
+list ticks
+- (v@w1) @w1 It is __@w1b a business__
+- (v@w2) @w2 It runs __@w2b regularly__, all year
+- (v@w3) @w3 It has __@w3b nothing to do with animals__
+text @w4 Unrelated business income tax: __@w4b* UBIT__
+--- @cal
+# Tax the profit, __@ti2 less $1,000__
+bridge h=370 $
+- (start) @y1 Cafe sales | ((@y1b=black 60000))
+- @y2 Its costs | -39000
+- @y3 Specific // deduction | ((@y3b=black -1000))
+- (total) @y4 Taxed | ((@y4b 20000))
+eq @y5 $20,000 × 21% | @y6 = ((@y6b* $4,200))
+--- @frm
+# It goes on __@ti3* Form 990-T__
 [left 38]
-image loan 1:1 w=480
+image tax-return 1:1 w=470
 [right]
-big @q1 Passive rent or interest // is usually __@q1b excluded__
 list plain
-- @q2 Borrowed money to buy the // rental building? __@q2b=yellow* Debt-financed__
-- @q3 That share of rent __@q3b=yellow* triggers UBIT__
+- @z1 The rescue files it if the cafe // takes in __@z1b $1,000 or more__
+- @z2 That is __@z2b before any costs__
+--- @exc
+# Some side income __@ti4 is not taxed__
+cards h=210
+- @aa ![food-volunteers] Volunteers ;; Nearly all // are unpaid
+- @ab ![donation] Donated goods ;; Such as // a thrift shop
+- @ac ![hospital] Convenience ;; Such as // a hospital's cafe
+- @ad ![coins] Investments ;; Interest, dividends, // and most rent
+--- @dbt
+# What if it __@ti5=yellow borrowed the money__?
+[left 38]
+image mortgaged-office-of-charity 1:1 w=490
+[right]
+big The rescue rents out an office
+list plain
+- @ae Usually, that rent is __@ae2 not taxed__
+- @af But it took out a loan to buy the office
+- @ag So __@ag2=yellow* part of the rent is taxed__
 ```
 
-Exempt status doesn't shield a commercial side business. Three tests trigger unrelated business income tax, or [ti1] {UBIT|U B I T}: [b1] a [b1b] trade or business, [b2] [b2b] regularly carried on, [b3] and [b3b] not substantially related to the exempt purpose. [f990] [f1] At [f1b] $1,000 or more of gross unrelated income, [f2] file [ti1b] [f2b] Form 990-T, [f3] taxed at [f3b] 21%. [comp] Compute [ti2] {UBIT|U B I T} step by step. [c1] Start with [c1b] $50,000 of commercial catering receipts. [c2] Subtract $29,000 of direct expenses [c3] and the [c3b] $1,000 specific deduction. [c4] Unrelated business taxable income, or UBTI, is [c4b] $20,000. [c5] At 21%, [c6] tax is [c6b] $4,200. [excl] Four activities are [ti3] excluded from {UBIT|U B I T}: [x1] [x1b] unpaid volunteers doing substantially all the work, [x2] [x2b] convenience like a hospital cafe, [x3] selling [x3b] donated goods like a thrift shop, [x4] and [x4b] passive income: dividends, interest, royalties, and real property rent. [debt] Catch the [ti4] debt-financed trap on passive income. [q1] Real estate rent is normally [q1b] excluded, [q2] but a mortgaged building is [q2b] debt-financed, [q3] so that share [q3b] triggers {UBIT|U B I T}.
+Now, back to the charity. Say that an animal rescue opens a cafe. [w1] It's [w1b] a business, [w2] it runs [w2b] regularly, all year, [w3] and it has [w3b] nothing to do with animals. So it's [ti1] unrelated, and the rescue has to pay tax on it. [w4] That's unrelated business income tax, or [w4b] {UBIT|U B I T}. [cal] How much? [y1] Start with the sales, [y1b] $60,000. [y2] Take off the cafe's costs, $39,000. [y3] Then take off [ti2] [y3b] $1,000 more, which is called the specific deduction. [y4] That leaves [y4b] $20,000, [y5] and at 21%, [y6] the tax is [y6b] $4,200. [frm] It goes on [ti3] Form 990-T. [z1] The rescue has to file one if the cafe takes in [z1b] $1,000 or more, [z2] and that's [z2b] before any costs. [exc] But some side income [ti4] isn't taxed. [aa] It isn't if volunteers do nearly all the work, [ab] or if the goods were donated, as in a thrift shop. [ac] It isn't if the business is there for the convenience of the group's own people, like a hospital's cafe. [ad] And income from investments isn't, such as interest, dividends, and most rent. [dbt] There's a catch with the rent, though. What if the rescue [ti5] borrowed the money? Say that it rents out an office. [ae] Usually, that rent [ae2] isn't taxed. [af] But it took out a loan to buy the office, [ag] so [ag2] part of the rent is taxed.
 
-## Excise taxes on large organizations (large)
+## Two taxes on very large groups (large)
 
 ```screen
-# Excess compensation: __@ti1 expanded in 2026__
+# A tax on pay over __@ti1 $1,000,000__
 [left 38]
-image hospital 1:1 w=480
+image boss 1:1 w=470
 [right]
-big @l1 __@l1b* 21% excise tax__ on pay // over __@l1c $1,000,000__
+big A charity pays one employee // __@b9 $1,400,000__ in a year
+eq @ba $400,000 × 21% | @bb = ((@bb2* $84,000))
 list plain
-- @l2 Starting 2026: covers __@l2b* any__ current // employee or post-2016 former employee
-- @l3 Before 2026: only top five employees
---- @med
-# The __@ti1b medical and veterinary__ carve-out
-[left 38]
-image medicine 1:1 w=480
-[right]
-big @m1 Direct care pay is __@m1b* excluded__
-list plain
-- @m2 Licensed doctors, nurses, and vets // providing __@m2b* medical or veterinary__ care
-- @m3 Executive or administrative pay // over $1,000,000 is __@m3b=yellow still taxed__
+- @bc Since 2026, it covers __@bc2 any employee__
+- @bd Pay for __@bd2=yellow medical care__ does not count
 --- @col
-# Private college endowments: __@ti2 three tests__
+# A tax on __@ti2 a rich college__
 [left 38]
 image university 1:1 w=480
 [right]
-big @u1 Starting in 2026, // __@u1b higher student threshold__
+big A private college, // with money invested
 list plain
-- @u2 At least __@u2b* 3,000__ tuition students (up from 500)
-- @u3 More than half __@u3b in the U.S.__
-- @u4 Endowment of __@u4b* $500,000+__ per student
---- @endow
-# Does the __@ti3 endowment tax__ apply?
-fork
-- @f1 At least __@f1b 3,000__ tuition-paying students? | @f1n No > No tax
-- @f2 More than half __@f2b in the United States__? | @f2n No > No tax
-- @f3 Endowment at least __@f3b $500,000 per student__? | @f3n No > No tax
-- @f4 (end) Tiered tax: __@f4b* 1.4%, 4%, or 8%__
+- @be It has __@be2* 3,000 or more__ students // who pay tuition
+- @bf It has at least __@bf2* $500,000__ for each student
+- @bg It pays __@bg2 1.4%, 4%, or 8%__ // of its net investment income
 ```
 
-Finish with two excise taxes that changed in 2026. First, excess compensation, [ti1] expanded in 2026. [l1] An exempt group owes a [l1b] 21% tax on pay over [l1c] $1,000,000. [l2] Starting in 2026, that covers [l2b] any current employee, and any former employee employed after 2016, [l3] up from only the top five before 2026. [med] Just note the [ti1b] medical and veterinary carve-out: [m1] direct care pay is [m1b] excluded [m2] for licensed doctors, nurses, and vets providing [m2b] medical or veterinary care, [m3] while non-medical executive pay over $1,000,000 is [m3b] still taxed. [col] Second, private college endowments face [ti2] three tests, [u1] with a [u1b] higher threshold in 2026: [u2] at least [u2b] 3,000 tuition-paying students, up from 500, [u3] more than half [u3b] in the U.S., [u4] and an endowment of [u4b] {$500,000+|at least $500,000} per student. [endow] Run a college down the fork for the [ti3] endowment tax. [f1] At least [f1b] 3,000 students? [f1n] Under that, no tax. [f2] More than half [f2b] in the U.S.? [f2n] No tax. [f3] Endowment at least [f3b] $500,000 per student? [f3n] No tax. [f4] Pass all three for a tiered tax of [f4b] 1.4%, 4%, or 8% on net investment income.
+Last, here are two taxes on very large groups. The first is on pay over [ti1] $1 million. Say that a charity pays one employee [b9] $1,400,000. [ba] The part over $1 million is $400,000. The charity pays 21% of that, [bb] [bb2] $84,000. [bc] Since 2026, this covers [bc2] any employee, and not only the highest paid. [bd] But it leaves out pay for [bd2] medical care, such as a surgeon's. [col] The second is on [ti2] a rich private college. [be] It has to have [be2] 3,000 or more students who pay tuition, [bf] and at least [bf2] $500,000 invested for each student. [bg] Then it pays [bg2] 1.4%, 4%, or 8% of its net investment income.
 
 ## All of it on one screen (recap)
 
 ```screen
-# Gifts, limits, and rules on one screen
+# What you deduct, and __@ti1 what they still owe__
 recap
-- @r1 :landmark: Private foundations | __@r1b* 1.39%__ tax, __@r1c* 5%__ payout, no self-dealing
-- @r2 :percent: Cash and stock | Public __@r2b* 60% / value__; private __@r2c=yellow* 30% / basis__
-- @r3 :gift: Operating and DAFs | Follow __@r3b* public-charity__ limits
-- @r4 :shield: Outside 501(c)(3) | U.S./state, veterans, lodges; __@r4b=yellow* no foreign__
-- @r5 :megaphone: Politics and dues | 501(c)(3) __@r5b=yellow* zero__; 501(c)(4) __@r5c* 21%__ on lesser
-- @r6 :store: UBIT and 2026 taxes | Form 990-T; __@r6b* $1M__ pay, __@r6c* 3,000__ students
+- @ca :banknote: Cash gift | @ca2 __@ca3* 60% of AGI__, or __@ca4=yellow* 30%__ to a foundation
+- @cb :chart-line: Stock or land | @cb2 __@cb3* Its value__, or usually __@cb4=yellow* its basis__
+- @cc :piggy-bank: Donor-advised fund | @cc2 Deducted __@cc3* when you give__
+- @cd :landmark: Private foundation | @cd2 __@cd3* 1.39%__ tax, and __@cd4* about 5%__ paid out
+- @ce :megaphone: Civic league | @ce2 21% of __@ce3* the smaller one__
+- @cf :store: Side business | @cf2 21% on __@cf3 Form 990-T__
 ```
 
-Here's the summary. [r1] Private foundations owe [r1b] 1.39% tax, [r1c] 5% payout, and no self-dealing. [r2] Public charities give [r2b] 60% and value; nonoperating foundations drop to [r2c] 30% and basis. [r3] Operating foundations and donor-advised funds follow [r3b] public-charity limits. [r4] Governments, veterans' posts, and charitable lodges qualify, with [r4b] no foreign charities. [r5] Charities allow [r5b] zero campaign work; civic leagues pay [r5c] 21% on the lesser. [r6] And remember {UBIT|U B I T} on Form 990-T, plus the 2026 [r6b] $1 million pay and [r6c] 3,000-student endowment rules.
+Here it all is. [ca] A cash gift [ca2] is limited to [ca3] 60% of AGI, [ca4] or 30% if it goes to a foundation like Marcus's. [cb] Stock or land counts [cb2] at [cb3] its value, [cb4] or usually at its basis if it goes to a foundation. [cc] You deduct a gift to a donor-advised fund [cc2] [cc3] when you give it. [ti1] Then there's what the groups owe. [cd] A private foundation pays [cd2] [cd3] 1.39% of its net investment income, and pays out [cd4] about 5% a year. [ce] A civic league that backs a candidate [ce2] pays 21% of [ce3] the smaller amount. [cf] And a side business [cf2] is taxed at 21%, on [cf3] Form 990-T.
 
 ## Where to go next (outro)
 
-[links] Separate the group's exemption from the donor's deduction, and check what each type may not do. [next] In our final REG video, we cover multistate tax: combined reporting, property gains, state adjustments, and pass-through entity taxes. [date] Talk to you soon.
+[links] So whenever you see one of these groups, think about both sides: what the giver can deduct, and what the group still owes. [next] In the next video, we'll go back to the states, for the last time in REG. A company can be split into a factory in one state and a seller in another, where there's no income tax. We'll see how the first state can still tax a share of all of it.

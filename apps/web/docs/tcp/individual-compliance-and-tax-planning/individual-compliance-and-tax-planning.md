@@ -27,7 +27,7 @@ An **incentive stock option** under IRC §422 gives an employee the right to buy
 
 <Picture name="share-price" />
 
-The catch is the AMT. The **bargain element** at exercise (FMV minus exercise price) is an AMT adjustment in the year of exercise. If the employee sells too early (a **disqualifying disposition**), the favorable treatment is lost and the bargain element becomes ordinary compensation income.
+The catch is the AMT. The **bargain element** at exercise (FMV minus exercise price) is an AMT adjustment in the year of exercise. If the employee sells too early (a **disqualifying disposition**), the favorable treatment is lost and the bargain element becomes ordinary compensation income. The employer's side mirrors the employee's: it deducts nothing when the shares are held long enough, and it deducts the same ordinary income that the employee reports when they are not.
 
 | Event | Regular Tax | AMT |
 |---|---|---|
@@ -239,7 +239,9 @@ timeline -26..14
 
 <Picture name="thirty-day-election" />
 
-The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize the income at grant instead. It must be filed within **30 days** after the stock is transferred. The election is a bet that the stock will rise: the ordinary income is locked in at the low grant-date value, later appreciation is capital gain, and the capital gain holding period starts at grant. The risk is forfeiture. If the employee leaves before vesting and forfeits the shares, no deduction is allowed for the income already reported. The only loss allowed is a capital loss for whatever the employee paid for the shares and did not get back.
+The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize the income at grant instead. It must be filed within **30 days** after the stock is transferred. The election is a bet that the stock will rise: the ordinary income is locked in at the low grant-date value, later appreciation is capital gain, and the capital gain holding period starts at grant. The risk is forfeiture. If the employee leaves before vesting and forfeits the shares, no deduction is allowed for the income already reported. The only loss allowed is a capital loss for whatever the employee paid for the shares and did not get back. Nor can the employee change course: the election can be revoked only with the consent of the IRS. If the stock falls after the election, the ordinary income stays at the grant-date value, and the drop is a capital loss when the shares are sold.
+
+The employer deducts the same ordinary income that the employee reports, generally for the same year. So an election gives the employer a small deduction in the year of grant in place of a larger one at vesting.
 
 With or without the election, the employee's basis in the shares is the amount paid for them plus the ordinary income reported, and the capital gain holding period starts on the date that income is recognized: at grant with the election, at vesting without it.
 
@@ -272,6 +274,12 @@ stack max=60000 With the election
 - dark 5000 $5,000 ;; Ordinary income
 - green 55000 $55,000 ;; Long-term capital gain
 ```
+
+An employee can need the election even when there is nothing to report. In [*Alves v. Commissioner*](https://static.case.law/f2d/734/html/0478-01.html) (9th Cir. 1984), Alves joined a new company, General Digital, in 1970 and bought 40,000 of its shares for 10 cents each, which both sides agreed was their full value. The company could buy back two-thirds of the shares at that price if Alves left too soon, a third of them within four years and a third within five. Alves did not file an election. As those limits ended in 1974 and 1975, the stock was worth \$6 and then \$3.43 a share, and the court held that the difference was ordinary income, because §83 covers any stock that an employee gets in connection with services, even at full price. With an election in 1970, Alves would have reported \$0 of income, and the later gain would have been capital gain.
+
+RSUs leave no such choice. The income, the basis, and the holding period all wait for the shares to arrive.
+
+> **Example:** Bear Co. also promises Casey 1,000 RSUs, and delivers the shares when they trade at \$50. Casey has \$50,000 of wages that year, and Bear Co. deducts the same amount. Casey's basis is \$50 a share. If Casey sells the shares for \$60 more than a year later, the other \$10,000 is long-term capital gain.
 
 <MultipleChoice id="MCQ-TCP-00007">
 
@@ -343,6 +351,7 @@ An **employee stock purchase plan** under §423 lets nearly all employees buy co
 >
 > - **Qualifying sale:** Casey sells on March 1, 2028, for \$40 per share. Ordinary income is the lesser of the \$23,000 gain or the \$3,000 grant-date discount, so \$3,000. Basis becomes \$20,000, and the other \$20,000 is long-term capital gain.
 > - **Disqualifying sale:** Casey sells on December 1, 2026, for \$40 per share. Ordinary income is the \$13,000 discount at purchase ((\$30 - \$17) × 1,000), and the other \$10,000 is short-term capital gain.
+> - **Disqualifying sale at a loss:** If the stock falls and Casey sells on December 1, 2026, for \$15 per share, Casey is down only \$2,000 in all. The ordinary income is still \$13,000, and the drop from \$30 to \$15 is a \$15,000 short-term capital loss.
 
 <MultipleChoice id="MCQ-TCP-00009">
 
@@ -423,6 +432,16 @@ The AMT is a second tax computation that runs alongside the regular one. It star
 | **Equals: AMT** | If positive |
 
 OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027 (\$515,950 and \$1,031,900 for 2027). The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint; for 2027, \$93,000 and \$144,700). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
+
+What is left after the exemption is the AMT base. For 2026, its first \$244,500 is taxed at 26% and the rest at 28%.
+
+> **Example:** Quinn (single) exercises a large block of ISOs in 2026, which brings AMTI to \$620,000.
+>
+> - **Exemption:** AMTI is \$120,000 over the threshold, so the \$90,100 exemption drops by 50% × \$120,000 = \$60,000, to \$30,100.
+> - **AMT base:** \$620,000 - \$30,100 = \$589,900.
+> - **Tentative minimum tax:** 26% × \$244,500 + 28% × \$345,400 = \$63,570 + \$96,712 = **\$160,282**.
+>
+> Quinn owes AMT to the extent that this is more than the regular tax, which the exercise did not change.
 
 ```drawing
 id: FIG-TCP-00003
@@ -527,6 +546,19 @@ The ISO bargain element is the most commonly tested AMT adjustment. When a quest
 
 :::
 
+The same numbers tell a client how many options to exercise before year end. As long as the tentative minimum tax stays at or below the regular tax, there is no AMT, so the gap between the two is room for an exercise.
+
+> **Example:** Before any exercise, Casey expects a 2026 regular tax of \$31,200 and a tentative minimum tax of \$26,000, and the ISOs have a bargain element of \$40 a share. The room is \$5,200. Each dollar of bargain element adds 26 cents of tentative minimum tax, so Casey can add \$5,200 / 26% = \$20,000 of it, or 500 shares, with no AMT. Exercising the other options in January moves them into 2027, with that year's room, if they do not expire first.
+
+```drawing
+id: FIG-TCP-01161
+# Casey has room for 500 shares
+text: Casey's 2026 taxes before an exercise of incentive stock options. The regular tax is $31,200, and the tentative minimum tax is $26,000. The $5,200 between them is room for 500 shares with a bargain element of $40 each, at 26%.
+stack max=31200 Casey's regular tax: $31,200
+- gray 26000 $26,000 ;; Tentative minimum tax so far
+- green 5200 $5,200 ;; Room
+```
+
 <MultipleChoice id="MCQ-TCP-00013">
 
 In 2026, Morgan, a single filer, exercises incentive stock options with a \$100,000 bargain element and still holds the shares at year end. Morgan's regular taxable income is \$420,000, after itemized deductions of \$40,000 for state and local taxes and \$15,000 for charitable contributions. Morgan has no other AMT adjustments or preferences. The 2026 AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000. What is Morgan's AMT exemption for 2026?
@@ -579,6 +611,8 @@ Most adjustments add to regular taxable income, and preference items always do. 
 <Picture name="credit-thaws-later" />
 
 AMT is not always a permanent cost. The items that create it come in two kinds. **Deferral items**, such as the ISO bargain element and the depreciation adjustment, change only when income is taxed, so they reverse in later years. **Exclusion items**, such as the add-backs for the standard deduction and for state and local taxes, and the preference for private activity bond interest, never reverse. AMT caused by deferral items becomes a **minimum tax credit**; AMT caused by exclusion items is never recovered. To measure the credit, recompute the AMT counting only the exclusion items. The credit is the actual AMT minus that amount.
+
+> **Example:** Avery exercises ISOs in 2026, earns interest on private activity bonds, and owes \$15,000 of AMT. Figured again without the ISO adjustment, with only the standard deduction and the bond interest added back, the AMT would be \$4,000. That part never comes back. The other \$11,000 is the minimum tax credit.
 
 The credit carries forward indefinitely, with no carryback. In a later year it reduces regular tax, but only by the amount that regular tax exceeds that year's tentative minimum tax, so using it can never create AMT. Whatever is not used keeps carrying forward. The sale of ISO shares often frees up credit, because the negative adjustment in the year of sale lowers the tentative minimum tax.
 
@@ -645,6 +679,8 @@ The kiddie tax applies to a child who, at the end of the year:
 3. Does not file a joint return, and
 4. Has unearned income above the threshold (\$2,700 for 2026 and \$2,800 for 2027, indexed).
 
+The support test matters only from age 18. If a full-time student of 20 costs \$20,000 to support for the year, wages of \$8,000 leave the student under the kiddie tax, and wages of \$12,000, more than half, take the student out of it. If the parents file separately, the rate comes from the parent with the greater taxable income, or from the custodial parent if they are divorced. Who gave the child the property makes no difference: the income from a grandparent's gift is taxed at the parent's rate too.
+
 The child's unearned income (interest, dividends, capital gains, and other investment income) is split into three layers. The first layer is offset by the child's standard deduction, the second is taxed at the child's own rates, and everything above that is **net unearned income** taxed at the parent's rate. Each of the first two layers is \$1,350 for 2026 (\$1,400 for 2027). Earned income, such as wages from a summer job, is always taxed at the child's rates.
 
 > **Example:** Dana's 16-year-old child has \$5,000 of taxable interest and no other income in 2026. The child's rate is 10%, and Dana's marginal rate is 32%.
@@ -675,9 +711,15 @@ svg h=440 w=760
 <text class="ax" x="100" y="414" text-anchor="middle">Deducted</text><text class="ax" x="307" y="414" text-anchor="middle">10%</text><text class="ax" x="586" y="414" text-anchor="middle">Dana's 32%</text>
 ```
 
+A job does not add to the kiddie tax. A dependent's standard deduction is the greater of the base amount (\$1,350 for 2026) or earned income plus \$450, so it grows with the child's wages, and the net unearned income stays the same.
+
+> **Example:** Dana's child also earns \$3,000 of wages in the summer of 2026. The standard deduction rises to \$3,000 + \$450 = \$3,450, so taxable income is \$8,000 - \$3,450 = \$4,550. Of that, the same \$2,300 of net unearned income is taxed at 32% (\$736), and the other \$2,250 at the child's 10% (\$225). The total is \$961, only \$90 more than without the job.
+
+These layers also cap what a gift can save. Once the child's unearned income passes the threshold, every further dollar is taxed at the parent's rate no matter who owns the property. For Dana, the most is 32% × \$1,350 on the first layer and 32% - 10% = 22% × \$1,350 on the second, or \$729 of income tax for 2026. A parent who owes the 3.8% net investment income tax saves that as well, because a child's income is rarely near its threshold.
+
 The child normally reports the kiddie tax on the child's own return (Form 8615). If the child's only income is interest and dividends below an indexed ceiling, the parent can instead elect to include it on the parent's return (Form 8814), which avoids a separate return but can raise the parent's AGI and shrink the parent's AGI-based benefits.
 
-Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/textbooks/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
+Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. With stock, the date of the sale decides the result. A long-term gain at 16 goes through the same three layers, with the top one at the parent's capital gain rate, often 15%. At 24, the kiddie tax no longer applies, and with a low income the rate can be 0%. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/textbooks/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
 
 <MultipleChoice id="MCQ-TCP-00017">
 
@@ -741,7 +783,7 @@ The arithmetic follows the same layers. The parent adds the child's income above
 
 For interest income, the tax usually comes out the same as on the child's return, so the cost of the election lies elsewhere. The amount added raises the parent's AGI, which can shrink AGI-based deductions and credits and add to the net investment income tax. And qualified dividends that might be taxed at 0% on the child's return bear the 10% tax instead.
 
-> **Example:** If Dana makes the election for the child in the example above, Dana adds \$5,000 - \$2,700 = \$2,300 to Dana's own income, taxed at 32% (\$736), plus \$135 of tax on the middle layer. The total, \$871, is the same as on the child's return, but Dana's AGI rises by \$2,300.
+> **Example:** If Dana makes the election for the child in the example above, Dana adds \$5,000 - \$2,700 = \$2,300 to Dana's own income, taxed at 32% (\$736), plus \$135 of tax on the middle layer. The total, \$871, is the same as on the child's return, but Dana's AGI rises by \$2,300. If Dana deducts medical expenses, which count only above 7.5% of AGI, that deduction shrinks by 7.5% × \$2,300 = \$172.50.
 
 <MultipleChoice id="MCQ-TCP-00019">
 
@@ -844,9 +886,11 @@ To use the FEIE, the taxpayer must have a **tax home** in a foreign country and 
 - **Bona fide residence test:** a bona fide resident of a foreign country for an uninterrupted period that includes an entire tax year, or
 - **Physical presence test:** physically present in a foreign country for at least **330 full days** during any 12 consecutive months.
 
-The exclusion covers **earned income only** (wages, salaries, and self-employment income), not interest, dividends, or pensions. The maximum is indexed (\$132,900 for 2026 and \$137,300 for 2027) and is prorated for a partial qualifying year. A taxpayer can also exclude or deduct a **foreign housing amount**, the reasonable housing costs above a base amount.
+The exclusion covers **earned income only** (wages, salaries, and self-employment income), not interest, dividends, or pensions. The pay must also be foreign, which goes by where the work is done and not by who pays for it or where: pay for days worked in the United States does not count, and neither does pay that the U.S. government gives its own employees. The maximum is indexed (\$132,900 for 2026 and \$137,300 for 2027) and is prorated for a partial qualifying year. For example, a taxpayer who moves abroad on October 1, 2026, and stays for a year qualifies for 92 days of 2026, so the most to exclude for that year is \$132,900 × 92/365 = \$33,498. A taxpayer can also exclude or deduct a **foreign housing amount**, the reasonable housing costs above a base amount.
 
-Two rules surprise people. First, the exclusion does not remove income from the bottom of the rate schedule. Under the **stacking rule**, the remaining income is taxed at the rates that would apply if the excluded income were still included. Second, the FEIE is an income tax rule only: self-employment tax is still due on excluded self-employment income. The relief from it comes from a social security (**totalization**) agreement between the United States and the other country, if there is one. Under most of these agreements, a self-employed person pays social security tax only to the country where the person lives, and a certificate of coverage from that country, attached to the U.S. return, exempts the earnings from U.S. self-employment tax. Without an agreement, a self-employed citizen living abroad can owe social security tax to both countries.
+Two rules surprise people. First, the exclusion does not remove income from the bottom of the rate schedule. Under the **stacking rule**, the remaining income is taxed at the rates that would apply if the excluded income were still included. Second, the FEIE is an income tax rule only: self-employment tax is still due on excluded self-employment income. The relief from it comes from a social security (**totalization**) agreement between the United States and the other country, if there is one. Under most of these agreements, a self-employed person pays social security tax only to the country where the person lives, and a certificate of coverage from that country, attached to the U.S. return, exempts the earnings from U.S. self-employment tax. Without an agreement, a self-employed citizen living abroad can owe social security tax to both countries. On \$150,000 of net earnings for 2026, the U.S. part alone is \$150,000 × 92.35% × 15.3% = \$21,194, however much of the income is excluded.
+
+The exclusion is a choice, made on Form 2555, and it stays in effect for later years until the taxpayer revokes it. A taxpayer who revokes it cannot choose it again for five years without the consent of the IRS.
 
 > **Example:** Kodiak Partners sends Avery, a U.S. citizen, to work in Germany for all of 2026 at a salary of \$150,000. Avery meets the physical presence test and elects the exclusion (\$132,900 for 2026). Only \$17,100 of salary is taxable, but it is taxed at the rates that apply to income between \$132,900 and \$150,000, not at the 10% and 12% rates. When the foreign country's tax rate is higher than the U.S. rate, the foreign tax credit alone often eliminates U.S. tax on the salary, so the exclusion adds little.
 
@@ -858,6 +902,18 @@ stack max=150000 Avery's salary: $150,000
 - (hatch) 132900 $132,900 ;; Excluded, but it fills the low brackets
 - green 17100 $17,100 ;; Taxed at // higher rates
 ```
+
+Which of the two saves more depends mostly on the foreign tax rate. The credit takes the foreign tax off the U.S. tax, dollar for dollar, but only up to the U.S. tax on that income. So at a high foreign rate, the credit alone can bring the U.S. tax to zero and leave some credit to carry to other years. At a low rate, the exclusion usually wins.
+
+> **Example:** Avery is single, and to keep the numbers simple, has no other income and no deductions. U.S. tax on the whole \$150,000 for 2026 is \$28,598. With the exclusion, it is \$17,100 × 24% = \$4,104, and Avery can credit only the foreign tax on that \$17,100.
+>
+> | | Foreign tax of 35% | Foreign tax of 10% |
+> |---|---:|---:|
+> | Foreign tax on the salary | \$52,500 | \$15,000 |
+> | U.S. tax after the credit alone | \$0 | \$13,598 |
+> | U.S. tax after the exclusion, with a credit for the rest | \$0 | \$2,394 |
+>
+> At 35%, both choices leave no U.S. tax, but the credit alone also leaves \$52,500 - \$28,598 = \$23,902 to carry to other years. At 10%, the exclusion saves Avery \$11,204 more.
 
 <MultipleChoice id="MCQ-TCP-00022">
 

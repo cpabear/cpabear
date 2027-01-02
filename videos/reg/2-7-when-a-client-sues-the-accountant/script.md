@@ -23,7 +23,7 @@ image failed-bank 1:1 w=480
 [right]
 big @big1 One of __@big2 the 25 largest banks__ // in the United States
 list plain
-- @cus Its largest customer, and some of // its own people, __@cus2 ran a fraud__
+- @cus Its largest customer, and some of // its own people, __@cus2 ran a fraud from 2002__
 - @aud Its auditor __@aud2=yellow missed it__
 small FDIC v. PricewaterhouseCoopers, // federal court in Alabama, 2018
 --- @jud
@@ -48,7 +48,7 @@ text @fd The FDIC had taken over the bank, // so it sued __@fd2 in the bank's pl
 small Rounded. FDIC: Federal Deposit Insurance Corporation. Its release of March 2019
 ```
 
-A client can [ti1] sue its CPA when bad work costs it money. It can be over [w1] [w1b] a broken promise, [w2] [w2b] a careless mistake, [w3] or [w3b] a lie. [col] Take [ti2] Colonial Bank. [big1] It was one of [big2] the 25 largest banks in the country, and in 2009, it failed. [cus] Its largest customer, and some of its own people, had been [cus2] running a fraud since 2002. [aud] PwC was its auditor, and [aud2] it missed that. [jud] So a judge looked at [ti3] what PwC did, [neg] and found it [neg2] negligent. [loa] In two years, it hadn't looked at [loa2] a single loan file of that customer. [int] And it had left the job of understanding a key part of the deal to, quote, [int2] a college intern. [bil] So the bank's loss became [ti4] PwC's bill. [or] In 2018, the judge ordered it to pay [or2] $625 million. [st] The next year, before any appeal was decided, they settled for [st2] $335 million. [fd] The bank was gone, so it was the {FDIC|F D I C} that sued, [fd2] in the bank's place. [title] In this video, we'll see [promise cost] a broken promise, [careless parts] a careless mistake, and [lie] a lie, and what each one can cost. We'll also see [duty] how far a CPA's duty goes, and [fault] what happens when the client is partly to blame.
+A client can [ti1] sue its CPA when bad work costs it money. It can be over [w1] [w1b] a broken promise, [w2] [w2b] a careless mistake, [w3] or [w3b] a lie. [col] Take [ti2] Colonial Bank. [big1] It was one of [big2] the 25 largest banks in the country, and in 2009, it failed. [cus] Its largest customer, and some of its own people, had been [cus2] running a fraud since 2002. [aud] PwC was its auditor, and [aud2] it missed that. [jud] So a judge looked at [ti3] what PwC did, [neg] and found it [neg2] negligent. [loa] In two years, it hadn't looked at [loa2] a single loan file of that customer. [int] And it had left the job of understanding a key part of the deal to, quote, [int2] a college intern. [bil] So the bank's loss became [ti4] PwC's bill. [or] In 2018, the judge ordered it to pay [or2] $625 million. [st] The next year, before any appeal was decided, they settled for [st2] $335 million. [fd] The bank was gone, so the {FDIC|F D I C} sued, [fd2] in the bank's place. That's the federal agency that insures what people keep in a bank. [title] In this video, we'll see [promise cost] a broken promise, [careless parts] a careless mistake, and [lie] a lie, and what each one can cost. We'll also see [duty] how far a CPA's duty goes, and [fault] what happens when the client is partly to blame.
 
 ## A broken promise (promise)
 
@@ -100,7 +100,7 @@ list plain
 - @new Only __@new2* the penalties are new__
 ```
 
-Cub Kites is angry, and it wants [ti1] $59,000 back. [tx] That's [tx2] $50,000 of tax, [fe] [fe2] the $4,000 fee, [pn] and [pn2] $5,000 of penalties from the IRS. How much of that does it get? [cmp] Ask one question. What would it have paid if Edith had been [ti2] on time? [a1] Start with the tax. On time, it's $50,000. [a2] In June, it's still $50,000. [a3] So the mistake cost [a3b] nothing there. [b1] The fee is $4,000 on time, [b2] and $4,000 in June. [b3] That's [b3b] nothing, either. [c1] The penalties are different. On time, there aren't any. [c2] In June, there's $5,000. [c3] So that's the difference, [s] and it's what [s2] Edith owes: [s3] $5,000, out of $59,000. [trp] On the exam, the wrong answers will [ti3] add the tax. [owe] But the client [owe2] owed that anyway, [fee] and it would've [fee2] paid the fee anyway. [new] Only [new2] the penalties are new.
+Cub Kites is angry, and it wants [ti1] $59,000 back. [tx] That's [tx2] $50,000 of tax, [fe] [fe2] the $4,000 fee, [pn] and [pn2] $5,000 of penalties from the IRS. How much of that does it get? [cmp] Ask one question. What would it have paid if Edith had been [ti2] on time? [a1] Start with the tax. On time, it's $50,000. [a2] In June, it's still $50,000. [a3] So the mistake cost [a3b] nothing there. [b1] The fee is $4,000 on time, [b2] and $4,000 in June. [b3] That's [b3b] nothing, either. [c1] The penalties are different. On time, there aren't any. [c2] In June, there's $5,000. [c3] So that's the difference, [s] and it's what [s2] Edith owes: [s3] $5,000, out of $59,000. [trp] It's easy to [ti3] add the tax, too. [owe] But the client [owe2] owed that anyway, [fee] and it would've [fee2] paid the fee anyway. [new] Only [new2] the penalties are new.
 
 ## A careless mistake (careless)
 
@@ -144,7 +144,7 @@ Now change the story. This time, Edith [ti1] files on time. [mis] But she [mis2]
 ## Take one part away (parts)
 
 ```screen
-# Edith finds it, and gets __@ti1 all $9,000 back__
+# Edith __@t0 finds it__, and gets __@ti1 all $9,000 back__
 fork
 - @k2 Did she __@k2b breach her duty__? | @k2+0.8 No > No claim
 - @k3 Did that __@k3b cause__ the loss? | @k3+0.8 No > No claim
@@ -162,7 +162,7 @@ list plain
 big @u4 A reasonable choice // is __@u4b* not negligence__
 ```
 
-If you take one part away, there's no claim. Say that Edith finds the mistake, files an amended return in time, and gets [ti1] all $9,000 back. [k2] She did [k2b] breach her duty. [k3] And that [k3b] caused the extra tax. [k4] But is there [k4b] a loss now? [k5] No, so there's [k6] no claim, even though she was careless. [uns] Here's another one. A wrong answer [ti2] isn't always a breach. [u1] Say that the law [u1b] isn't settled on some question. [u2] Edith [u2b] reads both sides, tells the client about the risk, and makes a reasonable choice. [u3] Two years later, a court [u3b] goes the other way, and the client owes more tax. [u4] That's [u4b] not negligence. You judge her work by what she could know when she did it.
+If you take one part away, there's no claim. Say that Edith [t0] finds the mistake, files an amended return in time, and gets [ti1] all $9,000 back. [k2] She did [k2b] breach her duty. [k3] And that [k3b] caused the extra tax. [k4] But is there [k4b] a loss now? [k5] No, so there's [k6] no claim, even though she was careless. [uns] Here's another one. A wrong answer [ti2] isn't always a breach. [u1] Say that the law [u1b] isn't settled on some question. [u2] Edith [u2b] reads both sides, tells the client about the risk, and makes a reasonable choice. [u3] Two years later, a court [u3b] goes the other way, and the client owes more tax. [u4] That's [u4b] not negligence. You judge her work by what she could know when she did it.
 
 ## How far does the duty go? (duty)
 
@@ -247,7 +247,7 @@ table | Negligence | Fraud
 - @l3 __@l3b A limit__ in the letter, such as her fee | @l3c May hold | @l3d __@l3e=yellow* Generally does not hold__
 ```
 
-The third claim is about a lie. Go back to the late return. In June, the client calls, and [jn] Edith says, [ti1] "I filed it in April." [fal] That's [fal2] not true. [mnd] But what counts is [mnd2] what was in her mind, [thr] so one sentence can lead to [ti2] three claims. [m1] Maybe she [m1b] mixed up two clients. That's careless, so it's [m1d] negligence. [m3] Maybe she [m3b] knew it wasn't true. That's [m3d] fraud. [m2] And there's one in the middle. She [m2b] ignored clear signs that it wasn't filed. That's [m2d] constructive fraud. [gr] It comes from [gr2] gross negligence. She was reckless about her duties. She [gr3] didn't mean to lie, but the law still treats it like fraud. [fiv] Real fraud has [ti3] five parts. [f1] [f1b] A false statement about something that matters. [f2] She [f2b] knew it was false, which the law calls scienter. Not caring if it's true is enough, too. [f3] She wanted the client [f3b] to rely on it. [f4] It did, and [f4b] with good reason. [f5] And it [f5b] lost money. [lim] Why do we care which one it is? Because fraud can [ti4] cost her more. [l1] The client gets its loss either way. [l2] There can also be [l2b] punitive damages, which are there to punish. [l2c] Being careless doesn't bring them, [l2d] but with fraud, [l2e] a court can add them on top. [l3] And say that the letter has [l3b] a limit, like "never more than my fee." [l3c] For a careless mistake, that may hold. [l3d] For fraud, it generally [l3e] doesn't.
+The third claim is about a lie. Go back to the late return. In June, the client calls, and [jn] Edith says, [ti1] "I filed it in April." [fal] That's [fal2] not true. [mnd] But what counts is [mnd2] what was in her mind, [thr] so one sentence can lead to [ti2] three claims. [m1] Maybe she [m1b] mixed up two clients. That's careless, so it's [m1d] negligence. [m3] Maybe she [m3b] knew it wasn't true. That's [m3d] fraud. [m2] And there's one in the middle. She [m2b] ignored clear signs that it wasn't filed. That's [m2d] constructive fraud. [gr] It comes from [gr2] gross negligence. She was reckless about her duties. She [gr3] didn't mean to lie, but the law still treats it like fraud. [fiv] Real fraud has [ti3] five parts. [f1] [f1b] A false statement about something that matters. [f2] She [f2b] knew it was false, which the law calls scienter. Not caring if it's true is enough, too. [f3] She wanted the client [f3b] to rely on it, and stop asking. [f4] It did, and [f4b] with good reason, because she's its CPA. [f5] And it [f5b] lost money, because the penalties kept growing. [lim] Why do we care which one it is? Because fraud can [ti4] cost her more. [l1] The client gets its loss either way. [l2] There can also be [l2b] punitive damages, which are there to punish. [l2c] Being careless doesn't bring them, [l2d] but with fraud, [l2e] a court can add them on top. [l3] And say that the letter has [l3b] a limit, like "never more than my fee." [l3c] For a careless mistake, that may hold. [l3d] For fraud, it generally [l3e] doesn't.
 
 ## When the client is partly to blame (fault)
 
@@ -283,11 +283,12 @@ image gavel 1:1 w=480
 big @y1 The same judge // __@y1b=yellow ruled against it__
 list plain
 - @y2 One rule: you cannot collect // for a wrong that __@y2b* your own side // took part in__
+- @y4 Its Latin name: __@y4b in pari delicto__
 - @y3 The FDIC __@y3b still won__
 small FDIC v. PricewaterhouseCoopers, // federal court in Alabama, 2018
 ```
 
-What if it's partly the client's fault? Say that Cub Kites sent Edith [ti0] the wrong sales numbers. [wn] They looked strange, and she used them anyway, so the return is wrong, and [wn2] it costs the client $40,000. [wc] The court says that Edith is [wc2] 70% to blame, [wb] and Cub Kites is [wb2] 30%. [cm] So how much does it [ti1] get back? [cm2] Most states use comparative negligence. [cm5] The client loses its own 30%, [cm3] and it still gets the other 70%, [cm4] or $28,000. [cn] [cn2] A few states use contributory negligence. [cn3] There, if the client is even a little to blame, it gets [cn4] nothing. [def] So Edith has [ti2] four defenses. [d1] There was [d1b] no breach, because her work was good enough. [d2] There was [d2b] no causation, because something else led to the loss. [d3] It was [d3b] the client's own fault, at least in part. [d4] Or it's [d4b] too late to sue. [par] Taking part in a wrong is worse than sending a wrong number. Remember Colonial? Its [ti3] parent company sued PwC, too. [y1] The same judge [y1b] ruled against it. [y2] One of the rules was that you can't collect for a wrong that [y2b] your own side took part in. [y3] The {FDIC|F D I C} [y3b] still won, though.
+What if it's partly the client's fault? Say that Cub Kites sent Edith [ti0] the wrong sales numbers. [wn] They looked strange, and she used them anyway, so the return is wrong, and [wn2] it costs the client $40,000. [wc] The court says that Edith is [wc2] 70% to blame, [wb] and Cub Kites is [wb2] 30%. [cm] So how much does it [ti1] get back? [cm2] Most states use comparative negligence. [cm5] The client loses its own 30%, [cm3] and it still gets the other 70%, [cm4] or $28,000. [cn] [cn2] A few states use contributory negligence. [cn3] There, if the client is even a little to blame, it gets [cn4] nothing. [def] So Edith has [ti2] four defenses. [d1] There was [d1b] no breach, because her work was good enough. [d2] There was [d2b] no causation, because something else led to the loss. [d3] It was [d3b] the client's own fault, at least in part. [d4] Or it's [d4b] too late to sue. [par] Taking part in a wrong is worse than sending a wrong number. Remember Colonial? Its [ti3] parent company sued PwC, too. [y1] The same judge [y1b] ruled against it. [y2] One of the rules was that you can't collect for a wrong that [y2b] your own side took part in. [y4] You may also see it under [y4b] its Latin name, which means "in equal fault." [y3] The {FDIC|F D I C} [y3b] still won, though.
 
 ## The whole thing on one screen (recap)
 

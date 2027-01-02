@@ -188,6 +188,8 @@ As part of risk assessment, the auditor:
 - Evaluates **unusual or unexpected relationships** found in analytical procedures, especially those involving revenue
 - Considers **fraud risk factors** and other information obtained during the audit
 
+**Example:** Office supplies at Sloth Security cost \$120,000 last year and \$210,000 this year, for the same people in the same office. Nobody at Sloth can explain the extra \$90,000. That does not prove anything, but it is an unexpected relationship, and one explanation is a supplier that does not exist. The auditor identifies fictitious suppliers as a fraud risk and plans a test that would find one.
+
 ### 4. Identify and Assess Fraud Risks {/* #4-identify-and-assess-fraud-risks */}
 
 The auditor identifies the risks of material misstatement due to fraud at the financial statement level and the assertion level. Assessed fraud risks are treated as **significant risks**, so the auditor must evaluate the design and implementation of the entity's related controls.
@@ -243,7 +245,7 @@ When the assessed fraud risk is misappropriation of assets, the responses aim at
 
 The response should fit the scheme the auditor is worried about. A risk that a clerk is diverting customer payments and covering the loss with false credit memos calls for confirming credits with customers, not for observing inventory.
 
-**Example:** The auditor of Sloth Security assesses a risk that someone in purchasing has set up a fictitious vendor. It matches the addresses and bank accounts in the vendor master file against the employee master file and finds a vendor whose remittance address is an accounts payable clerk's home.
+**Example:** The auditor of Sloth Security assesses a risk that someone in purchasing has set up a fictitious vendor. It matches the addresses and bank accounts in the vendor master file against the employee master file and finds a vendor whose remittance address is an accounts payable clerk's home. It then pulls every invoice from that vendor. There are 18 of them, at \$5,000 each, or \$90,000: exactly the increase in office supplies that nobody could explain. Counting the supplies in the storeroom would never have found this, because the bills themselves looked ordinary.
 
 ```drawing
 id: FIG-AUD-00093
@@ -305,6 +307,8 @@ When the auditor finds a misstatement, it considers whether the misstatement may
 <Picture name="board" />
 
 If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
+
+**Example:** The clerk at Sloth Security took \$90,000, and materiality for the audit is \$500,000. The size does not settle who has to know. The auditor tells the appropriate level of management, as it would for any fraud. Because the clerk approves payments, which is a significant role in internal control, it tells those charged with governance as well. It also asks what else the clerk had access to, since a fraud is unlikely to be an isolated event.
 
 <MultipleChoice id="MCQ-AUD-00263">
 
@@ -387,7 +391,7 @@ Most of the risk factors in the table above point to fraudulent financial report
 
 The first is the **assets themselves**. The more easily an asset can be carried off and turned into cash, the more susceptible it is to theft. Large amounts of cash on hand or processed; inventory items that are small in size, high in value, or in high demand; easily convertible assets such as bearer bonds, diamonds, or computer chips; and fixed assets that are small, marketable, or lack observable identification of ownership all invite theft.
 
-The second is **weak control over those assets**: inadequate segregation of duties or independent checks; inadequate oversight of senior management's expenditures, such as travel and other reimbursements; inadequate supervision of employees responsible for assets, for example at remote locations; inadequate screening of job applicants who will have access to assets; inadequate recordkeeping and physical safeguards; reconciliations that are incomplete or late; and no mandatory vacations for employees who perform key control functions.
+The second is **weak control over those assets**: inadequate segregation of duties or independent checks; inadequate oversight of senior management's expenditures, such as travel and other reimbursements; inadequate supervision of employees responsible for assets, for example at remote locations; inadequate screening of job applicants who will have access to assets; inadequate recordkeeping and physical safeguards; reconciliations that are incomplete or late; and no mandatory vacations for employees who perform key control functions. Vacations matter because a person who is hiding a theft often cannot afford to be away: whoever does the job in the meantime may find it.
 
 **Example:** Grizzly Inc. stores steel beams in an open yard at its main plant. At a remote plant that its manager seldom visits, it keeps boxes of programmable controllers, each worth \$2,000 and small enough to fit in a backpack, in an unlocked supply room. The auditor assesses a higher risk of misappropriation for the controllers than for the beams, because both the asset and the controls over it invite theft.
 
@@ -404,6 +408,20 @@ buckets h=280
   - Unlocked room, few visits
   - __Higher risk of theft__
 ```
+
+A thief has two jobs: to take something, and to hide it. The taking is often quick and leaves little behind, but the hiding leaves a mark in the records, and that is where a test can find it.
+
+| Scheme | How it is hidden | A test that can find it |
+|---|---|---|
+| **Skimming**: a cashier keeps the cash from a sale | The sale is never recorded, so the register and the books agree | Compare the goods that left the shelf with the sales in the register |
+| **Stolen customer payment** | A false credit memo lowers what the customer owes | Confirm the **credits** with the customer, not only the balance |
+| **Ghost employee**: pay goes to somebody who does not work there | The name sits in a large payroll total | Look for one bank account under two names, and compare payroll with the human resources files |
+| **Fictitious vendor**: bills come from a business that does not exist | Each bill is just under the amount that needs a second approval | Match the vendor list with the employee list, and look for a receiving report behind each bill |
+| **Stolen goods** | The books still show the goods | Count, and compare shortages by location and by kind of product |
+
+**Worked example:** Kodiak Hardware Co. started the year with saws and bought more, so its small store had 240 saws to sell. At year-end, 50 are on the shelf, so 190 left the store. The register shows sales of 165. The other 25 saws, at \$60 each, are \$1,500 of sales that nobody recorded, or saws that somebody took. Recalculating the register's total would never show it, because the register is right about everything that went into it.
+
+**Worked example:** A clerk at Kodiak steals a \$4,000 check from a customer and then records a false return of goods for \$4,000, so that the customer owes nothing. If the auditor asks the customer to confirm the balance, the customer agrees that it is zero, and the books look right. If the auditor asks the customer to confirm the \$4,000 credit, the customer says that it never returned anything.
 
 <MultipleChoice id="MCQ-AUD-00265">
 
@@ -538,6 +556,33 @@ Kodiak Corp.'s business is not seasonal, but sales in December, the last month o
 Auditing standards give a trend analysis of revenue and sales returns by month, shortly before and after year-end, as an example of an analytical procedure that can reveal undisclosed side agreements with customers to return goods. A December spike in sales in a business that is not seasonal, followed by unusually heavy January returns of December shipments, fits that pattern: goods were pushed to customers who could send them back, and the revenue should not have been recognized. The auditor responds, for example by confirming sales terms, including any rights of return, with customers.
 
 </MultipleChoice>
+
+#### Channel Stuffing, Side Agreements, and Made-Up Sales {/* #channel-stuffing-side-agreements-and-made-up-sales */}
+
+<Picture name="channel-stuffing-crates" />
+
+**Channel stuffing** means pushing customers, usually distributors, to take more goods before year-end than they can soon sell, often for a lower price or more time to pay. If the sale is final and the customer has to pay, it can still be revenue, but it comes out of next year's sales. If the customer may send the goods back, the company records only what it does not expect to get back. A **side agreement** that gives such a right, in an email or a letter that nobody shows to the accountants, therefore changes the accounting, while the order, the shipping documents, and the invoice all agree. So for large sales near year-end, the auditor confirms the **terms** with the customer, and asks about side agreements, rather than confirming the balance alone.
+
+**Example:** Polar Inc., from the example above, makes valves that sell for \$100 each, and customers need about as many in every month. Its revenue was \$3,300,000 a month until December, when it was \$5,700,000. The auditor looks for what is behind the extra \$2,400,000:
+
+- **A stuffed channel.** Ridge Supply Co., a wholesaler, usually buys 2,000 valves a month. In December it took 12,000. An email from Polar's head of sales lets it send back whatever it does not sell, and in January all 10,000 extra valves came back: 10,000 × \$100 = **\$1,000,000** that was not revenue.
+- **Valves that never existed.** Polar had 26,000 valves on January 1 and 20,000 on December 31, and it can make 400,000 a year, so it sold 406,000 at most. Its revenue implies 420,000. The other 14,000 × \$100 = **\$1,400,000** is fictitious, with no orders and no shipping documents behind it.
+- **What is left.** \$42,000,000 - \$1,000,000 - \$1,400,000 = **\$39,600,000**, which is less than last year's \$40,000,000.
+
+```drawing
+id: FIG-AUD-01726
+# What made December so big
+text: Two bars. November's revenue was $3,300,000. December's was $5,700,000: the same $3,300,000, plus $1,000,000 of valves that came back in January, plus $1,400,000 of valves that never existed.
+slide: aud/10.8/capacity
+stack max=5700000 November: $3,300,000
+- gray 3300000 $3,300,000
+stack max=5700000 December: $5,700,000
+- gray 3300000 $3,300,000
+- dark 1000000 $1,000,000 ;; Came back
+- green 1400000 $1,400,000 ;; Never existed
+```
+
+**Gross margin** gives made-up sales away too. Nothing leaves the warehouse for a fictitious sale, so there is often no cost to record: revenue goes up, and cost of goods sold does not. Polar's gross margin is normally 40%. The \$1,400,000 takes its gross profit from \$16,240,000 on revenue of \$40,600,000 to \$17,640,000 on \$42,000,000, and its margin from 40% to 42%. A margin that rises with no change in prices, costs, or the mix of products needs an explanation.
 
 ---
 

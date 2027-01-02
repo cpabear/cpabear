@@ -191,7 +191,7 @@ A client's own fault is a defense to a negligence claim, and its effect depends 
 
 A CPA's duty to a client reaches as far as the work the CPA agreed to do, which is why a written **engagement letter** matters. It states the services, the returns and periods covered, what the client must provide, and what the CPA will not do. A CPA engaged only to prepare tax returns has not agreed to audit the client's books, so the CPA generally has no duty to search for errors or theft beyond what the return work involves.
 
-That limit has an important exception. A CPA who **notices signs of a problem** during the work, such as missing invoices or unexplained payments, must tell the client, even if investigating them is outside the engagement. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, a New York case from the early 1970s, accountants with no written engagement letter said they had been hired only to write up the client's books. The court held them liable for failing to tell the client about missing invoices they had noted in their working papers, which would have exposed the managing agent's theft. The case shows both points: without a letter, a court decides the scope of the engagement from the evidence, and even a limited engagement carries a duty to report what the CPA sees.
+That limit has an important exception. A CPA who **notices signs of a problem** during the work, such as missing invoices or unexplained payments, must tell the client, even if investigating them is outside the engagement. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, a New York case from the early 1970s, accountants with no written engagement letter said they had been hired only to write up the client's books. The court held them liable for failing to tell the client about missing invoices they had noted in their working papers, which would have exposed the managing agent's theft. They had charged \$600 a year, and with interest [the judgment came to more than \$237,000](https://static.case.law/ad2d/36/html/0804-02.html). The case shows both points: without a letter, a court decides the scope of the engagement from the evidence, and even a limited engagement carries a duty to report what the CPA sees.
 
 <Picture name="pocket" />
 
@@ -281,29 +281,29 @@ A lender, investor, or buyer who relies on a CPA's work may also suffer a loss. 
 ```drawing
 id: FIG-REG-00029
 # Each approach lets in more people
-text: Three circles, one inside the other. The smallest is Ultramares, for a reader the CPA knew. The Restatement adds a group the CPA knew about, such as "a bank", so First National Bank is inside it. The largest takes in anyone the CPA could have foreseen.
+text: Three circles, one inside the other. The smallest is Ultramares, for a reader the CPA knew and dealt with. The Restatement adds a group the CPA knew about, such as "a bank", so First National Bank is inside it. The largest takes in anyone the CPA could have foreseen.
 slide: reg/2.8/rings/2
 svg h=600
 <g><circle cx="300" cy="298" r="290" fill="none" stroke="var(--quiet)" stroke-width="4" /><path d="M500 88H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
 <g><circle cx="300" cy="386" r="202" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><path d="M484 303H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
 <g><circle cx="300" cy="476" r="112" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><path d="M412 476H680" fill="none" stroke="var(--line)" stroke-width="3" /></g>
-<g><text x="300" y="490" text-anchor="middle">Known</text><text x="710" y="470" font-weight="500">Ultramares</text><text class="ax" x="710" y="520">A bank the CPA knew by name</text></g>
+<g><text x="300" y="490" text-anchor="middle">Known</text><text x="710" y="470" font-weight="500">Ultramares</text><text class="ax" x="710" y="520">A bank the CPA knew and dealt with</text></g>
 <g><text x="300" y="290" text-anchor="middle">Foreseen</text><text x="710" y="298" font-weight="500">The Restatement</text><text class="ax" x="710" y="348">"A bank": First National Bank is inside</text></g>
 <g><text x="300" y="110" text-anchor="middle">Foreseeable</text><text x="710" y="82" font-weight="500">Foreseeable users</text><text class="ax" x="710" y="132">A lender nobody had mentioned</text></g>
 [phone]
 svg h=900 w=820
 <g><circle cx="410" cy="450" r="405" fill="none" stroke="var(--quiet)" stroke-width="4" /><text x="410" y="110" text-anchor="middle" font-weight="500">Foreseeable users</text><text class="ax" x="410" y="156" text-anchor="middle">A lender nobody</text><text class="ax" x="410" y="200" text-anchor="middle">had mentioned</text></g>
 <g><circle cx="410" cy="553" r="302" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text x="410" y="338" text-anchor="middle" font-weight="500">The Restatement</text><text class="ax" x="410" y="384" text-anchor="middle">"A bank": First National</text><text class="ax" x="410" y="428" text-anchor="middle">Bank is inside</text></g>
-<g><circle cx="410" cy="656" r="190" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="410" y="636" text-anchor="middle" font-weight="500">Ultramares</text><text class="ax" x="410" y="682" text-anchor="middle">A bank the CPA</text><text class="ax" x="410" y="726" text-anchor="middle">knew by name</text></g>
+<g><circle cx="410" cy="656" r="190" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="410" y="636" text-anchor="middle" font-weight="500">Ultramares</text><text class="ax" x="410" y="682" text-anchor="middle">A bank the CPA</text><text class="ax" x="410" y="726" text-anchor="middle">dealt with</text></g>
 ```
 
 <Picture name="rubber" />
 
-The narrowest approach has its name from a New York case. A rubber importer needed loans, and its accountants, Touche, certified its balance sheet and gave it 32 signed copies to show to others. The importer was in fact broke. Ultramares, a lender that had relied on the balance sheet, lost its money and sued. In 1931, New York's highest court [ruled that a stranger to the accountants could not sue them for ordinary negligence](https://static.case.law/ny/255/html/0170-01.html). To allow it, the court said, could bring "a liability in an indeterminate amount for an indeterminate time to an indeterminate class." Later New York decisions (notably *Credit Alliance*) restated this near-privity test into three prongs: awareness of the particular purpose, a known party intended to rely, and some **linking conduct** by the CPA showing the CPA understood that reliance. The claim for fraud, though, could go on.
+The narrowest approach has its name from a New York case. A rubber importer needed loans, and its accountants, Touche, certified its balance sheet and gave it 32 signed copies to show to others. The importer was in fact broke. Ultramares, a lender that had relied on the balance sheet, lost its money and sued. In 1931, New York's highest court [ruled that a stranger to the accountants could not sue them for ordinary negligence](https://static.case.law/ny/255/html/0170-01.html). To allow it, the court said, could bring "a liability in an indeterminate amount for an indeterminate time to an indeterminate class." Later New York decisions (notably *Credit Alliance*) restated this near-privity test into three prongs: awareness of the particular purpose, a known party intended to rely, and some **linking conduct** by the CPA showing the CPA understood that reliance. Sending the lender a copy, or meeting with the lender to go over the numbers, is linking conduct. Knowing the lender's name is not enough by itself. The claim for fraud, though, could go on.
 
 :::info[Real-world example: Bily v. Arthur Young & Co. (1992)]
 
-After Osborne Computer Corp. failed, investors sued its auditor, Arthur Young, for ordinary negligence. The California Supreme Court rejected open-ended foreseeable-user liability, holding that an auditor owes "no general duty of care" to non-clients for general negligence. Instead, the court limited third-party claims for negligent misrepresentation to the Restatement's intended-user group while leaving intentional fraud claims open to relying third parties.
+Osborne Computer Corp. made the first portable personal computer for the mass market. In February 1983, its auditor, Arthur Young, gave a clean opinion on statements that showed a small profit, and in September the company filed for bankruptcy. Investors sued the auditor for ordinary negligence, and a jury awarded them about \$4.3 million. The California Supreme Court [took the award back](https://static.case.law/cal-4th/3/html/0370-01.html). It rejected open-ended foreseeable-user liability, holding that an auditor owes "no general duty of care" to non-clients for general negligence. Instead, the court limited third-party claims for negligent misrepresentation to the Restatement's intended-user group while leaving intentional fraud claims open to relying third parties.
 
 :::
 
@@ -318,6 +318,33 @@ Three practical limits govern how the **Restatement (Second) of Torts** and **fr
 The **Restatement (foreseen users)** approach is the majority rule and the one most often tested. Read the facts for what the CPA knew before issuing the work: a specific named user, a known class of users, or only the general public.
 
 :::
+
+One mistake can cost a CPA very different amounts, depending on the state. Say that Stella, the CPA of Panda Industries, carelessly leaves a large debt out of its financial statements. Three companies that were never her clients rely on them and lose money:
+
+- **Kodiak Bank loses \$80,000 on a loan.** Panda told Stella that the statements were for Kodiak Bank's loan, and she sent the bank a copy herself.
+- **Grizzly Inc. loses \$40,000 on shares.** Panda told Stella that "a few investors" would use the statements to buy shares, but it gave no names.
+- **Koala Inc. loses \$15,000 on goods that it sold on credit.** Nobody had mentioned a supplier to Stella.
+
+| Can It Recover for Negligence? | Kodiak Bank | Grizzly Inc. | Koala Inc. |
+|---|---|---|---|
+| Ultramares | Yes | No: not known by name, no linking conduct | No |
+| Restatement | Yes | Yes: one of a limited group she knew about | No |
+| Foreseeable users | Yes | Yes | Yes: suppliers often read a customer's statements |
+
+So Stella owes \$80,000 in one state, \$120,000 in another, and \$135,000 in a third.
+
+```drawing
+id: FIG-REG-01413
+# One careless mistake, three different bills
+text: What Stella owes third parties for the same mistake. Under Ultramares, $80,000, to the bank alone. Under the Restatement, $120,000, to the bank and the investor. Where all foreseeable users can sue, $135,000, to the bank, the investor, and the supplier.
+slide: reg/2.8/wide/2
+columns h=340
+- Ultramares // The bank | $80,000
+- Restatement // And the investor | $120,000
+- Foreseeable users // And the supplier | $135,000
+```
+
+If Stella had seen the debt and hidden it, that would be fraud, and the approach would no longer matter: all three relied on the statements, so she would owe all three, \$135,000, in any state.
 
 <MultipleChoice id="MCQ-REG-00086">
 
@@ -354,15 +381,39 @@ table Approach | Polar Bank | The vendor
 
 Tax return information is protected by statute. A preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure or use brings a civil penalty and, if knowing or reckless, can be a federal crime (see [preparer penalties](./ethics-and-responsibilities-in-tax-practice.md#other-penalties)).
 
+The rule covers **use** as well as disclosure, so a preparer can break it without telling anybody. A preparer who looks through clients' returns to find buyers for an insurance policy is using the information for something other than the return, and needs each client's written consent first. Consent also comes first when the work goes **abroad**: sending a client's return information to a worker outside the United States takes the client's written consent, even when the worker belongs to the same firm and only types in the numbers.
+
+> **Example:** A preparer gives the returns of 8 clients to an insurance company without consent. At \$250 for each disclosure, the civil penalty is \$2,000. For 60 clients it would come to \$15,000, but the penalty stops at \$10,000 for the year. If the preparer acted knowingly or recklessly, it is also a misdemeanor, with a fine of up to \$1,000, up to a year in prison, or both.
+
 <Picture name="confidential-envelope-lock" />
 
 Federal privacy law adds an obligation to **safeguard** client data. Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act, so they must protect the security and confidentiality of client information and maintain a written information security plan. Under the Federal Trade Commission's Safeguards Rule, a preparer must also notify the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers.
 
-The AICPA Code of Professional Conduct also bars members from disclosing confidential client information without consent. Its exceptions let a CPA comply with a valid subpoena or summons, respond to an ethics investigation, take part in a peer review, and comply with applicable laws and professional standards.
+The AICPA Code of Professional Conduct also bars members from disclosing confidential client information without consent. Its exceptions let a CPA comply with a valid subpoena or summons, respond to an ethics investigation, take part in a peer review, and comply with applicable laws and professional standards. A letter from somebody's lawyer that only asks for papers is not a subpoena, so it has to wait for the client's consent. When a subpoena is valid, the CPA hands over what it asks for and nothing more.
+
+<Picture name="phonecall" />
+
+Breaking this duty can also cost the CPA a lawsuit. In 1978, the accounting firm Alexander Grant learned that a client, an Ohio payroll company called Consolidata Services, was \$150,000 short of cash. Some of the payroll company's customers were the firm's clients too, and the firm wanted to warn them. The company refused, and the firm called them anyway and advised them to send no more money. Ten days later, the payroll company closed. An Ohio appeals court [held the firm liable to it](https://static.case.law/ohio-app-3d/19/html/0007-01.html) in 1983, and ordered a new trial only on the amount. Confidentiality, it said, "is not a mere ethical duty, it is a legal duty as well." The firm had not told its clients the secret itself, but the advice was based on it, which the court found to be no better.
+
+**When a business is for sale.** The Code lets a possible buyer of a **CPA's own practice** review its client files without each client's consent, as long as the CPA takes precautions, such as a written confidentiality agreement with the buyer. That exception does not reach the sale of a **client's** business. If Polar Inc. wants to buy Kodiak Corp. and asks Kodiak's CPA for three years of working papers, a promise from Polar to keep them confidential is not enough. The CPA needs Kodiak's consent.
+
+<Picture name="robot" />
+
+**Outside help and AI tools.** Before a CPA lets another company see confidential client information, as with outside software or an AI tool, the CPA tells the client. Then the CPA either has a contract that requires the provider to keep the information confidential, and reasonable assurance that the provider can do so, or gets the client's specific consent. A firm's AI tool under a contract like that can be used. A free public chatbot that may keep what people type into it cannot, unless the client consents.
+
+| Who Wants to See the Client's File | Does the CPA Need the Client's Consent? |
+|---|---|
+| A court, with a valid subpoena | No |
+| A CPA from another firm, for a peer review | No |
+| The AICPA or the state board, in an ethics inquiry | No |
+| A possible buyer of the CPA's own practice | No, with precautions such as a confidentiality agreement |
+| A possible buyer of the client | Yes |
+| The client's bank, a reporter, or a relative of the owner | Yes |
+| A company whose software or AI tool the CPA uses | No, if the client was told and a contract protects the information; otherwise yes |
 
 <RealExample logos="h-r-block" title="H&R Block (2026)">
 
-Privacy duties extend to the technology a tax preparer uses online. In July 2026, H&R Block agreed to pay \$515,000 (including about \$368,000 for customers) to settle claims brought by Los Angeles County alleging that advertising trackers on its website transmitted customers' tax return information to advertising companies without customer consent. Because the case settled, no court decided whether the company violated the law, but the dispute illustrates how digital tracking tools can trigger tax-data disclosure risks.
+Privacy duties extend to the technology a tax preparer uses online. In July 2026, H&R Block [agreed to pay \$515,000](https://lacounty.gov/2026/07/23/la-county-settles-consumer-protection-lawsuit-against-hr-block/) (including about \$368,000 for customers) to settle with Los Angeles County, which said that advertising trackers on the company's website had sent customers' tax return information to advertising companies without the customers' consent. Because the case settled, no court decided whether the company violated the law, but the dispute illustrates how digital tracking tools can trigger tax-data disclosure risks.
 
 </RealExample>
 
@@ -457,7 +508,7 @@ table Protected from | The letter | Workpapers
 
 #### Privilege Through the Client's Attorney {/* #privilege-through-the-clients-attorney */}
 
-The attorney-client privilege can reach an accountant's work in one setting, often called a **Kovel arrangement** after *United States v. Kovel*, a 1961 federal appeals case. An attorney who needs help understanding a client's finances may engage an accountant to interpret them, much as the attorney might hire a translator for a client who speaks another language. Communications made in confidence **for the purpose of obtaining legal advice from the attorney** are then privileged, even though an accountant takes part in them.
+The attorney-client privilege can reach an accountant's work in one setting, often called a **Kovel arrangement** after [*United States v. Kovel*](https://static.case.law/f2d/296/html/0918-01.html), a 1961 federal appeals case. An attorney who needs help understanding a client's finances may engage an accountant to interpret them, much as the attorney might hire a translator for a client who speaks another language. Communications made in confidence **for the purpose of obtaining legal advice from the attorney** are then privileged, even though an accountant takes part in them.
 
 ```drawing
 id: FIG-REG-00031
@@ -519,6 +570,10 @@ tree
 
 **Working papers** the CPA prepares during an engagement belong to the **CPA**, not the client. The CPA must still keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own **records**, such as ledgers, source documents, and returns already filed, must be returned on request even if fees are unpaid (with narrow Circular 230 exceptions for an unpaid return the CPA prepared or a state-law lien; see [Which Papers Belong to the Client](./ethics-and-responsibilities-in-tax-practice.md#which-papers-belong-to-the-client)).
 
+> **Example:** Bear Co. moves to another CPA while it still owes Nora, its old one, \$4,000 for this year's return, and asks for everything in her folder. The bank statements and invoices came from Bear, so they go back. So does last year's return, which was filed and paid for. This year's finished return can wait for the \$4,000, because that is its own fee. If Bear had paid for the return and owed the \$4,000 for other work, the return would go back too. Nora's checklists and her own notes are working papers, and she keeps them. Keeping them does not free her to share them: even after Bear has left, she may not show them to a company that wants to buy it without Bear's consent, and she may not refuse a valid subpoena because she owns them.
+
+One more kind of paper falls between the two: entries and schedules that the CPA made and that the client's own books are incomplete without, such as adjusting entries. Under the AICPA Code, the client gets those on request, unless the fee for that work is unpaid (see [Client Records Requests](../../aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct.md#client-records-requests)).
+
 <MultipleChoice id="MCQ-REG-00090">
 
 Kodiak Corp. ends its engagement with its CPA and asks for its files but still owes \$6,000 of fees. The CPA holds the ledger, bank statements, and invoices Kodiak supplied and the CPA's own working papers, including analyses prepared from those records. What must the CPA do?
@@ -542,8 +597,8 @@ Working papers a CPA prepares during an engagement belong to the CPA, who must k
 
 Owning the working papers does not let a CPA keep them from the IRS. The IRS may **summon** books, records, papers, and testimony from anyone who holds information relevant to a taxpayer's liability, including the taxpayer's CPA, and the AICPA Code's exception for a valid subpoena or summons lets the CPA comply without breaching confidentiality. Two Supreme Court cases close off the arguments clients most often raise:
 
-- **No accountant work-product privilege.** In *United States v. Arthur Young & Co.* (1984), the Court held that an independent auditor's **tax accrual workpapers**, the analysis supporting the reserve for income taxes in the client's financial statements, are not protected by any work-product privilege for accountants, so the IRS may summon them.
-- **The Fifth Amendment is personal.** In *Couch v. United States* (1973), the Court held that a taxpayer cannot use the privilege against self-incrimination to stop the IRS from summoning records the taxpayer had given an accountant. The privilege protects a person from being compelled to testify against himself. It does not travel with the documents, and a summons to the accountant compels nothing from the taxpayer.
+- **No accountant work-product privilege.** In [*United States v. Arthur Young & Co.*](https://static.case.law/us/465/html/0805-01.html) (1984), the Court held that an independent auditor's **tax accrual workpapers**, the analysis supporting the reserve for income taxes in the client's financial statements, are not protected by any work-product privilege for accountants, so the IRS may summon them. The client was the oil company Amerada Hess, which had told its auditor not to hand them over. An auditor, the Court said, has "a public responsibility transcending any employment relationship with the client."
+- **The Fifth Amendment is personal.** In [*Couch v. United States*](https://static.case.law/us/409/html/0322-01.html) (1973), the Court held that a taxpayer cannot use the privilege against self-incrimination to stop the IRS from summoning records the taxpayer had given an accountant. The privilege protects a person from being compelled to testify against himself. It does not travel with the documents, and a summons to the accountant compels nothing from the taxpayer.
 
 <Picture name="cabinet-guard" />
 
@@ -599,7 +654,8 @@ The Fifth Amendment privilege against self-incrimination is personal: it protect
 | Constructive fraud | Gross negligence treated like fraud |
 | Third parties (negligence) | Ultramares (near privity plus linking conduct), Restatement (majority; timing and similar-transaction limits), foreseeable users (broad) |
 | Third parties (fraud) | Liable to any third party who reasonably relied and was harmed |
-| Return information | Disclosure or use needs written client consent (civil and criminal penalties apply) |
+| Return information | Disclosure or use needs written client consent (\$250 each time, up to \$10,000 a year; a misdemeanor if knowing or reckless) |
+| Confidential client information | No disclosure without consent, except for a valid subpoena or summons, a peer review, an ethics inquiry, the law and professional standards, or the sale of the CPA's own practice with precautions |
 | Confidential vs. privileged | Confidential is the CPA's duty (yields to a summons); privilege is the client's right (blocks a summons) |
 | Privilege | No general federal accountant-client privilege; the tax practitioner privilege covers tax advice in noncriminal matters only |
 | Attorney work product | Qualified protection for materials prepared in anticipation of litigation; does not cover routine audit workpapers |

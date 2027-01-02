@@ -90,7 +90,7 @@ A DRP also says **where** processing will resume if the primary site is lost. Th
 | **Cold site** | Space, power, and cooling only; equipment must be delivered and installed | Days to weeks | Lowest |
 | **Cloud-based recovery** | Systems and data replicated to a cloud provider and started there on demand (sometimes sold as disaster recovery as a service) | Minutes to hours, depending on the setup | Pay mainly for storage until it is used |
 
-The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site.
+The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site. Look at speed first and at price second: of the sites that are fast enough, the cheapest is usually the right one.
 
 ```drawing
 id: FIG-ISC-00015
@@ -234,6 +234,8 @@ The objectives are to minimize downtime through quick failover, to protect again
 <Picture name="twin-data-centers" />
 
 **Example:** **Kingfisher Industries** replicates its financial database to a second data center 200 miles away. When the primary data center loses power during month-end close, the secondary site takes over within minutes and the close continues.
+
+How much asynchronous replication can lose depends on how far behind the second copy runs. If it is 5 seconds behind and customers place 2 orders a second, a failure loses about 5 × 2 = 10 orders. A business that can accept that has no need to make every transaction wait. One that cannot lose a single order needs mirroring or synchronous replication.
 
 Mirroring and replication are not substitutes for backups. They copy everything, including mistakes: if a user deletes a table or ransomware encrypts files, the damage is copied to the mirror too. Only a backup taken before the event lets the organization go back in time.
 
@@ -514,6 +516,12 @@ stack max=120 Bear Co.'s month-end close
 - dark 120 2 hours ;; 99.72% available
 ```
 
+A percentage also leaves things out, so read the rest of the agreement:
+
+- **How long one outage may last.** Over a year of 8,760 hours, 99.9% allows 8.76 hours of downtime. That could be many short interruptions or a single outage of more than 8 hours, which would be a disaster for a system that must be back within 4. The agreement needs both numbers: the percentage and the longest single outage.
+- **What counts as down.** Agreements differ on whether a system that is too slow to use is down, whether planned maintenance is left out, and whether the clock starts when the system fails or when the customer reports it.
+- **Whose record is used.** The provider usually measures itself. The customer should compare the provider's report with its own record of outages, such as help desk calls, before it relies on the percentage. Many agreements give a credit for a missed month only to a customer that asks for it.
+
 Two related measures describe reliability. **Mean time between failures (MTBF)** is the average time a system runs between failures (higher is better). **Mean time to repair (MTTR)** is the average time to restore it after a failure (lower is better).
 
 <MultipleChoice id="MCQ-ISC-00068">
@@ -627,6 +635,15 @@ svg h=534 w=760
 ```
 
 This figure describes how reliable a system is over time. Whether a provider met its SLA in a given month is still measured as shown above, from the downtime that fell within the agreed service time.
+
+To choose between fewer failures and faster repairs, put both in dollars. Suppose a **Bear Co.** system fails 10 times a year, takes 10 hours to repair each time, and costs the company \$500 for each hour that it is down, or \$50,000 a year:
+
+| Change | Hours Down in a Year | Saves | Costs a Year |
+|---|---:|---:|---:|
+| Better hardware: 5 failures of 10 hours | 50 | \$25,000 | \$30,000 |
+| A second server that takes over: 10 failures of 2 hours | 20 | \$40,000 | \$15,000 |
+
+The second server is the better buy, although the system still fails as often as before.
 
 <MultipleChoice id="MCQ-ISC-00069">
 
@@ -767,6 +784,18 @@ svg h=850 w=760
 <path d="M0 780H760" fill="none" stroke="var(--text)" stroke-width="3" />
 ```
 
+So the type of backup decides how long a restore takes, which matters for the recovery time objective. How often the backups run decides how much can be lost, which matters for the recovery point objective.
+
+**Example:** Polar Inc.'s system must be back within 7 hours. Its full backup holds 500 GB, and another 30 GB changed from Monday to Wednesday. Each backup set takes half an hour to find and load, and data copies back at 100 GB an hour:
+
+| Plan | Sets to Load | Data to Copy | Time to Restore |
+|---|---|---|---|
+| A full backup every night | 1, or 0.5 hours | 500 GB, or 5 hours | 5.5 hours |
+| Differential | 2, or 1 hour | 530 GB, or 5.3 hours | 6.3 hours |
+| Incremental | 4, or 2 hours | 530 GB, or 5.3 hours | 7.3 hours, too late |
+
+All three plans lose the same data, whatever was entered since Wednesday night, because all three run once a night. Losing less takes more frequent backups, not another type.
+
 <MultipleChoice id="MCQ-ISC-00071">
 
 Bear Co. takes a full backup of its general ledger database every Saturday night and an incremental backup every other night. The database is corrupted on Wednesday afternoon. Which backups must Bear restore to recover the data as of Tuesday night?
@@ -830,6 +859,8 @@ Choosing a backup type is only part of the design. When evaluating a backup stra
 
 **Example:** **Illini Security** states an RPO of 1 hour for its billing system but backs it up once a day. The backup strategy is not designed to meet the objective, so this is a design deficiency, however reliably the daily backup runs.
 
+Backups can also stop without anyone noticing, so three controls go with every schedule: an alert to a person when a backup fails or does not run, a second run of each one that failed, and regular test restores that compare what came back with the original. **GitLab**, which hosts software code for other companies, lost data in January 2017 when an engineer who meant to clear a secondary database ran the command on the live one. About 300 GB was gone within seconds. The replication was there for failover, not for undoing a mistake. The regular backups had been failing, and the emails that said so were being rejected, so nobody knew. GitLab restored a copy that an engineer had happened to make by hand about six hours earlier, and the changes made after it were lost ([its own account](https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/)).
+
 <MultipleChoice id="MCQ-ISC-00073">
 
 Panda Industries' billing system has a recovery point objective of 4 hours and a recovery time objective of 12 hours. IT takes an encrypted full backup at midnight each night and copies it to another region. A test restore last quarter took 6 hours. Which of the following changes is needed to meet the objectives?
@@ -846,6 +877,21 @@ Panda Industries' billing system has a recovery point objective of 4 hours and a
 Evaluate a backup strategy against each recovery objective in turn. The recovery point objective is the most data the business can afford to lose, measured in time, so backups must run at least that often: nightly backups miss a 4-hour objective, however well they are protected. The rest of Panda's strategy is sound: the backups are encrypted, kept off site in another region, and tested, and the tested restore time of 6 hours meets the 12-hour recovery time objective.
 
 </MultipleChoice>
+
+### Working Through One Outage {/* #working-through-one-outage */}
+
+The best test of a backup design is to walk through one bad day, hour by hour, and compare each result with its limit. **Gobi Bed Co.** sells beds to hotels and takes 60 orders an hour, day and night. Its order system has an RPO of 4 hours, an RTO of 12 hours, and an MTD of 24 hours, and its contract with the hotels promises 99.5% availability in a 720-hour month. It takes a full backup on Sunday at 1 a.m., a differential backup every other night at 1 a.m., and an incremental backup every 3 hours in between. The copies wait in the server room until a van takes them to another building at 6 a.m. each day.
+
+On Thursday at 2:30 p.m., a burst pipe destroys the server room. The copies made at 7 a.m., 10 a.m., and 1 p.m. are destroyed with it.
+
+- **Data lost:** the newest copy left is from 4 a.m., so 10.5 hours of orders are gone, or 10.5 × 60 = **630 orders**. The RPO of 4 hours is missed, although every backup ran on time.
+- **System running again:** 1 hour to reach the right person, 2 hours to start the servers at a warm site, 4 hours to copy about 600 GB back at 150 GB an hour, 1 hour to load three backup sets, and 1 hour to check the result come to **9 hours**. The RTO of 12 hours is met.
+- **Everything back in order:** staff enter the lost orders again at 90 an hour, which takes 630 ÷ 90 = 7 more hours, for **16 hours** in all. That is within the MTD of 24 hours.
+- **The contract:** availability for the month is (720 - 9) ÷ 720 = **98.75%**, below the promised 99.5%, which allows only 3.6 hours.
+
+Judge the schedule by its worst moment rather than by this one day. Just before the van comes at 6 a.m., the newest copy in the other building is from 4 a.m. the day before, so Gobi could lose almost 26 hours.
+
+The cheapest change that meets the RPO is to send each copy to the other building over the network as soon as it is made, which limits the loss to about 3 hours. More disks in the same server room would be lost in the same flood, and a live copy elsewhere, which loses only seconds, costs more than a 4-hour RPO calls for. Then check the change against the other limits: with more small copies to load, a restore can take longer, and no backup schedule can bring the system back within the 3.6 hours that the contract allows. That takes a hot site or cloud-based recovery, or a contract that leaves disasters out.
 
 ### Backup Retention and the 3-2-1 Rule {/* #backup-retention-and-the-3-2-1-rule */}
 
@@ -1013,6 +1059,29 @@ When a SOC 2® engagement includes the availability category, the service audito
 | **A1.3** | The entity tests its recovery plan procedures, including whether backup data is complete and can be restored |
 
 Most of the controls in this chapter map to A1.2 (backups, replication, and recovery sites) and A1.3 (recovery testing); A1.1 adds the monitoring of capacity. As in every SOC 2® category, a DRP that ignores the failure of the primary cloud provider, or backups kept in the same location as production, is a **design deficiency**, while a required quarterly recovery test that was not performed is an **operating deviation**. [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and the [availability case](../soc-engagements/soc-2-control-cases.md#case-2-availability) in SOC 2® Control Cases works through a skipped restore test.
+
+### Testing the Availability Controls {/* #testing-the-availability-controls */}
+
+For each control, the service auditor asks two questions in order: would it be enough if it ran as planned, and did it run every time? A "no" to the first is a design deficiency, and a "no" to the second is an operating deviation.
+
+**Capacity (A1.1).** Compare the warning that an alert gives with the time it takes to act on it. Suppose **Panda Industries** is alerted when its servers are 75% full, use grows by 5 points a day in busy weeks, and new servers take 7 days to add. The alert leaves 25 ÷ 5 = 5 days of warning for a 7-day job, so it is a design deficiency even if every alert comes on time. An alert at 60% leaves 40 ÷ 5 = 8 days, which is enough if someone answers it within a day. Whether someone does is the second question: if 2 of 25 alerts tested waited 4 days for an answer, that is an operating deviation, even if the servers never filled up.
+
+```drawing
+id: FIG-ISC-00792
+# The servers fill up before the new ones come
+text: A timeline of 8 days. On day 0, the alert comes at 75% full. On day 5, the servers are full. On day 7, the new servers are ready. The alert gives 5 days of warning, and adding servers takes 7 days.
+slide: isc/2.6/cap/2
+timeline 0..8
+- 0 Day 0 ;; The alert, at 75%
+- 5 Day 5 ;; __=yellow Full__
+- 7 Day 7 ;; New servers
+- span green 0..5 5 days of warning
+- span gray row=2 0..7 7 days to add servers
+```
+
+**Protection (A1.2).** Compare each recovery site and backup schedule with the limit set for that system. If a system must be back within 8 hours and the last exercise at its warm site took 48, the design falls short, even though 48 hours is within a 72-hour MTD. For a nightly backup, which suits a promise to lose no more than a day of data, inspect the log for a sample of nights, and for each failure, look for a second run. For power, cooling, and the rest, ask when each was last tested.
+
+**Recovery tests (A1.3).** A recovery plan, the minutes of a meeting, and an email that says "backup completed" do not show that data can be restored. The record of an actual restore does: where it ran, how long it took against the RTO, and how the records that came back compare with the original. Suppose 142,650 of 142,800 rows come back. Finding the gap does not mean that the control failed, because finding problems is what a restore test is for. The control falls short if no one then finds the cause, fixes it, and runs the restore again.
 
 <MultipleChoice id="MCQ-ISC-00076">
 

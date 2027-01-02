@@ -88,7 +88,7 @@ columns h=390
 small Sinopoli v. Commissioner, U.S. Tax Court, 2023
 ```
 
-This is [c0] Cora, and she owns [ti1] a beach house. [c1] She stays there herself for [c1b] 45 days a year. [c2] When a surfing contest comes to town, she rents the house out for [c2b] 14 days. [c3] She gets [c3b] $500 a day, so that's [c3c] $7,000. [f0] Now, what if a renter stays [ti2] one more day? [f1] With 14 days, [f1b] none of the rent is taxed. [f2] With 15, all $7,500 [f2b] is taxed, [f2c] and not only [f2d] the last day. [fa] Her costs [ti5] change with it. [f3] With 14 days, she can deduct [f3b] none of them as rental costs. With 15, she can deduct the rental part, [f3c] up to the rent. [f4] She can still itemize her mortgage interest and property taxes, [f4b] all of them with 14 days, and [f4c] her own share with 15. [y0] In a real case, three owners tried to [ti3] stretch this rule. [y1] They owned a group of gyms, [y2] and they held [y2b] meetings at their own homes. [y3] Their company [y3b] paid them rent for that, [y4] and [y4b] deducted it, and they [y4c] paid no tax on it. [z0] But a company can only deduct a fair price, so it [ti4] lost most of that. [z1] It deducted [z1b] about $291,000 over three years. [z2] After the Tax Court, it was left with [z2b] $16,500.
+This is [c0] Cora, and she owns [ti1] a beach house. [c1] She stays there herself for [c1b] 45 days a year. [c2] When a surfing contest comes to town, she rents the house out for [c2b] 14 days. [c3] She gets [c3b] $500 a day, so that's [c3c] $7,000. [f0] Now, what if a renter stays [ti2] one more day? [f1] With 14 days, [f1b] none of the rent is taxed. [f2] With 15, all $7,500 [f2b] is taxed, [f2c] and not only [f2d] the last day. [fa] Her costs [ti5] change with it. [f3] With 14 days, she can deduct [f3b] none of them as rental costs. With 15, she can deduct the rental part, [f3c] up to the rent. [f4] She can still itemize her mortgage interest and property taxes, [f4b] all of them with 14 days, and [f4c] her own share with 15. [y0] In a real case, three owners tried to [ti3] stretch this rule. [y1] They owned a group of gyms, [y2] and they held [y2b] meetings at their own homes. [y3] Their company [y3b] paid them rent for that, [y4] and [y4b] deducted it, and they [y4c] paid no tax on it. [z0] But a company can only deduct a fair price, so it [ti4] lost most of that. [z1] It had deducted [z1b] $290,900 over three years. [z2] After the Tax Court, it was left with [z2b] $16,500.
 
 ## Which days count? (days)
 
@@ -207,7 +207,8 @@ small Bolton v. Commissioner: U.S. Tax Court, 1981; // federal appeals court in 
 # Now do __@ti3 Cora's year both ways__
 strip 2
 table Cora's rental | The IRS's way | __@o1e The courts' way__
-- @o1 Interest and taxes, 50% or __@o1d 20%__ | ((@o1b=black $6,000)) | ((@o1c $2,400))
+- @o0b Rental days, out of 146 or __@o1f 365__ | ((@o0c=black 50%)) | ((@o1d 20%))
+- @o1 Interest and taxes | ((@o1b=black $6,000)) | ((@o1c $2,400))
 - @o2 Utilities, insurance, repairs | 4,000 | ((@o2b 4,000))
 - @o3 Depreciation that fits | ((@o3b=black 2,000)) | ((@o3c 5,600))
 - (total) @o4 Deducted against the rent | $12,000 | ((@o4b $12,000))
@@ -218,10 +219,10 @@ columns h=360
 - (legend) gray The IRS's way
 - (legend) green The courts' way
 - @o5 Depreciation // that waits | $4,000 | ((@o5b $400))
-- @o6 Interest and taxes // to itemize | $6,000 | ((@o6b* $9,600))
+- @o6 Interest and taxes // to itemize | ((@o6c=black $6,000)) | ((@o6b* $9,600))
 ```
 
-There's a second way, from a couple with a home in Palm Springs who [ti1] counted differently. In 1976, [l1] they rented it out for [l1b] 91 days, [l2] used it for [l2b] 30, [l3] and left it [l3b] empty for 244. [l4] The IRS shared the interest and the property taxes over [l4b] the 121 days in use. The couple shared them over [l4c] the whole year. [n0] Why would you count [ti2] the empty days? [n1] Because interest builds up [n1b] every day, [n2] even when [n2b] nobody is there. [n3] And [n3b] property taxes do, too. [n4] The Tax Court [n4b] agreed with the couple, and so did a federal appeals court. [n5] The IRS still teaches [n5b] its own way, so know both. [o0] Let's do [ti3] Cora's year again. [o1] The IRS's way put [o1b] $6,000 of interest and taxes against the rent. [o1e] The courts' way takes 73 days out of 365, or [o1d] 20%, and that's only [o1c] $2,400. [o2] The other costs [o2b] stay at half. [o3] So instead of [o3b] $2,000 of depreciation, there's room for [o3c] $5,600. [o4] Either way, she deducts [o4b] $12,000. [oa] So what's [ti4] the difference? [o5] Now only [o5b] $400 of depreciation has to wait. [o6] And she has [o6b] $9,600 to itemize, which is $3,600 more.
+There's a second way, from a couple with a home in Palm Springs who [ti1] counted differently. In 1976, [l1] they rented it out for [l1b] 91 days, [l2] used it for [l2b] 30, [l3] and left it [l3b] empty for 244. [l4] The IRS shared the interest and the property taxes over [l4b] the 121 days in use. The couple shared them over [l4c] the whole year. [n0] Why would you count [ti2] the empty days? [n1] Because interest builds up [n1b] every day, [n2] even when [n2b] nobody is there. [n3] And [n3b] property taxes do, too. [n4] The Tax Court [n4b] agreed with the couple, and so did a federal appeals court. [n5] The IRS still teaches [n5b] its own way, so know both. [o0] Let's do [ti3] Cora's year again. [o0b] The IRS's way took 73 days out of 146, or [o0c] half, [o1] and put [o1b] $6,000 of interest and taxes against the rent. [o1e] The courts' way takes 73 days out of [o1f] 365. That's [o1d] 20%, and only [o1c] $2,400. [o2] The other costs [o2b] stay at half. [o3] So instead of [o3b] $2,000 of depreciation, there's room for [o3c] $5,600. [o4] Either way, she deducts [o4b] $12,000. [oa] So what's [ti4] the difference? [o5] Now only [o5b] $400 of depreciation has to wait. [o6] And she has [o6b] $9,600 of interest and taxes to itemize, instead of [o6c] $6,000.
 
 ## A house that's mostly rented (rental)
 
@@ -234,7 +235,7 @@ stack max=200 The house is used for 200 days
 - @p2 dark 16 16 ;; __@p2b Personal__
 list plain
 - @p3 More than 14 days? __@p3b Yes__
-- @p4 More than 18.4 days? __@p4b=yellow No__
+- @p4 More than 10% of 184, or 18.4? __@p4b=yellow No__
 text @p5 So this year, it is __@p5b=yellow* not a residence__
 --- @s0
 # Now she can have __@ti2 a loss__
@@ -324,7 +325,7 @@ table | Income | Costs | What is left over
 - @z4 __@z4b A hobby__ | Taxed | Only the cost of goods | Lost for good
 ```
 
-So is it a hobby? First, look for [ti1] a profit in 3 of the last 5 years. [x1] That would make the law presume that it's a business. [x2] But Cora has [x2b] five losses in a row, [x3] so nobody [x3b] presumes anything for her. [x4] She can still [x4b] prove that she's trying to make a profit. [y0] And for that, what she does counts more than [ti2] what she says. [y1] It looks like a hobby when there's [y1b] a big salary from another job, [y2] when most of the trips are with [y2b] friends, and when nobody keeps records. [y3] It looks like a business when she has [y3b] real books, and a separate bank account. [y4] It helps to set prices that [y4b] cover the costs, [y5] and to [y5b] drop the trips that lose money. [z0] Now put all four results [ti3] side by side. [z1] With [z1b] 14 days or fewer, there's no tax, and no rental costs. [z2] In [z2b] a residence, the costs stop at the rent, and the rest waits. [z3] A house that's [z3b] mostly rented can have a loss, under the passive rules. [z4] And in [z4b] a hobby, what doesn't fit is gone.
+So is it a hobby? First, look for [ti1] a profit in 3 of the last 5 years. [x1] That would make the law presume that it's a business. [x2] But Cora has [x2b] five losses in a row, [x3] so nobody [x3b] presumes anything for her. [x4] She can still [x4b] prove that she's trying to make a profit. [y0] And for that, what she does counts more than [ti2] what she says. [y1] It looks like a hobby when there's [y1b] a big salary from another job, [y2] when most of the trips are with [y2b] friends, and when nobody keeps records. [y3] It looks like a business when she has [y3b] real books, and a separate bank account. [y4] It helps to set prices that [y4b] cover the costs, [y5] and to [y5b] drop the trips that lose money. [z0] Now put all four results [ti3] side by side. [z1] With [z1b] 14 days or fewer, there's no tax on the rent, and there are no rental costs to deduct. [z2] In [z2b] a residence, the costs stop at the rent, and the rest waits for more rent. [z3] A house that's [z3b] mostly rented can have a loss, and the passive rules take it from there. [z4] And in [z4b] a hobby, only the cost of the goods comes off, and the rest is lost for good.
 
 ## Vacation homes on one screen (recap)
 
@@ -343,4 +344,4 @@ Here's the whole thing. [ra] If it's your home, too, and you rent it for 14 days
 
 ## Where to go next (outro)
 
-[links] So before you do any arithmetic, count the days, and ask who was there and what they paid. [next] In the next video, we'll put a whole year of income together, and see how the tax is stacked. [date] Before you go, say today's main idea out loud.
+[links] So before you do any arithmetic, count the days, and ask who was there and what they paid. [next] In the next video, we'll look at four deductions that last only through 2028: for tips, for overtime, for people who are 65 or older, and for car loans. [date] Before you go, say today's main idea out loud.

@@ -8679,5 +8679,18 @@
   "wood-router-machine": {
     "shape": "square",
     "shows": "A big workshop machine that carves wood: a wide charcoal flat bed with a light brown board on it, and a gray bridge across the bed that holds a small green motor with one thin upright drill bit, which cuts a curved groove into the board. There is no round saw blade."
+  },
+  "work-pickup": {
+    "shape": "square",
+    "heads": [
+      [
+        0.7,
+        0.2
+      ]
+    ],
+    "bears": [
+      "brown"
+    ],
+    "shows": "An older brown bear with gray fur around its mouth, in a green plaid shirt, hands a car key to a younger brown bear in a gray sweater, in front of a big used dark green pickup truck with an empty bed and a small dent in its door."
   }
 }

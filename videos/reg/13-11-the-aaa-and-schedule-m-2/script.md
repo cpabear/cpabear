@@ -8,333 +8,290 @@ spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---
 
-## Tracking S corporation earnings (hook)
+## What Schedule M-2 is for (hook)
 
 ```screen
-# Schedule M-2 tracks __@ti1 S corporation earnings__
+# Schedule M-2 keeps __@ti1 a running balance__
 [left 38]
-image jar-plain 1:1 w=500
+image logbook 1:1 w=480
 [right]
-big @h1 Accumulated adjustments // account (__@h1b AAA__)
+big @h1 It is part of an S corporation's tax return
 list plain
-- @h2 Counts S income owners // __@h2b* already paid tax on__
-- @h3 Rolls forward every year on // __@h3b Schedule M-2__
---- @whyep
-# Why AAA matters with __@ti1b=yellow old E&P__
+- @h2 Add the profit that // __@h2b* its owners are taxed on__
+- @h3 Take off __@h3b what they are paid__
+- @h4 The rest can still come out __@h4b* tax free__, // up to their stock basis
+--- @du
+# Duluth Holdings __@ti2 planned a last distribution__
 [left 38]
-image old-chest 1:1 w=480
+image uniform 1:1 w=480
 [right]
-big @e1 Former C corporations carry // __@e1b=yellow* accumulated E&P__
+big @d1 It sells __@d1b work clothes__
 list plain
-- @e2 Untaxed profit left over from C years
-- @e3 AAA decides if cash is // __@e3b* tax free__ or __@e3c=yellow* a dividend__
---- @dul
-# Duluth Holdings planned __@ti2 one last S distribution__
-[left 38]
-image safe 1:1 w=480
-[right]
-big @d1 Before going public in // __@d1b November 2015__
-list plain
-- @d2 Estimated distribution: __@d2b $51.1 million__
-- @d3 "__@d3b equal to 100% of our cumulative // undistributed taxable income__"
-- @d4 S status ended __@d4b Nov 25, 2015__; // close to what __@d4c* AAA__ measures
+- @d2 In November 2015, it was about // to __@d2b sell stock to the public__
+- @d3 Its S corporation years __@d3b would end__
+- @d4 The last distribution: about __@d4b $51.1 million__
 small Duluth Holdings, prospectus (Form S-1/A), November 2015
---- @two
-# Why __@ti3 Schedule M-2__ gets tested so hard
+--- @qu
+# How did it __@ti3 choose that amount__?
 [left 38]
-image scorp-basis-waterfall 1:1 w=480
+image report 1:1 w=460
 [right]
-big @w1 Three things collide in // __@w1b one tough year__
-list plain
-- @w2 A __@w2b=yellow net loss__ hits the company
-- @w3 Cash goes out as __@w3b a distribution__
-- @w4 Old __@w4b=yellow C corporation E&P__ sits below AAA
+big @q1 "equal to 100% of // our __@q2=line cumulative undistributed__ // __@q4=line taxable income__"
+small Duluth Holdings, prospectus (Form S-1/A), // November 2015
+--- @qx
+# That phrase __@ti5 is worth reading slowly__
+table The words | What they mean
+- @q6 Cumulative | __@q6b Added up__ over all the years
+- @q7 Undistributed | __@q7b Not paid out__ yet
+- @q8 Taxable income | What the owners __@q8b were taxed on__
+text @q5 Schedule M-2 counts __@q5b* almost the same thing__
 ```
 
-Schedule {M-2|M two} on Form 1120-S tracks [ti1] an S corporation's earnings from year to year. [h1] Its main column is the accumulated adjustments account, or [h1b] AAA. [h2] AAA counts the S profit shareholders [h2b] already paid tax on, [h3] rolling forward on [h3b] Schedule {M-2|M two}. [whyep] That balance matters most with [ti1b] old E&P. [e1] Former C corporations carry [e1b] accumulated earnings and profits, [e2] untaxed profit from C years, [e3] so AAA decides if cash comes out [e3b] tax free or as [e3c] a dividend. [dul] Duluth Holdings shows this in real life. [d1] Before going public in [d1b] November 2015, it planned [ti2] one last S distribution, [d2] estimated at [d2b] $51.1 million. [d3] Its prospectus called it [d3b] "equal to 100% of our cumulative undistributed taxable income." [d4] Its S status ended [d4b] November 25, 2015, and that cumulative figure is closely what [d4c] AAA measures. [two] On the exam, [ti3] Schedule {M-2|M two} gets tough when [w1] three things collide in [w1b] one year: [w2] a [w2b] net loss, [w3] a [w3b] cash distribution, [w4] and old [w4b] C corporation E&P underneath AAA. [title] In this video, we'll open [accounts] the three Schedule {M-2|M two} accounts, roll through [profit] a profit year, and solve [loss] a loss year with a distribution. Then we'll watch AAA [climb] climb out of a hole, compare [basis] stock and debt basis, and [review] catch draft return mistakes.
+Schedule {M-2|M two} is a small table [h1] in an S corporation's tax return. It keeps [ti1] a running balance, from year to year. [h2] You add the profit that [h2b] the owners are taxed on. [h3] You take off [h3b] what they're paid. [h4] And what's left can still come out [h4b] tax free, up to their stock basis. [du] Here's a real one. [d1] Duluth Holdings sells [d1b] work clothes. [d2] In November 2015, it was about to [d2b] sell stock to the public, [d3] so its years as an S corporation [d3b] would end. Before that, it [ti2] planned one last distribution to its owners. [d4] It expected to pay them about [d4b] $51.1 million. [qu] How did it [ti3] choose that amount? [q1] It said that it would be "equal to 100% of our [q2] cumulative undistributed [q4] taxable income". [qx] That phrase [ti5] is worth reading slowly. [q6] Cumulative means [q6b] added up, over all the years. [q7] Undistributed means [q7b] not paid out yet. [q8] And taxable income is what the owners [q8b] were taxed on. [q5] Schedule {M-2|M two} counts [q5b] almost the same thing. [title] In this video, we'll read [form] the form, and fill it in for [good] a good year, and for [bad] a bad one. Then we'll [later] climb back above zero, [draft] check a draft, and see [who] who needs the schedule at all.
 
-## Three accounts on Schedule M-2 (accounts)
+## Four columns, eight lines (form)
 
 ```screen
-# Schedule M-2 keeps __@ti1 three buckets apart__
-cards h=240
-- @c1 ![new-chest] __@c1b* AAA__ ;; Already-taxed // S corporation profit
-- @c2 ![jar-tagged] __@c2b* OAA__ ;; Tax-exempt income // and related costs
-- @c3 ![old-chest] __@c3b=yellow* Accumulated E&P__ ;; Untaxed profit // from C years
-text @c4 OAA is the __@c4b other adjustments account__
---- @who
-# Meet __@ti2 Polar Marine Inc.__
-[left 38]
-image boat 1:1 w=480
-[right]
-big @p1 Former C corporation, // now an S corporation
-table Balances on January 1, 2026 | Amount
-- @p2 AAA | ((@p2b $50,000))
-- @p3 OAA (other adjustments account) | $4,000
-- @p4 Accumulated E&P | ((@p4b=black $30,000))
-text @p5 Claire owns 100%; stock basis is __@p5b $80,000__
---- @inc
-# What increases __@ti3 AAA vs. OAA__?
-buckets h=210
-- @i1 ![new-chest] __@i1b* Goes into AAA__
-  - @i2 Ordinary business income
-  - @i3 Taxable separately stated income // (interest, dividends, capital gains)
-- @i4 ![jar-tagged] __@i4b* Goes into OAA__
-  - @i5 __@i5b=yellow* Tax-exempt income__ // (municipal bond interest)
-  - @i6 Never touches AAA
---- @dec
-# What decreases __@ti4 AAA vs. OAA__?
-table Schedule K item | AAA | OAA
-- @r1 Losses, Section 179, charitable gifts | __@r1b Decreases__ | No effect
-- @r2 Nondeductible fines | __@r2b Decreases__ | No effect
-- @r3 Costs tied to tax-exempt income | No effect | __@r3b Decreases__
-- @r4 Distributions | __@r4b* Not below zero__ | No effect
+# Each kind of profit has __@ti1 its own column__
+cards h=230
+- @c1 ![new-chest] __@c1b* The AAA__ ;; Profit from the S years, // __@c1c already taxed__ to the owners
+- @c2 ![old-chest] __@c2b=yellow* Old E&P__ ;; Profit from the C years, // __@c2c not yet taxed__ to the owners
+--- @c0
+# And there are __@ti4 two more columns__
+cards h=230
+- @c3 ![jar-tagged] __@c3b* The OAA__ ;; Mostly for income // that is __@c3c tax exempt__
+- @c4 ![old-folder] Profit from __@c4b before 1983__ ;; Almost always empty
+--- @wh
+# So what goes __@ti2 in which column__?
+buckets h=190
+- @w1 ![new-chest] Into the AAA
+  - @w2 Ordinary income, interest, gains
+  - @w3 Losses, deductions, // and __@w3b fines__
+- @w4 ![jar-tagged] Into the OAA
+  - @w5 __@w5b=yellow* Tax-exempt income__
+  - @w6 The costs that go with it
+- @w7 ![old-chest] Into old E&P
+  - @w8 __@w8b* Nothing new__
+--- @li
+# Lines 1 to 5 bring in __@ti3 the whole year__
+table Line | What goes there | It comes from
+- @l1 1 | Balance at the start | __@l1b Last year's line 8__
+- @l2 2 | Ordinary income | Page 1, __@l2b line 22__
+- @l3 3 | Other additions | __@l3b Schedule K__
+- @l4 4 | A loss, in place of line 2 | __@l4b Page 1, line 22__
+- @l5 5 | Other reductions | __@l5b Schedule K__
+--- @lz
+# Lines 6 to 8 __@ti6 take out the cash__
+table Line | What goes there
+- @l6 6 | Lines 1 to 5, __@l6b added up__
+- @l7 7 | Distributions: __@l7b what the owners were paid__
+- @l8 8 | Balance at the end: __@l8b* line 6 less line 7__
 ```
 
-Schedule {M-2|M two} keeps [ti1] three buckets apart. [c1] First is [c1b] AAA, holding S corporation income already taxed to the owners. [c2] Second is [c2b] {OAA|O A A}, [c4] the [c4b] other adjustments account, holding tax-exempt income and its related expenses. [c3] Third is [c3b] accumulated E&P from earlier C corporation years, which shareholders haven't paid tax on yet. [who] Let's follow [ti2] Polar Marine Inc., [p1] a boat shop that used to be a C corporation. On January 1, 2026, [p2] AAA is [p2b] $50,000, [p3] {OAA|O A A} is $4,000, [p4] and old accumulated E&P is [p4b] $30,000. [p5] Claire owns all the stock, with a beginning stock basis of [p5b] $80,000. [inc] First, check what increases [ti3] AAA versus {OAA|O A A}. [i1] [i1b] AAA takes [i2] ordinary business income [i3] plus taxable separately stated income, like capital gains. [i4] [i4b] {OAA|O A A} takes [i5] [i5b] tax-exempt income, like municipal bond interest, [i6] which never touches AAA. [dec] Next, check what decreases [ti4] AAA versus {OAA|O A A}. [r1] Losses and separately stated deductions, like Section 179 and charitable gifts, [r1b] reduce AAA. [r2] Nondeductible fines also [r2b] reduce AAA. [r3] Expenses tied to tax-exempt income [r3b] reduce {OAA|O A A}. [r4] And distributions reduce AAA, [r4b] but never below zero.
+Schedule {M-2|M two} keeps each kind of profit [ti1] in its own column. [c1] The first is the accumulated adjustments account, [c1b] or AAA. That's profit from the S years, and the owners [c1c] have already been taxed on it. [c2] Another is for accumulated earnings and profits, [c2b] or E&P. That's old profit, from before, when the company was a C corporation. The owners [c2c] haven't been taxed on it yet. [c0] There are [ti4] two more columns. [c3] The other adjustments account, [c3b] or {OAA|O A A}, is mostly for income that's [c3c] tax exempt. [c4] And one is for profit [c4b] from before 1983, so it's almost always empty. [wh] So [ti2] what goes where? [w1] The AAA gets [w2] the year's taxable income, like ordinary income, interest, and gains. [w3] It loses the year's losses and deductions. It loses [w3b] fines, too, even though nobody can deduct them. [w4] The {OAA|O A A} gets [w5] [w5b] tax-exempt income, [w6] less the costs that go with it. [w7] And the old E&P gets [w8] [w8b] nothing new, because that's only for C years. [li] Now the lines. The first five bring in [ti3] the whole year. [l1] Line 1 is [l1b] last year's line 8. [l2] Line 2 is ordinary income, from page 1, [l2b] line 22. [l3] Line 3 is other income, [l3b] from Schedule K. [l4] Line 4 is for a loss, [l4b] from that same line 22. [l5] And line 5 is other deductions and fines, [l5b] from Schedule K, too. [lz] The last three [ti6] take out the cash. [l6] On line 6, you [l6b] add up the first five. [l7] Line 7 is [l7b] what the owners were paid, [l8] and line 8 is [l8b] what's left.
 
-## A profitable year, line by line (profit)
+## A good year (good)
 
 ```screen
-# 2026: Polar Marine Inc.'s __@ti1 Schedule K income__
-doc Schedule K (Form 1120-S), 2026 ;; Income items
-- @k1 Line 1, ordinary business income | $60,000
-- @k2 Line 8a, net long-term capital gain | 10,000
-- (hl@k3b) @k3 Line 16a, tax-exempt interest | 6,000
---- @ded
-# 2026: deductions, fine, and __@ti1b cash out__
-doc Schedule K (Form 1120-S), 2026 ;; Deductions and distributions
-- @k4 Line 11, Section 179 deduction | (12,000)
-- @k5 Line 12a, cash charitable gifts | (4,000)
-- @k6 Line 16c, nondeductible fine | (4,000)
-- @k7 Line 16d, distributions to Claire | 70,000
---- @brg
-# Building AAA __@ti2 in a profit year__
-bridge h=420 $
-- @b1 (start) Jan 1 AAA | ((@b1b=black 50000))
-- @b2 Taxable // income | ((@b2b +70000))
-- @b3 Deductions // and fine | ((@b3b=black -20000))
-- @b4 Cash paid // out | ((@b4b=black -70000))
-- @b5 (total) Dec 31 AAA | ((@b5b* 30000))
-text @b6 Income and deductions go __@b6b* first__ in a net profit year
---- @sched
-# Both columns on __@ti3 Schedule M-2__ for 2026
-table Schedule M-2, 2026 | AAA | OAA
-- @m1 Beginning balance | $50,000 | $4,000
-- @m2 Ordinary income | 60,000 | 0
-- @m3 Other additions | 10,000 | __@m3b* 6,000__
-- @m4 Other reductions | __@m4b (20,000)__ | 0
-- @m5 Distributions | __@m5b (70,000)__ | 0
-- (total) @m6 Ending balance | ((@m6b* $30,000)) | __@m6c* $10,000__
---- @res
-# All $70,000 came out __@ti4 tax free__
-[left 38]
-image cash 1:1 w=460
+# Claire's company __@ti1 builds small boats__
+[left 40]
+image boat 1:1 w=520 | @cl Claire
 [right]
+big @p1 Polar Marine Inc.
 list plain
-- @x1 AAA before cash: __@x1b $100,000__
-- @x2 Entire $70,000 is __@x2b* tax free__
-- @x3 Old E&P stays untouched at __@x3b $30,000__
-- @x4 Claire's stock basis ends at __@x4b $66,000__
+- @p2 It was once __@p2b=yellow* a C corporation__
+- @p3 Now it is __@p3b* an S corporation__
+- @p4 Claire owns __@p4b all of the stock__, // and has plenty of stock basis
+--- @sk
+# 2026 was __@ti2 a good year__
+doc From Polar Marine Inc.'s 2026 return ;; Page 1 and Schedule K
+- @k1 Ordinary business income | ((@k1b 85,000))
+- @k2 Interest income | 3,000
+- @k3 (hl@k3b) Tax-exempt interest | 4,000
+- @k4 Section 179 deduction | (18,000)
+- @k5 Gifts to charity | (5,000)
+- @k6 A fine | (2,000)
+- @k7 Distributions to Claire | ((@k7b=black 60,000))
+--- @f0
+# First, the balance, and __@ti3 what the year added__
+table Schedule M-2, 2026 | AAA | Old E&P | OAA
+- @f1 1. Balance at the start | ((@f1b=black $36,000)) | @f1c ((@f1c=black $27,000)) | @f1d ((@f1d=black $2,000))
+- @f2 2. Ordinary income | __@f2b 85,000__ | |
+- @f3 3. Other additions | __@f3b 3,000__ | | @f4 __@f4b* 4,000__
+--- @h0
+# Then, __@ti6 what the year took away__
+eq @h1 $18,000 + $5,000 + $2,000 | @h2 = ((@h2b=black $25,000))
+table Schedule M-2, 2026 | AAA | Old E&P | OAA
+- @h3 Lines 1 to 3 | __@h3b $124,000__ | $27,000 | $6,000
+- @h4 5. Other reductions | __@h4b (25,000)__ | |
+- @f6 (total) 6. Lines 1 to 5 together | ((@f6b $99,000)) | @f7 $27,000 | @f7 __@f7b $6,000__
+--- @r0
+# Cash takes the columns __@ti4* in this order__
+stack max=132000 What Polar Marine Inc. could pay out, before the cash
+- @r1 green 99000 __@r1b $99,000__ ;; 1. The AAA: // tax free
+- @r2 dark 27000 __@r2b=yellow $27,000__ ;; 2. Old E&P: // a dividend
+- @r3 gray 6000 __@r3b $6,000__ ;; 3. OAA: // tax free
+text @r4 Claire took $60,000, so __@r4b* all of it came out of the AAA__
+--- @s0
+# Lines 7 and 8: __@ti5 take off the cash__
+table Schedule M-2, 2026 | AAA | Old E&P | OAA
+- @s1 6. Lines 1 to 5 together | $99,000 | $27,000 | $6,000
+- @s2 7. Distributions | ((@s2b=black (60,000))) | 0 | 0
+- @s3 (total) 8. Balance at the end | ((@s3b $39,000)) | @s4 __@s4b $27,000__ | @s5 __@s5b $6,000__
+text @s6 Next year starts __@s6b* with these three numbers__
 ```
 
-Here's Polar Marine's 2026 [ti1] Schedule K income. [k1] Ordinary income is $60,000, [k2] plus a $10,000 long-term capital gain. [k3] Line 16a shows [k3b] $6,000 of tax-exempt interest. [ded] Now check deductions and [ti1b] cash out. [k4] Section 179 is $12,000, [k5] cash charitable gifts are $4,000, [k6] line 16c has a $4,000 nondeductible fine, [k7] and line 16d reports $70,000 of distributions. [brg] Watch AAA move [ti2] in a profit year. [b1] Start at [b1b] $50,000. [b2] Add taxable income: $60,000 plus $10,000 is [b2b] $70,000, leaving out tax-exempt interest. [b3] Subtract deductions and the fine: [b3b] $20,000. That hits $100,000 before cash. [b6] Because non-distribution items net positive, income and deductions go [b6b] first. [b4] Then subtract the [b4b] $70,000 distribution, [b5] leaving [b5b] $30,000. [sched] On [ti3] Schedule {M-2|M two}, both columns roll forward together. [m1] AAA starts at $50,000 and {OAA|O A A} at $4,000. [m2] Ordinary income adds $60,000 to AAA. [m3] The capital gain adds $10,000 to AAA, while [m3b] $6,000 of tax-exempt interest lands in {OAA|O A A}. [m4] Other reductions take [m4b] $20,000 off AAA, [m5] and distributions take [m5b] $70,000. [m6] Ending AAA is [m6b] $30,000, and {OAA|O A A} is [m6c] $10,000. [res] For Claire, [x1] AAA stood at [x1b] $100,000, [x2] so all $70,000 came out [ti4] [x2b] tax free. [x3] Old E&P stayed at [x3b] $30,000, [x4] and her stock basis ended at [x4b] $66,000.
+Let's fill one in. [cl] This is Claire, and her company [ti1] builds small boats. [p1] It's Polar Marine. [p2] It was once [p2b] a C corporation, [p3] and now it's [p3b] an S corporation. [p4] Claire owns [p4b] all of the stock, and she has plenty of stock basis. [sk] 2026 was [ti2] a good year. [k1] Ordinary income was [k1b] $85,000. [k2] There was $3,000 of interest, [k3] and [k3b] $4,000 of tax-exempt interest. [k4] The company had a Section 179 deduction of $18,000, [k5] it gave $5,000 to charity, [k6] and it paid a fine of $2,000. [k7] And it paid Claire [k7b] $60,000. [f0] Leave the cash for last. We start with the balance, and [ti3] what the year added. [f1] On line 1, the AAA starts at [f1b] $36,000, the old E&P at [f1c] $27,000, and the {OAA|O A A} at [f1d] $2,000. [f2] Line 2 adds [f2b] $85,000 to the AAA. [f3] Line 3 adds the [f3b] $3,000 of interest. The tax-exempt interest is on line 3, too, [f4] but it goes [f4b] in the {OAA|O A A}. [h0] Then comes [ti6] what the year took away. [h1] That's the deduction, the gifts, and the fine, [h2] and together they're [h2b] $25,000. [h3] So far, the AAA has [h3b] $124,000. [h4] Line 5 takes off [h4b] the $25,000, [f6] and on line 6, the AAA is [f6b] $99,000. [f7] The E&P hasn't moved, and the {OAA|O A A} is [f7b] $6,000. [r0] Now the cash. It takes the columns [ti4] in this order. [r1] First comes the AAA, [r1b] $99,000, and that's tax free. [r2] Then the old E&P, [r2b] $27,000, and that's a dividend. [r3] The {OAA|O A A} is last, [r3b] with $6,000. [r4] Claire took $60,000, so [r4b] all of it came out of the AAA. [s0] So lines 7 and 8 only [ti5] take off the cash. [s1] From $99,000, [s2] take off [s2b] the $60,000. [s3] The AAA ends at [s3b] $39,000. [s4] The old E&P is [s4b] still $27,000, [s5] and the {OAA|O A A} [s5b] $6,000. [s6] Next year starts [s6b] with these three numbers.
 
-## A loss year with a distribution (loss)
+## A bad year (bad)
 
 ```screen
-# 2027: Polar Marine Inc. __@ti1=yellow hits a loss__
-[left 38]
-image ledger 1:1 w=480
+# In 2027, __@ti1=yellow it rains all summer__
+[left 40]
+image storm-or-sail 1:1 w=520
 [right]
-table Schedule K items for 2027 | Amount
-- @l1 Beginning AAA | $30,000
-- @l2 Ordinary business loss | __@l2b=yellow (65,000)__
-- @l3 Taxable interest income | 5,000
-- @l4 Tax-exempt interest (to OAA) | 4,000
-- @l5 Cash distribution to Claire | __@l5b 45,000__
---- @net
-# First test: net __@ti1b non-distribution items__
-eq @q1 $5,000 - $65,000 | @q2 = ((@q2b* -$60,000))
-list plain
-- @q3 Tax-exempt interest ($4,000) goes to __@q3b OAA__
-- @q4 Leave out the $45,000 distribution for this test
-- @q5 Result is a __@q5b=yellow* net negative adjustment__
---- @flip
-# A net negative adjustment __@ti2* flips the order__
-fork
-- @s1 Do losses and deductions // exceed __@s1b income__? | @s1n No > Adjust AAA first, // then distributions
-- @s2 (end) Measure AAA __@s2b* before the net loss__ // for the distribution
-text @s3 Distributions stop AAA __@s3b* at zero__, never below
---- @wf
-# The $45,000 pours down __@ti3 two layers__
+table Polar Marine Inc. in 2027 |
+- @a1 Ordinary business loss | ((@a1b=black (70,000)))
+- @a2 Interest income | 4,000
+- @a3 Distributions to Claire | ((@a3b=black 50,000))
+--- @t0
+# First, ask if the year __@ti2 added or took away__
 [left 38]
-image scorp-basis-waterfall 1:1 w=480
+image scale 1:1 w=460
 [right]
-stack max=45000 2027 distribution: $45,000
-- @w1 green 30000 __@w1b $30,000__ ;; 1. Out of AAA: // tax free
-- @w2 dark 15000 __@w2b=yellow* $15,000__ ;; 2. Out of E&P: // taxable dividend
-text @w3 Old E&P drops from $30,000 // to __@w3b $15,000__
---- @neg
-# Then the net loss drives AAA __@ti4=yellow* below zero__
-bridge h=420 $ min=-60000
-- @n1 (start) Jan 1 AAA | ((@n1b=black 30000))
-- @n2 Cash out // (stops at 0) | ((@n2b -30000))
-- @n3 Net loss // ($5k - $65k) | ((@n3b=black -60000))
-- @n4 (total) Dec 31 AAA | ((@n4b=black* -60000))
-text @n5 Only __@n5b* losses and deductions__ can make AAA negative
---- @trap
-# Watch the __@ti5=yellow two classic traps__
-table Ending 2027 AAA on Schedule M-2 | Amount
-- @t1 __@t1b Correct__ (cash capped at $30k, then -$60k) | ((@t1c* -$60,000))
-- @t2 Wrong: subtract whole $45k cash | __@t2b=yellow -$75,000__
-- @t3 Wrong: subtract -$60k loss first | __@t3b=yellow -$30,000__
+big @t9 For now, __@t9b leave out the cash__
+eq @t1 $4,000 | @t2 - $70,000 | @t3 = ((@t3b -$66,000))
+text @t4 The year took away: this is // __@t4b=yellow* a net negative adjustment__
+--- @to
+# That changes __@ti7 the order__
+buckets h=190
+- @t5 ![boat] In a good year
+  - @t5 1. Income and deductions
+  - @t6 2. __@t6b The cash__
+- @t7 ![storm-or-sail] In a year like this
+  - @t7 1. __@t7b* The cash__
+  - @t8 2. __@t8b The net loss__
+--- @u0
+# So where did Claire's __@ti3 $50,000__ come from?
+stack max=50000 The cash, in 2027
+- @u1 green 39000 __@u1b $39,000__ ;; The AAA: // tax free
+- @u2 dark 11000 __@u2b=yellow $11,000__ ;; Old E&P: // a dividend
+text @u3 Cash can take the AAA __@u3b* down to zero, and no further__
+--- @v0
+# A loss can take it __@ti4=yellow below zero__
+bridge h=420 $ min=-66000
+- @v1 (start) AAA at // the start | ((@v1b=black 39000))
+- @v2 Cash | -39000
+- @v3 The year's // net loss | -66000
+- @v4 (total) AAA at // the end | ((@v4b=black -66000))
+--- @x0
+# On the form, it __@ti5 looks a little strange__
+table Schedule M-2, 2027 | AAA | Old E&P
+- @x1 1. Balance at the start | $39,000 | $27,000
+- @x2 3. Other additions | 4,000 | 0
+- @x3 4. Loss | (70,000) | 0
+- @x4 (total) 6. Lines 1 to 5 together | ((@x4b=black -$27,000)) | $27,000
+- @x5 7. Distributions | ((@x5b=black (39,000))) | @x6 __@x6b=yellow (11,000)__
+- @x7 (total) 8. Balance at the end | ((@x7b -$66,000)) | @x8 __@x8b $16,000__
+--- @y0
+# The two parts go __@ti6 on different lines__
+cards h=230
+- @y1 ![cash] __@y1b* $39,000 from the AAA__ ;; Schedule K, __@y1c line 16d__, // and Claire's Schedule K-1
+- @y2 ![letter] __@y2b=yellow* $11,000 from old E&P__ ;; Schedule K, __@y2c line 17c__, // and a __@y2d Form 1099-DIV__
 ```
 
-In 2027, Polar Marine [ti1] hits a loss. [l1] Beginning AAA is $30,000. [l2] The shop posts a [l2b] $65,000 ordinary loss [l3] and $5,000 of taxable interest. [l4] Another $4,000 of tax-exempt interest lifts {OAA|O A A} to $14,000. [l5] And Polar Marine distributes [l5b] $45,000 cash to Claire. [net] First, test the [ti1b] non-distribution items. [q1] $5,000 minus $65,000 equals [q2] [q2b] negative $60,000. [q3] Tax-exempt interest goes to [q3b] {OAA|O A A}, [q4] and cash waits, [q5] giving a [q5b] net negative adjustment. [flip] That net negative adjustment [ti2] flips the order. [s1] Do losses and deductions exceed [s1b] income? [s1n] If not, adjust AAA before distributions. [s2] When losses win, measure AAA [s2b] before the net loss for the distribution. [s3] And distributions stop AAA [s3b] at zero, never below. [wf] Watch Claire's $45,000 pour down [ti3] two layers. [w1] First, [w1b] $30,000 comes from beginning AAA, tax free, taking AAA to zero. [w2] The next [w2b] $15,000 spills into old E&P as a taxable dividend, [w3] dropping E&P to [w3b] $15,000. [neg] Now subtract the net loss. [n1] AAA started at [n1b] $30,000. [n2] Cash took off [n2b] $30,000 and stopped at zero. [n3] Then the [n3b] $60,000 net loss drives AAA [ti4] below zero, [n4] ending at [n4b] negative $60,000. [n5] Only [n5b] losses and deductions can take AAA negative. [trap] Watch the [ti5] two classic traps. [t1] [t1b] Done right, AAA ends at [t1c] negative $60,000. [t2] Taking off all $45,000 of cash wrongly hits [t2b] negative $75,000. [t3] Taking the loss first wrongly stops at [t3b] negative $30,000 and makes all $45,000 a dividend.
+In 2027, [ti1] it rains all summer. [a1] Polar Marine loses [a1b] $70,000. [a2] It has $4,000 of interest. [a3] And it still pays Claire [a3b] $50,000. [t0] Before you fill anything in, ask if the year [ti2] added something, or took something away. [t9] For now, [t9b] leave out the cash. [t1] $4,000 of income, [t2] less the $70,000 loss, [t3] is minus [t3b] $66,000. [t4] So the year took away. That's called [t4b] a net negative adjustment. [to] And it changes [ti7] the order. [t5] In a good year, income and deductions go first, [t6] and [t6b] then the cash. [t7] In a year like this, [t7b] the cash goes first, [t8] and the net loss [t8b] comes after it. [u0] So where did Claire's [ti3] $50,000 come from? [u1] The AAA started at [u1b] $39,000, so that much is tax free. [u2] The other [u2b] $11,000 comes from the old E&P, and it's a dividend. [u3] Cash can take the AAA [u3b] down to zero, and no further. [v0] But a loss can take it [ti4] below zero. [v1] The AAA starts at [v1b] $39,000. [v2] The cash takes all of it. [v3] Then the $66,000 comes off, [v4] and it ends at [v4b] minus $66,000. [x0] On the form, this [ti5] looks a little strange. [x1] Line 1 says $39,000. [x2] Line 3 adds $4,000, [x3] line 4 takes off $70,000, [x4] and line 6 is already at [x4b] minus $27,000. [x5] But line 7 still takes [x5b] $39,000 from the AAA, because the cash is measured before the loss. [x6] The other [x6b] $11,000 is in the E&P column. [x7] So line 8 is [x7b] minus $66,000, [x8] and there's [x8b] $16,000 of old E&P left. [y0] The two parts of the cash are also reported [ti6] on different lines. [y1] The [y1b] $39,000 goes on Schedule K, [y1c] line 16d, and on Claire's K-1. [y2] The [y2b] $11,000 dividend goes on [y2c] line 17c. It isn't on her K-1 at all. She gets [y2d] a Form {1099-DIV|ten ninety-nine DIV} for it.
 
-## Climbing out of negative AAA (climb)
+## Climbing back above zero (later)
 
 ```screen
-# 2028: Polar Marine Inc. earns __@ti1 $40,000__
+# In 2028, a good year is __@ti1=yellow not enough__
 [left 38]
-image calendar 1:1 w=480
+image ladder 1:1 w=460
 [right]
-big @c1 It recovers, and pays // Claire __@c1b $10,000__
-list plain
-- @c2 Beginning AAA: __@c2b=yellow -$60,000__
-- @c3 Plus 2028 ordinary income: __@c3b +$40,000__
-- @c4 AAA before cash: __@c4b=yellow* -$20,000__
---- @hole
-# Positive AAA stays __@ti2=yellow at zero__
-columns h=370 $
-- (legend) green Positive AAA available for distributions
-- @g1 End of // 2026 | ((@g1b=black 30000))
-- @g2 End of // 2027 | ((@g2b=black 0))
-- @g3 After 2028 // income | ((@g3b=black 0))
-text @g4 AAA sits at __@g4b=yellow* -$20,000__, so $0 can come from AAA
---- @div
-# So the $10,000 cash is __@ti3=yellow* a dividend__
-[left 38]
-image old-chest 1:1 w=480
-[right]
-table 2028 distribution: $10,000 | Result
-- @d1 Out of AAA (-$20,000 balance) | __@d1b=yellow $0__
-- @d2 Out of old E&P ($15,000 left) | ((@d2b* $10,000))
-- (total) @d3 Remaining old E&P | __@d3b $5,000__
-text @d4 Profits must __@d4b* fill the hole__ // before AAA turns positive again
+table The AAA in 2028 |
+- @b1 At the start | -$66,000
+- @b2 The year's income | 50,000
+- @b3 (total) Before any cash | ((@b3b=black -$16,000))
+text @b4 Claire takes $10,000: // all of it is __@b4b=yellow* a dividend__, from old E&P
+--- @e0
+# The profit has to __@ti2* fill the hole first__
+bridge h=420 $ min=-66000
+- @e1 (start) AAA at the // end of 2027 | ((@e1b=black -66000))
+- @e2 Income // in 2028 | 50000
+- @e3 Income // in 2029 | 30000
+- @e4 (total) AAA at the // end of 2029 | ((@e4b 14000))
 ```
 
-Now see why negative AAA matters next year. [c1] In 2028, Polar Marine earns [ti1] $40,000 and distributes [c1b] $10,000 to Claire. Is it tax free? Check AAA. [c2] Beginning AAA is [c2b] negative $60,000. [c3] Add [c3b] $40,000 of 2028 profit. [c4] Before cash, AAA is still [c4b] negative $20,000. [hole] Look at positive AAA available for distributions. [g1] End of 2026: [g1b] $30,000. [g2] End of 2027: [g2b] zero. [g3] Even after earning $40,000 in 2028, positive room stays [ti2] [g3b] at zero [g4] because AAA sits at [g4b] negative $20,000. [div] So [d1] [d1b] zero comes from AAA. [d2] All [d2b] $10,000 comes from old E&P, making it [ti3] a dividend, [d3] leaving [d3b] $5,000 of E&P. [d4] Future S profits must [d4b] fill that hole before tax-free AAA returns.
+What does a negative AAA do to Claire? 2028 is a good year, [ti1] but not good enough. [b1] The AAA starts at minus $66,000. [b2] The company earns $50,000, [b3] and the AAA is still at [b3b] minus $16,000. [b4] So if Claire takes out $10,000, none of it can come from the AAA. It's [b4b] a dividend, from the old E&P. [e0] New profit has to [ti2] fill the hole first. [e1] It was [e1b] $66,000 deep. [e2] 2028 fills $50,000 of it. [e3] Say that 2029 brings another $30,000. [e4] Then the AAA is at [e4b] $14,000, and that much can come out tax free again.
 
-## AAA vs. stock and debt basis (basis)
-
-```screen
-# AAA and stock basis __@ti1 move differently__
-table Feature | AAA | Stock basis
-- @a1 Who tracks it? | __@a1b The corporation__ | __@a1c The shareholder__
-- @a2 Tax-exempt income | __@a2b=yellow* No effect__ | __@a2c* Increases__
-- @a3 Losses and deductions | __@a3b=yellow* Can go negative__ | __@a3c* Stops at zero__
-- @a4 Dividends out of E&P | No effect | __@a4b* No effect__
---- @claire
-# Claire's 2027 stock basis __@ti2 before the loss__
-table Claire's stock basis in 2027 | Amount
-- @b1 Beginning stock basis | $66,000
-- @b2 + Interest ($5k taxable + $4k tax-exempt) | 9,000
-- @b3 - AAA distribution ($15k dividend ignored) | __@b3b (30,000)__
-- (total) @b4 Basis before the $65,000 loss | ((@b4b* $45,000))
---- @closs
-# Only $45,000 of the $65,000 loss __@ti2b fits__
-stack max=65000 Claire's 2027 ordinary loss: $65,000
-- @l1 green 45000 __@l1b $45,000__ ;; Deducted (stock basis hits $0)
-- @l2 (hatch) 20000 __@l2b=yellow* $20,000__ ;; Suspended without debt basis
-text @l3 Stock basis __@l3b* stops at zero__, unlike AAA
---- @tanks
-# How __@ti3 debt basis__ rescues Claire's loss
-[left 38]
-image basis-two-way-tanks 1:1 w=480
-[right]
-list plain
-- @t1 Say Claire lent Polar Marine Inc. // __@t1b $20,000 directly__
-- @t2 Losses drain __@t2b* stock first__, // then __@t2c* debt basis__
-- @t3 Future net increases refill // __@t3b* debt basis first__
---- @nolift
-# What debt basis __@ti3b=yellow* never__ does
-[left 38]
-image locked-fund 1:1 w=480
-[right]
-list plain
-- @u1 Debt basis __@u1b=yellow* never__ makes // cash distributions tax free
-- @u2 Only __@u2b AAA and stock basis__ // shield cash
-- @u3 Debt basis never appears on // __@u3b Schedule M-2__
-```
-
-Never mix up corporate AAA with shareholder basis; they [ti1] move differently. [a1] AAA is [a1b] the corporation's account, while stock basis is [a1c] the shareholder's. [a2] Tax-exempt income has [a2b] no effect on AAA, yet [a2c] increases stock basis. [a3] Losses [a3b] can drive AAA negative, while stock basis [a3c] stops at zero. [a4] And E&P dividends have [a4b] no effect on stock basis. [claire] Trace Claire's 2027 stock basis [ti2] before the loss. [b1] Start at $66,000. [b2] Add $5,000 taxable plus $4,000 tax-exempt interest to reach $75,000. [b3] Subtract only the [b3b] $30,000 AAA distribution, ignoring the $15,000 dividend. [b4] That leaves [b4b] $45,000 before the loss. [closs] So only $45,000 of her $65,000 loss [ti2b] fits. [l1] Claire deducts [l1b] $45,000, taking stock basis to zero. [l2] The other [l2b] $20,000 suspends without debt basis, [l3] because stock basis [l3b] stops at zero. [tanks] That's how [ti3] debt basis helps. [t1] If Claire lent Polar Marine [t1b] $20,000 directly, [t2] losses drain [t2b] stock first, then [t2c] debt basis, letting her deduct the last $20,000. [t3] Later net increases refill [t3b] debt basis first. [nolift] Still, know what debt basis [ti3b] never does. [u1] It [u1b] never makes cash distributions tax free. [u2] Only [u2b] AAA and stock basis shield cash, [u3] and debt basis never appears on [u3b] Schedule {M-2|M two}.
-
-## Reviewing Schedule M-2 on a draft return (review)
+## Check a draft (draft)
 
 ```screen
-# A reviewer ties __@ti1 Schedule M-2 to Schedule K__
+# Mistake 1: __@ti1=yellow the wrong column__
 [left 38]
 image marked-return 1:1 w=480
 [right]
-list numbers
-- @v1 Match ordinary and separately // stated items to __@v1b Schedule K__
-- @v2 Confirm tax-exempt interest went // to __@v2b* OAA, not AAA__
-- @v3 Tie distributions to // __@v3b* Schedule K, line 16d__
---- @err
-# A draft puts two items __@ti2=yellow on page 1__
-[left 38]
-image fine-notice 1:1 w=480
-[right]
-big @e1 Draft Form 1120-S wrongly // deducted on page 1:
-list plain
-- @e2 __@e2b=yellow $20,000__ charitable gift
-- @e3 __@e3b=yellow $6,000__ IRS fine
-- @e4 Fixing both raises page 1 by __@e4b +$26,000__
---- @same
-# Moving them off page 1 __@ti2b changes AAA by $0__
-table Fix to draft Form 1120-S | Effect
-- @s1 Move $20,000 gift to Schedule K, line 12a | Page 1 +$20k; __@s1b AAA $0__
-- @s2 Move $6,000 fine to Schedule K, line 16c | Page 1 +$6k; __@s2b AAA $0__
-- (total) @s3 Net change to ending AAA | ((@s3b* $0))
-text @s4 Both items __@s4b* already reduce AAA__ either way
---- @noep
-# What if the company __@ti3 never had C years__?
-[left 38]
-image tax-return 1:1 w=480
-[right]
-list plain
-- @n1 Still rolls forward AAA on // __@n1b Schedule M-2__
-- @n2 With __@n2b no accumulated E&P__, // skip the dividend layer
-- @n3 Tax free up to __@n3b* stock basis__; // excess is __@n3c capital gain__
---- @chk
-# Four checks before __@ti4 signing off__
-svg h=370
-<trail y="175" stops="q1 160, q2 580, q3 1000, q4 1420" />
-<g data-at="q1"><icon name="link" x="160" y="45" size="78" /><text x="160" y="245" text-anchor="middle" font-weight="500" hl="q1b">1. Tie to K</text><text class="ax" x="160" y="293" text-anchor="middle">Income, deductions,</text><text class="ax" x="160" y="337" text-anchor="middle">and line 16d</text></g>
-<g data-at="q2"><icon name="ban" x="580" y="45" size="78" /><text x="580" y="245" text-anchor="middle" font-weight="500" hl="q2b">2. OAA check</text><text class="ax" x="580" y="293" text-anchor="middle">Keep tax-exempt</text><text class="ax" x="580" y="337" text-anchor="middle">out of AAA</text></g>
-<g data-at="q3"><icon name="trending-down" x="1000" y="45" size="78" /><text x="1000" y="245" text-anchor="middle" font-weight="500" hl="q3b">3. Loss order</text><text class="ax" x="1000" y="293" text-anchor="middle">Cash first in a</text><text class="ax" x="1000" y="337" text-anchor="middle">net loss year</text></g>
-<g data-at="q4"><icon name="shield-check" x="1420" y="45" size="78" /><text x="1420" y="245" text-anchor="middle" font-weight="500" hl="q4b">4. Floor check</text><text class="ax" x="1420" y="293" text-anchor="middle">Cash never pushes</text><text class="ax" x="1420" y="337" text-anchor="middle">AAA below zero</text></g>
+table Polar Marine Inc.'s AAA, 2026 |
+- @g1 The right balance | $39,000
+- @g2 Tax-exempt interest, put in the AAA | __@g2b=yellow 4,000__
+- @g3 (total) The draft's balance | ((@g3b=black $43,000))
+text @g4 The next dividend will look __@g4b=yellow* $4,000 too small__
+--- @m0
+# Mistake 2: __@ti2=yellow the wrong order__, in 2027
+table What the draft did | Ending AAA | Dividend
+- @m1 Right: the cash first, then the net loss | ((@m1b -$66,000)) | @m1c ((@m1c $11,000))
+- @m2 Wrong: all $50,000 of cash out of the AAA | @m2b __@m2b=yellow -$77,000__ | @m2c __@m2c=yellow 0__
+- @m3 Wrong: the net loss first, then the cash | @m3b __@m3b=yellow -$27,000__ | @m3c __@m3c=yellow $27,000__
+--- @n0
+# Is it a mistake __@ti3 in the AAA__ at all?
+table The $5,000 gift, in 2026 | On page 1 | On Schedule K
+- @n1 2. Ordinary income | __@n1b=yellow $80,000__ | @n1c __@n1c $85,000__
+- @n2 3. Other additions | 3,000 | 3,000
+- @n3 5. Other reductions | @n3b __@n3b=yellow (20,000)__ | @n3c __@n3c (25,000)__
+- @n4 (total) What the AAA gains | @n4b ((@n4b=black $63,000)) | @n4c ((@n4c=black $63,000))
+text @n5 The gift was on the wrong page, and __@n5b* the AAA was still right__
 ```
 
-When reviewing a draft Form 1120-S, tie [ti1] Schedule {M-2|M two} straight to Schedule K. [v1] Match ordinary income, separately stated items, and nondeductible expenses to [v1b] Schedule K. [v2] Verify tax-exempt interest landed in [v2b] {OAA|O A A}, not AAA. [v3] And tie distributions to [v3b] Schedule K, line 16d. [err] Watch this classic review trap: [e1] a draft puts two items [ti2] on page 1. [e2] A [e2b] $20,000 charitable gift [e3] and a [e3b] $6,000 IRS fine. [e4] Fixing both raises ordinary income by [e4b] $26,000. [same] Yet moving them off page 1 [ti2b] changes AAA by zero! [s1] Moving the gift changes AAA by [s1b] zero. [s2] Moving the fine changes AAA by [s2b] zero. [s3] Net change: [s3b] zero, [s4] because both items [s4b] already reduce AAA either way. [noep] And if the company [ti3] never had C years? [n1] It still rolls AAA forward on [n1b] Schedule {M-2|M two}. [n2] With [n2b] no accumulated E&P, skip the dividend layer: [n3] cash is tax free up to [n3b] stock basis, and excess is [n3c] capital gain. [chk] Run four checks before [ti4] signing off: [q1] [q1b] tie to Schedule K, [q2] [q2b] keep tax-exempt income in {OAA|O A A}, [q3] [q3b] put cash first in a net loss year, [q4] and [q4b] never let cash drive AAA below zero.
+Now you can check somebody else's draft. The first mistake is [ti1] the wrong column. [g1] At the end of 2026, the right balance is $39,000. [g2] This draft put [g2b] the tax-exempt interest in the AAA, [g3] so it says [g3b] $43,000. [g4] When the cash reaches the old E&P, the dividend will look [g4b] $4,000 too small. [m0] The second mistake is [ti2] the wrong order, in a year with a loss. [m1] Done right, 2027 ends at [m1b] minus $66,000, with a dividend of [m1c] $11,000. [m2] Take all $50,000 of cash out of the AAA, and it ends at [m2b] minus $77,000, with [m2c] no dividend at all. [m3] Take the loss first, and the AAA has nothing left to pay out. It ends at [m3b] minus $27,000, and the dividend is [m3c] $27,000, all of the old E&P. [n0] And sometimes, the AAA [ti3] isn't wrong at all. Say that the $5,000 gift was deducted on page 1. It belongs on Schedule K, [n1] so ordinary income goes from [n1b] $80,000 to [n1c] $85,000. [n2] Line 3 is the same. [n3] Line 5 goes from [n3b] $20,000 [n3c] to $25,000. [n4] So the AAA gains [n4b] $63,000 [n4c] both ways. [n5] The gift was on the wrong page, and [n5b] the AAA was still right.
 
-## All of it on one screen (recap)
+## Who needs it? (who)
 
 ```screen
-# Schedule M-2 and AAA on one screen
-recap
-- @r1 :layers: Three M-2 buckets | __@r1b* AAA__ (taxed S), __@r1c* OAA__ (exempt), __@r1d* E&P__ (old C)
-- @r2 :ban: Tax-exempt income | Goes to __@r2b* OAA__ and basis; __@r2c=yellow* never AAA__
-- @r3 :trending-down: Net loss year | __@r3b* Cash first__ (stops at 0), then __@r3c=yellow* net loss__
-- @r4 :alert-triangle: Negative AAA | Losses push AAA __@r4b=yellow* below zero__; profits refill it
-- @r5 :wallet: Distribution layers | AAA (__@r5b* tax free__), old E&P (__@r5c=yellow* dividend__), then basis
-- @r6 :check-circle: Schedule K tie-out | Moving gifts or fines off page 1: __@r6b* $0__ AAA change
+# The AAA is __@ti1=yellow not Claire's stock basis__
+table | The AAA | Her stock basis
+- @o1 Who keeps it | __@o1b The company__, // on Schedule M-2 | @o1c __@o1c Claire__, // on Form 7203
+- @o2 Tax-exempt income | __@o2b=yellow Left out__ | @o2c __@o2c Added__
+- @o3 Below zero | __@o3b=yellow Yes, after losses__ | @o3c __@o3c Never__
+--- @z0
+# What if it was __@ti2 never a C corporation__?
+[left 38]
+image company-handover-deal 1:1 w=480
+[right]
+list plain
+- @z1 No old E&P, so __@z1b* no dividend__
+- @z2 Cash is tax free __@z2b up to stock basis__, // and a capital gain after that
+- @z3 The IRS still recommends // __@z3b* keeping the AAA__
+- @z4 It may __@z4b join a company__ that has old E&P
 ```
 
-Here's Schedule {M-2|M two} on one screen. [r1] Keep the three buckets apart: [r1b] AAA for taxed S profit, [r1c] {OAA|O A A} for tax-exempt items, and [r1d] E&P for old C years. [r2] Tax-exempt income goes to [r2b] {OAA|O A A} and basis, [r2c] never AAA. [r3] In a net loss year, take [r3b] cash first down to zero, then subtract the [r3c] net loss. [r4] Losses push AAA [r4b] below zero, and future profits must refill it. [r5] With old E&P, cash hits AAA [r5b] tax free first, then old E&P as a [r5c] dividend, then remaining basis. [r6] And moving gifts or fines off page 1 gives [r6b] zero AAA change.
+Last, don't mix up the AAA with [ti1] Claire's stock basis. [o1] [o1b] The company keeps the AAA, on Schedule {M-2|M two}. [o1c] Claire keeps her basis, on Form 7203. [o2] Tax-exempt income is [o2b] left out of the AAA, and it's [o2c] added to her basis. [o3] And losses can take the AAA [o3b] below zero, but never [o3c] her basis. [z0] And what if the company was [ti2] never a C corporation? [z1] Then there's no old E&P, so [z1b] no cash is a dividend. [z2] It's tax free [z2b] up to stock basis, and a capital gain after that. [z3] But the IRS still recommends [z3b] keeping the AAA. [z4] One day, the company may [z4b] join with another one that does have old E&P, and then the count will matter.
+
+## The schedule on one screen (recap)
+
+```screen
+# __@ti1 Schedule M-2__, from top to bottom
+recap
+- @j1 :columns-3: Three counts | __@j1b* AAA__, __@j1c old E&P__, and __@j1d OAA__
+- @j2 :ban: Tax-exempt income | In the OAA, __@j2b=yellow* never in the AAA__
+- @j3 :sun: A good year | The year's items first, __@j3b* then the cash__
+- @j4 :cloud-rain: A net loss | __@j4b* The cash first__, then the loss
+- @j5 :arrow-down-to-line: Below zero | __@j5b A loss__ can, and __@j5c=yellow* cash cannot__
+- @j6 :mail: Cash from old E&P | __@j6b* A dividend__, on Form 1099-DIV
+```
+
+So here's [ti1] Schedule {M-2|M two}, from top to bottom. [j1] It keeps three counts apart: [j1b] the AAA, [j1c] the old E&P, and [j1d] the {OAA|O A A}. [j2] Tax-exempt income goes in the {OAA|O A A}, [j2b] and never in the AAA. [j3] In a good year, the year's items go in first, [j3b] and then the cash comes out. [j4] In a year with a net loss, [j4b] the cash goes first. [j5] So [j5b] a loss can take the AAA below zero, and [j5c] cash can't. [j6] And cash from the old E&P is [j6b] a dividend, on its own form.
 
 ## Where to go next (outro)
 
-[links] Check whether non-distribution items net positive or negative first, and Schedule {M-2|M two} falls right into place. [next] In the next video, we turn to tax-exempt organizations: the different types under Section 501(c), who each one serves, and which gifts are deductible.
+[links] So before you fill in line 7, ask if the year added something or took it away. That tells you whether the cash goes last or first. [next] In the next video, we'll leave S corporations, and meet organizations that usually don't pay income tax at all. We'll see who each kind is for, and which gifts a giver can deduct. [date] See you on the water.

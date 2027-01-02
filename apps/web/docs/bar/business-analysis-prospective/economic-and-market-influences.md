@@ -259,6 +259,25 @@ The average quantity is (11,250 + 8,750) ÷ 2 = 10,000 jackets, and the average 
 
 </MultipleChoice>
 
+#### Using Elasticity to Choose a Price {/* #using-elasticity-to-choose-a-price */}
+
+Elasticity is most useful before a price changes, because it turns a planned price into an expected quantity.
+
+**Example (Grizzly Inc.):** Grizzly Inc. sells 1,000 tickets to its sunset cruise at \$50 each, and the demand for them has an elasticity of -1.5. Suppose it cuts the price to \$45:
+
+- **Change in price:** -\$5 ÷ \$50 = -10%
+- **Change in quantity:** -10% × -1.5 = +15%, or 1,150 tickets
+- **Revenue:** 1,150 × \$45 = **\$51,750**, which is \$1,750 more than \$50,000
+
+Demand is elastic, so the lower price raises revenue. That does not mean it raises profit, because the extra passengers cost something to serve. At \$8 of variable cost each, the 150 extra passengers cost \$1,200, and profit rises by only \$550. At \$12 each, they cost \$1,800, and profit falls by \$50 even though revenue rose.
+
+What makes demand elastic or inelastic? Four things usually decide it:
+
+- **Substitutes.** The more close substitutes buyers have, the more elastic the demand. This matters most.
+- **Necessity.** Demand for what people cannot do without, such as a commuter's only way to work, is less elastic than demand for a treat.
+- **Share of the budget.** Buyers notice a 10% increase in rent more than a 10% increase in the price of salt.
+- **Time.** Buyers need time to find alternatives, so demand is usually more elastic in the long run than in the short run.
+
 ### Cross-Price and Income Elasticity {/* #cross-price-and-income-elasticity */}
 
 Two related measures look at other influences on demand. **Cross-price elasticity** measures how demand for one good responds to a change in the price of another:
@@ -269,7 +288,9 @@ $$
 
 <Picture name="software-box" />
 
-A **positive** value means the goods are **substitutes** (for example, competing software products): when B gets more expensive, buyers switch to A. A **negative** value means they are **complements** (for example, printers and ink cartridges): when B gets more expensive, buyers want less of both.
+A **positive** value means the goods are **substitutes** (for example, competing software products): when B gets more expensive, buyers switch to A. A **negative** value means they are **complements** (for example, printers and ink cartridges): when B gets more expensive, buyers want less of both. A value near zero means that the two are unrelated.
+
+**Example (Grizzly Inc.):** When the toll on a nearby bridge rises 10%, the number of people who ride Grizzly's ferry rises 5%. The cross-price elasticity is 5% ÷ 10% = +0.5, so the bridge and the ferry are substitutes. When the price of parking at the ferry dock rises 20%, the number of riders falls 4%. That is -4% ÷ 20% = -0.2, so parking and the ferry are complements. Unlike price elasticity, this measure keeps its sign, because the sign is what you want to know.
 
 **Income elasticity** measures how demand responds to changes in buyers' income. A positive value marks a **normal good**, which people buy more of as they earn more. A negative value marks an **inferior good**, which people buy less of as their income rises.
 
@@ -372,7 +393,7 @@ $$
 (1 + \text{Nominal Rate}) = (1 + \text{Real Rate}) \times (1 + \text{Inflation Rate})
 $$
 
-**Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%.
+**Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%. The division does for a rate what the price index does for a price: \$100 in the bond becomes \$107 in a year, but those dollars buy only what \$107 ÷ 1.03 = \$103.88 buys today.
 
 <MultipleChoice id="MCQ-BAR-00428">
 
@@ -413,7 +434,7 @@ stack max=10.24 The nominal rate Kodiak needs: 10.24%
 
 **Example (Polar Inc.):** Polar Inc. has a \$500,000 fixed-rate loan at 5% with three years remaining. If inflation runs at 4% a year, the loan's real cost is only about 1% (5% - 4%), so inflation is shrinking Polar's debt burden in real terms.
 
-To project a future expense, grow today's cost at the expected inflation rate. A \$200,000 annual maintenance contract that rises with 3% inflation will cost about \$200,000 × 1.03 × 1.03 × 1.03 = \$218,545 in three years.
+To project a future expense, grow today's cost at the expected inflation rate. A \$200,000 annual maintenance contract that rises with 3% inflation will cost about \$200,000 × 1.03 × 1.03 × 1.03 = \$218,545 in three years. Three years at 3% is a little more than 9%, because each increase is on top of the ones before it. If inflation turns out to be 4%, the contract will cost \$224,973, so a budget that assumed 3% runs over by \$6,428.
 
 **Deflation** (falling prices) has the opposite effect. It raises the real burden of debt, and it can feed on itself: buyers delay purchases while they expect lower prices, which reduces demand further.
 
@@ -485,6 +506,8 @@ stack max=2900000 Owed in fixed dollars: $2,900,000
 <Picture name="bond" />
 
 Interest rates touch almost every financial decision. When rates rise, borrowing costs more, the present value of future cash flows falls, and bond prices fall. When rates fall, the reverse happens.
+
+Expected inflation is one reason that rates rise. Lenders want a real return on top of the inflation they expect, so if they want 3% and now expect inflation of 4% rather than 3%, a new bond has to pay about 7% rather than 6%. A bond that was issued at 6% keeps paying 6%. Its payments cannot change, so its price falls until they earn a buyer the 7% available elsewhere.
 
 Bond prices move **inversely** to interest rates, and **duration** measures how strongly. Duration is the weighted-average time to receive a bond's cash flows, and it serves as a rule of thumb for price sensitivity:
 
@@ -658,6 +681,8 @@ A **forward contract** fixes an exchange rate today for an exchange on a future 
 - **With the hedge,** Grizzly receives 500,000 × \$1.08 = **\$540,000** however the euro moves.
 
 The forward protects \$20,000 in this scenario. The trade-off is that if the euro had strengthened, Grizzly would have given up the gain. A hedge buys certainty, not profit.
+
+The direction of the forward follows the direction of the exposure. A company that will receive euros sells them forward, as Grizzly does. One that will owe euros, such as an importer with a payable in euros, buys them forward, because it is hurt when the euro gets stronger.
 
 ```drawing
 id: FIG-BAR-00089
@@ -871,6 +896,31 @@ table | Amount
 
 </MultipleChoice>
 
+#### When Only Part of the Order Fits {/* #when-only-part-of-the-order-fits */}
+
+Capacity is often somewhere in between. Suppose Bear Co. has room for 15,000 of the 20,000 notebooks. Those 15,000 displace nothing, but the other 5,000 push out regular sales that would each have earned a contribution margin of \$4.
+
+| | Amount |
+|---|---:|
+| Gain with room for the whole order: 20,000 × (\$7.50 - \$6.00) | \$30,000 |
+| Contribution margin given up: 5,000 × \$4.00 | (\$20,000) |
+| **Increase in operating income** | **\$10,000** |
+
+Bear should accept. Spread over the order, the lost margin comes to \$1 a notebook (\$20,000 ÷ 20,000), so the minimum price is \$7, between the \$6 it needs with idle capacity and the \$10 it needs when the plant is full.
+
+```drawing
+id: FIG-BAR-01487
+# The fuller the plant, the higher the minimum price
+text: The minimum price of a notebook in Bear Co.'s special order of 20,000. With room for all of them, it is $6. With room for 15,000, it is $7. With a full plant, it is $10. The offer of $7.50 beats the first two and not the third.
+columns h=380 $
+- green Room for // all 20,000 | 6
+- green Room for // 15,000 | 7
+- gray A full // plant | 10
+small The offer is $7.50 a notebook
+```
+
+Two questions remain that the computation does not answer. Regular customers may hear about the low price and ask for it too, which would cost far more than one order earns. And the order has to be a one-time event: fixed overhead is irrelevant to a single order, but over the long run, prices have to cover it.
+
 ---
 
 ## Market Influences on Business Strategy {/* #market-influences-on-business-strategy */}
@@ -914,6 +964,12 @@ timeline 0..2
 
 </MultipleChoice>
 
+#### What a Second Supplier Is Worth {/* #what-a-second-supplier-is-worth */}
+
+The choice between one supplier and two can be put in dollars. Suppose Kodiak Chocolate Co. buys all of its cocoa from one farm. Each year there is a 10% chance that a storm stops the supply, which would cost Kodiak \$600,000 in lost margin. The expected loss is 10% × \$600,000 = \$60,000 a year. Splitting the purchases between farms in two countries would add \$40,000 a year to the cost of cocoa, and one storm could no longer stop both. Paying the \$40,000 is worth it, because it is less than the \$60,000 it avoids.
+
+Kodiak could also acquire its supplier (backward integration). That secures the cocoa, but it ties up capital, and Kodiak then bears the farm's own risks, the same storm among them. Owning one source does not reduce the concentration.
+
 ### Porter's Five Forces {/* #porters-five-forces */}
 
 Michael Porter's framework explains why some industries are more profitable than others. Profitability depends on five forces:
@@ -944,6 +1000,20 @@ Kodiak Partners makes cleaning products that are sold under retailers' own brand
 Buyer power is high when a few customers buy a large share of an industry's output and can switch sellers at little cost. Three retailers taking 85% of Kodiak's output, each able to move its business easily, can demand lower prices, and Kodiak has little choice but to accept them. Its many suppliers, by contrast, have little power over it.
 
 </MultipleChoice>
+
+#### Telling the Forces Apart {/* #telling-the-forces-apart */}
+
+An exam question usually describes a situation and asks which force is at work. Here is how each one might sound at a chocolate maker:
+
+| What management says | Force |
+|---|---|
+| "One grocery chain buys most of our bars." | Bargaining power of buyers |
+| "Only one country grows this kind of cocoa." | Bargaining power of suppliers |
+| "People give flowers now instead of chocolate." | Threat of substitutes |
+| "Anyone with a kitchen can start a chocolate brand." | Threat of new entrants |
+| "The other big brands cut their prices again." | Competitive rivalry |
+
+Buyer power and substitutes are the easiest two to confuse. If the grocery chain can switch to another company's chocolate, it has buyer power, because the product is the same and only the seller changes. If shoppers switch to flowers, that is a substitute: a different product that meets the same need.
 
 ---
 
@@ -1013,6 +1083,48 @@ An EBITDA multiple values the business before any financing, so it gives enterpr
 
 </MultipleChoice>
 
+#### Checking a Multiple with Cash Flows {/* #checking-a-multiple-with-cash-flows */}
+
+A multiple is only as good as the companies it came from, so a buyer usually checks it with a discounted cash flow.
+
+**Example (Polar Inc.):** Polar Inc. is thinking about buying a competitor, Sun Bear Sporting, whose EBITDA is \$2,000,000. Similar companies sell for 6 times EBITDA, which makes the enterprise value \$12,000,000. Polar also expects Sun Bear to bring in free cash flow of \$1,200,000 a year for as long as it is in business, and it discounts at 10%:
+
+| Free Cash Flow | Future Amount | Present Value |
+|---|---:|---:|
+| Years 1 to 3 | \$1,200,000 a year | \$2,984,222 |
+| Terminal value, at the end of Year 3 | \$1,200,000 ÷ 10% = \$12,000,000 | \$9,015,778 |
+| **Enterprise value** | | **\$12,000,000** |
+
+The terminal value is what the later years are worth at the end of Year 3, so it is discounted for three years, just like the cash flow of Year 3. It is also 75% of the answer. If Polar expected only \$900,000 a year after Year 3, the enterprise value would fall to about \$9,746,000, or 19% less. So when the two methods disagree, or when a price looks generous, check the terminal value first.
+
+#### Synergies and the Premium {/* #synergies-and-the-premium */}
+
+The price of a whole company is often more than the company is worth by itself. The difference, the **premium**, pays the sellers for part of the synergies that the buyer expects.
+
+**Example (Polar Inc., continued):** Sun Bear has \$3,000,000 of debt and \$1,000,000 of cash, so its equity is worth \$12,000,000 - \$3,000,000 + \$1,000,000 = \$10,000,000 by itself. Its owners want \$11,500,000, a premium of \$1,500,000, or 15%. Polar expects to close one of the two companies' warehouses and to buy skis at a better price. If that saves \$200,000 a year, the synergies are worth \$200,000 ÷ 10% = \$2,000,000 today.
+
+| | As Planned | Half the Synergies |
+|---|---:|---:|
+| Worth by itself | \$10,000,000 | \$10,000,000 |
+| Synergies | 2,000,000 | 1,000,000 |
+| Price | (11,500,000) | (11,500,000) |
+| **Better (worse) off** | **\$500,000** | **(\$500,000)** |
+
+The price is higher than Sun Bear's value by itself, and the deal is still a good one, as long as the synergies come true. If only half of them do, the same price loses money. The most Polar should pay is the value by itself plus the synergies that it can realistically expect.
+
+```drawing
+id: FIG-BAR-01488
+# The synergies have to pay for the premium
+text: Sun Bear Sporting is worth $12,000,000 to Polar Inc.: $10,000,000 by itself and $2,000,000 of synergies. Polar pays $11,500,000: the same $10,000,000 and a premium of $1,500,000. That leaves Polar $500,000 better off.
+slide: bar/6.8/synergy/2
+stack max=12000000 What Sun Bear Sporting is worth to Polar Inc.
+- gray 10000000 $10,000,000 ;; By itself
+- green 2000000 $2,000,000 ;; Synergies
+stack max=12000000 What Polar Inc. pays
+- gray 10000000 $10,000,000 ;; By itself
+- dark 1500000 $1,500,000 ;; Premium
+```
+
 ### Divestitures {/* #divestitures */}
 
 <Picture name="handover" />
@@ -1062,6 +1174,18 @@ small The $3,000,000 gap is what Grizzly overpays.
 ```
 
 </MultipleChoice>
+
+#### Keep or Sell {/* #keep-or-sell */}
+
+To decide whether to sell a unit, compare the offer with what the unit is worth if the company keeps it. What the unit cost, and what it is carried at on the books, do not matter, because that money is spent whether the company sells or not.
+
+**Example (Polar Inc.):** Polar's ski rental division has EBITDA of \$800,000, and similar businesses sell for 6 times EBITDA. The division is on Polar's books at \$6,000,000. Kodiak Partners offers \$5,500,000. There is no debt, and taxes are ignored.
+
+- **Worth to keep:** \$800,000 × 6 = \$4,800,000
+- **Worth to sell:** \$5,500,000
+- **Better off by selling:** \$5,500,000 - \$4,800,000 = **\$700,000**
+
+Polar should sell, even though its income statement will report a loss of \$500,000 (\$5,500,000 - \$6,000,000). The loss tells readers that the division was carried at more than it brought in. It says nothing against the sale.
 
 ---
 

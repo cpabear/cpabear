@@ -492,6 +492,8 @@ These are the pairs that are easiest to confuse:
 - **Completeness or cutoff:** Was it never recorded, or recorded in the wrong period? A shipment nobody billed fails completeness. A December shipment recorded in January fails cutoff.
 - **Accuracy or classification:** Is the number wrong, or the account? A \$2,500 sale recorded at \$5,200 fails accuracy. A \$2,500 repair recorded as equipment fails classification.
 
+Colonial Bank, one of the 25 largest banks in the United States until it failed in 2009, shows three of these claims failing in one set of books. The Justice Department [said in 2011](https://www.fhfaoig.gov/Content/Files/862%20CRM.pdf) that the bank's books held about \$900 million of home loans from one lender "when in fact the loans had already been sold to Freddie Mac and other investors". Those loans were real, and somebody else owned them, so they fail **rights**. By August 2009, the books also held about \$500 million of loans in fake pools, which fail **existence**, and loans with "little to no value", which fail **valuation**. A jury convicted the lender's chairman, and others pleaded guilty.
+
 <MultipleChoice id="MCQ-AUD-01903">
 
 Sloth Security lists six vans among its fixed assets. The auditor sees all six in Sloth's parking lot. The registration papers show that a rental company owns two of the vans and rents them to Sloth by the week. Which of the following assertions about the two vans is false?
@@ -549,6 +551,14 @@ Once the auditor knows which claim is at risk, the procedure follows from one qu
 <Picture name="one-light" />
 
 One procedure can say something about several assertions, and it never covers them all. A customer who confirms a balance shows that the debt exists and that the customer owes it to this company. The reply says little about whether the customer can pay, and nothing about receivables that were left off the list. The auditor therefore plans the work assertion by assertion, and [strong evidence about one cannot stand in for another](../audit-evidence-and-procedures/audit-evidence.md#evidence-about-one-assertion-cannot-replace-another).
+
+Completeness calls for the most thought, because the auditor first has to work out what should be there. **Example:** Kodiak Corp.'s balance sheet shows \$500,000 of bank loans, and every one of them agrees with a letter from the bank. Its interest expense for the year is \$48,000, and its loans, which did not change during the year, all charge 6%.
+
+- **Debt that would explain the interest:** \$48,000 ÷ 6% = \$800,000
+- **Debt on the balance sheet:** \$500,000
+- **Interest with no loan behind it:** the interest on \$300,000
+
+The letters showed that the recorded loans exist. Only the interest points to a loan that was never recorded.
 
 :::tip[Exam Tip]
 

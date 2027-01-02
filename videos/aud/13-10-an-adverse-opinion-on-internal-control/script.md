@@ -1,367 +1,273 @@
 ---
 number: 13.10
 title: An adverse opinion // on internal control
-subtitle: Clean statements, bad controls, and one report or two
+subtitle: How to write it, and one report or two
 bear: textbook
 voice: Wren
 spoken: shine
-strip: Inside the report | One weakness | Two opinions | One or two reports
-links: Reporting on Internal Control: the chapter, practice questions, and a simulation
+links: Reporting on Internal Control: the chapter and its practice questions
 ---
 
-## Clean numbers, broken controls (hook)
+## Right numbers, weak controls (hook)
 
 ```screen
-# Can a company get __@ti1 a yes and a no__?
+# One audit can end in __@a0 two opinions__
+buckets h=210
+- @a1 ![report] The financial statements
+  - @a2 The numbers are __@a2b right__
+  - @a3 So the opinion is __@a3b* unqualified__, or clean
+- @a4 ![weak-lock-or-left-open] Internal control
+  - @a5 The checks behind them are __@a5b=yellow weak__
+  - @a6 So the opinion is __@a6b=yellow* adverse__
+```
+
+At a large public company, one audit can end in [a0] two opinions that don't match. [a1] The first is on the financial statements. [a2] The numbers are [a2b] right, [a3] so it's [a3b] unqualified, which means clean. [a4] The second is on internal control, the checks behind those numbers. [a5] And they're [a5b] weak. [a6] So that opinion is [a6b] adverse: internal control isn't effective. [title] In this video, we'll write that adverse opinion. First, [bikes] we'll meet a company with a weakness. We'll go through [parts] the normal report, [write] and change what has to change. Then we'll see [two] if it's one report or two, [wrong] what happens when the numbers are wrong, too, [other] and what else can change the report.
+
+## One person does it all (bikes)
+
+```screen
+# Black Bear Bikes Corp. __@b0 is a big public company__
+[left 38]
+image bike-line 1:1 w=480
+[right]
+big @b1 So its auditor gives __@b1b two opinions__
+text @b2 One is on its __@b2b* internal control // over financial reporting__ (ICFR)
+text @b3 The checks that keep // __@b3b its statements right__
+--- @one
+# One person __@c0=yellow does all three__
 cards h=230
-- @h1 ![report] Financial statements ;; __@h1b* Unqualified opinion__: // numbers present fairly
-- @h2 ![locked-files] Internal control (ICFR) ;; __@h2b=yellow* Adverse opinion__: // controls are not effective
-text @h3 In an integrated audit, this pairing is __@h3b* completely allowed__
---- @who
-# Where an __@ti2 integrated audit__ comes from
+- @c1 ![hardware-shop] Supplier ;; __@c1b Adds a new one__
+- @c2 ![stamp] Bill ;; __@c2b Approves it__
+- @c3 ![cash] Payment ;; __@c3b Sends the money__
+text @c4 Nobody else __@c4b=yellow* looks__
+--- @mw
+# So it is __@d0* a material weakness__
 [left 38]
-image pcaob-board 1:1 w=440
+image wrong-net-for-fish 1:1 w=460
 [right]
-big @sox Sarbanes-Oxley (SOX) Section 404
-list plain
-- @s4a __@s4ab 404(a)__: every issuer's management // assesses internal control over financial reporting (__@icfr ICFR__)
-- @s4b __@s4bb* 404(b)__: auditor opines on ICFR // for __@acc accelerated and large accelerated filers__
-- @as2 Governed by __@as2b* PCAOB AS 2201__
---- @qtwo
-# Two opinions answer __@ti3 two different questions__
-buckets h=190
-- @q1 ![audit] Financial statements
-  - @q1a Covers __@q1b* the full year__
-  - @q1c Did a material error // __@q1d stay in the numbers__?
-- @q2 ![top-down-control-funnel] Internal control (ICFR)
-  - @q2a Speaks __@q2b* as of year-end__
-  - @q2c Could a material error // __@q2d get through controls__?
+big @d1 A big mistake __@d1b=yellow could get through__
+text @d2 It doesn't matter if __@d2b it did__
+text @d3 One is enough: our opinion // on internal control is __@d3b=yellow* adverse__
+--- @did
+# Did a mistake __@e0 really get through?__
+columns h=400
+- @e1 gray Payments we planned to test | 50
+- @e2 green Payments we tested | 300
+text @e3 Every one of them __@e3b was right__
+text @e4 So our opinion on the statements is __@e4b* unqualified__
 ```
 
-Can the same auditor give a company [ti1] a yes and a no on the exact same day? [h1] Yes. An [h1b] unqualified opinion on the financial statements [h2] paired with an [h2b] adverse opinion on internal control over financial reporting, or ICFR, [h3] is not only [h3b] allowed, it happens all the time. [who] In public companies, this comes from an [ti2] integrated audit under [sox] Sarbanes-Oxley, or SOX, Section 404. [s4a] Under Section [s4ab] 404(a), management of every public company assesses [icfr] ICFR each year. [s4b] Under Section [s4bb] 404(b), the auditor also opines on ICFR for [acc] accelerated and large accelerated filers, [as2] following the Public Company Accounting Oversight Board's integrated audit standard, [as2b] PCAOB AS 2201. [qtwo] The two opinions can split because they answer [ti3] two different questions. [q1] The financial statement opinion [q1a] covers [q1b] the full year and asks [q1c] whether a material error [q1d] stayed in the numbers. [q2] The ICFR opinion [q2a] speaks [q2b] as of fiscal year-end and asks [q2c] whether a material error [q2d] could get through controls. [title] In this video, we'll inspect [inside] every section inside an ICFR report, see [adverse] what an adverse report must add, explore [other] four other ICFR modifications, trace [relate] how the two opinions relate, and compare [format] one combined report against two separate ones.
+Black Bear Bikes Corp. makes bicycles, and it's [b0] a big public company. [b1] So its auditor gives [b1b] two opinions. [b2] One of them is on [b2b] internal control over financial reporting, or ICFR. [b3] That's all the checks that keep [b3b] its statements right. [one] Now here's what we find. One person in the office [c0] does three jobs. [c1] This person [c1b] adds a new supplier, [c2] [c2b] approves its bill, [c3] and [c3b] sends the money. [c4] And nobody else [c4b] looks. [mw] So is that [d0] a material weakness? Yes. [d1] There's a reasonable possibility that a material mistake [d1b] could get through. [d2] For this opinion, it doesn't matter if [d2b] it really did. [d3] And one is enough, so our opinion on internal control is [d3b] adverse. [did] But did a mistake [e0] really get through? For the statements, we have to find out. [e1] We'd planned to test 50 payments. [e2] Now we test 300, and match each one to its order and its delivery. [e3] Every one of them [e3b] is right. [e4] So the statements are fair, and that opinion is [e4b] unqualified.
 
-## What the ICFR report contains (inside)
+## Three parts of the report (parts)
 
 ```screen
-strip 1
-# Meet __@ti1 Panda Equipment Co.__
+# The report has __@f0 three main parts__
 [left 38]
-image factory 1:1 w=440
+image report-anatomy 1:1 w=460
 [right]
-big @co Panda Equipment Co.
+list numbers
+- @f1 __@f1b Opinion__ on Internal Control // over Financial Reporting
+- @f2 __@f2b Basis__ for Opinion
+- @f3 __@f3b Definition and Limitations__ of Internal // Control over Financial Reporting
+--- @op
+# The opinion __@g0 is our own__
+[left 38]
+image calendar 1:1 w=440
+[right]
 list plain
-- @pub Large accelerated filer: // builds __@pub2 warehouse lifts__
-- @int Integrated audit under __@as2 PCAOB AS 2201__ // by Clover LLP
---- @direct
-# What the auditor __@ti1b actually opines on__
-cards h=220
-- @dr1 ![locked-files] Effectiveness of ICFR ;; Auditor opines on // __@dr1b* ICFR directly__
-- @dr2 ![boss] Management's assessment ;; Evaluated by auditor, // __@dr2b=yellow* not the opinion subject__
-text @dr3 Under PCAOB rules, the opinion speaks directly to __@dr3b* ICFR itself__
---- @sec1
-# Section 1: __@ti2 Opinion on ICFR__
-[left 58]
-doc Opinion on ICFR
-- @o1 Audited Panda Equipment Co.'s __@o1b=line ICFR__
-- @o1 as of __@o1c=line December 31, Year 2__...
-- @o2 Based on __@o2b=line the COSO framework__...
-- @o3 Maintained effective ICFR in all material respects...
+- @g1 Is internal control __@g1b effective?__
+- @g2 On one day: __@g2b* December 31, Year 2__
+- @g3 Measured by what? Usually __@g3b* COSO__, // the Committee of Sponsoring Organizations
+text @g4 It is not about __@g4b=yellow management's report__
+--- @ba
+# The basis says __@h0 who did what__
+buckets h=210
+- @h1 ![boss] Management
+  - @h2 Keeps the controls __@h2b working__
+  - @h3 Checks them, and __@h3b writes its own report__
+- @h4 ![audit] The auditor
+  - @h5 __@h5b Tests the controls__, and gives an opinion
+  - @h6 Is registered with the PCAOB, // and __@h6b independent__
+--- @li
+# And every control __@i0 has limits__
+[left 38]
+image jenga-system 1:1 w=460
 [right]
-note @o1 Point in time ;; Always as of __@o1d* year-end__
-note @o2 Criteria named ;; Almost always // __@o2c* COSO framework__
---- @sec2
-# Section 2: __@ti3 Basis for Opinion__
-[left 58]
-doc Basis for Opinion
-- @b1 Identifies __@b1b=line management's report__...
-- @b2 Management maintains and assesses ICFR...
-- @b3 Firm is __@b3b=line PCAOB registered__ and independent...
-- @b4 Assesses risk and __@b4b=line tests controls__...
-[right]
-note @b1 Same PCAOB pattern ;; Mirrors statement // __@b1c Basis section__
-note @b4 Risk-based testing ;; Tests design and // __@b4c* operating effectiveness__
---- @sec3
-# Section 3: __@ti4 Definition and Limitations__
-strip done 1 @l4 Three core sections
-[left 58]
-doc Definition and Limitations
-- @l1 Defines ICFR over reporting...
-- @l2 Due to __@l2b=line inherent limitations__,
-- @l2 ICFR may miss misstatements...
-- @l3 May __@l3b=line fail__ as __@l3c=line conditions change__.
-[right]
-note @l2 No guarantee ;; Even strong controls // __@l2c* have limits__
-note @l4 Future risk ;; Effective today does not // __@l4b=yellow* promise tomorrow__
+big @i1 What is ICFR? The report __@i1b* defines it__
+list plain
+- @i2 A control may __@i2b=yellow miss a mistake__
+- @i3 It may work today, __@i3b=yellow and not next year__
 ```
 
-Let's follow one public company: [co] [ti1] Panda Equipment Co., which builds [pub2] warehouse lifts. [pub] As a large accelerated filer, Panda gets an [int] integrated audit under [as2] PCAOB AS 2201 from our firm, Clover. [direct] Catch one rule right away: what does the auditor [ti1b] actually opine on? [dr1] Under PCAOB standards, we opine on [dr1b] ICFR directly, [dr2] not on management's assessment, though we evaluate management's report [dr2b] alongside ours. [dr3] The opinion speaks directly to [dr3b] ICFR itself. [sec1] Inspect [ti2] Section 1, Opinion on ICFR. [o1] It states whether Panda maintained effective [o1b] ICFR as of [o1c] December 31, Year 2, [o1d] a single point in time. [o2] It names management's criteria, almost always [o2b] [o2c] the COSO framework, from the Committee of Sponsoring Organizations. [o3] With no material weakness, the opinion is unqualified. [sec2] Section 2 is [ti3] Basis for Opinion. [b1] It follows the [b1c] same PCAOB blueprint: it identifies [b1b] management's report on ICFR, [b2] states management's duty to maintain and assess controls, [b3] states the firm is [b3b] registered with the PCAOB and independent, [b4] and explains that we assessed weakness risk and [b4b] tested design and [b4c] operating effectiveness. [sec3] Section 3 is unique to controls: [ti4] Definition and Limitations. [l1] It defines ICFR, [l2] warns that due to [l2b] inherent limitations controls [l2c] may miss misstatements, [l3] and warns controls may become inadequate and [l3b] fail as [l3c] conditions change, [l4] so working today [l4b] doesn't promise tomorrow.
+Before we change anything, let's see what the normal report looks like. It has [f0] three main parts. [f1] First comes [f1b] the opinion. [f2] Then, [f2b] the basis for it. [f3] And then, [f3b] the definition and limitations of internal control. [op] Start with the opinion, which [g0] is our own. [g1] It says if internal control is [g1b] effective. [g2] It's about one day, [g2b] December 31, Year 2. The statements cover the whole year, but this doesn't. [g3] And effective by whose rules? Usually, [g3b] COSO's. That's the Committee of Sponsoring Organizations, and its framework describes what good controls look like. [g4] And we don't just say if we agree with [g4b] management's report. We say if the controls work. [ba] The basis says [h0] who did what. [h1] Management has two jobs. [h2] It keeps the controls [h2b] working, [h3] and it checks them every year, and [h3b] writes its own report. [h4] Then there's us. [h5] We [h5b] test the controls, and give an opinion. [h6] We're registered with the PCAOB, the Public Company Accounting Oversight Board, and we're [h6b] independent. [li] The last part says what internal control is, and that [i0] it has limits. [i1] It [i1b] defines ICFR. [i2] It warns that even good controls may [i2b] miss a mistake. [i3] And controls that work today [i3b] may not work next year.
 
-## One material weakness makes it adverse (adverse)
+## Now make it adverse (write)
 
 ```screen
-strip 2
-# A __@ti0=yellow material weakness__ at Panda Equipment Co.
+# The clean sentence __@j0 says "maintained"__
+[left 62]
+doc Opinion on Internal Control
+- @j1 In our opinion, the Company
+- @j1 __@j1b=line maintained__, in all material
+- @j1 respects, effective internal control
+- @j2 as of __@j2b=line December 31, Year 2__.
+[right]
+note @j3 No weakness ;; This is __@j3b all we'd need__
+--- @ad
+# The adverse one says __@k0* "has not maintained"__
+[left 62]
+doc Opinion on Internal Control
+- @k1 In our opinion, __@k1b=line because of__ the
+- @k1 material weakness described below,
+- @k2 the Company __@k2b=line has not maintained__
+- @k2 effective internal control as of
+- @k2 December 31, Year 2.
+[right]
+note @k3 Never "except for" ;; Internal control has // __@k3b=yellow* no qualified opinion__
+--- @ab
+# Then, a paragraph about __@l0 the weakness__
 [left 38]
-image forklift 1:1 w=440
+image magnifier 1:1 w=440
 [right]
-note @mw1 December 31, Year 2 ;; Inventory valuation controls // __@mw1b=yellow* broke down__
-note @mw2 No compensating control ;; Reasonable possibility of an // __@mw2b* uncaught material error__
-text @mw3 Even __@mw3b=yellow* one weakness__ turns ICFR adverse
---- @ops
-# Only __@ti1 three ICFR opinions__ exist
-table tight What we find at December 31 | Opinion on ICFR
-- @p1 No material weakness | __@p1b* Unqualified__
-- @p2 Significant deficiencies only | __@p2b* Unqualified__ (letter to committee)
-- @p3 One or more material weaknesses | __@p3b=yellow* Adverse__ (mandatory)
-- @p4 Scope restriction on ICFR | __@p4b=yellow* Disclaimer__ or withdraw
---- @noq
-# Why there is __@ti2=yellow no qualified opinion__ on ICFR
-[left 38]
-image compensating-control-bridge 1:1 w=440
+list numbers
+- @l1 __@l1b* Define it__: what is a material weakness?
+- @l2 __@l2b* Say that there is one__
+- @l3 __@l3b* Point to it__: management has described it // in its own report
+--- @df
+# What is a material weakness, __@la0 in the report's words?__
+[left 62]
+doc Definition
+- @la1 A __@la1b=line deficiency, or a combination__ of
+- @la1 deficiencies, such that there is
+- @la2 a __@la2b=line reasonable possibility__ that a
+- @la3 __@la3b=line material misstatement__ will not be
+- @la4 prevented or detected
+- @la4 __@la4b=line on a timely basis__.
 [right]
-big @nq All or nothing
-list plain
-- @nq1 A __@nq1b material weakness__ means a reasonable // possibility of an uncaught material error
-- @nq2 Even __@nq2b* one weakness__ makes ICFR ineffective
-- @nq3 Never "__@nq3b=yellow* effective, except for__..."
---- @add
-# What an __@ti3 adverse ICFR report__ adds
-[left 58]
-doc Adverse Opinion on ICFR
-- @a1 __@a1c=line Has not maintained__ effective ICFR.
-- @a2 __@a1b=line Defines__ a material weakness...
-- @a3 States __@a2b=line material weaknesses__ were found...
-- @a4 __@a3b=line Identifies__ each one in management's report.
-[right]
-note @a1 Mandatory under PCAOB AS 2201 ;; Even __@a1d* one weakness__ // triggers this wording
-note @a4 Points to management ;; Cites __@a3c management's report__
---- @mgmt
-# What management's report __@ti3b must say__
+note @la5 In plain words ;; A big mistake could // get through, and // __@la5b* nobody catches it in time__
+--- @lo
+# What if management __@m0=yellow leaves it out?__
 [left 38]
 image boss 1:1 w=440
 [right]
 list numbers
-- @mg1 Management is __@mg1b responsible__ for ICFR
-- @mg2 Identifies the __@mg2b framework__ (COSO)
-- @mg3 Concludes ICFR is __@mg3b=yellow* not effective__ // and discloses every material weakness
-- @mg4 Notes the auditor's __@mg4b attestation report__
---- @omit
-# What if management __@ti4=yellow leaves the weakness out__?
-[left 38]
-image tilted-scale 1:1 w=440
-[right]
-note @m1 SEC rules for management ;; Management may __@m1b=yellow* never__ conclude // "effective, except for..."
-note @m2 Draft omits the weakness ;; Suppose Panda Equipment Co. // refuses to disclose it
-text @m3 Auditor's adverse report __@m3b* says so__ // and __@m3c* describes the weakness itself__
---- @comm
-# Written communications under __@ti5 PCAOB AS 2201__
-table tight Deficiency severity | Who gets written notice
-- @w1 Material weaknesses | Management + audit committee // __@w1b* before ICFR report issues__
-- @w2 Significant deficiencies | __@w2b* Audit committee__
-- @w3 All deficiencies (any size) | __@w3b* Management__ (inform committee)
-- @w4 Ineffective audit committee | __@w4b=yellow* Board of directors__
---- @nolet
-# Never sign a __@ti5b=yellow "no lesser deficiencies"__ letter
-strip done 2 @nl3 Adverse ICFR
-[left 38]
-image signing-no 1:1 w=440
-[right]
-note @nl1 Committee asks for extra comfort ;; "Write that no other lesser // deficiencies were noted"
-note @nl2 PCAOB rule ;; __@nl2b=yellow* Strictly prohibited__
-text @nl3 An ICFR audit does not assure __@nl3b* every lesser deficiency__ was found
+- @m1 Our report says that it's __@m1b* not in theirs__
+- @m2 __@m2b* We describe it__, and what it did, // or could do, to the statements
+- @m3 We tell __@m3b* the audit committee__, in writing
+--- @ef
+# One more line: __@n0 did it change the other opinion?__
+doc What we write about Black Bear Bikes Corp.
+- @n1 We considered this weakness when we __@n1b=line planned our tests__
+- @n2 of the statements, and it __@n2b=line does not affect__ our report on them.
+text @n3 It's in the report __@n3b* every time__, whatever the answer is
 ```
 
-Now suppose our tests find a [ti0] material weakness at Panda. [mw1] On December 31, Year 2, inventory valuation controls [mw1b] broke down [mw2] with no compensating control, leaving a reasonable possibility of an [mw2b] uncaught material error. [mw3] Even [mw3b] one weakness turns ICFR adverse. [ops] Look at the table: only [ti1] three ICFR opinions exist. [p1] No material weakness gives an [p1b] unqualified opinion. [p2] Significant deficiencies alone stay [p2b] unqualified, going in writing to the audit committee. [p3] One or more material weaknesses force an [p3b] adverse opinion. [p4] And a scope restriction brings a [p4b] disclaimer or withdrawal. [noq] Why is there [ti2] no qualified opinion on ICFR? [nq] Because internal control is all or nothing. [nq1] A [nq1b] material weakness means a reasonable possibility, more than remote, of an uncaught material error. [nq2] Even [nq2b] one weakness makes ICFR ineffective, [nq3] so nobody may ever say [nq3b] "effective, except for." [add] When the opinion turns adverse, PCAOB AS 2201 adds key items to the [ti3] adverse ICFR report. [a1] Even [a1d] one weakness makes the opinion say Panda [a1c] "has not maintained" effective ICFR. [a2] It [a1b] defines a material weakness, [a3] states [a2b] material weaknesses were found, [a4] and [a3b] identifies them as described in [a3c] management's report. [mgmt] Beside ours sits management's report, which [ti3b] must cover four items under SEC rules: [mg1] management is [mg1b] responsible for ICFR, [mg2] names [mg2b] COSO, [mg3] concludes ICFR is [mg3b] not effective while disclosing the weakness, [mg4] and notes our [mg4b] attestation report. [omit] What if management [ti4] leaves the weakness out? [m1] SEC rules forbid management from [m1b] ever writing "effective, except for." [m2] If management omits the weakness, [m3] our adverse report [m3b] says so and [m3c] describes the weakness ourselves. [comm] Also know who gets written notices under [ti5] PCAOB AS 2201. [w1] Material weaknesses go to management and the audit committee [w1b] before our ICFR report issues. [w2] Significant deficiencies go to the [w2b] audit committee. [w3] Every deficiency goes to [w3b] management, and we inform the committee. [w4] If the audit committee's own oversight is ineffective, tell the [w4b] board of directors in writing. [nolet] And never sign a [ti5b] "no lesser deficiencies" letter. [nl1] If the committee asks for one, [nl2] PCAOB says [nl2b] no, [nl3] because an ICFR audit doesn't assure [nl3b] every lesser deficiency was found.
+Now, let's make it adverse. First, here's the clean sentence. It says that the Company [j0] "maintained" effective internal control. [j1] In our opinion, the Company [j1b] maintained, in all material respects, effective internal control [j2] as of [j2b] December 31, Year 2. [j3] With no material weakness, this is [j3b] all we'd need. [ad] But Black Bear has one, so look at what changes. [k1] In our opinion, [k1b] because of the material weakness described below, [k2] the Company [k0] [k2b] has not maintained effective internal control. [k3] You can't write that it's effective, except for the payments. There's [k3b] no qualified opinion on internal control. [ab] Then comes a paragraph about [l0] the weakness, and it does three things. [l1] It [l1b] defines a material weakness, so the reader knows how serious it is. [l2] It [l2b] says that we found one. [l3] And it [l3b] points to management's report, which has to describe it, too. [df] Here's that definition, [la0] in the report's words. [la1] It's [la1b] a deficiency, so one thing that's wrong, or several together. [la2] There has to be [la2b] a reasonable possibility [la3] that [la3b] a material misstatement [la4] won't be prevented or detected [la4b] on a timely basis. [la5] In plain words, a big mistake could get through, and [la5b] nobody catches it in time. [lo] But what if management [m0] leaves it out? [m1] Then our report says that it's [m1b] not in theirs. [m2] And [m2b] we describe it ourselves: what it is, and what it did, or could do, to the statements. [m3] We also tell [m3b] the audit committee, in writing. [ef] There's one more line to add: [n0] did this weakness change our other opinion? [n1] For Black Bear, we write that we thought about it when we [n1b] planned our tests of the statements, [n2] and that it [n2b] doesn't affect our report on them. [n3] An adverse report says this [n3b] every time, whatever the answer is.
 
-## Four other report modifications (other)
+## One report, or two? (two)
 
 ```screen
-# Four __@ti1 other PCAOB reasons__ to modify
-cards h=180
-- @x1 ![notes-check] Report issue ;; Incomplete or // __@x1b* misstated__
-- @x2 ![scope-limitation-locked-door] Scope limit ;; __@x2b=yellow* Disclaimer__ // or withdraw
-- @x3 ![two-books] Divided duty ;; Cites __@x3b* another // firm's__ ICFR report
-- @x4 ![calendar] Extra info ;; Fixes made // __@x4b* after year-end__
---- @incomp
-# When __@ti1a management's report__ is incomplete
-[left 38]
-image notes-check 1:1 w=440
-[right]
-note @ic1 Missing required element ;; Say Panda Equipment Co. leaves out // the __@ic1b framework name__
-note @ic2 Auditor's PCAOB response ;; Add an __@ic2b* explanatory paragraph__ // describing the reasons
-text @ic3 Does not automatically change the __@ic3b ICFR opinion__ itself
---- @scop
-# Zoom in on __@ti1b scope restrictions__ on ICFR
-[left 38]
-image scope-limitation-locked-door 1:1 w=440
-[right]
-note @sc1 Blocked from testing a big unit ;; Suppose management bars access // to a __@sc1b 40% subsidiary__
-note @sc2 No qualified ICFR opinion ;; Never "effective, except for // the subsidiary"
-text @sc3 Auditor must __@sc3b=yellow* disclaim on ICFR__ or __@sc3c* withdraw__
---- @div
-# Dividing responsibility __@ti1c on ICFR__
-[left 38]
-image split-share 1:1 w=440
-[right]
-note @dv1 Component auditor ;; Another firm audited a // __@dv1b* subsidiary's ICFR__
-note @dv2 Lead auditor's report ;; Names the firm and states // __@dv2b* the portion__ it audited
-text @dv3 Still __@dv3b* unqualified__ if both ICFR reports are clean
---- @jan
-# Fixing controls in __@ti2=yellow January__ comes too late
-timeline 8..16 pad=0
-- @t0 year gray 8..12 Year 2
-- @t0 year gray 12..16 Year 3
-- @t1 12 w=360 December 31 ;; __@t1b=yellow Weakness exists__
-- @t2 13.4 ^ w=360 January ;; Management __@t2b fixes it__
-- @t3 15.2 w=360 February ;; Report issued
-note @t4 Opinion on Year 2 ICFR ;; Still __@t4b=yellow* adverse__, because it speaks as of December 31
---- @disc
-# What our report says about __@ti3 January's fix__
-[left 38]
-image calendar 1:1 w=440
-[right]
-note @j1 Management's ICFR report ;; May describe __@j1b corrective actions__ // taken in January, Year 3
-note @j2 Did we audit those January fixes? ;; __@j2b=yellow* No__: they came after year-end
-text @j3 Auditor's ICFR report must __@j3b* disclaim an opinion__ // on that additional information
+# We can write it __@o0 either way__
+buckets h=210
+- @o1 ![contract] One report
+  - @o2 __@o2b* Both opinions__ are at the top
+- @o3 ![two-reports-two-readers] Two reports
+  - @o4 Each one __@o4b* mentions the other__
+text @o5 A reader may see __@o5b only one of them__
+--- @xr
+# Each one __@p0 points to the other__
+table Report | Its own opinion | What it says about the other
+- @p1 On the statements | Unqualified | @p2 That one is __@p2b* adverse__
+- @p3 On internal control | Adverse | @p4 That one is __@p4b* unqualified__
+--- @da
+# But there is only __@q0* one date__
+timeline 0..10
+- @q1 1 w=320 December 31 ;; The year ends
+- @q2 5 ^ w=340 February 10 ;; The statements // are done
+- @q3 8.4 w=340 February 20 ;; __@q3b The controls // are done, too__
+text @q5 One audit __@q5b needs the other__
+text @q4 Both opinions: __@q4b* February 20, Year 3__
 ```
 
-A material weakness isn't the only reason to modify an ICFR report. PCAOB lists [ti1] four other reasons. [x1] Management's report is incomplete or [x1b] misstated. [x2] Scope is restricted, bringing a [x2b] disclaimer or withdrawal. [x3] The auditor divides responsibility, citing [x3b] another firm's ICFR report. [x4] Or management adds extra info, like fixes made [x4b] after year-end. [incomp] Check [ti1a] an incomplete report first. [ic1] If Panda omits a required item like the [ic1b] framework name, [ic2] we add an [ic2b] explanatory paragraph explaining why, [ic3] without changing the [ic3b] ICFR opinion itself. [scop] Next, watch [ti1b] scope restrictions. [sc1] If management bars testing at a [sc1b] 40% subsidiary, [sc2] there's no qualified ICFR opinion: [sc3] you must [sc3b] disclaim on ICFR or [sc3c] withdraw. [div] When [ti1c] dividing responsibility on ICFR, [dv1] another firm audited a [dv1b] subsidiary's ICFR. [dv2] We name that firm, state [dv2b] the portion it audited, [dv3] and stay [dv3b] unqualified if both reports are clean. [jan] Now check [ti2] a January fix. [t0] Panda's year ends December 31, Year 2. [t1] On December 31, the [t1b] weakness exists. [t2] Management [t2b] fixes it in January [t3] before our February report. [t4] Because the opinion speaks as of December 31, Year 2 ICFR stays [t4b] adverse. [disc] And what about [ti3] January's fix in management's report? [j1] Management may describe its [j1b] corrective actions. [j2] Did we audit them? [j2b] No. [j3] So our ICFR report must [j3b] disclaim an opinion on that additional information.
+So we have two opinions. Do we need two reports? We can do it [o0] either way. [o1] In one report, [o2] [o2b] both opinions are at the top, one after the other. [o3] Or we write two reports, [o4] and then each one has to [o4b] mention the other. [o5] Why? Because a reader may see [o5b] only one of them, and miss half of the story. [xr] So [p0] each one points to the other. [p1] The report on the statements is unqualified. [p2] Right after its opinion, it says that we also audited internal control, and that opinion is [p2b] adverse. [p3] The report on internal control is adverse. [p4] And it says that our opinion on the statements is [p4b] unqualified. [da] But one report or two, there's only [q0] one date. [q1] Black Bear's year ends on December 31. [q2] Say that we finish with the statements on February 10, [q3] and with the controls [q3b] on February 20. Can we use two dates? No. [q5] We can't audit the controls without [q5b] auditing the statements, too. So the two audits end together. [q4] And both opinions get [q4b] February 20.
 
-## How the two opinions relate (relate)
+## What if the numbers are wrong, too? (wrong)
 
 ```screen
-strip 3
-# Step 1: expand __@ti1 substantive testing__
-[left 52]
-columns h=430
-- @c1 Planned tests | ((@c1b=black 35))
-- @c2 After weakness | ((@c2b 190))
-[right]
-cap Inventory tested after ICFR weakness
-list plain
-- @p1 Revisit __@p1b* nature, timing, and extent__
-- @p2 Shift testing __@p2b closer to year-end__
-- @p3 Verify every valuation // write-down __@p3b directly__
---- @three
-# Three possible __@ti2 opinion pairings__
-table tight Opinion on ICFR | Opinion on statements | Possible?
-- @r1 Unqualified | Unqualified | __@r1b Yes__ (most common)
-- @r2 __@r2a=yellow Adverse__ | __@r2b* Unqualified__ | __@r2c* Yes__ (expanded tests)
-- @r3 __@r3a=yellow Adverse__ | __@r3b=yellow Qualified or adverse__ | __@r3c Yes__ (uncorrected error)
---- @caseb
-# Case A: errors fixed, __@ti3 statements stay clean__
-[left 38]
-image warehouse 1:1 w=440
-[right]
-note @cb1 Expanded tests find $1.2M error ;; Panda Equipment Co. __@cb1b corrects it__ // before year-end statements issue
-note @cb2 Financial statement opinion ;; __@cb2b* Unqualified__ (numbers are now fair)
-note @cb3 ICFR opinion ;; Still __@cb3b=yellow* adverse__ (controls missed it!)
---- @casec
-# Case B: management refuses to fix __@ti4 $1.2 million__
-fork
-- @cc1 Did a material weakness exist at year-end? ;; Unreviewed valuation controls | No > Unqualified ICFR
-- @cc2 Are the statements fairly presented? ;; $1.2M error stays uncorrected (not pervasive) | @cc3 No > __@cc3b=yellow* Qualified statements__ + __@cc3c=yellow* Adverse ICFR__
-- (end) Unqualified statements + Adverse ICFR
---- @ind
-# Why fixing the error __@ti4b does not fix ICFR__
-cards h=220
-- @in1 ![report] Correcting the numbers ;; Fixes the __@in1b* financial statements__ // (unqualified opinion)
-- @in2 ![open-dock] The control still failed ;; Auditor-caught material error is // an __@in2b=yellow* indicator of material weakness__
-text @in3 Recording an audit adjustment never erases __@in3b* a year-end control failure__
---- @sdmw
-# Contrast: __@ti5 significant deficiency__ vs. material weakness
-strip done 3 @sm3 Separate answers
-buckets h=190
-- @sm1 ![review-talk] Significant deficiency only
-  - @sm1a ICFR opinion stays __@sm1b* unqualified__
-  - @sm1c Written notice to __@sm1d audit committee__
-- @sm2 ![locked-files] Material weakness
-  - @sm2a ICFR opinion turns __@sm2b=yellow* adverse__
-  - @sm2c Disclosed publicly + __@sm3* expanded tests__
+# Say that one bill __@r0=yellow is in the books twice__
+stack max=12 What Black Bear Bikes Corp. owes
+- @r1 green 6 __@r1b $6,000,000__ ;; The bill
+stack max=12 What the books say
+- @r2 green 6 $6,000,000 ;; The bill
+- @r2b gray 6 __@r2c=yellow $6,000,000__ ;; The same bill, again
+text @r3 We found it, and the controls __@r3b=yellow* did not__
+--- @fx
+# Black Bear Bikes Corp. __@s0 corrects it__
+buckets h=210
+- @s1 ![report] The financial statements
+  - @s2 Right again: __@s2b* unqualified__
+- @s3 ![weak-lock-or-left-open] Internal control
+  - @s4 Still weak: __@s4b=yellow* adverse__
+text @s5 A corrected number __@s5b=yellow doesn't fix a control__
+text @s6 The controls missed a material mistake: // __@s6b that is a sign of a material weakness__
+--- @al
+# Two opinions, __@t0 three endings__
+table The statements are | Opinion on them | Opinion on internal control
+- @t1 Right | __@t1b Unqualified__ | __@t1c Adverse__
+- @t2 Wrong, then corrected | __@t2b Unqualified__ | __@t2c Adverse__
+- @t3 Wrong, and not corrected | __@t3b=yellow Qualified or adverse__ | __@t3c Adverse__
+text @t4 The weakness is there __@t4b* every time__
 ```
 
-Now trace how an adverse ICFR opinion relates to the statement opinion. It doesn't force a modified statement opinion. [c1] Instead, we revisit the [p1] [p1b] nature, timing, and extent of substantive tests. We jump from [c1b] 35 planned items [c2] to [ti1] [c2b] 190 items, [p2] test [p2b] closer to year-end, [p3] and verify valuation write-downs [p3b] directly. [three] That gives [ti2] three valid pairings. [r1] Unqualified on both: [r1b] yes, most common. [r2] [r2a] Adverse on ICFR with [r2b] unqualified statements: [r2c] yes, when expanded tests confirm the numbers. [r3] [r3a] Adverse on ICFR with [r3b] qualified or adverse statements: [r3c] yes, when a material error stays uncorrected. [caseb] Look at [ti3] Case A. [cb1] Expanded tests uncover a $1.2 million error, and Panda [cb1b] corrects it before issuing the statements. [cb2] The statement opinion is [cb2b] unqualified. [cb3] Yet ICFR stays [cb3b] adverse! [casec] Flip to [ti4] Case B: management refuses to fix that $1.2 million error. [cc1] The material weakness makes ICFR adverse. [cc2] The uncorrected, non-pervasive error [cc3] yields [cc3b] qualified statements plus [cc3c] adverse ICFR. [ind] Remember [ti4b] why fixing the error didn't save ICFR in Case A. [in1] Booking the adjustment fixes the [in1b] financial statements. [in2] Yet a material error our audit caught that controls missed is an [in2b] indicator of a material weakness. [in3] Adjusting entries never erase [in3b] a year-end control failure. [sdmw] Keep [ti5] significant deficiencies separate from material weaknesses: [sm1] a significant deficiency leaves ICFR [sm1a] [sm1b] unqualified and goes [sm1c] privately to the [sm1d] audit committee, while [sm2] a material weakness turns ICFR [sm2a] [sm2b] adverse, goes [sm2c] public, and drives [sm3] expanded tests.
+At Black Bear, every payment was right. But let's change that. Say that one bill [r0] is in the books twice. [r1] It's for [r1b] $6,000,000, [r2] so that's in the books once, [r2b] and then [r2c] again. That's a material mistake. [r3] And we're the ones who found it. The controls [r3b] didn't. [fx] So we tell Black Bear, and it [s0] corrects the books. [s1] Now the statements are [s2] right again, and that opinion is [s2b] unqualified. [s3] But what about internal control? [s4] It's [s4b] still adverse. [s5] A corrected number [s5b] doesn't fix a control. [s6] And when an auditor finds a material mistake that the controls missed, [s6b] that's a strong sign of a material weakness. [al] So there are [t0] three endings. [t1] The statements are right, and that opinion is [t1b] unqualified. [t1c] [t2] They're wrong, but the company corrects them. That's [t2b] unqualified, too. [t2c] [t3] Or the company won't correct them. Then the opinion is [t3b] qualified, [t3c] or adverse if the mistake makes the statements wrong as a whole. [t4] And through all three, internal control is [t4b] adverse, because the weakness is there every time.
 
-## Combined report or two separate reports (format)
+## What else can change the report? (other)
 
 ```screen
-strip 4
-# PCAOB format: __@ti1 one report or two__
-svg h=560
-<g style="font-family:'Source Serif 4',serif;font-size:28px">
-<rect x="0" y="0" width="660" height="540" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="330" y="44" text-anchor="middle" font-weight="500" hl="cb0*">Combined Report</text>
-<path class="gr" d="M36 62H624" />
-<rect x="36" y="88" width="588" height="150" rx="8" fill="var(--tint)" data-at="cb1" />
-<text x="58" y="132" font-weight="500" data-at="cb1">Opinion on Financial Statements</text>
-<text x="58" y="176" class="ax" data-at="cb1">Unqualified: "present fairly"</text>
-<rect x="36" y="258" width="588" height="150" rx="8" fill="var(--track)" data-at="cb2" />
-<text x="58" y="302" font-weight="500" data-at="cb2">Opinion on ICFR</text>
-<text x="58" y="346" class="ax" data-at="cb2">Adverse: "has not maintained"</text>
-<text x="330" y="484" text-anchor="middle" font-weight="500" data-at="cb3" hl="cb3b*">One date: February 25, Year 3</text>
-<rect x="820" y="0" width="700" height="250" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1170" y="44" text-anchor="middle" font-weight="500" hl="sp1*">Report 1: Financial Statements</text>
-<path class="gr" d="M856 62H1484" />
-<text x="856" y="112" data-at="sp1">Unqualified opinion on Year 2</text>
-<text x="856" y="158" class="ax" data-at="sp2" hl="sp2b*">Refers to the separate ICFR report</text>
-<text x="856" y="214" font-weight="500" data-at="sp4">February 25, Year 3</text>
-<rect x="820" y="290" width="700" height="250" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1170" y="334" text-anchor="middle" font-weight="500" hl="sp3*">Report 2: Internal Control (ICFR)</text>
-<path class="gr" d="M856 352H1484" />
-<text x="856" y="402" data-at="sp3">Adverse opinion on Year 2 ICFR</text>
-<text x="856" y="448" class="ax" data-at="sp3b" hl="sp3c*">Refers to statement report + impact</text>
-<text x="856" y="504" font-weight="500" data-at="sp4" hl="sp4b*">Same date: February 25, Year 3</text>
-</g>
---- @xref
-# What the __@ti2 separate adverse ICFR report__ adds
-[left 58]
-doc Separate Report on ICFR
-- @x1 Refers to our __@x1b=line statement report__...
-- @x2 Weakness was __@x2b=line considered in__
-- @x2 __@x2b+0.3=line setting audit tests__...
-- @x3 Does __@x3b=line not affect__ our opinion.
-[right]
-note @x1 Mutual reference ;; Each separate report // __@x1c* cites the other__
-note @x3 Adverse extra line ;; States whether weakness // __@x3c* affected statements__
---- @same
-# Why both reports __@ti3 share the exact same date__
+# Two of these are about __@u0 management's report__
+buckets h=210
+- @u1 ![torn-out-page] Something is missing
+  - @u2 It doesn't say that it used __@u2b COSO__
+  - @u3 We add a paragraph that __@u3b* says so__
+- @u4 ![warranty-fix] Something is extra
+  - @u5 "We __@u5b fixed it in January__"
+  - @u6 We give __@u6b* no opinion on that__
+--- @ja
+# Does a fix in January __@v0 help?__
 [left 38]
-image signs-report 1:1 w=440
+image reopened-finding 1:1 w=460
 [right]
-big @sd February 25, Year 3
-list plain
-- @sd1 Integrated audit means both audits // are __@sd1b* planned and performed together__
-- @sd2 Evidence in one audit __@sd2b informs the other__
-- @sd3 Both audits finish together: // __@sd3b=yellow* never different dates__
---- @noni
-# What about a __@ti4 private company__?
-strip done 4 @ni3 Same date
-[left 38]
-image checklist 1:1 w=440
-[right]
-note @ni1 Not required by SOX ;; Private companies are outside // Section 404(b)
-note @ni2 Optional under AICPA (GAAS) ;; Can engage an integrated audit // (common for __@ni2b regulated banks__)
-text @ni3 Follows the __@ni3b* same integrated model__: // adverse ICFR can pair with clean statements
+big @v1 Our opinion is about __@v1b December 31__
+text @v2 The weakness __@v2b=yellow was still there__
+text @v3 So it is __@v3b=yellow* still adverse__
+--- @tw
+# And two are about __@w0 our work__
+buckets h=210
+- @w1 ![spending-line-guard] They won't let us test
+  - @w2 We __@w2b* disclaim__ an opinion, // or withdraw
+  - @w3 If we already found a weakness, // __@w3b we still describe it__
+- @w4 ![company-behind-company] Another firm tested a part
+  - @w5 If we rely on its report, we say // __@w5b* who it was__, and how big the part is
 ```
 
-Finally, how do we present both opinions? PCAOB allows [ti1] one combined report or two separate reports. [cb0] On the left is a combined report: [cb1] Opinion on Financial Statements, [cb2] Opinion on ICFR, [cb3] carrying [cb3b] one date, February 25, Year 3. [sp1] On the right are two separate reports. Report 1 covers the statements [sp2] and [sp2b] refers to the separate ICFR report. [sp3] Report 2 covers ICFR [sp3b] and [sp3c] refers back to the statement report. [sp4] Both carry the [sp4b] exact same date. [xref] Look at what the [ti2] separate adverse ICFR report adds. [x1] [x1c] Each separate report cites the other, pointing to [x1b] our financial statements report. [x2] Because ICFR is adverse, it also explains the weakness was [x2b] considered in determining the nature, timing, and extent of our audit tests, [x3] and states whether it affected that opinion, typically that it [x3b] does not affect [x3c] our report on the statements. [same] Why must both reports [ti3] share the exact same date? [sd] Say February 25, Year 3. [sd1] Both audits are [sd1b] planned and performed together, [sd2] evidence from one [sd2b] informs the other, [sd3] and they finish together, so they [sd3b] never carry different dates. [noni] One quick note on a [ti4] private company. [ni1] SOX doesn't require an ICFR audit for private firms, [ni2] yet a nonissuer may voluntarily engage one under AICPA standards, GAAS, common for [ni2b] regulated banks, [ni3] using the [ni3b] same integrated model.
+A weakness isn't the only thing that can change this report. Here are four more to know. Two of them are about [u0] management's report. [u1] Maybe something is missing. [u2] Say that it doesn't tell us that it used [u2b] COSO. [u3] Then we add a paragraph that [u3b] says so. [u4] Or maybe something is extra. [u5] Say that management writes, [u5b] we fixed it in January. [u6] We didn't test that, so our report gives [u6b] no opinion on it. [ja] And does a fix in January [v0] help? [v1] Our opinion is about [v1b] December 31. [v2] On that day, the weakness [v2b] was still there. [v3] So it's [v3b] still adverse. [tw] The other two are about [w0] our own work. [w1] Maybe somebody won't let us test. [w2] Then we [w2b] disclaim an opinion, so we don't give one, or we withdraw from the audit. [w3] But if we already found a material weakness, [w3b] we still have to describe it. [w4] Or maybe another firm tested a part of the company. [w5] If we rely on its report, ours says [w5b] who it was, and how big the part is.
 
-## Adverse ICFR on one screen (recap)
+## The adverse report on one screen (recap)
 
 ```screen
-strip off
-# __@ti1 Adverse ICFR__, six rules to keep
+# An adverse opinion __@ti1 on internal control__
 recap
-- @r1 :shield-alert: Three opinions | Unqualified, __@z1=yellow* adverse__, or disclaimer
-- @r2 :file-warning: Adverse items | __@z2* Define__, state found, and __@z2b* identify__
-- @r3 :calendar-x: January fix | Still __@z3=yellow* adverse__; __@z3b* disclaim__ on fixes
-- @r4 :search-check: Split opinions | Adverse ICFR + __@z4* clean statements__
-- @r5 :link: Two reports | Cross-reference + __@z5* statement impact__
-- @r6 :calendar-check: Report dating | Combined or separate: __@z6* same date__
+- @x1 :pen-line: The opinion | @x1b __@x1c* "Has not maintained"__
+- @x2 :search: The weakness | @x2b __@x2c* Define it__, say there is one, point to it
+- @x3 :file-x: Left out by management | @x3b __@x3c* We describe it__
+- @x4 :file-text: The statements | @x4b Can still be __@x4c* unqualified__
+- @x5 :calendar: One report or two | @x5b Always __@x5c* one date__
+- @x6 :circle-x: Fixed in January | @x6b __@x6c=yellow* Still adverse__
 ```
 
-Here are the six rules for [ti1] an adverse ICFR report on one screen. [r1] Only three ICFR opinions exist: unqualified, [z1] adverse for any material weakness, or disclaimer for a scope limit, never qualified. [r2] An adverse ICFR report [z2] defines a material weakness, states one was found, and [z2b] identifies it, or describes it if management left it out. [r3] Fixing a weakness in January leaves December 31 [z3] adverse, and the auditor [z3b] disclaims an opinion on management's corrective actions. [r4] Adverse ICFR can pair with [z4] unqualified statements after expanded substantive tests. [r5] Separate reports refer to each other, and adverse ICFR states the [z5] impact on the statement opinion. [r6] And combined or separate, both opinions carry [z6] the exact same date.
+So that's an adverse opinion [ti1] on internal control. [x1] It says [x1b] that the company [x1c] has not maintained effective internal control, and never "except for." [x2] Then [x2b] [x2c] define the weakness, say that there is one, and point to it. [x3] If management leaves it out, [x3b] [x3c] we describe it. [x4] The opinion on the statements [x4b] can still be [x4c] unqualified. [x5] It can be one report or two, [x5b] but there's always [x5c] one date. [x6] And if the weakness is fixed in January, [x6b] it's [x6c] still adverse.
 
 ## Where to go next (outro)
 
-[links] Separating whether controls could fail from whether the numbers actually failed unlocks every integrated-audit reporting question. [next] Next, we'll compare two years of financial statements side by side and see what changes when accounting methods shift.
+[links] When you see these two opinions, ask two things: are the numbers right, and could a big mistake get through? [next] In the next video, a company shows two years side by side. What does the report say if they weren't measured the same way, or if another firm audited last year? [date] See you there.

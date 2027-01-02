@@ -404,7 +404,7 @@
         {
           "id": "reg-determination-of-basis.gift-vs-inheritance.card-example.v2",
           "preset": "card-example",
-          "text": "Kai receives stock from an aunt and sells it three months later for $80,000. The aunt bought it 12 years ago for $30,000. It was worth $75,000 when Kai received it, and no gift tax was paid.\n\n| | If it was a gift | If it was inherited |\n|---|---|---|\n| Basis | $30,000 | $75,000 |\n| Gain | $80,000 - $30,000 = **$50,000** | $80,000 - $75,000 = **$5,000** |\n| Holding period | Long-term, with the aunt's 12 years | Long-term, by rule |\n\n**Change one fact.** Suppose the stock had fallen to $20,000 by the time Kai received it, and Kai sells it for $18,000. Now the basis for a loss is $20,000 either way, and the loss is $2,000 either way. But the holding period differs. The inherited stock is still long-term. The gift's holding period starts on the date of the gift, so that loss is short-term.",
+          "text": "Kai receives stock from an aunt and sells it three months later for $80,000. The aunt bought it 12 years ago for $30,000. It was worth $75,000 when Kai received it, and no gift tax was paid.\n\n| | If it was a gift | If it was inherited |\n|---|---|---|\n| Basis | $30,000 | $75,000 |\n| Gain | $80,000 - $30,000 = **$50,000** | $80,000 - $75,000 = **$5,000** |\n| Holding period | Long-term, with the aunt's 12 years | Long-term, by rule |\n\n**Change one fact.** Suppose the stock had fallen to $20,000 by the time Kai received it, and Kai sells it for $18,000. Now the basis for a loss is $20,000 either way, and the loss is $2,000 either way. But the holding period differs. The inherited stock is still long-term. The gift's holding period starts the day after the gift, so that loss is short-term.",
           "followups": [
             "What if the aunt had paid gift tax?",
             "What if Kai had sold the fallen stock for $25,000?",
@@ -488,7 +488,7 @@
         {
           "id": "reg-determination-of-basis.dual-basis-rule.card-detail.v1",
           "preset": "card-detail",
-          "text": "The donor owned this stock while it fell by $6,000. The law treats that loss as the donor's own and does not let a gift hand it to somebody else. So a donee who sells at a loss measures it from the value on the date of the gift, $14,000.\n\nA gain is another matter. The donor invested $20,000 and never deducted any of it, so the donee may recover the full $20,000 before there is a gain.\n\nThat leaves a gap between $14,000 and $20,000.\n\n- **Above $20,000:** the donor's basis applies, and there is a gain.\n- **Below $14,000:** the gift-date value applies, and there is a loss.\n- **From $14,000 to $20,000:** no gain and no loss. Measured from $20,000, the price shows no gain. Measured from $14,000, it shows no loss.\n\n**When the rule applies.** Only when the value on the date of the gift is *less than* the donor's basis. If it is equal or higher, there is one basis, the donor's.\n\n**What it does not cover.** Transfers between spouses are outside it, and there the loss does carry over. Inherited property has one basis, the value at death.\n\n**The holding period follows the basis.** For a loss, it starts on the date of the gift.\n\nYou cannot name the donee's basis before the sale. If a question asks for it with no selling price, the answer is that there are two.",
+          "text": "The donor owned this stock while it fell by $6,000. The law treats that loss as the donor's own and does not let a gift hand it to somebody else. So a donee who sells at a loss measures it from the value on the date of the gift, $14,000.\n\nA gain is another matter. The donor invested $20,000 and never deducted any of it, so the donee may recover the full $20,000 before there is a gain.\n\nThat leaves a gap between $14,000 and $20,000.\n\n- **Above $20,000:** the donor's basis applies, and there is a gain.\n- **Below $14,000:** the gift-date value applies, and there is a loss.\n- **From $14,000 to $20,000:** no gain and no loss. Measured from $20,000, the price shows no gain. Measured from $14,000, it shows no loss.\n\n**When the rule applies.** Only when the value on the date of the gift is *less than* the donor's basis. If it is equal or higher, there is one basis, the donor's.\n\n**What it does not cover.** Transfers between spouses are outside it, and there the loss does carry over. Inherited property has one basis, the value at death.\n\n**The holding period follows the basis.** For a loss, it starts the day after the gift.\n\nYou cannot name the donee's basis before the sale. If a question asks for it with no selling price, the answer is that there are two.",
           "followups": [
             "When is a donee's gain long-term?",
             "Why do spouses have a different rule?",
@@ -531,7 +531,7 @@
     },
     {
       "question": "reg-determination-of-basis.gift-holding-period",
-      "hash": "dece275c5826",
+      "hash": "fa0bd14d9212",
       "answers": [
         {
           "id": "reg-determination-of-basis.gift-holding-period.card-detail.v1",

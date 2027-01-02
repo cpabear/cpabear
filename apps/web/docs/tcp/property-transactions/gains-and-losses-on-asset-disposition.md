@@ -181,6 +181,8 @@ Section 1231 property is technically excluded from the definition of a capital a
 
 Casualty and theft gains and losses on business property held more than a year are netted among themselves first. If the casualty losses exceed the casualty gains, they are ordinary and stay out of §1231; otherwise they join the main netting.
 
+The separate step helps the taxpayer. Suppose a fire destroys an uninsured machine with a \$30,000 basis, insurance pays \$12,000 more than the basis of a shed lost in the same fire, and land used in the business is sold at a \$50,000 gain. The casualties come to an \$18,000 net loss, which is ordinary and stays out, so the whole \$50,000 is still a net §1231 gain. Netted all together, the loss would have used up \$18,000 of gain taxed at the lower rates.
+
 > **Example:** Avery, a sole proprietor, sells two business assets held more than one year: land used as a parking lot, at a \$200,000 gain, and a delivery truck for \$8,000, less than its \$25,000 adjusted basis, at a \$17,000 loss. (A sale at a loss has no depreciation recapture.) Avery's net §1231 gain is \$200,000 - \$17,000 = \$183,000, treated as long-term capital gain unless the lookback rule applies.
 
 <MultipleChoice id="MCQ-TCP-00681">
@@ -249,6 +251,8 @@ Recapture comes first. The truck's \$12,000 gain is less than its \$30,000 of de
 
 Without a limit, a taxpayer could sell loss assets in one year for ordinary losses and gain assets the next year for capital gains. The **lookback rule** closes that gap. A current net §1231 gain is **ordinary income** to the extent of **nonrecaptured net §1231 losses** from the **prior 5 years**, meaning losses deducted as ordinary in those years that have not already been recaptured.
 
+The gap was worth closing. Take an individual who pays 24% on ordinary income and 15% on long-term gains, with equipment that would sell at a \$20,000 loss and land that would sell at a \$20,000 gain. Sold in the same year, the two net to zero. Sold a year apart, the loss first, the loss would save \$20,000 × 24% = \$4,800 and the gain would cost only \$20,000 × 15% = \$3,000, a \$1,800 profit from the calendar alone. The lookback taxes the later gain at 24% too, and the \$1,800 disappears.
+
 > **Example:** Bear Co. reported these §1231 results:
 >
 > | Year | Net §1231 Result | Treatment |
@@ -272,6 +276,25 @@ stack max=50000 Losses of Years 1 and 2: $40,000
 stack max=50000 Gain of Year 6: $50,000
 - dark 25000 $25,000 ;; Ordinary income
 - green 25000 $25,000 ;; Long-term capital gain
+```
+
+A loss counts for five years only, so the date of a sale can matter. Say that Sam, a sole proprietor, had an \$18,000 net §1231 loss in 2022 and no §1231 items since, and now has land to sell at a \$60,000 gain. If he sells in December 2027, 2022 is still one of the prior five years, and \$18,000 of the gain is ordinary income. If he closes in January 2028, the five years are 2023 through 2027, the old loss has dropped out, and all \$60,000 is long-term capital gain.
+
+```drawing
+id: FIG-TCP-01187
+# An old loss stops counting after five years
+text: A timeline from 2022 to 2028. Sam has an $18,000 net Section 1231 loss in 2022. From 2023 through 2027, $18,000 of a net Section 1231 gain would be ordinary income. In 2028, all of the gain is long-term capital gain.
+timeline pad=0 0..7
+- year gray 0..1 2022
+- year gray 1..2 2023
+- year gray 2..3 2024
+- year gray 3..4 2025
+- year gray 4..5 2026
+- year gray 5..6 2027
+- year gray 6..7 2028
+- span gray 1..6 $18,000 of a gain is ordinary
+- span green 6..7 All capital
+- 0.5 w=420 $18,000 net loss
 ```
 
 :::caution
@@ -688,6 +711,23 @@ table | Building | Roof
 
 C corporations get no capital gain rate preference, so the 25% rate discussed next does not apply to them. Instead, **§291** makes a corporation treat **20%** of the depreciation-related gain on real property as ordinary income: 20% of the lesser of the gain or the straight-line depreciation (more precisely, of the excess of what §1245 would have recaptured over the §1250 recapture). The rest is §1231 gain.
 
+> **Example:** Polar Inc., a C corporation, has a storage building that cost \$480,000, excluding land. It has claimed \$150,000 of straight-line depreciation, so its adjusted basis is \$330,000.
+>
+> | Sale Price | Gain | Lesser of Gain or Depreciation | §291 Ordinary Income (20%) | §1231 Gain |
+> |---:|---:|---:|---:|---:|
+> | \$550,000 | \$220,000 | \$150,000 | **\$30,000** | \$190,000 |
+> | \$420,000 | \$90,000 | \$90,000 | **\$18,000** | \$72,000 |
+>
+> At the lower price, the gain is less than the depreciation, so the 20% applies to the gain.
+
+When a corporation's building also has §1250 recapture, such as the bonus depreciation above straight-line on an improvement, that part comes out first, because it is already ordinary in full. The 20% then applies only to what is left of the depreciation.
+
+> **Example:** Sun Bear Outfitters Inc., a C corporation, sells a store building at a \$350,000 gain. It has claimed \$260,000 of depreciation on the building and its improvements, \$60,000 of it bonus depreciation above straight-line.
+>
+> - §1250 recapture = **\$60,000**, all ordinary income
+> - §291 amount = 20% × (\$260,000 - \$60,000) = **\$40,000** of ordinary income
+> - §1231 gain = \$350,000 - \$60,000 - \$40,000 = **\$250,000**
+
 <MultipleChoice id="MCQ-TCP-00694">
 
 Grizzly Inc., a C corporation, placed a warehouse in service in 2012 at a cost of \$600,000 for the building, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Grizzly sells the building to an unrelated buyer for \$700,000. What amount of the gain on the building is Section 1231 gain?
@@ -818,6 +858,36 @@ The ordering for a short-term loss favors the taxpayer, because each dollar of l
 
 > **Example:** Robin sells an office building used in her business at a \$100,000 gain, of which \$70,000 is unrecaptured §1250 gain, and has no other §1231 transactions and no lookback. She also has a \$25,000 short-term capital loss on stock. Her net capital gain is \$75,000. The loss reduces the 25% layer to \$45,000, and the other \$30,000 is taxed at 0%, 15%, or 20%.
 
+If Robin had held the stock for more than one year, her net capital gain would still be \$75,000, but the loss would come out of the other group. The 25% layer would stay at \$70,000, and only \$5,000 would be left for the lower rates. At a 15% rate, the short-term loss saves her 25% of \$25,000, or \$6,250, and the long-term loss saves 15% of it, or \$3,750.
+
+```drawing
+id: FIG-TCP-01193
+# The same loss comes out of a different layer
+text: Robin's $100,000 gain is $70,000 taxed at up to 25% and $30,000 at 0%, 15%, or 20%. A $25,000 short-term loss on stock leaves $45,000 and $30,000. A $25,000 long-term loss leaves $70,000 and $5,000.
+stack max=100000 The building's gain
+- gray 70000 $70,000 ;; At up to 25%
+- dark 30000 $30,000 ;; At lower rates
+stack max=100000 After a short-term loss
+- gray 45000 $45,000 ;; At up to 25%
+- (hatch) 25000 $25,000 ;; __The loss__
+- dark 30000 $30,000 ;; At lower rates
+stack max=100000 After a long-term loss
+- gray 70000 $70,000 ;; At up to 25%
+- (hatch) 25000 $25,000 ;; __The loss__
+- dark 5000 $5,000
+```
+
+So each loss of the year, or of an earlier one, has its own place in a building's gain:
+
+| The loss | Where it comes out first | What becomes of that gain |
+|---|---|---|
+| **§1231 loss on another asset this year** | The gain taxed at 0%, 15%, or 20%; the 25% layer shrinks only once the net §1231 gain is smaller than it | Gone |
+| **Nonrecaptured §1231 losses** of the prior five years (the lookback) | The 25% layer | Turns into ordinary income |
+| **Net short-term capital loss, or a capital loss carryover** | 28% gain, then the 25% layer | Gone |
+| **Long-term loss on stock this year** | The gain taxed at 0%, 15%, or 20% | Gone |
+
+None of them reduces §1250 recapture, which was ordinary income before the netting began.
+
 <MultipleChoice id="MCQ-TCP-00697">
 
 In 2027, Taylor, who is single, sells a warehouse used in his business at a \$90,000 gain, \$60,000 of it unrecaptured Section 1250 gain, and stock held for 6 months at a \$20,000 loss. He has no other Section 1231 transactions, capital gains, or capital losses, and no Section 1231 losses in the prior five years. What amount of Taylor's gain is taxed at a maximum rate of 25%?
@@ -888,6 +958,8 @@ bridge h=420 $
 - Old losses | -20000
 - (total) Capital gain | 175000
 ```
+
+What if Dana had sold the land at a \$100,000 loss? The net §1231 gain would be \$225,000 - \$100,000 = \$125,000, which is less than the building's \$150,000 of unrecaptured §1250 gain. The 25% portion is then limited to \$125,000, and the lookback takes \$20,000 of it, so \$105,000 is taxed at up to 25% and nothing is left for the lower rates. The equipment's \$65,000 of recapture is ordinary income either way, because the land's loss never reaches it.
 
 <MultipleChoice id="MCQ-TCP-00698">
 
@@ -970,6 +1042,20 @@ stack max=80000 Alex, single, loses $65,000
 - gray 15000 $15,000 ;; Capital loss
 stack max=80000 Sam and Priya, joint, lose $80,000
 - green 80000 $80,000 ;; Ordinary loss
+```
+
+Because the limit is for each year, an investor who can still sell may use two of them. Had Alex sold 600 of the 1,000 shares in December and the other 400 in January at the same price, the loss would be \$39,000 in the first year and \$26,000 in the second. Each is under \$50,000, so all \$65,000 would be ordinary. Stock that has already become worthless gives no such choice, because the whole loss falls in one year.
+
+```drawing
+id: FIG-TCP-01188
+# Two sales, two limits
+text: Alex's $65,000 loss on Section 1244 stock. Sold all at once, $50,000 is ordinary and $15,000 is capital. Sold in two parts, $39,000 in December and $26,000 in January, all of it is ordinary.
+stack max=65000 All the shares in December
+- green 50000 $50,000 ;; Ordinary
+- gray 15000 $15,000 ;; Capital
+stack max=65000 600 shares in December, 400 in January
+- green 39000 $39,000 ;; Ordinary, this year
+- green 26000 $26,000 ;; Ordinary, next year
 ```
 
 :::caution
@@ -1104,6 +1190,19 @@ columns h=420 max=100 lines=2
 - gray 3 years | 50%
 - green 4 years // Casey | 75%
 - gray 5 years // or more | 100%
+```
+
+The purchase date decides which column of the table applies, and the older column has no partial steps. Say that Morgan and Jordan each paid \$200,000 for newly issued QSBS of Bear Co., Morgan in May 2025 and Jordan in August 2025, and both sell in January 2030 for \$1,200,000. Each has a \$1,000,000 gain. Morgan has held the stock longer, about 4 years and 8 months, but it was acquired by July 4, 2025, so it needs more than 5 years, and Morgan excludes nothing. Jordan, past 4 years under the newer rule, excludes 75%, or \$750,000. Morgan could wait until the 5 years have passed, or roll the gain into other QSBS under §1045 (below).
+
+```drawing
+id: FIG-TCP-01189
+# Morgan held longer and excludes nothing
+text: Two sales of the same small business stock in January 2030, each at a $1,000,000 gain. Morgan bought in May 2025, under the older rule, and excludes none of it. Jordan bought in August 2025, under the newer rule, and excludes $750,000, with $250,000 taxed.
+stack max=1000000 Morgan: bought in May 2025, before the change
+- gray 1000000 $1,000,000 ;; Taxed
+stack max=1000000 Jordan: bought in August 2025, after the change
+- green 750000 $750,000 ;; Excluded
+- gray 250000 $250,000 ;; Taxed
 ```
 
 <MultipleChoice id="MCQ-TCP-00702">
@@ -1323,6 +1422,17 @@ small So 75% of the $80,000 paid in 2027, or $60,000, is gain.
 >
 > Every dollar Cub receives, including the \$70,000 deemed payment, is gain.
 
+```drawing
+id: FIG-TCP-01190
+# Part of the mortgage counts as a payment
+text: The $400,000 price of Cub Entertainment's property. Of the $250,000 mortgage that the buyer assumes, $180,000 is covered by Cub's basis and is not a payment, and the $70,000 above the basis is a payment in Year 1. The other $150,000 is cash. The $70,000 and the $150,000 make up the $220,000 contract price, and all of it is gain.
+stack max=400000 Price: $400,000
+- gray 180000 $180,000 ;; Mortgage, up to basis
+- dark 70000 $70,000 ;; Mortgage // above basis
+- green 150000 $150,000 ;; Cash
+small The $70,000 and the cash are the contract price: $220,000, all of it gain
+```
+
 <MultipleChoice id="MCQ-TCP-00707">
 
 In 2027, Jordan sells investment land with an adjusted basis of \$150,000 to an unrelated buyer for \$500,000. The buyer assumes Jordan's \$250,000 mortgage on the land, pays \$50,000 at closing, and gives a note for the remaining \$200,000, payable in four annual installments beginning in 2028, with adequate stated interest. There are no selling expenses. What amount of gain does Jordan recognize in 2027?
@@ -1382,6 +1492,32 @@ columns h=460 $ stacked
 - Year 1 | 26667 | 120000
 - Year 2 | 26667
 - Year 3 | 26667
+```
+
+Compare the tax with the cash before the price is agreed. If Quinn pays 35% on ordinary income and 15% on §1231 gain, the Year 1 tax is \$120,000 × 35% + \$26,667 × 15%, or about \$46,000, nearly half of the \$100,000 received. With only \$30,000 down and the rest in later years, the tax on the recapture alone, \$42,000, would be more than the buyer had paid. So a seller with a lot of recapture needs a down payment that at least covers the tax.
+
+The 25% gain on a building changes the order of the gain, not its timing:
+
+> **Example:** Avery, an individual, sells a building, depreciated straight-line, for \$360,000, payable in four equal payments of \$90,000 beginning in the year of sale. The gain is \$180,000, of which \$60,000 is unrecaptured §1250 gain.
+>
+> - Gross profit percentage = \$180,000 ÷ \$360,000 = **50%**, so each payment carries \$45,000 of gain
+> - Year 1: all \$45,000 is unrecaptured §1250 gain, taxed at up to 25%
+> - Year 2: the last \$15,000 of unrecaptured §1250 gain, then \$30,000 at 0%, 15%, or 20%
+> - Years 3 and 4: \$45,000 a year at 0%, 15%, or 20%
+>
+> This assumes that Avery has no other §1231 transactions and no lookback.
+
+```drawing
+id: FIG-TCP-01191
+# The 25% gain comes out first
+text: Avery's gain on the building, $45,000 with each of four payments. In Year 1, all $45,000 is taxed at up to 25%. In Year 2, $15,000 is taxed at up to 25% and $30,000 at 0%, 15%, or 20%. In Years 3 and 4, all $45,000 a year is taxed at 0%, 15%, or 20%.
+stack max=45000 Year 1
+- dark 45000 $45,000 ;; Up to 25%
+stack max=45000 Year 2
+- dark 15000 $15,000 ;; Up to 25%
+- green 30000 $30,000 ;; 0%, 15%, or 20%
+stack max=45000 Years 3 and 4, each
+- green 45000 $45,000 ;; 0%, 15%, or 20%
 ```
 
 <MultipleChoice id="MCQ-TCP-00708">

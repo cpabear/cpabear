@@ -8,341 +8,271 @@ spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---
 
-## Four inherited-basis traps (hook)
+## The same land, two different gains (hook)
 
 ```screen
-# Most inherited property takes __@ti1 value at death__
-[left 44]
-image inherited-house-stepup 3:2 w=540
+# What you inherit gets __@ti1 a new basis__
+[left 38]
+image will 1:1 w=480
 [right]
-big @h1 Four exam rules __@h1b* break the simple pattern__
+big @h1 Its value __@h1b* on the day of death__
 list plain
-- @h2 Joint spouses: __@h2b half a step-up__
-- @h3 Community property: __@h3b both halves__ step up
-- @h4 Alternate date: __@h4b six months__ or earlier
-- @h5 Income in respect of a decedent: __@h5b=yellow* no step-up__
---- @ov
-# Every trap turns on __@ti2 one question__
-cards h=210
-- @c1 ![house] __@c1b How they held title__ ;; Joint tenancy vs. // community property
-- @c2 ![weigh-dates] __@c2b Which date applies__ ;; Death, transfer, // or six months
-- @c3 ![piggybank] __@c3b Was it taxed yet__ ;; Traditional IRA, // unpaid wages
+- @h2 You take your basis off the price __@h2b when you sell__
+- @h3 A higher one is called __@h3b* a step-up__
+--- @two
+# One couple, one piece of land, __@ti2 two states__
+table Arthur dies, and Claire sells | In Ohio | In Texas
+- @p1 The price | ((@p1b=black $430,000)) | $430,000
+- @p2 Claire's gain | ((@p2b $130,000)) | @p3 ((@p3b $10,000))
+text @p4 The land and the price are __@p4b* the same__
 ```
 
-Most inherited property starts simply: basis equals [ti1] fair market value at death. [h1] On the CPA exam, [h1b] four rules break that pattern. [h2] Joint property of spouses gets [h2b] half a step-up. [h3] Community property steps up [h3b] both halves. [h4] An executor can elect a [h4b] six-month alternate valuation date if strict gates pass. [h5] And untaxed income earned before death gets [h5b] no step-up at all. [ov] Every trap turns on [ti2] one question: [c1] [c1b] how spouses held title, [c2] [c2b] which valuation date applies, [c3] and [c3b] whether the income was ever taxed. [title] In this video, we'll follow one couple's estate. We'll compute [joint] the half step-up for joint spouses, compare [comm] community property, test the gates for [alt] the alternate valuation date, and value [port] a three-asset estate. Then we'll handle [ird] income in respect of a decedent and finish with [all] one full checklist.
+When somebody dies and leaves you something, you usually get [ti1] a new basis in it. [h1] It's what the thing was worth [h1b] on the day of death. [h2] Your basis is what you take off the price [h2b] when you sell, so a higher one means a smaller gain. [h3] And when it goes up like this, it's called [h3b] a step-up. But it isn't always that simple. [two] Take a married couple, Arthur and Claire, and a piece of land [ti2] that they own together. Arthur dies. [p1] Later, Claire sells the land for [p1b] $430,000. [p2] In Ohio, her gain would be [p2b] $130,000. [p3] In Texas, it would be [p3b] $10,000. [p4] It's [p4b] the same land, and the same price. [title] In this video, we'll see why. We'll start with [joint] land that a couple owns together, [friends] two owners who aren't married, [comm] and the couple in Texas. Then we'll look at [alt] a date six months later, [port] and use it for a whole estate. Last, there's [ird] money that was never taxed.
 
-## Joint spouses: half a step-up (joint)
-
-```screen
-# Arthur and Claire own a home as __@ti1 joint tenants__
-[left 44]
-image inherited-house-stepup 3:2 w=540
-[right]
-big @a0 Ohio home, right of survivorship
-list plain
-- @a1 Bought for __@a1b $240,000__
-- @a2 __@a2b=yellow Claire paid all $240,000__ herself
-- @a3 Worth __@a3b $500,000__ when Arthur dies in 2026
---- @st
-# Only __@ti2 Arthur's half__ steps up
-stack @st max=500000 Original cost: $240,000
-- @s1 gray 120000 $120,000 ;; Claire's half
-- @s1 gray 120000 $120,000 ;; Arthur's half
-stack @s2 max=500000 Claire's basis: __@sum* $370,000__
-- @s2 gray 120000 __@s2b $120,000__ ;; Her half of cost
-- @s3 green 250000 __@s3b* $250,000__ ;; His half at death
---- @tr
-# Between spouses, __@ti3=yellow who paid does not matter__
-table Basis choices for Claire | Why right or wrong
-- @t1 $240,000 | Ignores __@t1b=yellow 50% estate rule__
-- @t2 $250,000 | Forgets __@t2b Claire's own half__
-- @t3 __@t3b* $370,000__ | __@t3c* Right__: $120,000 + $250,000
-- @t4 $500,000 | Only in __@t4b community property__ states
---- @te
-# Same 50% rule for __@ti5 tenants by the entirety__
-[left 38]
-image house 1:1 w=460
-[right]
-big @e1 Married joint ownership in // __@e1b common-law states__
-list plain
-- @e2 Exactly __@e2b* 50%__ enters the first spouse's estate
-- @e3 Does not matter __@e3b who provided the money__
---- @ns
-# Unmarried joint owners use __@ti6 who actually paid__
-[left 38]
-image partners 1:1 w=460
-[right]
-big @u0 Compare __@u0b spouses vs. non-spouses__
-list plain
-- @u1 Spouses: __@u1b* always 50%__ in estate, whoever paid
-- @u2 Siblings or friends: only the // __@u2b* share the decedent paid for__
-- @u3 If Claire and Arthur were siblings, // __@u3b=yellow $0__ would step up
---- @dn
-# Joint property can __@ti4 step down__, too
-columns h=370 $
-- (legend) gray Original cost ($300,000)
-- (legend) green Claire's new basis ($250,000)
-- @d1 Claire's half | 150000 | ((@d1b=black 150000))
-- @d2 Arthur's half | 150000 | ((@d2b 100000))
-text @d3 Land worth $200,000 at death: __@d3b=yellow half the loss disappears__
-```
-
-Meet Arthur and Claire. [a0] They live in Ohio and own a home as [ti1] joint tenants with right of survivorship. [a1] They bought it for [a1b] $240,000. [a2] The exam wrinkle: [a2b] Claire paid all $240,000 herself. [a3] When Arthur dies in 2026, the home is worth [a3b] $500,000. [st] Split the home in two. [s1] Each half started at $120,000. [s2] Claire keeps her half of original cost, [s2b] $120,000. [s3] [ti2] Only Arthur's half enters his estate and steps up to half of value at death, [s3b] $250,000. Add them for [sum] $370,000. [tr] Check the traps: [ti3] who paid doesn't matter between spouses. [t1] $240,000 misses the [t1b] 50% estate rule. [t2] $250,000 drops [t2b] Claire's own half. [t3] [t3b] $370,000 is [t3c] right. [t4] $500,000 is [t4b] community property. [te] And [ti5] tenants by the entirety works the same way. [e1] In [e1b] common-law states, [e2] married joint ownership puts [e2b] 50% in the first spouse's estate, [e3] no matter [e3b] who paid. [ns] That detail about Claire paying only traps you because [ti6] unmarried joint owners follow a different rule. [u0] Compare [u0b] spouses with non-spouses: [u1] spouses are [u1b] always 50% regardless of payment, [u2] while siblings or friends include only the [u2b] share the decedent actually paid for. [u3] Had Claire and Arthur been siblings, [u3b] nothing would step up. [dn] Joint property can [ti4] step down, too. Say Ohio land cost $300,000 and dropped to $200,000 at Arthur's death. [d1] Claire's half stays [d1b] $150,000, [d2] while Arthur's half drops to [d2b] $100,000, giving $250,000. [d3] [d3b] Half of that $100,000 loss disappears permanently.
-
-## Community property: a full step-up (comm)
+## A couple who own land together (joint)
 
 ```screen
-# In community property states, __@ti1* both halves__ step up
+# Arthur and Claire buy land __@ti1 in Ohio__
 [left 38]
-image deed 1:1 w=470
+image couple 1:1 w=480 | @ar Arthur | @cl Claire
 [right]
-big @c0 California, Texas, Arizona, // and other __@c0b community states__
 list plain
-- @c1 At least __@c1b half__ included in Arthur's estate
-- @c2 Both halves take __@c2b* value at death__
-- @c3 Even the half Claire __@c3b already owned__
---- @cl
-# Compare the same home __@ti2 side by side__
-columns h=400 $ stacked
+- @a1 They pay __@a1b $180,000__ for it
+- @a2 It is worth __@a2b $420,000__ when Arthur dies, in 2026
+- @a3 They are __@a3b* joint tenants__
+- @a4 So now __@a4b all of it__ is Claire's
+--- @hf
+# Only __@ti2 Arthur's half__ gets a new basis
+columns h=360 $ stacked
 - (legend) gray Claire's half
 - (legend) green Arthur's half
-- @b1 Original cost | 120000 | 120000
-- @b2 Joint tenants (Ohio) | 120000 | ((@b2b 250000))
-- @b3 Community property (Texas) | ((@b3a 250000)) | ((@b3b 250000))
---- @sl
-# Claire sells the home for __@ti3 $520,000__
-table Selling the same house | Joint (Ohio) | Community (Texas)
-- @x1 Sale price | $520,000 | $520,000
-- @x2 Claire's basis | ((@x2a=black 370,000)) | ((@x2b 500,000))
-- (total) @x3 Gain realized | __@x3a=yellow $150,000__ | ((@x3b $20,000))
-text @x4 Community property saves tax on __@x4b* $130,000__ of gain
---- @fl
-# Watch the flip side: __@ti4=yellow double step-down__
+- @b1 What they paid | 90000 | 90000
+- @b2 After Arthur dies | ((@b2b=black 90000)) | ((@b3b 210000))
+eq @b4 $90,000 + $210,000 | @b5 = ((@b5+0.3 $300,000))
+--- @who
+# What if Claire paid __@ti3 for all of it__?
 [left 38]
-image farmland 1:1 w=460
+image deed 1:1 w=480
 [right]
-table Land ($300,000 cost, $200,000 at death) | Basis
-- @f1 Joint tenants (Ohio): half drops | ((@f1b=black $250,000))
-- @f2 Community (Texas): both drop | ((@f2b $200,000))
-text @f3 The entire $100,000 loss __@f3b=yellow disappears__ in Texas
---- @co
-# Watch the combo trap: __@ti5 unelected six-month values__
-[left 38]
-image share-price 1:1 w=460
-[right]
-big @k0 Texas community stock in __@k0b Grizzly Inc.__
+big @c1 For a married couple, __@c1b* it does not matter__
 list plain
-- @k1 Bought for $100,000; worth __@k1b* $240,000__ at death
-- @k2 Six months later: $210,000 // (__@k2b=yellow no election made__)
-- @k3 Claire's basis: __@k3b* $240,000__ (both halves at death)
+- @c2 Half still __@c2b counts as his__
+- @c3 So her basis is __@c3b still $300,000__
+- @c4 It is the same for __@c4b tenants by the entirety__
+- @c5 That is a form of joint ownership // __@c5b only for married couples__
 ```
 
-Now move Arthur and Claire to a [c0] [c0b] community property state, such as California, Texas, or Arizona. [c1] When at least [c1b] half of community property is included in Arthur's estate, [c2] [ti1] both halves take [c2b] fair market value at death, [c3] including the half Claire [c3b] already owned. [cl] Put the same $240,000 home [ti2] side by side. [b1] Each half started at $120,000. [b2] As joint tenants in Ohio, only Arthur's half steps up to [b2b] $250,000, totaling $370,000. [b3] As community property in Texas, both [b3a] Claire's half and [b3b] Arthur's half jump to $250,000, totaling $500,000. [sl] Sell the home for [ti3] $520,000. [x1] Same $520,000 price. [x2] In Ohio, basis is [x2a] $370,000, leaving [x3] a [x3a] $150,000 gain. In Texas, basis is [x2b] $500,000, leaving only [x3b] $20,000. [x4] Title alone wiped out [x4b] $130,000 of taxable gain. [fl] Watch the flip side: a [ti4] double step-down. On that $300,000 land worth $200,000 at death, [f1] Ohio leaves [f1b] $250,000, [f2] while Texas drops both halves to [f2b] $200,000, [f3] so the entire $100,000 decline [f3b] disappears. [co] One exam favorite pairs community property with [ti5] unelected six-month values. [k0] Suppose Texas community shares of [k0b] Grizzly Inc. [k1] cost $100,000 and hit [k1b] $240,000 at death. [k2] Even if they drop to $210,000 six months later, when [k2b] no election was made, [k3] Claire's basis stays [k3b] $240,000 at death.
+[ti1] Here they are in Ohio, [ar] Arthur and [cl] Claire. [a1] They bought the land for [a1b] $180,000. [a2] When Arthur dies, in 2026, it's worth [a2b] $420,000. [a3] They owned it as [a3b] joint tenants. That means that when one of them dies, the other one owns all of it. [a4] So now [a4b] it's all Claire's. What's her basis? [hf] Think of the land as two halves. [b1] Each half cost $90,000. [b2] Claire's half was always hers. She didn't inherit it, so it stays at [b2b] $90,000. But [ti2] Arthur's half came from him, so it goes up to half of today's value, [b3b] $210,000. [b4] Add the two, [b5] and her basis is $300,000. [who] Now, what if Claire had paid [ti3] for all of it? [c1] For a married couple, [c1b] it doesn't matter. [c2] Half of the land still [c2b] counts as his, [c3] so her basis is [c3b] still $300,000. [c4] It's the same if the deed calls them [c4b] tenants by the entirety. [c5] That's a kind of joint ownership that's [c5b] only for married couples.
 
-## The alternate valuation date (alt)
+## Two owners who aren't married (friends)
 
 ```screen
-# One election moves the date __@ti1 six months later__
-[left 38]
-image weigh-dates 1:1 w=470
-[right]
-big @v0 __@v0b* Alternate valuation date__
-list plain
-- @v1 Chosen by the __@v1b executor__, not the heir
-- @v2 Covers __@v2b* every asset__ in the estate
-- @v3 Cannot cherry-pick asset by asset
---- @fl
-# The executor makes an __@ti5 irrevocable election__
-[left 38]
-image form 1:1 w=460
-[right]
-list plain
-- @f1 Filed on the estate tax return (__@f1b Form 706__)
-- @f2 Once made, the choice is __@f2b* irrevocable__
-- @f3 Pulls in __@f3b every asset__, even ones that rose
---- @gt
-# The election must lower __@ti2* two things__
-fork
-- @g1 Does it reduce the value of // the __@g1b* gross estate__? | @g1+1.5 No > Must use date of death
-- @g2 Does it also reduce the // __@g2b* estate tax__ owed? | @g2+1.5 No > Must use date of death
-- @g3 (end) Executor may elect // __@g3b* alternate valuation__
---- @no
-# When the election is __@ti3=yellow barred or ignored__
+# What if they were __@ti1 brother and sister__?
 buckets h=200
-- @n1 ![tax-return] Estate owes $0 estate tax
-  - @n1b Election is __@n1c=yellow* invalid__
-  - @n1d Cannot elect it just to // change income tax basis
-- @n2 ![calendar] Executor did not elect it
-  - @n2b Six-month values are // __@n2c=yellow* pure distraction__
-  - @n2d Use date of death
---- @tm
-# Value each asset on the __@ti4* earlier date__
-timeline 0..6 pad=40
-- @m0 0 Day of death ;; Jan 10
-- @m1 2 Month 2 ;; Sold by estate
-- @m2 4 Month 4 ;; Distributed to heir
-- @m3 6 Month 6 ;; July 10
-- @sp1 span green 0..6 __@sp1b* Earlier of 6 months or transfer/sale__
+- @d1 ![couple] Married
+  - @d2 Half counts as his, // __@d2b whoever paid__
+- @d3 ![receipts] Not married
+  - @d4 Only __@d4b* the part that he paid for__ // counts as his
+--- @ex
+# Then Claire's basis depends on __@ti2 who paid__
+columns h=400 $
+- @e1 She paid for all of it | ((@e1b=black 180000))
+- @e3 Married | 300000
+- @e2 green He paid for all of it | ((@e2b 420000))
+text @e4 So with friends or family, __@e4b* ask for the receipts__
+--- @tq
+# What if he paid for __@ti3 three quarters__ of it?
+stack @tq max=420000 The land on the day he dies: $420,000
+- @o1 green 315000 $315,000 ;; His three quarters: __@o1b a new basis__
+- @o2 (hatch) 105000 $105,000 ;; Her quarter: __@o2b=yellow no new basis__
+table Claire's basis |
+- @o3 Three quarters of $420,000 | ((@o3b=black $315,000))
+- @o4 A quarter of the $180,000 that they paid | ((@o4b=black 45,000))
+- (total) @o5 Together | ((@o5b $360,000))
 ```
 
-Now turn to the date. Normally, basis uses the day of death, yet [v0] the [v0b] alternate valuation date can move valuation [ti1] six months later. [v1] The [v1b] executor decides, not the heir. [v2] It is all or nothing across [v2b] every asset, [v3] with no cherry-picking. [fl] Making it is an [ti5] irrevocable election. [f1] The executor checks it on the federal estate tax return, [f1b] Form 706. [f2] Once filed, it is [f2b] irrevocable, [f3] and pulls in [f3b] every asset in the estate, even one that gained value after death. [gt] The exam loves the two gates: the election must lower [ti2] two things. [g1] First, does it reduce the [g1b] gross estate value? [g2] Second, does it reduce the [g2b] estate tax owed? [g3] Only two yeses permit [g3b] alternate valuation. [no] Watch two traps where six-month values are [ti3] barred or ignored. [n1] If an estate owes zero estate tax, the election is [n1b] [n1c] invalid, [n1d] because you cannot use it just to change income tax basis. [n2] If the executor did not elect it, six-month figures are [n2b] [n2c] pure distraction: [n2d] use date of death. [tm] When validly elected, value each asset on the [ti4] earlier of two dates: [m3] six months after [m0] death, or the date the asset is [m1] sold [m2] or distributed. [sp1] That [sp1b] earlier date sets the heir's basis.
+But say that they weren't married. Say they were [ti1] brother and sister. Then who paid does matter. [d1] For a married couple, half counts as his, [d2] [d2b] whoever paid. [d3] For anybody else, [d4] only [d4b] the part that he paid for counts as his, and only that part gets a new basis. [ex] So look at [ti2] Claire's basis now. [e1] If she paid for all of it, nothing counts as his. Her basis stays at [e1b] $180,000. [e2] If he paid for all of it, all of it does, and her basis is [e2b] $420,000. [e3] The married couple is in between, every time. [e4] So with friends or family, [e4b] ask for the receipts. [tq] And what if he had paid for [ti3] three quarters of it? [o1] Then three quarters of the land [o1b] gets a new basis, [o2] and her quarter [o2b] doesn't. [o3] Three quarters of today's value is [o3b] $315,000. [o4] Her own quarter stays at what it cost, [o4b] $45,000. [o5] Together, that's [o5b] $360,000.
 
-## Working a three-asset estate (port)
+## The same couple in Texas (comm)
 
 ```screen
-# Arthur dies Jan 10 with __@ti0 three estate assets__
-[left 54]
-doc Arthur's taxable estate ;; Values on Jan 10, 2026
-- @e1 Kodiak Corp. stock | __@e1b $200,000__
-- @e2 Polar Co. stock | __@e2b 120,000__
-- @e3 Warehouse lot | __@e3b 180,000__
-- (total) @e4 Total at death | ((@e4b=black $500,000))
+# Texas has __@ti1* community property__
+[left 38]
+image statehouse 1:1 w=480
 [right]
-image estate 1:1 w=420
---- @ch
-# Watch __@ti1 Polar Co. stock__ distributed early
-chart h=520 x=0..6 y=80000..130000:10000 $ xt="0 Jan 10 (death), 2 Month 2, 4 May 10 (dist.), 6 July 10 (6 mo)"
-- @d0 (ring@d0b) dot dark 0,120000 at=0.55,126000 ;; $120,000
-- @l1 line green 0,120000 4,108000 dur=1.4
-- @d4 (ring@d4b) dot green 4,108000 at=4.35,114000 ;; $108,000
-- @d4! arrow 2.5,95000 4,108000 ;; Distributed to Claire
-- @l2 line gray 4,108000 6,95000 dur=1.0
-- @d6 (ring@d6b) dot gray 6,95000 at=5.6,88000 ;; $95,000
---- @pl
-# Distribution at Month 4 __@ti4 locks in $108,000__
+list plain
+- @f1 So do __@f1b California, Arizona__, // and a few other states
+- @f2 It is what a couple buys __@f2b while they are married__
+- @f3 Each of them __@f3b owns half__
+--- @bo
+# There, __@ti2* both halves__ get a new basis
+columns h=430 $ stacked
+- (legend) gray Claire's half
+- (legend) green Arthur's half
+- @g1 Ohio | 90000 | 210000
+- @g2 Texas | ((@g2b 210000)) | ((@g3b 210000))
+text @g4 In Texas, her basis is __@g4b* $420,000__
+--- @se
+# Then Claire sells it __@ti3 for $430,000__
+table | In Ohio | In Texas
+- @i1 The price | $430,000 | $430,000
+- @i2 Her basis | ((@i2b=black (300,000))) | @i4 ((@i4b=black (420,000)))
+- (total) @i3 Her gain | ((@i3b $130,000)) | @i5 ((@i5b $10,000))
+--- @dn
+# But a value can __@ti4=yellow fall__, too
+columns h=400 $
+- @k1 What they paid | ((@k1b=black 180000))
+- @k2 Ohio | ((@k2b=black 165000))
+- @k3 Texas | ((@k3b 150000))
+text @k4 The land is worth __@k4b* $150,000__ when Arthur dies
+```
+
+Now let's move them to Texas. Texas has something called [ti1] community property. [f1] So do [f1b] California, Arizona, and a few other states. [f2] It's what a couple buys with their pay [f2b] while they're married. [f3] Each of them [f3b] owns half. That sounds like joint tenants, but the tax rule is different. [bo] When one of them dies, [ti2] both halves get a new basis, even the half that was always Claire's. [g1] In Ohio, only Arthur's half went up. [g2] In Texas, Claire's half goes to [g2b] $210,000, and Arthur's half does, [g3b] too. [g4] So her basis is [g4b] the whole $420,000. [se] And that's why [ti3] the two gains were so different. [i1] The price is $430,000. [i2] In Ohio, her basis was [i2b] $300,000, [i3] and her gain is [i3b] $130,000. [i4] In Texas, it's [i4b] $420,000, [i5] so the gain is only [i5b] $10,000. [dn] But this can hurt, when a value [ti4] falls. [k4] Say that the land is worth only [k4b] $150,000 when Arthur dies. [k1] They had paid [k1b] $180,000. [k2] In Ohio, only his half drops, so her basis is [k2b] $165,000. [k3] In Texas, both halves drop, and it's [k3b] $150,000. The whole loss is gone.
+
+## A date six months later (alt)
+
+```screen
+# There is one __@ti1 other date__
+[left 38]
+image weigh-dates 1:1 w=500
+[right]
+big @l1 The __@l1b* alternate valuation date__
+list plain
+- @l2 It is __@l2b six months__ after the death
+- @l3 The __@l3b executor__ decides
+- @l4 It helps when things __@l4b have lost value__
+--- @ts
+# The executor can use it only if it lowers __@ti2* two things__
+fork
+- @m1 Is the whole estate // __@m1b worth less__ on that date? | @m1+1.4 No > Day of death
+- @m2 Is there __@m2b less estate tax__ // to pay? | @m2+1.4 No > Day of death
+- @m3 (end) The later date // __@m3b can be used__
+--- @ar
+# Arthur's estate __@ti3=yellow* cannot use it__
+[left 38]
+image tax-return 1:1 w=460
+[right]
+list plain
+- @n1 In 2026, there is no estate tax // on __@n1b the first $15 million__
+- @n2 And what goes to his wife __@n2b is not taxed__
+- @n3 So there is __@n3b=yellow no tax to lower__
+- @n4 If the land drops to $380,000 in six months, // Claire __@n4b* still uses $420,000__
+```
+
+Everything so far used the day of death. But there's [ti1] one other date, [l1] called [l1b] the alternate valuation date. [l2] It's [l2b] six months after the death. [l3] And it's up to [l3b] the executor, the person who runs the estate. [l4] Why would anybody want it? Because things can [l4b] lose value in those months, and it's hard to pay estate tax on money that's gone. [ts] So it's only allowed if it lowers [ti2] two things. [m1] First, is the whole estate [m1b] worth less on the later date? If it isn't, you stay with the day of death. [m2] Second, is there [m2b] less estate tax to pay? The answer has to be yes again. [m3] Only then can the executor [m3b] use the later date. [ar] That means that Arthur's estate [ti3] can't. [n1] For a death in 2026, there's usually no estate tax [n1b] on the first $15 million. [n2] And what goes to his wife [n2b] isn't taxed at all. [n3] So there's [n3b] no tax to lower. [n4] Even if the land drops to $380,000 in those six months, Claire [n4b] still uses $420,000.
+
+## A whole estate on the later date (port)
+
+```screen
+# Otto leaves __@ti1 $20 million__ to his daughter, Greta
+[left 38]
+image grandparent 1:1 w=480 | @gr Greta | @ot Otto
+[right]
+list plain
+- @q1 He dies on __@q1b January 10, 2026__
+- @q2 $20 million - $15 million = __@q2b $5 million__ taxed
+- @q3 At 40%, the tax is __@q3b* $2 million__
+--- @po
+# What if something leaves the estate __@ti2 early__?
+columns h=390 $
+- @r1 January 10 | ((@r1b=black 6000000))
+- @r2 green May: Greta gets them | ((@r2b 5400000))
+- @r3 July 10 | 4800000
+text @r4 Use the day that __@r4b* they leave__
+small Otto's shares in Polar Inc.
+--- @ta
+# Now value __@ti3* everything__ he left
+table In millions | Day of death | The later date
+- @s1 Kodiak Corp. stock, still there in July | $9.0 | ((@s1b=black $8.5))
+- @s2 Polar Inc. stock, given to Greta in May | 6.0 | ((@s2b=black 5.4))
+- @s3 Land, sold in March | 4.6 | ((@s3b=black 4.5))
+- @s4 His retirement account | 0.4 | ((@s4b=black 0.4))
+- (total) @s5 All | ((@s5b=black $20.0)) | @s6 ((@s6b $18.8))
+--- @sv
+# Does it __@ti4 lower the tax__?
+table In millions | Day of death | The later date
+- @u1 The estate | $20.0 | ((@u1b=black $18.8))
+- @u2 No tax on this part | (15.0) | (15.0)
+- @u3 Taxed | 5.0 | ((@u3b=black 3.8))
+- (total) @u4 Estate tax, at 40% | $2.00 | ((@u4b $1.52))
+text @u5 That saves __@u5b* $480,000__
+--- @co
+# But Greta's basis __@ti5=yellow is lower, too__
 [left 38]
 image shares 1:1 w=460
 [right]
-table Polar Co. stock values | Basis?
-- @p1 Jan 10 (death): $120,000 | Only if no election
-- @p2 May 10 (distributed): $108,000 | __@p2b* Claire's basis__
-- @p3 July 10 (6 months): $95,000 | __@p3b=yellow Never__ (left early)
---- @tb
-# Arthur's taxable estate: __@ti2 three assets valued__
-table Asset | At death | Alternate event | Basis
-- @r1 Kodiak Corp. stock | $200,000 | Held at 6 mo | ((@r1b $170,000))
-- @r2 Polar Co. stock | 120,000 | Dist. Month 4 | ((@r2b 108,000))
-- @r3 Warehouse lot | 180,000 | __@r3a Sold Month 2__ | ((@r3b 175,000))
---- @wh
-# Selling at Month 2 __@ti6 also locks the value__
+list plain
+- @v1 Her Polar Inc. shares: __@v1b $5.4 million__, // not $6 million
+- @v2 The choice covers __@v2b* everything__
+- @v3 And the executor cannot __@v3b=yellow undo it__ later
+--- @lo
+# Greta sells in June, and it is __@ti6* long-term__
 [left 38]
-image warehouse 1:1 w=460
+image calendar 1:1 w=460
 [right]
-table Warehouse lot values | Used?
-- @w1 Jan 10 (death): $180,000 | Only if no election
-- @w2 Month 2 (sold): $175,000 | __@w2b* Estate value__
-- @w3 July 10 (6 months): $160,000 | __@w3b=yellow Ignored__ (sold early)
---- @br
-# Both gates pass: gross estate drops __@ti5 $47,000__
-bridge h=440 $
-- @b0 (start) Value at death | ((@b0b=black 500000))
-- @b1 Kodiak Corp. // stock | -30000
-- @b2 Polar Co. // stock | -12000
-- @b3 Warehouse lot | -5000
-- @b4 (total) Alternate total | ((@b4b 453000))
---- @hp
-# Every inherited asset is __@ti3* always long-term__
-svg h=380
-<arrow x="0" y="20" width="1440" class="gray" data-at="h1" text="Bought 2 weeks before death ;; Sold 2 weeks after" />
-<arrow x="0" y="180" width="1440" class="green" data-at="h2" text="Still long-term ;; No 1-year wait required" />
-text @h3 Applies whether valued at death or on the __@h3b alternate valuation date__
+list plain
+- @w1 She has had the shares for __@w1b one month__
+- @w2 What you inherit is __@w2b* always long-term__
 ```
 
-Work a taxable estate where Arthur dies January 10, 2026, with [ti0] three assets, and the executor validly elects alternate valuation. [e1] Kodiak Corp. stock is [e1b] $200,000. [e2] Polar Co. stock is [e2b] $120,000. [e3] A warehouse lot is [e3b] $180,000, [e4] totaling [e4b] $500,000. [ch] Zoom in on [ti1] Polar Co. stock. [d0] At death, it's [d0b] $120,000. [l1] Prices fall, and on May 10, Month 4, [d4] the estate distributes those shares to Claire at [d4b] $108,000. [l2] By July 10, Month 6, [d6] they drop to [d6b] $95,000. [pl] Distribution at Month 4 [ti4] locks in $108,000. [p1] $120,000 applies only without an election. [p2] May 10 is [p2b] Claire's basis, [p3] and July 10 is [p3b] never used because the shares left early. [tb] Value [ti2] all three assets together. [r1] Kodiak Corp. stock stays in the estate past six months, taking [r1b] $170,000. [r2] Polar Co. stock distributed at Month 4 locks at [r2b] $108,000. [r3] The warehouse lot is [r3a] sold at Month 2 for [r3b] $175,000. [wh] Selling early [ti6] locks the value just like a distribution: [w1] pass over death value, [w2] lock in the Month 2 sale as [w2b] estate value, [w3] and [w3b] ignore the lower six-month quote. [br] Check the bridge: gross estate drops [ti5] $47,000, [b0] from [b0b] $500,000 [b1] down $30,000 on Kodiak Corp., [b2] $12,000 on Polar Co., [b3] and $5,000 on the lot [b4] to [b4b] $453,000, lowering estate tax too. [hp] And inherited property is [ti3] always long-term. [h1] Bought two weeks before death and sold two weeks after? [h2] Still long-term, [h3] under death value or the [h3b] alternate valuation date.
+So let's look at somebody whose estate can use it. This is [ot] Otto, with his daughter, [gr] Greta. He leaves her everything, [ti1] $20 million. [q1] He dies on [q1b] January 10, 2026. [q2] Take off the $15 million, and [q2b] $5 million is taxed. [q3] The rate is 40%, so the tax is [q3b] $2 million. Now try the later date. [po] One thing first. What if something leaves the estate [ti2] before the six months are up? Look at his shares in Polar Inc. [r1] They're worth [r1b] $6 million on the day he dies. [r2] In May, the executor hands them to Greta, when they're worth [r2b] $5.4 million. [r3] By July 10, they've dropped again. [r4] You use the day that [r4b] they leave, so it's the value in May. [ta] Now value [ti3] everything he left. [s1] The Kodiak stock is still there in July, so it's [s1b] $8.5 million. [s2] The Polar stock is [s2b] $5.4 million, from May. [s3] The land was sold in March, so it takes its price, [s3b] $4.5 million. [s4] And his retirement account is [s4b] the same. [s5] So the estate goes from [s5b] $20 million [s6] down to [s6b] $18.8 million. That's the first test. [sv] Does it also [ti4] lower the tax? [u1] Start with [u1b] $18.8 million. [u2] Take off the 15, [u3] and [u3b] $3.8 million is taxed. [u4] At 40%, that's [u4b] $1.52 million. [u5] It saves [u5b] $480,000, so the executor can use it. [co] But there's a price. Greta's basis [ti5] is lower, too. [v1] Her Polar shares have a basis of [v1b] $5.4 million, not $6 million. So if they go up again, she has a bigger gain. [v2] And the choice covers [v2b] everything. The executor can't pick one date for the shares and another for the land, [v3] or [v3b] undo it later. [lo] Say that Greta sells those shares in June. [w1] She's only had them for [w1b] one month. Is her gain short-term? No. [w2] What you inherit is [w2b] always long-term, [ti6] on either date.
 
-## Income that gets no step-up (ird)
+## Money that was never taxed (ird)
 
 ```screen
-# Three examples of __@ti1* income in respect of a decedent__
-cards h=220
-- @k1 ![piggybank] __@k1b Traditional IRA // or 401(k)__ ;; Pre-tax savings // and earnings
-- @k2 ![check] __@k2b Unpaid wages__ ;; Earned before death, // paid after
-- @k3 ![contract] __@k3b Installment note__ ;; Untaxed gain on // an earlier sale
-text @k4 Called __@k4b* IRD__: no step-up to value at death
---- @ru
-# Claire takes Arthur's basis, __@ti2=yellow* usually zero__
+# One thing gets __@ti1=yellow* no new basis__
 [left 38]
-image piggybank 1:1 w=470
+image piggybank 1:1 w=460
 [right]
-big @u0 Why __@u0b* no step-up__?
+big @x1 Otto's traditional IRA: __@x1b $400,000__
 list plain
-- @u1 Arthur earned it, but __@u1b=yellow never paid income tax__ on it
-- @u2 Claire reports it __@u2b as received__
-- @u3 Same character: ordinary for __@u3c IRA__ or wages, // __@u3b capital__ for an installment sale
---- @ex
-# Arthur leaves a __@ti3 $300,000 traditional IRA__
-[left 54]
-doc Inherited traditional IRA ;; Facts
-- @e1 Value at death (pre-tax) | $300,000
-- @e2 Arthur's basis | __@e2b=yellow $0__
-- @e3 Estate tax on IRA | __@e3b $120,000__
-- @e4 Withdrawn next year | __@e4b $312,000__
-[right]
-image tax-return 1:1 w=430
---- @tp
-# Separate __@ti4 gross income__ from the estate tax deduction
-table Claire's return when she withdraws $312,000 | Amount | Rule
-- @p1 Gross income included | ((@p1b $312,000)) | __@p1c* Full withdrawal__ (ordinary)
-- @p2 Estate tax attributable to IRD | ((@p2b=black $120,000)) | __@p2c* Separate deduction__
-text @p3 Never report $12,000 or __@p3b=yellow $192,000__ as gross income
+- @x2 He __@x2b never paid income tax__ on it
+- @x3 So Greta's basis is __@x3b=yellow zero__
+- @x4 It is __@x4b* income in respect of a decedent__
+small An IRA is an individual retirement account
+--- @dr
+# The next year, Greta takes out __@ti2 $415,000__
+table On her tax return |
+- @y1 Income | ((@y1b $415,000))
+- @y2 A separate deduction: 40% × $400,000 of estate tax | ((@y2b=black $160,000))
+text @y3 Do not report __@y3b=yellow* $255,000__ of income
 --- @nt
-# An inherited installment note keeps __@ti6 capital gain__
+# It is the same when __@ti3 a buyer still owes him__
 [left 38]
 image contract 1:1 w=460
 [right]
-big @i0 Arthur sold land before death // on an __@i0b installment note__
 list plain
-- @i1 Remaining untaxed gain gets __@i1b=yellow* no step-up__
-- @i2 Claire uses Arthur's __@i2b gross profit ratio__
-- @i3 Keeps __@i3b* capital gain__ character as she collects
---- @hv
-# Compare __@ti5 the house__ with __@ti5b the traditional IRA__
+- @z1 He sold some land, and __@z1b 60% of the price__ was profit
+- @z2 A $10,000 payment comes to Greta: // __@z2b $6,000 is her gain__
+- @z3 It is a __@z3b* capital gain__, as it was for him
+--- @cm
+# So ask if he had __@ti4 already paid tax__ on the money
 buckets h=200
-- @v1 ![house] Inherited home
-  - @v1b Resets to __@v1c* value at death__
-  - @v1d Untaxed growth disappears
-- @v2 ![piggybank] Traditional IRA (IRD)
-  - @v2b Keeps Arthur's __@v2c=yellow* $0 basis__
-  - @v2d Full withdrawal is ordinary income
+- @aa ![shares] He had
+  - @aa Shares, land, a house
+  - @ab __@ab1* A new basis__
+- @ac ![piggybank] He had not
+  - @ac An IRA, a last paycheck, // payments still owed
+  - @ad __@ad1=yellow* No new basis__
 ```
 
-Now the biggest exception: [ti1] income in respect of a decedent, [k4] or [k4b] {IRD|I R D}. [k1] Classic items are a [k1b] traditional IRA or 401(k), [k2] [k2b] unpaid wages paid after death, [k3] and [k3b] installment sale receivables. [ru] Here, the fair market value rule doesn't apply. Claire takes Arthur's basis, [ti2] usually zero. [u0] Why [u0b] no step-up? [u1] Arthur earned or deferred it and [u1b] never paid income tax. [u2] Claire reports it [u2b] as received, [u3] keeping the same character: ordinary for an [u3c] IRA or paycheck, [u3b] capital gain for an installment sale of land. [ex] Work the classic trap. Arthur leaves a [ti3] $300,000 traditional IRA from pre-tax money. [e1] Worth $300,000 at death, [e2] Arthur's basis is [e2b] zero. [e3] Estate tax attributable to it is [e3b] $120,000. [e4] Next year, Claire withdraws [e4b] $312,000. [tp] Separate [ti4] gross income from her deduction. [p1] With zero basis, gross income is the full [p1b] $312,000 of [p1c] ordinary income. [p2] The [p2b] $120,000 estate tax is a [p2c] separate deduction; it never lowers gross income. [p3] Never pick $12,000 or [p3b] $192,000. [nt] Notice how an installment note differs in character, keeping [ti6] capital gain. [i0] If Arthur sold investment land on an [i0b] installment note before death, [i1] the remaining untaxed gain gets [i1b] no step-up. [i2] Claire applies his [i2b] gross profit ratio as payments arrive, [i3] reporting [i3b] capital gain just as Arthur would have. [hv] Put [ti5] the house next to [ti5b] the IRA: [v1] the home [v1b] resets to [v1c] value at death so [v1d] growth escapes income tax; [v2] the IRA keeps [v2b] [v2c] $0 basis so [v2d] every dollar withdrawn is taxed.
+One thing in that estate gets [ti1] no new basis, on any date. [x1] It's Otto's retirement account. That's a traditional IRA, with [x1b] $400,000 in it. [x2] He [x2b] never paid income tax on that money. Somebody has to, and now it's Greta. [x3] So her basis is [x3b] zero. [x4] The law calls it [x4b] income in respect of a decedent. A decedent is a person who has died. [dr] The account grows a little, and the next year, she takes out [ti2] all $415,000. [y1] With no basis, all of it is income, [y1b] $415,000. [y2] But the estate has paid tax on this account, too. 40% of $400,000 is [y2b] $160,000, and she can deduct that. [y3] It goes on a line of its own, with her itemized deductions. So don't take one from the other, and report [y3b] $255,000 of income. [nt] It's the same when [ti3] a buyer still owed him money. [z1] Say that Otto had sold some land, to be paid for over ten years, and [z1b] 60% of the price was his profit. [z2] The next $10,000 payment comes to Greta, so [z2b] $6,000 of it is her gain. [z3] And it's still [z3b] a capital gain, as it would've been for him. [cm] So here's the question to ask. Had he [ti4] already paid tax on the money? [aa] If he had, as with shares, land, or a house, [ab] it gets [ab1] a new basis. [ac] If he hadn't, as with an IRA, or a last paycheck, [ad] there's [ad1] no new basis.
 
-## The whole estate on one checklist (all)
-
-```screen
-# Put __@ti1 Claire's whole checklist__ side by side
-table Asset | Rule that controls | Claire's basis
-- @a1 Ohio home (joint) | Half steps up | __@a1b $370,000__
-- @a2 Texas home (community) | Both halves step up | __@a2b $500,000__
-- @a3 Polar Co. stock (alt. date) | Distributed Month 4 | __@a3b $108,000__
-- @a4 Traditional IRA (IRD) | Zero step-up ($120k deduction) | __@a4b=yellow $0__
---- @gi
-# Never mix up __@ti2 gifts and inheritances__
-table Feature | Gifted property | Inherited property
-- @g1 Basis | __@g1a Donor's basis__ (carryover) | __@g1b* Value at death__ (or alt. date)
-- @g2 Built-in loss | Dual-basis rule (gift-date value) | __@g2b=yellow Lost__ (step-down)
-- @g3 Holding period | Tacks with donor's basis | __@g3b* Always long-term__
-text @g4 Exam questions routinely test __@g4b gifts and inheritances__ in the same set
-```
-
-Put [ti1] Claire's checklist on one table. [a1] Ohio joint home: half steps up to [a1b] $370,000. [a2] Texas community home: both halves reach [a2b] $500,000. [a3] Polar Co. stock: Month 4 distribution locks at [a3b] $108,000. [a4] Traditional IRA: {IRD|I R D} stays at [a4b] zero basis, with estate tax deducted separately. [gi] Last check: never mix up [ti2] gifts and inheritances. [g1] Gifts carry over [g1a] donor's basis; inheritances take [g1b] value at death or the alternate date. [g2] Gifts use the dual-basis rule for losses; inheritances [g2b] lose built-in losses via step-down. [g3] Gifts tack with donor's basis; inheritances are [g3b] always long-term. [g4] Read carefully whenever [g4b] both appear together.
-
-## Inherited traps on one screen (recap)
+## The rules on one screen (recap)
 
 ```screen
-# Four rules beyond __@ti1 value at death__
+# What is the basis of what you inherit?
 recap
-- @r1 :home: Joint spouses | __@r1b* Half steps up__ (or down), whoever paid
-- @r2 :map-pin: Community property | __@r2b* Both halves__ reset if half is in estate
-- @r3 :calendar-clock: Alternate date | Lowers __@r3b* gross estate and tax__; all or nothing
-- @r4 :arrow-right-left: Early transfer | Earlier of __@r4b* 6 months or distribution/sale__
-- @r5 :piggy-bank: IRD (IRA, wages) | __@r5b=yellow* Zero step-up__; estate tax deducted separately
-- @r6 :clock: Holding period | Inherited property is __@r6b* always long-term__
+- @ra :heart: Married owners | __@rab* Half changes__, whoever paid
+- @rb :users: Not married | __@rbb* Only the part__ that the other one paid for
+- @rc :map-pin: Community property | __@rcb* Both halves__ change
+- @rd :calendar-clock: Six months later | Only if the __@rdb* estate and its tax__ are lower
+- @re :package-open: Something leaves early | Use __@reb* the day that it leaves__
+- @rf :piggy-bank: Never taxed | __@rfb=yellow* No new basis__, and a deduction for estate tax
 ```
 
-Keep these four rules beside [ti1] value at death. [r1] For spouses holding jointly, [r1b] half steps up or down regardless of who paid. [r2] For community property, [r2b] both halves reset if at least half enters the estate. [r3] The alternate valuation date is all or nothing and must lower [r3b] both gross estate and estate tax. [r4] Each asset uses the earlier of [r4b] six months or its distribution or sale date. [r5] {IRD|I R D} gets [r5b] zero step-up, with estate tax deducted separately. [r6] And inherited property is [r6b] always long-term.
+Let's put it on one screen. [ra] When a married couple owns something as joint tenants, [rab] half of it changes, whoever paid. [rb] When the owners aren't married, it's [rbb] only the part that the other one paid for. [rc] With community property, [rcb] both halves change, up or down. [rd] The executor can use the date six months later only if [rdb] the estate and its tax are both lower. [re] If something leaves before then, you use [reb] the day that it leaves. [rf] And money that was never taxed gets [rfb] no new basis.
 
 ## Where to go next (outro)
 
-[links] Check how title was held, whether the alternate date applied, and whether any asset is untaxed income, and every inherited-basis question becomes clear. [next] In the next video, we decide when business spending must be capitalized into basis and when you can deduct it right away under the repair and safe harbor rules. [date] Let's keep going.
+[links] So when you inherit something, don't only ask what it's worth. Ask how it was owned, which date counts, and whether anybody has paid tax on it. [next] In the next video, a company spends money on its building and its equipment. Some of it can be deducted right away, and some of it can't. [date] See you there.

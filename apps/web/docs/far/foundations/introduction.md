@@ -220,6 +220,8 @@ svg w=760 h=1610
 
 You can check the same links in any company's report. Mattel, the maker of Barbie and Hot Wheels, earned about \$398 million in 2025. That net income is also the first line of its statement of cash flows. And because Mattel declared no dividends, it is the whole change in retained earnings, which went from about \$3.6 billion to \$4.0 billion. The cash at the end of its statement of cash flows, about \$1,243 million, is the cash on its balance sheet ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/R3.htm)).
 
+That cash was about \$145 million less than a year earlier, even though Mattel earned a profit. One reason is that it spent about \$600 million to buy back its own shares. A buyback uses cash, but it is a transaction with owners, so it is not an expense and never reaches the income statement.
+
 </RealExample>
 
 Because the statements tie together, you can work backward from one to another. Suppose Bear Co.'s retained earnings rose from \$500,000 to \$560,000 during the year, and Bear declared \$40,000 of dividends. If nothing else affected retained earnings, net income must have been \$100,000:
@@ -239,6 +241,17 @@ buckets h=190
 - ![cash] Cash flows
   - The payment shows when // the dividend is __paid__
 ```
+
+The common mistake in working backward is to stop at the change. Bear's retained earnings rose by only \$60,000, but it earned \$100,000: the other \$40,000 was income too, and it went out as dividends.
+
+A set of statements can also balance and still be wrong, because an amount in the wrong equity account does not change the total. Suppose a draft of Sloth Security's balance sheet shows common stock of \$20,000, retained earnings of \$41,000, and AOCI of \$2,000. Total equity is \$63,000, which is right. Rolling each account forward finds the error:
+
+| Account | Beginning | Activity | Should be | Draft |
+| --- | ---: | --- | ---: | ---: |
+| Retained earnings | \$28,000 | + \$18,000 net income - \$6,000 dividends | \$40,000 | \$41,000 |
+| AOCI | \$2,000 | + \$1,000 OCI | \$3,000 | \$2,000 |
+
+Somebody added the \$1,000 of OCI to retained earnings instead of AOCI.
 
 <MultipleChoice id="MCQ-FAR-00004">
 

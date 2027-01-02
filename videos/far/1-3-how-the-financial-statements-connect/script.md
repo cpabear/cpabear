@@ -84,7 +84,7 @@ svg h=480
 <g><text x="0" y="34" font-weight="500">Income statement</text><line x1="0" y1="52" x2="460" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
 <text x="0" y="100">Revenues</text><text x="460" y="100" text-anchor="end">120,000</text>
 <text x="0" y="148">Expenses</text><text x="460" y="148" text-anchor="end">(102,000)</text>
-<text x="0" y="196" hl="a*">Net income</text><text x="460" y="196" text-anchor="end">18,000</text>
+<text x="0" y="196" hl="a*">Net income</text><text x="460" y="196" text-anchor="end" hl="a2*">18,000</text>
 <g><text x="560" y="34" font-weight="500">Comprehensive income</text><line x1="560" y1="52" x2="1020" y2="52" style="stroke:var(--text);stroke-width:3" /></g>
 <text x="560" y="100" hl="b*">Net income</text><text x="1020" y="100" text-anchor="end">18,000</text>
 <text x="560" y="148">OCI</text><text x="1020" y="148" text-anchor="end">1,000</text>
@@ -94,7 +94,7 @@ svg h=480
 <text x="1120" y="148">OCI</text><text x="1580" y="148" text-anchor="end">1,000</text>
 <text x="1120" y="196">Dividends</text><text x="1580" y="196" text-anchor="end">(6,000)</text>
 <g><text x="0" y="314" font-weight="500">Cash flows</text><line x1="0" y1="332" x2="460" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
-<text x="0" y="380" hl="e*">Net income</text><text x="460" y="380" text-anchor="end">18,000</text>
+<text x="0" y="380" hl="e*">Net income</text><text x="460" y="380" text-anchor="end" hl="e2*">18,000</text>
 <text x="0" y="428">Change in cash</text><text x="460" y="428" text-anchor="end">5,000</text>
 <text x="0" y="476">Ending cash</text><text x="460" y="476" text-anchor="end">25,000</text>
 <g><text x="1120" y="314" font-weight="500">Balance sheet</text><line x1="1120" y1="332" x2="1580" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
@@ -126,7 +126,7 @@ text @x3 Together, that is __@x3b* $4.0 billion__
 small Rounded, from Mattel's Form 10-K for 2025
 ```
 
-The first link is net income. [a] It starts at the bottom of [ti1] the income statement: $18,000. [b] It's the first line of comprehensive income. [c] It goes into the statement of changes in equity, [d] and it ends up on the balance sheet, inside retained earnings. [e] And if Sloth uses the indirect method, its cash flow statement starts there, too. [roll] Here's that step into retained earnings. [r0] The account started the year at $28,000. [r1] Net income puts in $18,000. [r2] Then [ti2] dividends take out $6,000. They're not an expense, so they aren't on the income statement. [r3] That leaves $40,000. [dec] Watch the date of [ti3] a dividend. [v0] [v1] Retained earnings go down on the day that it's [v1b] declared. [w0] [w1] The cash flow statement waits until it's [w1b] paid. So if that's in January, the two are in different years. [mre] At Mattel, this link is easy to see, because it had [ti4] no dividends in 2025. [x1] It started the year with [x1b] $3.6 billion of retained earnings. [x2] Net income added [x2b] $0.4 billion, [x3] and it ended with [x3b] $4.0 billion.
+The first link is net income. [a] It starts at the bottom of [ti1] the income statement: [a2] $18,000. [b] It's the first line of comprehensive income. [c] It goes into the statement of changes in equity, [d] and it ends up on the balance sheet, inside retained earnings. [e] And its cash flow statement starts there, too, because Sloth uses the indirect method. That method [e2] starts with net income, and works back to cash. [roll] Here's that step into retained earnings. [r0] The account started the year at $28,000. [r1] Net income puts in $18,000. [r2] Then [ti2] dividends take out $6,000. They're not an expense, so they aren't on the income statement. [r3] That leaves $40,000. [dec] Watch the date of [ti3] a dividend. [v0] [v1] Retained earnings go down on the day that it's [v1b] declared. [w0] [w1] The cash flow statement waits until it's [w1b] paid. So if that's in January, the two are in different years. [mre] At Mattel, this link is easy to see, because it had [ti4] no dividends in 2025. [x1] It started the year with [x1b] $3.6 billion of retained earnings. [x2] Net income added [x2b] $0.4 billion, [x3] and it ended with [x3b] $4.0 billion.
 
 ## The second link: gains that skip it (oci)
 
@@ -137,7 +137,7 @@ image bond 1:1 w=460
 [right]
 list plain
 - @b1 Sloth Security holds some bonds // as __@b1b available for sale__
-- @b2 Their value went up by __@b2b $1,000__
+- @b2 Their value went up by __@b2b $1,000__, after tax
 - @b3 It has not sold them, so this is // __@b3b* other comprehensive income__ (OCI)
 --- @map
 # OCI has __@ti2 a line of its own__
@@ -163,8 +163,8 @@ svg h=480
 <g><text x="1120" y="314" font-weight="500">Balance sheet</text><line x1="1120" y1="332" x2="1580" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
 <text x="1120" y="380">Cash</text><text x="1580" y="380" text-anchor="end">25,000</text>
 <text x="1120" y="428">Retained earnings</text><text x="1580" y="428" text-anchor="end">40,000</text>
-<text x="1120" y="476" hl="h*">AOCI</text><text x="1580" y="476" text-anchor="end">3,000</text>
-text @h2 AOCI is __@h2b accumulated__ other comprehensive income
+<text x="1120" y="476" hl="h*">AOCI</text><text x="1580" y="476" text-anchor="end" hl="h4*">3,000</text>
+text @h2 __@h2b Accumulated__ OCI: __@h3 $2,000__ from before, and $1,000 this year
 --- @cmp
 # Comprehensive income is __@ti5 $19,000__
 stack max=19000 Sloth Security, Year 2
@@ -174,14 +174,14 @@ text @k3 Dividends are __@k3b=yellow* not in it__: // they are paid to the owner
 --- @tab
 # So each part of equity gets __@ti3 its own column__
 table Changes in equity | Common stock | Retained earnings | AOCI | Total
-- @o1 January 1 | $20,000 | $28,000 | $2,000 | $50,000
+- @o1 __@o1b January 1__ | $20,000 | $28,000 | $2,000 | $50,000
 - @o2 __@o2b Net income__ | | 18,000 | | 18,000
 - @o3 __@o3b OCI__ | | | 1,000 | 1,000
 - @o4 __@o4b Dividends__ | | (6,000) | | (6,000)
-- @o5 (double) __@o5b* December 31__ | $20,000 | $40,000 | $3,000 | $63,000
+- @o5 (double) __@o5b* December 31__ | $20,000 | $40,000 | $3,000 | ((@o6 $63,000))
 ```
 
-The second link is for the gains and losses that [ti1] skip net income. [b1] Sloth holds some bonds, and it classifies them as [b1b] available for sale. [b2] This year, their value went up by [b2b] $1,000. [b3] It hasn't sold them, so that gain isn't in net income. It's called [b3b] other comprehensive income, or OCI. [map] So where does it go? [f] It's added after net income, to get comprehensive income. [g] Then it goes into the statement of changes in equity. [h] And on the balance sheet, it doesn't go into retained earnings. It has [ti2] a line of its own, called AOCI. [h2] The A is for [h2b] accumulated, because it adds up from year to year. [cmp] So comprehensive income is [k1] [k1b] $18,000 of net income, [k2] plus [k2b] $1,000 of OCI. That's [ti5] $19,000. [k3] Dividends are [k3b] not in it. They're a payment to the owners, so they're not income of any kind. [tab] In the statement of changes in equity, each part gets [ti3] its own column. [o1] Here's where Sloth started. [o2] [o2b] Net income goes under retained earnings. [o3] [o3b] OCI goes under AOCI. [o4] [o4b] Dividends come out of retained earnings. [o5] And the last row, [o5b] December 31, is the equity section of the balance sheet, number for number.
+The second link is for the gains and losses that [ti1] skip net income. [b1] Sloth holds some bonds, and it classifies them as [b1b] available for sale. That means it may sell them one day, but it isn't trading them. [b2] This year, their value went up by [b2b] $1,000, after tax. [b3] It hasn't sold them, so that gain isn't in net income. It's called [b3b] other comprehensive income, or OCI. [map] So where does it go? [f] It's added after net income, to get comprehensive income. [g] Then it goes into the statement of changes in equity. [h] And on the balance sheet, it doesn't go into retained earnings. It has [ti2] a line of its own, called AOCI. [h2] The A is for [h2b] accumulated, because it adds up from year to year. Sloth had [h3] $2,000 from the years before, and now it has [h4] $3,000. [cmp] So comprehensive income is [k1] [k1b] $18,000 of net income, [k2] plus [k2b] $1,000 of OCI. That's [ti5] $19,000. [k3] Dividends are [k3b] not in it. They're a payment to the owners, so they're not income of any kind. [tab] In the statement of changes in equity, each part gets [ti3] its own column. [o1] [o1b] On January 1, all of Sloth's equity came to $50,000. [o2] [o2b] Net income puts $18,000 under retained earnings. [o3] [o3b] OCI puts $1,000 under AOCI. [o4] [o4b] Dividends take $6,000 out of retained earnings. [o5] And the last row, [o5b] December 31, comes to [o6] $63,000. That row is the equity section of the balance sheet, number for number.
 
 ## The third link: cash (cash)
 
@@ -204,9 +204,9 @@ svg h=480
 <g><text x="0" y="314" font-weight="500">Cash flows</text><line x1="0" y1="332" x2="460" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
 <text x="0" y="380">Net income</text><text x="460" y="380" text-anchor="end">18,000</text>
 <text x="0" y="428">Change in cash</text><text x="460" y="428" text-anchor="end">5,000</text>
-<text x="0" y="476" hl="i*">Ending cash</text><text x="460" y="476" text-anchor="end">25,000</text>
+<text x="0" y="476" hl="i*">Ending cash</text><text x="460" y="476" text-anchor="end" hl="i2*">25,000</text>
 <g><text x="1120" y="314" font-weight="500">Balance sheet</text><line x1="1120" y1="332" x2="1580" y2="332" style="stroke:var(--text);stroke-width:3" /></g>
-<text x="1120" y="380" hl="j*">Cash</text><text x="1580" y="380" text-anchor="end">25,000</text>
+<text x="1120" y="380" hl="j*">Cash</text><text x="1580" y="380" text-anchor="end" hl="j1*">25,000</text>
 <text x="1120" y="428">Retained earnings</text><text x="1580" y="428" text-anchor="end">40,000</text>
 <text x="1120" y="476">AOCI</text><text x="1580" y="476" text-anchor="end">3,000</text>
 text @j2 Restricted cash __@j2b counts__, too
@@ -215,8 +215,9 @@ text @j2 Restricted cash __@j2b counts__, too
 bridge h=430 $
 - @c0 (start) Cash, // January 1 | 20,000
 - @c1 Operating | +23,000
-- @c2 Investing | -7,000
-- @c3 Financing | -11,000
+- @c2 Investing: // equipment | -7,000
+- @c3 Financing: // loan repaid | -5,000
+- @c5 Financing: // dividends | -6,000
 - @c4 (total) Cash, // December 31 | 25,000
 --- @opr
 # Why is operating cash __@ti4 not $18,000__?
@@ -247,7 +248,7 @@ list plain
 small Mattel's Form 10-K for 2025
 ```
 
-The third link is cash. [i] The cash flow statement ends with the cash that Sloth has at the end of the year: $25,000. [j] And the cash on [ti1] the balance sheet has to be the same. [j2] If there's restricted cash, that [j2b] counts, too. [why] So the whole cash flow statement explains [ti2] one change. [c0] Cash started the year at $20,000. [c1] Sloth's operations brought in $23,000. [c2] It spent $7,000 on equipment. [c3] And financing took $11,000: $5,000 to pay back a loan, and $6,000 for the dividends. [c4] That comes to $25,000. [opr] [x1] But net income was $18,000, so why is operating cash [ti4] not the same? [x2] First, [x2b] depreciation is an expense that uses no cash, so add back $6,000. [x3] Then look at the balance sheet. [x3b] Receivables went up by $3,000, so those sales aren't collected yet. [x4] And [x4b] payables went up by $2,000, so those bills aren't paid yet. [x5] That's [x5b] $23,000. [mca] Now look at Mattel again. [y1] It started 2025 with $1,388 million of cash. [y2] Over the year, its cash [y2b] [ti3] went down by $145 million. [y3] So it ended with [y3b] $1,243 million, and that's the cash on its balance sheet. [mbb] But didn't it have a good year? [y4] It did. It earned [y4b] $398 million. But net income is [ti5] not cash. [y5] Mattel also spent [y5b] $600 million to buy back its own shares. [y6] That uses cash, but it's [y6b] not an expense, so you won't find it on the income statement.
+The third link is cash. [i] The cash flow statement ends with the cash that Sloth has at the end of the year: [i2] $25,000. [j] And the cash on [ti1] the balance sheet [j1] has to be the same. [j2] If some of it is restricted cash, which is set aside for one purpose, that [j2b] counts, too. [why] So the whole cash flow statement explains [ti2] one change. [c0] Cash started the year at $20,000. [c1] Sloth's operations brought in $23,000. [c2] Under investing, it spent $7,000 on equipment. [c3] And under financing, it paid back $5,000 of a loan, [c5] and it paid the $6,000 of dividends. [c4] That comes to $25,000. [opr] [x1] But net income was $18,000, so why is operating cash [ti4] not the same? [x2] First, [x2b] depreciation is an expense that uses no cash, so add back $6,000. [x3] Then look at the balance sheet. [x3b] Receivables went up by $3,000, so those sales aren't collected yet. [x4] And [x4b] payables went up by $2,000, so those bills aren't paid yet. [x5] That's [x5b] $23,000. [mca] Now look at Mattel again. [y1] It started 2025 with $1,388 million of cash. [y2] Over the year, its cash [y2b] [ti3] went down by $145 million. [y3] So it ended with [y3b] $1,243 million, and that's the cash on its balance sheet. [mbb] But didn't it have a good year? [y4] It did. It earned [y4b] $398 million. But net income is [ti5] not cash. [y5] Mattel also spent [y5b] $600 million to buy back its own shares. [y6] That uses cash, but it's [y6b] not an expense, so you won't find it on the income statement.
 
 ## Follow one payment (one)
 
@@ -327,8 +328,8 @@ statement Sloth Security ;; Draft, December 31, Year 2 | Draft
 --- @rgt
 # Add up __@ti4 each account__
 table Account | Last year | This year | Right | Draft
-- @x1 __@x1b Retained earnings__ | $28,000 | +18,000 - 6,000 | @x1c $40,000 | $41,000
-- @x2 __@x2b AOCI__ | $2,000 | +1,000 | @x2c $3,000 | $2,000
+- @x1 __@x1b Retained earnings__ | $28,000 | +18,000 - 6,000 | @x1c $40,000 | ((@x1d=black $41,000))
+- @x2 __@x2b AOCI__ | $2,000 | +1,000 | @x2c $3,000 | ((@x2d=black $2,000))
 text @w5 The OCI is __@w5b=yellow* in the wrong account__
 --- @fst
 # Look at __@ti2 these two first__
@@ -348,7 +349,7 @@ table What changed | By | Where cash flows show it
 text @l4 A change with no line is __@l4b=yellow* usually the mistake__
 ```
 
-The links also catch mistakes. Here's a draft of Sloth's equity. [w1] It has the common stock, [w2] retained earnings, [w3] and AOCI. [w4] The total is [w4b] $63,000. That's the right total, so the balance sheet balances. But [ti1] the draft is still wrong. [rgt] To see it, add up [ti4] each account. [x1] [x1b] Retained earnings should be $28,000, plus $18,000, less $6,000. [x1c] That's $40,000, and the draft has $41,000. [x2] [x2b] AOCI should be $2,000, plus the $1,000 of OCI. [x2c] That's $3,000, and the draft has $2,000. [w5] So somebody put the OCI [w5b] in the wrong account, and the total didn't show it. [fst] So when a set doesn't add up, look at [ti2] these two first. [z1] Add up [z1b] retained earnings, from last year's balance to this year's. [z2] Then do the same for [z2b] AOCI. [z3] Most of the errors in a set are [z3b] in one of them. [chk] What if it's the cash that's off? Then look for [ti3] a reason for each change on the balance sheet. [l1] Equipment went up by $7,000, [l1b] and that's in investing. [l2] The loan went down by $5,000, [l2b] and that's in financing. [l3] Dividends took $6,000 out of retained earnings, [l3b] and that's in financing, too. [l4] If a change has no line, that's [l4b] usually the mistake.
+The links also catch mistakes. Here's a draft of Sloth's equity. [w1] It has the common stock, [w2] retained earnings, [w3] and AOCI. [w4] The total is [w4b] $63,000. That's the right total, so the balance sheet balances. But [ti1] the draft is still wrong. [rgt] To see it, add up [ti4] each account. [x1] [x1b] Retained earnings should be $28,000, plus $18,000, less $6,000. [x1c] That's $40,000, and the draft has [x1d] $41,000. [x2] [x2b] AOCI should be $2,000, plus the $1,000 of OCI. [x2c] That's $3,000, and the draft has [x2d] $2,000. [w5] So somebody put the OCI [w5b] in the wrong account, and the total didn't show it. [fst] So when a set doesn't add up, look at [ti2] these two first. [z1] Add up [z1b] retained earnings, from last year's balance to this year's. [z2] Then do the same for [z2b] AOCI. [z3] Most of the errors in a set are [z3b] in one of them. [chk] What if it's the cash that's off? Then look for [ti3] a reason for each change on the balance sheet. [l1] Equipment went up by $7,000, [l1b] and that's in investing. [l2] The loan went down by $5,000, [l2b] and that's in financing. [l3] Dividends took $6,000 out of retained earnings, [l3b] and that's in financing, too. [l4] If a change has no line, that's [l4b] usually the mistake.
 
 ## The whole thing on one screen (recap)
 

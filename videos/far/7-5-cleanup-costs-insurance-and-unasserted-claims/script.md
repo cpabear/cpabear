@@ -79,10 +79,10 @@ Black Bear Inc. makes paper. [ye] Years ago, it sent drums of [ye2] old solvent 
 strip 1
 # The estimate has __@ti1 four parts__
 cards h=190
-- @s1 ![survey-truck] __@s1b The study__ ;; $300,000
-- @s2 ![excavator] __@s2b The work__ ;; $2,100,000
-- @s3 ![statehouse] __@s3b State oversight__ ;; $150,000
-- @s4 ![lab] __@s4b Water tests__ ;; $450,000
+- @s1 ![survey-truck] __@s1b The study__ ;; __@s1c $300,000__
+- @s2 ![excavator] __@s2b The work__ ;; __@s2c $2,100,000__
+- @s3 ![statehouse] __@s3b State oversight__ ;; __@s3c $150,000__
+- @s4 ![lab] __@s4b Water tests__ ;; __@s4c $450,000__
 --- @far
 strip done 1 @tot $3,000,000
 # The tests come later, and __@far1* go in now__
@@ -113,7 +113,7 @@ buckets h=200
   - @x3c (v@x3d) __@x3d* This one goes in__
 ```
 
-So what goes into the cost? [s1] Engineers from outside have to [s1b] study the site. [s2] Contractors do [s2b] the work, digging out the soil and treating it. [s3] The state [s3b] watches over it all, and sends a bill for that. [s4] And somebody has to do [s4b] water tests. That's [ti1] four parts. [far] [far2] The plan requires those tests [far3] for years after the cleanup, but [far1] they go in now. [tot] So the whole site costs [tot2] $3,000,000. [own] [ti2] A company's own people count, too, when they'll spend a significant part of their time on the cleanup. [o1] One of Black Bear's engineers will spend [o1b] half of next year there. [o2] With benefits, she costs $200,000 a year, [o3] so [o3b] $100,000 goes in. [out] But some costs [ti3] stay out. [x1] [x1a] If lawyers sue the insurer to [x1b] get money back, [x1c] that's an expense as it happens. [x2] [x2a] And a mill [x2b] needs its permits anyway, [x2c] so those are an ordinary cost. [x3] What about the lawyers [x3a] who settle [x3b] who pays what? [x3c] That's part of the cleanup, [x3d] so it goes in.
+So what goes into the cost? [s1] Engineers from outside have to [s1b] study the site, for [s1c] $300,000. [s2] Contractors do [s2b] the work, digging out the soil and treating it, for [s2c] $2,100,000. [s3] The state [s3b] watches over it all, and sends a bill for that, [s3c] $150,000. [s4] And somebody has to do [s4b] water tests, for [s4c] $450,000. That's [ti1] four parts. [far] [far2] The plan requires those tests [far3] for years after the cleanup, but [far1] they go in now. [tot] So the whole site costs [tot2] $3,000,000. [own] [ti2] A company's own people count, too, when they'll spend a significant part of their time on the cleanup. [o1] One of Black Bear's engineers will spend [o1b] half of next year there. [o2] With benefits, she costs $200,000 a year, [o3] so [o3b] $100,000 goes in. [out] But two kinds of cost [ti3] stay out. [x1] The first is suing the insurer. [x1a] If lawyers go to court to [x1b] get money back, [x1c] that's an expense as it happens. [x2] The second is running the mill. [x2a] It [x2b] needs its permits anyway, [x2c] so those are an ordinary cost. [x3] And what about splitting the bill? [x3a] Lawyers may help the four companies [x3b] decide who pays what. [x3c] That's part of the cleanup, [x3d] so this one goes in.
 
 ## When one company cannot pay (share)
 
@@ -343,7 +343,7 @@ bridge h=370 $
 small In millions, from Target's Form 10-K for fiscal 2013
 ```
 
-Target once had both in one note: insurance, and claims that nobody had made. In the last weeks of 2013, thieves took [ti1] about 40 million card numbers from it. [z1] When it closed its books, the [z1b] card networks had [z1c] made no claim. [z1d] It recorded an amount for them anyway. [z2] [z2b] Other people had already filed [z2c] more than 80 lawsuits, [z2d] and for those it recorded nothing. How can that be? [wy] [q1] Target said it was [q1b] probable that the networks [q1c] would make claims, [ti2] even though they hadn't. [q2] For the lawsuits, it didn't think that a loss was [q2b] probable. What counts is how likely it is, not who has already filed. [sm] And look at the insurance. [p1] The costs that year were [p1b] $61 million. [p2] It recorded [p2b] a $44 million receivable, [p3] and that left [ti3] [p3b] $17 million of expense.
+In the last weeks of 2013, thieves took [ti1] about 40 million card numbers from Target. Its note that year has both things in it: insurance, and a claim that nobody had made. [z1] When it closed its books, the [z1b] card networks, which move the payments between banks, had [z1c] made no claim. [z1d] It recorded an amount for them anyway. [z2] [z2b] Other people had already filed [z2c] more than 80 lawsuits, [z2d] and for those it recorded nothing. How can that be? [wy] [q1] Target said it was [q1b] probable that the networks [q1c] would make claims, [ti2] even though they hadn't. [q2] For the lawsuits, it didn't think that a loss was [q2b] probable. What counts is how likely it is, not who has already filed. [sm] And look at the insurance. [p1] The costs that year were [p1b] $61 million. [p2] It recorded [p2b] a $44 million receivable, [p3] and that left [ti3] [p3b] $17 million of expense.
 
 ## The whole thing on one screen (recap)
 

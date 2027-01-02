@@ -68,6 +68,8 @@ svg h=680 w=760
 
 Bear Co.'s revenue grew each year, but the rate of growth slowed from 15% to 10%. The numbers alone cannot say why. An analyst would look for a cause, such as market saturation, pricing pressure, or a deliberate change in strategy.
 
+A percentage means nothing when the prior-year amount is zero or a loss. Suppose a company lost \$10,000 last year and earned \$5,000 this year. Its results improved by \$15,000, but dividing that by the \$10,000 loss gives -150%, as if they had become worse. In such a case, give the dollar change alone.
+
 <MultipleChoice id="MCQ-BAR-00001">
 
 Grizzly Inc. reported the following:
@@ -200,6 +202,46 @@ stack max=1000000 Year 2: revenue of $1,000,000
 ```
 
 </MultipleChoice>
+
+#### Worked Example: From Two Columns to a Reason {/* #worked-example-from-two-columns-to-a-reason */}
+
+Horizontal and vertical analysis work best together. The first shows which lines moved, and the second shows what those moves did to profit. Panda Industries makes backpacks, and its board wants to know what happened in Year 2:
+
+| | Year 1 | Year 2 | Change | Percent |
+|---|---:|---:|---:|---:|
+| Sales | \$1,000,000 | \$1,200,000 | \$200,000 | 20.0% |
+| Cost of goods sold | 600,000 | 750,000 | 150,000 | 25.0% |
+| **Gross profit** | 400,000 | 450,000 | 50,000 | 12.5% |
+| Wages | 200,000 | 212,000 | 12,000 | 6.0% |
+| Shipping | 40,000 | 64,000 | 24,000 | 60.0% |
+| Office supplies | 2,000 | 4,000 | 2,000 | 100.0% |
+| **Operating income** | **\$158,000** | **\$170,000** | **\$12,000** | **7.6%** |
+
+- **Which lines need a reason?** Panda explains a change of more than \$10,000 that is also more than 10%. Office supplies doubled, but that is only \$2,000, and wages rose \$12,000, but that is only 6%. Sales, cost of goods sold, and shipping are left.
+- **What happened to profit?** Sales grew 20%, and operating income only 7.6%. Cost of goods sold went from 60% of sales to 62.5%, so the **gross margin fell from 40% to 37.5%**, although gross profit rose in dollars.
+
+```drawing
+id: FIG-BAR-01490
+# Panda keeps less of each $100 of sales
+text: Where each $100 of Panda Industries' sales went. In Year 1, $60.00 went to cost of goods sold and $24.20 to everything else, which left $15.80 of operating income. In Year 2, $62.50 went to cost of goods sold and $23.33 to everything else, which left $14.17.
+slide: bar/1.1/share/3
+stack max=100 Year 1
+- gray 60 $60.00 ;; Cost of goods sold
+- gray 24.2 $24.20 ;; Everything else
+- green 15.8 $15.80 ;; Kept
+stack max=100 Year 2
+- gray 62.5 $62.50 ;; Cost of goods sold
+- gray 23.33 $23.33 ;; Everything else
+- green 14.17 $14.17 ;; Kept
+```
+
+<Picture name="client-visit" />
+
+The statement says where to ask, not what the answer is. Sales by customer give the answer. Panda's old customers bought 100,000 backpacks at \$10, the same as last year. A new chain of stores bought 25,000 at \$8, and it wants them delivered the next day. A backpack costs \$6 to make whoever buys it, so Panda keeps 40% of the price when it sells one for \$10 and only 25% when it sells one for \$8.
+
+One customer moved all three lines, so judge them together. The chain brought in \$200,000 of sales, \$150,000 of cost, and \$24,000 of shipping, and so it added **\$26,000** to operating income. The higher shipping bill was not waste.
+
+Before you name a cause, check that it pushes the number the right way. "The margin fell because we sold more backpacks" fails the test, because more sales at \$10 would leave the margin at 40%. "Cost of goods sold rose because our costs went up" fails too, because a backpack still costs \$6. A good explanation gives the direction, the size, and a cause that fits: "Cost of goods sold rose \$150,000, or 25%, because we sold 25,000 more backpacks, all of them to the new chain."
 
 ---
 
@@ -529,6 +571,13 @@ stack max=640000 At the end
 - green 140000 $140,000 ;; Reserve
 ```
 
+The other ratios need the same care, because each one uses a different part of the reserve:
+
+- **Cost of goods sold takes the year's change.** On sales of \$3,000,000, Grizzly reports a gross margin of 20.0% (\$600,000 ÷ \$3,000,000). Restated, it is **22.7%** (\$680,000 ÷ \$3,000,000). A common mistake is to subtract the whole \$140,000 reserve. Of that amount, \$60,000 was there when the year began, and it went into cost of goods sold in earlier years.
+- **The balance sheet takes the whole ending reserve.** If Grizzly has current assets of \$900,000 and current liabilities of \$600,000, its current ratio goes from 1.50 to **1.73** (\$1,040,000 ÷ \$600,000), before any income tax on the difference.
+
+When the reserve shrinks, because prices fell or because the company sold some of its oldest layers, the adjustment to cost of goods sold goes the other way. If Grizzly's reserve had dropped from \$140,000 to \$110,000, its FIFO cost of goods sold would be \$30,000 higher than its LIFO figure.
+
 <MultipleChoice id="MCQ-BAR-00009">
 
 Kodiak Partners uses LIFO. For Year 2 it reported sales of \$5,000,000, cost of goods sold of \$3,800,000, and operating expenses of \$700,000. Its notes disclose a LIFO reserve of \$250,000 at the start of Year 2 and \$350,000 at the end. What would Kodiak's gross margin percentage for Year 2 have been on a FIFO basis?
@@ -719,6 +768,45 @@ The interest burden is EBT ÷ EBIT: Kodiak keeps 80% of its operating income aft
 
 </MultipleChoice>
 
+#### Worked Example: Return on Equity After a Buyback {/* #worked-example-return-on-equity-after-a-buyback */}
+
+<Picture name="cinema" />
+
+Cub Entertainment owns movie theaters. Its return on equity jumped from 18% to 31.5% in a year when it sold the same number of tickets at the same prices. On the first day of that year, it had borrowed \$1,000,000 at 6% and used all of it to buy back its own stock.
+
+```drawing
+id: FIG-BAR-01491
+# Borrowed money took the owners' place
+text: How Cub Entertainment's $4,000,000 of assets are financed. Before the loan, equity is $2,000,000 and liabilities are $2,000,000. After the buyback, equity is $1,000,000 and liabilities are $3,000,000.
+slide: bar/1.3/swap/2
+columns h=400 $ stacked
+- (legend) green Equity
+- (legend) gray Liabilities
+- Before the loan | 2000000 | 2000000
+- After the buyback | 1000000 | 3000000
+```
+
+Revenue was \$5,000,000 and operating income \$600,000 in both years. Interest rose from \$120,000 to \$180,000, and the tax rate is 25%, so net income fell from \$360,000 to \$315,000. Cub pays out all of its income as dividends, so its equity stays the same through each year. The five components show what changed:
+
+| Component | Before | After |
+|---|---:|---:|
+| Tax burden: \$360,000 ÷ \$480,000; \$315,000 ÷ \$420,000 | 0.75 | 0.75 |
+| Interest burden: \$480,000 ÷ \$600,000; \$420,000 ÷ \$600,000 | 0.80 | 0.70 |
+| Operating margin: \$600,000 ÷ \$5,000,000 | 12% | 12% |
+| Asset turnover: \$5,000,000 ÷ \$4,000,000 | 1.25 | 1.25 |
+| Leverage: \$4,000,000 ÷ average equity | 2.0 | 4.0 |
+| **ROE** | **18.0%** | **31.5%** |
+
+The three-component model would show only that the net profit margin fell, from 7.2% to 6.3%, and a reader might blame the theaters. The five-component model shows that they did not change at all. Leverage doubled, and the extra interest took back a little of the gain. Note how the burdens read: a **higher** number means that **less** went to taxes or to lenders.
+
+The loan raised ROE because Cub's assets earn more than the loan costs: 15% before interest and taxes (\$600,000 ÷ \$4,000,000) against 6%. In a bad year, it works the other way. If operating income fell to \$150,000, the assets would earn only 3.75%. Without the new loan, Cub would still make \$30,000 before taxes. With it, Cub would lose \$30,000. Its lenders see the added risk in times interest earned, which fell from 5.0 to 3.3. The [Risk Management](../business-analysis-prospective/risk-management.md#earnings-per-share-after-a-debt-financed-buyback) chapter shows what a buyback does to earnings per share.
+
+<RealExample logos="mcdonalds" title="A return on equity that means nothing">
+
+Enough buybacks can leave a healthy company with no equity to divide by. At the end of 2024, McDonald's had about \$66.8 billion of retained earnings, but it had paid about \$77.4 billion for the shares in its treasury, and its [balance sheet](https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/R7.htm) shows total equity of about -\$3.8 billion. It earned a profit that year, so net income divided by equity gives a negative return, which says nothing about how well its restaurants did. When equity is negative or close to zero, use ROA and the operating margin instead.
+
+</RealExample>
+
 ### Return on Investment and Residual Income {/* #return-on-investment-and-residual-income */}
 
 Companies apply the first two DuPont terms to their divisions. A division's **return on investment (ROI)** is its operating income divided by its average operating assets, and it splits into margin and turnover:
@@ -734,6 +822,17 @@ ROI uses operating income, before interest and taxes, and operating assets, beca
 Polar Inc.'s Frozen Desserts division earns operating income of \$600,000 on sales of \$4,000,000, with average operating assets of \$3,000,000. Its margin of 15% times its turnover of 1.33 gives an ROI of 20%. If the division cut its operating assets by \$500,000 without losing sales or income, its turnover would rise to 1.6 and its ROI to 24%.
 
 **Residual income** measures the same performance in dollars: operating income minus a minimum required return on average operating assets. If Polar requires 12%, the division's residual income is \$600,000 - (12% × \$3,000,000) = \$240,000. A project that earns more than 12% raises residual income even when it earns less than the division's 20%, and so lowers its ROI. [Economic Value Added](../business-analysis-prospective/investment-alternatives.md#economic-value-added-eva) applies the same idea with after-tax operating profit and the cost of capital.
+
+Suppose that the Frozen Desserts division could spend \$1,000,000 on a project that would earn \$160,000 a year, or 16%. Its ROI would fall from 20% to 19% (\$760,000 ÷ \$4,000,000), and its residual income would rise by \$40,000, to \$280,000. A manager paid for a high ROI says no to a project that Polar wants.
+
+ROI can go wrong in the other direction too. Polar's Candle division is weak: it earns \$80,000 on \$1,000,000 of assets, or 8%. A \$500,000 project would earn \$50,000, or 10%. ROI would rise to about 8.7% (\$130,000 ÷ \$1,500,000), so this manager says yes. But the project does not cover the 12% that Polar requires, and residual income would go from -\$40,000 to -\$50,000.
+
+| The project earns | The division earns | On ROI, the manager | The company |
+|---|---|---|---|
+| 16% | 20% | Says no | Wants it |
+| 10% | 8% | Says yes | Does not want it |
+
+Residual income gives the manager and the company the same answer both times, which is called **goal congruence**. ROI still has a use: it compares divisions of different sizes fairly, while residual income favors a big division for being big. Be careful when the assets are old, though. ROI usually counts them at cost minus depreciation, so it rises year after year as they age, even if nothing gets better, and a manager may put off replacing them.
 
 <MultipleChoice id="MCQ-BAR-00014">
 
@@ -953,6 +1052,60 @@ Interest expense on bonds issued at a discount equals the cash coupon plus the d
 
 </MultipleChoice>
 
+### Testing a Transaction Against Loan Covenants {/* #testing-a-transaction-against-loan-covenants */}
+
+<Picture name="covenant-tripwire" />
+
+A **loan covenant** is a promise to a lender, often to keep a ratio above or below a limit. Breaking it can let the lender demand its money at once, and a long-term loan that the lender can call usually becomes a [current liability](../../far/financial-statement-presentation/balance-sheet.md#current-liabilities). So before year-end, companies look for transactions that will keep their ratios within the limits. Work out every ratio before the transaction, change every account that it touches, and test **every** covenant, because a transaction can fix one and break another.
+
+Grizzly Kayaks Inc. expects to have these amounts on December 31:
+
+| | Amount |
+|---|---:|
+| Current assets (cash \$200,000, receivables \$500,000, inventory \$700,000) | \$1,400,000 |
+| Current liabilities (accounts payable \$500,000, line of credit \$500,000) | \$1,000,000 |
+| Bank loan due later | \$900,000 |
+| Equity | \$1,100,000 |
+
+It promised its bank a current ratio of at least 1.50 and a debt-to-equity ratio, counting all of its liabilities, of at most 1.80. It is heading for a current ratio of 1.40 and a debt-to-equity ratio of 1.73 (\$1,900,000 ÷ \$1,100,000), so it will break the first promise. It looks at four transactions, each on its own and before income taxes:
+
+| Transaction | Current ratio | Debt-to-equity | Meets both? |
+|---|---:|---:|---|
+| Pay \$150,000 of accounts payable early | 1.47 | 1.59 | No |
+| Borrow \$200,000, due in two years | 1.60 | 1.91 | No |
+| Sell \$300,000 of receivables for \$285,000 | 1.39 | 1.75 | No |
+| Replace the line of credit with a five-year loan | 2.33 | 1.73 | **Yes** |
+
+- **Paying suppliers** takes \$150,000 off both current assets and current liabilities. The ratio rises, because it is above 1.0, but not by enough. To reach 1.50, Grizzly Kayaks would have to pay \$200,000, which is all of its cash.
+- **Borrowing** adds cash and no current liability, so it fixes the first ratio. But it adds to debt and not to equity, and it breaks the second one. Even \$100,000, the smallest loan that gets the current ratio to 1.50, takes debt-to-equity to 1.82.
+- **Selling receivables** replaces one current asset with a smaller one. The \$15,000 loss lowers equity too, so both ratios get worse:
+
+```journal
+Dr. Cash[a] 285,000
+Dr. Loss on Sale of Receivables[lo] 15,000
+    Cr. Accounts Receivable[a] 300,000
+```
+
+- **Refinancing** brings in no money and leaves total debt at \$1,900,000. It only moves the due dates. Grizzly Kayaks will repay \$100,000 of the new loan each year, so the next \$100,000 stays current, and current liabilities fall to \$600,000, not to \$500,000.
+
+```drawing
+id: FIG-BAR-01492
+# The next payment on the new loan is still current
+text: Grizzly Kayaks Inc.'s accounts payable and what it owes on its line of credit, $500,000 each. Before the refinancing, all $1,000,000 is current. Afterward, accounts payable and the next $100,000 of the new loan are current, $600,000 in all, and $400,000 is long-term.
+slide: bar/1.5/refi/2
+stack max=1000000 Current liabilities before: $1,000,000
+- gray 500000 $500,000 ;; Accounts payable
+- gray 500000 $500,000 ;; Line of credit
+stack max=1000000 After: $600,000
+- gray 500000 $500,000 ;; Accounts payable
+- dark 100000 $100,000
+- (hatch) 400000 $400,000 ;; Long-term
+```
+
+The transactions reach the other statements as well. Paying suppliers is an operating cash outflow. The cash from the two-year loan is a financing inflow, and its interest lowers income later. The sale of receivables puts a loss on the income statement and, for ordinary trade receivables, an operating inflow on the statement of cash flows. When one loan pays off another, both the borrowing and the repayment are financing cash flows.
+
+A ratio that is fixed is not always a problem that is solved. A year earlier, Grizzly Kayaks had current assets of \$1,080,000, current liabilities of \$600,000, and a ratio of 1.80. Since then, it has added \$300,000 of inventory and borrowed \$300,000 on its line of credit, which alone takes the ratio to 1.53 (\$1,380,000 ÷ \$900,000). The refinancing gives the company more time to pay, but the unsold kayaks are still there. An analyst who sees a ratio jump just before year-end should ask which transaction did it, and whether anything else changed.
+
 ### Events Reported Only in the Notes {/* #events-reported-only-in-the-notes */}
 
 <Picture name="notes" />
@@ -1089,6 +1242,44 @@ small Advertising runs across. Each dot is a month, and the higher it is, the hi
 ```
 
 </MultipleChoice>
+
+#### Reading a Dashboard Without Being Misled {/* #reading-a-dashboard-without-being-misled */}
+
+<Picture name="dashboard-inspector" />
+
+A dashboard puts many charts on one screen, and each one can be accurate and still give the wrong idea. Four habits help.
+
+**Look at where the scale starts.** Bear Co. delivered 99% of its orders on time in the spring, 97% in the summer, and 95% in the fall. On an axis that starts at 94%, the bars seem to collapse. On one that starts at zero, they hardly move.
+
+```drawing
+id: FIG-BAR-01493
+# The same three numbers on two scales
+text: Bear Co.'s on-time deliveries of 99%, 97%, and 95%, drawn twice. On a scale that starts at 94%, the third bar is a fifth as tall as the first. On a scale that starts at 0%, the three bars are almost the same height.
+slide: bar/1.9/axis
+svg h=560
+<text x="385" y="540" text-anchor="middle" font-weight="500">Starts at 94%</text>
+<g><column x="100" y="90" width="150" height="390" class="gray" /><column x="310" y="246" width="150" height="234" class="gray" /><column x="520" y="402" width="150" height="78" class="green" /><path d="M60 480H710" stroke="var(--text)" stroke-width="3" /></g>
+<text x="175" y="72" text-anchor="middle">99%</text><text x="385" y="228" text-anchor="middle">97%</text><text x="595" y="384" text-anchor="middle">95%</text>
+<text x="1165" y="540" text-anchor="middle" font-weight="500">Starts at 0%</text>
+<g><column x="880" y="90" width="150" height="390" class="gray" /><column x="1090" y="98" width="150" height="382" class="gray" /><column x="1300" y="106" width="150" height="374" class="green" /><path d="M840 480H1490" stroke="var(--text)" stroke-width="3" /></g>
+<text x="955" y="72" text-anchor="middle">99%</text><text x="1165" y="80" text-anchor="middle">97%</text><text x="1375" y="88" text-anchor="middle">95%</text>
+[phone]
+svg h=420
+<text x="190" y="400" text-anchor="middle" font-weight="500">Starts at 94%</text>
+<g><column x="40" y="60" width="90" height="270" class="gray" /><column x="150" y="168" width="90" height="162" class="gray" /><column x="260" y="276" width="90" height="54" class="green" /><path d="M20 330H370" stroke="var(--text)" stroke-width="3" /></g>
+<text x="85" y="44" text-anchor="middle">99%</text><text x="195" y="152" text-anchor="middle">97%</text><text x="305" y="260" text-anchor="middle">95%</text>
+<text x="610" y="400" text-anchor="middle" font-weight="500">Starts at 0%</text>
+<g><column x="460" y="60" width="90" height="270" class="gray" /><column x="570" y="66" width="90" height="264" class="gray" /><column x="680" y="71" width="90" height="259" class="green" /><path d="M440 330H790" stroke="var(--text)" stroke-width="3" /></g>
+<text x="505" y="44" text-anchor="middle">99%</text><text x="615" y="50" text-anchor="middle">97%</text><text x="725" y="55" text-anchor="middle">95%</text>
+```
+
+Neither picture says whether the change matters. Out of 1,000 deliveries, 10 were late in the spring and 50 in the fall, five times as many. So the first chart makes the change look too big, and the second makes it look too small.
+
+**Ask what else could explain a jump.** Bear sells headphones to stores, and its monthly sales went from \$98,000 in November to \$148,000 in December. Start with the same month a year earlier: if sales rose by about half then too, the likely reason is the season. To rule out the other two, look at January's returns and at the payment terms, since stores that were pushed to take extra goods send some back or get unusually long to pay, and look for one very large invoice, which could be an order that will not come again.
+
+**Ask what else could move both lines.** When sales rise with advertising, a third thing may move both. Polar Inc. sells more ice cream in summer, and summer is also when it advertises most. Or the cause may run the other way, if Polar sets its advertising budget as a percentage of its sales. To find out, Polar could advertise more in one city and not in another, and compare the two.
+
+**Find out what an outlier is before you remove it.** An **outlier** is a value far from the rest, and it can pull an average with it. If 99 invoices are for \$4,800 each and one is for \$480,000, the average is \$9,552, almost twice the typical invoice. The large one may be a mistake, such as two extra zeros, which should be corrected. It may also be real: the year's biggest order, or a fraud. Then it stays in the data, and the analyst explains it. Deleting it to get a tidier chart could remove the most important thing in it.
 
 ### Checking Data Before the Analysis {/* #checking-data-before-the-analysis */}
 

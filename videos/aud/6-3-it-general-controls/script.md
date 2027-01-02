@@ -181,17 +181,19 @@ list plain
 - @cp1 The copy: __@cp1+0.4 try anything__
 - @cp2 The real one: __@cp2b* production__
 text @cp3 The person who writes a change // __@cp4* does not move it__ into production
+text @cp5 If one person did both, __@cp6=yellow nobody would look__
 --- @mar
 # Marlow's change __@ti3=yellow skipped three steps__
 svg h=350
-<trail y="172" stops="mar 150, mar 460, r5 1390" />
-<g data-at="mar"><icon name="message-square" x="150" y="66" size="70" /><text x="150" y="244" text-anchor="middle">Asked</text><icon name="code-xml" x="460" y="66" size="70" /><text x="460" y="244" text-anchor="middle">Wrote it</text></g>
+<trail y="172" stops="r1 150, r2 460, r5 1390" />
+<g data-at="r1"><icon name="message-square" x="150" y="66" size="70" /><text x="150" y="244" text-anchor="middle">Asked</text></g>
+<g data-at="r2"><icon name="code-xml" x="460" y="66" size="70" /><text x="460" y="244" text-anchor="middle">Wrote it</text></g>
 <g data-at="r3"><text x="770" y="244" text-anchor="middle" hl="r3+0.3=yellow*">No test</text></g>
 <g data-at="r4"><text x="1080" y="244" text-anchor="middle" hl="r4+0.3=yellow*">No approval</text></g>
 <g data-at="r5"><icon name="rocket" x="1390" y="66" size="70" /><text x="1390" y="244" text-anchor="middle" hl="r5+0.5=yellow*">Moved it, too</text></g>
 ```
 
-The second part is who can change the program. That's change management, and it has [ti1] five steps. [c1] Somebody asks for it, in writing. [c2] A programmer writes it. [c3] It gets tested. [c4] It gets approved, by IT, and by the people who use the program. [c5] And then somebody else puts it to work. [cp] The testing happens in [ti2] a copy, [cp1] where a mistake can't hurt anybody. [cp2] The real one, the one that pays the bills, is called [cp2b] production. [cp3] And the person who writes a change [cp4] never moves it into production. Otherwise, one person could change anything, and nobody would look. [mar] So what happened with Marlow? Somebody had asked for a change, and Marlow wrote it. But [r3] nobody tested it, [r4] and nobody approved it. [r5] Marlow moved it, too. That's [ti3] three steps skipped, and any one of them could have caught the zero.
+The second part is who can change the program. That's change management, and it has [ti1] five steps. [c1] Somebody asks for it, in writing. [c2] A programmer writes it. [c3] It gets tested. [c4] It gets approved, by IT, and by the people who use the program. [c5] And then somebody else puts it to work. [cp] The testing happens in [ti2] a copy, [cp1] where a mistake can't hurt anybody. [cp2] The real one, the one that pays the bills, is called [cp2b] production. [cp3] And the person who writes a change [cp4] never moves it into production. [cp5] If one person did both, that person could change anything, and [cp6] nobody would look. [mar] So what happened with Marlow? [r1] Somebody had asked for a change, [r2] and Marlow wrote it. But [r3] nobody tested it, [r4] and nobody approved it. [r5] Marlow moved it, too. That's [ti3] three steps skipped, and any one of them could have caught the zero.
 
 ## Read the log like an auditor (log)
 
@@ -306,10 +308,10 @@ text @pv The exam calls that __@pv2* pervasive__
 fork
 - @d1 Can you rely on // IT general controls? | @d1y Yes > One test of each may be enough
 - @d2 Can you test the payments // themselves __@d2+1.6 directly__? | @d2y Yes > Test more of them
-- @d3 (end) Then __@d3b test the controls__, // and __@d4* they have to work__
+- @d3 (end) Thousands, with __@d3a=yellow no outside trail__? // Then __@d3b test the controls__, and __@d4* they have to work__
 ```
 
-[y0] So what does a weak one do to your audit? [y1] In March, you test the limit. You enter a payment for $6,000, and [y1b] it waits for a manager. It works. [y2] In June, somebody adds the zero. [y3] And in October, a payment for $6,000 doesn't wait. So does your test in March [ti1] cover October? It can't. A program does the same thing every time, [y4] so one test can cover a whole year, but only if [y5] nobody could change it. [wk] That's why Costco's auditor gave an adverse opinion. If the base is weak, [wk2] everything on top is [ti2] in doubt, every automatic control, and every report. [pv] The exam calls that [pv2] pervasive. [do] So what [ti3] do you do? [d1] First ask if you can rely on the IT general controls. [d1y] If you can, one test of each automatic control may be enough. [d2] If you can't, can you test the payments themselves directly? [d2y] Then test more of those. [d3] But if thousands of them go through electronically with no outside trail, substantive tests won't be enough on their own. Then you have to [d3b] test the controls, and [d4] they have to work.
+[y0] So what does a weak one do to your audit? [y1] In March, you test the limit. You enter a payment for $6,000, and [y1b] it waits for a manager. It works. [y2] In June, somebody adds the zero. [y3] And in October, a payment for $6,000 doesn't wait. So does your test in March [ti1] cover October? It can't. A program does the same thing every time, [y4] so one test can cover a whole year, but only if [y5] nobody could change it. [wk] That's why Costco's auditor gave an adverse opinion. If the base is weak, [wk2] everything on top is [ti2] in doubt, every automatic control, and every report. [pv] The exam calls that [pv2] pervasive. [do] So what [ti3] do you do? [d1] First ask if you can rely on the IT general controls. [d1y] If you can, one test of each automatic control may be enough. [d2] If you can't, can you test the payments themselves directly? [d2y] Then test more of those. [d3] But if thousands of them go through electronically, with [d3a] no outside trail, substantive tests won't be enough on their own. Then you have to [d3b] test the controls, and [d4] they have to work.
 
 ## Six things to look for (recap)
 

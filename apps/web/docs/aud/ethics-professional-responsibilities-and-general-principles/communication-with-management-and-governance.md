@@ -515,7 +515,7 @@ doc Much better ;; Finding 2
 - It might not be found in time.
 ```
 
-How much detail to give is a matter of judgment. A complex entity, or a board whose members have little experience in the industry, may need more. Related findings may be grouped together. The auditor may also add its suggestions for a fix, what management plans to do (such as hiring a second person to approve vendors), and whether the auditor has checked that management did it. None of these is required.
+How much detail to give is a matter of judgment. A complex entity, or a board whose members have little experience in the industry, may need more. Related findings may be grouped together. The auditor may also add its suggestions for a fix, what management plans to do (such as hiring a second person to approve vendors), and whether the auditor has checked that management did it. None of these is required. A whole letter, from the definitions to the restriction on its use, is in [Sample Audit Letters](/textbooks/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).
 
 **Example.** Grizzly Inc., a nonissuer, sells mountain bikes. Materiality is \$200,000. The audit turns up four problems, and each has its own way of being told.
 

@@ -5,310 +5,296 @@ subtitle: Equal payments, and a gain or loss between interest dates
 bear: rocket
 voice: Brendon
 spoken: shine
-strip: Installment split | Classification | Mid-period update | Partial retirement
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---
 
-## Two everyday debt calculations that trip candidates up (hook)
+## Two ways to pay debt back in pieces (hook)
 
 ```screen
-# Two debt problems, and __@ti1 two different splits__
-cards h=240
-- @h1 ![truck-loan] __@h1a Installment note__ ;; Equal checks split into // __@h1b* interest and principal__
-- @h2 ![bond] __@h2a Partial retirement__ ;; Update __@h2m mid-period__, then // remove __@h2b* the retired slice__
---- @grizzly
-# Meet __@ti2 Grizzly Logistics Inc.__
+# A company can pay its debt back __@h0 in pieces__
+cards h=270
+- @h1 ![truck-loan] __@h1+0.2 An installment note__ ;; The same payment, // __@h1b every year__
+- @h2 ![buy-back] __@h2+0.2 Part of a bond issue__ ;; It buys __@h2b some of its bonds__ // back early
+--- @fo
+# In 2021, Ford __@f0 bought its own bonds back__
+logo ford
+stack max=9300 What it owed on them
+- @f1 gray 7600 __@f1b $7.6 billion__
+stack max=9300 What it paid
+- @f2 dark 9300 __@f2b $9.3 billion__
+small From Ford's Form 10-K for 2021. The price includes costs and unpaid interest.
+--- @wy
+# Why did Ford pay __@wy0 that much__?
+logo ford
 [left 38]
-image warehouse 1:1 w=450
+image money-back 1:1 w=480
 [right]
-big @gr1 Two long-term debts // under __@asc ASC 470__
+big @f4 Most of those bonds cost it // __@f4b 8.5% a year__, or more
 list plain
-- @gr2 A __@gr2a $232,050 installment note__ // for new delivery trucks
-- @gr3 A __@gr3a $1,000,000 bond issue__ // with discount and issue costs
---- @why
-# Why both splits are __@ti3 heavily tested__
-cards h=220
-- @w1 ![calendar] __@w1a Classification__ ;; Split next year's check // before __@w1b closing the books__
-- @w2 ![hourglass] __@w2a Mid-period date__ ;; Update carrying amount // before __@w2b measuring a loss__
-- @w3 ![ledger] __@w3a Partial slice__ ;; Leave the unretired // bonds __@w3b untouched__
+- @f5 Now that interest __@f5b stops__
+- @f3 But it recorded a loss // of __@f3b=yellow* $1.7 billion__
+small Ford's Form 10-K for 2021, Form 8-K of November 2021
 ```
 
-Two long-term debt problems show up on the exam again and again, and both come down to a clean split. [h1] First is an [h1a] installment note, where every check is the same size, [ti1] yet each check splits differently between [h1b] interest and principal. [h2] Second is [h2a] retiring part of a bond issue between interest dates. You update the books [h2m] mid-period, and remove only [h2b] the retired slice. [grizzly] We'll work both through [ti2] Grizzly Logistics Inc., [gr1] under [asc] ASC 470. [gr2] It buys delivery trucks with a [gr2a] $232,050 installment note, [gr3] and it carries a [gr3a] $1,000,000 bond issue that it partly buys back on April 1. [why] Both splits are [ti3] heavily tested: [w1] [w1a] classification depends on splitting next year's check [w1b] cleanly, [w2] [w2a] mid-period dates require an update before [w2b] measuring a loss, [w3] and a [w3a] partial retirement leaves the other bonds [w3b] untouched. [title] In this video, we'll build [install] Grizzly's installment schedule, find [classify] its current portion, [update] update a partial bond retirement, record [retire] the loss or gain, and check [keep] what stays on the books.
+Some debt is paid back all at once, at the end. But a company can also pay it back [h0] in pieces. [h1] It can sign an installment note, and make the same payment [h1b] every year. [h2] Or it can go to the people who hold its bonds, and buy [h2b] some of them back early. [fo] Ford did that in 2021. [f0] It bought back a lot of its own bonds. [f1] It owed [f1b] $7.6 billion on them. [f2] And it paid [f2b] $9.3 billion, with some costs and unpaid interest in there. [wy] Why pay [wy0] that much? [f4] Most of those bonds cost it [f4b] 8.5% a year, or more. [f5] Once the bonds are gone, that interest [f5b] stops. [f3] But on its books, Ford had a loss of [f3b] $1.7 billion. [title] In this video, one company does both. First, we'll [install] split each payment on its truck loan, and see [classify] how much is due within a year. Then it buys back part of its bonds. We'll bring [update] the books up to date, find [retire] the loss, and see [keep] what's left.
 
-## Splitting an equal-payment installment note (install)
+## Every payment does two jobs (install)
 
 ```screen
-strip 1
-# A level payment hides __@ti1 a shifting split__
+# Grizzly Logistics Inc. __@t0 buys new trucks__
 [left 38]
-image truck-loan 1:1 w=450
+image three-trucks 1:1 w=480
 [right]
-big @in1 Borrowed __@in1a $232,050__ on Jan 1, Year 1
+table The truck loan |
+- @t1 Borrowed on January 1, Year 1 | ((@t1b=black $232,050))
+- @t2 Interest rate | __@t2b 10%__
+- @t3 Payments, each December 31 | __@t3b Four__
+- @t4 Each payment | ((@t4b=black $73,205))
+--- @pv
+# Where does __@a0 $73,205__ come from?
+eq @a1 $232,050 | @a2 ÷ 3.169865 | @a3 = ((@a3+0.3 $73,205))
 list plain
-- @in2 Stated and market rate: __@in2a 10%__
-- @in3 Repaid in four equal checks // of __@in3a* $73,205__ each Dec 31
---- @open
-# Record the note on __@ti2 day one__
-journal January 1, Year 1
-- @op1 Dr __@op1a Delivery trucks__ | 232,050
-- @op2 Cr __@op2a Notes payable__ | 232,050
-text @op3 No discount account: stated rate equals the __@op3a 10% market rate__
---- @y1_calc
-# Year 1: __@ti3 interest comes out first__
-eq @c1a $232,050 × 10% = ((@c1b **$23,205**)) interest | @c1c $73,205 - $23,205 = ((@c1d **$50,000**)) principal
-text @c1e Ending balance drops to __@c1f* $182,050__
---- @sched
-# Every year, interest falls and __@ti4 principal rises__
-table $73,205 payment each year | Beg. bal. | __@sc_i Interest__ | __@sc_p Principal__ | End bal.
-- @y1 Year 1 | $232,050 | $23,205 | $50,000 | $182,050
-- @y2 Year 2 | 182,050 | ((@y2i 18,205)) | ((@y2p 55,000)) | 127,050
-- @y3 Year 3 | 127,050 | 12,705 | 60,500 | 66,550
-- @y4 Year 4 | 66,550 | 6,655 | 66,550 | 0
---- @bars
-# Watch the __@ti5 $73,205 check__ shift over four years
-columns h=350 max=80 $ stacked
-- (legend) green Interest, in thousands
-- (legend) gray Principal, in thousands
-- @b1 Year 1 | 23.2 | 50.0
-- @b2 Year 2 | 18.2 | 55.0
-- @b3 Year 3 | 12.7 | 60.5
-- @b4 Year 4 | 6.7 | 66.5
-text @bt Four checks pay __@bt1 $60,770__ of interest and clear all __@bt2 $232,050__ of principal
---- @ent1
-strip done 1 @j1b $50,000
-# The Year 1 payment __@ti6 splits in two__
+- @a4 3.169865 is what __@a4b $1 a year for four years__ // is worth today, at 10%
+- @a5 So four payments are worth // __@a5b* just what it borrowed__
+--- @y1
+# In each payment, __@b0 interest comes first__
+eq @b1 $232,050 | @b2 × 10% | @b3 = ((@b3+0.3 $23,205)) __@b3b interest__
+eq @b4 $73,205 | @b5 - $23,205 | @b6 = ((@b6+0.3 $50,000)) __@b6b off the loan__
+text @b7 Now it owes $232,050 - $50,000 = __@b7b* $182,050__
+--- @je
+# So one payment has __@j0 two debits__
 journal December 31, Year 1
-- @j1a Dr __@j1a1 Interest expense__ | 23,205
-- @j1b Dr __@j1b1 Notes payable__ | 50,000
-- @j1c Cr __@j1c1 Cash__ | 73,205
---- @ent2
-# One year later, __@ti7 Year 2__ flips the mix
-journal December 31, Year 2
-- @j2a Dr __@j2a1 Interest expense__ | 18,205
-- @j2b Dr __@j2b1 Notes payable__ | 55,000
-- @j2c Cr __@j2c1 Cash__ | 73,205
-text @j2d Lower balance means __@j2d1 $5,000 less interest__ and __@j2d2 $5,000 more principal__
+- @j1 Dr __@j1+0.2 Interest expense__ | 23,205
+- @j2 Dr __@j2+0.2 Notes payable__ | 50,000
+- @j3 Cr __@j3+0.2 Cash__ | 73,205
+--- @y2
+# Next year, it owes less, so __@d0 interest is smaller__
+stack max=73205 The payment in Year 1, when it owed $232,050
+- @d1 green 23205 $23,205 ;; Interest
+- @d1+0.4 gray 50000 $50,000 ;; Off the loan
+stack max=73205 The payment in Year 2, when it owed $182,050
+- @d2 green 18205 __@d2b $18,205__ ;; Interest
+- @d3 gray 55000 __@d3b $55,000__ ;; Off the loan
+--- @all
+# In four years, __@e0 the loan is gone__
+table Year | Payment | Interest at 10% | Off the loan | Still owed
+- @e1 1 | $73,205 | $23,205 | $50,000 | $182,050
+- @e2 2 | 73,205 | 18,205 | 55,000 | 127,050
+- @e3 3 | 73,205 | 12,705 | 60,500 | 66,550
+- @e4 4 | 73,205 | 6,655 | 66,550 | __@e4b* 0__
+- (total) @e5 Total | $292,820 | ((@e5b $60,770)) | $232,050 |
 ```
 
-Start with the installment note. [in1] On January 1, Year 1, Grizzly borrows [in1a] $232,050 for delivery trucks. [in2] The rate is [in2a] 10%, [in3] repaid in four equal checks of [in3a] $73,205 every December 31. [ti1] Every check is equal, yet its split shifts each year. [open] On [ti2] day one, [op1] debit [op1a] Delivery trucks [op2] and credit [op2a] Notes payable. [op3] Because the stated rate equals the [op3a] 10% market rate, no discount arises. [y1_calc] Now split Year 1. [ti3] Interest always comes out first: [c1a] 10% of the opening balance is [c1b] $23,205. [c1c] Subtract that from the check, and [c1d] $50,000 pays down principal. [c1e] The balance drops to [c1f] $182,050. [sched] Repeat that rule across all four years, and [ti4] [sc_i] interest falls while [sc_p] principal rises. [y1] Year 1 leaves $182,050. [y2] In Year 2, 10% of that smaller balance is [y2i] $18,205, so principal climbs to [y2p] $55,000. [y3] Year 3 cuts interest again, [y4] and Year 4 clears the final balance down to zero. [bars] Look at [ti5] the stacked columns: the green interest slice shrinks while the gray principal grows across [b1] Year 1, [b2] Year 2, [b3] Year 3, [b4] and Year 4. [bt] Total payments cover [bt1] $60,770 of interest and [bt2] the full loan principal. [ent1] On December 31, Year 1, [ti6] the entry splits the check: [j1a] debit [j1a1] Interest expense, [j1b] debit [j1b1] Notes payable for $50,000, [j1c] and credit [j1c1] Cash. [ent2] In [ti7] Year 2, [j2a] [j2a1] Interest expense falls, [j2b] [j2b1] Notes payable takes $55,000, [j2c] and [j2c1] Cash stays flat. [j2d] Paying down $50,000 in Year 1 saves [j2d1] $5,000 of interest in Year 2 and puts [j2d2] $5,000 more into principal.
+Grizzly Logistics delivers packages, and [t0] it needs new trucks. [t1] On January 1, it borrows [t1b] $232,050, [t2] at [t2b] 10%. [t3] It'll pay that back in [t3b] four payments, one every December 31. [t4] And each one is the same, [t4b] $73,205. That's what makes it an installment note. [pv] Where does [a0] that number come from? [a1] You take the loan, [a2] and divide by 3.169865. [a4] That's what [a4b] a dollar a year, for four years, is worth today at 10%. [a3] It gives you $73,205. [a5] So today, the four payments are worth [a5b] just what Grizzly borrowed. [y1] Now, every payment does two jobs, [b0] and interest always comes first. [b1] In Year 1, Grizzly owed $232,050 all year. [b2] At 10%, [b3] that's $23,205 [b3b] of interest. [b4] Take that [b5] out of the payment, [b6] and $50,000 is left [b6b] to pay off the loan. The word for that part is principal. [b7] So now it owes [b7b] $182,050. [je] The entry has [j0] two debits. [j1] One is interest expense. [j2] The other is $50,000 off the note. [j3] And the cash is the whole payment. [y2] What happens next year? [d1] In Year 1, it owed $232,050. [d2] In Year 2, it owes less, so [d0] the interest is only [d2b] $18,205. [d3] The payment hasn't changed. So more of it, [d3b] $55,000, goes to the loan. [all] And it goes on like that. [e1] [e2] Every year, the interest gets smaller, [e3] and the part that pays off the loan gets bigger. [e4] After the fourth payment, [e0] Grizzly owes [e4b] nothing. [e5] In all, it paid [e5b] $60,770 of interest.
 
-## Current and noncurrent portions of the note (classify)
+## What is due within a year (classify)
 
 ```screen
-strip 2
-# Only next year's __@ti1 principal__ is current
+# At the end of Year 1, it owes __@c0 $182,050__
 [left 38]
-image coins-down 1:1 w=440
+image books-close 1:1 w=480
 [right]
-big @cl1 Balance at Dec 31, Year 1: // __@cl1a $182,050__
+big @c1 The balance sheet splits it __@c1b in two__
 list plain
-- @cl2 Next check is __@cl2b $73,205__, // but $18,205 is __@cl2a=yellow future interest__
-- @cl3 Future interest is __@cl3a not a liability__ yet
---- @bs1
-strip done 2 @bs_c $55,000
-# Where the note lands at __@ti2 December 31, Year 1__
-statement Grizzly Logistics Inc. ;; Balance sheet, Dec 31, Year 1 | Amount
-- @bs_h1 (label) Current liabilities |
-- @bs_c > __@bs_c1* Current portion of notes payable__ | ((@bs_c2 $55,000))
-- @bs_h2 (label) Noncurrent liabilities |
-- @bs_nc > Long-term notes payable | ((@bs_n2=black $127,050))
-- @bs_t (total) Total notes payable | $182,050
---- @trap1
-# Trap 1: using __@ti3 the whole check__
-[left 38]
-image cash 1:1 w=440
-[right]
-big @m1a Putting all $73,205 in current // __@m1c=yellow counts future interest__
-list plain
-- @m1d Overstates current debt by $18,205
-- @m1e Always strip out __@m1f next year's interest__
---- @trap2
-# Trap 2: dividing into __@ti4 equal thirds__
-[left 38]
+- @c2 Due __@c2b within a year__: current
+- @c3 Due __@c3b later__: noncurrent
+--- @nx
+# The next payment __@k0=yellow is not all debt yet__
+stack max=73205 The payment due at the end of Year 2: $73,205
+- @k1 (hatch) 18205 __@k1b $18,205__ ;; Interest for Year 2: // __@k1c=yellow not owed yet__
+- @k2 green 55000 __@k2b $55,000__ ;; Off the loan: // __@k2c* the current part__
+--- @bs
+# So the loan goes __@m0 on two lines__
+statement Grizzly Logistics Inc. ;; Balance Sheet (part), December 31, Year 1 | Amount
+- (label) Current liabilities: |
+- @m1 > Current portion of notes payable | ((@m1b $55,000))
+- (label) Noncurrent liabilities: |
+- @m2 > Notes payable, less current portion | ((@m2b=black $127,050))
+- (total) @m3 The whole loan | $182,050
+--- @wr
+# Three amounts that look right, __@n0=yellow but are not__
+table The amount | What is wrong with it
+- @n1 $73,205 | It counts __@n1b next year's interest__
+- @n2 $50,000 | It was __@n2b already paid__, this year
+- @n3 $60,683 ;; $182,050 ÷ 3 | The loan parts __@n3b are never equal__
+--- @mo
+# Many loans are paid __@o0 every month__
+[left 36]
 image calendar 1:1 w=440
 [right]
-big @m2a Dividing $182,050 by 3 // gives $60,683
-list plain
-- @m2c __@m2d=yellow Wrong__: principal is not flat
-- @m2e Each year pays off __@m2f more principal__ than the last
---- @m_3
-# Trap 3: what if __@ti5 market rates__ drop to 8%?
-[left 38]
-image ledger 1:1 w=440
-[right]
-big @m3a Market rate falls to 8% // at December 31, Year 1
-list plain
-- @m3b Schedule and classification // __@m3c* do not change__
-- @m3d Notes stay at __@m3e amortized cost__ // using the __@m3f 10% issuance rate__
+list numbers
+- @o1 Add up the loan part of // __@o1b the next 12 payments__ ;; @o1c That is the current portion
+- @o2 Add the interest __@o2b since the last payment__ ;; @o2c It is owed now: interest payable
 ```
 
-Right after Year 1's payment, [cl1] Grizzly owes [cl1a] $182,050. How does it classify that balance? [cl2] Next December's check is [cl2b] $73,205, yet part of it is [cl2a] Year 2 interest. [cl3] Future interest has not accrued yet, so it is [cl3a] not a liability at year-end. [ti1] Only next year's principal is current. [bs1] On [ti2] the Year 1 balance sheet, [bs_h1] current liabilities report [bs_c] [bs_c1] [bs_c2] $55,000 as the current portion. [bs_h2] Noncurrent liabilities hold [bs_nc] [bs_n2] $127,050, [bs_t] tying back to the full balance. [trap1] Watch Trap 1: [ti3] using the whole check. [m1a] Listing the full check as current [m1c] counts future interest [m1d] and overstates current liabilities. [m1e] Always strip out [m1f] next year's interest first. [trap2] Watch Trap 2: [ti4] dividing into equal thirds. [m2a] Straight-line gives the wrong figure, [m2c] [m2d] because principal is never flat on a level-payment loan; [m2e] each year retires [m2f] more principal than the last. [m_3] And Trap 3: what if [ti5] market rates drop to 8%? [m3a] Ignore the new rate. [m3b] Neither the schedule nor classification [m3c] changes, [m3d] because the note stays at [m3e] amortized cost using the [m3f] 10% rate from issuance.
+Now it's December 31, Year 1. The first payment is done, [c0] and Grizzly still owes $182,050. [c1] The balance sheet has to split that [c1b] in two. [c2] What's due [c2b] within a year is current. [c3] What's due [c3b] later is noncurrent. [nx] So how much is due within a year? The next payment is $73,205. But [k0] that isn't all debt yet. [k1] [k1b] $18,205 of it is interest for Year 2. And Year 2 hasn't happened, so [k1c] Grizzly doesn't owe it yet. [k2] The other [k2b] $55,000 pays off the loan, and [k2c] that's the current part. [bs] So on the balance sheet, [m0] the loan goes on two lines. [m1] [m1b] $55,000 is current. [m2] The rest, [m2b] $127,050, is noncurrent. [m3] Together, they're the whole $182,050. [wr] Three other amounts look right, [n0] but they aren't. [n1] $73,205 is the whole payment, and that counts [n1b] next year's interest. [n2] $50,000 is the loan part of this year's payment, and that was [n2b] already paid. [n3] And $60,683 is what's left, divided by three. But with equal payments, [n3b] the loan parts are never equal. [mo] Many loans are paid [o0] every month instead. The idea is the same. [o1] Add up the loan part of [o1b] the next 12 payments, [o1c] and that's current. [o2] And if some interest has built up [o2b] since the last payment, [o2c] it's owed now. So it's interest payable, and it's current, too.
 
-## Bringing a partial bond retirement up to date (update)
+## Bring the bonds up to date (update)
 
 ```screen
-strip 3
-# Grizzly Logistics Inc. buys back __@ti1 40% of its bonds__
-[left 38]
-image bond 1:1 w=440
+# Grizzly Logistics Inc. __@g0 has bonds, too__
+[left 32]
+image bond 1:1 w=420
 [right]
-big @bd1 $1,000,000 of 8% bonds, // yielding __@bd1a 10%__ (5% a half-year)
+table On December 31, Year 2 |
+- @g1 Bonds payable, 8% | $1,000,000
+- @g2 Less: discount | (30,000)
+- @g3 Less: issue costs | (10,000)
+- (total) @g4 On the books | ((@g4b $960,000))
+text @g5 They pay 8%, but really cost __@g5b 10%__ a year
+--- @bb
+# On April 1, Year 3, it buys __@p0 40% of them__ back
+[left 38]
+image buy-back 1:1 w=480
+[right]
+big @p1 The price is __@p1b 101__, plus interest
 list plain
-- @bd2 Dec 31, Year 2 discount: __@bd2a $30,000__ // Issue costs: __@bd2b $10,000__
-- @bd3 Net carrying amount: __@bd3a $960,000__
-- @bd4 On __@bd4a April 1, Year 3__, Grizzly Logistics Inc. // buys back __@bd4b* 40%__ at 101 plus interest
---- @slice
-# First, carve out __@ti2 the 40% slice__
-table Whole issue vs. 40% retired | Whole issue | __@sl_h 40% retired__
-- @sl1 Face value | $1,000,000 | $400,000
-- @sl2 Less: unamortized discount | (30,000) | (12,000)
-- @sl3 Less: unamortized issue costs | (10,000) | (4,000)
-- @sl4 (total) Net carrying amount, Dec 31 | $960,000 | ((@sl4a $384,000))
---- @mid
-# Three months pass before __@ti3 April 1, Year 3__
-timeline 0..6 pad=0
-- @tm1 0 w=300 __@tm1a Dec 31, Year 2__ ;; Last interest date
-- @tm2 3 w=320 __@tm2a April 1, Year 3__ ;; 40% bought back
-- @tm3 6 w=300 __@tm3a June 30, Year 3__ ;; Next coupon date
-- @tm2 span green 0..3 __@tm2b* 3 months elapsed__
---- @mid_calc
-# Compute __@ti4 three months__ of expense and amortization
-eq @eq1 $384,000 × 5% × 3/6 = ((@eq1a **$9,600**)) interest expense
-eq @eq2 $400,000 × 8% × 3/12 = ((@eq2a **$8,000**)) accrued interest
-text @eq3 $1,600 amortization splits 75% to discount (__@eq3a $1,200__) and 25% to issue costs (__@eq3b $400__)
---- @upd_j
-strip done 3 @uj4 $385,600
-# Entry 1: update __@ti5 the retired 40%__ on April 1
+- @p2 101 means __@p2b 101% of the face value__
+- @p3 The holders also get the interest // __@p3b since December 31__
+--- @sl
+# First, take __@q0 40% of every line__
+table December 31, Year 2 | All the bonds | __@q0b* The 40%__
+- @q1 Face value | $1,000,000 | $400,000
+- @q2 Less: discount | (30,000) | (12,000)
+- @q3 Less: issue costs | (10,000) | (4,000)
+- (total) @q4 On the books | $960,000 | ((@q4b $384,000))
+--- @tl
+# But those numbers are __@r0=yellow three months old__
+timeline 0..6 pad=150
+- @r1 0 w=320 __@r1b December 31__ ;; Last interest payment
+- @r2 3 w=320 __@r2b April 1__ ;; It buys them back
+- @r3 6 w=320 June 30 ;; Next interest payment
+- @r4 span green 0..3 __@r4b Three months__
+text @r5 Record them first, __@r5b* then__ work out the gain or loss
+--- @in
+# Three months of interest, __@s0 in two amounts__
+table For the 40% | Interest
+- @s1 The expense ;; $384,000 × 5% a half-year × 3/6 | @s1b ((@s1c $9,600))
+- @s2 What the holders are owed ;; $400,000 × 8% a year × 3/12 | @s2b ((@s2c=black $8,000))
+- (total) @s3 The difference | @s3b __@s3c* $1,600__
+--- @am
+# That $1,600 __@u0 uses up some discount and costs__
+table For the 40% | December 31 | Three months | April 1
+- @u1 Discount | $12,000 | @u1b __@u1c (1,200)__ | $10,800
+- @u2 Issue costs | 4,000 | @u2b __@u2c (400)__ | 3,600
+- (total) @u3 Together | $16,000 | (1,600) | $14,400
+text @u4 Three quarters of it is discount, // so __@u4b three quarters of the $1,600__ goes there
+--- @ue
+# Now the 40% __@v0 is up to date__
 journal April 1, Year 3
-- @uj1 Dr __@uj1a Interest expense__ | 9,600
-- @uj2 Cr __@uj2a Discount on bonds payable__ | 1,200
-- @uj3 Cr __@uj3a Debt issue costs__ | 400
-- @uj4 Cr __@uj4a Interest payable__ | 8,000
-text @uj5 Carrying amount rises from $384,000 to __@uj5a* $385,600__
+- @v1 Dr __@v1+0.2 Interest expense__ | 9,600
+- @v2 Cr __@v2+0.2 Discount on bonds payable__ | 1,200
+- @v3 Cr __@v3+0.2 Debt issue costs__ | 400
+- @v4 Cr __@v4+0.2 Interest payable__ | 8,000
+eq @v5 $384,000 + $1,600 = | @v6 ((@v6+0.3 $385,600)) __@v6b on the books__
 ```
 
-Now switch to Grizzly's bonds. [bd1] It has $1,000,000 of 8% bonds paying interest every June 30 and December 31, yielding [bd1a] 10%, or 5% per half-year. [bd2] After December 31, Year 2, unamortized discount is [bd2a] $30,000 and unamortized issue costs are [bd2b] $10,000. [bd3] Both deduct directly from debt, giving a carrying amount of [bd3a] $960,000. [bd4] On [bd4a] April 1, Year 3, Grizzly buys back [ti1] [bd4b] 40% of the issue at 101 plus accrued interest. [slice] Step one: [ti2] carve out [sl_h] the 40% slice. [sl1] Face value is $400,000. [sl2] Forty percent of the discount is $12,000, [sl3] and 40% of issue costs is $4,000. [sl4] The retired slice opens Year 3 at [sl4a] $384,000. [mid] Step two: update those bonds to [ti3] April 1. [tm1] Between [tm1a] December 31 and [tm2] [tm2a] April 1, [tm2b] three of the six months before [tm3] [tm3a] June 30 have passed. [mid_calc] Run [ti4] the three-month math. [eq1] Effective interest expense for half a coupon period is [eq1a] $9,600. [eq2] Accrued cash interest at 8% for three months is [eq2a] $8,000. [eq3] That $1,600 gap amortizes proportionally: three-quarters, or [eq3a] $1,200, to discount, and one-quarter, or [eq3b] $400, to issue costs. [upd_j] Post [ti5] Entry 1 on April 1. [uj1] Debit [uj1a] Interest expense for $9,600. [uj2] Credit [uj2a] Discount on bonds payable for $1,200, [uj3] credit [uj3a] Debt issue costs for $400, [uj4] and credit [uj4a] Interest payable for $8,000. [uj5] Carrying amount on the retired slice is now [uj5a] $385,600.
+Two years later, business is good. [g0] Grizzly has bonds, too, [g1] $1,000,000 of them. [g2] They were sold at a discount, and $30,000 of that is left. [g3] So is $10,000 of the costs of selling them. [g4] Both come off, so the bonds are on the books at [g4b] $960,000. [g5] They pay the holders 8% a year. But with the discount and the costs, they really cost Grizzly [g5b] 10%. That's their effective rate. [bb] On April 1, Year 3, Grizzly has spare cash, and it buys back [p0] 40% of the bonds. [p1] The price is [p1b] 101. [p2] That means [p2b] 101% of the face value. [p3] And the holders get their interest [p3b] since December 31, the last time they were paid. [sl] First, which part of the books is leaving? Take [q0] 40% [q0b] of every line. [q1] $400,000 of face value, [q2] $12,000 of the discount, [q3] and $4,000 of the issue costs. [q4] So that part was on the books at [q4b] $384,000. [tl] But [r0] that's from three months ago. [r1] The last interest was paid on [r1b] December 31, [r2] and now it's [r2b] April 1. [r3] The next payment isn't until June 30. [r4] So [r4b] three months are missing from the books. [r5] You record those first, and [r5b] then you work out the gain or loss. [in] Three months of interest gives you [s0] two amounts. [s1] The expense uses the effective rate, 5% for half a year. Three of those six months [s1b] is [s1c] $9,600. [s2] What the holders are owed uses the 8% that the bonds promise, on the face value. For three months, [s2b] that's [s2c] $8,000. [s3] The difference [s3b] is [s3c] $1,600. [am] And that [u0] uses up some of the discount and the costs. [u4] $12,000 of the $16,000 is discount. That's three quarters, [u4b] so the discount gets three quarters of the $1,600, [u1] [u1b] which is [u1c] $1,200. [u2] The issue costs [u2b] get [u2c] $400. [u3] On April 1, $14,400 is left. [ue] Here's the entry. [v1] The expense is $9,600. [v2] The discount goes down by $1,200, [v3] and the costs by $400. [v4] And $8,000 is owed to the holders. [v5] So this part of the bonds has moved up by $1,600. [v6] Now it's on the books at $385,600, [v6b] [v0] and that's up to date.
 
-## Recording the partial retirement and the loss (retire)
+## Pay for them, and find the loss (retire)
 
 ```screen
-strip 4
-# Separate __@ti1 the bond price__ from accrued interest
-[left 38]
-image offer 1:1 w=440
+# Grizzly Logistics Inc. pays __@w0 for two things__
+[left 34]
+image check 1:1 w=440
 [right]
-big @pr1 Total cash paid on April 1: // __@pr1a $412,000__
-list plain
-- @pr2 Bond price at 101: // $400,000 × 101% = __@pr2a* $404,000__
-- @pr3 Accrued interest: __@pr3a $8,000__ // Settles __@pr3b=yellow* Interest payable__, not price
---- @pay_int
-# First, settle __@ti2 accrued interest__
+table April 1, Year 3 | Cash
+- @w1 The bonds ;; $400,000 × 101% | @w1b ((@w1c $404,000))
+- @w2 Interest since December 31 | @w2b ((@w2c=black $8,000))
+- (total) @w3 Cash paid | $412,000
+text @w4 Interest is __@w4b=yellow not part of the price__
+--- @lo
+# It pays more than the books say, so __@x0=yellow it is a loss__
+stack max=404000 On the books, April 1
+- @x1 gray 385600 $385,600
+- @x3 (hatch) 18400 ((@x3b $18,400)) ;; __@x3c=yellow* Loss__
+stack max=404000 The price of the bonds
+- @x2 dark 404000 $404,000
+--- @re
+# Everything about the 40% __@z0 comes off the books__
 journal April 1, Year 3
-- @pi1 Dr __@pi1a Interest payable__ | 8,000
-- @pi2 Cr __@pi2a Cash__ | 8,000
-text @pi3 Settling accrued interest __@pi3a=yellow never creates__ a gain or loss
-small @pi4 You can also combine both cash legs into one $412,000 payment entry
---- @cmp
-# Compare __@ti3 carrying amount__ with the bond price
-stack max=404000 Updated carrying amount on April 1 ($384,000 + $1,600)
-- @br1 gray 385600 $385,600 ;; Updated carrying amount
-- @br2 green 18400 ((@br2a $18,400)) ;; __@br2b=yellow* Loss__
-stack max=404000 Reacquisition price at 101 ($400,000 × 101%)
-- @br3 dark 404000 $404,000 ;; Bond price paid
---- @ret_j
-strip done 4 @rj3 -$18,400
-# Entry 2: retire __@ti4 the 40% slice__
-journal April 1, Year 3
-- @rj1 Dr __@rj1a Bonds payable__ | 400,000
-- @rj3 Dr __@rj3a Loss on extinguishment__ | 18,400
-- @rj4 Cr __@rj4a Discount on bonds payable__ | 10,800
-- @rj5 Cr __@rj5a Debt issue costs__ | 3,600
-- @rj6 Cr __@rj6a Cash__ | 404,000
---- @where
-# Where does the __@ti5 $18,400 loss__ land?
-[left 38]
-image bills 1:1 w=440
-[right]
-big @wh1 Income from __@wh1a* continuing operations__
-list plain
-- @wh2 No extraordinary item section // exists under GAAP
-- @wh3 Cash flow statement: // __@wh3a financing outflow__ for bond price
---- @gain95
-# What if the bonds traded at __@ti6 95 instead__?
-stack max=385600 Updated carrying amount on April 1
-- @g9a gray 385600 $385,600 ;; Carrying amount
-stack max=385600 Bought back at 95 ($400,000 × 95%)
-- @g9b gray 380000 $380,000 ;; Reacquisition price
-- @g9c green 5600 $5,600 ;; __@g9c2* Gain__
-text @g9d Paying less than carrying amount creates a __@g9d1 $5,600 gain__ in continuing operations
+- @z1 Dr __@z1+0.2 Bonds payable__ | 400,000
+- @z2 Dr __@z2+0.2 Interest payable__ | 8,000
+- @z3 Dr __@z3+0.2 Loss on extinguishment__ | 18,400
+- @z4 Cr __@z4+0.2 Discount on bonds payable__ | 10,800
+- @z5 Cr __@z5+0.2 Debt issue costs__ | 3,600
+- @z6 Cr __@z6+0.2 Cash__ | 412,000
+--- @tw
+# Two easy ways to get __@y0=yellow the wrong loss__
+table What went wrong | How | The loss
+- @y1 Three months left out | $404,000 - $384,000 | __@y1b=yellow $20,000__
+- @y2 Interest in the price | $412,000 - $385,600 | __@y2b=yellow $26,400__
+- @y3 __@y3+0.2 Right__ | $404,000 - $385,600 | ((@y3b $18,400))
+--- @wh
+# Where does it go __@aa0 on the statements__?
+table What | Where
+- @aa1 The loss, $18,400 | @aa1b __@aa1c Income from continuing operations__
+- @aa2 The price, $404,000 | @aa2b __@aa2c Financing__ cash flow
+- @aa3 The interest, $8,000 | @aa3b __@aa3c Operating__ cash flow
+--- @ga
+# What if the price were __@bb0 95__?
+stack max=385600 On the books, April 1
+- @bb1 gray 385600 $385,600
+stack max=385600 The price: $400,000 × 95%
+- @bb2 dark 380000 __@bb2b $380,000__
+- @bb3 green 5600 __@bb3b* $5,600__
+text @bb4 It pays less than the books say, so it is __@bb4b* a gain__
 ```
 
-Now measure the retirement. [pr1] Grizzly writes a check for [pr1a] $412,000 in all, [ti1] and you must split it cleanly. [pr2] The bond price at 101 is [pr2a] $404,000. [pr3] The other [pr3a] $8,000 pays accrued interest since December 31, which settles [pr3b] Interest payable and never enters the loss. [pay_int] Separating [ti2] accrued interest makes the logic clear: [pi1] debit [pi1a] Interest payable [pi2] and credit [pi2a] Cash. [pi3] Paying interest you already owe [pi3a] never creates a gain or loss. [pi4] You can combine both cash legs in one entry if you prefer, and the loss stays the exact same. [cmp] Now [ti3] compare the two bond numbers. [br1] Updated carrying amount is $385,600. [br3] Grizzly pays $404,000 to cancel those bonds. [br2] Paying more than carrying amount produces an [br2a] $18,400 [br2b] loss. [ret_j] Record [ti4] the retirement entry. [rj1] Debit [rj1a] Bonds payable to clear the retired face value. [rj3] Debit [rj3a] Loss on extinguishment for $18,400. [rj4] Credit the remaining [rj4a] Discount on bonds payable to take its debit balance off the ledger. [rj5] Credit remaining [rj5a] Debt issue costs for the exact same reason. [rj6] And credit [rj6a] Cash for the bond price paid. [where] Where does [ti5] that loss land? [wh1] In [wh1a] income from continuing operations. [wh2] Extraordinary items no longer exist under GAAP. [wh3] On the cash flow statement, the bond buyback is a [wh3a] financing outflow, while accrued interest paid is an operating outflow. [gain95] Change one fact: what if Grizzly bought those bonds at [ti6] 95 plus interest? [g9a] Carrying amount is still $385,600, [g9b] while the bond price drops to $380,000. [g9c] Paying less than carrying amount creates a [g9c2] gain, [g9d] a [g9d1] $5,600 gain in continuing operations.
+Now Grizzly pays, [w0] and it pays for two things. [w1] The bonds cost 101% of $400,000. [w1b] That's [w1c] $404,000. [w2] And the holders get [w2b] their interest, [w2c] $8,000. [w3] So $412,000 of cash goes out. [w4] But only the $404,000 is the price of the bonds. The interest was already owed, so paying it [w4b] can't make a gain or a loss. [lo] Now compare. [x1] On the books, this part of the bonds is $385,600. [x2] Grizzly paid $404,000 to get rid of it. [x0] It paid more than the books say, so [x3] the extra [x3b] $18,400 is [x3c] a loss. [re] Here's the entry, and [z0] everything about those bonds comes off. [z1] The face value goes, [z2] and so does the interest that was owed. [z3] The loss is $18,400. It's called a loss on extinguishment, because the debt is gone. [z4] The rest of the discount goes, [z5] and the rest of the issue costs. [z6] And the cash is $412,000. [tw] There are [y0] two easy ways to get that wrong. [y1] If you leave out the three months, you get [y1b] $20,000. [y2] If you put the interest in the price, you get [y2b] $26,400. [y3] So update the books, and keep the interest out. Then you get [y3b] $18,400. [wh] Where does it all go [aa0] on the statements? [aa1] The loss is [aa1b] in [aa1c] income from continuing operations. [aa2] On the cash flow statement, the price of the bonds [aa2b] is [aa2c] a financing cash flow. [aa3] And the interest [aa3b] is [aa3c] operating. [ga] Now, what if the price were only [bb0] 95? That can happen when interest rates have gone up. [bb1] The books still say $385,600. [bb2] But 95% of $400,000 is [bb2b] $380,000. [bb3] That's [bb3b] $5,600 less, [bb4] so this time it's [bb4b] a gain.
 
 ## What stays on the books (keep)
 
 ```screen
-strip off
-# Watch the __@ti1 Discount T-account__ drop to 60%
-tacct Discount on bonds payable
-- @t1 left Dec 31 balance (100%) | 30,000
-- @t2 right Apr 1 amort. (40% slice) | 1,200
-- @t3 right Apr 1 retired (40% slice) | 10,800
-- @t4 left (total) __@t4a Remaining balance__ (__@t4c 60%__) | ((@t4b 18,000))
---- @rem60
-# The remaining __@ti2 60%__ keeps amortizing normally
-table Remaining 60% of the bond issue | Balance, April 1
-- @k1 Bonds payable | $600,000
-- @k2 Less: unamortized discount | (18,000)
-- @k3 Less: unamortized issue costs | (6,000)
-- @k4 (total) Carrying amount | ((@k4a $576,000))
-text @k5 On June 30, Grizzly Logistics Inc. accrues __@k5a six months__ on this __@k5b $576,000__
---- @treas
-# Treasury bonds still __@ti3 extinguish the debt__
-[left 38]
-image safe 1:1 w=440
+# The other __@cc0 60%__ goes on as before
+[left 34]
+image stake 1:1 w=440
 [right]
-big @df1 Grizzly Logistics Inc. buys back // its own bonds, __@df1c uncanceled__
-list plain
-- @df1b Holding them as __@df1a* treasury bonds__ // still pays the creditor
-- @df1d Debt leaves the balance sheet, // with gain or loss __@df1e recognized now__
---- @defeas
-# __@ti4 In-substance defeasance__ does not extinguish debt
-[left 38]
-image locked-fund 1:1 w=440
-[right]
-big @df2 Risk-free securities go into // an __@df2c irrevocable trust__
-list plain
-- @df2b Creditor is neither paid // nor legally released
-- @df2d Both debt and trust // __@df2e=yellow* stay on the balance sheet__
---- @bs2
-# Remember __@ti5 the two-way rule__ for derecognition
-[left 38]
-image hourglass 1:1 w=440
-[right]
-big @ex1 Debt leaves the balance sheet // in only __@ex1a two ways__
-list plain
-- @ex2 The debtor __@ex2a* pays the creditor__ // and is relieved of the obligation
-- @ex3 The creditor or a court __@ex3a* legally releases__ // the debtor as primary obligor
+table April 1, Year 3 | The 60%
+- @cc1 Face value | $600,000
+- @cc2 Less: discount | (18,000)
+- @cc3 Less: issue costs | (6,000)
+- (total) @cc4 On the books | ((@cc4b $576,000))
+--- @ju
+# On June 30, it gets __@dd0 its full six months__
+journal June 30, Year 3
+- @dd1 Dr __@dd1+0.2 Interest expense__ | 28,800
+- @dd2 Cr __@dd2+0.2 Cash__ | ((@dd2b=black 24,000))
+- @dd3 Cr __@dd3+0.2 Discount on bonds payable__ | 3,600
+- @dd4 Cr __@dd4+0.2 Debt issue costs__ | 1,200
+eq @dd1 $576,000 × 5% | @dd2 - $600,000 × 4% | @dd3a = __@dd3b $4,800__
+--- @two
+# Debt leaves the books __@ee0 in only two ways__
+cards h=270
+- @ee1 ![settled-in-cash] The company __@ee1b pays__ ;; The people it owes // get their money
+- @ee2 ![judge] The company __@ee2b is released__ ;; The lender, or a court, // lets it go, legally
+--- @sa
+# So is the debt __@ff0 really gone__?
+buckets h=260
+- @ff1 ![safe] It keeps its own bonds in a safe
+  - @ff2 The holders __@ff2b were paid__
+  - @ff3 The debt __@ff3b* is gone__
+- @ff4 ![locked-fund] It puts money in a locked trust
+  - @ff5 The holders __@ff5b=yellow were not paid yet__
+  - @ff6 The debt __@ff6b=yellow* stays__
 ```
 
-What stays on Grizzly's books after April 1? [t1] Watch [ti1] the Discount T-account. It opened the year at $30,000. [t2] April 1 amortized $1,200 on the retired slice [t3] and cleared the other $10,800 belonging to that retired slice. [t4] That leaves [t4a] [t4b] $18,000 on the debit side, which is [t4c] 60% of the opening balance. [rem60] Every piece of [ti2] the remaining 60% stays intact: [k1] $600,000 of Bonds payable, [k2] $18,000 of discount, [k3] and $6,000 of issue costs, [k4] giving a carrying amount of [k4a] $576,000. [k5] When June 30 arrives, Grizzly records [k5a] a regular six-month interest entry on [k5b] that remaining balance, with 5% interest expense and 4% cash paid. [treas] Finish with two derecognition traps. First, [df1] what if Grizzly buys back its bonds and holds the paper [df1c] uncanceled? [df1b] Even as [df1a] treasury bonds, paying the bondholders [ti3] extinguishes the debt, [df1d] so the liability leaves the balance sheet and gain or loss is [df1e] recognized now. [defeas] Contrast [ti4] in-substance defeasance. [df2] Grizzly locks U.S. Treasury securities inside an [df2c] irrevocable trust earmarked to pay the bonds. [df2b] Because bondholders were neither paid nor legally released, [df2d] both the bonds and the trust [df2e] stay on the balance sheet, with no gain or loss. [bs2] Keep [ti5] the two-way rule close: [ex1] a liability leaves the balance sheet [ex1a] only when [ex2] the debtor [ex2a] pays the creditor, [ex3] or gets [ex3a] legally released as primary obligor.
+What about the bonds that Grizzly didn't buy? [cc0] The other 60% goes on as if nothing happened. [cc1] There's $600,000 of face value, [cc2] with $18,000 of discount, [cc3] and $6,000 of issue costs. [cc4] So it's still on the books at [cc4b] $576,000. [ju] On June 30, that part gets [dd0] its full six months of interest. [dd1] The expense is 5% of $576,000, or $28,800. [dd2] The cash is 4% of the face value, [dd2b] $24,000. [dd3a] The difference [dd3b] is $4,800. [dd3] The discount gets three quarters of it, [dd4] and the issue costs get the rest. [two] One last question. When can you take a debt off the books? There are [ee0] only two ways. [ee1] One, the company [ee1b] pays the people it owes. [ee2] Two, it's [ee2b] released. The lender, or a court, lets it go. A promise from somebody else to pay isn't enough. [sa] So try two cases, [ff0] and ask if the debt is really gone. [ff1] A company buys its own bonds, but it doesn't cancel them. It puts them in a safe. [ff2] The holders [ff2b] were paid, [ff3] so the debt [ff3b] is gone. [ff4] Another company locks up enough money in a trust to pay its bonds later. That's called an in-substance defeasance. [ff5] The holders [ff5b] weren't paid yet, and nobody released the company. [ff6] So the debt [ff6b] stays, and there's no gain or loss.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Installment notes and partial retirements, in six steps
+# Paying debt back in pieces
 recap
-- @r1 :calculator: Installment split | @r1b Balance × rate = interest; rest cuts __@z1* principal__
-- @r2 :calendar-days: Current portion | @r2b Next year's __@z2* principal only__, never interest
-- @r3 :scissors: Partial slice | @r3b Remove retired share of __@z3* discount and costs__
-- @r4 :clock-3: Between dates | @r4b Accrue and __@z4* amortize first__ up to retirement
-- @r5 :scale: Gain or loss | @r5b Carrying value vs. price; __@z5=yellow* no accrued interest__
-- @r6 :lock: Extinguished? | @r6b Treasury bonds: yes; trust __@z6=yellow* stays on books__
+- @r1 :calculator: Each payment | __@r1b* Interest first__, and the rest is principal
+- @r2 :calendar-days: Current portion | Next year's __@r2b* principal only__
+- @r3 :chart-pie: Part of a bond issue | That part of __@r3b* every line__
+- @r4 :clock-3: Between interest dates | __@r4b* Update first__
+- @r5 :scale: Gain or loss | Books less price, __@r5b=yellow* without the interest__
 ```
 
-Here are all six steps on one screen. [r1] On an installment note, multiply opening balance by the issuance rate for interest; [r1b] the rest reduces [z1] principal, which climbs every year. [r2] Classify [r2b] only next year's [z2] principal as current, never future interest. [r3] On a partial bond retirement, [r3b] pull out only the retired share of face, [z3] discount, and issue costs. [r4] Between interest dates, [r4b] accrue interest and [z4] amortize up to retirement first. [r5] Measure gain or loss in continuing operations using updated carrying value against bond price, [r5b] keeping [z5] accrued interest out. [r6] Finally, treasury bonds extinguish debt, [r6b] while a defeasance trust [z6] leaves both debt and trust on the books. Keep each split clean, and both problems stay easy.
+Here's the whole thing. [r1] In each payment on an installment note, [r1b] interest comes first, and the rest is principal. [r2] The current portion is [r2b] next year's principal, and none of its interest. [r3] When a company retires part of its bonds, take that part of [r3b] every line: the face value, the discount, and the issue costs. [r4] Between interest dates, [r4b] bring it up to date first. [r5] Then the gain or loss is what's on the books, less the price, [r5b] without the interest.
 
 ## Where to go next (outro)
 
-[links] That's installment notes and partial bond retirements. [next] In the next video, we follow Two troubled borrowers through asset transfers, modified terms, and the 10% test. [date] If you have time for one more, make it that one.
+[links] So split the payment before you split the loan, and update the bonds before you retire them. [next] In the next video, two companies can't pay what they owe. One hands over its land, and the other gets a new deal. [date] See you there.

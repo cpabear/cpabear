@@ -39,7 +39,7 @@ stack max=150
 note @p3 The owner says no ;; "The bank __@p3a* is going to see that."__
 ```
 
-A client's financial statements have a mistake. We tell the client, and [ti1] the client says no. Now what? [h1] They aren't our statements, so [h1a] we can't change them. [h2] But we can't put our name next to them and [h2a] say nothing. [h3] So we have to decide what to [h3a] tell the reader. [mb] Take Moon Bear Candles. [m1] It has a machine that [m1a] melts wax, [m2] and in October, [m2a] it cracked. Nobody can fix it, and nobody would buy it, so it isn't worth [ti2] anything. [m3] But in the books, it's still worth [m3a] $90,000. [pf] [p1] The books show a profit of [p1a] $150,000. [p2] Take the machine out, and it's [p2a] $60,000. So it's [ti3] $90,000 too high. [p3] And the owner says no, because [p3a] the bank is going to see it. [title] In this video, we'll [fix] ask for the correction. Then we'll put the same mistake in [comp] a compilation, [rev] and in a review. We'll see what to do when [amt] nobody knows the amount, [notes gone] or when a note is missing. And we'll see [adv] if we can say that the statements are wrong, [quit] and when we have to leave.
+A client's financial statements have a mistake. We tell the client, and [ti1] the client says no. Now what? [h1] They aren't our statements, so [h1a] we can't change them. [h2] But we can't put our name next to them and [h2a] say nothing. [h3] So we have to decide what to [h3a] tell the reader. [mb] Take Moon Bear Candles. [m1] It has a machine that [m1a] melts wax, [m2] and in October, [m2a] it cracked. Nobody can fix it, and nobody would buy it, so it isn't worth [ti2] anything. [m3] But in the books, it's still worth [m3a] $90,000. [pf] [p1] The books show a profit of [p1a] $150,000. [p2] Take the machine out, and it's [p2a] $60,000. So it's [ti3] $90,000 too high. [p3] And the owner says no, because [p3a] the bank is going to see it. [title] In this video, we'll [fix] ask for the correction. Then we'll put the same mistake in [comp] a compilation, [rev] and in a review. We'll see what to do when [amt] nobody knows the amount, [notes gone] or when a note is missing. We'll see [adv] if we can say that the statements are wrong, [quit] when we have to leave, [later] and what to do if we find out too late.
 
 ## First, ask for the correction (fix)
 
@@ -137,7 +137,7 @@ doc Adverse Conclusion
 text @q4 There is __@q4a=yellow no "except for"__ here
 ```
 
-Now the same mistake, in a review. Here, we do give a conclusion, so [ti1] that's what changes. [v1] First, there's a section called the basis for the qualified conclusion. [v2] It has the same facts, and the same [v2a] $90,000. [v3] The conclusion comes right after it. [v4] [v4a] "Except for" that matter, we're [v4b] not aware of anything else. [nt] [n0] Then the owner says, "What if I explain it in [ti2] a note?" [n1] That's honest, but the number is [n1a] still wrong. [n2] So the report [n2a] still says "except for." [pv] Now make it worse. Say that [ti3] everything is wrong. [p1] Nobody [p1a] ever counted the candles. [p2] There's [p2a] no depreciation. [p3] And a big loan [p3a] isn't in the books. That's pervasive. [ad] So the review report says it [ti4] straight. [q1] It's called an adverse conclusion. [q2] "The financial statements are [q2a] not in accordance" with GAAP. [q4] There's [q4a] no "except for" here, because the exception would be almost everything.
+Now the same mistake, in a review. Here, we do give a conclusion, so [ti1] that's what changes. [v1] First, there's a section called the basis for the qualified conclusion. [v2] It has the same facts, and the same [v2a] $90,000. [v3] The conclusion comes right after it. [v4] [v4a] "Except for" that matter, we're [v4b] not aware of anything else. [nt] [n0] Then the owner says, "What if I explain it in [ti2] a note?" [n1] That's honest, but the number is [n1a] still wrong. [n2] So the report [n2a] still says "except for." [pv] Now make it worse. Say that [ti3] everything is wrong. [p1] Nobody [p1a] ever counted the candles. [p2] There's [p2a] no depreciation. [p3] And a big loan [p3a] isn't in the books. That's pervasive. [ad] So the review report says it [ti4] straight. [q1] It's called an adverse conclusion, and it starts with the reason: these matters are so significant. [q2] "The financial statements are [q2a] not in accordance" with GAAP. [q4] There's [q4a] no "except for" here, because the exception would be almost everything.
 
 ## When nobody knows the amount (amt)
 
@@ -165,7 +165,7 @@ table | The compilation | The review
 small Cameron Parish Waterworks District No. 7, report of May 11, 2023; // Village of McNary, statements for June 30, 2023 (Louisiana Legislative Auditor)
 ```
 
-Change one fact. What if nobody knows how much it's off by? [k1] If the owner has worked it out, or we already know it, [k1a] we say how much. [k2] But if nobody knows, [k2a] we don't have to [ti1] work it out. [k3] The report just says that [k3a] management hasn't done it. [la] You can see that in Louisiana, because the state puts the reports of its small public bodies online. [l1] One is [l1a] a water district, and its statements were [l1b] compiled. [l2] The other is [l2a] a village, and its statements were [l2b] reviewed. [l3] And they left out [ti2] the same thing: their share of [l3a] what their workers' pension plans still owe. [lb] So look at [ti3] the two reports. [b1] In the compilation, [b1a] management has not determined the amount. [b1b] In the review, it couldn't reasonably be determined. [b2] The compilation [b2a] has no conclusion. [b2b] And the review says, "except for the issue noted."
+Change one fact. What if nobody knows how much it's off by? [k1] If the owner has worked it out, or we already know it, [k1a] we say how much. [k2] But if nobody knows, [k2a] we don't have to [ti1] work it out. [k3] The report just says that [k3a] management hasn't done it. [la] You can see that in Louisiana, because the state puts the reports of its small public bodies online. [l1] One is [l1a] a water district, and its statements were [l1b] compiled. [l2] The other is [l2a] a village, and its statements were [l2b] reviewed. [l3] And they left out [ti2] the same thing: their share of [l3a] what their workers' pension plans still owe. [lb] So look at [ti3] the two reports. [b1] What's the amount? The compilation says that [b1a] management has not determined it. [b1b] The review says that it couldn't reasonably be determined. So neither reader gets a number. [b2] And the conclusion? The compilation [b2a] has none. [b2b] The review says, "except for the issue noted."
 
 ## When the notes are missing (notes)
 
@@ -291,6 +291,29 @@ note @i4 And if the statements are wrong? ;; We __@i4a may leave__, but we don't
 ```
 
 When do we have to walk away? In [ti1] a compilation, there are three reasons. [j1] They won't [j1a] give us the records or the answers we need. [j2] They won't fix it or say it, and [j2a] we decide not to say it, either. That one can't go out. [j3] Or so much is wrong that a paragraph [j3a] isn't enough to show it. We tell them why. [j4] And after that last one, we do [j4a] no more work on those statements. [lv] In [ti2] a review, there are three, too. [i1] We [i1a] don't know enough to reach a conclusion. [i2] Or [i2a] the managers won't sign their letter, or we can't believe what it says. [i3] Or one of us turns out to own part of the company, so we're [i3a] not independent. [i4] And if the statements are wrong as a whole? We [i4a] may leave, but we don't have to, because now we can say it.
+
+## When we find out too late (later)
+
+```screen
+# What if we find out __@ti1=yellow too late__?
+[left 38]
+image mailbox 1:1 w=460
+[right]
+big We compiled the statements
+list plain
+- @x1 The report went out in __@x1a March__
+- @x2 We hear about the crack in __@x2a June__
+- @x3 But it was already true // __@x3a* on our report's date__
+--- @st
+# Then we go back __@ti2 to management__
+list numbers
+- @s1 __@s1a Talk to them__. Do the statements need to change?
+- @s2 If so, management has to __@s2a tell the readers__
+- @s3 If it won't, we tell management and the board that we will // try to __@s3a* stop people from using our report__
+- @s4 And we may want __@s4a a lawyer__ first
+```
+
+One last "what if." What if we find out [ti1] too late? Say that we compiled the statements, and nobody told us about the machine. [x1] Our report went out in [x1a] March. [x2] In [x2a] June, somebody tells us that it cracked. [x3] We didn't know, but it was already true [x3a] on the date of our report. [st] So even though the job is over, we go back to [ti2] management, and it's the same after a review. [s1] First, we [s1a] talk to them. Do the statements need to change? Here, they do. [s2] So management has to [s2a] tell the people who are still relying on them, like the bank. [s3] And if it won't? Then we tell management and the board that we'll try to [s3a] stop people from using our report. [s4] That's a big step, so we may want to talk to [s4a] a lawyer first.
 
 ## One mistake, three jobs (recap)
 

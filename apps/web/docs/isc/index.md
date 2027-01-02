@@ -12,15 +12,34 @@ description: "Study for the ISC CPA exam: a free textbook on every topic of the 
 
 **Information Systems and Controls (ISC)** is the Discipline section for candidates headed toward IT audit, advisory, and System and Organization Controls (SOC) work. It asks how an entity's systems process and protect information, which risks those systems face, and how a CPA tests the controls that address those risks. You will see the same scenario from several angles: a cloud provider hosting **Bear Co.**'s ERP system is an infrastructure question, a security question, and a SOC 2® question at once.
 
+In 2025, about 68% of the ISC exams taken were passed, compared with 42% for BAR and 78% for TCP ([AICPA pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates)). Those exams came before the 2027 blueprints, and different candidates choose each Discipline, so choose the one that fits your work rather than the one with the highest rate.
+
 This part of the book follows the exam's three content areas in order: information systems and data management, then security, confidentiality, and privacy, and finally SOC engagements. Each chapter opens with the ideas, then the rules and criteria, then worked scenarios and practice questions.
 
 :::info[Exam Structure]
 
-The ISC exam is **4 hours** long and contains **82 multiple-choice questions (MCQs)** and **6 task-based simulations (TBSs)**. The questions come in five testlets: two of 41 MCQs each, then three of simulations. MCQs count for **60%** of the score and TBSs for **40%**, the only section not weighted 50/50. ISC is one of three Discipline sections, alongside BAR (Business Analysis and Reporting) and TCP (Tax Compliance and Planning); candidates pass one of the three.
+The ISC exam is **4 hours** long and contains **82 multiple-choice questions (MCQs)** and **6 task-based simulations (TBSs)**. The questions come in five testlets: two of 41 MCQs each, then three of simulations (1, 3, and 2 TBSs). MCQs count for **60%** of the score and TBSs for **40%**, the only section not weighted 50/50. ISC is one of three Discipline sections, alongside BAR (Business Analysis and Reporting) and TCP (Tax Compliance and Planning); candidates pass one of the three.
+
+You work through the testlets in order. Once you submit one, you cannot go back to it, so check your answers before you move on. After the third testlet, you can take a 15-minute break that stops the clock. Any other break between testlets comes out of your four hours ([AICPA exam FAQ](https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam)). The passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
 
 Discipline sections can be taken only in the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. Discipline scores are released once for each window, several weeks after it closes. The 2027 target dates are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
+
+```drawing
+id: FIG-ISC-00788
+# After each window, scores come out on one day
+text: ISC's four testing windows in 2027, and the target date for the scores of each. The January window's scores come out on March 16, the April window's on June 9, the July 12 to August 12 window's on September 28, and the October window's on December 17.
+timeline 0..12 pad=60
+- span green 0..1 Jan
+- span green 3..4 Apr
+- span green 6.37..7.37 Jul
+- span green 9..10 Oct
+- 2.5 w=300 March 16 ;; January scores
+- 5.3 w=300 June 9 ;; April scores
+- 8.93 w=300 September 28 ;; July scores
+- 11.55 w=300 December 17 ;; October scores
+```
 
 ---
 
@@ -46,7 +65,20 @@ This book follows the **2027 ISC Blueprint**, which the AICPA Board of Examiners
 | Application | 20-30% |
 | Analysis | 10-20% |
 
-ISC leans more on Remembering and Understanding than any other section. Most of the Analysis tasks ask you to detect deficiencies in the design and operation of controls.
+ISC leans more on Remembering and Understanding than any other section. Most of the Analysis tasks ask you to detect deficiencies in the design and operation of controls. The scoring leans the same way, toward multiple choice.
+
+```drawing
+id: FIG-ISC-00789
+# In ISC, multiple choice counts for more
+text: How much of the score comes from each kind of question. In every other section, multiple choice and simulations are 50% each. In ISC, multiple choice is 60% and simulations are 40%.
+slide: isc/0.1/hours/2
+stack max=100 In every other section
+- gray 50 50% ;; Multiple choice
+- gray 50 50% ;; Simulations
+stack max=100 In ISC
+- green 60 60% ;; Multiple choice
+- gray 40 40% ;; Simulations
+```
 
 :::note[Started with 2026 materials?]
 
@@ -80,6 +112,41 @@ Area III applies the first two areas to SOC engagements. [Planning and Performin
 
 ---
 
+## One Break-In, Two Questions {/* #one-break-in-two-questions */}
+
+Two of ISC's favorite distinctions show up in one bad night. **Koala Inc.** has an intrusion detection system (IDS) that watches its network. At 2:10 a.m. on a Saturday, the system spots an attack and sends an alert at once. The attacker gets into the payroll server anyway.
+
+**Which control would have stopped the attack?** Not the one Koala has. An IDS reads a copy of the traffic and sends an alert, and then a person has to act. An intrusion prevention system (IPS) sits in the path of the traffic, so it can block the attack itself. One letter decides the answer. [Mitigation](./security/mitigation.md) covers both.
+
+```drawing
+id: FIG-ISC-00790
+# An IDS warns you, and an IPS blocks the attack
+text: An IDS, an intrusion detection system, watches a copy of the traffic and sends an alert, and somebody has to act on it. An IPS, an intrusion prevention system, sits in the path of the traffic and blocks the attack.
+slide: isc/0.1/letter/3
+buckets h=200
+- ![guard-dog-and-camera] IDS
+  - It watches a copy of the traffic
+  - It sends an alert
+- ![shield] IPS
+  - It sits in the path
+  - It __blocks the attack__
+```
+
+**Why did nobody act on the alert?** Koala wants somebody on every alert within an hour, but its rule is to read the alerts at 8:30 every weekday morning. This one waited until Monday. Everybody followed the rule, and the rule still could not meet the goal, so this is a **design deficiency**. If the rule had put somebody on call, and that person had slept through the alert, the rule would have been fine and the failure would have been an **operating deviation**. The two need different fixes: one needs a new rule, and the other needs people to follow the rule there is. [Evaluating SOC 2® Controls](./soc-engagements/evaluating-soc-2-controls.md) practices telling them apart.
+
+```drawing
+id: FIG-ISC-00791
+# Nobody broke the rule, and the alert waited 54 hours
+text: The alert came in on Saturday at 2:10 a.m. Somebody read it on Monday at 8:30 a.m., as the rule says, more than 54 hours later.
+slide: isc/0.1/skills/3
+timeline 0..60 pad=170
+- 2.2 Saturday, 2:10 a.m. ;; The alert came in
+- 56.5 Monday, 8:30 a.m. ;; Somebody read it
+- span green 2.2..56.5 54 hours
+```
+
+---
+
 ## Key References {/* #key-references */}
 
 The ISC References limit what can be tested: a task that names a framework is tested only from the sections the References list, and not from material those sources point to. The main sources are:
@@ -108,6 +175,8 @@ Several of these sources are being revised. The AICPA exposed proposed 2027 Trus
 Start with Area I. It carries as much weight as Area II and gives you the technical base for everything else. Then work through Area II, beginning with the two chapters on regulations, standards, and frameworks so that the controls in later chapters have a "why" behind them. Finish with Area III, which assumes you already know the controls and asks how a service auditor examines and reports on them.
 
 Throughout, learn the terms precisely. ISC questions often turn on one word: IaaS versus PaaS, an IDS versus an IPS, a design deficiency versus an operating deviation, the carve-out method versus the inclusive method. Then practice with scenarios, because a single TBS can draw on all three areas. A question about **Polar Inc.**'s cloud provider might require you to know the service model (Area I), the threat (Area II), and how the provider's SOC 2® report treats its subservice organizations (Area III).
+
+Practice with a clock, too. At 90 seconds a question and 18 minutes a simulation, the pace of this site's practice clock, the 82 questions take 123 minutes and the 6 simulations take 108, which leaves only 9 of your 240 minutes. Many ISC questions ask what something is, and you either know it or you do not, so answer those and move on. At 75 seconds a question, you would have about 30 minutes to spare.
 
 :::tip[The Common Pitfall]
 

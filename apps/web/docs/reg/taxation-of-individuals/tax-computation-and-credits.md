@@ -93,6 +93,8 @@ The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2
 
 > **Example:** In 2026, Rosa, who files single, has \$40,000 of ordinary taxable income and \$20,000 of qualified dividends, for taxable income of \$60,000. The ordinary income is taxed first: \$1,240 + 12% × (\$40,000 - \$12,400) = \$4,552. The dividends sit on top. The first \$9,450 of them fills the rest of the 0% range (up to \$49,450) and is taxed at 0%; the remaining \$10,550 is taxed at 15%, or \$1,582.50. Total tax is **\$6,134.50**.
 
+More ordinary income can raise the tax on the dividends, too, because it pushes them up the stack. Suppose Rosa earns another \$5,000 of wages, so that her ordinary taxable income is \$45,000 and her taxable income \$65,000. The line at \$49,450 does not move, so now only \$4,450 of her dividends is under it, and \$5,000 of them goes from 0% to 15%. The wages cost her 12% × \$5,000 = \$600 in their own bracket, and another 15% × \$5,000 = \$750 on the dividends, or \$1,350 in all. Her next dollar of wages costs 27 cents, although she is in the 12% bracket.
+
 ```drawing
 id: FIG-REG-00174
 # The end of the 0% range runs through Rosa's dividends
@@ -355,6 +357,8 @@ The AOTC is 100% of the first \$2,000 of expenses plus 25% of the next \$2,000, 
 
 > **Example:** Jordan and Alex file jointly with MAGI of \$410,000. They have two children under 17 and a dependent 18-year-old in college. Their tentative credit is 2 × \$2,200 + \$500 = \$4,900. MAGI exceeds \$400,000 by \$10,000, so the credit is reduced by 10 × \$50 = \$500. They claim **\$4,400**.
 
+A parent who earns little may get less than the full refundable amount. Say that a parent with one qualifying child has \$10,500 of wages and owes no tax. Earned income is \$8,000 above \$2,500, and 15% of that is \$1,200, so \$1,200 of the credit is paid out in 2026, not \$1,700.
+
 The words "or part" decide many answers. If Jordan and Alex's MAGI were \$403,200, the \$3,200 over the line would count as four steps, not three, and the reduction would be 4 × \$50 = \$200.
 
 ```drawing
@@ -582,7 +586,7 @@ The earned income credit is available to a worker with no qualifying child, but 
 | MAGI phase-out (MFJ) | \$160,000 to \$180,000 | \$160,000 to \$180,000 |
 | Felony drug conviction | Disqualifies | No effect |
 
-The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
+The phase-out ranges are fixed by statute. Tuition and required fees count for both credits, and room and board never do. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
 Inside the phase-out range, the credit shrinks in proportion. A couple filing jointly with MAGI of \$165,000 is \$5,000 into a \$20,000 range, so they lose a quarter of the credit, and a \$2,500 AOTC becomes \$1,875.
 
@@ -829,6 +833,52 @@ timeline 0..12 pad=60
 ### A Credit That Starts in 2027 {/* #a-credit-that-starts-in-2027 */}
 
 For tax years ending after 2026, OBBBA allows a new credit of up to \$1,700 per taxpayer for cash contributions to scholarship granting organizations in states that choose to participate. Under the AICPA's six-month rule, it should become eligible for testing on July 1, 2027.
+
+## One Return, From Income to Refund {/* #one-return-from-income-to-refund */}
+
+<Picture name="family" />
+
+A return puts the pieces of this chapter together in four steps, always in the same order. Work out the tax on taxable income, subtract the nonrefundable credits, add the other taxes, and then subtract the payments and the refundable credits. The order matters. Nonrefundable credits are limited to the regular tax and the AMT, so they come off before taxes such as the net investment income tax and the self-employment tax are added, and credits like the two below cannot be used to pay those taxes. Refundable credits come last, with the withholding, so they can pay any of the tax and still come back in cash.
+
+> **Example:** Clara and Devon file jointly for 2026 with two children, ages 8 and 11. They have \$230,000 of wages, \$10,000 of taxable interest, \$10,000 of qualified dividends, and a \$30,000 long-term gain on stock, for AGI of \$280,000. They itemize \$40,000, so their taxable income is \$240,000, of which \$40,000 is the dividends and the gain.
+>
+> 1. **Tax on ordinary income:** 10% × \$24,800 + 12% × \$76,000 + 22% × \$99,200 = \$33,424.
+> 2. **Tax on the dividends and the gain:** they sit on top of \$200,000 of ordinary income, past the end of the 0% range (\$98,900) and far below the start of the 20% range, so 15% × \$40,000 = \$6,000. Regular tax is **\$39,424**.
+> 3. **Nonrefundable credits:** the child tax credit is 2 × \$2,200 = \$4,400, and the care credit on \$8,000 of after-school care is 20% × \$6,000 = \$1,200. That leaves **\$33,824**.
+> 4. **Other taxes:** the net investment income tax is 3.8% of the smaller of \$50,000 of investment income and \$30,000 of AGI over \$250,000, or \$1,140. Total tax is **\$34,964**.
+> 5. **Payments:** \$32,000 was withheld from their pay, and they made \$4,000 of estimated payments. The refund is \$36,000 - \$34,964 = **\$1,036**.
+
+Had they sold the stock within a year of buying it, the \$30,000 gain would be ordinary income: \$11,400 of it would fill the rest of the 22% bracket, and \$18,600 would be taxed at 24%. The tax on it would be \$6,972 in place of \$4,500.
+
+**When the credits are larger than the tax.** Now suppose that Clara and Devon have only \$72,000 of wages and take the \$32,200 standard deduction. Taxable income is \$39,800, and the tax is \$2,480 + 12% × \$15,000 = \$4,280. At this AGI the care credit is 35% × \$6,000 = \$2,100, and the child tax credit is still \$4,400, so the credits are \$6,500.
+
+1. **Care credit:** it is nonrefundable, so it goes first: \$4,280 - \$2,100 = \$2,180 of tax is left.
+2. **Child tax credit:** it takes off the last \$2,180. The other \$2,220 is refundable, since it is less than both \$1,700 per child (\$3,400) and 15% of their earned income over \$2,500 (\$10,425).
+3. **Refund:** with \$2,000 withheld from their pay, \$2,220 + \$2,000 = **\$4,220** comes back.
+
+They get no earned income credit. For a couple with two qualifying children, it is gone at \$65,899 of income in 2026.
+
+```drawing
+id: FIG-REG-01416
+# The child tax credit crosses zero, and the care credit cannot
+text: Five columns along a line at zero. The tax is $4,280. The care credit takes off $2,100, and $2,180 of the child tax credit takes off the rest. Below the line, the other $2,220 of the child tax credit and the $2,000 withheld come back, $4,220 in all.
+slide: reg/10.11/low/3
+svg w=1680 h=560
+<g><column x="40" y="70" width="200" height="214" class="gray" /><text x="140" y="54" text-anchor="middle">$4,280</text><text class="ax" x="140" y="540" text-anchor="middle">Tax</text></g>
+<g><column x="330" y="70" width="200" height="105" class="gray" /><text x="430" y="54" text-anchor="middle">-$2,100</text><text class="ax" x="430" y="540" text-anchor="middle">Care credit</text></g>
+<g><column x="620" y="175" width="200" height="109" class="gray" /><text x="720" y="159" text-anchor="middle">-$2,180</text><text class="ax" x="720" y="540" text-anchor="middle">Child tax credit</text></g>
+<path d="M20 288H1480" stroke="var(--text)" stroke-width="4" /><text x="1500" y="301">$0</text>
+<g><column x="950" y="292" width="200" height="111" class="green" /><text x="1050" y="455" text-anchor="middle">$2,220</text><text class="ax" x="1050" y="540" text-anchor="middle">The rest of it</text></g>
+<g><column x="1260" y="292" width="200" height="100" class="green" /><text x="1360" y="444" text-anchor="middle">$2,000</text><text class="ax" x="1360" y="540" text-anchor="middle">Withheld</text></g>
+[phone]
+table | Amount | Tax left
+- Tax | | $4,280
+- Care credit | $2,100 | 2,180
+- Child tax credit, first part | 2,180 | 0
+- The rest of it, in cash | 2,220 |
+- Withheld | 2,000 |
+- (total) Refund | $4,220 |
+```
 
 ---
 

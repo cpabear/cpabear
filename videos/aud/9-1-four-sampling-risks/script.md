@@ -25,7 +25,7 @@ list plain
 [left 38]
 image hospital 1:1 w=480
 [right]
-big Medicare ;; Health insurance from the U.S. government
+big Medicare ;; __@gov The U.S. government's health insurance__
 list plain
 - @pays It pays over __@pays+1.6 $460 billion__ a year // to doctors and hospitals
 - @rnd It checked __@n37* 37,551 claims__, // picked at random
@@ -33,9 +33,9 @@ small Traditional Medicare, fiscal 2026
 --- @res
 # A few claims speak for __@ti3 $464 billion__
 stack max=464 What Medicare paid in a year
-- gray 430 Followed the rules
-- @sev green 34 __@b34 $34 billion__ ;; Improper: about 7%
-text @imp Improper is __@imp+0.8=yellow not the same as fraud__. // Most of it was missing or incomplete paperwork.
+- gray 430 The rest
+- @sev green 34 __@b34 $34 billion__ ;; Improper: __@sev+0.3 about 7%__
+text @imp Improper is __@imp+0.8=yellow* not the same as fraud__
 small CMS, the agency that runs Medicare: // 2026 Medicare Fee-for-Service Supplemental Improper Payment Data
 --- @sure
 # It also says __@ti4 how far off__ it could be
@@ -48,7 +48,7 @@ text @gap A sample is __@gap+0.8=yellow* rarely exactly like__ the whole
 small CMS, 2026 Medicare Fee-for-Service Supplemental Improper Payment Data
 ```
 
-Auditors don't open every invoice. They test a few, and use those to learn about [ti1] all of them. That's audit sampling. [less] You test less than 100% of the items. [rep] You pick ones that should look like the rest. [all] And then you say something about all of them. [med] Here's a big one. [pays] Medicare pays more than $460 billion a year to doctors and hospitals, and nobody can check [ti2] every claim. [rnd] So the government picks some at random. For 2026, it checked [n37] 37,551. [res] And from those, it said something about [ti3] the whole $464 billion. [sev] About 7% of it was improper, which is around [b34] $34 billion. [imp] That's not the same as fraud. Most of it was missing or incomplete paperwork. [sure] It also said [ti4] how far off it could be. [est] The estimate was 7.32%, and it was 95% confident that the real rate was [lo] between 6.8 [hi] and 7.8. [gap] Because a sample is rarely exactly like the whole. [title] In this video, we take [luck] one sample, and see [control balance] the four ways that it can mislead us, and [cost] which two can ruin an audit. Then we look at [other] a mistake that more testing won't fix, at [pick] how to pick the items, and at [count] what you count.
+Auditors don't open every invoice. They test a few, and use those to learn about [ti1] all of them. That's audit sampling. [less] You test less than 100% of the items. [rep] You pick ones that should look like the rest. [all] And then you say something about all of them. [med] Here's a big one. Medicare is [gov] the U.S. government's health insurance. [pays] It pays more than $460 billion a year to doctors and hospitals, and nobody can check [ti2] every claim. [rnd] So the government picks some at random. For 2026, it checked [n37] 37,551. [res] And from those, it said something about [ti3] the whole $464 billion. [sev] About 7% of it was improper, which is around [b34] $34 billion. [imp] That's not the same as fraud. Most of it was missing or incomplete paperwork. [sure] It also said [ti4] how far off it could be. [est] The estimate was 7.32%, and it was 95% confident that the real rate was [lo] between 6.8 [hi] and 7.8. [gap] Because a sample is rarely exactly like the whole. [title] In this video, we take [luck] one sample, and see [control balance] the four ways that it can mislead us, and [cost] which two can ruin an audit. Then we look at [other] a mistake that more testing won't fix, at [pick] how to pick the items, and at [count] what you count.
 
 ## One sample at Koala Inc. (luck)
 
@@ -121,20 +121,21 @@ svg h=560
 <g data-at="c1!"><text x="725" y="442" text-anchor="middle" hl="c1*">Underreliance</text></g><text data-at="c!" x="725" y="498" text-anchor="middle" class="ax">It works, and you don't trust it</text>
 --- @names
 # The exam's __@ti2 longer names__
-svg h=560
-<text x="0" y="46">Overreliance</text><text data-at="too1" x="236" y="46" hl="too1+0.6*">Control risk assessed too low</text>
-<path d="M190 190H1390" stroke="var(--line)" stroke-width="6" stroke-linecap="round" />
-<text x="150" y="203" class="ax" text-anchor="end">Low</text><text x="1430" y="203" class="ax">High</text>
-<g data-at="low"><circle cx="340" cy="190" r="17" fill="var(--green)" /><text x="340" y="140" text-anchor="middle" class="sm">You wrote this</text></g>
-<g data-at="real1"><circle cx="1240" cy="190" r="17" fill="var(--text)" /><text x="1240" y="140" text-anchor="middle" class="sm">It was really here</text></g>
-<text x="0" y="346">Underreliance</text><text data-at="too2" x="258" y="346" hl="too2+0.4*">Control risk assessed too high</text>
-<path d="M190 490H1390" stroke="var(--line)" stroke-width="6" stroke-linecap="round" />
-<text x="150" y="503" class="ax" text-anchor="end">Low</text><text x="1430" y="503" class="ax">High</text>
-<g data-at="high"><circle cx="1240" cy="490" r="17" fill="var(--green)" /><text x="1240" y="440" text-anchor="middle" class="sm">You wrote this</text></g>
-<g data-at="real2"><circle cx="340" cy="490" r="17" fill="var(--text)" /><text x="340" y="440" text-anchor="middle" class="sm">It was really here</text></g>
+text @cr Control risk: the control __@cr+1.2 lets a mistake through__
+svg h=510
+<text x="0" y="50">Overreliance</text><text data-at="too1" x="236" y="50" hl="too1+0.6*">Control risk assessed too low</text>
+<path d="M190 180H1390" stroke="var(--line)" stroke-width="6" stroke-linecap="round" />
+<text x="150" y="193" class="ax" text-anchor="end">Low</text><text x="1430" y="193" class="ax">High</text>
+<g data-at="low"><circle cx="340" cy="180" r="17" fill="var(--green)" /><text x="340" y="132" text-anchor="middle" class="sm">You wrote this</text></g>
+<g data-at="real1"><circle cx="1240" cy="180" r="17" fill="var(--text)" /><text x="1240" y="132" text-anchor="middle" class="sm">It was really here</text></g>
+<text x="0" y="326">Underreliance</text><text data-at="too2" x="258" y="326" hl="too2+0.4*">Control risk assessed too high</text>
+<path d="M190 456H1390" stroke="var(--line)" stroke-width="6" stroke-linecap="round" />
+<text x="150" y="469" class="ax" text-anchor="end">Low</text><text x="1430" y="469" class="ax">High</text>
+<g data-at="high"><circle cx="1240" cy="456" r="17" fill="var(--green)" /><text x="1240" y="408" text-anchor="middle" class="sm">You wrote this</text></g>
+<g data-at="real2"><circle cx="340" cy="456" r="17" fill="var(--text)" /><text x="340" y="408" text-anchor="middle" class="sm">It was really here</text></g>
 ```
 
-So let's go through what can happen. [fact] In fact, the control works, or it doesn't, and you don't get to know which. [says] Your sample tells you one or the other. [a] If it says that the control works, and it does, you're [ti1] right. [d] If it says that it fails, and it does, you're right again. [wrong] But look at Koala. The sample said that [kw] the control works, and [kd] it doesn't. [b] So we'd rely on a control that we shouldn't. That's [b1] overreliance. It can go the other way, too. The control fails now and then, but it's [ok] good enough. And by bad luck, those few [land] end up in your sample. [c] So you don't rely on it, when you could. That's [c1] underreliance. [names] The exam also uses [ti2] longer names, and they can sound backward. Think of what you write down for control risk. [low] With overreliance, you write down low. [real1] But it's really high. [too1] So you assessed control risk too low. [high] With underreliance, you write down high, [real2] and it's really low. [too2] You assessed it too high.
+So let's go through what can happen. [fact] In fact, the control works, or it doesn't, and you don't get to know which. [says] Your sample tells you one or the other. [a] If it says that the control works, and it does, you're [ti1] right. [d] If it says that it fails, and it does, you're right again. [wrong] But look at Koala. The sample said that [kw] the control works, and [kd] it doesn't. [b] So we'd rely on a control that we shouldn't. That's [b1] overreliance. It can go the other way, too. The control fails now and then, but it's [ok] good enough. And by bad luck, those few [land] end up in your sample. [c] So you don't rely on it, when you could. That's [c1] underreliance. [names] The exam also uses [ti2] longer names, and they can sound backward. [cr] Control risk is the chance that the control lets a mistake through. So think of what you write down for it. [low] With overreliance, you write down low. [real1] But it's really high. [too1] So you assessed control risk too low. [high] With underreliance, you write down high, [real2] and it's really low. [too2] You assessed it too high.
 
 ## When you test a balance (balance)
 
@@ -168,7 +169,7 @@ buckets h=200
   - @k6 __@k6+0.2 Incorrect rejection__
 ```
 
-A balance works the same way. [rec] Take Koala's receivables, [ti1] what the shops still owe. [tot] The total is on the balance sheet. [conf] So we pick some of the shops, and ask them what they owe. [bal] Again, there are four ways it can go. [fact] The total is fairly stated, or it's materially wrong. [says] And the sample says one or the other. [b] Say that the sample looks fine, and the total is wrong. We accept a balance that we shouldn't. That's [b1] incorrect acceptance. [c] Or the sample looks bad, and the total is fine. That's [c1] incorrect rejection. So they're the same four mistakes, with [ti2] new names. [same] And each name says [ti3] what you did. [k1] You rely on a control, [k2] too much, [k3] or too little. [k4] And you accept a balance, [k5] or you reject it, [k6] and you're wrong.
+A balance works the same way. [rec] Take Koala's receivables, [ti1] what the shops still owe. [tot] The total is on the balance sheet. [conf] So we pick some of the shops, and ask them what they owe. [bal] Again, there are four ways it can go. [fact] The total is fairly stated, or it's materially wrong. [says] And the sample says one or the other. [b] Say that the sample looks fine, and the total is wrong. We accept a balance that we shouldn't. That's [b1] incorrect acceptance. [c] Or the sample looks bad, and the total is fine. That's [c1] incorrect rejection. So they're the same four mistakes, with [ti2] new names. [same] If you mix them up, remember that each name says [ti3] what you did. [k1] You rely on a control, [k2] too much, [k3] or too little. [k4] But you don't rely on a balance. You accept it, [k5] when you shouldn't, [k6] or you reject it, when you shouldn't.
 
 ## Which two are dangerous (cost)
 
@@ -205,7 +206,7 @@ table tight It hurts | The risk
 text @w4 You choose a sample size that keeps // __@w4+1.2* the first two low__
 ```
 
-So which of these should worry you? [ti1] Say that the sample looks better than the truth. [a1] You rely on the control, [a2] so you test less. [a3] There's a mistake out there, and you miss it. [a4] And you could sign the wrong opinion. [noth] Nothing stops you, because everything looks fine. [eff] On the exam, that's a risk to [eff2] effectiveness. [bad] Now say that the sample looks [ti2] worse than the truth. [b1] You don't rely on the control, [b2] so you test more. [b3] The extra work usually shows that it was fine. [b4] So you lost some time, [self] but the mistake usually fixes itself. [effi] That's a risk to [effi2] efficiency. [two] So when auditors [ti3] plan a sample, they plan around [w1] overreliance, [w2] and incorrect acceptance. [w3] The other two only cost time and money. [w4] But you choose the size of your sample to keep those first two low.
+So which of these should worry you? [ti1] Say that the sample looks better than the truth. [a1] You rely on the control, [a2] so you test less. [a3] There's a mistake out there, and you miss it. [a4] And you could sign the wrong opinion. [noth] Nothing stops you, because everything looks fine. [eff] On the exam, that's a risk to [eff2] effectiveness, to whether the audit gets it right. [bad] Now say that the sample looks [ti2] worse than the truth. [b1] You don't rely on the control, [b2] so you test more. [b3] The extra work usually shows that it was fine. [b4] So you lost some time, [self] but the mistake usually fixes itself. [effi] That's a risk to [effi2] efficiency, to how much work the audit takes. [two] So when auditors [ti3] plan a sample, they plan around [w1] overreliance, [w2] and incorrect acceptance. [w3] The other two only cost time and money. [w4] But you choose the size of your sample to keep those first two low.
 
 ## When more items don't help (other)
 
@@ -230,7 +231,7 @@ doc Bills that Koala Inc. recorded
 big @out Did the company __@out+0.8 leave out a bill__?
 list
 - (x@nev) @nev It is __@nev+0.6=yellow not on this list__, // so you will never find it
-- (v@rr) @rr Begin with __@rr+0.8 what came in__, // on the receiving reports
+- (v@rr) @rr Begin with the receiving reports, // which show __@rr2* what came in__
 --- @cmp
 # A bigger sample helps with __@ti3=yellow only one of them__
 table | Sampling risk | Nonsampling risk
@@ -239,7 +240,7 @@ table | Sampling risk | Nonsampling risk
 - @c3 What helps | More items | __@c3+0.4* Planning__, and __@c4* somebody who // checks the work__
 ```
 
-There's one more way to be wrong, and it has nothing to do with luck. Say that [ti1] the sample did catch one. [late] There's a sale with no signature. [turn] But it's late, you're tired, and you turn the page. [non] That's nonsampling risk. You're wrong for [any] any reason other than the sample. [ex] Or maybe you ran [ti2] the wrong test. [out] Say you're worried that Koala left out a bill that it owes. [l1] You take the list of bills, and you check every one. [nev] You'll never find it, because it isn't on the list. [rr] You'd have to begin somewhere else, with what came in. [cmp] So keep the two apart. [c0] Sampling risk comes from testing only a part. [c0b] Nonsampling risk is anything else. [c1] A bigger sample lowers the first one, [c2] and does nothing for [ti3] the second. [c3] What helps there is good planning, and [c4] somebody who checks the work.
+There's one more way to be wrong, and it has nothing to do with luck. Say that [ti1] the sample did catch one. [late] There's a sale with no signature. [turn] But it's late, you're tired, and you turn the page. [non] That's nonsampling risk. You're wrong for [any] any reason other than the sample. [ex] Or maybe you ran [ti2] the wrong test. [out] Say you're worried that Koala left out a bill that it owes. [l1] You take the list of bills, and you check every one. [nev] You'll never find it, because it isn't on the list. [rr] You'd have to begin somewhere else. The receiving reports show [rr2] what came in, so you check that each delivery has its bill. [cmp] So keep the two apart. [c0] Sampling risk comes from testing only a part. [c0b] Nonsampling risk is anything else. [c1] A bigger sample lowers the first one, [c2] and does nothing for [ti3] the second. [c3] What helps there is good planning, and [c4] somebody who checks the work.
 
 ## How you pick the items (pick)
 
@@ -255,7 +256,7 @@ text @lef What is left can still be sampled
 svg h=600
 <text x="0" y="40"><tspan>Random</tspan><tspan dx="22" class="ax">Each one has an equal chance</tspan></text>
 <many name="file-text" count="40" across="40" x="0" y="62" size="32" step="39" green="6 13 16 34" data-at="r1" />
-<text x="0" y="196"><tspan>Systematic</tspan><tspan dx="22" class="ax">Every tenth one, after a random start</tspan></text>
+<text x="0" y="196">Systematic</text><text x="212" y="196" class="ax">Every tenth one,</text><text x="478" y="196" class="ax" hl="r2b">after a random start</text>
 <many name="file-text" count="40" across="40" x="0" y="218" size="32" step="39" green="4 14 24 34" data-at="r2" />
 <text x="0" y="352"><tspan>Haphazard</tspan><tspan dx="22" class="ax">No system, and no favorites</tspan></text>
 <many name="file-text" count="40" across="40" x="0" y="374" size="32" step="39" green="9 15 27 38" data-at="r3" />
@@ -282,7 +283,7 @@ list plain
 - @whj For a balance, it is the __@whj+0.6* risk of incorrect acceptance__
 ```
 
-So how do you pick your items? First, make sure that it's [ti1] a sample at all. [big] Say you test every sale over $50,000. You chose those because they're big, so [only] they speak only for themselves. [wk] Every entry that was posted on a weekend? It's the same. [samp] A sample is different. [spk] Those 20 speak for all 320. [lef] You can do both: test the big ones, and sample the rest. [ways] There are a few ways to [ti2] pick. [r1] With random selection, each item has an equal chance. [r2] Systematic is every tenth one, say, after a random start, as long as the list has no pattern of its own. [r3] Haphazard means that you just pick, with no system, and you try not to favor anything. [r4] And a block is one run of them. It rarely works alone, because December isn't the whole year. [stat] If a sample is called statistical, it has [ti3] two things. [s1] You picked it at random. Systematic counts too, if its start was random, [hap] but haphazard and block don't. [s2] And you measured the sampling risk. [ok] If one of them is missing, it's nonstatistical. [alw] The AICPA and the PCAOB allow both kinds, [bet] and neither one gives you better evidence. [conf] When you do measure the risk, two numbers always [ti4] make 100. [c95] If you want to be 95% confident, [c5] you accept a 5% risk. [c90] At 90%, [c10] it's 10. [whi] For a control, that's the risk of overreliance, [whj] and for a balance, it's the risk of incorrect acceptance.
+So how do you pick your items? First, make sure that it's [ti1] a sample at all. [big] Say you test every sale over $50,000. You chose those because they're big, so [only] they speak only for themselves. [wk] Every entry that was posted on a weekend? It's the same. [samp] A sample is different. [spk] Those 20 speak for all 320. [lef] You can do both: test the big ones, and sample the rest. [ways] There are a few ways to [ti2] pick. [r1] With random selection, each item has an equal chance. [r2] Systematic is every tenth one, say, [r2b] after a random start, as long as the list has no pattern of its own. [r3] Haphazard means that you just pick, with no system, and you try not to favor anything. [r4] And a block is one run of them. It rarely works alone, because December isn't the whole year. [stat] If a sample is called statistical, it has [ti3] two things. [s1] You picked it at random. Systematic counts too, if its start was random, [hap] but haphazard and block don't. [s2] And you measured the sampling risk. [ok] If one of them is missing, it's nonstatistical. [alw] The AICPA and the PCAOB allow both kinds, [bet] and neither one gives you better evidence. [conf] When you do measure the risk, two numbers always [ti4] make 100. [c95] If you want to be 95% confident, [c5] you accept a 5% risk. [c90] At 90%, [c10] it's 10. [whi] For a control, that's the risk of overreliance, [whj] and for a balance, it's the risk of incorrect acceptance.
 
 ## What you count (count)
 
@@ -305,7 +306,7 @@ doc Sales order ;; Koala Inc.
 - 40 tents | __@d2+0.4 $6,000__
 - Approved | __@d1+0.4 Dana__
 [right]
-big A dual-purpose test
+big __@dpt* A dual-purpose test__
 list plain
 - @d1 Did Dana __@d1+0.4 sign it__?
 - @d2 Is the __@d2+0.4 amount__ right?
@@ -313,7 +314,7 @@ list plain
 - @lost Is the paper lost? // It __@lost2=yellow* counts as wrong in both__
 ```
 
-What you count depends on [ti1] the test. [tc] In a test of controls, [tc2] each sale is a yes or a no. Dana signed it, or didn't. [how] So you ask how often it fails, and that's called [att] attribute sampling. [td] In a test of details, [td2] you check amounts. [dol] You ask how many dollars are wrong, and that's [var] variables sampling. [dual] One paper can do [ti2] both jobs. [d1] Did Dana sign it? [d2] And is the amount right? [sep] Just judge the two separately, because you can't add a missing signature to a wrong price. [lost] And if the paper is lost, and there's no other way to check it, it [lost2] counts as wrong in both: a control that failed, and an amount that nobody can support.
+What you count depends on [ti1] the test. [tc] In a test of controls, [tc2] each sale is a yes or a no. Dana signed it, or didn't. [how] So you ask how often it fails, and that's called [att] attribute sampling. [td] In a test of details, [td2] you check amounts. [dol] You ask how many dollars are wrong, and that's [var] variables sampling. [dual] One paper can do [ti2] both jobs. That's called [dpt] a dual-purpose test. [d1] Did Dana sign it? [d2] And is the amount right? [sep] Just judge the two separately, because you can't add a missing signature to a wrong price. [lost] And if the paper is lost, and there's no other way to check it, it [lost2] counts as wrong in both: a control that failed, and an amount that nobody can support.
 
 ## The four, in two questions (recap)
 

@@ -53,6 +53,8 @@ Design asks: if the control were performed perfectly, by the right person or sys
 
 A **design deficiency** exists when a control needed to meet a criterion is missing, or when an existing control would not provide that assurance even if it operated exactly as described. If Polar Inc.'s only control over removing access were a monthly review of user lists, no amount of care could remove a departed employee's access within 24 hours: a design deficiency for CC6.2.
 
+The same flaw hides in controls that look well run. Suppose Polar Inc. promised that customers would never lose more than one day of work but made its only backup every Sunday night. It could run every backup on time, with a manager's signature each week, and still lose six days of work if a system failed on a Saturday night. Testing would find no deviations, because the trouble is how seldom the control runs. Coverage can fall short in the same quiet way: a security class that every new employee attends in the first week is not enough if temporary staff, hired through an agency, are never on the list.
+
 <MultipleChoice id="MCQ-ISC-00729">
 
 Polar Inc. commits to applying critical security patches within 7 days of release. Its control is a monthly cycle that installs all patches released since the last one. In a SOC 2® Type 2 examination, the service auditor finds that every cycle ran on schedule with sign-off. How should the service auditor classify this matter?
@@ -172,6 +174,23 @@ cards h=220
 - ![locked-files] A legal hold ;; Data kept as the control // provides: neither
 ```
 
+**Example:** Polar Inc. promises that its help desk will lock a lost laptop within 4 hours of the report, on any day of the week. Of 25 reports tested, 22 were handled in time and 3 were late, by 12, 22, and 44 hours. That looks like three slips, until the service auditor puts the 25 reports on the days of the week: all 3 late ones came in on a Saturday or a Sunday, when nobody staffs the help desk. Staff who did the job exactly as it is set up would still miss every weekend report, so the three deviations point to one design deficiency.
+
+```drawing
+id: FIG-ISC-00818
+# Three late laptops, and one empty desk
+text: The 25 reports of lost laptops by day of the week. The 22 that came in from Monday to Friday were all handled within 4 hours. The 3 that came in on Saturday and Sunday were all late, because nobody staffs the help desk on a weekend.
+svg h=366
+<many name="laptop" count="5" across="1" x="40" y="0" size="48" step="56" /><many name="laptop" count="4" across="1" x="270" y="56" size="48" step="56" /><many name="laptop" count="5" across="1" x="500" y="0" size="48" step="56" /><many name="laptop" count="4" across="1" x="730" y="56" size="48" step="56" /><many name="laptop" count="4" across="1" x="960" y="56" size="48" step="56" /><many name="laptop" count="2" across="1" x="1190" y="168" size="48" step="56" green="1 2" /><many name="laptop" count="1" across="1" x="1420" y="224" size="48" step="56" green="1 1" />
+<text x="64" y="330" text-anchor="middle">Mon</text><text x="294" y="330" text-anchor="middle">Tue</text><text x="524" y="330" text-anchor="middle">Wed</text><text x="754" y="330" text-anchor="middle">Thu</text><text x="984" y="330" text-anchor="middle">Fri</text><text x="1214" y="330" text-anchor="middle" font-weight="500">Sat</text><text x="1444" y="330" text-anchor="middle" font-weight="500">Sun</text>
+<text x="1329" y="130" text-anchor="middle" font-weight="500" fill="var(--green-text)">All 3 late</text>
+[phone]
+svg h=376 w=760
+<many name="laptop" count="5" across="1" x="10" y="0" size="48" step="56" /><many name="laptop" count="4" across="1" x="118" y="56" size="48" step="56" /><many name="laptop" count="5" across="1" x="226" y="0" size="48" step="56" /><many name="laptop" count="4" across="1" x="334" y="56" size="48" step="56" /><many name="laptop" count="4" across="1" x="442" y="56" size="48" step="56" /><many name="laptop" count="2" across="1" x="560" y="168" size="48" step="56" green="1 2" /><many name="laptop" count="1" across="1" x="678" y="224" size="48" step="56" green="1 1" />
+<text x="34" y="334" text-anchor="middle">Mon</text><text x="142" y="334" text-anchor="middle">Tue</text><text x="250" y="334" text-anchor="middle">Wed</text><text x="358" y="334" text-anchor="middle">Thu</text><text x="466" y="334" text-anchor="middle">Fri</text><text x="584" y="334" text-anchor="middle" font-weight="500">Sat</text><text x="702" y="334" text-anchor="middle" font-weight="500">Sun</text>
+<text x="643" y="130" text-anchor="middle" font-weight="500" fill="var(--green-text)">All 3 late</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00733">
 
 Polar Inc.'s change manager must approve each production change before deployment. The on-call lead may instead approve an emergency change, which the change manager must ratify within 2 business days. Two sampled emergency changes were approved by the on-call lead and ratified the next business day. How should the service auditor classify the 2 changes?
@@ -289,7 +308,7 @@ The attestation standards for SOC engagements set out the steps, and the SOC 2®
 
 ### Nature and Cause {/* #nature-and-cause */}
 
-What exactly went wrong, and why? A review done two days late differs from one never done. The cause might be human error, an absence with no backup assigned, a system change, or deliberate circumvention. Management's explanation is itself evidence to corroborate: if a manager says a file was kept on purpose, the service auditor inspects the document that authorized it.
+What exactly went wrong, and why? A review done two days late differs from one never done. The cause might be human error, an absence with no backup assigned, a system change, or deliberate circumvention. Management's explanation is itself evidence to corroborate: if a manager says a file was kept on purpose, the service auditor inspects the document that authorized it. And if a review page carries the signature of someone who was not at work that day, the problem is no longer a missed review but a false record, so the service auditor looks at everything else that person signed.
 
 <MultipleChoice id="MCQ-ISC-00737">
 
@@ -380,6 +399,8 @@ small Tolerable rate: 10%. Highest rates are at 90% confidence.
 ### Other Controls That Address the Criterion {/* #other-controls-that-address-the-criterion */}
 
 A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk **in time to meet the commitment**. A quarterly access review does not make up for a failure to remove access within 24 hours.
+
+**Example:** Every morning, someone at Bear Co. reviews the server room's readings for heat, power, and water, and two of the mornings tested have no evidence of a review, more than the service auditor can tolerate. Bear also has a sensor in the room that calls the manager's phone as soon as the room overheats or water reaches the floor. If Bear's description includes the sensor, tests show that it worked all period, and the call comes in time to act, the sensor can support a conclusion that the criterion is still met. The morning review still did not operate effectively, and its exceptions are still reported.
 
 ```drawing
 id: FIG-ISC-00146

@@ -5,335 +5,294 @@ subtitle: Joint costs, a fundraising dinner, and membership dues
 bear: painting
 voice: Gillian
 spoken: shine
-strip: Functions | Joint costs | Fundraising gala | Membership dues
+strip: Functions | Joint costs | Fundraising dinner | Membership dues
 links: Not-for-Profit Financial Statements: the chapter, practice questions, and simulations
 ---
 
-## Where every dollar goes (hook)
+## What was the money for? (hook)
 
 ```screen
-# Every not-for-profit (NFP) sorts costs __@ti1 by function__
+# A charity has to say __@ti1 what its money was for__
 [left 38]
 image animal-rescue 1:1 w=480
 [right]
-big @h1 Under __@h1b ASC 958__, three functions
+big @h1 Three groups, called __@h1b* functions__
 list plain
-- @h2 __@h2b* Program services__: direct mission work
-- @h3 __@h3b Management and general__: running the office
-- @h4 __@h4b Fundraising__: asking for support
+- @h2 __@h2b Program services__ ;; The work it was set up to do
+- @h3 __@h3b Management and general__ ;; Running the place
+- @h4 __@h4b Fundraising__ ;; Asking people for money
 --- @tr
-# Three transactions __@ti2 blur the lines__
+# Some money does __@ti2 two jobs at once__
 cards h=230
-- @t1 ![brochure] __@t1b Joint mailings__ ;; Mission advice and // a donation card
-- @t2 ![charity-dinner] __@t2b Fundraising galas__ ;; Dinner for guests // plus a gift
-- @t3 ![museum-cafe] __@t3b Membership dues__ ;; Member perks // plus a gift
-text @t4 Misclassify one, and __@t4b=yellow* the program share shifts__
---- @ko
-# Meet Kodiak Conservation Foundation, __@ti3 a wildlife NFP__
-[left 38]
-image forest-lot 1:1 w=480
-[right]
-list plain
-- @k1 Nongovernmental NFP // protecting __@k1b wildlife habitat__
-- @k2 __@k2b $1,000,000__ of Year 1 expenses
-- @k3 Donors check __@k3b* how much reached the mission__
+- @t1 ![envelope] __@t1b A mailing__ ;; It gives advice, // and asks for a gift
+- @t2 ![charity-dinner] __@t2b A charity dinner__ ;; It is a meal, // and partly a gift
+- @t3 ![camp] __@t3b A membership__ ;; It buys benefits, // and can be partly a gift
 ```
 
-Every nongovernmental not-for-profit sorts its costs [ti1] by function, because donors want to know how much reached the mission. [h1] Under [h1b] ASC 958, every not-for-profit, or NFP, uses three buckets. [h2] [h2b] Program services carry out the mission. [h3] [h3b] Management and general runs the office. [h4] [h4b] Fundraising asks for support. [tr] Most bills fit one bucket, but three everyday transactions [ti2] blur the lines. [t1] [t1b] A joint mailing that educates and asks for gifts. [t2] [t2b] A fundraising gala with a nice dinner. [t3] And [t3b] membership dues that mix perks with charity. [t4] Misclassify one, and [t4b] the program share shifts. [ko] We'll follow Kodiak Conservation Foundation, [ti3] a wildlife NFP, through Year 1. [k1] It rescues animals and protects [k1b] local habitat, [k2] spending [k2b] $1,000,000 in all. [k3] Donors watch [k3b] what reached the mission. [title] In this video, we'll [functions] assign baseline and shared costs, [joint fail] run the three joint cost tests and see what happens when one fails, [gala] split a fundraising gala and its costs, [dues] separate exchange dues from gifts, [check] and review four exam traps.
+When a charity spends money, [ti1] it has to say what the money was for. [h1] There are three groups, and they're called [h1b] functions. [h2] [h2b] Program services are the work that it was set up to do. [h3] [h3b] Management and general is running the place. [h4] And [h4b] fundraising is asking people for money. [tr] Most of it is easy to sort. But some money [ti2] does two jobs at once. [t1] [t1b] A mailing can give advice, and ask for a gift. [t2] [t2b] A ticket to a charity dinner buys a meal, and the rest of the price is a gift. [t3] And [t3b] a membership buys benefits, and it can be partly a gift, too. [title] In this video, we'll take one charity through a year. We'll [functions] sort its everyday costs, [joint fail] split a mailing, and see when you can't. Then we'll [gala cost] take apart a dinner ticket, and [dues] do the same with a membership.
 
-## Baseline and shared costs (functions)
+## Sort the everyday costs (functions)
 
 ```screen
 strip 1
-# Ask __@ti1 what the cost is for__, not what it is called
-table Kodiak Conservation Foundation, Year 1 | Amount | Function
-- @f1 Wildlife care salaries | $460,000 | @f1b! __@f1c Program__
-- @f2 Animal clinic __@f2a depreciation__ | 70,000 | @f2b! __@f2c* Program__
-- @f3 Office salaries and annual audit | 130,000 | @f3b! __@f3c Management__
-- @f4 Grant writer and gala invitations | 40,000 | @f4b! __@f4c* Fundraising__
---- @sh
-# Shared headquarters rent: __@ti2 $100,000 for one roof__
+# Kodiak Conservation Foundation __@a1 protects a forest__
 [left 38]
-image office 1:1 w=460
+image forest-lot 1:1 w=480
 [right]
-big @r0 All three teams share one building
+big @a2 It is __@a2b a nongovernmental // not-for-profit__
 list plain
-- @r1 Allocated by __@r1b* square footage__ used
-- @r2 Program uses __@r2b 70%__, management __@r2c 20%__, // fundraising __@r2d 10%__
---- @rc
-# Split the __@ti5 $100,000 rent__ by floor space
-columns h=340 max=80000 $
-- (legend) green Share of headquarters rent
-- @c1 Program (70%) | ((@c1b 70000))
-- @c2 Management (20%) | ((@c2b=black 20000))
-- @c3 Fundraising (10%) | ((@c3b=black 10000))
-text @c4 Apply a __@c4b reasonable and consistent__ basis each year
---- @dn
-# Every NFP must disclose __@ti3 how it allocates costs__
+- @a3 It also runs __@a3b a clinic for hurt animals__
+- @a4 In Year 1, it spent __@a4b $1,000,000__
+--- @so
+# Ask __@so1 what each cost was for__
+table Year 1 | Cost | Function
+- @f1 Pay: rangers and vets | $460,000 | @f1b __@f1b+0.2* Program__
+- @f2 Office staff, and the audit | 130,000 | @f2b __@f2b+0.2 Management and general__
+- @f3 Asking for grants | 40,000 | @f3b __@f3b+0.2 Fundraising__
+--- @cl
+# Where does __@cl1 the clinic__ go?
 [left 38]
-image ledger 1:1 w=460
+image animal-rescue 1:1 w=480
 [right]
-list ticks
-- @d1 Show expenses by __@d1b* function and nature__ // in one place
-- @d2 Describe __@d2b* allocation methods__ // in the notes
-- @d3 Salaries by time and effort; // __@d3b rent by square footage__
---- @bs
-strip done 1 @b4 $800,000
-# Before the mailing: __@ti4 $800,000 assigned__
-table tight Baseline expenses | Program | Management | Fundraising | Total
-- @b1 Direct costs | $530,000 | $130,000 | $40,000 | $700,000
-- @b2 Shared rent | 70,000 | 20,000 | 10,000 | 100,000
-- @b3 (total) Subtotal | ((@b3a $600,000)) | ((@b3b=black $150,000)) | ((@b3c=black $50,000)) | ((@b4=black $800,000))
+big @f4 Depreciation of the clinic: // __@f4a $70,000__
+list plain
+- @f4b It sounds like __@f4c=yellow an office cost__
+- @f4d But animals __@f4e are treated there__
+- @f4f So it is __@f4g* program__, too
+--- @re
+# One more cost __@re1 belongs to everybody__
+[left 38]
+image office 1:1 w=480
+[right]
+big @r1 The rent: __@r1b $100,000__
+list plain
+- @r0 One building, three kinds of work
+- @r0b Share it out by __@r0c* floor space__
+--- @rs
+# How much of the floor __@rs1 does each group use__?
+columns h=380 max=80000 $
+- @r2 green Programs, 70% | ((@r2b 70000))
+- @r3 The office, 20% | ((@r3b=black 20000))
+- @r4 Fundraising, 10% | ((@r4b=black 10000))
+--- @ba
+# The method has to be __@ba1 reasonable and consistent__
+table The cost | Share it out by
+- @b1 Rent and depreciation | __@b1b Floor space__
+- @b2 The pay of somebody with two jobs | __@b2b The hours spent on each__
+text @b3 The notes must __@b3b* describe the methods__
+--- @su
+# So far, that is __@su1 $800,000__
+table Year 1 | Programs | Management // and general | Fundraising
+- @s1 The first four costs | $530,000 | $130,000 | $40,000
+- @s2 The rent | 70,000 | 20,000 | 10,000
+- @s3 (total) So far | ((@s3a $600,000)) | ((@s3b=black $150,000)) | ((@s3c=black $50,000))
+text @s4 One cost is left: __@s4b a $200,000 mailing__
 ```
 
-Start with the first $800,000, and ask [ti1] what each cost is for. [f1] Wildlife salaries of $460,000 are [f1b] [f1c] program. [f2] Clinic [f2a] depreciation of $70,000 is also [f2b] [f2c] program, not management, because the clinic treats animals. [f3] Office salaries and the audit total $130,000 in [f3b] [f3c] management. [f4] The grant writer and gala invitations total $40,000 in [f4b] [f4c] fundraising. [sh] Next is [ti2] $100,000 of building rent. [r0] All three teams share one roof. [r1] Split rent by [r1b] square footage: [r2] [r2b] 70% program, [r2c] 20% management, and [r2d] 10% fundraising. [rc] That splits [ti5] the $100,000 cleanly: [c1] [c1b] $70,000 program, [c2] [c2b] $20,000 management, [c3] and [c3b] $10,000 fundraising. [c4] Any basis must be [c4b] reasonable and consistent. [dn] Under U.S. GAAP, two disclosures follow. [d1] Show expenses by [d1b] function and nature in one place: statement of activities, separate statement, or notes. [d2] And disclose [ti3] [d2b] how shared costs were allocated, [d3] like time for salaries and [d3b] floor space for rent. [bs] Add [b1] $700,000 direct and [b2] $100,000 rent for [ti4] [b4] $800,000: [b3] [b3a] $600,000 program, [b3b] $150,000 management, and [b3c] $50,000 fundraising.
+Kodiak Conservation Foundation [a1] protects a forest. [a2] It's [a2b] a nongovernmental not-for-profit, which means that no government runs it. [a3] It also has [a3b] a clinic for hurt animals. [a4] In Year 1, it spent [a4b] $1,000,000, not counting a yearly dinner that we'll come to. [so] To sort that, [so1] ask what each cost was for. [f1] The rangers and the vets were paid $460,000. They do the foundation's work, [f1b] so that's program. [f2] The office staff and the yearly audit cost $130,000. [f2b] That's management and general. [f3] The person who asks for grants is paid $40,000, [f3b] and that's fundraising. [cl] What about [cl1] the clinic? [f4] Its building has [f4a] $70,000 of depreciation. [f4b] That sounds like [f4c] an office cost. [f4d] But it's the place where animals [f4e] are treated, [f4f] so it's [f4g] program, too. [re] One more cost [re1] belongs to everybody, [r1] and that's the rent, [r1b] $100,000. [r0] All three groups work in one building. [r0b] So share out the rent [r0c] by floor space. [rs] [rs1] Measure the floor. [r2] The program staff use 70% of it, and [r2b] $70,000 goes there. [r3] The office uses 20%, [r3b] $20,000. [r4] And the fundraisers use 10%, [r4b] $10,000. [ba] No rule says which method to use. It just has to be [ba1] reasonable, and stay the same from year to year. [b1] Rent and depreciation usually go by [b1b] floor space. [b2] If somebody does two jobs, their pay goes by [b2b] the hours that they spend on each. [b3] And the foundation must [b3b] describe its methods in the notes. [su] Now add it up. [s1] The first four costs, [s2] and the rent, [su1] come to $800,000. [s3] [s3a] $600,000 is program, [s3b] $150,000 is management and general, and [s3c] $50,000 is fundraising. [s4] So there's one cost left, [s4b] for $200,000.
 
-## The joint cost mailing (joint)
+## A booklet that also asks for money (joint)
 
 ```screen
 strip 2
-# One __@ti1 $200,000 mailing__ serves two functions
+# The foundation mails __@ti1 a booklet to campers__
 [left 38]
-image brochure 1:1 w=480
+image plan-booklet-readers 1:1 w=480
 [right]
-big @j1 Hiker wildlife safety booklet
 list plain
-- @j2 Teaches hikers to __@j2b seal food safely__ // on forest trails
-- @j3 Includes a __@j3b donation reply card__
-- @j4 Content split: __@j4b 60% program__, // 40% fundraising
---- @st
-# Allocate joint costs only if __@ti2* all three criteria__ pass
-stairs
-- @s1 Purpose: mission // __@s1b call to action__? | @s1+1.3 No > All fundraising
-- @s2 Audience: picked // for __@s2b program need__? | @s2+1.3 No > All fundraising
-- @s3 Content: states // __@s3b specific action__? | @s3+1.3 No > All fundraising
-- @s4 (end) Allocate between // functions
+- @j1 "When you camp, __@j1b lock up your food__." // That is the foundation's work.
+- @j2 "Please __@j2b send us a gift__." // That is fundraising.
+big @j3 One bill, $200,000: // __@j3b* a joint cost__
+--- @te
+# To split it, the mailing must pass __@te1* three tests__
+[left 38]
+image three-gates 1:1 w=500
+[right]
+list numbers
+- @t1 __@t1b Purpose__ ;; It is meant to __@t1c do the charity's work__
+- @t2 __@t2b Audience__ ;; The people who get it __@t2c can act on it__
+- @t3 __@t3b Content__ ;; It tells them __@t3c exactly what to do__
 --- @cr
-# Check Kodiak Conservation Foundation's __@ti3 three tests__
-cards h=200
-- @c1 ![magnifier] __@c1b* Purpose__ ;; Urges hikers to seal // food on trails
-- @c2 ![postbox] __@c2b* Audience__ ;; Mailed to __@c2c trailhead // permit holders__
-- @c3 ![checklist] __@c3b* Content__ ;; Step-by-step bear // safety guide
-text @c4 All three criteria pass, so __@c4b* allocation is allowed__
+# Does __@cr1 the booklet pass__?
+table The test | The booklet
+- @c1 Purpose | @c1b It __@c1c keeps food away__ from wild animals
+- @c2 Audience | @c2b It goes to everyone with __@c2c a camping permit__
+- @c3 Content | @c3b It says, "__@c3c Lock up your food__"
+big @c4 It passes all three, so __@c4b* you can split it__
 --- @al
-# When all three pass, __@ti4 split the $200,000__
-stack max=200000 Joint mailing cost: $200,000
-- @a1 green 120000 __@a1b* $120,000__ ;; Program services (60%)
-- @a2 gray 80000 __@a2b $80,000__ ;; Fundraising (40%)
-text @a3 Both parts sit in __@a3b without donor restrictions__
---- @aj
-strip done 2 @je3 $120k / $80k
-# Record the __@ti5 allocated joint mailing__
-journal Year 1 joint mailing allocation
-- @je1 Dr __@je1b* Program services expense__ | 120,000
-- @je2 Dr __@je2b Fundraising expense__ | 80,000
-- @je3 Cr Cash | 200,000
+# Share it out __@al1 by what is in it__
+stack max=200000 The mailing: $200,000
+- @v1 green 120000 __@v1b $120,000__ ;; Programs: 60% of it is advice
+- @v2 (hatch) 80000 __@v2b $80,000__ ;; Fundraising: the other 40%
+--- @jn
+# The entry has __@jn1 two expenses__
+journal Year 1
+- @e1 Dr __@e1b Program expense__ | 120,000
+- @e2 Dr __@e2b Fundraising expense__ | 80,000
+- @e3 Cr Cash | 200,000
 ```
 
-Now bring in the last $200,000: a [ti1] joint mailing. [j1] Kodiak Conservation Foundation mails a hiker safety booklet. [j2] It urges hikers to [j2b] seal food safely on forest trails, advancing the mission. [j3] Inside sits a [j3b] donation reply card. [j4] By content, [j4b] 60% is education and 40% is fundraising. [st] Can we split that $200,000? Only if it passes [ti2] all three criteria. [s1] Purpose: it must include a [s1b] call to action that advances the mission, not just ask for money. [s2] Audience: recipients must be chosen for [s2b] program need, not mainly for likelihood to give. [s3] Content: it must actually state the [s3b] specific action to take. [s4] Pass all three, and you may allocate. Fail one, and all of it is fundraising. [cr] Test [ti3] this booklet. [c1] [c1b] Purpose passes: sealing food protects wildlife. [c2] [c2b] Audience passes: it went to [c2c] trailhead permit holders who actually hike. [c3] [c3b] Content passes: it gives step-by-step camp safety rules. [c4] All three pass, so [c4b] allocation is allowed. [al] That lets us [ti4] split the $200,000: [a1] 60%, or [a1b] $120,000, to program services, [a2] and 40%, or [a2b] $80,000, to fundraising. [a3] Like all expenses, both land in [a3b] without donor restrictions. [aj] In [ti5] the journal, [je1] debit [je1b] program services expense for $120,000, [je2] debit [je2b] fundraising expense for $80,000, [je3] and credit cash for $200,000.
+The last cost is a mailing. [ti1] The foundation sent a booklet to people who camp in its forest. [j1] It says, when you camp, [j1b] lock up your food, so that wild animals don't come for it. That's the foundation's work. [j2] And on the last page, it says, please [j2b] send us a gift. That's fundraising. [j3] One bill of $200,000 pays for both, so it's called [j3b] a joint cost. Can you split it? [te] Only if the mailing passes [te1] three tests. [t1] The first is [t1b] purpose. It has to be meant to [t1c] do some of the charity's work, and not only to raise money. [t2] The second is [t2b] audience. It has to go to people who need the message, or [t2c] can act on it. [t3] The third is [t3b] content. It has to tell them [t3c] exactly what to do to help the mission. [cr] So let's [cr1] test the booklet. [c1] What's it for? [c1b] It [c1c] keeps food away from wild animals, and that protects them. [c2] Who gets it? [c2b] Everyone who has [c2c] a permit to camp in the forest. [c3] And what does it say? [c3b] [c3c] Lock up your food. That's something you can go and do. [c4] So it passes all three, and [c4b] you can split it. [al] Then you share out the cost [al1] by what's in the booklet. [v1] 60% of it is advice, so [v1b] $120,000 goes to programs. [v2] The other 40%, [v2b] $80,000, is fundraising. [jn] So the entry has [jn1] two expenses. [e1] Debit [e1b] program expense for $120,000. [e2] Debit [e2b] fundraising expense for $80,000. [e3] And credit cash for the whole bill.
 
-## When one criterion fails (fail)
+## The same booklet, sent to donors (fail)
 
 ```screen
-# Now change one fact: __@ti1=yellow mail it to past donors__
+# Now send it to people __@ti1=yellow who gave money before__
 [left 38]
-image postbox 1:1 w=480
+image four-envelopes 1:1 w=480
 [right]
-big @w1 Same booklet, __@w1b=yellow different list__
+big @w1 Same booklet, __@w1b a different list__
 list plain
-- @w2 Chosen only because they // __@w2b=yellow gave to charities before__
-- @w3 Audience criterion __@w3b=yellow* fails__
-- @w4 All __@w4b=yellow* $200,000__ becomes fundraising
---- @fj
-# Failed test entry: __@ti4=yellow every dollar__ hits fundraising
-journal Year 1 mailing (audience test failed)
-- @f1 Dr __@f1b=yellow* Fundraising expense__ | 200,000
-- @f2 Cr Cash | 200,000
-text @f3 Zero dollars reach __@f3b=yellow program services__
---- @ex
-# The __@ti2 one exception__ to the audience rule
-[left 38]
-image magnifier 1:1 w=460
-[right]
-text @e1 Past donors do not fail if they // were __@e1b* also chosen for need__
+- @w2 They were picked __@w2b=yellow because they give__
+- @w3 So it fails __@w3b=yellow the audience test__
+- @w4 One test fails, so all $200,000 // is __@w4b=yellow* fundraising__
+--- @mo
+# The list changes __@mo1 the whole year__
+columns h=330 max=800000 $
+- (legend) green Sent to campers
+- (legend) gray Sent to past donors
+- @m1 Programs | ((@m1a 720000)) | ((@m1b=black 600000))
+- @m2 Management // and general | 150000 | 150000
+- @m3 Fundraising | ((@m3a 130000)) | ((@m3b=black 250000))
+--- @sh
+# What reached programs, __@sh1 out of each dollar__
+stack max=100 Sent to campers
+- @k1 green 72 __@k1b 72 cents__
+- @k1 gray 28 28 cents
+stack max=100 Sent to past donors
+- @k2 green 60 __@k2b=yellow 60 cents__
+- @k2 gray 40 40 cents
+--- @ot
+# Three more mailings, __@ot1 three answers__
 list
-- (x@e2) Purchased list of wealthy donors ;; __@e2b=yellow Fails__
-- (v@e3) Past donors who hold // __@e3b trail permits__ ;; __@e3c Passes__
---- @shf
-# One failed test moves __@ti3 12 cents of every dollar__
-columns h=370 max=800 $
-- (legend) green All three pass (thousands)
-- (legend) gray Audience fails (thousands)
-- @m1 Program | ((@m1a 720)) | ((@m1b=black 600))
-- @m2 Management | 150 | 150
-- @m3 Fundraising | ((@m3a=black 130)) | ((@m3b=yellow 250))
-text @m4 Program share drops from __@m4a 72%__ to __@m4b=yellow* 60%__
+- (v@o1) Past donors __@o1b who also have a camping permit__ ;; @o1c They were picked because they camp
+- (x@o2) A bought list of __@o2b=yellow people with high incomes__ ;; @o2c They were picked because they can pay
+- (x@o3) "Wild animals need you. __@o3b=yellow Please give__." ;; @o3c It asks for money, and for nothing else
 ```
 
-Now watch the exam's favorite twist. Keep the exact same booklet, but [ti1] mail it to past donors. [w1] Same brochure, [w1b] different list. [w2] Because recipients were picked solely because they [w2b] gave to charities before, [w3] the audience test [w3b] fails. [w4] Even with 60% educational pages, [w4b] all $200,000 goes to fundraising. [fj] So in the journal, [ti4] every dollar moves: [f1] debit [f1b] fundraising expense for $200,000, [f2] and credit cash. [f3] Zero dollars reach [f3b] program services. [ex] Remember [ti2] the one exception. [e1] Past donors don't fail if they were [e1b] also chosen because they need the message. [e2] A rented donor list [e2b] fails. [e3] Past donors who hold [e3b] trail permits [e3c] pass. [shf] Look at what one failed test does to $1,000,000 of expenses. [m1] Program drops from [m1a] $720,000 down to [m1b] $600,000. [m2] Management stays at $150,000. [m3] Fundraising jumps from [m3a] $130,000 to [m3b] $250,000. [m4] That [ti3] 12-cent swing cuts the program share from [m4a] 72% to [m4b] 60%.
+Now change one thing. The foundation sends the same booklet [ti1] to people who gave it money before. [w1] So it's [w1b] a different list. [w2] These people were picked [w2b] because they're likely to give, and not because they camp. [w3] So the mailing fails [w3b] the audience test. [w4] And when even one test fails, the whole $200,000 [w4b] is fundraising, the advice included. [mo] Look at what that does [mo1] to the year. [m1] With the first list, programs came to [m1a] $720,000. With the second, [m1b] they're $600,000. [m2] Management and general stays the same. [m3] But fundraising goes from [m3a] $130,000 to [m3b] $250,000. [sh] People who give often look at [sh1] one dollar. [k1] With the first list, [k1b] 72 cents of each dollar went to programs. [k2] With the second, [k2b] it's only 60, for the very same booklet. [ot] So look closely at who gets a mailing, and at what it says. [ot1] [o1] Say the list has past donors on it, [o1b] but they also have a camping permit, [o1c] and that's why they were picked. That can pass. [o2] A bought list of [o2b] people with high incomes fails, [o2c] because they were picked for their money. [o3] And what if the booklet only says, wild animals need you, [o3b] please give? [o3c] That fails, too. The only thing that it asks for is money.
 
-## The fundraising gala (gala)
+## A dinner ticket is two things (gala)
 
 ```screen
 strip 3
-# Annual gala: __@ti1 300 guests__ at $300 a ticket
+# Once a year, there is __@ti1 a fundraising dinner__
 [left 38]
-image charity-dinner 1:1 w=460
+image charity-dinner 1:1 w=480
 [right]
-big @g0 Total cash collected: __@g0b $90,000__
+big @g1 A ticket costs __@g1b $300__
 list plain
-- @g1 Dinner fair value: __@g1b $80__ per guest
-- @g2 Caterer cost paid: __@g2b $55__ per plate
-- @g3 Printed invitations: __@g3b $10,000__
+- @g2 In a restaurant, this dinner // would cost __@g2b $80__
+- @g3 That is its __@g3b* fair value__
 --- @gt
-# Split each __@ti6 $300 ticket__ using fair value
-stack max=300 Each ticket: $300
-- @t1 gray 80 __@t1b $80__ ;; Fair value of dinner: // exchange revenue
-- @t2 green 220 __@t2b* $220__ ;; Excess paid: // contribution revenue
-text @t3 Use __@t3b* fair value ($80)__, never __@t3c=yellow cost ($55)__
+# Each guest __@gt1 buys a dinner, and gives the rest__
+stack max=300 One ticket: $300
+- @x1 gray 80 __@x1b $80__ ;; __@x1d An exchange__: // __@x1c special event revenue__
+- @x2 green 220 __@x2b $220__ ;; A gift: // __@x2c contribution revenue__
+--- @fv
+# Use what the dinner is worth, __@fv1=yellow not what it cost__
+[left 38]
+image waiter 1:1 w=480
+[right]
+table One dinner | | What it is for
+- @x3 Its fair value | $80 | @x3a __@x3a+0.2* Splits the ticket__
+- @x4 What it cost the foundation | 55 | @x4b __@x4b+0.2 An expense, later__
 --- @gj
-# Record the __@ti2 $90,000 of ticket sales__
-journal Annual conservation gala (300 tickets)
-- @j1 Dr Cash | 90,000
-- @j2 Cr __@j2b* Contributions (without restrictions)__ | 66,000
-- @j3 Cr __@j3b Special event revenue__ | 24,000
-text @j4 300 at $220 is __@j4a $66,000__; 300 at $80 is __@j4b $24,000__
---- @gc
-# Catering is __@ti3=yellow not fundraising expense__
-buckets h=170
-- @u1 ![waiter] Catered dinner ($55 a plate)
-  - @u2 300 plates: __@u2b $16,500__
-  - @u3 __@u3b* Costs of direct benefits to donors__
-- @u4 ![letter] Printed invitations
-  - @u5 Promotion cost: __@u5b $10,000__
-  - @u6 __@u6b* Fundraising expense__
---- @ge
-# Record the __@ti4 $16,500 catering bill__
-journal Gala direct donor benefit cost
-- @k1 Dr __@k1b* Costs of direct benefits to donors__ | 16,500
-- @k2 Cr Cash | 16,500
-note @k3 Classic exam trap ;; Subtract __@k3b $80 fair value__ for revenue; expense __@k3c $55 cost__ as direct benefits.
---- @gs
-strip done 3 @s4 $63,500 net
-# How the gala appears on __@ti5 the statement of activities__
-statement Kodiak Conservation Foundation ;; Gala lines, without donor restrictions | Year 1
-- @s1 Contributions | ((@s1b $66,000))
-- @s2 Special event revenue | ((@s2b=black 24,000))
-- @s3 Costs of direct benefits to donors | ((@s3b=black (16,500)))
-- @s4 Fundraising expense (invitations) | (10,000)
-text @s5 Direct benefit costs stay __@s5b* separate from fundraising__
+# __@gj1 300 guests__ came
+eq @q1 300 × $80 | @q2 = ((@q2+0.3=black $24,000))
+eq @q3 300 × $220 | @q4 = ((@q4+0.3 $66,000))
+journal The night of the dinner
+- @y1 Dr Cash | 90,000
+- @y2 Cr __@y2b Special event revenue__ | 24,000
+- @y3 Cr __@y3b* Contribution revenue__ | 66,000
 ```
 
-Second, look at Kodiak Conservation Foundation's annual fundraising gala. [ti1] Three hundred guests pay $300 each, [g0] bringing in [g0b] $90,000. [g1] Each dinner has a fair value of [g1b] $80. [g2] The caterer charged [g2b] $55 per plate, [g3] and invitations cost [g3b] $10,000. [gt] To split each [ti6] $300 ticket, [t1] the [t1b] $80 fair value is special event revenue, an exchange transaction. [t2] The remaining [t2b] $220 is contribution revenue without donor restrictions. [t3] Always split using [t3b] the $80 fair value, never [t3c] the $55 cost. [gj] Here is the entry for [ti2] the $90,000 collected: [j1] debit cash for $90,000, [j2] credit [j2b] contributions without donor restrictions for $66,000, [j3] and credit [j3b] special event revenue for $24,000. [j4] That's 300 guests times $220 for [j4a] $66,000, and 300 times $80 for [j4b] $24,000. [gc] Now sort the two costs. [u1] Catering at $55 a plate [u2] totals [u2b] $16,500. Because guests ate that meal, [ti3] it is not fundraising expense; [u3] it is [u3b] costs of direct benefits to donors. [u4] Printed invitations [u5] of [u5b] $10,000 promoted the gala, [u6] so they are [u6b] fundraising expense. [ge] So to record [ti4] the catering bill, [k1] debit [k1b] costs of direct benefits to donors for $16,500, [k2] and credit cash. [k3] Remember the trap: subtract [k3b] $80 fair value for revenue, and expense [k3c] $55 cost as direct benefits. [gs] On [ti5] the statement of activities, all four lines sit in without donor restrictions: [s1] [s1b] $66,000 contributions, [s2] [s2b] $24,000 special event revenue, [s3] [s3b] $16,500 direct donor benefits, and [s4] $10,000 fundraising. [s5] Direct benefits stay [s5b] separate from fundraising.
+The foundation also holds [ti1] a dinner once a year, to raise money. [g1] A ticket costs [g1b] $300. [g2] In a restaurant, the same dinner would cost about [g2b] $80. [g3] That's its [g3b] fair value. [gt] So each guest [gt1] does two things. [x1] For [x1b] $80, they buy a dinner, like any customer. That part is called [x1d] an exchange, because each side gives the same value. It's recorded as [x1c] special event revenue. [x2] The other [x2b] $220 is more than the dinner is worth. So it's a gift, or [x2c] contribution revenue. [fv] Be careful [fv1] which number you take away. [x3] The fair value, $80, [x3a] splits the ticket, because that's what the guest gets. [x4] The foundation paid only $55 for each dinner. [x4b] That's an expense, and we'll come to it. [gj] Now, [gj1] 300 guests came. [q1] 300 times $80 [q2] is $24,000. [q3] And 300 times $220 [q4] is $66,000. [y1] So debit cash for $90,000, [y2] credit [y2b] special event revenue for the dinners, [y3] and credit [y3b] contribution revenue for the gifts.
 
-## Membership dues: exchange or gift (dues)
+## What the dinner cost (cost)
+
+```screen
+# Two bills go on __@ti1 two different lines__
+buckets h=210
+- @c1 ![waiter] The dinners
+  - @c2 300 at $55: __@c2b $16,500__
+  - @c3 __@c3b* Costs of direct benefits to donors__
+- @c4 ![letter] The invitations
+  - @c5 Printing and postage: __@c5b $10,000__
+  - @c6 __@c6b* Fundraising__
+--- @st
+# The dinner left __@st1 $63,500 for the foundation__
+statement Kodiak Conservation Foundation ;; The Fundraising Dinner, Year 1 | Amount
+- @s1 Contribution revenue | $66,000
+- @s2 Special event revenue | 24,000
+- @s3 __@s3b Costs of direct benefits to donors__ | (16,500)
+- @s4 __@s4b Fundraising expense__ | (10,000)
+- @s5 (double) __@s5b=arrow What is left__ | ((@s5c $63,500))
+```
+
+Now the $55. [c1] The dinners were one bill. [c2] 300 of them at $55 come to [c2b] $16,500. [c3] That goes [ti1] on a line with a long name, [c3b] costs of direct benefits to donors. It isn't fundraising, because the guests bought those dinners. [c4] The invitations were another bill, [c5] for [c5b] $10,000. [c6] They were sent to bring the money in, so they are [c6b] fundraising. [st] Put the whole evening together. [s1] There were $66,000 of gifts, [s2] and $24,000 of special event revenue. [s3] Take off [s3b] the dinners, [s4] and [s4b] the invitations. [s5] [s5b] What's left [st1] for the foundation's work [s5c] is $63,500.
+
+## Memberships work the same way (dues)
 
 ```screen
 strip 4
-# Ask what __@ti1 member benefits are worth__
-fork
-- @q1 Are benefits worth about // what members pay? | @q1b Yes > __@q1c* 100% exchange__ (earn over time)
-- @q2 Are benefits worth // less than the dues? | @q2b Yes > __@q2c* Split__: exchange + contribution
-- @q3 (end) Zero benefits: 100% contribution now
---- @sd
-# Standard tier: __@ti2 200 members__ join October 1, Year 1
-[left 36]
-image calendar 1:1 w=420
+# First, ask __@ti1 what a member gets__
+[left 30]
+image camp 1:1 w=400
 [right]
-text @d1 $120 a year, perks worth $120: __@d1b $24,000 exchange__
-blocks 12 ;; Oct Year 1 | Sep Year 2
-- @d2 green 3
-- @d3 gray 9
-eq @d4 $24,000 × 3/12 = __@d4b* $6,000__ | @d5 Liability: __@d5b $18,000__
---- @sj
-# On October 1, record __@ti3 a contract liability__
-journal October 1, Year 1 (standard dues)
-- @n1 Dr Cash | 24,000
-- @n2 Cr __@n2b* Dues received in advance__ | 24,000
-text @n2c No revenue yet: __@n2d none of the year has passed__
---- @sj2
-# On December 31, earn __@ti9 three months__
-journal December 31, Year 1 (3 of 12 months)
-- @n3 Dr Dues received in advance | 6,000
-- @n4 Cr __@n4b* Membership dues revenue__ | 6,000
---- @st
-# The unearned balance stays __@ti7 a contract liability__
-[left 54]
-tacct Dues received in advance
-- @n5 right Oct 1 | 24,000
-- @n6 left Dec 31 | 6,000
-- @n7 right (total) Ending | 18,000
-[right]
-image tickets 1:1 w=360
-text @n8 Nine months of perks // are __@n8b* still owed in Year 2__
---- @pt
-# Patron tier: __@ti4 100 patrons__ pay $500 on October 1
-[left 38]
-image donation-jar 1:1 w=450
-[right]
-big @p0 Cash received: __@p0b $50,000__
-list plain
-- @p1 Perks worth __@p1b $120__ each: $12,000 exchange
-- @p2 Excess __@p2b* $380__ each: $38,000 contribution
---- @ps
-# Split each __@ti8 $500 patron payment__
-stack max=500 Each patron (12-month term)
-- @k1 gray 120 __@k1b $120__ ;; Exchange: earned // over 12 months
-- @k2 green 380 __@k2b* $380__ ;; Contribution: // revenue Oct 1
-text @k3 Total split: __@k3b $38,000 gift__ + __@k3c $12,000 exchange__
---- @pj
-# Record the __@ti5 $50,000 patron split__ on October 1
+table Member | Pays | Gets | So it is
+- @d1 Basic | $120 | @d1b $120 of camping | @d1c __@d1c+0.2 All exchange__
+- @d2 Patron | 500 | @d2b $120 of camping | @d2c __@d2c+0.2* Both__
+- @d3 Friend | 50 | @d3b A thank-you letter | @d3c __@d3c+0.2 All gift__
+--- @pa
+# A patron's two parts are recorded __@pa1 at different times__
+stack max=500 What a patron pays: $500
+- @p1 green 380 __@p1b $380__ ;; The gift: // revenue __@p1c right away__
+- @p2 gray 120 __@p2b $120__ ;; The camping: // earned __@p2c month by month__
+--- @oc
+# 100 patrons join __@oc1 on October 1__
 journal October 1, Year 1
-- @v1 Dr Cash | 50,000
-- @v2 Cr __@v2b* Contributions (without restrictions)__ | 38,000
-- @v3 Cr __@v3b Dues received in advance__ | 12,000
---- @pj2
-# On December 31, earn __@ti10 three months of patron dues__
-journal December 31, Year 1 (3 of 12 months)
-- @v4 Dr Dues received in advance | 3,000
-- @v5 Cr __@v5b* Membership dues revenue__ | 3,000
-text @v6 Only the __@v6b $12,000 exchange part__ is earned over time
---- @pb
-strip done 4 @x3 $41,000
-# Year 1 revenue from patrons: __@ti6 $41,000__, not $12,500
-bridge h=340 max=48000 $
-- @x1 (start) Contribution // (Oct 1) | ((@x1b 38000))
-- @x2 Exchange earned // (3 of 12 mo.) | ((@x2b +3000))
-- @x3 (total) Year 1 // revenue | ((@x3b 41000))
-text @x4 Remaining __@x4b $9,000__ is a contract liability, __@x4c=yellow* not restricted net assets__
+- @n1 Dr Cash | 50,000
+- @n2 Cr __@n2b Contribution revenue__ | 38,000
+- @n3 Cr __@n3b Dues received in advance__ | 12,000
+text @n4 It still owes them a year of camping: __@n4b* a contract liability__
+--- @de
+# By December 31, __@de1 3 of the 12 months__ have passed
+blocks 12 ;; October, Year 1 | September, Year 2
+- @i1 green 3
+- @i2 gray 9
+eq @i3 $12,000 × 3/12 | @i4 = ((@i4+0.3 $3,000)) earned
+eq @i5 $12,000 - $3,000 | @i6 = ((@i6+0.3=black $9,000)) still owed
+list plain
+- @i7 It is __@i7a a liability__: the camping is still to come
+- @i7c It is __@i7b=yellow not net assets with donor restrictions__
+--- @yr
+# How much revenue do the patrons bring __@yr1 in Year 1__?
+bridge h=360 max=50000 $
+- @u1 (start) The gifts | ((@u1b=black 38000))
+- @u2 3 months // of camping | ((@u2b=black +3000))
+- @u3 (total) Revenue // in Year 1 | ((@u3b 41000))
+text @u4 Not 3 months of the whole $50,000: __@u4b=yellow $12,500__
 ```
 
-Our third mixed transaction is membership dues. [q1] Ask what [ti1] the member benefits are worth. If perks match the price, [q1b] dues are [q1c] 100% exchange revenue, earned over the membership period. [q2] If members pay more than perks are worth, [q2b] you [q2c] split exchange and contribution. [q3] With zero benefits, it's 100% contribution right away. [sd] Both tiers join October 1, Year 1, for 12 months. [d1] On the standard tier, [ti2] 200 members pay $120, or [d1b] $24,000, for park passes and a magazine worth $120. [d2] Three months pass in Year 1, [d3] leaving nine for Year 2. [d4] So three twelfths, or [d4b] $6,000, is earned, [d5] and [d5b] $18,000 is deferred. [sj] On October 1, record [ti3] a contract liability: [n1] debit cash [n2] and credit [n2b] dues received in advance for $24,000. [n2c] No revenue yet, because [n2d] none of the membership year has passed. [sj2] On December 31, earn [ti9] three months: [n3] debit dues received in advance [n4] and credit [n4b] membership dues revenue for $6,000. [st] Watch the T account: [n5] it starts at $24,000, [n6] drops by $6,000, [n7] and ends at $18,000. [n8] Nine months of perks are [n8b] still owed, so it stays [ti7] a contract liability. [pt] Now the patron tier: [ti4] 100 patrons pay $500 on October 1, [p0] bringing in [p0b] $50,000 for the same $120 in perks. [p1] Only [p1b] $120 per patron is exchange, [p2] and the excess [p2b] $380 is a gift. [ps] Look at each [ti8] $500 payment: [k1] [k1b] $120 is earned over 12 months, [k2] while [k2b] $380 is contribution revenue right on October 1. [k3] That splits $50,000 into [k3b] $38,000 of gifts and [k3c] $12,000 of exchange dues. [pj] On October 1, record [ti5] the $50,000 split: [v1] debit cash $50,000, [v2] credit [v2b] contributions without donor restrictions $38,000, [v3] and credit [v3b] dues received in advance $12,000. [pj2] On December 31, earn [ti10] three months of patron dues: [v4] debit dues received in advance [v5] and credit [v5b] membership dues revenue for $3,000. [v6] Only the [v6b] $12,000 exchange part is spread over time. [pb] Add both parts for Year 1: [x1] [x1b] $38,000 contribution in October [x2] plus [x2b] $3,000 earned exchange [x3] equals [ti6] [x3b] $41,000, not one quarter of $50,000. [x4] The remaining [x4b] $9,000 is a contract liability, [x4c] never restricted net assets.
-
-## Four traps to check (check)
-
-```screen
-strip off
-# Check these __@ti1 four traps__ on every NFP question
-table Trap | Wrong move | Right move
-- @c1 Clinic depreciation | Management | __@c1b* Program services__
-- @c2 Failed joint test | Split anyway | __@c2b=yellow* 100% fundraising__
-- @c3 Gala ticket split | Subtract cost | __@c3b* Subtract fair value__
-- @c4 Unearned member dues | Restricted net assets | __@c4b* Contract liability__
-```
-
-Before we wrap up, scan [ti1] four classic exam traps. [c1] Program building depreciation is [c1b] program services, not management. [c2] Fail any joint cost criterion, and [c2b] all 100% is fundraising. [c3] On a gala ticket, subtract [c3b] dinner fair value for the contribution, and book catering cost as direct benefits. [c4] And unearned exchange dues are a [c4b] contract liability, never restricted net assets.
+What people pay to be members is called dues, and you split them the same way. [ti1] First, ask what a member gets. [d1] A basic member pays $120 a year, [d1b] and gets free camping that's worth about $120. That's an even trade, [d1c] so all of it is exchange. [d2] A patron pays $500, [d2b] and gets the same camping. [d2c] So that's both, part exchange and part gift. [d3] And a friend of the forest pays $50, [d3b] and gets a thank-you letter. [d3c] That's all gift. [pa] The patron's two parts are recorded [pa1] at different times. [p1] The gift, [p1b] $380, is revenue [p1c] right away. [p2] The other [p2b] $120 pays for a year of camping, so it's earned [p2c] month by month. [oc] Say 100 patrons join [oc1] on October 1. [n1] Debit cash for $50,000. [n2] Credit [n2b] contribution revenue for the gifts, $38,000. [n3] And credit [n3b] dues received in advance for $12,000. [n4] The foundation still owes them a year of camping, so that's [n4b] a contract liability. [de] By December 31, [de1] 3 of the 12 months [i1] have passed, [i2] and 9 are still to come. [i3] Three twelfths of the $12,000 [i4] is $3,000, and that's earned. [i5] Take it away, [i6] and $9,000 is still owed. [i7] It stays [i7a] a liability, because the foundation hasn't delivered that camping yet. [i7c] It's [i7b] not net assets with donor restrictions, because no donor put a limit on it. [yr] So how much revenue do the patrons bring [yr1] in Year 1? [u1] There's [u1b] $38,000 of gifts, [u2] and [u2b] $3,000 of camping. [u3] That's [u3b] $41,000. [u4] The usual mistake is to take 3 months of the whole $50,000, which gives you [u4b] $12,500. Only the camping is spread over the year.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Classify every cost and receipt __@ti1 with precision__
+strip off
+# Program, management, or fundraising
 recap
-- @r1 :layers: Function and nature | @r1b Report both; __@r1c* disclose methods__
-- @r2 :mail: Joint cost tests | @r2b Purpose, audience, content; __@r2c=yellow* fail one, all fundraising__
-- @r3 :utensils: Gala ticket split | @r3b Fair value is exchange; __@r3c* excess is gift__
-- @r4 :receipt: Gala dinner cost | @r4b __@r4c* Direct donor benefits__, not fundraising
-- @r5 :calendar: Exchange dues | @r5b Earn over term; __@r5c* unearned is liability__
-- @r6 :gift: Patron excess dues | @r6b __@r6c* Contribution revenue__ when received
+- @r1 :layers: Any cost | @r1b Ask __@r1c* what it was for__
+- @r2 :building-2: A shared cost | @r2b Share it out, and __@r2c* describe the method__
+- @r3 :mail: A mailing with two jobs | @r3b Split it only if __@r3c* all three tests pass__
+- @r4 :ticket: A dinner ticket | @r4b A gift __@r4c* above the dinner's fair value__
+- @r5 :utensils: What the dinner cost | @r5b A line of its own, __@r5c* not fundraising__
+- @r6 :calendar: Membership dues | @r6b Gift now, __@r6c* benefits month by month__
 ```
 
-Here it is on one screen to classify every cost [ti1] with precision. [r1] Report expenses by function and nature, [r1b] and [r1c] disclose allocation methods. [r2] Split joint costs only if [r2b] purpose, audience, and content pass; [r2c] fail one, all fundraising. [r3] On a gala ticket, [r3b] fair value is exchange and [r3c] the excess is a gift. [r4] Book catering as [r4b] [r4c] direct donor benefits, not fundraising. [r5] Earn exchange dues over the term, keeping [r5b] [r5c] unearned dues as a liability. [r6] And book patron excess dues as [r6b] [r6c] contribution revenue right away.
+Here's all of it on one screen. [r1] For any cost, [r1b] ask [r1c] what it was for, and not what it's called. [r2] A shared cost [r2b] is shared out by floor space, or by hours, and the notes [r2c] describe the method. [r3] A mailing with two jobs [r3b] is split only if [r3c] all three tests pass: purpose, audience, and content. [r4] A dinner ticket [r4b] is a gift only for the part [r4c] above the dinner's fair value. [r5] What the dinner cost [r5b] has a line of its own, [r5c] and it's not fundraising. [r6] And with membership dues, [r6b] the gift is revenue now, [r6c] and the benefits are earned month by month.
 
 ## Where to go next (outro)
 
-[links] When a not-for-profit dollar does two jobs at once, separate the exchange from the gift and trace every cost to its true purpose. [next] In the next video, we'll look at what a not-for-profit can actually spend this year: the liquidity note, board designations, and special rules for colleges and hospitals. [date] Stretch your legs first.
+[links] So when money does two jobs, split it, and ask what each part was really for. [next] In the next video, we'll find out how much of its money a not-for-profit can really spend this year, and what's different at colleges and hospitals. [date] Stretch your legs first.

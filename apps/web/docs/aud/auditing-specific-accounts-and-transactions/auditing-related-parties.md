@@ -233,6 +233,8 @@ svg h=650
 <path d="M650 212V364" stroke="var(--green)" stroke-width="6" /><text x="618" y="302" text-anchor="end">Owns it</text>
 ```
 
+A deal with a stranger can hide one too. In October 2005, Refco, a broker, [announced](https://www.sec.gov/Archives/edgar/data/0001321746/000110465905048112/a05-17426_1ex99d2.htm) that it had been owed about \$430 million by a company that its own chief executive controlled. The balance had not shown at the end of its quarters and years. The [SEC said](https://www.sec.gov/litigation/litreleases/lr-20460) that just before those dates, short-term loans moved the debt to somebody else, and that a few days later they were reversed. The chief executive pleaded guilty to criminal charges in 2008. A large loan to an unknown company that begins just before year-end and is undone just after it has no obvious business purpose. That is the reason to ask who is behind it, and to look at the days on both sides of year-end.
+
 **Example.** While auditing Grizzly Industries, the auditor learns from inquiry that the CEO's brother owns Panda Industries, which supplies promotional materials. The proxy statement shows that a director owns 15% of Cub Entertainment, a major customer. The prior-year file notes purchases from Kodiak Partners, a company co-owned by Grizzly's CFO. The auditor obtains a list of all transactions and year-end balances with all three companies and tests them as described below.
 
 <MultipleChoice id="MCQ-AUD-00796">
@@ -334,6 +336,15 @@ list numbers
 - Ask what failed ;; Why did the controls miss it?
 - Test the deals ;; With substantive procedures
 ```
+
+**Example.** The bank's reply about Grizzly Properties Inc. mentions a guarantee that nobody had told the auditor about: the company has promised to repay a \$900,000 loan if the borrower, Cedar Crest LLC, does not. Cedar Crest belongs to the spouse of Grizzly Properties' CEO. Nothing in the ledger shows a promise like this, so the auditor needs evidence for each question about it:
+
+- **What did the company promise?** Read the guarantee agreement.
+- **Who approved it?** Read the minutes, and look for a vote by somebody other than the CEO.
+- **Is that the whole deal?** Ask the bank to confirm the terms.
+- **Will the company have to pay?** Obtain Cedar Crest's financial statements, and judge whether it can repay the loan.
+
+A search of everything that the company paid also turns up a \$480,000 bill from Cedar Crest for advice, of which \$360,000 was paid by year-end. That deal has two amounts to test: the whole expense and the \$120,000 still owed.
 
 :::warning[Arm's-Length Claims]
 

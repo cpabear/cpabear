@@ -25,6 +25,39 @@ An NOL is worth the tax it saves: the NOL deduction times the 21% rate. Because 
 
 Planning ideas include accelerating income into years when NOLs are available and slowing down discretionary deductions in those years, for example by electing out of bonus depreciation, so that more income is available for the NOL to absorb.
 
+A corporation cannot hold an NOL back for a better year. The loss goes to the earliest year that has taxable income, and that year uses as much of it as the 80% limit allows, whether or not the corporation would rather wait. What planning can change is how much income the year has.
+
+> **Example:** Koala Inc. has a \$600,000 NOL carryforward from 2024. In March 2026, it bought a \$300,000 machine, and its 2026 taxable income is \$500,000 before the machine and the NOL deduction. It can take bonus depreciation, or elect out and deduct \$60,000 on the machine in 2026.
+>
+> | 2026 | Bonus depreciation | Electing out |
+> |---|---:|---:|
+> | Income before the machine | \$500,000 | \$500,000 |
+> | Depreciation on the machine | (300,000) | (60,000) |
+> | Taxable income before the NOL deduction | \$200,000 | \$440,000 |
+> | NOL deduction (80%) | (160,000) | (352,000) |
+> | **Taxable income** | **\$40,000** | **\$88,000** |
+> | Tax at 21% | \$8,400 | \$18,480 |
+>
+> Electing out costs \$18,480 - \$8,400 = **\$10,080** more in 2026, but it leaves \$48,000 more to deduct later: \$248,000 of the NOL and \$240,000 of the machine, against \$440,000 of the NOL alone. What those deductions are worth depends on the rate when they are used:
+>
+> - **The rate stays at 21%:** they save 21% × \$48,000 = \$10,080, exactly what they cost, so Koala has only paid tax early.
+> - **The rate rises to 28%:** they save 28% × \$48,000 = \$13,440, and electing out comes out **\$3,360** ahead.
+> - **The rate falls to 15%:** they save 15% × \$48,000 = \$7,200, and electing out ends **\$2,880** behind.
+>
+> The mix matters too: the NOL can erase only 80% of a later year's income, while depreciation has no such limit.
+
+```drawing
+id: FIG-TCP-01180
+# Electing out leaves more to deduct later
+text: Two bars on one scale, for what Koala Inc. has left to deduct after 2026. With bonus depreciation, it has $440,000 of the old loss. Electing out, it has $248,000 of the old loss and $240,000 of the machine, or $488,000 in all.
+slide: tcp/10.1/later
+stack max=488000 Bonus depreciation: $440,000 left
+- gray 440000 $440,000 ;; Old loss
+stack max=488000 Electing out: $488,000 left
+- gray 248000 $248,000 ;; Old loss
+- green 240000 $240,000 ;; Machine
+```
+
 <MultipleChoice id="MCQ-TCP-00536">
 
 Kodiak Corp., a C corporation, has a \$900,000 NOL carryforward from 2023. In 2026, it places in service \$500,000 of 5-year equipment that qualifies for 100% bonus depreciation. Its 2026 taxable income is \$700,000 before depreciation on the equipment and the NOL deduction. If Kodiak elects out of bonus depreciation, and its 2026 MACRS deduction on the equipment is therefore \$100,000, what is its 2026 NOL deduction?
@@ -64,7 +97,7 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 | Planning approach | Detail |
 |---|---|
 | **Avoid an ownership change** | Keep the increase in 5% shareholders' ownership at 50 percentage points or less over the 3-year testing period |
-| **Value the NOLs realistically** | The annual limitation, times 21%, is the most tax the NOLs can save each year |
+| **Value the NOLs realistically** | The annual limitation, times 21%, is the most tax the NOLs can save in a normal year. A year can save more only when unused limitation from an earlier year, or a recognized built-in gain, adds to its limitation |
 | **Use built-in gains** | If the loss corporation has a net unrealized built-in gain, gains it recognizes within 5 years after the change increase the limitation |
 | **Watch built-in losses** | If it has a net unrealized built-in loss, losses it recognizes within 5 years (including depreciation on those assets) are limited like NOLs |
 
@@ -73,10 +106,38 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 > **Example:** Polar Inc. has \$2,000,000 of NOLs and is about to be acquired in a transaction that will be an ownership change. Its stock is worth \$5,000,000, and the long-term tax-exempt rate is 4%.
 >
 > 1. **Annual §382 limitation:** \$5,000,000 × 4% = **\$200,000**
-> 2. **Most the NOLs can save in a year:** 21% × \$200,000 = **\$42,000**
+> 2. **Most the NOLs can save in a normal year:** 21% × \$200,000 = **\$42,000**
 > 3. **Time to use them:** at least \$2,000,000 ÷ \$200,000 = 10 years
 >
 > So the buyer should value the NOLs at the present value of \$42,000 a year, far less than 21% of \$2,000,000.
+
+A second example follows the limit through two years and puts a price on the losses.
+
+> **Example:** Panda Industries has \$1,200,000 of NOLs from 2023 and 2024. Wren buys all of its stock from Otis at the end of 2026, when the stock is worth \$2,000,000 and the long-term tax-exempt rate is 4%, so the annual §382 limitation is **\$80,000**.
+>
+> | | 2027 | 2028 |
+> |---|---:|---:|
+> | Taxable income before the NOL deduction | \$60,000 | \$500,000 |
+> | 80% of taxable income | \$48,000 | \$400,000 |
+> | §382 limitation, with any unused amount from the year before | \$80,000 | \$112,000 |
+> | **NOL deduction** (the smaller) | **\$48,000** | **\$112,000** |
+> | Unused limitation that carries forward | \$32,000 | \$0 |
+>
+> At the end of 2028, \$1,200,000 - \$48,000 - \$112,000 = \$1,040,000 of the NOLs is still waiting.
+>
+> Otis asked for \$252,000 more, which is 21% of \$1,200,000. At \$80,000 a year, though, the NOLs save 21% × \$80,000 = \$16,800 a year for 15 years. To a buyer who wants an 8% return, 15 payments of \$16,800 are worth about **\$144,000** today, and only if Panda earns enough in every one of those years.
+
+```drawing
+id: FIG-TCP-01166
+# What $1,200,000 of old losses is worth to the buyer
+text: Two bars on one scale. At full value, 21% of Panda Industries' $1,200,000 of old losses is $252,000 of tax. Because only $80,000 a year gets past the Section 382 limit, the losses save $16,800 a year for 15 years, which is worth about $144,000 today at 8%.
+stack max=252000 What the seller asks for: 21% of the losses
+- gray 252000 $252,000
+stack max=252000 What $16,800 a year for 15 years is worth today, at 8%
+- green 144000 About $144,000
+```
+
+A built-in gain helps only if it is large for the corporation. A net unrealized built-in gain or loss counts only when it is more than the smaller of \$10,000,000 or 15% of the FMV of the corporation's assets, not counting cash (§382(h)(3)(B)). If Panda's assets are worth \$2,000,000, that is \$300,000. Suppose its only built-in gain is \$400,000 on land. If it sells the land in 2029, the limitation for that year rises from \$80,000 to \$480,000. With a \$100,000 built-in gain, the limitation would stay at \$80,000.
 
 <MultipleChoice id="MCQ-TCP-00537">
 
@@ -138,6 +199,8 @@ timeline 2018.5..2028.5
 - 2026.5 2026 or 2027 ;; A gain saves $31,500 of tax
 - 2028 2028 ;; Expired
 ```
+
+> **Example:** In 2026, Koala Inc. sells land it uses in its business at a \$50,000 gain. It has a capital loss carryforward of \$120,000 that expires at the end of the year, and in the last 5 years it deducted \$10,000 of net §1231 losses. The first \$10,000 of the gain is ordinary income, which the carryforward cannot touch. The other \$40,000 is long-term capital gain, so the carryforward offsets it and saves 21% × \$40,000 = **\$8,400**. Ordinary profit from Koala's customers would not use any of the loss.
 
 :::tip[Exam Tip]
 
@@ -409,6 +472,46 @@ stack max=5000000 Market-based: only State M's own customers count
 
 </MultipleChoice>
 
+#### Moving Work Into a New State {/* #moving-work-into-a-new-state */}
+
+Sending people to work in another state can create nexus there, and the change reaches the other states too. P.L. 86-272 protects a seller of goods only while asking for orders is all it does in the state. Repairing, installing, or training goes further, whether the people live in the state or only fly in, so the state can then tax the seller's income. Once it can, a throwback state stops counting the sales made there. To weigh a plan like this, compute every state's tax before and after the move, then set the difference against what the move saves.
+
+> **Example:** Bruin Washers Inc. sells washing machines to hotels and ships them all from State A, where it has its factory and head office. It has \$4,000,000 of business income and \$100,000 of interest on bonds it holds as an investment. Broken machines from State C are shipped back to State A for free repairs, which costs \$60,000 a year in freight. Bruin is thinking of moving its repair team to State C, where a visiting salesperson now only asks for orders.
+>
+> | | State A | State B | State C |
+> |---|---|---|---|
+> | Sales delivered there (total \$10,000,000) | \$2,000,000 | \$5,000,000 | \$3,000,000 |
+> | Formula | Sales only, with throwback | Sales, payroll, and property, equally weighted | Sales only |
+> | Tax rate | 5% | 6% | 8% |
+>
+> State B has \$400,000 of Bruin's \$2,000,000 payroll and a rented warehouse at \$50,000 a year, which counts as 8 × \$50,000 = \$400,000 of its \$8,000,000 property. State B's share is (50% + 20% + 5%) ÷ 3 = 25%, before and after the move. The interest is nonbusiness income, so all of it goes to State A, Bruin's commercial domicile.
+>
+> | | Today | After the move |
+> |---|---:|---:|
+> | State A's share of the business income | 50%, or \$2,000,000 | 20%, or \$800,000 |
+> | State A tax, with the interest | 5% × \$2,100,000 = \$105,000 | 5% × \$900,000 = \$45,000 |
+> | State B tax | 6% × \$1,000,000 = \$60,000 | \$60,000 |
+> | State C tax | \$0 | 8% × 30% × \$4,000,000 = \$96,000 |
+> | **Total state income tax** | **\$165,000** | **\$201,000** |
+>
+> The move costs \$36,000 a year in tax. As a check, only the \$1,200,000 of income from State C's sales moved, from a 5% state to an 8% state: \$1,200,000 × 3% = \$36,000. It saves \$60,000 of freight, so Bruin is **\$24,000** a year better off. The team's own payroll does not matter: States A and C count only sales, and State B's payroll stays the same.
+>
+> If State A had no throwback rule, no state would tax that \$1,200,000 today. The move would then cost the whole \$96,000, and Bruin would end up **\$36,000** worse off.
+
+```drawing
+id: FIG-TCP-01181
+# State C's gain is more than State A's loss
+text: Two bars on one scale, for Bruin Washers Inc.'s state income tax. Today, it is $165,000: $105,000 in State A and $60,000 in State B. After the move, it is $201,000: $45,000 in State A, $96,000 in State C, and $60,000 in State B.
+slide: tcp/10.2/after/4
+stack max=201 Today: $165,000
+- gray 105 $105,000 ;; State A
+- gray 60 $60,000 ;; State B
+stack max=201 After the move: $201,000
+- gray 45 $45,000 ;; State A
+- green 96 $96,000 ;; State C
+- gray 60 $60,000 ;; State B
+```
+
 ### Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
 
 <Picture name="entity-pays-state-tax" />
@@ -635,6 +738,10 @@ For tax years beginning after December 31, 2025, OBBBA allows a corporation to d
 
 > **Example:** Bear Co. has \$2,000,000 of taxable income (as computed for the charitable limit) every year, so its floor is \$20,000 and its cap is \$200,000. If it gives \$40,000 in each of two years, it deducts \$20,000 each year, a total of \$40,000, and the other \$40,000 is lost because the cap was never exceeded. If it gives the full \$80,000 in one year, it deducts \$60,000. Bunching adds \$20,000 of deductions and saves **\$4,200** (21% × \$20,000).
 
+The year of a gift can be chosen after the year has ended. An accrual-method corporation may deduct a gift in the year its board authorized it, even if the money goes out later, as long as it pays by the 15th day of the 4th month after year-end (April 15 for a calendar year). Without that election, the gift counts in the year it is paid. Do not mix this up with the date for year-end bonuses, which is a month earlier, March 15.
+
+> **Example:** On December 10, 2026, Bear Co.'s board authorizes a \$40,000 gift, which Bear pays on April 1, 2027. It plans another \$40,000 gift in December 2027. Bear can elect to deduct the first gift in 2026, or leave both in 2027 and lose only one year's floor. It can wait to decide until it files its 2026 return, when it knows its income for 2026. If it paid the first gift on May 1, it would have no choice: both would be 2027 gifts.
+
 <MultipleChoice id="MCQ-TCP-00550">
 
 Kodiak Corp. expects taxable income, as computed for the charitable contribution limits, of \$1,500,000 in both 2026 and 2027. It plans to give \$60,000 to charity, either \$30,000 in each year or all \$60,000 in 2026. It has no other contributions and no carryovers. How much less federal income tax will Kodiak pay for the two years combined if it gives all \$60,000 in 2026 rather than \$30,000 in each year?
@@ -772,7 +879,9 @@ A corporation whose income comes late in the year can base each installment on t
 | 3rd | First 6 months | × 12/6 | 75% |
 | 4th | First 9 months | × 12/9 | 100% |
 
-A corporation may elect other periods instead (2, 4, 7, and 10 months, or 3, 5, 8, and 11 months). Each installment is the lesser of the annualized amount or the regular 25% installment.
+The second installment uses the same 3 months as the first, because on June 15 the second quarter is not over yet. Only the share of the tax that is due goes up. Each installment is the lesser of the annualized amount or the regular 25% installment.
+
+A corporation may elect other periods instead: 2, 4, 7, and 10 months, or 3, 5, 8, and 11 months. It must choose by the due date of the first installment, and the choice holds for the whole year. The best set depends on when the income comes in. A tax preparation firm that has earned \$300,000 after 6 months and \$320,000 after 8 would annualize to \$600,000 for its September installment under the standard periods, but to only \$320,000 × 12/8 = \$480,000 under the 3, 5, 8, and 11 set, because the quiet summer counts too.
 
 > **Example:** Panda Industries earns most of its income in the second half of the year. Its taxable income is \$100,000 for the first 3 months, \$300,000 for the first 6 months, and \$600,000 for the first 9 months.
 >
@@ -877,7 +986,9 @@ stack max=168000 By the regular method, which is less: $156,000
 
 ### The Underpayment Penalty {/* #the-underpayment-penalty */}
 
-The penalty works like interest. It is computed on the amount by which each installment fell short, at the federal short-term rate plus 3 percentage points, from the installment's due date until the earlier of the date paid or the return's original due date.
+The penalty works like interest. It is computed on the amount by which each installment fell short, at the federal short-term rate plus 3 percentage points, from the installment's due date until the earlier of the date paid or the return's original due date. Paying the shortfall early therefore cuts the penalty, and no penalty applies when the tax for the year is less than \$500.
+
+> **Example:** On September 15, Grizzly Inc. pays \$20,000 less than its required installment. It finds the mistake and pays the \$20,000 on December 15, 91 days later. If the federal short-term rate is 4%, the penalty rate is 7%, and the penalty is \$20,000 × 7% × 91/365 = **\$349**.
 
 <MultipleChoice id="MCQ-TCP-00555">
 
@@ -928,6 +1039,15 @@ A shareholder who wants a current deduction for a loss should sell the property 
 :::
 
 Section 362(e)(2) applies when the property a shareholder contributes has a total basis above its total FMV. The corporation's basis in the loss property is reduced by that net built-in loss, while the shareholder's new stock still takes the property's full basis, so the loss survives once, in the stock. The shareholder and the corporation can instead elect to reduce the shareholder's stock basis to the property's FMV, which leaves the corporation the full carryover basis. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property.
+
+> **Example:** Marisol owns all of Polar Inc. and contributes a truck (FMV \$50,000, adjusted basis \$70,000), and nothing else, for more stock. Her \$20,000 loss is not recognized.
+>
+> | | Basis of her new stock | Polar's basis in the truck |
+> |---|---:|---:|
+> | General rule | \$70,000 | \$50,000 |
+> | If both of them elect | \$50,000 | \$70,000 |
+>
+> Either way, the \$20,000 loss is still there once, not twice. If she had contributed the truck together with land that had a larger built-in gain, the total basis would be below the total FMV, and §362(e)(2) would not apply.
 
 <MultipleChoice id="MCQ-TCP-00556">
 
@@ -997,6 +1117,35 @@ stack max=50000 The $40,000 loss, split the same way
 
 </MultipleChoice>
 
+#### Leasing Property Instead of Contributing It {/* #leasing-property-instead-of-contributing-it */}
+
+<Picture name="landlord" />
+
+Property that is likely to grow in value, land and buildings above all, is usually better kept out of a C corporation. Inside, the growth is taxed twice: to the corporation when it sells or distributes the property, and to the shareholder when the money comes out. A shareholder who keeps the property and leases it to the corporation is taxed on the growth once.
+
+> **Example:** Polar Inc. needs Marisol's land (basis \$80,000) for its trucks. She expects it to be sold for \$280,000 some years from now, and pays 20% on dividends and long-term capital gains.
+>
+> | The \$200,000 gain | She contributes the land | She keeps and leases it |
+> |---|---:|---:|
+> | Polar's tax at 21% | \$42,000 | \$0 |
+> | Marisol's tax at 20% | \$31,600 on a \$158,000 dividend | \$40,000 on the gain |
+> | **Both taxes** | **\$73,600** | **\$40,000** |
+>
+> Keeping the land saves **\$33,600**. The \$158,000 is what is left of the gain after Polar's tax.
+
+The rent helps too. Polar deducts it, so a fair rent of \$24,000 a year saves Polar 21% × \$24,000 = \$5,040, and only Marisol is taxed on it. A \$24,000 dividend would save Polar nothing. The lease should be in writing, at a fair market rent. Rent above that is a constructive dividend, which Marisol still reports and Polar cannot deduct.
+
+```drawing
+id: FIG-TCP-01184
+# Inside the corporation, the same gain is taxed twice
+text: Bars to compare the tax on a $200,000 gain on Marisol's land. If she contributes the land, Polar Inc. pays $42,000 and she pays $31,600, $73,600 in all. If she keeps it and leases it to Polar, she pays $40,000.
+stack max=73600 She contributes the land: $73,600
+- green 42000 $42,000 ;; Polar Inc.
+- gray 31600 $31,600 ;; Marisol
+stack max=73600 She keeps it and leases it: $40,000
+- gray 40000 $40,000 ;; Marisol
+```
+
 ### Distributing Property {/* #distributing-property */}
 
 A distribution of appreciated property is taxed twice: the corporation recognizes gain as if it sold the property, and the shareholder has a dividend equal to its FMV (to the extent of E&P).
@@ -1021,6 +1170,18 @@ cards
 - ![brick-shop] Polar pays $25,200 ;; 21% of its $120,000 gain
 - ![signing] Dana pays $71,400 ;; 23.8% of the $300,000 dividend
 ```
+
+> **Example:** Polar Inc. also has a truck worth \$36,000 with an adjusted basis of \$60,000, and Dana would like to have its value.
+>
+> | | Polar distributes the truck | Polar sells it and distributes the cash |
+> |---|---:|---:|
+> | Dana's dividend | \$36,000 | \$36,000 |
+> | Loss Polar deducts | \$0 | \$24,000 |
+> | Polar's tax saved at 21% | \$0 | **\$5,040** |
+>
+> The buyer cannot be Dana. She owns more than 50% of Polar, so a loss on a sale to her is disallowed (§267).
+
+Before any distribution of property, ask whether the shareholder needs to own it. If Dana only wants to use the land in the first example, she can rent it from Polar at a fair price, with no gain to Polar and no dividend to her. Using it for free, or for less than a fair rent, would be a constructive dividend of the difference.
 
 <MultipleChoice id="MCQ-TCP-00558">
 
@@ -1083,6 +1244,21 @@ stack max=100 After it, with an unrelated investor: a sale
 stack max=100 After it, with Alex's daughter: a dividend
 - green 100 100% ;; Counts as Alex's
 ```
+
+The case that settled how much the family counts was [*United States v. Davis*](https://www.law.cornell.edu/supremecourt/text/397/301), which the Supreme Court decided in 1970. Davis had paid \$25,000 for preferred stock in a company, and in 1963 the company bought it back for the same \$25,000. He reported a sale with no gain. But he owned 250 of the 1,000 shares of common stock, and his wife and two children owned the other 750, so he counted as owning all of it, both before and after the redemption. The Court held that the payment was a dividend. The business reason behind the buyback did not matter: a redemption is "not essentially equivalent to a dividend" only if it meaningfully reduces the shareholder's interest in the corporation, and his had not gone down at all.
+
+Because the main test turns on exact percentages, compute them before the buyback, when its size can still change. Divide by the shares that are left, not by the shares there were.
+
+> **Example:** Leo owns 600 of Koala Inc.'s 1,000 shares, and his sister owns 300. A sister's shares are not attributed to him, so he starts at 60% and has to end below 80% × 60% = 48%.
+>
+> | Koala Inc. redeems | Leo's shares after | Total shares after | Leo's share | Below 50% and 48%? |
+> |---|---:|---:|---:|---|
+> | 220 shares | 380 | 780 | 48.7% | No, it misses 48% |
+> | 240 shares | 360 | 760 | 47.4% | **Yes, a sale** |
+>
+> Twenty more shares make the redemption substantially disproportionate. At 220 shares, Leo could still argue that giving up control is a meaningful reduction, but that depends on the facts. If the 300 shares were his daughter's instead, neither size would pass.
+
+An owner who wants to leave a family corporation has to leave completely. To waive attribution for a complete termination, the shareholder may stay on only as a creditor, so the corporation can pay for the shares with a note. Shares that come by inheritance do not break the 10-year promise. The waiver is not available if shares moved between the shareholder and a family member within the 10 years before the redemption and avoiding tax was a principal purpose.
 
 Two more points matter for planning. A publicly traded corporation pays a **1% excise tax** on the value of stock it repurchases (§4501). And in a closely held corporation, a **buy-sell agreement** funded with corporate-owned life insurance has an estate tax cost: in *Connelly v. United States* (2024), the Supreme Court held that the insurance proceeds increase the value of the corporation's stock and are not offset by the corporation's obligation to redeem the deceased owner's shares. A cross-purchase agreement, in which the owners insure each other, avoids that result.
 

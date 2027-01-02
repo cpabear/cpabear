@@ -32,7 +32,7 @@ small Said in 2011, and quoted by // the U.S. Court of Appeals, Seventh Circuit
 # About __@ti3=yellow $53 million__ was stolen from Dixon
 svg h=520
 <trail y="330" stops="d1 230, d2 790, d3 1350" />
-<g data-at="d1"><picture name="government" x="230" y="290" width="300" height="270" /><text x="230" y="410" text-anchor="middle">The city's money</text><text class="ax" x="230" y="464" text-anchor="middle">Moved by false bills</text></g>
+<g data-at="d1"><picture name="government" x="230" y="290" width="300" height="270" /><text x="230" y="410" text-anchor="middle">The city's money</text><text class="ax" x="230" y="464" text-anchor="middle" hl="d1y">Since 1990, on false bills</text></g>
 <g data-at="d2"><picture name="bank" x="790" y="290" width="300" height="270" /><text x="790" y="410" text-anchor="middle" hl="d2b">A hidden account</text><text class="ax" x="790" y="464" text-anchor="middle">In the city's name</text></g>
 <g data-at="d3"><picture name="horses" x="1350" y="290" width="300" height="270" /><text x="1350" y="410" text-anchor="middle" hl="d3b">More than 400 horses</text><text class="ax" x="1350" y="464" text-anchor="middle">And one person's own life</text></g>
 --- @end1
@@ -40,7 +40,7 @@ svg h=520
 [left 38]
 image wrong-statement 1:1 w=480
 [right]
-big About 21 years later
+big __@yrs About 21 years later__
 list plain
 - @vac The comptroller took // __@vac+0.8 a long vacation__
 - @may The mayor got to see // __@may2 a statement for that account__
@@ -48,7 +48,7 @@ text @sop "The scheme was not particularly // __@sop2=line sophisticated__."
 small The vacation: CBS News Chicago, 2012. The quotation: // U.S. Court of Appeals, Seventh Circuit, 2013
 ```
 
-Segregation of duties means that you split a job between people, [one] so that one person does part of it, [two] and somebody else does the rest. That way, no one person can [ti1] take something and hide it, too. [dx] Here's what happens without it. Dixon is a small city in Illinois, and it trusted [ti2] one person, [cmp] its {comptroller|controller}, with the city's money. In 2011, a city commissioner said that the {comptroller|controller} [quo] "looks after [quo2] every tax dollar," the way that you'd look after your own. [acc] And that was truer than anybody knew. [d1] Since 1990, the city's money had been going, on false bills, [d2] into an account in the city's name that [d2b] only the {comptroller|controller} controlled. [d3] It paid for that person's own life, and for [d3b] more than 400 horses. In all, about [ti3] $53 million was stolen. [end1] And then it came out by accident. [vac] The {comptroller|controller} went on a long vacation, [ti4] somebody else did the job, [may] and a [may2] bank statement for that account reached the mayor. A court said later that the scheme [sop] was [sop2] "not particularly sophisticated." [title] In this video, we'll look at [arc] the three jobs to keep apart. Then we'll go into [office] a small office, find who has too much power, [take] see what that person could do, [move] and fix it without hiring anybody. We'll do the same for [buy] what the company buys. And at the end, we'll look at [small] very small companies, [timing] at controls that work before or after, [kinds] and at the other kinds of controls.
+Segregation of duties means that you split a job between people, [one] so that one person does part of it, [two] and somebody else does the rest. That way, no one person can [ti1] take something and hide it, too. [dx] Here's what happens without it. Dixon is a small city in Illinois, and it trusted [ti2] one person, [cmp] its {comptroller|controller}, with the city's money. In 2011, a city commissioner said that the {comptroller|controller} [quo] "looks after [quo2] every tax dollar," the way that you'd look after your own. [acc] But nobody else was looking at what really happened to them. [d1] Since [d1y] 1990, the city's money had been going, on false bills, [d2] into an account in the city's name that [d2b] only the {comptroller|controller} controlled. [d3] It paid for that person's own life, and for [d3b] more than 400 horses. In all, about [ti3] $53 million was stolen. [end1] Then, [yrs] about 21 years later, it came out by accident. [vac] The {comptroller|controller} went on a long vacation, [ti4] somebody else did the job, [may] and a [may2] bank statement for that account reached the mayor. A court said later that the scheme [sop] was [sop2] "not particularly sophisticated." [title] In this video, we'll look at [arc] the three jobs to keep apart. Then we'll go into [office] a small office, find who has too much power, [take] see what that person could do, [move] and fix it without hiring anybody. We'll do the same for [buy] what the company buys. And at the end, we'll look at [small] very small companies, [timing] at controls that work before or after, [kinds] and at the other kinds of controls.
 
 ## Three jobs to keep apart (arc)
 
@@ -119,10 +119,10 @@ list plain
 - @cl So Otter Camps __@cl2 will complain__
 --- @lap
 # Hide it with __@ti2 the next customer's check__
-table A check comes in from | Fern records it for
-- @l1 Otter Camps, on Monday | @l1b __@l1b+0.2=yellow Nobody__
-- @l2 Sloth Lodge, on Thursday | @l2b Otter Camps
-- @l3 A third customer, next week | @l3b Sloth Lodge
+table A check comes in | Fern records it for
+- @l1 $900 from Otter Camps, Monday | @l1b __@l1b+0.2=yellow Nobody__
+- @l2 $900 from Sloth Lodge, Thursday | @l2b __@l2b+0.5 Otter Camps__
+- @l3 A third customer's, next week | @l3b __@l3b+0.6 Sloth Lodge__
 note @lp __@lp1* Lapping__ ;; Each new check __@lp2 covers for the one before it__
 --- @rec
 # Or hide it in __@ti3 the bank reconciliation__
@@ -146,7 +146,7 @@ list plain
 text @one1 One job in other hands, and // __@one2* one way to hide is gone__
 ```
 
-Say that Otter Camps mails in a check for $900, [ti1] and [kp] Fern keeps it. Taking it was easy. But [ow] in the records, [ow2] Otter Camps still owes the money. It'll get another bill, [cl] and [cl2] it'll complain. So Fern has to hide it, and there are three ways to try. [lap] One is [ti2] the next customer's check. [l1] The check from Otter Camps [l1b] is never recorded. [l2] On Thursday, Sloth Lodge pays $900, [l2b] and Fern records that one for Otter Camps. [l3] Next week, a third customer's check [l3b] covers for Sloth Lodge. That's called [lp] [lp1] lapping, and it only works if [lp2] it never stops. [rec] A second way is [ti3] the bank reconciliation. This time, Fern records the payment, so Otter Camps is happy. [r1] But the bank has $41,100, [r3] and the books say $42,000. [r2] So Fern adds a deposit in transit, as if [r2b] $900 were on its way to the bank. [fr] Nobody else reads this page, [nv] so nobody sees that it never arrives. [wo] And the third way is to say that Otter Camps [ti4] won't ever pay. But for that, [ask] Fern has to ask Ruby, [rc] and Ruby can pick up the phone. [one1] So look at that. One job was in other hands, and [one2] one way to hide it was gone.
+Say that Otter Camps mails in a check for $900, [ti1] and [kp] Fern keeps it. Taking it was easy. But [ow] in the records, [ow2] Otter Camps still owes the money. It'll get another bill, [cl] and [cl2] it'll complain. So Fern has to hide it, and there are three ways to try. [lap] One is [ti2] the next customer's check. [l1] The check from Otter Camps [l1b] is never recorded. [l2] On Thursday, Sloth Lodge pays $900, [l2b] and Fern records that one for Otter Camps. [l3] Next week, a third customer's check [l3b] is recorded for Sloth Lodge. That's called [lp] [lp1] lapping. Each new check [lp2] covers for the one before it, so Fern can never stop. [rec] A second way is [ti3] the bank reconciliation. This time, Fern records the payment, so Otter Camps is happy. [r1] But the bank has $41,100, [r3] and the books say $42,000. [r2] So Fern adds a deposit in transit, as if [r2b] $900 were on its way to the bank. [fr] Nobody else reads this page, [nv] so nobody sees that it never arrives. [wo] And the third way is to say that Otter Camps [ti4] won't ever pay. But for that, [ask] Fern has to ask Ruby, [rc] and Ruby can pick up the phone. [one1] So look at that. One job was in other hands, and [one2] one way to hide it was gone.
 
 ## Move two jobs, and hire nobody (move)
 
@@ -236,7 +236,7 @@ list plain
 # And Otis could __@ti3=yellow pay a false bill__
 [left 54]
 doc Birch Paint Supply ;; Bill to Kodiak Canoe Co.
-- @o1 Varnish, 12 cans | $600
+- @o1 Varnish, 12 cans | @o1 __@o1b $600__
 - @o2 Ordered by | [q:Nobody]
 - @o3 Recorded by | __@o3+0.4=yellow Otis__
 - @o4 Paid by | __@o4+0.4=yellow Otis__
@@ -270,7 +270,7 @@ svg h=606
 text @tri Before Ruby signs: __@tr1 an order__, __@tr2 the goods__, and __@tr3 a bill__
 ```
 
-Now do the same for [ti1] what the company buys. [b1] Walt approves the orders, [b2] and also receives the goods. [b3] Otis records the bills, [b4] and signs the payments. Who has too much power now? [bw] Walt does, [bo] and so does Otis. [wm] Walt could order a boat motor that nobody needs, for $2,400. [w1] Walt approves the order, [w2] signs that it came, [ti2] and takes it home. [w3] And the company pays for it. [om] [o1] Otis could make up a bill for varnish. [o2] Nobody ordered it, and it never came. [o3] But Otis records it, [o4] and Otis [ti3] pays it, [o5] and nobody else ever sees it. [fx] So we [ti4] move two jobs again. [n1] Fern approves the orders, [n2] and Ruby signs the payments. [tri] And before Ruby signs, three papers have to match: [tr1] the order from Fern, [tr2] a note from Walt that the goods came, [tr3] and the bill that Otis recorded. So now, Otis would need help to get a false bill paid.
+Now do the same for [ti1] what the company buys. [b1] Walt approves the orders, [b2] and also receives the goods. [b3] Otis records the bills, [b4] and signs the payments. Who has too much power now? [bw] Walt does, [bo] and so does Otis. [wm] Walt could order a boat motor that nobody needs, for $2,400. [w1] Walt approves the order, [w2] signs that it came, [ti2] and takes it home. [w3] And the company pays for it. [om] And Otis could make up a bill. [o1] Say that it's [o1b] $600, for varnish. [o2] Nobody ordered any, and none ever came. [o3] But Otis records it, [o4] and Otis [ti3] pays it, [o5] and nobody else ever sees it. [fx] So we [ti4] move two jobs again. [n1] Fern approves the orders, [n2] and Ruby signs the payments. [tri] And before Ruby signs, three papers have to match: [tr1] the order from Fern, [tr2] a note from Walt that the goods came, [tr3] and the bill that Otis recorded. So now, Otis would need help to get a false bill paid.
 
 ## When there are only two people (small)
 
@@ -310,7 +310,8 @@ svg h=490
 <g data-at="t2"><text x="1080" y="60" font-weight="500" hl="t2+0.4">Detective</text><text class="ax" x="1080" y="116">Finds it</text></g>
 <g data-at="e1"><circle cx="170" cy="270" r="10" fill="var(--green)" /><text x="170" y="420" text-anchor="middle">The system blocks</text><text x="170" y="474" text-anchor="middle">an unknown supplier</text></g>
 <g data-at="e1b"><circle cx="530" cy="270" r="10" fill="var(--green)" /><text x="530" y="420" text-anchor="middle">Jobs are</text><text x="530" y="474" text-anchor="middle" hl="e1b+0.3">kept apart</text></g>
-<g data-at="e2"><circle cx="1250" cy="270" r="10" fill="var(--green)" /><text x="1250" y="420" text-anchor="middle">Walt reconciles</text><text x="1250" y="474" text-anchor="middle">the bank each month</text></g>
+<g data-at="e2"><circle cx="1020" cy="270" r="10" fill="var(--green)" /><text x="1020" y="420" text-anchor="middle">Walt reconciles</text><text x="1020" y="474" text-anchor="middle">the bank each month</text></g>
+<g data-at="e3"><circle cx="1400" cy="270" r="10" fill="var(--green)" /><text x="1400" y="420" text-anchor="middle">Ruby reads each</text><text x="1400" y="474" text-anchor="middle" hl="e3b">change to the list</text></g>
 --- @same
 # The same review can be __@ti3 either one__
 table Ruby reads the payments | Which kind?
@@ -320,7 +321,7 @@ text @mix A company needs a __@mix2 mix of the two__
 text @act And finding something helps only if __@act2 somebody fixes it__
 ```
 
-The exam also asks when a control works. [t1] A preventive control stops the mistake [ti1] before it happens. [e1] Say that the system won't pay a supplier that isn't on the company's list. [e1b] Keeping jobs apart is preventive, too. [t2] A detective control finds it [ti2] after. [e2] That's Walt, with the bank reconciliation. [same] But be careful, because [ti3] one review can be either. [u1] If Ruby reads the payments before they go out, that's [u1b] preventive. [u2] If Ruby reads the same list a month later, it's [u2b] detective. Look at the time, and not at the name. [mix] A company needs [mix2] both, some done by people, and some by a computer. [act] And finding a mistake only helps if [act2] somebody fixes it.
+The exam also asks when a control works. [t1] A preventive control stops the mistake [ti1] before it happens. [e1] Say that the system won't pay a supplier that isn't on the company's list. [e1b] Keeping jobs apart is preventive, too. [t2] A detective control finds it [ti2] after. [e2] That's Walt, with the bank reconciliation. [e3] And every month, Ruby reads a report of [e3b] each change to that list of suppliers, and asks about any that looks wrong. [same] But be careful, because [ti3] one review can be either. [u1] If Ruby reads the payments before they go out, that's [u1b] preventive. [u2] If Ruby reads the same list a month later, it's [u2b] detective. Look at the time, and not at the name. [mix] A company needs [mix2] both, some done by people, and some by a computer. [act] And finding a mistake only helps if [act2] somebody fixes it.
 
 ## The other kinds of controls (kinds)
 

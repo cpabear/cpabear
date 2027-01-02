@@ -27,22 +27,29 @@ image car-repair 1:1 w=420
 [right]
 columns h=300 $
 - (legend) green Warranties and recalls, in billions
-- @f24 End of 2024 | 14.0
+- @f24 End of 2024 | ((@f24b=black $14.0))
 - @f25 End of 2025 | ((@f25b $17.2))
 text @net After __@net2 what suppliers will pay back__
 small @ford Ford Motor Company, Form 10-K for 2025
 --- @pwc
 # Its auditor says that it was __@ok2* hard to test__
 logo ford | @pwc pwc
+[left 34]
+image audit 1:1 w=420
+[right]
 big "...__@q1=line a high degree of auditor judgment,__ // __@q2=line subjectivity, and effort__..."
-list plain
-- @did How often cars come back, __@di2 next to Ford's history__
-- @did2 What each repair costs, __@di3 next to Ford's history__
-- @sp The model, with __@sp2 specialists__
-small @pwc Ford Motor Company, Form 10-K for 2025, report of the independent auditor. // It is about the part for the United States, which is most of the $17.2 billion.
+text @rig It did __@rig2=yellow not__ say that the number was wrong
+small @pwc Form 10-K for 2025, the auditor's report on the part for // the United States, which is most of the $17.2 billion
+--- @did
+# So what did __@ti3 the auditor do__?
+logo ford | pwc
+cards h=230
+- @did ![car-repair] How often cars come back ;; Next to __@di2 Ford's history__
+- @did2 ![receipts] What a repair costs ;; Next to __@di3 Ford's history__
+- @sp ![own-number] The model ;; With __@sp2* specialists__
 ```
 
-An accounting estimate is [what] a number that [wh1] nobody can look up yet, because it often depends on [wh2] things that [wh3] haven't happened. [why] And the auditor still has to say if it's [wh4] reasonable. [ford] Take Ford. When it sells a car, it has to guess what the repairs will cost. [f24] At the end of 2024, its guess for warranties and recalls was $14 billion. [f25] A year later, it was [f25b] more than $17 billion, [net] and that's after [net2] what its suppliers will pay back. [pwc] Its auditor, PwC, said that testing this took, quote, [q1] "a high degree of auditor judgment, [q2] subjectivity, and effort." It didn't say that the number was wrong. It said that it was [ok2] hard. [did] So it compared how often cars come back [di2] with Ford's own history, [did2] and what the repairs cost, [di3] too. [sp] And it had [sp2] specialists look at the model. [title] In this video, we'll see [risk back] what makes a guess risky, and [events limits] [theirs ours] test one guess in three ways. Then we'll [together] put them side by side, and see [hard] what a riskier guess needs.
+An accounting estimate is [what] a number that [wh1] nobody can look up yet, because it often depends on [wh2] things that [wh3] haven't happened. [why] And the auditor still has to say if it's [wh4] reasonable. [ford] Take Ford. When it sells a car, it has to guess what the repairs will cost. [f24] At the end of 2024, its guess for warranties and recalls was [f24b] $14 billion. [f25] A year later, it was [f25b] $17.2 billion, [net] and that's after [net2] what its suppliers will pay back. [pwc] Its auditor, PwC, said that testing this took, quote, [q1] "a high degree of auditor judgment, [q2] subjectivity, and effort." It said that the work was [ok2] hard. [rig] It [rig2] didn't say that the number was wrong. [did] So what did [ti3] the auditor do? It compared how often cars come back [di2] with Ford's own history, [did2] and it did the same with what a repair [di3] costs. [sp] And it had [sp2] specialists look at the model. [title] In this video, we'll see [risk back] what makes a guess risky, and [events limits] [theirs ours] test one guess in three ways. Then we'll [together] put them side by side, and see [hard] what a riskier guess needs.
 
 ## How risky is this guess? (risk)
 
@@ -80,12 +87,13 @@ Bear Co. makes patio heaters, [b1] and 100,000 of them are out there, under a on
 
 ```screen
 # How did __@ti1 the old guesses__ turn out?
-columns h=440 $
+columns h=400 $
 - (legend) gray What Bear Co. guessed
 - (legend) green What it cost
-- @y1 Year 1 | 430,000 | 445,000
+- @y1 Year 1 | ((@y1a=black 430,000)) | ((@y1b 445,000))
 - @y2 Year 2 | 460,000 | 450,000
 - @y3 Year 3 | 480,000 | 490,000
+text @rr It is called __@rr2* a retrospective review__
 --- @two
 # Not to __@tw0=yellow blame anybody__
 cards h=230
@@ -93,13 +101,13 @@ cards h=230
 - @g2 ![seesaw] Does it always lean one way? ;; __@g2b* Low, high, low__
 ```
 
-Before we test this year's guess, we look back at [ti1] the old ones. That's a retrospective review. [y1] In Year 1, Bear guessed $430,000, and the repairs cost $445,000. [y2] In Year 2, it guessed a little too much, [y3] and in Year 3, a little too little. [two] This isn't to [tw0] blame anybody. We want to know two things. [g1] Is Bear good at this? It's always been [g1b] within 4%. [g2] And does it always miss the same way? [g2b] It doesn't. If it did, that could be a sign of bias.
+Before we test this year's guess, we look back at [ti1] the old ones. [rr] That's called [rr2] a retrospective review. [y1] In Year 1, Bear guessed [y1a] $430,000, and the repairs cost [y1b] $445,000. [y2] In Year 2, it guessed a little too much, [y3] and in Year 3, a little too little. [two] This isn't to [tw0] blame anybody. We want to know two things. [g1] Is Bear good at this? It's always been [g1b] within 4%. [g2] And does it always miss the same way? [g2b] It doesn't. If it did, that could be a sign of bias.
 
 ## The first way: wait and see (events)
 
 ```screen
 # __@ti0 Three ways__ to test a guess
-cards h=190
+cards h=230
 - @v1 ![heater-repair] __@v1b* See what happened__
 - @v2 ![heater-parts] __@v2b* Check their work__
 - @v3 ![own-number] __@v3b* Make our own number__
@@ -148,7 +156,7 @@ table What happened later | Does it help?
 - @a3 Two months of a five-year warranty | @a3b __@a3c=yellow Very little__
 - @a4 The price of some shares falls | @a4b __@a4c=yellow No__
 --- @cust
-# A customer __@ti2 goes bankrupt in February__
+# A customer that owes __@ow $80,000__ __@ti2 goes bankrupt__
 buckets h=190
 - @k1 ![burned] A fire in January
   - @k1a It was __@k1b* paying on time__
@@ -159,7 +167,7 @@ buckets h=190
   - @k2c The guess at year-end __@k2d=yellow was too low__
 ```
 
-But what happens later only helps if it tells you about [ti1] December 31. [a1] Say that some old goods were written down to $8, and they sell in January for $9. [a1b] [a1c] That helps. [a2] So does [a2b] [a2c] a lawsuit that's settled before our report. [a3] With a five-year warranty, two months of claims [a3b] tell you [a3c] very little. [a4] And if you own shares at fair value, and the price falls in February, [a4b] that [a4c] doesn't help at all. It's a new price, on a new day. [cust] Now change one fact. A customer that owes Bear $80,000 [ti2] goes bankrupt in February. Was the allowance too low at year-end? [k1] Say that a fire destroyed its only plant in January, [k1a] and until then, it was [k1b] paying on time. [k1c] Then the guess at year-end [k1d] was fine. The fire is new, [k1e] though Bear [k1f] may have to tell readers about it. [k2] But if the customer had been sliding all year, [k2a] it was [k2b] already failing at December 31, [k2c] and the allowance [k2d] was too low.
+But what happens later only helps if it tells you about [ti1] December 31. [a1] Say that some old goods were written down to $8, and they sell in January for $9. [a1b] [a1c] That helps. [a2] So does [a2b] [a2c] a lawsuit that's settled before our report. [a3] With a five-year warranty, two months of claims [a3b] tell you [a3c] very little. [a4] And if you own shares at fair value, and the price falls in February, [a4b] that [a4c] doesn't help at all. It's a new price, on a new day. [cust] Now change one fact. A customer that owes Bear [ow] $80,000 [ti2] goes bankrupt in February. Was the allowance too low at year-end? [k1] Say that a fire destroyed its only plant in January, [k1a] and until then, it was [k1b] paying on time. [k1c] Then the guess at year-end [k1d] was fine. The fire is new, [k1e] though Bear [k1f] may have to tell readers about it. [k2] But if the customer had been sliding all year, [k2a] it was [k2b] already failing at December 31, [k2c] and the allowance [k2d] was too low.
 
 ## The second way: check the work (theirs)
 
@@ -272,12 +280,12 @@ image review-talk 1:1 w=500
 big The auditor of Miller Energy
 list plain
 - @kp1 The SEC found that the values were // __@kp2=line "grossly overstated"__
-- @kp3 KPMG settled in 2017, __@kp4 without // admitting or denying__ the findings
+- @kp3 KPMG paid __@kp5 more than $6.2 million__ // to settle, __@kp4 without admitting or denying__ it
 text @les So __@les2* get an answer__ before you agree
 small @kp SEC, press release 2017-142, August 15, 2017
 ```
 
-So do the three [ti1] agree? [g0] Bear says $500,000. [g1] The claims are heading for [g1b] $512,500. [g2] When we took Bear's number apart, [g2b] the pieces held up. [g3] And our own range has Bear's number inside it. [con] We don't say that Bear's number is [ti2] right, because nobody can know that yet. We say that it's [ti3] reasonable, [e0] so we agree with [e0b] the $500,000. [e1] And we didn't have to do all three. One [e1b] can be enough. [e2] When there's more risk, we'd often use [e2b] more than one. [mil] But what if the evidence [ti4] disagrees? Miller Energy bought some oil and gas properties [ml1] for [ml1b] less than $5 million, and then reported them [ml2] at [ml2b] about half a billion. [kp] Its auditor, {KPMG|K P M G}, signed off. [kp1] The SEC found that the values were, quote, [kp2] "grossly overstated." [kp3] In 2017, {KPMG|K P M G} paid more than $6 million to settle, [kp4] without admitting or denying the findings. A bargain can happen. But when the price [ti5] doesn't fit the guess, [les] [les2] get an answer before you agree.
+So do the three [ti1] agree? [g0] Bear says $500,000. [g1] The claims are heading for [g1b] $512,500. [g2] When we took Bear's number apart, [g2b] the pieces held up. [g3] And our own range has Bear's number inside it. [con] We don't say that Bear's number is [ti2] right, because nobody can know that yet. We say that it's [ti3] reasonable, [e0] so we agree with [e0b] the $500,000. [e1] And we didn't have to do all three. One [e1b] can be enough. [e2] When there's more risk, we'd often use [e2b] more than one. [mil] But what if the evidence [ti4] disagrees? Miller Energy bought some oil and gas properties [ml1] for [ml1b] less than $5 million, and then reported them [ml2] at [ml2b] about half a billion. [kp] Its auditor, {KPMG|K P M G}, signed off. [kp1] The SEC found that the values were, quote, [kp2] "grossly overstated." [kp3] In 2017, {KPMG|K P M G} paid [kp5] more than $6.2 million to settle, [kp4] without admitting or denying the findings. A bargain can happen. But when the price [ti5] doesn't fit the guess, [les] [les2] get an answer before you agree.
 
 ## What a riskier guess needs (hard)
 

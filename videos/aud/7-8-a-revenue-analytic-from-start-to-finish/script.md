@@ -5,77 +5,42 @@ subtitle: Plan it, get the data, run it, and follow up what stands out
 bear: idea
 voice: Boyd
 spoken: shine
-strip: Plan | Prepare | Validate | Perform | Evaluate
 links: Audit Data Analytics: the chapter, practice questions, and simulations
 ---
 
-## One analytic across every single sale (hook)
+## Every sale, not a sample (hook)
 
 ```screen
-# An ADA tests __@ti1 the entire population__
+# How do you check __@h0 32,000 sales__?
+cards h=250
+- @h1 ![sample-selection-jar] A sample ;; A small part of the sales
+- @h2 ![dashboard-inspector] __@h2b* An audit data analytic (ADA)__ ;; @h3 Software goes through // __@h3b every sale__
+--- @gz
+# The company is __@gz0 Grizzly Inc.__
 [left 38]
-image dashboard-inspector 1:1 w=490
+image exercise-bike 1:1 w=480
 [right]
-big @ad Audit data analytics (ADAs)
+big @g0 It sells __@g0b exercise bikes__ to gyms and hotels
 list plain
-- @a1 Analyze __@a1b* 100% of transactions__ // instead of a small sample
-- @a2 Spot __@a2b patterns and anomalies__ // across every invoice
-- @a3 Focus audit effort on // __@a3b* what stands out__
---- @five
-# The AICPA ADA process has __@ti2 five steps__
-table Step | What the team decides
-- @s1 1. __@s1b Plan__ | Objective, population, technique, notable items
-- @s2 2. __@s2b Access and prepare__ | Extract, clean, and format the data
-- @s3 3. __@s3b* Relevance and reliability__ | Prove data complete and accurate first
-- @s4 4. __@s4b Perform__ | Run the analytic on the full file
-- @s5 5. __@s5b Evaluate and conclude__ | Investigate flags and judge the population
---- @grz
-# Meet __@ti3 Grizzly Manufacturing Inc.__ in Year 2
-[left 38]
-image factory 1:1 w=480
-[right]
-big Year 2 revenue: __@g1 $48 million__
-list plain
-- @g2 __@g2b 32,000__ sales transactions // across the year
-- @g3 Tolerable misstatement: // __@g3b* $500,000__
-- @g4 High risk: year-end // __@g4b* occurrence and cutoff__
+- @g1 Revenue in Year 2: __@g1b $48 million__
+- @g2 Tolerable misstatement: __@g2b* $500,000__ ;; @g3 The largest error the auditor can accept in revenue
+--- @fi
+# An ADA has __@fi1 five steps__
+list numbers
+- @s1 __@s1b Plan__ the analytic
+- @s2 __@s2b Access and prepare__ the data
+- @s3 Consider the data's __@s3b relevance and reliability__
+- @s4 __@s4b Perform__ the analytic
+- @s5 __@s5b Evaluate__ the results and conclude
 ```
 
-For decades, auditors tested small samples because checking every sale was impossible. [ad] [ti1] Audit data analytics, or {ADAs|A D A's}, change that: [a1] we analyze [a1b] 100% of transactions, [a2] spot [a2b] patterns and anomalies, [a3] and aim testing straight at [a3b] what stands out. [five] Still, an {ADA|A D A} only becomes audit evidence when you follow the American Institute of CPAs, or AICPA, [ti2] five-step process in order: [s1] [s1b] plan it, [s2] [s2b] access and prepare, [s3] test [s3b] relevance and reliability first, [s4] [s4b] perform it, [s5] and [s5b] evaluate and conclude. [grz] We will run all five steps on [ti3] Grizzly Manufacturing Inc. in Year 2: [g1] $48 million of revenue [g2] across [g2b] 32,000 sales, [g3] [g3b] $500,000 tolerable misstatement, [g4] and high year-end [g4b] occurrence and cutoff risk. [title] Next, we walk through [plan] planning, [prep] preparing the data, [rel] validating reliability, [run] full-population matching, [follow] notable items versus the rest, [finish] and closing the file.
+A company made [h0] 32,000 sales this year. How does an auditor check them? [h1] One way is to pick a small sample. [h2] Another is [h2b] an audit data analytic, or {ADA|A D A}. [h3] Software goes through [h3b] every single sale, and points out the odd ones. [gz] Our company is [gz0] Grizzly Inc. [g0] It makes [g0b] exercise bikes, and sells them to gyms and hotels. [g1] In Year 2, its revenue was [g1b] $48 million. [g2] The auditor's tolerable misstatement is [g2b] $500,000. [g3] That's the largest error the auditor can accept in revenue. [fi] An {ADA|A D A} has [fi1] five steps. [s1] You [s1b] plan it. [s2] You [s2b] access and prepare the data. [s3] You ask if the data are [s3b] relevant and reliable. [s4] You [s4b] perform the analytic. [s5] And you [s5b] evaluate the results, and conclude. [title] In this video, we'll do all five. First, we'll [look] look for what could be wrong with Grizzly's sales. Then we'll [plan] plan a test, [prep] get the data, [rel] check them, and [run] run it. After that, we'll [judge] decide what the results mean, and [after] what else they lead to.
 
-## Step 1: plan, describe, and diagnose (plan)
+## Where could the sales be wrong? (look)
 
 ```screen
-strip 1
-strip done 1 @p1 Plan
-# Never start with data: __@ti1 plan first__
-[left 38]
-image exhibits 1:1 w=480
-[right]
-list numbers
-- @p1 __@p1b* Objective__ ;; Test occurrence and cutoff of Year 2 revenue
-- @p2 __@p2b Population__ ;; All 32,000 Year 2 sales invoices ($48 million)
-text @p0 Pulling tables before setting an objective // yields __@p0b=yellow noise, not evidence__
---- @p3
-# Choose the __@ti2 technique and notable items__ up front
-[left 38]
-image checklist 1:1 w=480
-[right]
-list plain
-- @p3a __@p3b Technique__ ;; Monthly trend plus invoice-to-shipment match
-- @p4a __@p4b* Notable items__ ;; Missing ship dates or Year 3 shipments
-- @p5a __@p5b Discipline__ ;; Set clear rules before looking at results
---- @typ
-# Four types of ADAs, and __@ti6 where we start__
-table ADA type | Question it answers
-- @ty1 __@ty1b Descriptive__ | What happened? (Monthly revenue totals)
-- @ty2 __@ty2b Diagnostic__ | Why did it happen? (Drill into December)
-- @ty3 Predictive | What might happen next? (Forecasts)
-- @ty4 Prescriptive | What action should we take?
-text @ty5 Risk assessment starts with __@ty5b* descriptive and diagnostic__ views
---- @mon
-# Descriptive view: December is __@ti3=yellow 35% above average__
-columns h=340 $M
+# Something happened __@lo0=yellow in December__
+columns h=400 $
 - @m1 gray Jan | 3.8
 - @m2 gray Feb | 3.7
 - @m3 gray Mar | 3.9
@@ -87,295 +52,279 @@ columns h=340 $M
 - @m9 gray Sep | 4.0
 - @m10 gray Oct | 3.9
 - @m11 gray Nov | 3.9
-- @m12 green Dec | 5.4
-text @ma Monthly average: __@mab $4.0 million__ // December: __@mac=yellow* $5.4 million__ (+$1.4 million)
---- @d1
-# Diagnostic drill-down: __@ti4 the December spike__
+- @m12 green Dec | ((@m12b 5.4))
+small Revenue by month, in millions
+text @ty __@ty1* Descriptive analytics__: what happened?
+--- @wh
+# So __@wh0 what is behind__ December?
+eq @w1 $5.4 million | @w2 - $4.0 million | @w3 = ((@w3+0.3 $1.4 million)) | @w4  (35% more)
+stack max=1400000 Above an average month
+- @w5 green 840000 __@w5b $840,000__ ;; 60%: five large orders, in the last week
+- @w6 gray 560000 __@w6b $560,000__ ;; Everything else
+text @w7 __@w7b* Diagnostic analytics__: why did it happen?
+--- @ri
+# The last week brings __@ri0 two risks__
+buckets h=220
+- @r1 ![fake-receipt] __@r1b Occurrence__
+  - @r1c Did the sale __@r1d really happen__?
+- @r2 ![calendar] __@r2b* Cutoff__
+  - @r2c Is it recorded __@r2d in the right year__?
+--- @cu
+# One customer __@cu0 stands out__, too
 [left 38]
-image channel-stuffing-crates 1:1 w=480
+image gym-weights 1:1 w=480
 [right]
-big @d1a +$1.4 million above average
+big @c1 A chain of gyms is __@c1b 22% of revenue__
 list plain
-- @d1b 60% (__@d1c $840,000__) came from // 5 large last-week orders
-- @d1d Points straight to year-end // __@d1e* cutoff risk__
-- @d1f Could be real demand, or // __@d1g=yellow early Year 3 sales__
---- @d2
-# Diagnostic drill-down: __@ti5 customer concentration__
-[left 38]
-image invoice 1:1 w=480
-[right]
-big @d2a Kodiak Builders Inc.: 22% of sales
-list plain
-- @d2b __@d2c $10.56 million__ of revenue // comes from a single customer
-- @d2d Raises __@d2e* valuation (collectibility)__ // risk on year-end receivables
-- @d2f Diagnostic views ask __@d2g why__, // guiding deeper audit tests
+- @c2 If it cannot pay, // there is __@c2b a large loss__
+- @c3 That is a __@c3b* valuation__ risk, // in accounts receivable
 ```
 
-Step 1 is where analytics fail most often: [ti1] plan before pulling a single table. [p1] State the [p1b] objective: testing occurrence and cutoff of Year 2 revenue. [p2] Define the [p2b] population: all 32,000 Year 2 sales invoices totaling $48 million. [p0] Exploring raw tables without an objective produces [p0b] noise, not evidence. [p3] Next, lock in the [ti2] technique and notable items. [p3a] Our [p3b] technique pairs monthly trends with full-population invoice-to-shipment matching. [p4a] We define [p4b] notable items up front: Year 2 invoices with no shipment, or shipped in Year 3, [p5a] enforcing [p5b] audit discipline before viewing results. [typ] Notice the four types of {ADAs|A D A's} and [ti6] where auditors usually start. [ty1] [ty1b] Descriptive analytics ask what happened. [ty2] [ty2b] Diagnostic analytics ask why. [ty3] Predictive analytics forecast outcomes, [ty4] and prescriptive analytics recommend actions. [ty5] Risk assessment starts with [ty5b] descriptive and diagnostic views. [mon] First, a descriptive analytic shows what happened across all 12 months. [m1] [m2] [m3] [m4] [m5] [m6] [m7] [m8] [m9] [m10] [m11] January through November hug [ma] [mab] the $4 million monthly average. [m12] Then December jumps to [mac] $5.4 million, [ti3] 35% above average, up $1.4 million. [d1] A diagnostic drill-down asks why [ti4] December spiked [d1a] $1.4 million above average. [d1b] Sixty percent, or [d1c] $840,000, came from five huge last-week orders, [d1d] pointing straight to [d1e] cutoff risk: [d1f] real holiday demand or [d1g] early Year 3 sales. [d2] Another drill-down spots [ti5] customer concentration: [d2a] Kodiak Builders Inc. represents 22% of sales, [d2b] or [d2c] $10.56 million from one buyer, [d2d] raising [d2e] collectibility and valuation risk on year-end receivables. [d2f] Diagnostic views ask [d2g] why and guide deeper tests.
+Before you test anything, look at the whole year. [m1] Here's [m2] Grizzly's [m3] revenue, [m4] month [m5] by [m6] month. [m7] Most [m8] months bring in [m9] just [m10] under [m11] $4 million. [m12] Then comes [lo0] December, [m12b] with $5.4 million. [ty] This is called [ty1] descriptive analytics. It tells you what happened. [wh] Next, you ask [wh0] what's behind it. [w1] December had $5.4 million. [w2] An average month has $4 million. [w3] So December is $1.4 million higher, [w4] or 35%. [w5] And $840,000 of that, [w5b] or 60%, is five large orders in the last week of the year. [w6] The other [w6b] $560,000 is everything else. [w7] This is [w7b] diagnostic analytics. It asks why. [ri] A rush of sales in the last week brings [ri0] two risks. [r1] The first is [r1b] occurrence. [r1c] Did the sale [r1d] really happen? [r2] The second is [r2b] cutoff. [r2c] Did Grizzly record it [r2d] in the right year? [cu] One customer [cu0] stands out as well. [c1] A chain of gyms buys [c1b] 22% of everything Grizzly sells. [c2] If that chain couldn't pay its bills, Grizzly would have [c2b] a large loss. [c3] That's a [c3b] valuation risk, and we'll come back to it.
 
-## Step 2: request, extract, and clean the data (prep)
+## Step 1: plan the test (plan)
 
 ```screen
-strip 2
-strip done 2 @r1 ETL
-# A clean analytic starts with __@ti1 a specific request__
-doc Data extraction request ;; Grizzly Manufacturing Inc., ERP
-- @r1 Tables | Sales orders, invoices, and __@r1b shipments__
-- @r2 Join key | __@r2b Order number__ across all three tables
-- @r5 Dictionary | Field names, __@r5b data types__, and format
---- @per
-# Two details that __@ti5 protect the test__
+# Step 1: start with __@pl0 a question__
 [left 38]
-image sorter 1:1 w=470
+image plan-on-the-table 1:1 w=500
+[right]
+big @p1 Do Year 2's sales __@p1b* belong in Year 2__?
+list plain
+- @p2 This is __@p2b the objective__
+- @p3 With no question, you get // __@p3b=yellow a list of oddities__, not evidence
+--- @sh
+# When does a sale __@sh0 belong in Year 2__?
+[left 38]
+image shipping-log 1:1 w=500
+[right]
+big @q1 When the bikes __@q1b* leave the dock__
+list plain
+- @q2 From then on, they are __@q2b the customer's__
+- @q3 So the auditor needs __@q3b the ship date__
+--- @do
+# Write the plan down __@do0 before you run it__
+doc Plan for the analytic ;; Grizzly Inc., Year 2 revenue
+- @d1 Population | __@d1b All 32,000 sales__ in Year 2
+- @d2 Technique | Match each sale __@d2b to its shipment__
+- @d3 Notable items | __@d3b* No shipment__, or __@d3c* shipped in Year 3__
+```
+
+Step 1 is the plan, and it starts with [pl0] a question. [p1] Do the sales recorded in Year 2 really [p1b] belong in Year 2? [p2] That's [p2b] the objective of our test. [p3] If you skip this, the software still finds something. But you get [p3b] a list of oddities, not audit evidence. [sh] So when does a sale [sh0] belong in Year 2? [q1] Grizzly can record one when the bikes [q1b] leave its dock. [q2] From then on, they're [q2b] the customer's. [q3] So for every sale, the auditor needs [q3b] the ship date. [do] Now write the rest of the plan, [do0] before you run anything. [d1] The population is [d1b] all 32,000 sales. [d2] The technique is to match each sale [d2b] to its shipment. [d3] And a notable item is a sale that you'll have to look into. Here, that's one with [d3b] no shipment, or one that [d3c] shipped in Year 3.
+
+## Step 2: get the data ready (prep)
+
+```screen
+# Step 2: ask for __@pr0 two files__
+[left 38]
+image sql-table-join 1:1 w=500
 [right]
 list numbers
-- @r3 __@r3b* Period overlap__ ;; Year 2 invoices, plus shipments // through __@r3c January, Year 3__
-- @r4 __@r4b* Control totals__ ;; ERP record counts and // dollar totals for reconciliation
---- @etl
-# Extract, transform, and __@ti2 reconcile to the ERP__
-table ETL check | Rows | Dollars
-- @e1 Raw invoice extract | __@e1b 32,014__ | $48,021,000
-- @e2 Remove export script copies | __@e2b=yellow -14__ | -$21,000
-- @e3 (total) Clean invoice file | __@e3b 32,000__ | ((@e3c $48,000,000))
-- @e4 ERP control total | 32,000 | $48,000,000
-small @e1 ETL: extract, transform, and load; ERP: enterprise resource planning
---- @fmt
-# Format dates before __@ti3 comparing timelines__
-[left 38]
-image calendar 1:1 w=470
-[right]
-big @fm0 Text strings break date math
-list plain
-- @fm1 ERP exports often store dates // as __@fm1b=yellow plain text__
-- @fm2 Convert invoice and ship dates into // __@fm2b* real date fields__
-- @fm3 Required before software can test // __@fm3b cutoff against Dec 31__
---- @key
-# Why cleaning must __@ti4=yellow never drop rows silently__
-[left 38]
-image logbook 1:1 w=470
-[right]
-list
-- (x@k1) @k1 Dropping 14 rows without checking // hides __@k1b=yellow real duplicate billings__
-- (v@k2) @k2 Verify against ERP: copies came // only from __@k2b the export script__
-- (v@k3) @k3 Document every step and prove // __@k3b* totals still reconcile__
+- @f1 The __@f1b sales__ of Year 2
+- @f2 The __@f2b shipments__, with their dates
+text @f3 Both have __@f3b* the order number__, // so you can match them
+--- @ja
+# The shipments must run __@ja0 into January__
+timeline 0..10 pad=0
+- @y1 year gray 0..6 Year 2
+- @y2 year gray 6..10 January, Year 3
+- @y3 span gray 0..6 ((@y3b=black Sales file))
+- @y5 8 ^ w=380 __@y5b* A late shipment__ ;; @y6 It has to be in the file, // or it looks like no shipment at all
+--- @ct
+# Is the sales file __@ct0 complete__?
+table Sales file | Rows | Amount
+- @e1 As it arrived | @e1b ((@e1b+0.2=black 32,014)) | @e1c $48,021,000
+- @e2 Rows that are in it twice | @e2b __@e2b+0.2=yellow (14)__ | @e2c (21,000)
+- @e3 (total) After cleaning | @e3b ((@e3b+0.2 32,000)) | @e3c $48,000,000
+- @e4 __@e4b* The company's own system__ | @e4c 32,000 | @e4d $48,000,000
+--- @du
+# Do not just __@du0=yellow delete the 14 rows__
+buckets h=210
+- @u1 ![big-copier] The export made copies
+  - @u2 Delete them, // and __@u2b write it down__
+- @u3 ![ledger] The books have them twice
+  - @u4 Then you have found // __@u4b=yellow an error in revenue__
 ```
 
-Step 2 accesses and prepares the data. [r1] We send Grizzly Manufacturing Inc. [ti1] a specific request for three enterprise resource planning, or ERP, tables: sales orders, invoices, and [r1b] shipments. [r2] All three join on [r2b] order number, [r5] backed by a data dictionary listing [r5b] data types. [per] Two extra details [ti5] protect the test. [r3] First, [r3b] period overlap: request Year 2 invoices, plus shipments into [r3c] January, Year 3 so late shipments appear. [r4] Second, require ERP [r4b] control totals for counts and dollars. [etl] Next comes extract, transform, and load, or ETL, to [ti2] reconcile to the ERP. [e1] The raw extract arrives with [e1b] 32,014 rows totaling $48,021,000, versus [e4] ERP totals of 32,000 rows and $48 million. [e2] Removing [e2b] 14 duplicate export copies worth $21,000 [e3] reconciles our clean file: [e3b] 32,000 rows and [e3c] $48,000,000. [fmt] We also [ti3] format dates cleanly. [fm0] Text strings break date math: [fm1] ERP exports often store dates as [fm1b] plain text, [fm2] so we convert them to [fm2b] real date fields [fm3] before testing [fm3b] December 31 cutoff. [key] Never [ti4] drop rows silently: [k1] deleting rows blindly can erase [k1b] real duplicate billings. [k2] We verified against the ERP that these 14 came from [k2b] the export script, [k3] documented every step, and proved [k3b] totals still reconcile.
+Step 2 is getting the data. [pr0] The auditor asks for two files. [f1] One has [f1b] the sales of Year 2. [f2] The other has [f2b] the shipments, with their dates. [f3] Both have [f3b] the order number, so the software can match them. [ja] Look at the dates you ask for. [y1] [y3] The sales file covers [y3b] Year 2. [y2] But the shipments have to run on [ja0] into January. [y5] Otherwise a bike that [y5b] shipped late isn't in the file, [y6] and it looks as if it never shipped at all. [ct] Then check that the sales file is [ct0] complete. [e1] It arrives with [e1b] 32,014 rows, [e1c] and a total of $48,021,000. [e2] But [e2b] 14 rows are in it twice, [e2c] for $21,000. [e3] Without them, there are [e3b] 32,000 sales, [e3c] for $48 million. [e4] And that's exactly what [e4b] Grizzly's own system reports. [e4c] The count agrees, [e4d] and so does the total. [du] But [du0] don't just delete those 14 rows. Find out where they came from. [u1] Here, the export made copies, [u2] so you take them out, and [u2b] write down what you did. [u3] If Grizzly's books had them twice, [u4] you'd have found [u4b] an error in revenue.
 
-## Step 3: validate reliability before running (rel)
-
-```screen
-strip 3
-strip done 3 @v1 Validated
-# Exam order trap: __@ti1 validate before you run__
-[left 38]
-image shipping-log 1:1 w=480
-[right]
-big @v1 Step 3 before Step 4
-list plain
-- @v1a Test __@v1b* relevance and reliability__ // before running the ADA
-- @v1c Never run the query first // and check the data later
-- @v1d Untested data produces // __@v1e=yellow unusable audit evidence__
---- @chk
-# Three checks that __@ti2 prove data reliability__
-[left 38]
-image ledger 1:1 w=470
-[right]
-list numbers
-- @v2 Agree invoice totals directly // to the __@v2b* general ledger__
-- @v3 Test __@v3b* warehouse controls__ // and ITGCs over shipping data
-- @v4 Confirm files could not be // __@v4b=yellow altered__ after extraction
-small @v3 ITGCs: IT general controls
---- @vch
-# Why shipping records give __@ti3 strong evidence__
-[left 38]
-image delivery-truck 1:1 w=480
-[right]
-big @w1 Independent of billing
-list plain
-- @w1a Created on the __@w1b loading dock__ // when goods leave the warehouse
-- @w1c Vouch a sample to signed // __@w1d* carrier bills of lading__
-- @w1e Harder to manipulate than // internal accounting entries
---- @fail
-# What happens when a team __@ti4=yellow skips Step 3__
-[left 38]
-image open-dock 1:1 w=480
-[right]
-big @w2 Bad inputs ruin the ADA
-list
-- (x@w2a) @w2a Running a query on untested exports // wastes audit effort
-- (x@w2b) @w2b Missing rows or weak ITGCs // __@w2c=yellow undermine every flag__
-- (v@w2d) @w2d Proven reliability turns an ADA into // __@w2e* persuasive evidence__
-```
-
-Watch this exam order trap: [v1] Step 3 comes before Step 4. [ti1] Validate before you run. [v1a] Prove [v1b] relevance and reliability before running the {ADA|A D A}, [v1c] never after. [v1d] Untested files yield [v1e] unusable evidence. [chk] So we run [ti2] three reliability checks. [v2] First, tie prepared invoices directly to the [v2b] general ledger so no sales are missing. [v3] Second, test [v3b] warehouse controls and IT general controls, or {ITGCs|I T G C's}, over shipping records. [v4] Third, confirm extracted files could not be [v4b] altered in transit. [vch] Why are shipping records [ti3] strong evidence? [w1] They are independent of billing, [w1a] created on the [w1b] loading dock when goods ship. [w1c] Vouching a sample to signed [w1d] carrier bills of lading [w1e] makes fabrication far harder than altering billing records. [fail] What if a team [ti4] skips Step 3? [w2] Bad inputs ruin the {ADA|A D A}: [w2a] running queries on untested exports wastes time, [w2b] and missing records or weak {ITGCs|I T G C's} [w2c] undermine every flag. [w2d] Proven reliability makes an {ADA|A D A} [w2e] persuasive evidence.
-
-## Step 4: perform the full-population analytic (run)
+## Step 3: can you trust the data? (rel)
 
 ```screen
-strip 4
-strip done 4 @q1 32,000 matched
-# Matching order numbers alone __@ti1=yellow misses cutoff__
-code Full-population ADA logic
-- @q1 JOIN Year 2 invoices TO shipments ON order_number
-- @q2 CHECK 1: shipment missing? (Occurrence risk)
-- @q3 (hl@q3b) CHECK 2: ship_date > Dec 31, Year 2? (Cutoff risk)
-text @q4 Without Check 2, a December invoice shipped in January // __@q4b=yellow* still matches__
---- @res
-# Results across all __@ti2 32,000 Year 2 sales__
-table ADA match result | Invoices | Revenue | Status
-- @rs1 Shipped by Dec 31, Year 2 | __@rs1a 31,888__ | __@rs1b $46,700,000__ | Not flagged
-- @rs2 Shipped Jan 2 to 5, Year 3 | __@rs2b=yellow* 112__ | __@rs2c=yellow* $1,300,000__ | Cutoff flag
-- @rs3 (total) Total Year 2 invoices | 32,000 | $48,000,000 | 100% tested
-text @rs4 Every invoice matched a shipment, yet // __@rs4b=yellow* 112 crossed year-end__
---- @two
-# What happened to the __@ti3 five large orders__?
-timeline -2..9.4 pad=0
-- @t0 year gray -2..4.5 Dec, Year 2
-- @t1 year gray 4.5..9.4 Jan, Year 3
-- @t2 2.2 w=350 __@t2b Dec 28 to 30__ ;; 5 large orders ($840K) shipped
-- @t3 4.5 ^ w=220 Year-end
-- @t4 7.0 w=360 __@t4b=yellow Jan 2 to 5__ ;; 112 sales ($1.3M) shipped
-text @t5 The 5 large orders were __@t5b* real Year 2 sales__; // the 112 orders were __@t5c=yellow* early__
---- @vfy
-# Confirm every flag with __@ti4 external evidence__
-[left 38]
-image packages 1:1 w=480
-[right]
-big @vf0 An ADA flag is a starting point
-list plain
-- @vf1 Trace both groups to signed // __@vf1b* carrier bills of lading__
-- @vf2 5 large orders: picked up // __@vf2b Dec 28 to 30, Year 2__
-- @vf3 112 flagged orders: picked up // __@vf3b=yellow Jan 2 to 5, Year 3__
-```
-
-Step 4 performs the full-population {ADA|A D A}. [q1] Watch the design trap: joining Year 2 invoices to shipments on order number alone [q2] tests missing shipments for occurrence, [q4] yet a December invoice shipped in January [q4b] still matches on order number, so [ti1] matching order numbers alone misses cutoff. [q3] Check 2 compares each ship date against [q3b] December 31, Year 2, flagging every late shipment. [res] Look at the {ADA|A D A} results across [ti2] all 32,000 Year 2 sales. [rs1] Exactly [rs1a] 31,888 invoices totaling [rs1b] $46.7 million shipped on or before December 31. [rs2] Another [rs2b] 112 December invoices worth [rs2c] $1.3 million did not ship until January 2 to 5, Year 3. [rs3] All 32,000 matched a shipment, [rs4] yet [rs4b] 112 crossed year-end. [two] What happened to [ti3] the five huge last-week orders worth $840,000? [t0] [t1] [t3] On the timeline, [t2] all five shipped [t2b] December 28 to 30, [t5] making them [t5b] legitimate Year 2 sales, [t4] while the 112 flagged orders left on [t4b] January 2 to 5, [t5c] booked too early. [vfy] Remember, [vf0] an {ADA|A D A} flag is only a starting point: confirm it with [ti4] external evidence. [vf1] Tracing both groups to signed [vf1b] carrier bills of lading proves [vf2] those five orders left [vf2b] December 28 to 30, [vf3] while 112 left in [vf3b] early January, Year 3.
-
-## Notable items vs. the rest of the population (follow)
-
-```screen
-# Every flagged item is __@ti1 one of three things__
+# Step 3: check the data __@re0* before the test__
+buckets h=210
+- @v1 ![magnifier] __@v1b Relevant__
+  - @v2 Ship dates show // __@v2b which year__ a sale belongs in
+- @v3 ![database] __@v3b Reliable__
+  - @v4 Complete, accurate, // and __@v4b not altered__ by anybody
+--- @ch
+# The auditor makes __@ch0 three checks__
 cards h=220
-- @c1 ![channel-stuffing-crates] __@c1b=yellow* Misstatement__ ;; 112 sales ($1.3M) // shipped in Year 3
-- @c2 ![delivery-truck] __@c2b Legitimate__ ;; 5 large orders ($840K) // shipped before Dec 31
-- @c3 ![magnifier] __@c3b Data problem__ ;; Always check before // calling anything wrong
---- @nop
-# Full-population ADA: __@ti2=yellow do not project__
+- @k1 ![notes-tieout-clipboard] The ledger ;; @k1a Sales file agrees with // __@k1b the general ledger__
+- @k2 ![access-list-review] Who has access ;; @k2a Billing staff // __@k2b cannot change__ ship dates
+- @k3 ![delivery-truck] The carrier ;; @k3a Some ship dates agree with // __@k3b its signed receipts__
+--- @ba
+# What if billing __@ba0=yellow could change the dates__?
 [left 38]
-image invoice 1:1 w=470
+image pen-change 1:1 w=480
 [right]
-big @n0 112 flagged sales: $1.3 million
 list
-- (x@n1) @n1 Projection is for // __@n1b=yellow audit samples__
-- (v@n2) @n2 We tested __@n2b* 100% of sales__, // so 112 is the full count
-- (v@n3) @n3 Exact cutoff misstatement: // __@n3b* $1.3 million__
---- @oth
-# Never ignore the __@ti3 31,888 non-flagged sales__
-[left 38]
-image magnifier 1:1 w=470
-[right]
-big @o0 PCAOB and GAAS discipline
-list plain
-- @o1 $46.7 million had no flag, // yet still needs __@o1b* audit judgment__
-- @o2 Matched orders can still hide // __@o2b=yellow wrong prices or side letters__
-- @o3 Forged shipping docs can slip // past an automated match
---- @rev
-# What one match __@ti4=yellow cannot catch by itself__
-buckets h=190
-- @fk1 ![invoice] Invoices to shipments
-  - @fk1a Tests __@fk1b occurrence and cutoff__
-  - @fk1c Catches fake or early sales
-- @fk2 ![warehouse] Shipments to invoices
-  - @fk2a Tests __@fk2b completeness__
-  - @fk2c Catches unbilled shipments
-text @fk3 __@fk3b=yellow* Zero exceptions__ never proves zero misstatement by itself
+- (x@b1) @b1 A January shipment could be // __@b1b=yellow given a December date__
+- (x@b2) @b2 The test would find // __@b2b=yellow nothing wrong__
+text @b3 A clean result from bad data // __@b3b* proves nothing__
 ```
 
-Step 5 sorts [ti1] every notable item into one of three buckets: [c1] a confirmed [c1b] misstatement, like our 112 early sales totaling $1.3 million; [c2] an unusual but [c2b] legitimate sale, like the five large orders for $840,000; [c3] or a [c3b] data problem, like an export glitch that needs fixing before you conclude. [nop] Watch two exam rules comparing flags with the rest of the population. [n0] First, [ti2] do not project the $1.3 million misstatement. [n1] Projection belongs to [n1b] audit samples. [n2] This {ADA|A D A} tested [n2b] 100% of invoices, [n3] so the exact cutoff misstatement is [n3b] $1.3 million. [oth] Second, [ti3] never ignore the 31,888 non-flagged sales worth $46.7 million. [o0] Under PCAOB standards and GAAS, [o1] they still require [o1b] audit judgment on whether material misstatement could hide inside them. [o2] Matched orders can still mask [o2b] wrong prices or undisclosed side letters, [o3] and forged shipping records can slip past automated checks. [rev] Think too about [ti4] what one match direction cannot catch. [fk1] Matching invoices to shipments [fk1a] tests [fk1b] occurrence and cutoff, [fk1c] catching fake or early sales. [fk2] Reversing from shipments to invoices [fk2a] tests [fk2b] completeness, [fk2c] catching unbilled goods. [fk3] Even [fk3b] zero exceptions never proves zero misstatement unless the design and data fit the risk.
+Step 3 comes [re0] before the test, not after it. Can you trust these data? [v1] They have to be [v1b] relevant. [v2] Ours are, because a ship date shows [v2b] which year a sale belongs in. [v3] And they have to be [v3b] reliable. [v4] That means complete, accurate, and [v4b] not altered by anybody. [ch] So the auditor makes [ch0] three checks. [k1] First, [k1a] the sales file has to agree with [k1b] the general ledger. [k2] Second, who can get into the shipping records? [k2a] The people who do the billing [k2b] can't change a ship date. [k3] Third, [k3a] the auditor picks some shipments, and compares their dates with the receipts that [k3b] the trucking company signed. [ba] Why go to this trouble? Say that the billing staff [ba0] could change the dates. [b1] Somebody could take a January shipment, and [b1b] give it a December date. [b2] Then the test would find [b2b] nothing wrong. [b3] A clean result from bad data [b3b] proves nothing.
 
-## Step 5: adjust, escalate, and document (finish)
+## Step 4: run the match (run)
 
 ```screen
-strip 5
-strip done 5 @f1 $1.3M adjusted
-# $1.3 million exceeds __@ti1 tolerable misstatement__
-columns h=300 $K
-- @f1 gray Tolerable misstatement | 500
-- @f2 green Cutoff misstatement | 1300
-text @f3 Exceeds our limit by __@f3b=yellow* $800,000__: // propose moving $1.3 million to Year 3
---- @adj
-# Adjusting Year 2 revenue at __@ti2 Grizzly Manufacturing Inc.__
-table Revenue summary | Amount
-- @a1 Recorded Year 2 revenue | $48,000,000
-- @a2 Less cutoff adjustment (112 sales) | __@a2b=yellow (1,300,000)__
-- (total) @a3 Adjusted Year 2 revenue | ((@a3b $46,700,000))
-text @a4 Related cost of sales and inventory // also move into __@a4b January, Year 3__
+# A match on the order number __@ru0=yellow is not enough__
+table Order | Sale recorded | Shipped | Match?
+- @o1 6120 | December 29 | @o1b December 29 | @o1c Yes
+- @o2 6135 | December 30 | @o2b ((@o2b+0.3=black January 3)) | @o2c Yes
+text @o3 Both match, but __@o3b=yellow* one sale is early__
+--- @fo
+# So ask __@fo0 two questions__ about each sale
+fork
+- @x1 Is there a shipment? | @x1b No > It may not be a real sale
+- @x2 Did it ship by December 31, Year 2? | @x2b No > It was recorded too early
+- @x3 (end) Nothing to look into
+--- @rs
+# The software goes through __@rs0 all 32,000__
+table Result | Sales | Amount
+- @t1 Shipped by December 31 | @t1b 31,888 | @t1c $46,700,000
+- @t2 No shipment | @t2b 0 | 0
+- @t3 __@t3a=yellow* Shipped January 2 to 5__ | @t3b ((@t3b+0.2 112)) | @t3c ((@t3c+0.2 1,300,000))
+- @t4 (total) Recorded in Year 2 | 32,000 | $48,000,000
+```
+
+Step 4 is running it, and there's a trap here. A match on the order number [ru0] isn't enough. [o1] Take two orders. The first was recorded on December 29, [o1b] and shipped the same day. [o1c] It matches. [o2] The second was recorded on December 30, [o2b] and shipped on January 3. [o2c] It has a shipment, so it matches, too. [o3] But [o3b] that sale was recorded early. [fo] So the software asks [fo0] two questions about each sale. [x1] Is there a shipment? [x1b] If not, it may not be a real sale. [x2] Did it ship by December 31? [x2b] If not, it was recorded too early. [x3] If both answers are yes, there's nothing to look into. [rs] Then it goes through [rs0] all 32,000. [t1] By December 31, [t1b] 31,888 of them had shipped, [t1c] for $46.7 million. [t2] Sales with no shipment? [t2b] None. [t3] But some [t3a] shipped from January 2 to 5. [t3b] There are 112 of them, [t3c] and they come to $1.3 million. [t4] Grizzly had put them all in Year 2.
+
+## Step 5: what do the results mean? (judge)
+
+```screen
+# The five large orders __@ju0 were fine__
+timeline -3..9 pad=0
+- @z1 year gray -3..4 December, Year 2
+- @z2 year gray 4..9 January, Year 3
+- @z3 1.5 ^ w=420 __@z3b* December 28 to 30__ ;; The five large orders ship
+- @z4 6.5 w=420 __@z4b=yellow* January 2 to 5__ ;; The 112 others ship
+--- @fl
+# A flagged sale can be __@fl0 one of three things__
+cards h=220
+- @i1 ![fake-receipt] __@i1b=yellow A misstatement__ ;; The books are wrong
+- @i2 ![order-before-year-end] __@i2b Unusual, but fine__ ;; Like the five // large orders
+- @i3 ![keyboard] __@i3b A data problem__ ;; A date typed wrong, // for example
+--- @ca
+# The carrier's receipts __@ca0 settle it__
+[left 38]
+image delivery-truck 1:1 w=500
+[right]
+big @n1 All 112 left the dock __@n1b in January__
+list plain
+- @n2 So this is __@n2b=yellow* a misstatement__: $1,300,000
+- @n3 It is __@n3b not projected__ ;; @n4 You project a sample. This was every sale.
+--- @to
+# Is it __@to0 too large to accept__?
+stack max=1300000 Tolerable misstatement
+- @l1 gray 500000 ((@l1b=black $500,000))
+stack max=1300000 The error
+- @l2 green 1300000 ((@l2b $1,300,000))
+text @l3 It is over by __@l3b* $800,000__, so the books need to change
 --- @je
-# The proposed __@ti3 cutoff adjusting entry__
+# The sales move __@je0 to Year 3__
 journal December 31, Year 2
-- @j1 Dr Sales revenue | 1,300,000
-- @j2 Cr Accounts receivable | 1,300,000
-text @j3 Management books the entry, // deferring all __@j3b* 112 early sales__ to Year 3
---- @frd
-# Follow-up 1: evaluate __@ti4=yellow fraud risk__
-[left 38]
-image fake-receipt 1:1 w=470
-[right]
-big @fr0 Why did 112 errors cluster at year-end?
-list plain
-- @fr1 Ask if early billing was accidental // or __@fr1b=yellow intentional__
-- @fr2 Reassess __@fr2b* fraud risk__ if management // pushed sales to hit targets
-- @fr3 Consider expanding testing to // other year-end accounts
---- @ctl
-# Follow-up 2: evaluate __@ti5 control deficiencies__
-[left 38]
-image open-dock 1:1 w=470
-[right]
-big @ct0 Cutoff controls failed 112 times
-list plain
-- @ct1 Billing recorded December revenue // without __@ct1b verified ship dates__
-- @ct2 Evaluate severity: __@ct2b* significant deficiency__ // or __@ct2c* material weakness__
-- @ct3 Communicate findings to management // and those charged with governance
---- @val
-# Follow-up 3: test __@ti6 customer collectibility__
+- @j1 Dr __@j1b Sales revenue__ | 1,300,000
+- @j2 Cr __@j2b Accounts receivable__ | 1,300,000
+text @j3 The bikes go __@j3b back into inventory__, // and out of cost of goods sold
+--- @de
+# December looks like __@de0 any other month__ now
+columns h=330 $
+- gray Jan | 3.8
+- gray Feb | 3.7
+- gray Mar | 3.9
+- gray Apr | 3.8
+- gray May | 4.0
+- gray Jun | 3.9
+- gray Jul | 3.8
+- gray Aug | 3.9
+- gray Sep | 4.0
+- gray Oct | 3.9
+- gray Nov | 3.9
+- @a3 green Dec | ((@a3+0.3 4.1))
+text @a1 December: __@a1+0.2 $5.4 million__ less __@a2 $1.3 million__
+text @a4 Revenue for Year 2 is now __@a4b* $46.7 million__
+```
+
+Step 5 is deciding what this means. Remember the five large orders that looked so suspicious? [ju0] They were fine. [z1] [z3] They left the dock [z3b] from December 28 to 30. [z2] [z4] It was 112 other sales, that nobody had noticed, [z4b] that shipped in January. [fl] But a flag from the software isn't an error yet. It can be [fl0] one of three things. [i1] It can be [i1b] a misstatement. [i2] It can be [i2b] unusual, but fine, like those five large orders. [i3] Or it can be [i3b] a data problem, such as a date that was typed wrong. [ca] So the auditor looks into all 112, and [ca0] the trucking company's receipts settle it. [n1] They really did leave [n1b] in January. [n2] So it's [n2b] a misstatement of $1.3 million. [n3] And you [n3b] don't project it. [n4] You project what you find in a sample. Here, you looked at every sale. [to] Is that [to0] too much? [l1] The auditor could accept [l1b] $500,000. [l2] The error is [l2b] $1.3 million. [l3] That's [l3b] $800,000 over, so the books need to change. [je] Grizzly's managers agree, and move the sales [je0] to Year 3. [j1] Debit [j1b] sales revenue for $1.3 million, [j2] and credit [j2b] accounts receivable. [j3] The bikes weren't gone yet, either, so they go [j3b] back into inventory, and their cost comes out of cost of goods sold. [de] Now look at December again. [a1] Take the $5.4 million, [a2] less the $1.3 million, [a3] and you have $4.1 million. That's [de0] about the same as any other month. [a4] And revenue for the year is [a4b] $46.7 million.
+
+## What else does it lead to? (after)
+
+```screen
+# The auditor __@af0 is not done yet__
+buckets h=210
+- @b1 ![boss] Was it __@b1b=yellow on purpose__?
+  - @b2 All 112 made Year 2 __@b2b look better__
+  - @b2c Did somebody have __@b2d a target to reach__?
+- @b3 ![open-gate] Is there __@b3b=yellow a weak control__?
+  - @b4 Billing __@b4b did not wait__ for the shipment
+  - @b4c The auditor judges __@b4d* how serious that is__
+--- @bi
+# Will the big customer __@bi0 pay what it owes__?
 [left 38]
 image receipts 1:1 w=470
 [right]
-big @vl0 Kodiak Builders Inc.: 22% of revenue
+big @b5 The match __@b5b=yellow cannot tell you__
 list plain
-- @vl1 __@vl1b $10.56 million__ concentrated in // one major buyer
-- @vl2 Test year-end receivables for // __@vl2b* valuation and allowance__
-- @vl3 Check subsequent cash receipts // collected in Year 3
---- @doc
-# Close the file with __@ti7 complete workpapers__
+- @b6 Did it pay __@b6b after year-end__?
+- @b7 Is the allowance for credit losses __@b7b* large enough__?
+--- @ot
+# What about the other __@ot0 31,888 sales__?
 [left 38]
-image workpaper-review-notes 1:1 w=480
+image magnifier 1:1 w=480
 [right]
-list numbers
-- @d1 __@d1b Objective__ and assertions (occurrence, cutoff)
-- @d2 __@d2b Data sources__, ETL steps, and reliability tests
-- @d3 __@d3b Technique__, criteria, and notable-item results
-- @d4 __@d4b* Conclusion__ on population and adjustment
+big @o1 No flag does not mean __@o1b=yellow no error__
+list plain
+- @o2 The __@o2b price__ could be wrong
+- @o3 The customer could have // __@o3b a right to return__ the bikes
+- @o4 Could they hold __@o4b* a material misstatement__?
+--- @di
+# It only looked __@di0 in one direction__
+svg h=430
+<picture name="ledger" x="200" y="330" width="260" height="250" />
+<picture name="delivery-truck" x="1380" y="330" width="290" height="250" />
+<text x="200" y="392" text-anchor="middle">Sales</text>
+<text x="1380" y="392" text-anchor="middle" hl="e3">Shipments</text>
+<arrow x="400" y="70" width="770" class="green" data-at="e1+0.3" text="Occurrence ;; Sales with no shipment" />
+<arrow x="400" y="220" width="770" class="gray" way="back" data-at="e2+0.3" text="Completeness ;; Bikes never billed" />
+--- @wp
+# The file has to __@wp0 tell the whole story__
+doc Workpaper ;; Grizzly Inc., Year 2 revenue
+- @g1 Objective | Occurrence and cutoff
+- @g2 Data | Where they came from, and __@g2b how you tested them__
+- @g3 Technique | Each sale matched, __@g3b by number and by date__
+- @g4 Results | 112 sales, $1,300,000, corrected
+- @g5 Conclusion | __@g5b* What it all means__ for revenue
 ```
 
-Now finish Step 5. [f1] Compare the $1.3 million error against [ti1] $500,000 tolerable misstatement. [f2] [f3] It exceeds our limit by [f3b] $800,000, so it is clearly material and must be corrected. [adj] Look at [ti2] the revenue summary: [a1] recorded Year 2 revenue of $48,000,000 [a2] drops by [a2b] $1,300,000 [a3] to [a3b] $46,700,000, [a4] while related cost of sales and inventory move into [a4b] January, Year 3. [je] Here is [ti3] the adjusting entry: [j1] debit sales revenue for $1,300,000 [j2] and credit accounts receivable for $1,300,000. [j3] Management books the entry, deferring all [j3b] 112 early sales to Year 3. [frd] Never stop at the journal entry. First, evaluate [ti4] fraud risk. [fr0] Because 112 errors clustered right at year-end, [fr1] ask whether early billing was accidental or [fr1b] intentional, [fr2] reassess [fr2b] fraud risk if anyone pushed sales to hit targets, [fr3] and consider expanding tests to other accounts. [ctl] Second, evaluate [ti5] control deficiencies. [ct0] Cutoff controls failed 112 times [ct1] because billing booked revenue without [ct1b] verified ship dates. [ct2] Judge whether that breakdown is a [ct2b] significant deficiency or a [ct2c] material weakness, [ct3] and communicate it to management and governance. [val] Third, follow through on [ti6] customer collectibility. [vl0] Kodiak Builders Inc. represents 22% of revenue, [vl1] or [vl1b] $10.56 million: [vl2] test year-end receivables for [vl2b] valuation and credit allowance, [vl3] and trace subsequent Year 3 cash receipts. [doc] Finally, close the file with [ti7] complete workpapers recording [d1] the [d1b] objective and assertions, [d2] the [d2b] data sources, ETL steps, and reliability tests, [d3] the [d3b] technique and flag results, [d4] and our [d4b] final conclusion.
+The books are right now, but the auditor [af0] isn't done. The results lead to more questions. [b1] Was it [b1b] on purpose? [b2] All 112 sales made Year 2 [b2b] look better. [b2c] If somebody had [b2d] a target to reach, that's a fraud risk. [b3] And is there [b3b] a weak control? [b4] The billing staff [b4b] didn't wait for the shipment, and no one caught it. [b4c] So the auditor judges [b4d] how serious that is, and reports it. [bi] Then there's the big customer, the chain of gyms. Will it [bi0] pay what it owes? [b5] Matching shipments [b5b] can't tell you that. [b6] So look at what the chain paid [b6b] after year-end, [b7] and ask if the allowance for credit losses is [b7b] large enough. [ot] What about [ot0] the other 31,888 sales? [o1] They had no flag, but that doesn't mean [o1b] no error. [o2] The [o2b] price could be wrong. [o3] Or the customer could have [o3b] a right to send the bikes back. [o4] So the auditor asks if those sales could still hold [o4b] a material misstatement. [di] And notice that this test only looked [di0] in one direction. [e1] It went from sales to shipments. That tests occurrence, because it finds sales with no shipment. [e2] To test completeness, go the other way. Start with [e3] the shipments, and look for bikes that were never billed. [wp] Last, the auditor writes it up, and the file has to [wp0] tell the whole story. [g1] It has the objective. [g2] It has the data, and [g2b] how they were tested. [g3] It has the technique, [g3b] so somebody else could do it again. It has [g4] the results, [g5] and [g5b] the conclusion.
 
-## The whole process on one screen (recap)
+## The five steps, once more (recap)
 
 ```screen
-strip off
-# Recap: __@ti1 a revenue ADA from start to finish__
+# The whole analytic, __@rc0 step by step__
 recap
-- @z1 :compass: 1. Plan | Define __@z1b* objective, population,__ and flags first
-- @z2 :database: 2. Prepare (ETL) | Match ERP __@z2b* control totals__ after cleaning
-- @z3 :shield-check: 3. Validate | Prove __@z3b* reliability__ before running
-- @z4 :git-compare: 4. Perform | Match orders and __@z4b* compare ship dates__
-- @z5 :search-check: 5. Evaluate | Do __@z5b* not project__; assess non-flagged items
-- @z6 :file-pen: Follow up | Adjust errors; check __@z6b* fraud and controls__
+- @n1 :target: Plan | @n1b Start with __@n1c* a question__
+- @n2 :database: Prepare | @n2b Agree the count and the total // __@n2c* with the system__
+- @n3 :shield-check: Relevance and reliability | @n3b Check the data __@n3c* before the test__
+- @n4 :git-compare: Perform | @n4b Match the order, // then __@n4c* compare the dates__
+- @n5 :search-check: Evaluate | @n5b Look into __@n5c* every notable item__
+- @n6 :footprints: Follow up | @n6b Fraud, controls, and // __@n6c* what the test can't see__
 ```
 
-Let's review [ti1] the entire revenue {ADA|A D A} on one screen. [z1] First, plan: define the [z1b] objective, population, and notable-item flags before pulling data. [z2] Second, prepare through ETL: reconcile to ERP [z2b] control totals after every cleaning step. [z3] Third, validate: prove [z3b] reliability before running the query. [z4] Fourth, perform: match orders and [z4b] compare ship dates for cutoff. [z5] Fifth, evaluate: do [z5b] not project a full-population test, and still assess non-flagged items. [z6] Finally, adjust material errors, evaluate [z6b] fraud risk and control deficiencies, and document every step.
+Let's go through it [rc0] once more. [n1] Plan. [n1b] Start with [n1c] a question. [n2] Prepare the data, [n2b] and agree the count and the total [n2c] with the company's system. [n3] Consider relevance and reliability, [n3b] and do it [n3c] before the test. [n4] Perform the analytic. [n4b] Match the order, and then [n4c] compare the dates. [n5] Evaluate. [n5b] Look into [n5c] every notable item. [n6] And follow up. [n6b] Think about fraud, about controls, and about [n6c] what the test can't see.
 
 ## Where to go next (outro)
 
-[links] When you plan the question, validate the data, and inspect both the flags and what was not flagged, a revenue analytic turns raw tables into persuasive audit evidence. [next] In the next video, we ask a question every modern auditor has to answer: can an auditor rely on what AI wrote? [date] Make a guess before then.
+[links] So software can read every sale, but it can't tell you what the results mean. That part is still yours. [next] Next, can an auditor rely on something that AI wrote? We'll test a lease schedule that came out of a machine.

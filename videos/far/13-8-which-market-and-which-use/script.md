@@ -82,7 +82,7 @@ list plain
 
 The principal market is the one with [ti1] the most trading. In the words of {VanEck|Van Eck}'s filing, it's [q1] "the market with [q1b] the greatest volume and activity level." [q2] It wins even if some other market [q2b] would pay you more. [thr] That raises [ti2] three questions. [c1] First, [c1b] whose volume? [c2] The whole market's, [c2b] not only yours. You may sell all of your goods in a small market, and the big one is still your principal market. [c3] Second, [c3b] can you get in? [c4] You need [c4b] access to the market on that day. So two companies can own the same thing, and have two different principal markets. [c5] And third, [c5b] how far do you have to look? [c6] [c6b] Not at every market in the world. [usu] Start with [ti3] the one where you normally sell. [u1] It's presumed to be [u1b] your principal market, [u2] unless there's [u2b] evidence that another one is bigger. [u3] But you can't ignore information that [u3b] you could easily get.
 
-## Kodiak's coffee beans (beans)
+## The coffee beans (beans)
 
 ```screen
 strip 1
@@ -110,9 +110,9 @@ list plain
 --- @cmp
 # Hill __@ti4 leaves more__, but it is not the principal market
 table One sack | City | Hill
-- @t1 Price | $310 | $325
-- @t2 Moving it there | (15) | (10)
-- @t3 Commission | (8) | (25)
+- @t1 Price | __@t1b $310__ | __@t1c $325__
+- @t2 Moving it there | __@t2b (15)__ | __@t2c (10)__
+- @t3 Commission | __@t3b (8)__ | __@t3c (25)__
 - @t4 (total) What the company keeps | ((@t4b=black $287)) | ((@t4c=black $290))
 --- @brg
 # In City, a sack is worth __@ti5 $295__
@@ -120,7 +120,7 @@ bridge h=430 $
 - @n1 (start) Price in City | 310
 - @n2 Moving it | -15
 - @n3 (total) Fair value | ((@n3b 295))
-text @n4 The $8 commission __@n4b=yellow* does not come off__
+text @n4 The $8 commission is a transaction cost: // it __@n4b=yellow* does not come off__
 --- @inv
 # The beans are __@ti6 inventory__
 strip done 1 @m2 $295,000
@@ -128,11 +128,11 @@ strip done 1 @m2 $295,000
 image beans 1:1 w=490
 [right]
 list plain
-- @m1 1,000 sacks at $295
+- @m1 1,000 sacks __@m1b at $295__
 - @m2 On the balance sheet: // __@m2b* $295,000__
 ```
 
-Now let's work with a made-up company. Kodiak Corp. buys [ti1] a small coffee company. [k1] With it come [k1b] 1,000 sacks of coffee beans, [k2] [k2b] a warehouse across town, and [k3] [k3b] the machines in the coffee plant. [k0] That day, all of it goes on Kodiak's books [k0b] at fair value. [vol] We'll start with the beans. They trade in [ti2] three markets. [v1] In a year, Port trades [v1b] 900,000 sacks, [v2] City trades [v2b] 400,000, [v3] and Hill trades [v3b] 150,000. So is it Port? [gat] No, because Kodiak [ti3] can't sell there. [p1] Port is [p1b] for members only. [p2] So the biggest market that Kodiak can use is [p2b] City. [cmp] [t1] A sack brings $310 in City, and $325 in Hill. [t2] It costs $15 or $10 to move it there. [t3] And the seller pays a commission, $8 or $25. [t4] So Kodiak would keep [t4b] $287 in City, and [t4c] $290 in Hill. Hill [ti4] leaves more. But City is the principal market, so that doesn't matter. [brg] [n1] Take City's price, $310. [n2] Subtract the $15 to move it, because its location is part of what a sack is worth. [n3] That's [n3b] [ti5] $295. [n4] The $8 commission [n4b] doesn't come off. It belongs to the sale, not to the beans. [inv] [m1] For 1,000 sacks, [m2] that's [m2b] $295,000. On the balance sheet, it's part of [ti6] inventory.
+Now let's work with a made-up company. Kodiak Corp. buys [ti1] a small coffee company. [k1] With it come [k1b] 1,000 sacks of coffee beans, [k2] [k2b] a warehouse across town, and [k3] [k3b] the machines in the coffee plant. [k0] That day, all of it goes on Kodiak's books [k0b] at fair value. [vol] We'll start with the beans. They trade in [ti2] three markets. [v1] In a year, Port trades [v1b] 900,000 sacks, [v2] City trades [v2b] 400,000, [v3] and Hill trades [v3b] 150,000. So is it Port? [gat] No, because Kodiak [ti3] can't sell there. [p1] Port is [p1b] for members only. [p2] So the biggest market that Kodiak can use is [p2b] City. [cmp] [t1] A sack brings [t1b] $310 in City, and [t1c] $325 in Hill. [t2] It costs [t2b] $15 to move it to City, or [t2c] $10 to Hill. [t3] And the seller pays a commission: [t3b] $8 in City, or [t3c] $25 in Hill. [t4] So Kodiak would keep [t4b] $287 in City, and [t4c] $290 in Hill. Hill [ti4] leaves more. But City is the principal market, so that doesn't matter. [brg] [n1] Take City's price, $310. [n2] Subtract the $15 to move it, because its location is part of what a sack is worth. [n3] That's [n3b] [ti5] $295. [n4] The $8 commission is a transaction cost, so it [n4b] doesn't come off. It belongs to the sale, not to the beans. [inv] [m1] Kodiak has 1,000 sacks, [m1b] at $295 each. [m2] So that's [m2b] $295,000 on the balance sheet, as part of [ti6] inventory.
 
 ## What if neither market is bigger? (tie)
 
@@ -148,14 +148,15 @@ list plain
 - @e4 City leaves __@e4b $287__, and Hill leaves __@e4c $290__
 --- @hil
 # The choice is Hill, but the value is __@ti2 not $290__
-bridge h=430 $
+bridge h=320 $
 - @h1 (start) Price in Hill | 325
 - @h2 Moving it | -10
 - @h3 (total) Fair value | ((@h3b 315))
+text @h5 1,000 sacks: __@h5b $315,000__
 text @h4 The commission helps you choose. // Then you __@h4b=yellow* leave it out__.
 ```
 
-Change one fact. Say that City and Hill trade about [ti1] the same amount. [e1] Then there's [e1b] no principal market. [e2] So Kodiak uses the [e2b] most advantageous one, where it would keep the most. [e3] To find it, take off [e3b] all the costs, the commission too. [e4] City leaves [e4b] $287, and Hill leaves [e4c] $290, so it's Hill. [hil] But the fair value is [ti2] not $290. [h1] Hill's price is $325, [h2] less $10 to move it. [h3] That's [h3b] $315 a sack, so the beans would be worth $315,000. [h4] The commission helps you choose the market, and then you [h4b] leave it out.
+Change one fact. Say that City and Hill trade about [ti1] the same amount. [e1] Then there's [e1b] no principal market. [e2] So Kodiak uses the [e2b] most advantageous one, where it would keep the most. [e3] To find it, take off [e3b] all the costs, the commission too. [e4] City leaves [e4b] $287, and Hill leaves [e4c] $290, so it's Hill. [hil] But the fair value is [ti2] not $290. [h1] Hill's price is $325, [h2] less $10 to move it. [h3] That's [h3b] $315 a sack, [h5] so all the beans would be worth [h5b] $315,000. [h4] The commission helps you choose the market, and then you [h4b] leave it out.
 
 ## What one wrong number does (error)
 
@@ -168,10 +169,10 @@ table What it says | What went wrong
 --- @sal
 # Later that year, Kodiak Corp. __@ti2 sells all the beans__
 statement Sold in City | Beans at $295,000 | Beans at $287,000
-- @s1 Sales | $310,000 | $310,000
+- @s1 Sales | __@s1b $310,000__ | $310,000
 - @s2 Cost of goods sold | __@s2b (295,000)__ | __@s2c (287,000)__
-- @s3 Moving them | (15,000) | (15,000)
-- @s4 Commission | (8,000) | (8,000)
+- @s3 Moving them | __@s3b (15,000)__ | (15,000)
+- @s4 Commission | __@s4b (8,000)__ | (8,000)
 - @s5 (double) Income (loss) | __@s5b* ($8,000)__ | __@s6=yellow* $0__
 --- @les
 # The commission is a cost of __@ti3 the sale__
@@ -183,7 +184,7 @@ list plain
 - @y2 Beans at $287,000: income is // __@y2b=yellow* $8,000 too high__
 ```
 
-There are [ti1] three wrong answers to watch for. [w1] [w1b] $310,000 forgets the cost of [w1c] moving the beans. [w2] [w2b] $315,000 uses [w2c] the market that pays more. [w3] And [w3b] $287,000 takes off [w3c] the commission. Let's follow that last one. [sal] Later that year, Kodiak [ti2] sells all the beans in City, at the same prices. [s1] Sales are $310,000 either way. [s2] Cost of goods sold is [s2b] $295,000 if the beans were recorded right, and [s2c] $287,000 if they weren't. [s3] Moving them costs $15,000, [s4] and the commission is $8,000. [s5] With the right number, there's [s5b] a loss of $8,000. With the wrong one, there's [s6] nothing at all. [les] Which is true? The commission is a cost of [ti3] the sale, not of the beans. [y1] So the $8,000 loss is right: it's [y1b] the commission, and nothing else. [y2] The wrong number made inventory too low, then cost of goods sold too low, and so income is [y2b] $8,000 too high.
+There are [ti1] three wrong answers to watch for. [w1] [w1b] $310,000 forgets the cost of [w1c] moving the beans. [w2] [w2b] $315,000 uses [w2c] the market that pays more. [w3] And [w3b] $287,000 takes off [w3c] the commission. Let's follow that last one. [sal] Later that year, Kodiak [ti2] sells all the beans in City, at the same prices. [s1] Sales are [s1b] $310,000 either way. [s2] Cost of goods sold is [s2b] $295,000 if the beans were recorded right, and [s2c] $287,000 if they weren't. [s3] Moving them costs [s3b] $15,000, [s4] and the commission is [s4b] $8,000, both times. [s5] With the right number, there's [s5b] a loss of $8,000. With the wrong one, there's [s6] nothing at all. [les] Which is true? The commission is a cost of [ti3] the sale, not of the beans. [y1] So the $8,000 loss is right: it's [y1b] the commission, and nothing else. [y2] The wrong number made inventory too low, then cost of goods sold too low, and so income is [y2b] $8,000 too high.
 
 ## Keep it, or tear it down? (land)
 
@@ -262,13 +263,14 @@ buckets h=240
 image coffee-plant 1:1 w=490
 [right]
 list plain
+- @a0 Fair value: __@a0b* $500,000__
 - @a1 Assume the buyer // __@a1b* already has the rest__
 - @a2 Moving it and installing it // are __@a2b* part of its value__
 --- @byr
 # Two kinds of buyers, and __@ti3 two sets of prices__
 table What they would pay | Coffee companies | Investors
-- @b1 Roaster | $500,000 | $430,000
-- @b2 Packing machine | $300,000 | $260,000
+- @b1 Roaster | __@b1b $500,000__ | __@b1c $430,000__
+- @b2 Packing machine | __@b2b $300,000__ | __@b2c $260,000__
 - @b3 Ordering software | ((@b3b=black $20,000)) | ((@b3c=black $90,000))
 --- @grp
 # Find the buyers who pay the most for __@ti4 the whole group__
@@ -289,7 +291,7 @@ list ticks
 - (v@h3) @h3 The group: __@h3b* $820,000__
 ```
 
-Now the machines. The coffee roaster [ti1] has two prices, too. [m1] Pulled out and sold alone, [m2] it would bring [m2b] $200,000. [m3] But another coffee company, one with the rest of the plant, [m4] would pay [m4b] $500,000 for it, in place and ready to run. [asm] So its best use is [ti2] with the other machines, and $500,000 is its fair value. [a1] You assume that the buyer [a1b] already has the rest, or can get it. [a2] And since the roaster is in place, the cost of moving it there and installing it is [a2b] part of its value. [byr] Sometimes there are [ti3] two kinds of buyers. [b1] Coffee companies would pay $500,000 for the roaster, and investors, $430,000. [b2] For the packing machine, it's $300,000 or $260,000. [b3] For the ordering software, coffee companies would pay only [b3b] $20,000, because they have their own. Investors would pay [b3c] $90,000. [grp] Don't choose row by row. Find the buyers who would pay the most for [ti4] the whole group. [g1] Coffee companies would pay [g1b] $820,000. [g2] Investors would pay [g2b] $780,000. [g3] So use the coffee companies' prices for [g3b] every asset in the group. [trp] That makes the software worth [ti5] $20,000. [h1] An investor would pay [h1b] $90,000 for it, but that's another group. [h2] And if you take the best price in each row, you get [h2b] $890,000, which nobody would pay. [h3] The group is worth [h3b] $820,000.
+Now the machines. The coffee roaster [ti1] has two prices, too. [m1] Pulled out and sold alone, [m2] it would bring [m2b] $200,000. [m3] But another coffee company, one with the rest of the plant, [m4] would pay [m4b] $500,000 for it, in place and ready to run. [asm] So its best use is [ti2] with the other machines, [a0] and its fair value is [a0b] $500,000. [a1] You assume that the buyer [a1b] already has the rest, or can get it. [a2] And since the roaster is in place, the cost of moving it there and installing it is [a2b] part of its value. [byr] Sometimes there are [ti3] two kinds of buyers. [b1] Coffee companies would pay [b1b] $500,000 for the roaster, and investors would pay [b1c] $430,000. [b2] For the packing machine, it's [b2b] $300,000, or [b2c] $260,000. [b3] For the ordering software, coffee companies would pay only [b3b] $20,000, because they have their own. Investors would pay [b3c] $90,000. [grp] Don't choose row by row. Find the buyers who would pay the most for [ti4] the whole group. Add up each column. [g1] Coffee companies would pay [g1b] $820,000 for all three. [g2] Investors would pay [g2b] $780,000. [g3] So use the coffee companies' prices for [g3b] every asset in the group. [trp] That makes the software worth [ti5] $20,000. [h1] An investor would pay [h1b] $90,000 for it, but that's another group. [h2] And if you take the best price in each row, you get [h2b] $890,000, which nobody would pay. [h3] The group is worth [h3b] $820,000.
 
 ## Where it all goes (sheet)
 
@@ -299,8 +301,8 @@ strip done 4 @q6 $2,215,000
 statement Assets from the coffee company | Fair value
 - @q1 __@q1b Inventory__ | $295,000
 - @q2 __@q2b Warehouse property__ | 1,100,000
-- @q3 Roaster | 500,000
-- @q4 Packing machine | 300,000
+- @q3 __@q3b Roaster__ | 500,000
+- @q4 __@q4b Packing machine__ | 300,000
 - @q5 __@q5b Software__ | 20,000
 - @q6 (double) Total | __@q6b* $2,215,000__
 --- @own
@@ -314,7 +316,7 @@ list plain
 - @o3 For shares and bonds: // __@o3b* price times quantity__
 ```
 
-Here's what Kodiak [ti1] records that day. [q1] The beans are [q1b] $295,000 of inventory. [q2] The warehouse property is [q2b] $1,100,000. [q3] The roaster is $500,000, [q4] and the packing machine is $300,000. [q5] The software is [q5b] $20,000, an intangible asset. [q6] In all, that's [q6b] $2,215,000. [own] The machines were valued together, but they're [ti2] recorded one by one. [o1] Each one keeps [o1b] a line of its own. [o2] And remember that only [o2b] nonfinancial assets, like land and machines, have a best use. [o3] Shares and bonds don't. For those, it's just [o3b] the price, times the quantity.
+Here's what Kodiak [ti1] records that day. [q1] The beans are [q1b] $295,000 of inventory. [q2] The warehouse property is [q2b] $1,100,000. [q3] The roaster is [q3b] $500,000, [q4] and the packing machine is [q4b] $300,000. [q5] The software is [q5b] $20,000, an intangible asset. [q6] In all, that's [q6b] $2,215,000. [own] The machines were valued together, but they're [ti2] recorded one by one. [o1] Each one keeps [o1b] a line of its own. [o2] And remember that only [o2b] nonfinancial assets, like land and machines, have a best use. [o3] Shares and bonds don't. For those, it's just [o3b] the price, times the quantity.
 
 ## The whole thing on one screen (recap)
 

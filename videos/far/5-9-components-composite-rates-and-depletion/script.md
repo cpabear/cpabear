@@ -5,328 +5,285 @@ subtitle: A roof, a fleet of trucks, and a mine
 bear: bicycle
 voice: Brendon
 spoken: shine
-strip: Components | Composite | Retirement | Depletion | Ore sold
+strip: A roof | A fleet | A mine
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---
 
-## Three special ways to allocate cost (hook)
+## When one life doesn't fit (hook)
 
 ```screen
-# Not every asset is depreciated __@ti1 one piece at a time__
-[left 42]
-image depletion-mine-fleet 4:3 w=540
-[right]
-big @op Under __@asc ASC 360__, three methods:
-list plain
-- @p1 __@p1b* Split__ one asset into parts
-- @p2 __@p2b* Group__ assets under one rate
-- @p3 __@p3b* Deplete__ a resource per ton
---- @three
-# Kodiak Mining Co. uses __@ti2 all three__
-cards h=220
-- @c1 ![warehouse] __@c1b A warehouse roof__ ;; Wears out before // the walls do
-- @c2 ![three-trucks] __@c2b A truck fleet__ ;; One rate for // the whole pool
-- @c3 ![earth-layers] __@c3b A copper mine__ ;; Used up one ton // at a time
+# One asset, one life. __@ti1=yellow That doesn't always fit__
+cards h=230
+- @a1 ![warehouse] __@a1b A roof__ ;; It wears out long // before the walls do
+- @a2 ![three-trucks] __@a2b A fleet__ ;; Too many trucks // to follow one by one
+- @a3 ![depletion-mine-fleet] __@a3b A mine__ ;; It doesn't wear out. // It gets used up
+--- @way
+# So there are __@ti2 three other ways__
+table Name | How it spreads the cost
+- @b1 Component depreciation | One asset, __@b1b in parts__
+- @b2 Composite depreciation | Many assets, __@b2b at one rate__
+- @b3 Depletion | A mine, __@b3b by the ton__
 ```
 
-Most fixed assets go through depreciation as one whole unit from start to finish. [op] Under [asc] ASC 360, though, three special rules do not work [ti1] one piece at a time. [p1] You can [p1b] split a single big asset into parts, [p2] [p2b] group many assets into one pool under a single rate, [p3] or [p3b] deplete a natural resource per ton as you dig it up. [three] Kodiak Mining Co. uses [ti2] all three on its books: [c1] [c1b] a warehouse roof that wears out fast, [c2] [c2b] a fleet of haul trucks and loaders, [c3] and [c3b] a copper mine. [title] In this video, we'll split [comp] that warehouse into parts and [replace] swap its roof early. Then we'll work out [fleet] a composite rate and life, [retire] retire one truck with no gain or loss, build [mine] a mine's depletion base, split [ore] the ore between inventory and cost of goods sold, and [revise] update reserves in Year 2.
+You usually depreciate an asset as one thing, with one life. But that [ti1] doesn't always fit. [a1] A warehouse has [a1b] a roof that wears out long before the walls do. [a2] A company with [a2b] a whole fleet has too many trucks to follow one by one. [a3] And [a3b] a mine doesn't wear out at all. It gets used up. [way] So there are [ti2] three other ways to spread a cost. [b1] Component depreciation takes one asset [b1b] in parts. [b2] Composite depreciation puts many assets together, [b2b] at one rate. [b3] And depletion spreads the cost of a mine [b3b] by the ton. [title] In this video, we'll use all three, for one company. We'll start with [comp] a warehouse, in two parts, and see [replace] what happens when it loses its roof. Then we'll take [fleet] a fleet of trucks, [retire] and sell one of them. Last, we'll open [mine] a mine, [ore] dig up the ore, [revise] and find out that there's more of it than we thought.
 
-## Splitting one asset into components (comp)
+## A warehouse in two parts (comp)
 
 ```screen
 strip 1
-# __@ti1 Component depreciation__ splits major parts
-buckets h=180
-- @pl ![plane] An aircraft
-  - @pl1 __@pl1b Engines__: shorter life
-  - @pl2 __@pl2b Airframe__: longer life
-- @wh ![warehouse] A warehouse
-  - @wh1 __@wh1b Roof__: 10 years
-  - @wh2 __@wh2b Structure__: 40 years
-text @gaap Under U.S. GAAP: __@gaap2* permitted, not required__
---- @buy
-# Kodiak Mining Co. buys a __@ti2 $1,000,000 warehouse__
-stack max=1000000 January 1, Year 1, zero salvage value
-- @st gray 800000 __@st2 $800,000__ ;; Structure: 40-year life
-- @rf green 200000 __@rf2 $200,000__ ;; Roof: 10-year life
-text @same One building, __@same2* two depreciation schedules__
---- @calc
-# Splitting the roof __@ti3 raises annual expense__
-table Warehouse, Year 1 | Cost | Life | A year
-- @t1 Structure | $800,000 | 40 years | ((@t1b=black $20,000))
-- @t2 Roof | 200,000 | 10 years | ((@t2b $20,000))
-- @t3 (total) Component total | $1,000,000 | | ((@t3b $40,000))
-- @t4 Whole building | $1,000,000 | 40 years | ((@t4b=black $25,000))
---- @bars
-# Same building, __@ti4 $15,000 more expense__ each year
-columns h=280 max=48 $
-- (legend) gray Whole building (40 yrs, $ thousands)
-- (legend) green Component method ($ thousands)
-- @b1 Year 1 depreciation | ((@b1a=black 25)) | ((@b1b 40))
-text @b2 That extra __@b2b* $15,000 a year__ matches faster roof wear
+# Kodiak Mining Co.'s warehouse has __@ti1 two lives__
+[left 38]
+image warehouse 1:1 w=500
+[right]
+table Part | Cost | It lasts
+- @c1 The roof | __@c1b $200,000__ | __@c1c 10 years__
+- @c2 Everything else | __@c2b 800,000__ | __@c2c 40 years__
+- @c3 (total) The warehouse | ((@c3b=black $1,000,000)) |
+--- @each
+# Each part has __@ti2 its own depreciation__
+table A year of depreciation | | Amount
+- @d1 The roof | $200,000 ÷ 10 years | __@d1b $20,000__
+- @d2 Everything else | $800,000 ÷ 40 years | __@d2b 20,000__
+- @d3 (total) In two parts | | ((@d3b $40,000))
+text @d4 U.S. GAAP __@d4b* allows this, but doesn't require it__
+--- @one
+# As one asset, __@ti3 the expense is lower__
+columns h=300 max=48000 $
+- @e1 One asset | ((@e1b=black 25000))
+- @e2 Two parts | ((@e2b 40000))
+text @e3 In parts, the roof's cost is used up __@e3b* when the roof is__
 ```
 
-Start with [ti1] component depreciation. Big assets often have major parts that wear out at very different speeds. [pl] On a plane, [pl1] the [pl1b] engines wear out long before [pl2] the [pl2b] airframe does. [wh] On Kodiak's warehouse, [wh1] the [wh1b] roof lasts 10 years while [wh2] the main [wh2b] structure lasts 40. [gaap] Under U.S. GAAP, component depreciation is [gaap2] permitted, not required, so a firm may choose to break out big parts on its books. [buy] On January 1, Year 1, Kodiak buys a [ti2] $1 million warehouse with zero salvage value. [st] [st2] $800,000 goes to the walls and frame, [rf] and [rf2] $200,000 goes to the roof. [same] It's one building, with [same2] two lives and two schedules. [calc] See how that [ti3] lifts yearly expense. [t1] The frame over 40 years is [t1b] $20,000 a year. [t2] The roof over 10 years is another [t2b] $20,000. [t3] Add them up and you get [t3b] $40,000 a year. [t4] As one whole 40-year asset, it would be just [t4b] $25,000. [bars] [b1] Look at [b1a] 25 against [b1b] 40: that's [ti4] $15,000 more expense each year. [b2] That extra [b2b] $15,000 reflects how fast the roof wears out in the first decade.
+Kodiak Mining Co. buys a warehouse for a million dollars. But it won't all last [ti1] equally long. [c1] The roof is [c1b] $200,000 of that, and it lasts [c1c] 10 years. [c2] Everything else is [c2b] $800,000, [c2c] and it lasts 40. [c3] [c3b] So Kodiak treats it as two assets. [each] Each part gets [ti2] its own depreciation. To keep it simple, there's no salvage value. [d1] The roof is [d1b] $20,000 a year. [d2] The rest is [d2b] $20,000, too. [d3] So together, it's [d3b] $40,000 a year. [d4] U.S. GAAP [d4b] allows this, but it doesn't make anyone do it. [one] What if Kodiak treats the warehouse as one asset? [e1] Then a million dollars over 40 years is [e1b] $25,000 a year. [e2] In two parts, it was [e2b] $40,000. So the early years have [ti3] less expense. But that's as if the roof would last as long as the walls. [e3] In parts, its cost is used up [e3b] when the roof is.
 
-## Replacing a component early (replace)
+## The roof is gone (replace)
 
 ```screen
-strip done 1 @bv $40,000 loss
-# Replacing the roof __@ti1 two years early__
-timeline pad=0 0..10
-- @tl year green 0..8 Years 1 to 8: used
-- @tl year gray 8..10 Years 9 and 10: left
-- @tl1 0 January 1, Year 1 ;; Roof cost: $200,000
-- @tl2 8 w=420 __@tl2b January 1, Year 9__ ;; Storm forces replacement
-- @tl3 span green 0..8 __@tl3b 8 years × $20,000 = $160,000__
---- @old
-# The old roof has __@ti2 $40,000 of book value__ left
-[left 38]
-image new-roof 1:1 w=450
+strip 1
+# In Year 9, __@ti1=yellow a storm takes the roof__
+[left 36]
+image torn-roof 1:1 w=460
 [right]
-table Old roof, January 1, Year 9 |
-- @o1 Original cost | $200,000
-- @o2 Accumulated depreciation | (160,000)
-- @o3 (total) Remaining book value | ((@bv $40,000))
-text @o4 New roof: __@o4b $240,000__, 10-year life
---- @rem
-# Remove the old roof and __@ti3 record the loss__
-journal January 1, Year 9 (remove old roof)
-- @j1 Dr __@j1b Accumulated depreciation (roof)__ | 160,000
-- @j2 Dr __@j2b* Loss on disposal of roof__ | 40,000
-- @j3 Cr __@j3b Building - roof__ | 200,000
-text @j4 Separate tracking gives the __@j4b exact book value__ to write off
---- @add
-# Capitalize the new roof and __@ti4 update the expense__
-journal January 1, Year 9 (install new roof)
-- @n1 Dr __@n1b Building - roof (new)__ | 240,000
-- @n2 Cr Cash | 240,000
-eq @n3 Year 9: $20,000 + $24,000 | @n4 = ((@n4b **$44,000**))
---- @nk
-# What if components were __@ti5=yellow not tracked__?
-[left 38]
-image warehouse 1:1 w=440
-[right]
+big @f1 The roof is __@f1b eight years old__
+stack max=200000 What the old roof cost: $200,000
+- @f2 gray 160000 __@f2b $160,000__ ;; Already depreciated
+- @f3 (hatch) 40000 __@f3b=yellow $40,000__ ;; Not yet
+--- @out
+# What was left of the old roof is __@ti2=yellow a loss__
+journal January 1, Year 9
+- @g1 Dr __@g1b Accumulated depreciation__ | 160,000
+- @g2 Dr __@g2b=yellow* Loss on disposal__ | 40,000
+- @g3 Cr __@g3b Building: old roof__ | 200,000
+--- @new
+strip done 1 @h3 $44,000 a year
+# The new roof is __@ti3 a new asset__
+journal January 1, Year 9
+- @h1 Dr __@h1b Building: new roof__ | 240,000
+- @h1 Cr Cash | 240,000
+eq @h2 $240,000 ÷ 10 years = __@h2b $24,000__ a year
+eq @h3 Year 9: $24,000 + $20,000 for the rest = ((@h3b $44,000))
+--- @whole
+# What if the warehouse was __@ti4=yellow one asset__?
 list plain
-- @nk1 Old roof's cost is __@nk1b=yellow unknown__
-- @nk2 Capitalize the __@nk2b* $240,000 improvement__
-- @nk3 Debit building or __@nk3b accumulated depreciation__
-- @nk4 __@nk4b=yellow* No separate removal loss__ recorded
+- @i1 Nobody knows __@i1b what the old roof cost__
+- @i2 So it may show __@i2b=yellow no loss__ for the old roof
+- @i3 The new roof still goes __@i3b* on the books__ ;; @i4 Debit the building, or its accumulated depreciation
+- @i5 Either way, the warehouse goes up __@i5b by $240,000__
 ```
 
-Now watch what happens if Kodiak has to swap the roof [ti1] two years early. [tl] [tl1] The roof began at $200,000 on day one. [tl3] Over eight full years, Kodiak booked [tl3b] $160,000 of wear on it. [tl2] Then on [tl2b] January 1, Year 9, a storm forces a new roof. [old] Look at what's left. [o1] Cost is $200,000, [o2] less 160 booked so far, [o3] so [bv] [ti2] $40,000 of book value is left. [o4] The new roof costs [o4b] $240,000 and will last 10 years. [rem] First, clear the old roof off the books and [ti3] take the loss. [j1] Debit [j1b] accumulated depreciation for 160, [j3] credit [j3b] the old roof for its full cost, [j2] and debit [j2b] loss on disposal for the $40,000 left over. [j4] You know that [j4b] exact loss only because the roof had its own account. [add] Next, put the new roof on the books: [n1] debit [n1b] the new roof for $240,000 [n2] and credit cash. [n3] Now [ti4] update Year 9 expense: 20 for the frame plus 24 for the new roof [n4] gives [n4b] $44,000 a year. [nk] What if Kodiak had [ti5] not tracked parts at all? [nk1] Since the old roof's cost is [nk1b] unknown, [nk2] you capitalize the [nk2b] $240,000 improvement [nk3] to the building or to [nk3b] accumulated depreciation, [nk4] with [nk4b] no separate loss on the old roof.
+Now watch what the parts are good for. At the start of Year 9, [ti1] a storm takes the roof, and it isn't insured. [f1] The roof is [f1b] eight years old. [f2] So [f2b] $160,000 of its cost is already depreciated, [f3] and [f3b] $40,000 isn't. [out] That roof is gone, so take it off the books. [g1] Debit [g1b] its accumulated depreciation, [g3] and credit [g3b] what it cost. [g2] The $40,000 between them is [ti2] [g2b] a loss. [new] Then Kodiak puts on [ti3] a new roof. [h1] That's a new asset, so [h1b] debit it for what it costs, $240,000. [h2] It lasts 10 years, so that's [h2b] $24,000 a year. [h3] Add $20,000 for the rest of the building, and Year 9's depreciation is [h3b] $44,000. [whole] And what if Kodiak had treated it all as [ti4] one asset? [i1] Then its records don't say [i1b] what the old roof cost. [i2] If it can't work that out, there's [i2b] no loss to show. [i3] The new roof still goes [i3b] on the books. [i4] You debit the building, or you take it out of accumulated depreciation. [i5] Either way, the warehouse goes up [i5b] by $240,000.
 
-## One composite rate for a fleet (fleet)
+## One rate for a fleet (fleet)
 
 ```screen
 strip 2
-# __@ti1 Group and composite__ pool assets together
-buckets h=175
-- @gr ![three-trucks] Group depreciation
-  - @gr1 __@gr1b Similar__ assets (identical trucks)
-- @cp ![loader] Composite depreciation
-  - @cp1 __@cp1b Dissimilar__ assets (mixed fleet)
-text @one Both use __@one2* one rate__ and __@one3* one accumulated depreciation account__
---- @sched
-# Schedule for __@ti2 Kodiak Mining Co.'s fleet__
-table Asset class | Cost | Salvage | Base | Life | Annual
-- @s1 Trucks | $200,000 | $20,000 | $180,000 | 5 yrs | __@s1b $36,000__
-- @s2 Loaders | 160,000 | 16,000 | 144,000 | 8 yrs | __@s2b 18,000__
-- @s3 Trailers | 40,000 | 4,000 | 36,000 | 6 yrs | __@s3b 6,000__
-- @s4 (total) Fleet total | ((@s4a=black $400,000)) | $40,000 | ((@s4b=black $360,000)) | | ((@s4c $60,000))
+# Too many to follow __@ti1 one by one__
+buckets h=210
+- @j1 ![three-trucks] Group depreciation
+  - @j1b Assets __@j1c of the same kind__
+- @j2 ![loader] Composite depreciation
+  - @j2b __@j2c Different kinds__ together
+text @j3 Both have one rate, and __@j3b* one accumulated depreciation account__
+--- @sch
+# First, __@ti2 a year of depreciation__ for each kind
+table The fleet | Cost | Less salvage | Years | A year
+- @k1 Trucks | __@k1a $300,000__ | __@k1b $270,000__ | __@k1c 6__ | __@k1d $45,000__
+- @k2 Loaders | 180,000 | 144,000 | 8 | __@k2b 18,000__
+- @k3 Trailers | 120,000 | 90,000 | 10 | __@k3b 9,000__
+- @k4 (total) The fleet | ((@k4b=black $600,000)) | ((@k4c=black $504,000)) | | ((@k4d $72,000))
 --- @rate
-# The composite rate divides by __@ti3 total cost__
-eq @r1 Composite rate = $60,000 ÷ $400,000 | @r2 = ((@r2b **15%**))
-note @rtrap Watch the denominator ;; Dividing by the $360,000 base gives __@rtrap2=yellow* 16.7%, which is wrong__.
-text @r3 Multiply the rate by __@r3b* total cost__, not the base
+# The rate is a share of __@ti3 the whole cost__
+eq @l1 $72,000 ÷ $600,000 of cost | @l2 = ((@l2b 12%)) a year
+list plain
+- @l3 Don't divide by __@l3b=yellow the $504,000__
+- @l4 The salvage value is __@l4b* already out__ of the $72,000
 --- @life
-# Composite life uses the __@ti4 depreciable base__
-eq @l1 Composite life = $360,000 ÷ $60,000 | @l2 = ((@l2b **6 years**))
-text @l3 Rate uses __@l3b* total cost__; life uses __@l3c* depreciable base__
---- @fent
-strip done 2 @l5b 15% / 6 yrs
-# One journal entry covers __@ti5 the whole fleet__
-journal December 31, Year 1 (fleet depreciation)
-- @l4 Dr __@l4b Depreciation expense__ | 60,000
-- @l5 Cr __@l5b Accumulated depreciation (fleet)__ | 60,000
-eq @l6 $400,000 total cost × 15% = ((@l6b **$60,000**))
+# And its life comes from __@ti4 what is depreciated__
+eq @m1 $504,000 ÷ $72,000 a year | @m2 = ((@m2b 7 years))
+stack max=504000 The fleet's $504,000, seven years of $72,000
+- @m3 green 72000 Year 1
+- @m3+0.3 green 72000 Year 2
+- @m3+0.6 green 72000 Year 3
+- @m3+0.9 green 72000 Year 4
+- @m3+1.2 green 72000 Year 5
+- @m3+1.5 green 72000 Year 6
+- @m3+1.8 green 72000 Year 7
+--- @ent
+# One entry for __@ti5 the whole fleet__
+journal December 31, Year 1
+- @n1 Dr __@n1b Depreciation expense__ | 72,000
+- @n2 Cr __@n2b Accumulated depreciation: fleet__ | 72,000
+eq @n3 12% × $600,000 = __@n3b $72,000__
 ```
 
-Now go the other way. Instead of splitting one asset up, [ti1] group and composite methods pool many assets together. [gr] Group pools [gr1] [gr1b] similar assets, like matching trucks. [cp] Composite pools [cp1] [cp1b] mixed assets, like trucks, loaders, and trailers. [one] Both follow the same math: [one2] one average rate and [one3] one shared accumulated depreciation pool. [sched] Look at [ti2] Kodiak's fleet on day one. [s1] The trucks have a 180 base over five years, so [s1b] $36,000 a year. [s2] The loaders spread 144 over eight years, or [s2b] $18,000. [s3] The trailers spread 36 over six years, or [s3b] $6,000. [s4] Sum each column: [s4a] $400,000 of cost, [s4b] $360,000 of base, and [s4c] $60,000 a year in total. [rate] Now find the composite rate. [r1] Take the 60 a year and divide by [ti3] $400,000 of total cost, [r2] and you get [r2b] 15%. [rtrap] Watch the trap: if you divide by the 360 base, you get [rtrap2] 16.7%, which is wrong. [r3] You always divide by and multiply by [r3b] total cost. [life] Composite life uses the base instead: [l1] divide the [ti4] $360,000 base by 60 a year, [l2] and the pool lasts [l2b] 6 years. [l3] Keep them straight: rate uses [l3b] total cost, while life uses [l3c] the base. [fent] At year-end, [ti5] one entry books the whole fleet: [l4] debit [l4b] expense [l5] and credit [l5b] the fleet pool for $60,000. [l6] Check it: 400 times 15% equals [l6b] $60,000.
+Next, Kodiak's fleet. It has trucks, loaders, and trailers, and nobody wants to follow them [ti1] one by one. [j1] If they were [j1b] all [j1c] of the same kind, you'd call it group depreciation. [j2] With [j2b] [j2c] different kinds together, it's composite. The work is the same. [j3] There's one rate, and [j3b] one accumulated depreciation account for all of them. [sch] To get the rate, start with [ti2] a year of depreciation for each kind. [k1] The trucks cost [k1a] $300,000. Less their salvage value, that's [k1b] $270,000. Over [k1c] six years, it's [k1d] $45,000 a year. [k2] The loaders come to [k2b] $18,000, [k3] and the trailers to [k3b] $9,000. [k4] So the fleet cost [k4b] $600,000. Kodiak will depreciate [k4c] $504,000 of that, at [k4d] $72,000 a year. [rate] [l1] Now divide the $72,000 by [ti3] the whole cost, [l2] and the rate is [l2b] 12%. [l3] It's easy to divide by [l3b] the $504,000 instead. [l4] But the salvage value is [l4b] already out of the $72,000, so you'd take it out twice. [life] The fleet has a life, too, and that one does come from [ti4] the $504,000. [m1] At $72,000 a year, [m2] it lasts [m2b] seven years. [m3] So after seven years like this, the whole $504,000 is used up. [ent] So every December, there's one entry for [ti5] the whole fleet. [n1] Debit [n1b] depreciation expense, [n2] and credit [n2b] the fleet's accumulated depreciation. [n3] It's 12% of the cost, or [n3b] $72,000.
 
-## Retiring one truck from the group (retire)
+## One truck leaves (retire)
+
+```screen
+strip 2
+# In Year 3, __@ti1 one truck is sold__
+[left 38]
+image truck-sale 1:1 w=480
+[right]
+table January 1, Year 3 | Amount
+- @o1 What the truck cost | __@o1b=black $50,000__
+- @o2 What it sells for | __@o2b $18,000__
+big @o3 Is that __@o3b=yellow a loss__?
+text @o4 Nobody followed __@o4b one truck's depreciation__
+--- @non
+# There is __@ti2 no gain and no loss__
+journal January 1, Year 3
+- @p1 Dr __@p1b Cash__ | 18,000
+- @p2 Dr __@p2b* Accumulated depreciation: fleet__ | 32,000
+- @p3 Cr __@p3b Fleet__ | 50,000
+--- @avg
+# A fleet's rate __@ti3 expects this__
+buckets h=170
+- @q1 ![calendar] Some leave early
+  - @q1b The account gives up __@q1c a little more__
+- @q2 ![truck-repair] Some last longer
+  - @q2b The account gives up __@q2c a little less__
+text @q3 Over the whole fleet, __@q3b* it evens out__
+--- @acct
+# What is left in __@ti4 the account__?
+tacct Accumulated depreciation: fleet
+- @r1 right Year 1 | 72,000
+- @r2 right Year 2 | 72,000
+- @r3 left The truck | 32,000
+- @r4 right (total) Left | ((@r4b $112,000))
+--- @nxt
+strip done 2 @s3 $66,000 in Year 3
+# The rate stays, and __@ti5 the cost goes down__
+eq @s1 $600,000 - $50,000 = __@s1b $550,000__ of cost left
+eq @s2 12% × $550,000 | @s3 = ((@s3b $66,000)) in Year 3
+text @s4 Not __@s4b=yellow $72,000__: that truck is gone
+```
+
+Two years later, Kodiak [ti1] sells one truck. [o1] It had cost [o1b] $50,000, [o2] and it sells for [o2b] $18,000. [o3] Is that [o3b] a loss? You can't say, [o4] because nobody followed [o4b] that one truck's depreciation. It's all in the fleet's account. [non] So there's [ti2] no gain and no loss. [p1] Debit [p1b] cash for the $18,000. [p3] Credit [p3b] the fleet for the truck's full cost. [p2] And the other $32,000 comes out of [p2b] accumulated depreciation. [avg] Why is that fair? Because the rate is an average, and it [ti3] expects this. [q1] Some trucks leave early, [q1b] and take [q1c] more out of the account than they put in. [q2] Others last longer than planned, [q2b] [q2c] and take less. [q3] Over the whole fleet, [q3b] it evens out. [acct] So what's left in [ti4] the account? [r1] $72,000 went in for Year 1, [r2] and another $72,000 for Year 2. [r3] The truck took out $32,000, [r4] so there's [r4b] $112,000. [nxt] In Year 3, [ti5] the rate stays at 12%, but the fleet is smaller. [s1] Its cost is now [s1b] $550,000, [s2] [s3] so depreciation is [s3b] $66,000. [s4] It isn't [s4b] $72,000 any more, because that truck is gone.
+
+## What a mine costs (mine)
 
 ```screen
 strip 3
-# Kodiak Mining Co. sells __@ti1 one truck__ in Year 3
-[left 38]
-image truck-sale 1:1 w=450
+# A mine gets __@ti1 used up__
+[left 42]
+image depletion-mine-fleet 4:3 w=560
 [right]
+big @t1 The name for that is __@t1b* depletion__
 list plain
-- @tr1 Sold on __@tr1b January 1, Year 3__
-- @tr2 Original cost: __@tr2b $40,000__
-- @tr3 Cash received: __@tr3b $12,000__
-- @tr4 Truck's own 5-year life // and $4,000 salvage: __@tr4b=yellow* ignored__
---- @entry
-strip done 3 @e2 $0 gain/loss
-# No gain or loss: __@ti2 plug accumulated depreciation__
-journal January 1, Year 3 (retire one truck)
-- @e1 Dr __@e1b Cash__ | 12,000
-- @e2 Dr __@e2b* Accumulated depreciation (fleet)__ | 28,000
-- @e3 Cr __@e3b Fleet equipment__ | 40,000
-note @e4 Why $0 gain or loss? ;; Early and late retirements __@e4b* average out__ inside the pool.
---- @pool
-# Watch the __@ti3 shared accumulated depreciation__ pool
-tacct Accumulated depreciation (fleet)
-- @p1 right Year 1 depreciation | 60,000
-- @p2 right Year 2 depreciation | 60,000
-- @p3 left Year 3 truck retirement | 28,000
-- @p4 right (total) Balance before Year 3 | ((@p4b $92,000))
-text @p5 Fleet cost left in service: __@p5b* $360,000__
---- @nextyr
-# Apply the same 15% rate to __@ti4 remaining fleet cost__
-eq @y1 Remaining cost: $400,000 - $40,000 = __@y1b $360,000__
-eq @y2 Year 3 expense: $360,000 × 15% | @y3 = ((@y3b **$54,000**))
-note @ytrap Do not keep using $400,000 ;; Once a truck leaves, __@ytrap2=yellow* the rate applies only to remaining cost__.
+- @t2 Mines, oil, gas, and __@t2b timber__
+- @t3 The cost is spread over __@t3b the tons__
+--- @law
+# The law says: __@ti2 clean it up__ at the end
+stack max=1300000 Cleaning up will cost $1,300,000, years from now
+- @u1 green 700000 __@u1b $700,000__ ;; What that is worth today
+- @u2 (hatch) 600000 __@u2b=yellow $600,000__ ;; An expense of later years
+text @u3 Only __@u3b* what it's worth today__ goes into the mine
+--- @add
+# So what is there __@ti3 to spread__?
+bridge h=400 $
+- @v1 (start) The right // to dig | ((@v1b=black 7,300,000))
+- @v2 Opening // the mine | ((@v2b +800,000))
+- @v3 Cleaning // it up | ((@v3b +700,000))
+- @v4 The land, // afterward | ((@v4b -400,000))
+- @v5 (total) To spread | ((@v5b 8,400,000))
+--- @ton
+# One ton costs __@ti4 $2.40__
+eq @w1 $8,400,000 ÷ __@w1b 3,500,000 tons__ | @w2 = ((@w2b $2.40 a ton))
+text @w3 Nobody can count them yet, so it is __@w3b* an estimate__
 ```
 
-Here's the exam's favorite composite trap. [tr1] On [tr1b] January 1, Year 3, Kodiak sells [ti1] one truck from the fleet. [tr2] That truck cost [tr2b] $40,000, [tr3] and the buyer pays [tr3b] $12,000 cash. [tr4] The prompt may list the truck's own 5-year life and $4,000 salvage to tempt you into booking a loss. [tr4b] Leave them out. [entry] In a group pool, retiring one asset brings zero gain or loss. [e1] Debit [e1b] cash for 12, [e3] credit [e3b] fleet equipment for the $40,000 cost, [e2] and [ti2] plug the $28,000 gap to [e2b] accumulated depreciation. [e4] Nobody tracks one truck's book value, because early and late sales [e4b] average out in the pool. [pool] Trace the [ti3] T account. [p1] Year 1 put 60 in, [p2] and Year 2 put another 60 in, making 120. [p3] The $28,000 debit [p4] trims the pool to [p4b] $92,000 before Year 3 starts, [p5] while [p5b] $360,000 of cost stays on the road. [nextyr] Now find Year 3 expense. [y1] Remaining cost is [y1b] $360,000. [y2] Apply the same 15% rate to [ti4] that lower cost, [y3] and Year 3 expense drops to [y3b] $54,000. [ytrap] Don't stick with $400,000: [ytrap2] once a truck leaves the asset account, the rate hits only what stays.
+Last, the mine. A mine doesn't get old, it gets [ti1] used up. [t1] The name for that is [t1b] depletion. [t2] You use it for mines, for oil and gas, and for [t2b] timber. [t3] And you spread the cost over [t3b] the tons, not the years. So what does a mine cost? One part is easy to get wrong. [law] The law makes Kodiak [ti2] clean up the land when it's done, and that will take $1.3 million. But it's years from now, [u1] so today it's worth only [u1b] $700,000. [u3] That's [u3b] the part that goes into the mine. [u2] The other [u2b] $600,000 comes in later, a little each year, as an expense. [add] Now add it all up. [v1] Kodiak pays [v1b] $7.3 million for the right to dig. [v2] It spends [v2b] $800,000 on roads and tunnels to open the mine. [v3] Cleaning up adds [v3b] the $700,000. [v4] When it's all over, the land can be sold for [v4b] $400,000, so take that off, like a salvage value. [v5] That leaves [v5b] $8,400,000 [ti3] to spread. [ton] [w1] Kodiak expects to get [w1b] 3,500,000 tons out of the ground. [w2] So every ton costs [ti4] [w2b] $2.40. [w3] But nobody can count what's still under the ground, so that's only [w3b] an estimate.
 
-## Building a mine's depletion base (mine)
+## From the mine to the customer (ore)
 
 ```screen
-strip 4
-# __@ti1 Depletion__ allocates cost per unit extracted
-[left 40]
-image depletion-mine-fleet 4:3 w=520
-[right]
-big @d1 Oil, gas, minerals, and timber
-list plain
-- @d2 Consumed as they are __@d2b* extracted__
-- @d3 Uses __@d3b* units of production__
-- @d4 Starts with the __@d4b depletion base__
---- @base
-# Build Kodiak Mining Co.'s __@ti2 $5,500,000 depletion base__
-bridge h=380 $
-- @m1 (start) Mineral // rights | ((@m1b=black 4,800,000))
-- @m2 Development // costs | ((@m2b +600,000))
-- @m3 Restoration // (ARO PV) | ((@m3b +400,000))
-- @m4 Residual // land value | ((@m4b -300,000))
-- @m5 (total) Depletion // base | ((@m5b 5,500,000))
---- @traps
-# Two rules candidates __@ti3=yellow often miss__
-buckets h=200
-- @tp1 ![earth-layers] Restoration (ARO)
-  - @tp1a Undiscounted future cost: $900,000
-  - @tp1b Use __@tp1c* present value__: $400,000
-- @tp2 ![farmland] Residual land value
-  - @tp2a Restored land worth $300,000
-  - @tp2b __@tp2c* Subtract__ it from the base
---- @per
-strip done 4 @u2 $2.20 / ton
-# Divide by __@ti4 recoverable tons__ for the rate
-eq @u1 $5,500,000 ÷ 2,500,000 tons | @u2 = ((@u2b **$2.20 per ton**))
-text @u3 Every ton extracted pulls __@u3b* $2.20__ out of the mine
---- @mbs
-# Residual value does __@ti5=yellow not reduce__ the asset's cost
-statement Kodiak Mining Co. ;; Balance sheet, January 1, Year 1 |
-- @bs1 Copper mine ($4.8M + $0.6M + $0.4M) | ((@bs1b=black $5,800,000))
-text @bs2 Residual value reduces only the __@bs2b* depletion base__
+strip 3
+# First, the cost goes into __@ti1 inventory__
+eq @x1 __@x1b 400,000 tons__ dug up × $2.40 | @x2 = ((@x2b $960,000))
+journal Year 1
+- @x3 Dr __@x3b* Inventory: ore__ | 960,000
+- @x4 Cr __@x4b Accumulated depletion__ | 960,000
+--- @sold
+# It is an expense __@ti2 when the ore is sold__
+stack max=960000 The ore from Year 1: 400,000 tons
+- @y1 green 840000 __@y1b $840,000__ ;; Sold, 350,000 tons: cost of goods sold
+- @y2 gray 120000 __@y2b $120,000__ ;; In the yard, 50,000 tons
+--- @bs
+# The mine and the ore have __@ti3 a line each__
+statement Kodiak Mining Co. ;; Balance Sheet, December 31, Year 1 | Amount
+- @z1 Inventory: ore | __@z1b $120,000__
+- @z2 Copper mine | __@z2b 8,800,000__
+- @z3 Accumulated depletion | __@z3b (960,000)__
+- @z4 (total) Copper mine, net | ((@z4b $7,840,000))
+text @z5 The land's $400,000 is __@z5b=yellow* still in the cost__
 ```
 
-Now turn to the copper mine. [d1] Natural resources like oil, gas, minerals, and timber [d2] get physically [d2b] used up as you extract them. [d3] So [ti1] depletion follows [d3b] units of production, [d4] starting with the [d4b] depletion base. [base] On day one, Kodiak pays [m1] [m1b] $4.8 million for mineral rights, [m2] spends [m2b] $600,000 on shafts and tunnels to open the site, [m3] and adds an asset retirement obligation, or ARO, at its [m3b] $400,000 present value. [m4] Then take off the [m4b] $300,000 value of the restored land. [m5] That gives a [ti2] $5.5 million [m5b] base. [traps] Pause on two traps people [ti3] often miss. [tp1] Even if the future cleanup bill will be [tp1a] $900,000 undiscounted, [tp1b] only the [tp1c] $400,000 present value goes into the mine. [tp2] And [tp2a] just like salvage value, [tp2b] [tp2c] subtract the land value Kodiak gets to keep at the end. [per] Kodiak expects 2.5 million [ti4] recoverable tons. [u1] Divide $5.5 million by 2.5 million tons, [u2] and the rate is [u2b] $2.20 a ton. [u3] Every ton dug up pulls [u3b] $2.20 out of the mine. [mbs] Check the balance sheet on day one: [bs1] the mine sits at [bs1b] $5.8 million, its full cost. [bs2] Residual value cuts the [bs2b] base, [ti5] not the asset's recorded cost.
+In Year 1, [x1] Kodiak digs up [x1b] 400,000 tons. [x2] At $2.40 each, that's [x2b] $960,000. Is that an expense? Not yet. [x3] The ore is something to sell, so the cost goes into [x3b] [ti1] inventory. The miners' pay goes there, too. [x4] And the credit goes to [x4b] accumulated depletion. [sold] It becomes an expense [ti2] when the ore is sold. [y1] Kodiak sells 350,000 tons, so [y1b] $840,000 moves to cost of goods sold. [y2] The other 50,000 tons are still in the yard, and [y2b] $120,000 stays with them. [bs] On the balance sheet, [ti3] each has a line. [z1] The ore is in inventory, at [z1b] $120,000. [z2] The mine is there at [z2b] $8.8 million, [z3] less [z3b] $960,000 of depletion. [z4] So it's [z4b] $7,840,000, net. [z5] Why $8.8 million, and not 8.4? Because what the land will bring in [z5b] only limits how much you deplete. It isn't taken out of the cost.
 
-## Inventory first, then cost of goods sold (ore)
+## There is more ore (revise)
 
 ```screen
-strip 5
-# In Year 1, Kodiak Mining Co. extracts __@ti1 300,000 tons__
+strip 3
+# In Year 2, a survey finds __@ti1 more copper__
 [left 38]
-image loader 1:1 w=450
+image survey-truck 1:1 w=480
 [right]
-list plain
-- @ex1 Extracted in Year 1: __@ex1b 300,000 tons__
-- @ex2 Sold in Year 1: __@ex2b 240,000 tons__
-- @ex3 Unsold on December 31: __@ex3b 60,000 tons__
-eq @ex4 300,000 × $2.20 = ((@ex4b **$660,000**))
---- @ent
-# Depletion is a __@ti2 product cost__, not an expense yet
-journal Year 1 (extraction of 300,000 tons)
-- @k1 Dr __@k1b* Inventory (ore)__ | 660,000
-- @k2 Cr __@k2b Accumulated depletion__ | 660,000
-note @k3 Common mistake ;; Do not debit __@k3b=yellow* depletion expense__ for unsold ore.
---- @split
-strip done 5 @sp1b $528,000 COGS
-# Only the __@ti3 sold tons__ reach cost of goods sold
-stack max=660000 Year 1 depletion on 300,000 extracted tons: $660,000
-- @sp1 green 528000 __@sp1b $528,000__ ;; Sold: 240,000 tons, COGS
-- @sp2 gray 132000 __@sp2b $132,000__ ;; Unsold: 60,000 tons, Inventory
-eq @sp3 Sold: 240,000 × $2.20 = $528,000
-eq @sp4 Unsold: 60,000 × $2.20 = $132,000
---- @fsbs
-# On the Year 1 __@ti4 balance sheet__
-[left 36]
-image packages 1:1 w=420
-[right]
-statement Kodiak Mining Co. ;; Balance sheet, Dec 31, Year 1 |
-- @f2 Copper mine, at cost | $5,800,000
-- @f3 Accumulated depletion | (660,000)
-- @f4 (total) __@f4b Copper mine, net__ | ((@f4c=black $5,140,000))
-- @f5 __@f5b Inventory (ore)__ | ((@f5c $132,000))
---- @fsis
-# On the Year 1 __@ti5 income statement__
-statement Kodiak Mining Co. ;; Income statement, Year 1 |
-- @f7 __@f7b Cost of goods sold (COGS)__ | ((@f7c $528,000))
-text @f8 The other $132,000 waits in __@f8b* inventory__ until Year 2
+table Tons still in the ground | Tons
+- @aa1 As planned | __@aa1b=black 3,100,000__
+- @aa2 The new count | __@aa2b 3,720,000__
+text @aa3 Year 1 __@aa3b* stays as it was__
+text @aa4 The old count was __@aa4b the best estimate__ at the time
+--- @nr
+strip done 3 @bb5 $2.00 a ton
+# Spread __@ti2 what is left__ over __@ti3 what is left__
+table The mine | Amount
+- @bb1 To spread, at the start | $8,400,000
+- @bb2 Used up in Year 1 | (960,000)
+- @bb3 (total) Left to spread | ((@bb3b=black $7,440,000))
+eq @bb4 $7,440,000 ÷ 3,720,000 tons | @bb5 = ((@bb5b $2.00 a ton))
+eq @bb6 Year 2: 450,000 tons × $2.00 | @bb7 = __@bb7b $900,000__
 ```
 
-Now trace the ore onto the statements. [ex1] In Year 1, Kodiak digs up [ex1b] [ti1] 300,000 tons, [ex2] sells [ex2b] 240,000 tons, [ex3] and still holds [ex3b] 60,000 tons on December 31. [ex4] Multiply all 300,000 tons by $2.20, and total depletion is [ex4b] $660,000. [ent] When the ore comes out, [k1] debit [k1b] inventory because depletion is a [ti2] product cost of creating ore for sale, [k2] and credit [k2b] accumulated depletion. [k3] Never book unsold ore straight to [k3b] depletion expense. [split] Now split that total between what sold and what stayed. [sp1] For the [ti3] sold tons, [sp3] 240,000 times $2.20 moves [sp1b] $528,000 into cost of goods sold, or COGS. [sp2] For the 60,000 tons left in the yard, [sp4] 60,000 times $2.20 keeps [sp2b] $132,000 in inventory. [fsbs] Look at the [ti4] balance sheet at year-end: [f2] the mine at $5.8 million [f3] less $660,000 depleted [f4] leaves [f4b] [f4c] $5.14 million net, [f5] plus [f5b] [f5c] $132,000 of ore on hand. [fsis] On the [ti5] income statement, [f7] [f7b] COGS holds [f7c] $528,000, [f8] while the rest waits in [f8b] inventory for Year 2.
+In Year 2, a survey of the mine finds [ti1] more copper. [aa1] After Year 1, there should've been [aa1b] 3.1 million tons left. [aa2] The new count is [aa2b] 3,720,000. What do you do with Year 1? [aa3] Nothing. It [aa3b] stays as it was, [aa4] because the old count was [aa4b] the best estimate at the time. You do the same when a machine turns out to last longer. [nr] You spread [ti2] the cost that's left over [ti3] the tons that are left. [bb1] Start with the $8.4 million, [bb2] and take off the $960,000 from Year 1. [bb3] There's [bb3b] $7,440,000 left to spread. [bb4] Divide by the new count, [bb5] and from now on, a ton costs [bb5b] $2.00. [bb6] If Kodiak digs up 450,000 tons in Year 2, [bb7] that's [bb7b] $900,000 into inventory.
 
-## When reserve estimates change (revise)
+## On one screen (recap)
 
 ```screen
 strip off
-# In Year 2, surveys find __@ti1 more recoverable ore__
-[left 38]
-image earth-layers 1:1 w=440
-[right]
-list plain
-- @v1 Start of Year 2: __@v1b new survey__
-- @v2 Remaining ore: __@v2b 2,420,000 tons__
-- @v3 Change in estimate is __@v3b* prospective__
-- @v4 Year 1 is __@v4b=yellow* never restated__
---- @newr
-# Divide __@ti2 remaining base__ by __@ti3 remaining tons__
-table Year 2 depletion rate | Amount
-- @w1 Original depletion base | $5,500,000
-- @w2 Less: Year 1 depletion | (660,000)
-- @w3 (total) Remaining base | ((@w3b=black $4,840,000))
-eq @w4 $4,840,000 ÷ 2,420,000 tons | @w5 = ((@w5b **$2.00 per ton**))
---- @comp3
-# Three methods, __@ti4 three disposal rules__
-table Method | Asset unit | On retirement or sale
-- @z1 Component | One part of an asset | __@z1b* Recognize__ gain or loss
-- @z2 Composite / group | Whole asset pool | __@z2b=yellow* Zero__ gain or loss
-- @z3 Depletion | Each extracted unit | __@z3b* Inventory first__, then COGS
-```
-
-One last twist: what if the mine's reserve count changes? [v1] At the start of Year 2, [v1b] a new survey finds [ti1] more copper under the site than Kodiak first planned on, [v2] lifting remaining reserves to [v2b] 2.42 million tons. [v3] Just like updating useful life, this is a [v3b] prospective change in estimate. [v4] Year 1's rate and statements are [v4b] never restated. [newr] You just set a fresh rate for what's left. [w1] Start with the $5.5 million base, [w2] take off the $660,000 used in Year 1, [w3] and the [ti2] remaining base is [w3b] $4.84 million. [w4] Divide by [ti3] 2.42 million tons left, [w5] and the Year 2 rate falls to [w5b] $2.00 a ton. [comp3] Step back and compare all three methods side by side, since each has [ti4] its own exit rule. [z1] Component splits one asset and [z1b] books a gain or loss when a part is swapped. [z2] Composite pools assets with [z2b] zero gain or loss when one leaves. [z3] And depletion sends each ton to [z3b] inventory first, then COGS when sold.
-
-## The whole thing on one screen (recap)
-
-```screen
-# Components, composite rates, and depletion
+# A roof, a fleet, and a mine
 recap
-- @r1 :layers: Components | Permitted under GAAP; __@r1b* separate lives__
-- @r2 :hammer: Early replacement | Remove old part; __@r2b* record gain or loss__
-- @r3 :percent: Composite rate | Annual depreciation ÷ __@r3b* total cost__
-- @r4 :clock: Composite life | __@r4b* Depreciable base__ ÷ annual depreciation
-- @r5 :truck: Group retirement | __@r5b=yellow* Zero gain or loss__; plug accum. dep.
-- @r6 :pickaxe: Depletion | Add __@r6b* ARO PV__, less residual; __@r6c* inventory first__
+- @cc1 :layers: Parts | @cc1b Each has __@cc1c* its own life__
+- @cc2 :hammer: A part is replaced | @cc2b What was left is __@cc2c=yellow* a loss__
+- @cc3 :percent: A fleet's rate | @cc3b A year's depreciation ÷ __@cc3c* the whole cost__
+- @cc4 :truck: A truck leaves | @cc4b __@cc4c* No gain, no loss__
+- @cc5 :pickaxe: A mine's cost | @cc5b Add __@cc5c* the cleanup__, and take off the land
+- @cc6 :coins: A ton of ore | @cc6b __@cc6c* Inventory first__, an expense when it's sold
 ```
 
-Here it is on one screen. [r1] Component depreciation is allowed under GAAP and gives big parts [r1b] their own lives. [r2] Early replacement clears the old part off the books and [r2b] takes a gain or loss. [r3] The composite rate divides yearly wear by [r3b] total cost. [r4] Composite life divides the [r4b] depreciable base by yearly wear. [r5] Retiring one asset from a pool gives [r5b] zero gain or loss; plug the pool and keep applying the rate to what stays. [r6] And depletion adds [r6b] the ARO at present value, takes off residual value, and hits [r6c] inventory first before cost of goods sold.
+So what do you take from a roof, a fleet, and a mine? [cc1] When one asset is in parts, [cc1b] each part has [cc1c] its own life. [cc2] If a part is replaced early, [cc2b] what was left of it is [cc2c] a loss. [cc3] For a fleet, the rate is [cc3b] a year's depreciation divided by [cc3c] the whole cost. [cc4] When a truck leaves, there's [cc4b] [cc4c] no gain and no loss. [cc5] In a mine's cost, [cc5b] add [cc5c] the cleanup at today's value, and take off what the land will bring. [cc6] And each ton goes [cc6b] to [cc6c] inventory first, and becomes an expense when it's sold.
 
 ## Where to go next (outro)
 
-[links] Every one of these methods still spreads historical cost, whether by part, by pool, or by ton. [next] Next, we leave fixed assets behind and map out how to pick the right accounting method for debt and equity investments. [date] Hope to see you there.
+[links] That's the last video on buildings and machines. [next] In the next one, we'll turn to investments: what a company does with the shares and bonds of other companies, and three questions that tell you how to account for them. [date] I'll see you there.

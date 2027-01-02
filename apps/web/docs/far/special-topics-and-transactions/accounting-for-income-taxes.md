@@ -36,6 +36,12 @@ The two kinds of differences are treated very differently, so the first job in a
 | Nondeductible entertainment and 50% of business meals | Book expense; disallowed portion is never deductible |
 | Life insurance proceeds (company is the beneficiary) | Included in book income; never taxable |
 
+<RealExample logos="travelers" title="Bond interest that the tax never reaches">
+
+Travelers, the insurance company, invests part of its customers' premiums in tax-exempt municipal bonds. For 2025, it reported about \$7.8 billion of income before income taxes. At 21%, the tax would have been about \$1.64 billion, but Travelers reported about \$1.51 billion, an effective rate of 19.3%. Its tax note gives the main reason: nontaxable investment income lowered the tax by \$129 million, or 1.7% of its income ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/R102.htm)).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00570">
 
 Kodiak Corp. reported Year 1 pretax financial income of \$600,000, after including \$50,000 of life insurance proceeds on an officer who died and deducting \$8,000 of premiums on policies on its other officers. Kodiak is the beneficiary of all the policies. It has no temporary differences, the enacted tax rate is 21%, and it made \$100,000 of estimated tax payments. What amount should Kodiak report as income tax expense for Year 1?
@@ -174,6 +180,14 @@ $$
 
 An increase in a DTL adds to tax expense. An increase in a DTA reduces it.
 
+<RealExample logos="google, microsoft" title="Tax expense, the tax bill, and the cash paid">
+
+Alphabet, which owns Google, shows that one year has three different tax numbers. For 2025, its current tax was about \$18.4 billion, and its deferred tax was about \$8.3 billion, so its income tax expense was about \$26.7 billion. The cash that it paid for income taxes that year was about \$21.5 billion, some of it for other years ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/R24.htm)).
+
+Microsoft shows that the deferred part can go either way. In fiscal 2025, a deferred tax benefit of about \$7.1 billion took its current tax of \$28.9 billion down to a tax expense of \$21.8 billion. In fiscal 2026, a deferred tax expense of about \$14.4 billion took its current tax of \$17.8 billion up to a tax expense of \$32.2 billion ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R21.htm)).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00572">
 
 Bear Co. reported Year 1 pretax financial income of \$800,000, which includes \$40,000 of municipal bond interest and a nondeductible \$10,000 fine. Tax depreciation exceeded book depreciation by \$60,000, and accrued warranty expense, deductible when paid, exceeded payments by \$25,000. The enacted tax rate is 21%, and Bear made \$120,000 of estimated tax payments. What amount should Bear report as income taxes payable at December 31, Year 1?
@@ -219,6 +233,22 @@ Dr. Fair value adjustment, AFS securities[a] 40,000
     Cr. Deferred tax liability[l] 8,400
     Cr. Unrealized holding gain, net of tax (OCI)[oci] 31,600
 ```
+
+A prior period adjustment skips this year's income statement altogether. Suppose Polar finds out that it never recorded \$20,000 of deductible repairs last year. The correction lowers beginning retained earnings by \$15,800, which is the \$20,000 less the \$4,200 of tax that it saves, and this year's income tax expense does not change.
+
+```drawing
+id: FIG-FAR-01678
+# Each item keeps its own tax
+text: Four items and the tax that goes with each. Continuing operations carry income tax expense of $168,000. The discontinued operations' loss is shown after the $21,000 of tax that it saves. The unrealized gain in OCI is shown after its $8,400 of deferred tax. The correction of last year's repairs reaches retained earnings after the $4,200 of tax that it saves.
+slide: far/12.9/hook/2
+cards h=230
+- ![shop] Continuing operations ;; Tax expense: // $168,000
+- ![closed-store] Discontinued operations ;; Tax saved: // $21,000
+- ![bond] The gain in OCI ;; Deferred tax: // $8,400
+- ![marked-return] Last year's error ;; Tax saved: // $4,200
+```
+
+So a single tax rate times net income is never the way to start. Ask first which item caused each part of the tax. Reporting the \$147,000 total as income tax expense would be wrong here, because it would mix the saving from the discontinued operations into the tax on continuing operations.
 
 <MultipleChoice id="MCQ-FAR-00573">
 
@@ -383,6 +413,12 @@ Dr. Deferred tax asset[a]       6,300
 ```
 
 An accrued warranty liability works the same way: the expense is recorded for books now and deducted for tax when the repairs are paid.
+
+<RealExample logos="general-motors" title="The tax saving inside a car's warranty">
+
+General Motors records warranty expense when it sells a car, and it gets the tax deduction when it pays for the repair. At the end of 2025, its warranties, together with allowances to dealers and customers, were a deferred tax asset of about \$4.8 billion. Deferred revenue, which is often taxed before it is earned, was another \$2.2 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/R103.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00576">
 
@@ -741,6 +777,14 @@ Kodiak Corp. has a \$90,000 taxable temporary difference from depreciation at De
 
 Kodiak reports a deferred tax liability of \$21,300 at December 31, Year 1. If a later law changes any of those rates, the schedule is redone at the new rates, and the change goes to income tax expense in the period of enactment.
 
+<RealExample logos="union-pacific" title="Five tax rates in one law">
+
+In 2023, Nebraska passed a law that lowers its corporate income tax one year at a time: 7.25% for 2023, 5.84% for 2024, 5.20% for 2025, 4.55% for 2026, and 3.99% from 2027 on ([Nebraska Revised Statute 77-2734.02](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2734.02); the first two are for income over \$100,000). So at the end of 2023, a difference that reverses in 2024 and one that reverses in 2027 had different rates, and both rates were enacted already.
+
+Union Pacific, which has its headquarters in Nebraska, recorded the effect of the new laws in the year they were passed, not in the years when the rates take effect. New tax laws in four states, Nebraska, Iowa, Kansas, and Arkansas, lowered the railroad's deferred tax expense for 2023 by \$114 million ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/100885/000143774924003599/R17.htm)).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00581">
 
 At December 31, Year 1, Polar Co. has a \$120,000 warranty liability, deductible when paid. It expects to pay \$70,000 in Year 2 and \$50,000 in Year 3. The enacted tax rates are 30% for Year 1, 25% for Year 2, and 20% for Year 3 and later years. No valuation allowance is needed. What amount should Polar report as the deferred tax asset for the liability at December 31, Year 1?
@@ -769,6 +813,88 @@ timeline 0..3 pad=0
 ```
 
 </MultipleChoice>
+
+### A Full Provision in a Year When the Rate Changes {/* #a-full-provision-in-a-year-when-the-rate-changes */}
+
+In the comprehensive example above, every difference arose in the same year. Most years start with deferred tax balances from earlier years, and a new law changes those balances too.
+
+Polar Mobility Inc., which sells and rents wheelchairs, has \$900,000 of income before tax in Year 2, including a \$10,000 fine that is never deductible. Its tax rate for Year 2 is 25%. In October of Year 2, a law is enacted that lowers the rate to 20% from Year 3 on. These are its temporary differences:
+
+| Difference | Start of Year 2 | Change in Year 2 | End of Year 2 |
+|---|--:|--:|--:|
+| Extra tax depreciation | \$220,000 | \$140,000 | \$360,000 |
+| Warranty costs not yet deducted | 60,000 | 30,000 | 90,000 |
+| Rent collected in advance | 0 | 40,000 | 40,000 |
+
+<Picture name="far/12.8/wheelchair-repair" />
+
+The provision takes five steps:
+
+1. **Taxable income:** \$900,000 + \$10,000 - \$140,000 + \$30,000 + \$40,000 = **\$840,000**.
+2. **Current tax,** at the rate for Year 2: \$840,000 × 25% = **\$210,000**.
+3. **Year-end balances,** at the rate for Year 3 and later: the DTL is \$360,000 × 20% = **\$72,000**, and the DTA is (\$90,000 + \$40,000) × 20% = **\$26,000**.
+4. **Change in the balances:** the DTL began at \$220,000 × 25% = \$55,000, so it grows by \$17,000. The DTA began at \$60,000 × 25% = \$15,000, so it grows by \$11,000. Deferred tax expense is \$17,000 - \$11,000 = **\$6,000**.
+5. **Income tax expense:** \$210,000 + \$6,000 = **\$216,000**.
+
+```journal
+Dr. Income tax expense[x] 216,000
+Dr. Deferred tax asset[a] 11,000
+    Cr. Deferred tax liability[l] 17,000
+    Cr. Income taxes payable[l] 210,000
+```
+
+The mistake to avoid is in step 3. The whole difference gets the new rate, and not only the part that was added this year:
+
+```drawing
+id: FIG-FAR-01679
+# The new rate reaches the old differences, too
+text: Two bars for the deferred tax liability at the end of Year 2. If the old $220,000 stays at 25%, the liability is $83,000, of which $55,000 is for the old difference and $28,000 is for the new $140,000 at 20%. That is too much. With the whole $360,000 at 20%, it is $72,000.
+slide: far/12.8/balances/4
+stack max=83000 Old part left at 25%: __=yellow $83,000, too much__
+- gray 55000 $55,000 ;; $220,000 at 25%
+- dark 28000 $28,000 ;; $140,000 at 20%
+stack max=83000 All of it at 20%: __$72,000__
+- green 72000 $72,000 ;; $360,000 at 20%
+```
+
+It also helps to see what the \$6,000 is made of. This year's differences add a net \$70,000 × 20% = \$14,000. The new rate takes \$160,000 × 5% = \$8,000 off the net liability that the year began with (\$220,000 - \$60,000 = \$160,000 of net differences). The \$8,000 belongs to Year 2, the year of enactment, although the rate takes effect in Year 3.
+
+What if the law had been enacted in February of Year 3, before the Year 2 statements were issued? Year 2 would still measure its deferred taxes at 25%, and its tax expense would be \$227,500. The effect of the new rate would go into Year 3, and the notes for Year 2 would disclose the change if it is material.
+
+### Deferred Taxes Over Several Years {/* #deferred-taxes-over-several-years */}
+
+A schedule over the whole life of the differences shows what deferred taxes do, and what they do not do. Kodiak Holdings, which makes blenders, earns \$400,000 before tax every year. On its Year 1 return, depreciation is \$60,000 more than in the books, and \$20,000 of warranty repairs in the books are not deducted yet. The depreciation reverses at \$20,000 a year in Years 2, 3, and 4, and the repairs are made at \$10,000 a year in Years 2 and 3. At the end of Year 1, the enacted rates are 20% for Year 1, 25% for Year 2, and 30% for Year 3 and later:
+
+- **DTL, end of Year 1:** \$20,000 × 25% + \$20,000 × 30% + \$20,000 × 30% = **\$17,000**
+- **DTA, end of Year 1:** \$10,000 × 25% + \$10,000 × 30% = **\$5,500**
+
+```drawing
+id: FIG-FAR-01680
+# Each slice of the difference gets the rate of its own year
+text: A bar of Kodiak Holdings' $60,000 of extra depreciation, in three equal parts. The $20,000 that reverses in Year 2 costs $5,000 at 25%. The $20,000 in Year 3 and the $20,000 in Year 4 cost $6,000 each at 30%. Together, the deferred tax liability is $17,000.
+slide: far/12.10/machine
+stack max=60000 Extra depreciation: $60,000
+- gray 20000 $5,000 ;; Year 2, // at 25%
+- green 20000 $6,000 ;; Year 3, // at 30%
+- green 20000 $6,000 ;; Year 4, // at 30%
+text Add them up, and the liability is __$17,000__
+```
+
+In Year 3, a new law lowers the rate for Year 4 to 20%. So at the end of Year 3, the last \$20,000 of depreciation is worth \$4,000 of tax, not \$6,000. Here are all four years:
+
+| | Year 1 | Year 2 | Year 3 | Year 4 |
+|---|--:|--:|--:|--:|
+| Taxable income | \$360,000 | \$410,000 | \$410,000 | \$420,000 |
+| Rate for the year | 20% | 25% | 30% | 20% |
+| **Current tax** | **\$72,000** | **\$102,500** | **\$123,000** | **\$84,000** |
+| DTL, end of year | \$17,000 | \$12,000 | \$4,000 | \$0 |
+| DTA, end of year | 5,500 | 3,000 | 0 | 0 |
+| **Deferred tax** | **11,500** | **(2,500)** | **(5,000)** | **(4,000)** |
+| **Income tax expense** | **\$83,500** | **\$100,000** | **\$118,000** | **\$80,000** |
+
+Each year's deferred tax is the change in the DTL less the change in the DTA. In Year 2, the DTL falls by \$5,000, and the DTA falls by \$2,500, so the deferred tax is a benefit of \$2,500. In Year 3, the expense is 30% of \$400,000, or \$120,000, less the \$2,000 that the new law takes off the Year 4 reversal.
+
+Now add up the four years. The current tax comes to \$381,500, and so does the income tax expense. Deferred taxes move tax from one year to another, and they never change the total.
 
 ### Enacted Rate Changes on OCI Items (No Backward Tracing) {/* #enacted-rate-changes-on-oci-items-no-backward-tracing */}
 
@@ -1007,6 +1133,12 @@ Dr. Liability for unrecognized tax benefits[l] 6,000
     Cr. Income tax expense[x] 6,000
 ```
 
+<RealExample logos="travelers" title="The time ran out, and the tax rate fell">
+
+Early in 2023, Travelers recognized a one-time tax benefit of \$211 million because the statute of limitations had expired for one tax item. It went into income tax expense for 2023, and no earlier year was restated. That helped bring the insurer's effective tax rate down to 11% for 2023. A year later, without such a benefit, the rate was 19% ([Form 10-K for 2025](https://s26.q4cdn.com/410417801/files/doc_financials/2025/q4/TRV-12-31-2025-10K-Web-Version.pdf)).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00585">
 
 Grizzly Inc. has a \$40,000 liability for unrecognized tax benefits from a deduction on its Year 1 tax return and \$6,000 of accrued interest on it, which it classifies as income tax expense. In Year 4, the statute of limitations for the return expired without an examination. Grizzly's Year 4 current tax expense is \$300,000, and its deferred tax expense is \$20,000. What amount should Grizzly report as total income tax expense for Year 4?
@@ -1097,6 +1229,40 @@ An unrecognized tax benefit (UTB) has two balance-sheet presentation rules that 
 - **Noncurrent unless paid within one year:** Classify a liability for unrecognized tax benefits as a **noncurrent liability**, unless the company expects to pay cash (or settle using current assets) within one year (or the operating cycle, if longer), in which case classify it as current.
 - **Netting against NOL or tax credit carryforward DTAs:** Present an unrecognized tax benefit (or the relevant portion) as a **reduction of a deferred tax asset** rather than as a separate liability when an **NOL carryforward, a similar tax loss, or a tax credit carryforward** exists in the **same tax jurisdiction** and is available under the tax law at the reporting date to settle any additional tax that would result from disallowance of the position. If no such carryforward exists in that jurisdiction, or if the company is not permitted (or does not intend) to use it to settle the disallowance, present the UTB as a liability instead. Do not net a UTB against unrelated DTAs such as warranty or bad-debt DTAs.
 
+An example puts these rules together with netting. At the end of Year 2, Panda Industries has these balances:
+
+| Item | Jurisdiction | Amount |
+|---|---|--:|
+| DTL, depreciation | Federal | \$150,000 |
+| DTA, warranty repairs to be made in Year 3 | Federal | 25,000 |
+| DTA, tax credit carryforwards | Federal | 35,000 |
+| Valuation allowance on those credits | Federal | (15,000) |
+| DTA, state NOL carryforward | State | 18,000 |
+
+Panda also has a \$10,000 federal UTB, and the tax law would let it use the credits to settle the extra tax if the position fails. So the UTB comes off the credits' DTA. That leaves one federal amount:
+
+```drawing
+id: FIG-FAR-01681
+# What is left of the federal assets comes off the liability
+text: A running total. The federal deferred tax liability is $150,000. The two federal assets take off $60,000. The valuation allowance makes those assets smaller, which adds back $15,000, and the unrecognized tax benefit adds back $10,000. The net liability is $115,000.
+slide: far/12.11/uncertain/3
+bridge h=400 $
+- (start) Liability | 150000
+- Two assets | -60000
+- Valuation // allowance | +15000
+- UTB | +10000
+- (total) Net // liability | 115000
+[phone]
+table Panda Industries, federal | Amount
+- Liability | $150,000
+- Two assets | (60,000)
+- Valuation allowance | 15,000
+- UTB | 10,000
+- (total) Net liability | $115,000
+```
+
+The balance sheet shows a noncurrent deferred tax liability of \$115,000 and, on a line of its own, a noncurrent deferred tax asset of \$18,000 for the state. The repairs will be made next year, but that does not make any of it current. And if Panda had no credit or NOL carryforward, the \$10,000 would be a separate liability, because it could not come off the warranty DTA.
+
 ---
 
 ## Investee Undistributed Earnings {/* #investee-undistributed-earnings */}
@@ -1110,6 +1276,30 @@ $$
 <Picture name="globe" />
 
 This simplified formula ignores any dividends-received deduction (DRD). If a DRD applies, use only the taxable portion of the undistributed earnings. The **indefinite reversal** exception, which allows a company to skip the DTL when it can show the earnings will be reinvested indefinitely, applies only to the undistributed earnings of **foreign subsidiaries and foreign corporate joint ventures** that are essentially permanent in duration. It does not apply to an ordinary equity-method investee.
+
+Polar Co. owns 30% of Koala Corp., a U.S. company that makes violins, and its tax rate is 21%. In Year 2, Koala earns \$200,000 and pays \$40,000 of dividends:
+
+- **In the books:** 30% of Koala's income, or \$60,000
+- **On the tax return:** 30% of Koala's dividends, or \$12,000
+- **Undistributed earnings:** \$60,000 - \$12,000 = \$48,000
+- **DTL with no DRD:** \$48,000 × 21% = **\$10,080**
+
+Using the whole \$60,000 would count the dividends twice, since they are on this year's return already.
+
+Now suppose that Polar expects to receive the \$48,000 as dividends, and that it can deduct 65% of them. Only 35% will ever be taxed, so the DTL is \$48,000 × 35% × 21% = **\$3,528**, and the other 65% is a permanent difference:
+
+```drawing
+id: FIG-FAR-01682
+# Only 35% of the undistributed earnings will be taxed
+text: A bar of Polar's $48,000 share of Koala's undistributed earnings. 65% of it, $31,200, is never taxed. The other 35%, $16,800, is taxed when it is paid out, and 21% of that is a deferred tax liability of $3,528.
+slide: far/12.6/twist
+stack max=48000 Undistributed earnings: $48,000
+- (hatch) 31200 $31,200 ;; Never taxed
+- green 16800 $16,800 ;; Taxed when it is paid out
+text 21% of $16,800 is a liability of __$3,528__
+```
+
+The expected way of getting the money back decides which computation is right. If Polar expects to sell its shares instead, the undistributed earnings come back as part of a taxable gain, with no DRD, and the DTL is the full \$10,080.
 
 <MultipleChoice id="MCQ-FAR-00588">
 
@@ -1208,6 +1398,30 @@ Panda Industries is not a public business entity. Which of the following must Pa
 The current income tax disclosures come in two tiers. Every entity discloses income taxes paid by jurisdiction, pretax income from continuing operations split between domestic and foreign, and income tax expense split among federal, state, and foreign. Only public business entities add the tabular rate reconciliation in percentages and amounts; other entities describe their significant reconciling items in words. The 12-month estimate of changes in unrecognized tax benefits and the cumulative temporary differences on subsidiaries with no recognized liability are no longer disclosed by anyone.
 
 </MultipleChoice>
+
+### A Rate Reconciliation With Several Lines {/* #a-rate-reconciliation-with-several-lines */}
+
+<Picture name="bamboo-chairs" />
+
+Most public companies have more than one reconciling item. In a later year, Panda Industries, which makes bamboo chairs, earns \$1,000,000 before tax, \$800,000 of it in the United States and \$200,000 abroad. Its income tax expense is \$220,000, so its effective rate is 22%. The table has to lead from 21% to 22%:
+
+| | Amount | Percent |
+|---|--:|--:|
+| Tax at the U.S. federal statutory rate | \$210,000 | 21.00% |
+| State and local income tax, net of federal effect | 47,400 | 4.74% |
+| Foreign tax effects: Ireland, lower tax rate | (16,000) | (1.60%) |
+| Foreign tax effects: other countries | 2,000 | 0.20% |
+| Tax credits: research | (30,000) | (3.00%) |
+| Changes in valuation allowances | 15,000 | 1.50% |
+| Nontaxable or nondeductible items | (8,400) | (0.84%) |
+| **Income tax expense and effective rate** | **\$220,000** | **22.00%** |
+
+When you check a draft of a table like this one, look for four things:
+
+- **State taxes are net of the federal saving.** Panda pays the states \$60,000. It deducts that on its federal return, which saves \$60,000 × 21% = \$12,600, so the line is \$47,400. Under the table, Panda names the states that make up more than half of it.
+- **Temporary differences are not in the table.** Extra tax depreciation lowers current tax and raises deferred tax by the same amount at the same rate, so it does not move the effective rate. A line for it means that something is wrong.
+- **Large items have a line of their own.** The threshold is 5% of the expected tax, \$210,000 × 5% = \$10,500. Ireland and the research credit are over it. The other country's \$2,000 is not, so it can go in an "other" line.
+- **The threshold for taxes paid is a different one.** Panda paid \$210,000 and got a refund of \$10,000, so it discloses \$200,000 of income taxes paid, net. It names each jurisdiction that received at least 5% of that, \$10,000.
 
 ---
 

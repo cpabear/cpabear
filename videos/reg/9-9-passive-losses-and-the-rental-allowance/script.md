@@ -118,7 +118,7 @@ table Can she use it against | Without | With the allowance
 - @e3 __@e3b Her dividends__ | No | ((@e4 Yes))
 ```
 
-That's where the allowance comes in. You need [ti1] two things. [c1] You own [c1b] at least 10% of the rental, [c2] and you [c2b] actively participate. [c3] So you [c3b] approve the tenants, [c4] and [c4b] set the rent. [d0] Be careful, because [ti2] active and [ti3] material sound alike. [d1] Active participation is about who [d1b] makes the decisions. [d2] It's what you need for [d2b] this allowance. [d3] Material participation is about [d3b] how much you work, [d4] and the usual test is [d4b] more than 500 hours. [e0] Sybil owns the whole house, chooses the tenants, and sets the rent. So she gets the allowance, and her rental loss can be used [ti4] against other income. [e1] For [e1b] her wages, [e2] the answer is now yes. [e3] And for [e3b] her dividends, [e4] it's yes, too.
+That's where the allowance comes in. You need [ti1] two things. [c1] First, you own [c1b] at least 10% of the rental. [c2] And second, you [c2b] actively participate. That means you help to run it: [c3] you [c3b] approve the tenants, say, [c4] and you [c4b] set the rent. [d0] Be careful, because [ti2] active and [ti3] material sound alike. [d1] Active participation is about who [d1b] makes the decisions. [d2] It's what you need for [d2b] this allowance. [d3] Material participation is about [d3b] how much you work, [d4] and the usual test is [d4b] more than 500 hours. [e0] Sybil owns the whole house, chooses the tenants, and sets the rent. So she gets the allowance, and her rental loss can be used [ti4] against other income. [e1] For [e1b] her wages, [e2] the answer is now yes. [e3] And for [e3b] her dividends, [e4] it's yes, too.
 
 ## How the allowance shrinks (shrink)
 
@@ -161,7 +161,7 @@ columns h=400
 text @j4 The allowance is __@j4b=yellow* a limit__, and not a deduction
 ```
 
-But the allowance shrinks as [ti0] your income goes up. [r1] Start with [r1b] $25,000. [r2] Take your modified adjusted gross income, or [r2b] modified AGI, [r3] and find the part [r3b] over $100,000. [r4] Then take off [r4b] half of that part. [f0] [f1] Sybil's modified AGI is [f1b] $116,000. [f2] That's over by [f2b] $16,000. [f3] Half of that is [f3b] $8,000, [f4] and it comes off the $25,000. So she can use [ti1] $17,000 [f5] of her $20,000 loss. [f6] The other [f6b] $3,000 waits. [g0] Here's the rule as a line. These amounts don't change with inflation. [g1] Up to $100,000, you have the whole $25,000. [g2] After that, you lose 50 cents of it for each extra dollar, [g3] and at [ti2] $150,000, it's gone. [g4] Sybil is [g4b] here. [j0] Now try [ti3] some other incomes. [j1] At $96,000, she'd have the whole $25,000. But she'd deduct [j1d] $20,000, because that's all she lost. [j4] The allowance is only [j4b] a limit. [j2] At $136,000, she'd deduct [j2c] $7,000, and the rest would wait. [j3] And at $156,000, there's no allowance, so [j3d] all of it waits.
+But the allowance shrinks as [ti0] your income goes up. [r1] Start with [r1b] $25,000. [r2] Take your modified adjusted gross income, or [r2b] modified AGI, [r3] and find the part [r3b] over $100,000. [r4] Then take off [r4b] half of that part. [f0] [f1] Sybil's modified AGI is [f1b] $116,000. [f2] That's over by [f2b] $16,000. [f3] Half of that is [f3b] $8,000, [f4] and it comes off the $25,000. So she can use [ti1] $17,000 [f5] of her $20,000 loss. [f6] The other [f6b] $3,000 waits. [g0] Here's the rule as a line. These amounts don't change with inflation. [g1] Up to $100,000 of modified AGI, you have the whole $25,000. [g2] After that, you lose 50 cents of it for each extra dollar, [g3] and at [ti2] $150,000, it's gone. [g4] At $116,000, Sybil is [g4b] here, part of the way down. [j0] Now try [ti3] some other incomes. [j1] At $96,000, she'd have the whole allowance. But she'd deduct [j1d] $20,000, because that's all she lost. [j4] The allowance is only [j4b] a limit. [j2] At $136,000, she'd deduct [j2c] $7,000, and the rest would wait. [j3] And at $156,000, there's no allowance, so [j3d] all of it waits.
 
 ## Check the court's number (moss)
 
@@ -196,7 +196,7 @@ columns h=360
 small IRS, Publication 4801, tax year 2023. // Some people can use the allowance without Form 8582.
 ```
 
-Now you can [ti1] check the court's number. The power plant worker did help to run his rentals. [k1] The modified AGI on his return was [k1b] $131,656. [k2] That's [k2b] $31,656 over, [k3] and half of it is [k3b] $15,828. [k4] Take that from $25,000, and you have [k4b] $9,172. [l0] Claiming all of it [ti2] cost him. [l1] He owed [l1b] $8,070 more tax, [l2] and a 20% penalty of [l2b] $1,614. [l3] And he couldn't use [l3b] $31,318 of the loss that year. [l4] Under the rule, that part [l4b] carries forward. [n0] This is [ti3] a common rule. [n1] For 2023, about [n1c] 1.3 million returns used the allowance on Form 8582. [n2] And about [n2c] 1.9 million had a rental loss that had to wait.
+Now you can [ti1] check the court's number. The power plant worker did help to run his rentals. [k1] The modified AGI on his return was [k1b] $131,656. [k2] That's [k2b] $31,656 over, [k3] and half of it is [k3b] $15,828. [k4] Take that from $25,000, and you have [k4b] $9,172. [l0] Claiming all of it [ti2] cost him. [l1] He owed [l1b] $8,070 more tax, [l2] and a 20% penalty of [l2b] $1,614. [l3] And he couldn't use [l3b] $31,318 of the loss that year. [l4] Under the rule, that part [l4b] carries forward. [n0] He had plenty of company, because this is [ti3] a common rule. Form 8582 is the form for passive losses. [n1] For 2023, about [n1c] 1.3 million returns used the allowance on it. [n2] And about [n2c] 1.9 million had a rental loss that had to wait.
 
 ## The real estate professional (pro)
 
@@ -267,10 +267,10 @@ list plain
 --- @u0
 # Sybil's losses __@ti1 add up__
 columns h=400 $
-- (legend) gray Sybil's suspended losses, at the end of the year
-- @u1 2026 // $116,000 of income | ((@u1b=black 3000))
-- @u2 2027 // __@u2a $136,000__ of income | ((@u2b=black 16000))
-- @u3 2028 // __@u3a $156,000__ of income | ((@u3b=black 36000))
+- (legend) gray Waiting at the end of each year, when the house loses __@u0a $20,000__ a year
+- @u1 2026 // $116,000 of income // $3,000 waits | ((@u1b=black 3000))
+- @u2 2027 // __@u2a $136,000__ of income // __@u2c $13,000__ more waits | ((@u2b=black 16000))
+- @u3 2028 // __@u3a $156,000__ of income // __@u3c $20,000__ more waits | ((@u3b=black 36000))
 --- @v0
 # In January 2029, she __@ti2 sells the house__
 [left 38]
@@ -301,7 +301,7 @@ table The $36,000 | Amount
 text @y3 Only the part __@y3b* above the step-up__
 ```
 
-Now go back to Sybil on her own. The part that waits [ti0] carries forward, [aa] [aab] year after year. [ab] Passive income can [abb] use some of it up. [ac] And a sale can [acb] free all of it. [u0] Say that the house loses $20,000 every year. Sybil's losses [ti1] add up. [u1] At the end of 2026, she has [u1b] $3,000 waiting. [u2] In 2027, her income is [u2a] $136,000. Another $13,000 waits, so now it's [u2b] $16,000. [u3] In 2028, it's [u3a] $156,000, and the whole loss waits. That makes [u3b] $36,000. [v0] In January 2029, Sybil [ti2] sells the house, [v1] and all [v1b] $36,000 can be deducted that year, even against her wages. [v2] It works because she sold [v2b] all of it, [v3] to somebody who's [v3b] not related to her, [v4] in a sale that's [v4b] fully taxed. [x0] Change one of those, and it [ti3] works differently. [x1] If she sells it to her brother, the losses wait until [x1b] he sells it to an outsider. [x2] If she sells only a part, they still wait, except against [x2b] a gain on that part. [x3] And if she gives it away, they go into [x3b] the new owner's basis, and nobody deducts them. [y0] What [ti4] if she dies while she owns it? The house's basis usually steps up to its value. [y1] Say that it goes up by [y1b] $10,000. [y2] Then [y2b] $26,000 goes on her final return, [y3] only the part [y3b] above the step-up.
+Now go back to Sybil on her own. The part that waits [ti0] carries forward, [aa] [aab] year after year. [ab] Passive income can [abb] use some of it up. [ac] And a sale can [acb] free all of it. [u0] Say that the house loses [u0a] $20,000 every year. The losses that she can't use [ti1] add up. [u1] At the end of 2026, she has [u1b] $3,000 waiting. [u2] In 2027, her income is [u2a] $136,000. Another [u2c] $13,000 waits, so now it's [u2b] $16,000. [u3] In 2028, it's [u3a] $156,000, and the whole [u3c] $20,000 waits. That makes [u3b] $36,000. [v0] In January 2029, Sybil [ti2] sells the house, [v1] and all [v1b] $36,000 can be deducted that year, even against her wages. [v2] It works because she sold [v2b] all of it, [v3] to somebody who's [v3b] not related to her, [v4] in a sale that's [v4b] fully taxed. [x0] Change one of those, and it [ti3] works differently. [x1] If she sells it to her brother, the losses wait until [x1b] he sells it to an outsider. [x2] If she sells only a part, they still wait, except against [x2b] a gain on that part. [x3] And if she gives it away, they go into [x3b] the new owner's basis, and nobody deducts them. [y0] What [ti4] if she dies while she owns it? The house's basis usually steps up to its value. [y1] Say that it goes up by [y1b] $10,000. [y2] Then [y2b] $26,000 goes on her final return, [y3] only the part [y3b] above the step-up.
 
 ## When you stay there yourself (cabin)
 

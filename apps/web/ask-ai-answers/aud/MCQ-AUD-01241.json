@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-01241",
-  "hash": "8997fac694d2",
+  "hash": "ee12e6915d8c",
   "answers": [
     {
-      "id": "MCQ-AUD-01241.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01241.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the general examination requirements of the SSAEs. An examination of the effectiveness of internal control over compliance follows the general examination section of the attestation standards (AT-C 205), not the compliance attestation section.\n\n**The general examination requirements of the SSAEs.** This is the answer. The regulator wants an opinion on the effectiveness of Panda's internal control over compliance, not on compliance itself, and that engagement follows the general examination standard, AT-C 205.\n\n**The review requirements of the SSAEs.** The SSAEs (AT-C 210) do not permit a review of internal control or of compliance, and a review would give a conclusion, not the opinion the regulator requires.\n\n**The compliance attestation requirements of the SSAEs.** AT-C 315 covers examinations of compliance itself and agreed-upon procedures on compliance or on internal control over compliance. An examination of the controls' effectiveness is the engagement it leaves to AT-C 205. This is the trap: the engagement sounds like compliance attestation, but its subject is the controls.\n\n**The GAAS requirements for compliance audits.** AU-C 935 applies to compliance audits under a governmental audit requirement, such as a single audit. Panda receives no government awards, and this is an examination of controls, not an audit of compliance.\n\nManagement's acceptance of responsibility for compliance and for internal control over compliance is something the practitioner needs before accepting the engagement, but it does not decide which standard applies.",
+      "text": "The answer is an examination of compliance or agreed-upon procedures on compliance. Those are the only two engagements that the SSAEs allow when compliance is the main purpose of the work. A review, the usual way to give limited assurance, is not available for compliance at any price.\n\n**A review of Panda's compliance, expressing negative assurance.** This is what management asked for, and it is the one thing the CPA cannot do. The SSAEs prohibit a review of compliance with specified requirements.\n\n**An examination of compliance or agreed-upon procedures on compliance.** This is the answer. An examination gives reasonable assurance and ends in an opinion. Agreed-upon procedures give no assurance: the CPA performs the procedures that were agreed on and reports what they found.\n\n**A review of internal control over compliance, expressing a conclusion.** Moving from compliance to the controls over it does not help. The SSAEs prohibit a review of internal control too. Controls over compliance may be examined, or may be the subject of agreed-upon procedures.\n\n**A compliance report giving negative assurance in connection with a review of financial statements.** Negative assurance on compliance does exist, but as a by-product of an **audit** of financial statements, and only for accounting matters that the audit covered. A review of the statements does not go deep enough to support it.\n\nSo the CPA turns down the request for limited assurance and explains the two choices. If the regulator wants a conclusion it can rely on, Panda needs the examination. If it is satisfied with findings on specific points, agreed-upon procedures may cost less.",
       "followups": [
-        "What else must management do before the engagement starts?",
-        "Could the CPA perform agreed-upon procedures on these controls?",
-        "What if the regulator wanted an opinion on compliance itself?"
+        "Which of the two would a regulator usually want?",
+        "What does a report on agreed-upon procedures say?",
+        "When can an auditor give negative assurance on compliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-25"
+      "written": "2027-01-02"
     },
     {
-      "id": "MCQ-AUD-01241.mcq-concept.v3",
+      "id": "MCQ-AUD-01241.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests the scope of AT-C 315, the compliance attestation section of the SSAEs. When compliance is the principal objective, a practitioner works under the attestation standards, but which section applies depends on exactly what the subject matter is.\n\n| Engagement | Standard |\n|---|---|\n| Examination of compliance with specified requirements | AT-C 315 |\n| Agreed-upon procedures on compliance | AT-C 315 |\n| Agreed-upon procedures on internal control over compliance | AT-C 315 |\n| Examination of the effectiveness of internal control over compliance | AT-C 205, the general examination standard |\n| Review of compliance or of internal control | Not permitted |\n| Compliance audit under a governmental audit requirement | AU-C 935 (GAAS) |\n\nNotice the one row that leaves AT-C 315: an examination whose subject is the **effectiveness of the controls**, not compliance itself.\n\nPanda's regulator wants an opinion on the effectiveness of Panda's internal control over compliance with its reporting rules. An opinion means an examination, so a review is out; Panda has no government awards, so AU-C 935 is out; and because the subject is the controls' effectiveness, the engagement follows AT-C 205 rather than AT-C 315. So the CPA follows the general examination requirements of the SSAEs. See [Compliance Attestation (AT-C 315)](/textbooks/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-attestation-at-c-315).",
+      "text": "This question tests which engagements the attestation standards (SSAEs) allow when a company needs a CPA's report on its compliance.\n\nFor most subjects, a CPA offers three levels of service: an examination, a review, and agreed-upon procedures. Compliance is different. The middle level is missing.\n\n| Engagement on compliance | Assurance | What the report gives | Allowed? |\n|---|---|---|---|\n| Examination | Reasonable | An opinion | Yes |\n| Review | Limited | A conclusion, or negative assurance | No |\n| Agreed-upon procedures | None | Procedures and findings | Yes |\n\nThe same prohibition covers a review of internal control, including controls over compliance.\n\nWhy leave it out? A review rests mostly on inquiry and analytical procedures. Those work on financial figures, which move in patterns. Whether a company followed a rule usually takes looking at what it did, so a review would say little.\n\nTwo neighbors are easy to confuse with this. A **by-product report** gives negative assurance on a contract's or a regulator's accounting terms, but only along with an audit of the financial statements. A **governmental compliance audit** follows GAAS and the government's own requirements, and it needs government awards, which Panda does not receive.\n\nPanda's regulator wants a report on compliance itself, and management asks for limited assurance at a lower cost. That is a review, so the CPA declines it and offers an examination or agreed-upon procedures. See [Compliance Attestation](/textbooks/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-attestation-at-c-315).",
       "followups": [
-        "What does an examination of compliance itself produce?",
-        "How does an AUP engagement on controls differ?",
-        "When does AU-C 935 apply instead?"
+        "What must management provide before an examination of compliance?",
+        "Which subjects can a CPA review under the SSAEs?",
+        "How does a compliance audit differ from this examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-25"
+      "written": "2027-01-02"
     }
   ],
   "versions": {
-    "MCQ-AUD-01241.mcq-explain-choices": 3,
-    "MCQ-AUD-01241.mcq-concept": 3,
+    "MCQ-AUD-01241.mcq-explain-choices": 4,
+    "MCQ-AUD-01241.mcq-concept": 4,
     "MCQ-AUD-01241.mcq-remember": 1
   }
 }

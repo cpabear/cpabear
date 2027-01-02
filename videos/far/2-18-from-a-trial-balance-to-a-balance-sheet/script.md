@@ -1,357 +1,359 @@
 ---
 number: 2.18
 title: From a trial balance // to a balance sheet
-subtitle: Sort every account, split what is due soon, and balance both sides
+subtitle: One long list, sorted into a statement that balances
 bear: scale
 voice: Gillian
 spoken: shine
-strip: Assets | Liabilities | Equity | Liquidity
 links: Balance Sheet: the chapter, practice questions, and a simulation
 ---
 
-## Sorting a flat list into a classified snapshot (hook)
+## The same accounts, two different totals (hook)
 
 ```screen
-# A classified balance sheet __@ti1 sorts by time__
-[left 42]
-image trial-balance-sorter 4:3 w=540
+# A balance sheet is __@ti1* a trial balance, sorted__
+[left 44]
+image trial-balance-sorter 4:3 w=660
 [right]
+big @h1 A trial balance is __@h1b one long list__
 list plain
-- @h1 Put every permanent account // into __@h1b* its right section__
-- @h2 Net each contra account // against __@h2b its partner__
-- @h3 Move anything due within a year // into __@h3b* current__
---- @why
-# Why trial balance totals __@ti2=yellow never equal__ total assets
+- @h2 Every account in the books, // and __@h2b its balance__
+- @h3 Debits in one column, // __@h3b credits__ in the other
+--- @so
+# The balance sheet puts each account __@so1 in a group__
 [left 38]
-image scale 1:1 w=440
+image sorting 1:1 w=500
 [right]
 list plain
-- @w1 A trial balance lists __@w1b debits and credits__ // in two flat columns
-- @w2 Contra-assets sit in credits; // discounts and treasury stock sit __@w2b in debits__
-- @w3 Only after netting do __@w3b* both sides agree__ // at true total assets
+- @s1 What the company __@s1b owns__
+- @s2 What it __@s2b owes__
+- @s3 What is left __@s3b for its owners__
+- @s4 Current, or __@s4b* noncurrent__
+--- @gap
+# Same company, same day, __@ga0=yellow two totals__
+columns h=400 max=1400000 $
+- @g1 Trial balance | ((@g1b=black 1319000))
+- @g2 green Total assets | ((@g2b 1124000))
+text @g3 The $195,000 between them __@g3b is not a mistake__
 ```
 
-A trial balance is just a flat list of debits and credits. Turning it into a classified balance sheet means [ti1] sorting every permanent account by time. [h1] Each balance goes into [h1b] its right section, [h2] every contra account nets against [h2b] its partner, [h3] and anything coming due within one year moves up to [h3b] current. [why] Watch one quick surprise before we start: a trial balance total [ti2] almost never equals total assets. [w1] A trial balance separates [w1b] debits from credits, [w2] so contra-assets sit on the credit side, while bond discounts and treasury stock sit [w2b] on the debit side. [w3] Only after you sort and net every item do [w3b] both sides agree at true total assets. [title] In this video, we'll build a classified balance sheet from scratch for Panda Hardware Co. We'll inspect [tb] the post-closing trial balance, sort [ca] current assets by liquidity, group [nca] noncurrent assets, pull [cl] current liabilities and short-term debt, build [ncl] noncurrent liabilities, assemble [eq] stockholders' equity, and test [wc] how one maturing bond swings working capital.
+Before a company can show anybody a balance sheet, it has a trial balance. [h1] That's [h1b] one long list. [h2] It has every account in the books, with [h2b] its balance. [h3] Debits go in one column, and [h3b] credits go in the other. [ti1] A balance sheet is that same list, sorted. [so] You put each account [so1] in a group: [s1] what the company [s1b] owns, [s2] what it [s2b] owes, [s3] and what's left [s3b] for its owners. [s4] And you split them by time, into current, and [s4b] noncurrent. [gap] But here's something odd. [ga0] The two don't have the same total. [g1] This company's trial balance adds up to [g1b] $1,319,000. [g2] Its total assets are only [g2b] $1,124,000. [g3] And that [g3b] isn't a mistake. [title] In this video, we'll turn one trial balance into a balance sheet, and find out where the difference went. We'll look at [tb] the list, and at [pairs] four accounts that only lower another one. Then we'll build [ca] the current assets, [nca] the other assets, [cl] the current liabilities, [ncl] the long-term debt, and [eq] the owners' share. At the end, we'll ask [wc] what one due date can do.
 
-## Panda Hardware Co.'s trial balance (tb)
+## The list (tb)
 
 ```screen
-# Panda Hardware Co. on __@ti1 December 31, Year 2__
+# Panda Hardware Co. sells tools __@ti1 to small shops__
 [left 38]
-image hardware-shop 1:1 w=460
+image hardware-shop 1:1 w=500
 [right]
+big @a1 It is __@a1b December 31, Year 2__
 list plain
-- @p1 Wholesaler of tools and fasteners; // __@p1b operating cycle under one year__
-- @p2 Closing entries are __@p2b already posted__ // into retained earnings
-- @p3 Every balance left belongs // on __@p3b* the balance sheet__
---- @tb1
-# Post-closing trial balance: __@ti2 debits__
-table Panda Hardware Co., Debit Balances | Amount
-- @d1 Cash ($100k), restricted cash ($40k), AR ($160k) | $300,000
-- @d2 Inventory ($210k), prepaid ($24k), equity inv. ($70k) | 304,000
-- @d3 Land ($150k), building ($480k), equipment ($200k) | 830,000
-- @d4 Patent ($48k), goodwill ($90k), deferred tax asset ($18k) | 156,000
-- @d5 __@d5b Bond discount ($15k)__ and __@d5c treasury stock ($50k)__ | 65,000
-- @d6 (double) __@d6b=arrow Total debits__ | ((@d6c $1,655,000))
---- @tb2
-# Post-closing trial balance: __@ti3 credits__
-table Panda Hardware Co., Credit Balances | Amount
-- @c1 __@c1b Allowance ($10k)__ and __@c1c accum. depr. ($170k)__ | $180,000
-- @c2 AP ($95k), wages ($25k), unearned ($18k), cash div. ($22k) | 160,000
-- @c3 Demand note ($40k), installment note ($200k), bonds ($300k) | 540,000
-- @c4 Deferred tax liability | 25,000
-- @c5 Common stock, __@c5b APIC__, stock div., RE, __@c5c AOCI__ | 750,000
-- @c6 (double) __@c6b=arrow Total credits__ | ((@c6c $1,655,000))
---- @fcts
-# Six details behind __@ti4 the trial balance__
-cards h=165
-- @f1 ![locked-fund] __@f1b $40k cash__ // for warehouse
-- @f2 ![insurance] __@f2b 2-year__ // insurance policy
-- @f3 ![debt-covenant-calendar] __@f3b $40k note__ // due on demand
-- @f4 ![calendar] __@f4b $50k/yr__ // installment note
-- @f5 ![bond] __@f5b Year 7__ // bonds payable
-- @f6 ![buy-back] __@f6b Stock div.__ // vs. cash div.
+- @a2 This year's revenues and expenses // are __@a2b already closed__
+- @a3 They are in __@a3b retained earnings__ now
+- @a4 So every account left __@a4b* goes on the balance sheet__
+--- @de
+# Ten accounts have __@de0 a debit balance__
+[left 50]
+table Debits | Amount
+- @d1 Cash | $100,000
+- @d1+0.5 Restricted cash | 40,000
+- @d1+1 Accounts receivable | 160,000
+- @d1+1.5 Inventory | 210,000
+- @d1+2 Prepaid insurance | 24,000
+[right]
+table Debits, continued | Amount
+- @d2 Land | $150,000
+- @d2+0.5 Building | 480,000
+- @d2+1 Goodwill | 90,000
+- @d3 __@d3b=yellow Discount on bonds payable__ | 15,000
+- @d4 __@d4b=yellow Treasury stock__ | 50,000
+[full]
+text @d5 Total debits: __@d5b* $1,319,000__
+--- @cr
+# Nine more have __@cr0 a credit balance__
+[left 50]
+table Credits | Amount
+- @c1 __@c1a=yellow Allowance for credit losses__ | $10,000
+- @c1b __@c1c=yellow Accumulated depreciation__ | 120,000
+- @c2 Accounts payable | 120,000
+- @c2+0.8 Unearned revenue | 18,000
+- @c2b Cash dividends payable | 22,000
+[right]
+table Credits, continued | Amount
+- @c3 Note payable on demand | $40,000
+- @c3b Installment note payable | 200,000
+- @c3c Bonds payable | 300,000
+- @c3d Deferred tax liability | 25,000
+--- @cr2
+# The last four are __@cs0 the owners' accounts__
+[left 36]
+image shareholders 1:1 w=460
+[right]
+table Credits, continued | Amount
+- @c4 Common stock | $60,000
+- @c4b Additional paid-in capital | 140,000
+- @c4c Stock dividend distributable | 15,000
+- @c4d Retained earnings | 249,000
+- @c5 (total) Total credits | ((@c5b $1,319,000))
 ```
 
-Meet Panda Hardware Co. on [ti1] December 31, Year 2. [p1] It sells tools wholesale with an [p1b] operating cycle shorter than one year, so one year is our cutoff. [p2] Closing entries are [p2b] already posted, [p3] so every balance left belongs on [p3b] the balance sheet. [tb1] Scan the [ti2] debit column. [d1] Up top sit cash, restricted cash, and gross receivables. [d2] Next come inventory, prepaid insurance, and an equity-method investment. [d3] Then land, the building, and equipment. [d4] Below sit a net patent, goodwill, and a deferred tax asset. [d5] At the foot sit two non-assets: [d5b] a bond discount and [d5c] treasury stock. [d6] [d6b] Debits equal [d6c] $1,655,000. [tb2] Now scan [ti3] credits. [c1] First come two contra-assets: [c1b] the allowance and [c1c] accumulated depreciation. [c2] Next come operating payables, unearned revenue, and cash dividends payable. [c3] Then a demand note, an installment note, and bonds payable, [c4] plus a deferred tax liability. [c5] Last are equity credits, including additional paid-in capital, or [c5b] APIC, and accumulated other comprehensive income, or [c5c] AOCI. [c6] [c6b] Credits match at [c6c] $1,655,000. [fcts] Numbers alone aren't enough; read the details behind [ti4] the trial balance: [f1] [f1b] restricted cash for a warehouse, [f2] a [f2b] two-year insurance policy, [f3] a [f3b] demand note, [f4] a [f4b] four-year installment note, [f5] [f5b] Year 7 bonds, [f6] and both [f6b] stock and cash dividends.
+Panda Hardware Co. [ti1] sells tools to small shops. [a1] It's [a1b] December 31, Year 2. [a2] This year's revenues and expenses are [a2b] already closed, [a3] which means they've moved into [a3b] retained earnings. [a4] So every account still on the list [a4b] goes on the balance sheet. [de] Ten accounts have [de0] a debit balance. [d1] First come cash and the other things it'll use soon. [d2] Then its land, its building, and its goodwill. [d3] But look at the last two. [d3b] A discount on bonds [d4] and [d4b] treasury stock aren't assets, even with a debit balance. [d5] The debits come to [d5b] $1,319,000. [cr] Nine more have [cr0] a credit balance. [c1] The first two, [c1a] the allowance [c1b] and [c1c] accumulated depreciation, aren't debts at all. [c2] The next ones are. There are the everyday bills, [c2b] a dividend, [c3] a note to the bank, [c3b] a second note, [c3c] some bonds, [c3d] and a tax that comes later. Don't worry about the amounts yet, because we'll come back to each one. [cr2] And the last four are [cs0] the owners' accounts: [c4] their stock, [c4b] what they paid above its par value, [c4c] a stock dividend, [c4d] and the profit that the company has kept. [c5] The credits come to [c5b] $1,319,000, too.
 
-## Sorting current assets by liquidity (ca)
+## Four accounts that only lower another one (pairs)
 
 ```screen
-strip 1
-# What counts as __@ti1 cash and cash equivalents__?
+# Four of them are __@ti1* contra accounts__
+big @p0 A contra account is __@p0b taken off another account__
+table Contra account | Taken off | Amount
+- @p1 Allowance for credit losses | __@p1b Accounts receivable__ | $10,000
+- @p2 Accumulated depreciation | __@p2b The building__ | 120,000
+- @p3 Discount on bonds payable | __@p3b The bonds__ | 15,000
+- @p4 Treasury stock | __@p4b Equity__ | 50,000
+--- @br
+# So you know total assets __@br0 before you start__
+bridge h=440 min=900000 $
+- @b1 (start) Total debits | 1319000
+- @b2 Allowance and // depreciation | -130000
+- @b3 Discount // on bonds | -15000
+- @b4 Treasury // stock | -50000
+- @b5 (total) Total assets | ((@b5b 1124000))
+```
+
+So four of them are special. They're called [ti1] contra accounts. [p0] A contra account never stands alone. It's [p0b] taken off another account. [p1] The allowance comes off [p1b] accounts receivable, for customers who may not pay. [p2] Accumulated depreciation comes off [p2b] the building. [p3] The discount comes off [p3b] the bonds. [p4] And treasury stock, the shares that Panda bought back, comes off [p4b] equity. [br] That explains the odd difference, and it tells you what total assets should be [br0] before you start. [b1] Begin with the total debits. [b2] Take off $130,000, because two of the credits lower assets. [b3] Take off the $15,000 discount, [b4] and the $50,000 of treasury stock. They're debits, but not assets. [b5] That leaves [b5b] $1,124,000. So that's the number to reach.
+
+## What it will use within a year (ca)
+
+```screen
+# Is it used __@ti1* within one year__?
 [left 38]
-image cash 1:1 w=440
+image calendar 1:1 w=460
 [right]
 list plain
-- @k1 Unrestricted checking account: // __@k1b $80,000__
-- @k2 Three-month Treasury bill // bought December 1: __@k2b $20,000__
-- @k3 Total cash and equivalents: // __@k3b* $100,000__
---- @rcash
-# Cash __@ti4=yellow locked for a building__ is noncurrent
-[left 38]
-image locked-fund 1:1 w=440
+- @q1 Panda Hardware Co. sells its tools // and collects the cash __@q1b in a few months__
+- @q2 So the line is __@q2b* one year__
+- @q2c If that took longer than a year, // the line would be __@q2d one operating cycle__
+- @q3 Current assets come __@q3b cash first__, // then the next closest to cash
+--- @re
+# Some of its cash is __@re0=yellow not for spending__
+cards h=230
+- @r1 ![cash] __@r1+0.2 Cash__ ;; $100,000 in checking // __@r1b Current__
+- @r2 ![warehouse-going-up] __@r2+0.2 Restricted cash__ ;; $40,000 to build a warehouse // __@r2b=yellow* Noncurrent__
+--- @ar
+# Customers owe $160,000, and __@ar0 not all will pay__
+[left 34]
+image invoice 1:1 w=430
 [right]
-list plain
-- @r1 Panda Hardware Co. holds __@r1b $40,000__ // set aside for a warehouse addition
-- @r2 Even if spent next spring, it cannot pay // __@r2b operating bills__
-- @r3 So it moves to __@r3b=yellow* noncurrent assets__
---- @arinv
-# Net receivables and __@ti5 inventory__ stay current
-[left 38]
-image invoice 1:1 w=440
-[right]
-list plain
-- @v1 Gross receivables ($160,000) less // __@v1b $10,000 allowance__ = __@v1c* $150,000 net__
-- @v2 Trade installment receivables on normal terms // stay __@v2b current in full__
-- @v3 Inventory ($210,000) is expected to sell // within __@v3b one operating cycle__
+stack max=160000 Accounts receivable: $160,000
+- @ar1 green 150000 __@ar1b* $150,000__ ;; What it expects to collect
+- @ar2 dark 10000 __@ar2b $10,000__ ;; Allowance
+text @ar3 The balance sheet shows __@ar3b the net amount__
 --- @ins
-# Split __@ti2 two-year prepaid insurance__ across the line
-[left 38]
-image insurance 1:1 w=440
+# One policy, __@in0 in two places__
+[left 34]
+image insurance 1:1 w=430
 [right]
-cap $24,000 covering Year 3 and Year 4
-blocks 24 ;; Jan, Year 3 | Dec, Year 4
-- @i1 green 12
-eq @i2 **$12,000** current | @i3 [q:**$12,000** noncurrent]
---- @catab
-# Current assets, in __@ti3 order of liquidity__
-statement Panda Hardware Co. ;; Current Assets, Dec 31, Year 2 | Amount
-- @a1 Cash and cash equivalents | $100,000
-- @a2 Accounts receivable, __@a2b net of $10,000 allowance__ | 150,000
-- @a3 Inventory | 210,000
-- @a4 Prepaid insurance (__@a4b Year 3 portion__) | 12,000
-- @a5 (double) __@a5b=arrow Total current assets__ | ((@a5c $472,000))
+cap @i1 $24,000 paid for Year 3 and Year 4
+blocks 24 ;; January, Year 3 | December, Year 4
+- @i2 green 12
+list plain
+- @i2 __@i2b $12,000__ for Year 3: __@i2c current__
+- @i3 __@i3b $12,000__ for Year 4: __@i3c* noncurrent__
+--- @cat
+# The current assets, __@ca0 added up__
+statement Panda Hardware Co. ;; Current Assets, December 31, Year 2 | Amount
+- @t1 Cash | $100,000
+- @t2 Accounts receivable, __@t2b net of $10,000 allowance__ | 150,000
+- @t3 Inventory | 210,000
+- @t4 Prepaid insurance, __@t4b Year 3 only__ | 12,000
+- @t5 (double) __@t5b=arrow Total current assets__ | ((@t5c $472,000))
 ```
 
-Start with current assets, sorted in order of liquidity. [k1] First, what counts as [ti1] cash and cash equivalents? Checking holds [k1b] $80,000. [k2] A three-month Treasury bill bought December 1 qualifies because its original maturity is three months or less, adding [k2b] $20,000, [k3] for [k3b] $100,000 total. [rcash] Keep restricted cash out. [r1] Panda holds [r1b] $40,000 locked for a warehouse addition. [r2] Even if spent next spring, it cannot pay [r2b] operating bills, [r3] so cash [ti4] locked for a building moves to [r3b] noncurrent assets. [arinv] Next come receivables and [ti5] inventory. [v1] Subtract [v1b] the $10,000 allowance from gross receivables for [v1c] $150,000 net. [v2] Remember, trade receivables following normal company terms stay [v2b] current in full. [v3] Inventory sells within [v3b] one operating cycle, so all $210,000 is current. [ins] Next, split the [ti2] two-year prepaid insurance policy covering Year 3 and Year 4. [i1] Only the first 12 months expire next year, [i2] so $12,000 stays current, [i3] and the Year 4 half moves to noncurrent assets. [catab] List current assets in [ti3] order of liquidity: [a1] cash, [a2] receivables [a2b] net of allowance, [a3] inventory, [a4] and [a4b] Year 3 prepaid insurance. [a5] [a5b] Current assets total [a5c] $472,000.
+For each asset, ask one question. Will Panda use it, or turn it into cash, [ti1] within one year? [q1] It sells its tools and collects the cash [q1b] in a few months, [q2] so the line is [q2b] one year. [q2c] If that took longer, the line would be [q2d] one full operating cycle. [q3] The list starts with [q3b] cash, then whatever's next closest to cash. [re] Panda has two cash accounts. [r1] The $100,000 in checking is [r1b] current. [r2] But $40,000 [re0] isn't for spending. It's set aside to build a warehouse, so it's [r2b] noncurrent, even if the building work starts soon. [ar] Customers owe Panda $160,000. [ar1] It expects to collect [ar1b] $150,000 of that. [ar0] Some of them won't pay, [ar2] and the allowance for that is [ar2b] $10,000. [ar3] So the balance sheet shows [ar3b] the net amount. [ins] Next, the insurance. [i1] Panda paid $24,000 for two years. [i2] Year 3 costs [i2b] $12,000, and that's [i2c] current. [i3] The other [i3b] $12,000 is for Year 4, so it's [i3c] noncurrent. One payment goes [in0] in two places. [cat] Now [ca0] add them up. [t1] Cash, $100,000. [t2] Accounts receivable, [t2b] net of the allowance, $150,000. [t3] Inventory, $210,000. [t4] And [t4b] one year of insurance, $12,000. [t5] So [t5b] total current assets are [t5c] $472,000.
 
-## Grouping noncurrent assets (nca)
+## What it keeps for longer (nca)
 
 ```screen
-# Property, plant, and equipment: __@ti1 net of depreciation__
+# The building goes in __@ti1 at what is left of its cost__
+[left 30]
+image warehouse 1:1 w=400
+[right]
+stack max=480000 Cost of the building: $480,000
+- @n1 gray 120000 __@n1b $120,000__ ;; Depreciated
+- @n2 green 360000 __@n2b* $360,000__ ;; Goes on the balance sheet
+text @n3 The land stays at $150,000: __@n3b land is never depreciated__
+--- @gw
+# Goodwill __@gw0* gets a line of its own__
 [left 38]
-image warehouse 1:1 w=440
+image goodwill-goes-along 1:1 w=480
 [right]
 list plain
-- @p0 Land ($150,000) is __@p0b* never depreciated__
-- @p1 Building ($480,000) loses __@p1b $120,000__ // in accumulated depreciation
-- @p2 Equipment ($200,000) loses __@p2b $50,000__ // in accumulated depreciation
---- @ppet
-# Net property, plant, and equipment totals __@ti4 $660,000__
-table Property, Plant, and Equipment | Cost | Accum. Depr. | Net
-- @q1 Land | $150,000 | $0 | $150,000
-- @q2 Building | 480,000 | (120,000) | 360,000
-- @q3 Equipment | 200,000 | (50,000) | 150,000
-- @q4 (double) __@q4b* Total PP&E, net__ | $830,000 | ($170,000) | ((@q4c $660,000))
---- @inv
-# Investments and __@ti6 restricted funds__ stay noncurrent
-[left 38]
-image safe 1:1 w=440
-[right]
-list plain
-- @i1 Restricted cash for warehouse: // __@i1b $40,000__
-- @i2 Equity-method investment: // __@i2b $70,000__
-- @i3 Together, investments and funds // total __@i3b* $110,000__
---- @oth
-# Intangibles, goodwill, and __@ti2 deferred tax assets__
-[left 38]
-image tax-return 1:1 w=440
-[right]
-list plain
-- @o1 Net patent ($48k) and // __@o1b* goodwill ($90k)__ shown separately
-- @o2 __@o2b* Deferred tax asset ($18k)__: // always noncurrent by rule
-- @o3 Year 4 prepaid insurance: // __@o3b $12,000__
---- @atotal
-# Total assets reach __@ti3 $1,410,000__
-statement Panda Hardware Co. ;; Assets Summary, Dec 31, Year 2 | Amount
-- @t1 Total current assets | $472,000
-- @t2 Property, plant, and equipment, net | 660,000
-- @t3 Investments, restricted cash, intangibles, & other | 278,000
-- @t4 (double) __@t4b=arrow Total assets__ | ((@t4c $1,410,000))
---- @tbgap
-strip done 1 @g4b $1,410,000
-# Why assets are __@ti5 $245,000 below__ the trial balance
-bridge h=340 $
-- @g0 (start) Trial balance // debit total | 1,655,000
-- @g1 Contra-assets // (AR & PP&E) | -180,000
-- @g2 Bond discount // (contra-liab.) | -15,000
-- @g3 Treasury stock // (contra-equity) | -50,000
-- @g4 (total) True total // assets | ((@g4b 1,410,000))
+- @w1 Panda Hardware Co. once bought __@w1b a smaller rival__
+- @w2 It paid $90,000 __@w2b more than // the rival's net assets were worth__
+- @w3 That extra is __@w3b goodwill__
+--- @nat
+# Total assets are __@na0* the number we expected__
+statement Panda Hardware Co. ;; Assets, December 31, Year 2 | Amount
+- @u1 Total current assets | $472,000
+- @u2 Land | 150,000
+- @u3 Building, __@u3b net of depreciation__ | 360,000
+- @u4 Goodwill | 90,000
+- @u5 Restricted cash, __@u5b for the warehouse__ | 40,000
+- @u6 Prepaid insurance, __@u6b Year 4__ | 12,000
+- @u7 (double) __@u7b=arrow Total assets__ | ((@u7c $1,124,000))
 ```
 
-Now group noncurrent assets. [p0] For property, plant, and equipment, carry each class [ti1] net of depreciation, while land is [p0b] never depreciated. [p1] The building has [p1b] $120,000 of accumulated depreciation, [p2] and equipment has [p2b] $50,000. [ppet] Check the schedule: [q1] land stays at cost, [q2] the building nets to $360,000, [q3] and equipment nets to $150,000. [q4] [q4b] Net property, plant, and equipment reach [q4c] [ti4] $660,000. [inv] Next gather investments and [ti6] restricted funds: [i1] [i1b] $40,000 of warehouse cash [i2] and the [i2b] $70,000 equity-method investment [i3] total [i3b] $110,000. [oth] Then list intangibles and [ti2] deferred tax assets. [o1] The net patent is amortized, while [o1b] goodwill stands on its own line. [o2] A [o2b] deferred tax asset is always noncurrent, [o3] joined by [o3b] Year 4 prepaid insurance. [atotal] Sum the asset side: [t1] current assets, [t2] net property and equipment, [t3] and $278,000 of other long-term assets [t4] bring [t4b] total assets to [t4c] [ti3] $1,410,000. [tbgap] Notice why that sits [ti5] $245,000 below the trial balance: [g0] start from debits, [g1] net $180,000 of contra-assets, [g2] move the bond discount to liabilities, [g3] and move treasury stock to equity, [g4] leaving [g4b] $1,410,000 of true assets.
+Now the things it'll keep for longer. The building cost $480,000. [n1] So far, [n1b] $120,000 has been depreciated. [n2] So it goes on the balance sheet [ti1] at what's left of its cost, [n2b] $360,000. [n3] The land stays at $150,000, because [n3b] land is never depreciated. [gw] Then there's goodwill. [w1] Panda once bought [w1b] a smaller rival, [w2] and paid $90,000 [w2b] more than that company's net assets were worth. [w3] That extra is [w3b] goodwill, and it always [gw0] gets a line of its own. [nat] So start with [u1] the $472,000 of current assets. [u2] Add the land, [u3] the building, [u3b] net of its depreciation, [u4] and the goodwill. [u5] Then add the restricted cash, [u5b] the $40,000 for the warehouse, [u6] and [u6b] the second year of insurance. [u7] [u7b] Total assets are [u7c] $1,124,000. [na0] That's the number we expected.
 
-## Current liabilities and debt splits (cl)
+## What it has to pay within a year (cl)
 
 ```screen
-strip 2
-# Routine bills, deposits, and __@ti1 cash dividends__
-[left 38]
-image bills 1:1 w=440
-[right]
-list plain
-- @b1 Accounts payable ($95k) and // __@b1b wages payable ($25k)__
-- @b2 Unearned revenue ($18k): // __@b2b customer deposits__
-- @b3 Declared __@b3b* cash dividends payable ($22k)__: // declaration creates the debt
---- @inst
-# Split the __@ti4 installment note__ by due date
-stack max=200 Installment note payable: $200,000 total
-- @m1 green 50 __@m1b* $50,000__ ;; Due Year 3 // (current)
-- @m2 gray 150 __@m2b $150,000__ ;; Due Years 4 to 6 // (noncurrent)
-text @m3 Only the installment due __@m3b within one year__ moves up
+# Three debts it will __@ti1 settle soon__
+cards h=230
+- @e1 ![bills] __@e1+0.2 Accounts payable__ ;; $120,000 // Bills from __@e1b suppliers__
+- @e2 ![tool-cabinet] __@e2+0.2 Unearned revenue__ ;; $18,000 // Paid for, and __@e2b not delivered__
+- @e3 ![cash] __@e3+0.2 Cash dividends payable__ ;; $22,000 // Owed since the board // __@e3b declared them__
 --- @dem
-# A __@ti2 demand note__ is always current
+# The bank can ask for this one __@de1=yellow any day__
 [left 38]
-image debt-covenant-calendar 1:1 w=440
+image call-loan 1:1 w=500
 [right]
+big @f1 A $40,000 note, __@f1b payable on demand__
 list plain
-- @n1 Panda Hardware Co. owes __@n1b $40,000__ // on a bank note payable on demand
-- @n2 The company hopes to pay in Year 4, // but __@n2b=yellow lender rights decide__
-- @n3 Bank can call anytime, so // __@n3b=yellow* all $40,000 is current__
---- @cltab
-# Current liabilities total __@ti3 $250,000__
-statement Panda Hardware Co. ;; Current Liabilities, Dec 31, Year 2 | Amount
-- @c1 Accounts payable ($95k) & wages payable ($25k) | $120,000
-- @c2 Unearned revenue ($18k) & cash dividends ($22k) | 40,000
-- @c3 Demand note payable | 40,000
-- @c4 __@c4b Current portion of installment note__ | 50,000
-- @c5 (double) __@c5b=arrow Total current liabilities__ | ((@c5c $250,000))
+- @f2 Panda Hardware Co. plans to pay it __@f2b in Year 4__
+- @f3 But the bank __@f3b does not have to wait__
+- @f4 So all of it is __@f4b* current__
+--- @inst
+# Only __@is0* the next payment__ is current
+[left 34]
+image loan 1:1 w=430
+[right]
+stack max=200000 Installment note: $200,000
+- @g5 green 50000 __@g5b $50,000__ ;; Due in Year 3
+- @g6 gray 150000 __@g6b $150,000__ ;; Due in Years 4, 5, and 6
+list plain
+- @g7 Call it __@g7b* the current portion of long-term debt__
+--- @clt
+# The current liabilities, __@cl0 added up__
+statement Panda Hardware Co. ;; Current Liabilities, December 31, Year 2 | Amount
+- @l1 Accounts payable | $120,000
+- @l2 Unearned revenue | 18,000
+- @l3 Cash dividends payable | 22,000
+- @l4 Note payable __@l4b on demand__ | 40,000
+- @l5 __@l5b Current portion__ of long-term debt | 50,000
+- @l6 (double) __@l6b=arrow Total current liabilities__ | ((@l6c $250,000))
 ```
 
-Now move to current liabilities, obligations settled within one year using current assets. [b1] Start with accounts payable and [b1b] accrued wages. [b2] Add unearned revenue for [b2b] customer deposits. [b3] Add declared [ti1] [b3b] cash dividends payable, because declaration creates a legal debt right away. [inst] Next, split the [ti4] installment note. Panda owes $200,000 across four annual installments starting June 30, Year 3. [m1] Move [m1b] $50,000 into current liabilities as the current portion of long-term debt, [m2] leaving [m2b] $150,000 noncurrent. [m3] Only what comes due [m3b] within one year moves up. [dem] Watch the [ti2] demand note trap. [n1] Panda owes [n1b] $40,000 on a bank note due on demand. [n2] Even if management plans to pay in Year 4, [n2b] lender rights decide classification, not borrower hopes. [n3] Because the bank can call it anytime, [n3b] all $40,000 is current. [cltab] Add up current liabilities: [c1] trade payables and wages, [c2] unearned revenue and cash dividends, [c3] the demand note, [c4] and [c4b] next year's note installment. [c5] [c5b] Current liabilities total [c5c] [ti3] $250,000.
+Now the other side: what Panda owes. Three debts are easy, because it'll [ti1] settle them soon. [e1] It owes [e1b] suppliers $120,000. [e2] It has $18,000 from customers for tools it [e2b] hasn't delivered yet. [e3] And it owes $22,000 of cash dividends. The company owes those from the day the board [e3b] declares them. [dem] The next one is a trap. [f1] It's a $40,000 note to the bank, [f1b] payable on demand. [f2] Panda plans to pay it [f2b] in Year 4. [f3] But the bank [f3b] doesn't have to wait. It can ask for the money [de1] any day, [f4] so all of it is [f4b] current. [inst] Then there's a $200,000 note, paid in four equal installments, one each June. [g5] The first [g5b] $50,000 is due in Year 3, so it's current. [g6] The other [g6b] $150,000 isn't. [is0] Only the next payment moves up, [g7] and it's called [g7b] the current portion of long-term debt. [clt] Now [cl0] add these up, too. [l1] The suppliers, $120,000. [l2] The customers, $18,000. [l3] The dividends, $22,000. [l4] The note [l4b] on demand, $40,000. [l5] And [l5b] the current portion, $50,000. [l6] [l6b] Current liabilities are [l6c] $250,000.
 
-## Noncurrent liabilities and two exceptions (ncl)
+## What it owes later (ncl)
 
 ```screen
-# Bonds carry __@ti1 net of their discount__
-[left 38]
+# Bonds go in at face value, __@ti1* less the discount__
+[left 34]
 image bond 1:1 w=440
 [right]
+eq @o1 $300,000 | @o2 - $15,000 | @o3 = ((@o3+0.3 $285,000))
 list plain
-- @b1 Bonds due in Year 7 have // __@b1b $300,000__ face value
-- @b2 Unamortized discount ($15,000) // is a __@b2b* contra-liability__
-- @b3 Report bonds net at __@b3b* $285,000__; // deferred tax liability is __@b3c always noncurrent__
---- @nclt
-# Noncurrent liabilities total __@ti3 $460,000__
-statement Panda Hardware Co. ;; Noncurrent Liabilities, Dec 31, Year 2 | Amount
-- @n1 Installment note, less current portion | $150,000
-- @n2 Bonds payable ($300,000 less $15,000 discount) | 285,000
-- @n3 __@n3b* Deferred tax liability__ | 25,000
-- @n4 (double) __@n4b=arrow Total noncurrent liabilities__ | ((@n4c $460,000))
---- @exc
-strip done 2 @e3b $710,000
-# Two exceptions keep maturing debt __@ti2 noncurrent__
-cards h=200
-- @e1 ![locked-fund] __@e1b* Bond sinking fund__ ;; Paid from a noncurrent fund, // not current cash
-- @e2 ![loan] __@e2b* Refinancing__ ;; Intent plus ability shown // before statements issue
-text @e3 Total liabilities = $250,000 + $460,000 = __@e3b* $710,000__
+- @o4 They are due __@o4b in Year 7__
+- @o5 A discount is __@o5b a contra account__, not an asset
+--- @nlt
+# Deferred taxes are __@nl0* always noncurrent__
+statement Panda Hardware Co. ;; Liabilities, December 31, Year 2 | Amount
+- @v1 Total current liabilities | $250,000
+- @v2 Installment note, __@v2b less current portion__ | 150,000
+- @v3 Bonds payable, __@v3b net of discount__ | 285,000
+- @v4 __@v4b Deferred tax liability__ | 25,000
+- @v5 (double) __@v5b=arrow Total liabilities__ | ((@v5c $710,000))
 ```
 
-Next, build noncurrent liabilities. [b1] Panda's bonds due in Year 7 carry a [b1b] $300,000 face amount. [b2] The unamortized discount is a [b2b] contra-liability with a debit balance, [b3] so report the bonds [ti1] net of discount at [b3b] $285,000. Remember, a deferred tax liability is [b3c] always noncurrent. [nclt] Check the section: [n1] the remaining note, [n2] net bonds payable, [n3] and [n3b] deferred income taxes [n4] bring [n4b] noncurrent liabilities to [n4c] [ti3] $460,000. [exc] Keep two exam exceptions in mind that hold maturing debt [ti2] noncurrent. [e1] First, debt paid from a noncurrent [e1b] bond sinking fund will not drain current cash, so it stays noncurrent. [e2] Second, short-term debt stays noncurrent when management has both intent and demonstrated ability to [e2b] refinance long-term before statements issue. [e3] Neither applies here, so total liabilities reach [e3b] $710,000.
+That leaves what it owes later. [o1] The bonds have a face value of $300,000. [o2] Take off [ti1] the $15,000 discount, [o3] and they're reported at $285,000. [o4] They're due [o4b] in Year 7. [o5] Remember, the discount is [o5b] a contra account. Never list it with the assets, even though it's a debit. [nlt] So here are all the liabilities. [v1] The $250,000 that's current. [v2] The rest of the installment note, [v2b] $150,000. [v3] The bonds, [v3b] at $285,000. [v4] And [v4b] the deferred tax liability, $25,000. You don't ask when that one's due. [nl0] Deferred taxes are always noncurrent. [v5] [v5b] Total liabilities are [v5c] $710,000.
 
-## Stockholders' equity and balancing both sides (eq)
+## What is left for the owners (eq)
 
 ```screen
-strip 3
-# Cash dividend vs. __@ti5 stock dividend__
-cards h=210
-- @d1 ![bills] __@d1b* Cash dividend ($22,000)__ ;; Paid in cash: // __@d1c current liability__
-- @d2 ![shares] __@d2b* Stock dividend ($15,000)__ ;; Paid in shares: // __@d2c* stays in equity__
+# Two dividends, __@ti1 in two places__
+buckets h=220
+- @x1 ![cash] Cash dividend
+  - @x2 Paid __@x2b in money__
+  - @x3 __@x3b A current liability__
+- @x4 ![paid-in-shares] Stock dividend
+  - @x5 Paid __@x5b in new shares__
+  - @x6 __@x6b* Stays in equity__
 --- @ts
-# Watch __@ti1 AOCI__ and __@ti2 treasury stock__
+# A company __@ts0 cannot own itself__
 [left 38]
-image buy-back 1:1 w=440
+image buy-back 1:1 w=480
 [right]
+big @ts1 Panda Hardware Co. bought back // __@ts1b some of its own shares__
 list plain
-- @q1 Common stock ($60k) and APIC ($320k) // show __@q1b paid-in capital__
-- @q2 AOCI ($10k credit balance): // adds to equity __@q2b beside retained earnings__
-- @q3 Treasury stock ($50k at cost): // __@q3b=yellow* subtracted__ at the bottom of equity
---- @eqtab
-# Stockholders' equity totals __@ti3 $700,000__
-statement Panda Hardware Co. ;; Stockholders' Equity, Dec 31, Year 2 | Amount
-- @s1 Common stock, $1 par ($60k) & APIC ($320k) | $380,000
-- @s2 Common stock dividend distributable | 15,000
-- @s3 Retained earnings ($345k) & AOCI ($10k) | 355,000
-- @s4 Less: __@s4b treasury stock, at cost__ | (50,000)
-- @s5 (double) __@s5b=arrow Total stockholders' equity__ | ((@s5c $700,000))
+- @ts2 They cost __@ts2b $50,000__
+- @ts3 They are __@ts3b=yellow not an asset__
+- @ts4 The cost __@ts4b* lowers equity__
+--- @eqt
+# Treasury stock __@eq0* comes off at the end__
+statement Panda Hardware Co. ;; Stockholders' Equity, December 31, Year 2 | Amount
+- @y1 Common stock | $60,000
+- @y2 Additional paid-in capital | 140,000
+- @y3 Stock dividend distributable | 15,000
+- @y4 Retained earnings | 249,000
+- @y5 __@y5b=yellow Less treasury stock__, at cost | (50,000)
+- @y6 (double) __@y6b=arrow Total stockholders' equity__ | ((@y6c $414,000))
 --- @bal
-strip done 3 @r3c $1,410,000
-# Both sides agree at __@ti4 $1,410,000__
-stack max=1410 Assets: __@r1b $1,410,000__
-- @r1 green 472 $472,000 ;; Current assets
-- @r1c gray 938 $938,000 ;; Noncurrent assets
-stack max=1410 Liabilities and equity: __@r3c $1,410,000__
-- @r2 green 250 $250,000 ;; Current liab.
-- @r2c gray 460 $460,000 ;; Noncurrent liab.
-- @r3 dark 700 __@r3b $700,000__ ;; Equity
+# And __@ba0* it balances__
+stack max=1124000 Assets: $1,124,000
+- @z1 green 472000 $472,000 ;; Current
+- @z2 gray 652000 $652,000 ;; Noncurrent
+stack max=1124000 Liabilities and equity: __@z5b $1,124,000__
+- @z3 green 250000 $250,000 ;; Current
+- @z4 gray 460000 $460,000 ;; Noncurrent
+- @z5 dark 414000 $414,000 ;; Equity
 ```
 
-Now assemble stockholders' equity. First, separate declared cash dividends from a declared [ti5] stock dividend. [d1] A [d1b] cash dividend will be paid in cash, making it a [d1c] current liability that lowers working capital. [d2] A [d2b] stock dividend distributable is settled in shares, not assets, so it [d2c] stays inside equity and never touches working capital. [ts] Check [ti1] AOCI and [ti2] treasury stock next. [q1] Common stock and APIC report [q1b] paid-in capital. [q2] The $10,000 credit balance in AOCI adds [q2b] right beside retained earnings. [q3] And $50,000 of treasury stock is contra-equity, [q3b] subtracted at cost at the bottom. [eqtab] Sum every line: [s1] common stock and APIC equal $380,000; [s2] add stock dividend distributable; [s3] add retained earnings and AOCI; [s4] and subtract [s4b] treasury stock. [s5] [s5b] Total equity equals [s5c] [ti3] $700,000. [bal] Now verify the equation. [r1] Current assets [r1c] plus noncurrent assets equal [r1b] $1,410,000. [r2] Current liabilities [r2c] plus noncurrent liabilities equal $710,000. [r3] Add [r3b] $700,000 of equity, and both sides match at [r3c] [ti4] $1,410,000.
+The last group is equity. Panda declared two dividends, and they go [ti1] in two places. [x1] [x2] The cash dividend will be paid [x2b] in money, [x3] so it's [x3b] a current liability, as we saw. [x4] [x5] The stock dividend will be paid [x5b] in new shares. No money leaves the company, [x6] so it [x6b] stays in equity. Until Panda issues them, its account is called stock dividend distributable. [ts] And then there's treasury stock. [ts1] Panda bought back [ts1b] some of its own shares, [ts2] for [ts2b] $50,000. [ts0] But a company can't own itself, [ts3] so they're [ts3b] not an asset. [ts4] The cost [ts4b] lowers equity instead. [eqt] Here's the whole section. [y1] Common stock, $60,000. [y2] Additional paid-in capital, $140,000. [y3] The stock dividend, $15,000. [y4] Retained earnings, $249,000. [y5] Then [y5b] treasury stock, $50,000, [eq0] comes off at the end. [y6] [y6b] Total equity is [y6c] $414,000. [bal] Now put the two sides together. [z1] The assets are $472,000 [z2] and $652,000. [z3] On the other side, there's $250,000, [z4] then $460,000, [z5] then the owners' $414,000. Both sides come to [z5b] $1,124,000, [ba0] and it balances.
 
-## Working capital and the maturity shift (wc)
+## What one due date can do (wc)
 
 ```screen
-strip 4
-# Measure __@ti1 working capital__ from current subtotals
-[left 38]
-image working-capital-pipes 1:1 w=440
+# Lenders look at __@ti1* working capital__
+[left 36]
+image working-capital-pipes 1:1 w=460
 [right]
-eq @w1 $472,000 | @w1b - $250,000 | @w2 = ((@w2b **$222,000**))
-small Working capital = current assets - current liabilities
-text @w2c Positive cushion to pay __@w2d next year's bills__
---- @crat
-# Divide them for __@ti4 the current ratio__
-[left 38]
-image scale 1:1 w=440
-[right]
-eq @w3 $472,000 | @w3b ÷ $250,000 | @w4 = ((@w4b **1.89**))
-small Current ratio = current assets ÷ current liabilities
-text @w4c Above 1.0 means __@w4d current assets exceed current debt__
---- @pay
-# Paying a current bill __@ti5 leaves working capital flat__
-[left 38]
-image check 1:1 w=440
-[right]
-list plain
-- @p1 Suppose Panda Hardware Co. pays // __@p1b $50,000__ of accounts payable
-- @p2 Both sides fall equally: // __@p2b* working capital stays $222,000__
-- @p3 Starting above 1.0, the ratio // __@p3b rises from 1.89 to 2.11__
---- @tw
-# What if the bonds were due in __@ti2 eight months__?
-columns h=260 $
-- (legend) gray Bonds due in Year 7
-- (legend) green Bonds due in 8 months
-- @x1 Current assets | 472,000 | 472,000
-- @x2 Current liabilities | 250,000 | ((@x2b 535,000))
-text @x3 Moving $285,000 flips working capital to __@x3b=yellow* a $63,000 deficit__
---- @tw2
-strip done 4 @y3b 0.88
-# Total liabilities never moved, yet __@ti3 liquidity collapsed__
-table Panda Hardware Co. | Bonds in Year 7 | Bonds in 8 months
-- @y1 Total liabilities | $710,000 | @y1b $710,000
-- @y2 Working capital | $222,000 | @y2b __@y2c=yellow* ($63,000)__
-- @y3 Current ratio | 1.89 | @y3b __@y3c=yellow* 0.88__
-text @y4 Classification drives __@y4b loan covenants__ even when totals stay flat
+eq @j1 $472,000 | @j2 - $250,000 | @j3 = ((@j3+0.3 $222,000))
+small @j1 Current assets, less current liabilities
+eq @j4 $472,000 | @j4+0.5 ÷ $250,000 | @j5 = ((@j5+0.3 1.89))
+small @j4 This one is __@j4b the current ratio__
+--- @ei
+# What if the bonds were due __@ei0=yellow in eight months__?
+table Panda Hardware Co. | Due in Year 7 | Due in 8 months
+- @k1 Total liabilities | $710,000 | @k1b $710,000
+- @k2 Current liabilities | 250,000 | @k2b ((@k2c=black 535,000))
+- @k3 Working capital | 222,000 | @k3b __@k3c=yellow* (63,000)__
+- @k4 Current ratio | 1.89 | @k4b __@k4c=yellow* 0.88__
+small @k2 The bonds would add __@k2+0.8 $285,000__ to current liabilities
+--- @ex
+# Two things would keep them __@ex0* noncurrent__
+cards h=230
+- @m1 ![locked-fund] __@m1+0.2 A sinking fund__ ;; Money __@m1b already set aside__ // to pay these bonds
+- @m2 ![handshake] __@m2+0.2 Refinancing__ ;; @m2c A new long-term loan, agreed // __@m2b before the statements are issued__
 ```
 
-Why do lenders care so much about classification? [w1] Measure [ti1] working capital right off current assets [w1b] minus current liabilities, [w2] giving [w2b] $222,000: [w2c] a healthy cushion for [w2d] next year's bills. [crat] Now divide them for [ti4] the current ratio: [w3] $472,000 [w3b] divided by $250,000 [w4] equals [w4b] 1.89. [w4c] Staying above one means [w4d] current assets comfortably cover short-term debt. [pay] Watch a quick exam favorite: paying a current bill [ti5] leaves working capital flat. [p1] If Panda pays [p1b] $50,000 of accounts payable in cash, [p2] both sides drop equally so [p2b] working capital stays $222,000, [p3] while a ratio above one [p3b] climbs to 2.11. [tw] Now flip one maturity fact: what if those $285,000 bonds came due in [ti2] eight months, with no sinking fund and no refinancing? [x1] Current assets stay unchanged. [x2] Current liabilities jump to [x2b] $535,000. [x3] Working capital flips to [x3b] a $63,000 deficit. [tw2] Compare both columns. [y1] Total liabilities stay flat [y1b] either way. [y2] Yet working capital drops to [y2b] [y2c] negative $63,000, [y3] and the current ratio plunges to [y3b] [y3c] 0.88, so [ti3] liquidity collapsed. [y4] Classification drives [y4b] loan covenants even when balance sheet totals never move.
+So why does it matter which side of the line a debt is on? Because lenders look at [ti1] working capital. [j1] It's the current assets, $472,000, [j2] less the current liabilities, $250,000. [j3] That's $222,000. [j4] Divide one by the other, and you have [j4b] the current ratio, [j5] 1.89. [ei] Now change one fact. What if the bonds were due [ei0] in eight months? [k1] Panda would [k1b] owe exactly the same. [k2] But the $285,000 of bonds would be current, so current liabilities would be [k2b] [k2c] $535,000. [k3] Working capital would be [k3b] [k3c] negative $63,000. [k4] And the current ratio would fall [k4b] to [k4c] 0.88. [ex] Two things would keep those bonds [ex0] noncurrent. [m1] One is a sinking fund, which is money [m1b] already set aside, outside current assets, to pay them. [m2] The other is refinancing. Panda plans to pay the bonds off [m2c] with a new long-term loan. And it has that loan, or a firm agreement for it, [m2b] before the statements are issued.
 
 ## The whole thing on one screen (recap)
 
 ```screen
 # From a trial balance to a balance sheet
 recap
-- @z1 :droplets: Current assets | @z1 Order of liquidity; __@zz1* cut restricted cash__
-- @z2 :building-2: Noncurrent assets | @z2 Net PP&E, goodwill, __@zz2* always DTA__
-- @z3 :clock: Current liabilities | @z3 Pull __@zz3* next installment__ and demand notes
-- @z4 :file-text: Noncurrent liabilities | @z4 Bonds __@zz4* net of discount__; always DTL
-- @z5 :users: Equity | @z5 Keep stock div. & AOCI; __@zz5* deduct treasury__
-- @z6 :gauge: Liquidity check | @z6 Debt shifts __@zz6* swing working capital__
+- @re1 :scissors: Contra accounts | @re1b Take each one __@re1c* off its partner__
+- @re2 :coins: Current assets | @re2b Leave out __@re2c* cash for a building__
+- @re3 :warehouse: Other assets | @re3b Goodwill __@re3c* on its own line__
+- @re4 :clock: Current liabilities | @re4b The next installment, and __@re4c* any demand note__
+- @re5 :file-text: Long-term debt | @re5b Bonds __@re5c* less their discount__
+- @re6 :users: Equity | @re6b Add the stock dividend, __@re6c* take off treasury stock__
 ```
 
-Here's the whole build on one screen. [z1] Sort current assets by liquidity, splitting multi-year prepaids and [zz1] leaving out cash restricted for buildings. [z2] Group noncurrent assets, with net property and equipment, separate goodwill, and [zz2] deferred tax assets always noncurrent. [z3] Pull [zz3] next year's debt installment, demand notes, and declared cash dividends into current liabilities. [z4] Carry long-term bonds [zz4] net of discount, with deferred tax liabilities always noncurrent. [z5] Build equity with stock dividends distributable and AOCI, and [zz5] deduct treasury stock at cost. [z6] Finally, check working capital and the current ratio, because reclassifying one bond can [zz6] swing liquidity overnight.
+Here's the whole job on one screen. [re1] Find the contra accounts first, [re1b] and take each one [re1c] off its partner. [re2] In current assets, [re2b] leave out [re2c] cash that's waiting for a building. [re3] In the other assets, [re3b] goodwill goes [re3c] on its own line. [re4] In current liabilities, [re4b] put the next installment, and [re4c] any note payable on demand. [re5] Report bonds [re5b] at face value, [re5c] less their discount. [re6] And in equity, [re6b] add the stock dividend, and [re6c] take off the treasury stock.
 
 ## Where to go next (outro)
 
-[links] That's turning a trial balance into a classified balance sheet. [next] In the next video, we'll take a trial balance and build a multiple-step income statement from net sales all the way down to discontinued operations. [date] Work the numbers along with us.
+[links] So when a trial balance and a balance sheet don't have the same total, look for the contra accounts. [next] In the next video, we'll do the same for an income statement, and build it from a list of accounts, down to net income. [date] Work the numbers along with us.

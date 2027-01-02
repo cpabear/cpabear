@@ -43,6 +43,28 @@ graph TD
     style D fill:#b4efbf,stroke:#333
 ```
 
+The order matters, because the screen can end the analysis. Suppose Panda Industries buys two bakeries on the same street, each with \$2,000,000 of assets at fair value. One has been closed for a year, and its building is 95% of the value. That set is not a business, even if two bakers come along with it. The other one is open, no single asset in it comes close to substantially all of the value, and its bakers stay. It gets past the screen, and it has both inputs and a substantive process, so it is a business.
+
+```drawing
+id: FIG-BAR-01515
+# The same total, but only one gets past the screen
+text: The closed bakery has $2,000,000 of assets, of which the building is $1,900,000, or 95%, and the ovens are $100,000. The busy bakery has the same total, split into a building of $1,100,000, or 55%, ovens of $400,000, or 20%, and a trade name of $500,000, or 25%.
+slide: bar/9.1/parts
+stack max=2000000 The closed bakery: just assets
+- gray 1900000 __95%__ ;; Building
+- gray 100000 5% ;; Ovens
+stack max=2000000 The busy bakery: a business
+- dark 1100000 55% ;; Building
+- gray 400000 20% ;; Ovens
+- green 500000 25% ;; Trade name
+```
+
+Three details help in close cases:
+
+- **What counts as one asset.** Land and the building on it are a single asset, and so are a leased building and its leases. Assets of the same kind with similar risks are one group, such as ten houses for rent in the same market. A tangible asset and an intangible asset are never similar, and neither are two major classes of assets, such as inventory and equipment.
+- **How much is substantially all.** The standard gives no percentage. In practice, companies look for about 90% or more. Gross assets leave out cash and deferred tax assets, and they include any price paid above the fair value of the net assets.
+- **What makes a process substantive.** It has to be critical to producing the output, so a minor process, such as billing or cleaning, is not enough by itself. A set with no outputs yet, such as a young company with a drug in development, is a business only if it comes with employees who form an organized workforce and have the skills to turn an input, such as the drug project, into an output.
+
 | Feature | Business combination (ASC 805) | Asset acquisition |
 | --- | --- | --- |
 | Excess of cost over fair value of identifiable net assets | Goodwill | No goodwill; total cost is allocated to the assets based on relative fair values |
@@ -191,6 +213,8 @@ The most common examples of previously unrecorded assets are intangibles. An int
 - **Separability**: it can be separated from the business and sold, transferred, or licensed, such as a customer list.
 
 An **assembled workforce** meets neither criterion and is never recognized separately; its value is part of goodwill. Acquired in-process research and development is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned.
+
+Which line an amount lands on changes income for years. A patent with a fair value of \$150,000 and a 10-year life adds \$15,000 of amortization expense each year when it is recognized separately. Left inside goodwill, the same \$150,000 adds no expense unless goodwill is impaired, so later income would be overstated. That is why the acquirer has to look for intangibles that the acquiree never recorded.
 
 Private companies may elect an accounting alternative under which they do not recognize customer-related intangibles (unless they can be sold or licensed separately) or noncompete agreements apart from goodwill. A private company that makes this election must also adopt the alternative to amortize goodwill.
 
@@ -430,6 +454,8 @@ The **consideration transferred** is the sum of the acquisition-date fair values
 | Liabilities incurred to the former owners, such as a note to the sellers | Fair value on the acquisition date |
 | Contingent consideration | Fair value on the acquisition date |
 
+The date matters. Shares count at their price on the acquisition date, when the acquirer obtains control, and not at the price on the day the deal was signed or announced. An asset given to the sellers counts at fair value, too. If Bear Co. gives land that it carries at \$90,000 and that is worth \$120,000, the land adds \$120,000 to the consideration, and Bear Co. recognizes a \$30,000 gain. (An asset that stays within the combined business, under the acquirer's control, is the exception: it keeps its carrying amount, with no gain or loss.)
+
 Transaction costs are **never** part of the consideration. They are expensed, with one exception: costs to **issue shares** reduce additional paid-in capital, and costs to **issue debt** reduce the carrying amount of the debt.
 
 <MultipleChoice id="MCQ-BAR-00607">
@@ -569,6 +595,26 @@ Cr. Additional Paid-In Capital[e] 580,000
 Cr. Contingent Consideration Liability[l] 80,000
 ```
 
+```drawing
+id: FIG-BAR-01516
+# Goodwill is what is left over
+text: Bear Co. pays $1,180,000 for Cub Entertainment. Its identifiable net assets are worth $1,050,000, so the other $130,000 is goodwill.
+slide: bar/9.2/gap
+stack max=1180000 What Bear Co. pays
+- dark 1180000 $1,180,000 ;; To the sellers
+stack max=1180000 What it gets
+- gray 1050000 $1,050,000 ;; Net assets at fair value
+- green 130000 __$130,000__ ;; Goodwill
+```
+
+Because goodwill is a residual, a mistake anywhere else ends up in it. Suppose Cub's identifiable assets include a \$150,000 trade name that Cub never recorded, and Cub's own balance sheet carried \$60,000 of goodwill from an old acquisition.
+
+| If Bear Co. makes this mistake | Goodwill would be | Instead of |
+| --- | ---: | ---: |
+| Includes its bank's \$45,000 fee in the price | \$175,000 | \$130,000 |
+| Leaves out the unrecorded trade name | \$280,000 | \$130,000 |
+| Counts Cub's old goodwill as an asset it acquired | \$70,000 | \$130,000 |
+
 <MultipleChoice id="MCQ-BAR-00611">
 
 On January 1, Year 1, Kodiak Corp., a private company, pays \$2,000,000 in cash for all of the shares of Cub Entertainment, whose identifiable net assets have a fair value of \$1,520,000 and a book value of \$1,100,000. Kodiak has elected the private company alternative to amortize goodwill, over 10 years, and goodwill is not impaired. What carrying amount of goodwill should Kodiak report in its December 31, Year 2, balance sheet?
@@ -651,7 +697,7 @@ A **bargain purchase** occurs when the fair value of the identifiable net assets
 
 ### Example: Bear Co. Acquires Sloth Security {/* #example-bear-co-acquires-sloth-security */}
 
-Bear Co. acquires 100% of Sloth Security from a seller that must sell quickly, paying \$400,000 in cash. After reassessment, Sloth's identifiable assets have a fair value of \$560,000 and its liabilities \$100,000, for identifiable net assets of \$460,000. The bargain purchase gain is \$460,000 - \$400,000 = \$60,000.
+Bear Co. acquires 100% of Sloth Security from a seller that must sell quickly, paying \$400,000 in cash. After reassessment, Sloth's identifiable assets have a fair value of \$560,000 and its liabilities \$100,000, for identifiable net assets of \$460,000. The bargain purchase gain is \$460,000 - \$400,000 = \$60,000. The reassessment mattered: Bear Co. had first measured the liabilities at \$75,000 and missed \$25,000 of repairs that Sloth owed its customers, so without a second look the gain would have been \$85,000.
 
 ```journal
 Jul 1
@@ -743,7 +789,22 @@ Cr. Cash[a] 720,000
 Cr. Noncontrolling Interest[e] 175,000
 ```
 
-Of the \$45,000 of goodwill, \$40,000 belongs to Bear Co. (\$720,000 - 80% × \$850,000) and \$5,000 to the NCI (\$175,000 - 20% × \$850,000). IFRS also permits measuring NCI at its proportionate share of identifiable net assets, which records only the parent's goodwill, but U.S. GAAP does not allow that method.
+```drawing
+id: FIG-BAR-01517
+# Compare all of Grizzly with all of its net assets
+text: Two bars of $895,000. The first is all of Grizzly Inc. at fair value: $720,000 for the 80% that Bear Co. bought and $175,000 for the 20% that others own. The second is what it holds: $850,000 of identifiable net assets and $45,000 of goodwill.
+slide: bar/9.3/goodwill
+stack max=895000 All of Grizzly Inc.: $895,000
+- dark 720000 $720,000 ;; Bear's 80%
+- gray 175000 $175,000 ;; The 20% that // others own
+stack max=895000 What it holds
+- gray 850000 $850,000 ;; Net assets
+- green 45000 __$45,000__ ;; Goodwill
+```
+
+The common mistake is to compare the price of 80% with 100% of the net assets. Bear Co. paid \$720,000 for a company with \$850,000 of net assets, which looks like a \$130,000 bargain. It is not one, because the price leaves out the 20% that Bear Co. did not buy. A bargain purchase gain arises only if the consideration **plus** the NCI is less than the net assets. Had Bear Co. paid \$650,000 in a forced sale, the total would be \$650,000 + \$175,000 = \$825,000, and, after reassessment, Bear Co. would recognize a \$25,000 gain, all of it attributed to Bear Co.
+
+Of the \$45,000 of goodwill, \$40,000 belongs to Bear Co. (\$720,000 - 80% × \$850,000) and \$5,000 to the NCI (\$175,000 - 20% × \$850,000). It does not split 80% and 20%, because Bear Co. paid more per share for control. If Grizzly has 10,000 shares, Bear Co. paid \$90 each for 8,000 of them, while the other 2,000 are worth \$87.50 each. Valuing the NCI at Bear Co.'s \$90 would overstate it, and goodwill, by \$5,000. IFRS also permits measuring NCI at its proportionate share of identifiable net assets, which records only the parent's goodwill, but U.S. GAAP does not allow that method.
 
 <MultipleChoice id="MCQ-BAR-00616">
 
@@ -813,6 +874,8 @@ Cr. Noncontrolling Interest[e] 220,000
 ```
 
 The trap is to plug the old interest in at its \$260,000 carrying amount. That would understate goodwill by \$70,000 and leave out the gain.
+
+The remeasurement can come out in other ways, too. If the 30% interest had been worth only \$240,000, Bear Co. would have recognized a \$20,000 loss. If Bear Co. also had \$10,000 of gains in accumulated OCI from its share of Sun Bear's OCI, it would have reclassified them into earnings, for a total gain of \$80,000. And if an old interest was already carried at fair value through net income, there is nothing left to recognize when control is obtained.
 
 ```drawing
 id: FIG-BAR-00130
@@ -896,6 +959,8 @@ Dr. Contingent Consideration Liability[l] 65,000
 Dr. Loss on Contingent Consideration[lo] 10,000
 Cr. Cash[a] 75,000
 ```
+
+Had Panda missed the targets, Bear Co. would have paid nothing, and the whole \$65,000 liability would have become a gain in earnings. Either way, goodwill stays at \$40,000.
 
 ```drawing
 id: FIG-BAR-00131
@@ -999,6 +1064,21 @@ Only new information about **facts and circumstances that existed at the acquisi
 A measurement period adjustment changes the provisional asset or liability and **adjusts goodwill**. It is recognized in the reporting period in which the adjustment is determined, **not** by restating prior periods. If the adjustment changes depreciation, amortization, or other income effects, the acquirer records in current-period earnings the full amount, calculated as if the accounting had been completed on the acquisition date, and discloses (or presents) the portion that relates to earlier periods.
 
 After the measurement period ends, the acquisition accounting is revised only to correct an error under ASC 250.
+
+So one question sorts most news that arrives after a closing: was it already true on the acquisition date? If it was, and the measurement period is still open, the news changes goodwill. If it became true later, it belongs in earnings, even when it arrives the next day.
+
+| News after the closing | Already true on the acquisition date? | Where it goes |
+| --- | --- | --- |
+| An appraisal shows that a workshop was worth more on the acquisition date | Yes | Workshop up, goodwill down |
+| A customer makes a claim for an accident that happened before the acquisition | Yes | Liability up, goodwill up |
+| A storm destroys inventory | No | Loss in earnings |
+| Sales are strong, so the earn-out is now worth more | No | Loss in earnings |
+
+<RealExample logos="microsoft" title="Goodwill that moved after the closing">
+
+On October 13, 2023, Microsoft completed its purchase of Activision Blizzard for \$75.4 billion. In its [report for March 2024](https://www.sec.gov/Archives/edgar/data/789019/000095017024048288/R33.htm), the goodwill from the deal was \$50,989 million, and the allocation of the price was still preliminary. Microsoft [completed the allocation](https://www.sec.gov/Archives/edgar/data/789019/000095017025010491/R16.htm) as of September 30, 2024, less than a year after the closing, with goodwill of \$51,001 million, about \$12 million more. The notes do not say what caused the change.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-BAR-00620">
 
@@ -1149,6 +1229,34 @@ timeline 0..12
 - 9 December 31 ;; Earn-out rises: a loss, // and the same goodwill
 ```
 
+**Adding deferred taxes.** The entries above leave out income taxes. Suppose that Polar's tax bases equal its book values and carry over, because Bear Co. bought shares, and that the tax rate is 25%. Fair value exceeds the tax bases by \$780,000 - \$560,000 = \$220,000, so Bear Co. also recognizes a deferred tax liability of 25% × \$220,000 = \$55,000 on April 1. Identifiable net assets fall to \$725,000, and goodwill rises by the same \$55,000:
+
+$$
+\text{Goodwill} = (\$810{,}000 + \$260{,}000) - \$725{,}000 = \$345{,}000
+$$
+
+```drawing
+id: FIG-BAR-01518
+# The deferred tax moves $55,000 into goodwill
+text: Two bars of $1,070,000, the value of all of Polar Inc. Without deferred taxes, $780,000 is net assets and $290,000 is goodwill. With a deferred tax liability of $55,000, $725,000 is net assets and $345,000 is goodwill.
+slide: bar/9.5/goodwill
+stack max=1070000 Without deferred taxes
+- gray 780000 $780,000 ;; Net assets
+- green 290000 $290,000 ;; Goodwill
+stack max=1070000 With deferred taxes
+- gray 725000 $725,000 ;; Net assets, less // the tax liability
+- green 345000 __$345,000__ ;; Goodwill
+```
+
+The August 15 adjustment then has a tax effect, too. The property goes up by \$40,000, its tax basis does not change, and the deferred tax liability goes up by 25% × \$40,000 = \$10,000. Goodwill falls by only \$30,000, to \$315,000:
+
+```journal
+Aug 15
+Dr. Property, Plant, and Equipment[a] 40,000
+Cr. Deferred Tax Liability[l] 10,000
+Cr. Goodwill[a] 30,000
+```
+
 <MultipleChoice id="MCQ-BAR-00622">
 
 On April 1, Year 1, Polar Inc. acquires 80% of the shares of Sun Bear Sporting. It pays \$1,000,000 in cash, agrees to an earn-out with an acquisition-date fair value of \$50,000, and pays \$30,000 of advisory fees. The fair value of the 20% noncontrolling interest is \$250,000. Sun Bear's balance sheet on that date shows:
@@ -1182,6 +1290,15 @@ Identifiable net assets at fair value are \$400,000 + \$240,000 + \$600,000 + \$
 <Picture name="partners" />
 
 A newly formed **joint venture** is not a business combination, because no party obtains control. Under **ASC 805**, the joint venture applies a **new basis of accounting** in its own financial statements at formation. It measures its identifiable net assets at fair value (with the same exceptions as a business combination) and measures its total net assets at the fair value of 100% of its equity. Any excess is goodwill. If the identifiable net assets exceed the fair value of the equity, the difference is an adjustment to additional paid-in capital, not a bargain purchase gain.
+
+Suppose Bear Co. and Panda Industries form a joint venture, and the fair value of 100% of its equity is \$3,000,000:
+
+| On the joint venture's own books | If net assets are worth less | If net assets are worth more |
+| --- | ---: | ---: |
+| Fair value of 100% of the equity | \$3,000,000 | \$3,000,000 |
+| Identifiable net assets at fair value | \$2,600,000 | \$3,200,000 |
+| Difference | \$400,000 | \$200,000 |
+| Where it goes | Goodwill | Additional paid-in capital |
 
 <MultipleChoice id="MCQ-BAR-00623">
 

@@ -83,6 +83,12 @@ The SEC eliminated the former requirement for a five-year table of selected fina
 
 Larger filers have the **shortest** deadlines, on the theory that they have the most resources to prepare their filings.
 
+<RealExample logos="apple" title="38 of the 60 days">
+
+Apple is a large accelerated filer, and far above the line: its public float was [about \$3.6 trillion](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R1.htm) in March 2026. So it has 60 days after its fiscal year-end to file its Form 10-K. Its fiscal 2026 ended on September 26, 2026, and it [filed on November 3](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm), 38 days later.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00819">
 
 Cub Entertainment has been an SEC registrant for five years. It is a non-accelerated filer and qualifies as a smaller reporting company. Which of the following may Cub omit from its annual report on Form 10-K?
@@ -178,6 +184,14 @@ Part II of the 10-Q covers other information, such as legal proceedings and mate
 
 The interim statements in Item 1 follow U.S. GAAP interim reporting rules, which treat each quarter as an **integral part of the year** rather than a stand-alone period. Most revenues and expenses are recognized just as they would be in the annual statements, but costs that benefit the whole year, such as annual property taxes, may be spread across the quarters, and each quarter's income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income.
 
+For example, Grizzly Inc. pays one property tax bill of \$12,000 for the year. The bill benefits all four quarters, so each quarter may take \$3,000 of it, whenever it is paid. Grizzly's income tax for the second quarter takes three steps:
+
+- **First quarter.** Grizzly earns \$200,000 before tax and expects a rate of 30% for the year: \$200,000 × 30% = \$60,000.
+- **Year to date.** By the end of the second quarter, it has earned \$500,000 before tax, and its estimate for the year is now 28%: \$500,000 × 28% = \$140,000.
+- **Second quarter.** It reports what the first quarter has not recorded yet: \$140,000 - \$60,000 = **\$80,000**.
+
+The first quarter's \$60,000 is not restated. The new rate changes the second quarter alone.
+
 Coming change: a FASB update to interim reporting, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
 
 <MultipleChoice id="MCQ-FAR-00821">
@@ -242,7 +256,7 @@ Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes 
 id: FIG-FAR-00344
 # The periods in Polar's third-quarter 10-Q
 text: A timeline of Year 1 and Year 2. The income statements cover the third quarter and the nine months to September 30 of each year, and the cash flow statements cover the nine months. The balance sheets are at December 31, Year 1, and September 30, Year 2.
-slide: far/16.1/quarterly/3
+slide: far/16.1/quarterly/4
 timeline 0..24 pad=0
 - year gray 0..12 Year 1
 - year gray 12..24 Year 2
@@ -283,6 +297,24 @@ Interim reporting rules include two inventory rules that keep a quarter from sho
 **Temporary LIFO liquidations.** A LIFO company that sells part of a base layer during a quarter and expects to replace it by year-end does not charge cost of goods sold with the old, low layer cost. It charges the expected replacement cost and records the difference as a liability until the inventory is replaced, because the liquidation will not exist at year-end.
 
 Kodiak Corp. writes inventory down \$40,000 at March 31 for a decline it does not expect to reverse. By June 30, the inventory's value has risen \$55,000. The first quarter reports a \$40,000 loss and the second quarter a \$40,000 gain, which restores the inventory to cost; the other \$15,000 of increase is not recognized.
+
+Grizzly Inc. uses LIFO. In the second quarter, it sells 1,000 sacks of coffee beans from a base layer that cost \$100 a sack, and it expects to replace them by December for \$160 a sack. Cost of goods sold takes the replacement cost, 1,000 × \$160 = \$160,000. Inventory goes down by the old cost, 1,000 × \$100 = \$100,000, and the \$60,000 difference is a liability:
+
+```journal
+Dr. Cost of Goods Sold[x] 160,000
+Cr. Inventory[a] 100,000
+Cr. Liability to Replace LIFO Inventory[l] 60,000
+```
+
+When Grizzly buys the new sacks for \$160,000, it puts the old layer back at its old cost and clears the liability:
+
+```journal
+Dr. Inventory[a] 100,000
+Dr. Liability to Replace LIFO Inventory[l] 60,000
+Cr. Cash[a] 160,000
+```
+
+Without this rule, the second quarter would match old, low costs with today's prices and show a profit that the year as a whole will not have.
 
 <MultipleChoice id="MCQ-FAR-00824">
 
@@ -963,6 +995,13 @@ svg h=470 w=760
 <text x="0" y="224">Real shares for 3 months</text><text x="760" y="224" text-anchor="end">10,000</text><text class="ax" x="0" y="274">In basic EPS already</text><bar x="570" y="294" width="190" height="52" class="gray" />
 <path class="gr" d="M0 384H760" /><text x="0" y="442" font-weight="500">In diluted EPS</text><text x="760" y="442" text-anchor="end" font-weight="500">40,000</text>
 ```
+
+Options work the same way, with one more thing to watch: the average price. On April 1, Year 2, Polar Inc.'s employees exercised all of their 80,000 options, at \$25 a share. Polar's stock averaged \$40 from January through March and \$50 for the year as a whole.
+
+- **Basic EPS** counts the real shares from April 1: 80,000 × 9/12 = **60,000 shares**.
+- **Diluted EPS** also adds the three months when they were still options, at the average price of those three months. The \$2,000,000 that the employees pay (80,000 × \$25) would buy back \$2,000,000 ÷ \$40 = 50,000 shares, so 30,000 are new. Weighted for three months, that is 30,000 × 3/12 = **7,500 shares**.
+
+Together, the options bring 67,500 shares to the denominator of diluted EPS. Using the \$50 average for the whole year would be a mistake, because after March there were no options left.
 
 <MultipleChoice id="MCQ-FAR-00836">
 

@@ -181,6 +181,10 @@ stack max=150000 An S corporation: $9,180 of tax
 - green 90000 $90,000 ;; Free of payroll tax
 ```
 
+Income tax takes back part of that saving. Both forms deduct half of the payroll or self-employment tax, but the salary is not qualified business income, so an S corporation's owner gets a smaller QBI deduction.
+
+> **Example:** Suppose Taylor's marginal rate is 22%, her taxable income is below the QBI threshold, and she has enough other income to use the whole QBI deduction. With no election, half of the self-employment tax (\$10,597) leaves \$139,403 of income, and the 20% deduction leaves \$111,522 to tax. In an S corporation, she is taxed on the \$60,000 salary plus 80% of the \$85,410 that passes through (\$150,000 - \$60,000 - \$4,590), or \$128,328. That is \$16,806 more, which costs \$3,697 at 22%. Her real saving is about \$12,014 - \$3,697 = **\$8,317** a year, before the cost of running a payroll and filing Form 1120-S.
+
 <MultipleChoice id="MCQ-TCP-00499">
 
 Jordan's landscaping business earns \$100,000 a year before any pay to Jordan, and \$40,000 is a reasonable salary for his work. Both amounts are below the Social Security wage base and the additional Medicare tax threshold. Payroll tax (both halves) and self-employment tax are each 15.3%, the latter on 92.35% of profit. Ignoring income taxes, how much less payroll and self-employment tax will the business bear each year as an S corporation than as a single-member LLC with no election, rounded to the nearest dollar?
@@ -446,6 +450,23 @@ stack max=156 Shares after the exchange: 156
 
 </MultipleChoice>
 
+#### Avoiding the Gain on Excess Debt {/* #avoiding-the-gain-on-excess-debt */}
+
+Section 357(c) compares the liabilities that the corporation assumes with the adjusted basis of everything that the shareholder transfers, not with the basis of the mortgaged property alone. A shareholder whose debt is larger than the basis can therefore avoid the gain before the exchange in one of two ways: put in enough cash to cover the difference, or pay the debt down first. Either one costs the shareholder real money, and the gain in the property is deferred, not forgiven. Neither one helps when the debt had no business purpose, because §357(b) then treats all of it as boot, whatever the basis is.
+
+> **Example:** Sam's land (FMV \$300,000, adjusted basis \$100,000) is subject to a \$130,000 mortgage. If he transfers the land alone, he recognizes \$30,000 of gain. If he adds \$30,000 of cash, he transfers property with a total basis of \$130,000, which equals the mortgage, so he recognizes **no gain**. His stock basis is \$130,000 - \$130,000 = \$0, and Bear Co. keeps his \$100,000 basis in the land. Paying \$30,000 of the mortgage before the exchange has the same result: the \$100,000 that is left equals the basis of the land.
+
+```drawing
+id: FIG-TCP-01172
+# $30,000 of cash covers the rest of the mortgage
+text: Two bars of $130,000 each. Sam transfers land with a basis of $100,000 and $30,000 of cash, and Bear Co. takes over a $130,000 mortgage, so nothing is left over to tax.
+stack max=130000 What Sam transfers, at its basis
+- green 100000 $100,000 ;; The land
+- green 30000 $30,000 ;; Cash
+stack max=130000 What Bear Co. takes over
+- dark 130000 $130,000 ;; The mortgage
+```
+
 ### S Corporation {/* #s-corporation */}
 
 <Picture name="three-signers" />
@@ -707,6 +728,10 @@ table | Start-up | Organizing
 A C corporation's liquidation is usually the most expensive exit, because it triggers **two levels of tax**. The corporation recognizes gain and loss on its assets as if it sold them at FMV (§336), and each shareholder recognizes capital gain or loss equal to the FMV received minus stock basis (§331). The shareholder's basis in the property is FMV.
 
 > **Example:** Panda Industries, a C corporation, owns land (FMV \$500,000, basis \$200,000) and \$63,000 of cash. It liquidates. Its \$300,000 gain on the land produces \$63,000 of corporate tax (21%), which the cash pays. It then distributes the land to its sole shareholder, Dana, whose stock basis is \$150,000. Dana recognizes a \$350,000 capital gain (\$500,000 - \$150,000), and at 23.8% she owes \$83,300. The total tax on the liquidation is **\$146,300**.
+
+Dana receives land and no cash, so she has to find the \$83,300 somewhere else. Panda could instead sell the land for \$500,000 and distribute the proceeds. The corporate gain, the shareholder's gain, and the total tax are all the same, but Dana has the cash to pay with. Keeping the land makes sense only if she wants the land itself. In that case, her basis is its \$500,000 FMV, so a sale at that price produces no third tax.
+
+Assets that have declined can lower the first tax. If Panda also had equipment with an FMV of \$10,000 and an adjusted basis of \$60,000, its \$50,000 loss would be recognized in the liquidation, unless one of the limits below applies, and would save \$10,500 of corporate tax against the gain on the land. Distributed as a dividend while Panda was still in business, the same equipment would have produced no loss at all.
 
 Loss recognition is limited. No loss is allowed on property distributed to a shareholder who owns more than 50% if the distribution is not pro rata (the shareholders do not each receive their proportionate share of the property) or the property was acquired in a §351 transfer or capital contribution within the previous 5 years.
 
@@ -1212,6 +1237,44 @@ Bear Co., which has always been a C corporation, has no liabilities and has asse
 Bear Co. recognizes \$2,000,000 - \$800,000 = \$1,200,000 of gain on the asset sale and pays 21%, or \$252,000, leaving \$1,748,000 to distribute. Jordan recognizes \$1,748,000 - \$500,000 = \$1,248,000 of capital gain and pays 23.8%, or \$297,024. The total is \$549,024, which is \$192,024 more than the \$357,000 that a sale of the stock would cost.
 
 </MultipleChoice>
+
+#### Comparing Two Offers {/* #comparing-two-offers */}
+
+Because the buyer of assets gets a new basis, it may offer more for the assets than for the stock. The sellers should compare what they keep, not the two prices. For a C corporation there is a shortcut: take the corporation's own tax off the asset price. What is left is the stock price that would leave the shareholders in the same position, since their own tax is then figured the same way in both sales.
+
+> **Example:** Greta owns all of the stock of Sun Bear Bakery Inc., a C corporation, with a stock basis of \$100,000, and pays 20% on every capital gain. The bakery's assets have a basis of \$250,000. Polar Inc. offers \$600,000 for the stock or \$650,000 for the assets.
+>
+> | | Stock sale | Asset sale |
+> |---|---:|---:|
+> | Price | \$600,000 | \$650,000 |
+> | Corporate tax, 21% of the \$400,000 gain | 0 | (84,000) |
+> | Greta receives | 600,000 | 566,000 |
+> | Greta's tax, 20% of her gain | (100,000) | (93,200) |
+> | Greta keeps | **\$500,000** | **\$472,800** |
+>
+> The asset offer is worth only as much to her as \$566,000 for the stock, so the smaller offer wins by \$27,200.
+
+The answer turns around if the bakery has always been an S corporation. Say that \$150,000 of its \$400,000 gain is depreciation recapture, which Greta reports as ordinary income taxed at 35%, and the other \$250,000 is taxed at 20%. Her tax on the gain that passes through is \$52,500 + \$50,000 = \$102,500, and her stock basis rises to \$500,000. When the bakery pays out its \$650,000, she has \$150,000 more gain and \$30,000 more tax. She keeps \$650,000 - \$132,500 = **\$517,500**, more than the \$500,000 from the stock sale.
+
+```drawing
+id: FIG-TCP-01173
+# The same asset offer is worth more from an S corporation
+text: What Greta keeps from three sales. The stock sale for $600,000 leaves her $500,000. The asset sale for $650,000 leaves $472,800 if the bakery is a C corporation, after $84,000 of corporate tax and $93,200 of her own, and $517,500 if it is an S corporation, after $132,500 of her own tax.
+stack max=650000 The stock sale: $600,000
+- green 500000 $500,000 ;; Greta keeps
+- gray 100000 $100,000 ;; Her tax
+stack max=650000 The asset sale, from a C corporation: $650,000
+- green 472800 $472,800 ;; Greta keeps
+- dark 84000 $84,000 ;; Bakery's tax
+- gray 93200 $93,200 ;; Her tax
+stack max=650000 The asset sale, from an S corporation: $650,000
+- green 517500 $517,500 ;; Greta keeps
+- gray 132500 $132,500 ;; Her tax
+```
+
+<Picture name="company-handover-deal" />
+
+The buyer looks at the same two offers from the other side. If it buys the stock, the corporation's basis in its assets does not change, and its old debts and lawsuits generally come along. If it buys the assets, it takes a cost basis in each one and usually leaves most of the old liabilities with the seller. How soon the higher basis pays off depends on the asset. Equipment can qualify for 100% bonus depreciation in the first year, goodwill is amortized over 15 years and never qualifies for bonus depreciation, and the cost of land is not recovered until the land is sold. That is why a price that favors goodwill or land is worth less to the buyer than one that favors equipment.
 
 ---
 

@@ -133,7 +133,7 @@ list plain
 - @fix If Kodiak Corp. fixes it, // the opinion __@fix2* is clean__
 ```
 
-Kodiak has [ti1] some old sofas. [les] They'll sell for [les2] $900,000 less than they cost, and for Kodiak, that's [matl] material. [gap] The accounting rules say to write them down to what they'll sell for, [ref] and Kodiak won't do it. [lin] So what does that [ti2] get wrong? [t1] Inventory is too high. [t2] Cost of sales is too low. [t3] And that changes the tax, net income, and equity. [ok] But look at the rest. [k1] Cash is right. [k2] Sales are right. [k3] So are the receivables and the debt. You can still use most of this. [g1] So it's [gr1] misstated, and [ti3] it's [gc1] in one place. [a1] That's a qualified opinion. [ex] It says that [ti4] the statements are fair, [ex2] except for this one thing. [fix] And if Kodiak changes its mind and writes them down, [fix2] the opinion is clean.
+Kodiak has [ti1] some old sofas. [les] They'll sell for [les2] $900,000 less than they cost, and for Kodiak, that's [matl] material. [gap] The accounting rules say to write them down to what they'll sell for, [ref] and Kodiak won't do it. [lin] So what does that [ti2] get wrong? [t1] Inventory is too high. [t2] Cost of sales is too low. [t3] And that changes the tax, net income, and equity. [ok] But look at the rest. [k1] Cash is right. [k2] Sales are right. [k3] So are the receivables and the debt. You can still use most of this. [g1] So go back to our two questions. The numbers are [gr1] misstated, and [ti3] it's all [gc1] in one place. [a1] That's a qualified opinion. [ex] It says that [ti4] the statements are fair, [ex2] except for this one thing. [fix] And if Kodiak changes its mind and writes them down, [fix2] the opinion is clean.
 
 ## Nearly everything is wrong (many)
 
@@ -331,7 +331,7 @@ svg h=700
 <g data-at="a4!"><picture name="cabinet-guard" x="1115" y="646" width="220" height="220" /><text x="1247" y="522" font-weight="500" hl="a4+0.3*">Disclaimer</text><text x="1247" y="576" hl="flt*">They said no</text></g>
 --- @pe
 # How much of the department __@ti4 got no opinion__?
-big The Defense Department's assets, by the opinion on each part
+big The Defense Department's assets, fiscal 2025, // by the opinion on each part
 stack max=100
 - @pe2 green 42 __@pe2b 42%__ ;; Clean
 - @pe3 (hatch) 47 __@pe3b=yellow* 47%__ ;; Disclaimers

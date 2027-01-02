@@ -100,6 +100,7 @@ doc To Simon, from Greta ;; March 3
 - @d4 __@d4w What to do__ | Amend the return
 [right 40]
 list plain
+- @ex She explains // __@ex2 what can happen__
 - @cc __@cc2* Circular 230__ asks for // the first three
 - @ai The __@ai2 AICPA's standards__ // add the last one
 --- @nt
@@ -111,7 +112,7 @@ buckets h=200
   - @g4 __@g4w=yellow No__, that is // __@g5* his decision__
 ```
 
-Simon tells her that the second van's really [ti1] his son's car. [so] So the $9,600 [so2] wasn't a business expense, [so3] and this return [so4] was filed last April. [sw] Now Simon's worried. And Greta knows about a mistake, so who does she tell? [wh] She has to [ti2] tell Simon, and promptly. But it isn't enough to say that there's a problem. She has to explain what can happen because of it. [d1] So her letter says [d1w] what the mistake was. [d2] It says [d2w] what it did: his income was $9,600 too low. [d3] And it says [d3w] what it can cost him. [cc] That's all [cc2] {Circular 230|Circular two thirty} asks for. [d4] The last line [d4w] says how to fix it. [ai] If she's a member of the AICPA, [ai2] its standards tell her to recommend that, too. [nt] Now look at what she doesn't do. She doesn't [ti3] go around him. [g1] Does she tell the IRS? [g2] [g2w] No. Simon's her client. [g3] Does she amend the return for him? [g4] [g4w] No. It's his return, so [g5] he decides.
+Simon tells her that the second van's really [ti1] his son's car. [so] So the $9,600 [so2] wasn't a business expense, [so3] and this return [so4] was filed last April. [sw] Now Simon's worried. And Greta knows about a mistake, so who does she tell? [wh] She has to [ti2] tell Simon, and promptly. But it isn't enough to say that there's a problem. [ex] She has to explain [ex2] what can happen because of it. [d1] So her letter says [d1w] what the mistake was. [d2] It says [d2w] what it did: his income was $9,600 too low. [d3] And it says [d3w] what it can cost him. [cc] That's all [cc2] {Circular 230|Circular two thirty} asks for. [d4] The last line [d4w] says how to fix it. [ai] If she's a member of the AICPA, [ai2] its standards tell her to recommend that, too. [nt] Now look at what she doesn't do. She doesn't [ti3] go around him. [g1] Does she tell the IRS? [g2] [g2w] No. Simon's her client. [g3] Does she amend the return for him? [g4] [g4w] No. It's his return, so [g5] he decides.
 
 ## What if the client says no? (no)
 

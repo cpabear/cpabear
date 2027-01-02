@@ -69,7 +69,7 @@ buckets h=190
 small @firs First sale? A review is enough __@fi2 up to $1,235,000__. SEC, Regulation Crowdfunding, // 17 CFR 227.201(t). The amounts are adjusted every few years.
 ```
 
-A review is the job in the middle. It's more than a compilation, and [ti1] much less than an audit. [asks] A CPA [as2] asks management questions, [cmp] and [cm2] compares the numbers, [lmt] and the reader gets [lm2] limited assurance. [scl] Here's where it sits. [non] At one end, a compilation says that there's [n2] no assurance. [rea] At the other end, an audit report says, [r2] "in our opinion." [lim] And [ti2] in the middle, there's an odd sentence: [na] "we are not aware of any material modifications." [did] So, did somebody just say that the numbers are right? [nq] Not quite. It's about what the CPA [noti] didn't notice. [sec] And who asks for [who1] a review? Banks do. So does the SEC. Say that a startup sells its shares [pub] to [pb2] the public, on a crowdfunding website. [secd] The SEC decides [sc2] who has to check its numbers first. [amt] [s1] To raise up to $124,000, [c1] its top officer certifies the numbers. [s2] For more than that, up to $618,000, [c2] an independent accountant reviews them. [s3] And past that, [c3] they're audited. [firs] A company that has never done this before can go [fi2] higher with a review. So the more money that people put in, [ti3] the more assurance the SEC wants for them. [title] In this video, we'll do a review for one company. We'll see [indep] who's allowed to do it, [work] what the work is, [gap] and what happens when a number doesn't fit. Then we'll get [letter] a letter, read [report] the report, and see what changes when [tents] something's wrong, or [doubt] the company's in trouble.
+A review is the job in the middle. It's more than a compilation, and [ti1] much less than an audit. [asks] A CPA [as2] asks management questions, [cmp] and [cm2] compares the numbers, [lmt] and the reader gets [lm2] limited assurance. [scl] Here's where it sits. [non] At one end, a compilation says that there's [n2] no assurance. [rea] At the other end, an audit report says, [r2] "in our opinion." [lim] And [ti2] in the middle, there's an odd sentence: [na] "we are not aware of any material modifications." [did] So, did somebody just say that the numbers are right? [nq] Not quite. It's about what the CPA [noti] didn't notice. [sec] And who asks for [who1] a review? Banks do. So does the SEC. Say that a startup sells its shares [pub] to [pb2] the public, on a crowdfunding website. [secd] The SEC decides [sc2] who has to check its numbers first. [amt] [s1] To raise up to $124,000, [c1] its top officer certifies the numbers. [s2] For more than that, up to $618,000, [c2] an independent accountant reviews them. [s3] And past that, [c3] they're audited. [firs] A company that has never done this before can go [fi2] up to $1,235,000 with a review. So the more money that people put in, [ti3] the more assurance the SEC wants for them. [title] In this video, we'll do a review for one company. We'll see [indep] who's allowed to do it, [work] what the work is, [gap] and what happens when a number doesn't fit. Then we'll get [letter] a letter, read [report] the report, and see what changes when [tents] something's wrong, or [doubt] the company's in trouble.
 
 ## Can we take the job? (indep)
 
@@ -106,7 +106,7 @@ buckets h=190
   - @mt1 How big a mistake // __@mt2 would matter to a reader__?
 ```
 
-Our company is Grizzly Inc. [gear] It sells [ge2] camping gear, [priv] and it [pr2] isn't public. It wants [ti1] a bigger loan, [ask] and its bank asks for [as2] reviewed financial statements. We're its CPA firm. [ind] So the first question is about us: are we [ti2] independent? [cw] In a compilation, we could [cw2] go ahead without it, as long as we said so. [rw] In a review, we [rw2] can't. Say that [bro] our partner has a brother, [cfo] and he's Grizzly's CFO. [fk] That's a close relative in a key job, [q1] so we aren't independent. [no1] And we have to [no2] turn the review down. [cmpl] We could still [cm2] compile the statements, with a line that says we're not independent. [go] But our partner has no brother there, so [go2] we can go on. [plan] Two more things before we start. [eng] We need an engagement letter, [eg1] and [eg2] both sides sign it. [mat] And we set materiality, the same idea as in an audit: [mt1] how big would a mistake have to be, before it [mt2] matters to somebody who reads these statements?
+Our company is Grizzly Inc. [gear] It sells [ge2] camping gear, [priv] and it [pr2] isn't public. It wants [ti1] a bigger loan, [ask] and its bank asks for [as2] reviewed financial statements. We're its CPA firm. [ind] So the first question is about us: are we [ti2] independent? [cw] In a compilation, we could [cw2] go ahead without it, as long as we said so. [rw] In a review, we [rw2] can't. Say that [bro] the partner on this job has a brother, [cfo] and he's Grizzly's CFO. [fk] That's a close relative in a key job, [q1] so we aren't independent. [no1] And we have to [no2] turn the review down. [cmpl] We could still [cm2] compile the statements, with a line that says we're not independent. [go] But our partner has no brother there, so [go2] we can go on. [plan] Two more things before we start. [eng] We need an engagement letter, [eg1] and [eg2] both sides sign it. [mat] And we set materiality, the same idea as in an audit: [mt1] how big would a mistake have to be, before it [mt2] matters to somebody who reads these statements?
 
 ## Ask, and compare (work)
 
@@ -127,10 +127,10 @@ cards h=165
 # It is __@ti3 much less work__ than an audit
 table | Review | Audit
 - @a1 __@a1+0.2 Ask, and compare__ | Yes | Yes
-- @a2 Write to customers | __@n2=yellow No__ | Yes
-- @a3 Watch the inventory count | __@n3=yellow No__ | Yes
-- @a4 Understand internal control | __@n4=yellow No__ | Yes
-- @a5 Assess the risk of fraud | __@n5=yellow No__ | Yes
+- @a2 Write to customers | __@n2=yellow Not required__ | Yes
+- @a3 Watch the inventory count | __@n3=yellow Not required__ | Yes
+- @a4 Understand internal control | __@n4=yellow Not required__ | Yes
+- @a5 Assess the risk of fraud | __@n5=yellow Not required__ | Yes
 --- @wrong
 # On the exam, watch for __@ti4 a step that does not belong__
 [left 38]
@@ -139,10 +139,10 @@ image envelope 1:1 w=440
 big "In a review, the CPA..."
 list
 - (v@ok1) @ok1 asks why __@ok2 sales went up__
-- (x@bad) @bad __@bad2=yellow* confirms receivables__ // with the customers
+- (x@bad) @bad __@bad2=yellow* confirms receivables__, // as a normal step
 ```
 
-So what do we do in a review? Mostly [ti1] two things. [inq] We make inquiries, which means that we [in2] ask management. [ana] And we do analytical procedures: we compare the numbers with [an2] what we expected. [list] What do we ask [ti2] Grizzly's management about? [i1] Its accounting policies. [i2] How it records its sales, and its other transactions. [i3] Its deals with related parties, and anything unusual. [i4] What's happened since the end of the year. [i5] And if it knows of any fraud. [less] Now look at what we don't do, because it's [ti3] much less work than an audit. [a1] An auditor asks and compares, too. [a2] But in a review, we [n2] don't write to Grizzly's customers to confirm what they owe. [a3] We [n3] don't watch anyone count the tents. [a4] We [n4] don't study internal control, [a5] and we [n5] don't assess the risk of fraud. We only ask if management knows of any. [wrong] So on the exam, watch for [ti4] a step that doesn't belong. [ok1] A CPA who asks why [ok2] sales went up? That's a review. [bad] A CPA who [bad2] confirms receivables with the customers? That belongs in an audit.
+So what do we do in a review? Mostly [ti1] two things. [inq] We make inquiries, which means that we [in2] ask management. [ana] And we do analytical procedures: we compare the numbers with [an2] what we expected. [list] What do we ask [ti2] Grizzly's management about? [i1] Its accounting policies. [i2] How it records its sales, and its other transactions. [i3] Its deals with related parties, and anything unusual. [i4] What's happened since the end of the year. [i5] And if it knows of any fraud. [less] Now look at what we don't have to do, because it's [ti3] much less work than an audit. [a1] An auditor asks and compares, too. [a2] But in a review, we [n2] don't have to write to Grizzly's customers to confirm what they owe. [a3] We [n3] don't have to watch anyone count the tents. [a4] We [n4] don't study internal control, [a5] and we [n5] don't assess the risk of fraud. We only ask if management knows of any. [wrong] So on the exam, watch for [ti4] a step that doesn't belong. [ok1] A CPA who asks why [ok2] sales went up? That's a review. [bad] A CPA who [bad2] confirms receivables with the customers, as a normal step? That belongs in an audit.
 
 ## A number that doesn't fit (gap)
 
@@ -158,7 +158,7 @@ text @tenth In Year 1, customers owed __@tn2 10% of sales__
 image aging-piles 1:1 w=480
 [right]
 stack max=280000 Receivables, Year 2
-- @ex1 gray 210000 __@ex2 $210,000__ ;; 10% of sales
+- @ex1 gray 210000 __@ex2 $210,000__ ;; 10% of sales of __@ex0 $2,100,000__
 - @ex3 green 70000 __@ex4 $70,000__ ;; More than we expected
 --- @why
 # So we __@ti3 ask why__
@@ -170,7 +170,7 @@ note @w3 Is the allowance __@w3b big enough__? ;; @w4 __@w4b=yellow No__, so Gri
 text @fnd We found a real problem // __@fn2* by asking__
 ```
 
-Let's see how that finds a problem. [sal] Grizzly's sales went up by [s5] 5%. [rec] But what its customers owe went up by [r40] 40%, and those two [ti1] don't fit. [tenth] Last year, customers owed [tn2] 10% of sales. [exp] So this year, we expected 10% of $2.1 million, which is [ti2] $210,000. [ex1] [ex2] That's our expectation. [ex3] And Grizzly has [ex4] $70,000 more than that. [why] In an audit, we might write to the customers. In a review, we [ti3] ask management. [w1] Why did it go up [w1b] so much? [w2] Because one big store [w2b] is paying late. And one answer leads to the next question. [w3] If that store might not pay, is the allowance [w3b] big enough? [w4] It [w4b] isn't, and Grizzly raises it before the statements go out. [fnd] So a review can find a real problem. It just finds it [fn2] by asking.
+Let's see how that finds a problem. [sal] Grizzly's sales went up by [s5] 5%. [rec] But what its customers owe went up by [r40] 40%, and those two [ti1] don't fit. [tenth] Last year, customers owed [tn2] 10% of sales. [exp] So this year, we expected [ex1] 10% of [ex0] $2,100,000, which is [ti2] [ex2] $210,000. That's our expectation. [ex3] And Grizzly has [ex4] $70,000 more than that. [why] In an audit, we might write to the customers. In a review, we [ti3] ask management. [w1] Why did it go up [w1b] so much? [w2] Because one big store [w2b] is paying late. And one answer leads to the next question. [w3] If that store might not pay, is the allowance [w3b] big enough? [w4] It [w4b] isn't, and Grizzly raises it before the statements go out. [fnd] So a review can find a real problem. It just finds it [fn2] by asking.
 
 ## Then management signs (letter)
 
@@ -210,18 +210,25 @@ All of those answers were just talk, so management puts them [ti1] in writing. I
 ## The report, word by word (report)
 
 ```screen
-# It opens with what a review __@ti1 is not__
+# First, what a review is, and __@ti1 what it is not__
 [left 60]
 doc Independent Accountant's Review Report
-- @h1 ...A review is __@h1a=line substantially less in__
-- @h1+0.1 __@h1b=line scope than an audit__, the objective
-- @h1+0.2 of which is the expression of an
-- @h1+0.3 opinion regarding the financial
-- @h1+0.4 statements as a whole. Accordingly,
+- @h0 ...primarily applying __@h0a=line analytical__
+- @h0+0.1 __@h0a+0.3=line procedures__ ... and __@h0b=line making inquiries__...
+- @h1 A review is __@h1a=line substantially less in__
+- @h1+0.1 __@h1b=line scope than an audit__... Accordingly,
 - @h2 we __@h2a=line do not express such an opinion__.
 [right]
 note @t0 In the title ;; __@t1* "Independent"__
 note @h2 No opinion ;; That takes an audit
+--- @wj
+# In the middle, __@wj1 whose job is what__
+buckets h=190
+- @mg ![owner] __@mg+0.2 Management's responsibility__
+  - @mg1 __@mg2 The statements__, and the // internal control behind them
+- @us ![review-talk] __@us+0.2 Accountant's responsibility__
+  - @us1 __@us2 The review__, under the // AICPA's standards (SSARSs)
+  - @us3 We have to be __@us4* independent__
 --- @con
 # And it ends with __@ti2 the conclusion__
 [left 60]
@@ -231,7 +238,7 @@ doc Accountant's Conclusion
 - @c1+0.2 __@c3=line modifications__ that should be made
 - @c1+0.3 to the accompanying financial
 - @c1+0.4 statements in order for them to be
-- @c1+0.5 in accordance with accounting...
+- @c1+0.5 __@c4=line in accordance with accounting__...
 [right]
 note @mod In plain words ;; __@md2* We noticed nothing big__ // that has to change
 --- @two
@@ -250,7 +257,7 @@ buckets h=190
   - @su4 __@su6=yellow* No assurance__ on it
 ```
 
-Now the report. [t0] The title says [t1] "independent," because we have to be. [h1] Near the top, it tells the reader what a review [ti1] isn't. It's [h1a] "substantially less in [h1b] scope than an audit." [h2] And it says that we [h2a] don't express an opinion, because that takes an audit. [con] Then, at the very end, comes [ti2] the conclusion. [c1] Based on our review, we are [c2] "not aware of any material [c3] modifications that should be made." A modification is just a change. [mod] So in plain words, we [md2] noticed nothing big that has to change. [two] Put the two reports side by side, and they give [ti3] two kinds of answers. [v1] An audit report gives its answer [v1a] first. A review report gives it [v1b] last. [v2] The audit says, [v2a] "in our opinion." The review says, [v2b] "not aware of." [v3] The first is a statement about [v3a] the numbers. The second is about us, and [v3b] what we noticed. [neg] That's why some people call it [ng2] negative assurance. [sup] And what if Grizzly [ti4] adds something extra, like a schedule of its selling expenses? [su1] If we [su2] did our review work on that, too, our report says that we're [su3] not aware of anything there, either. [su4] If we [su5] didn't, it says that we give [su6] no assurance on it.
+Now the report. [t0] The title says [t1] "independent," because we have to be. [h0] At the top, it says what a review is: mostly [h0a] analytical procedures, [h0b] and inquiries. [h1] Then it says what a review [ti1] isn't. It's [h1a] "substantially less in [h1b] scope than an audit." [h2] So we [h2a] don't express an opinion. That takes an audit. [wj] In the middle, there are two sections about [wj1] whose job is what. [mg] [mg1] Management is responsible for [mg2] the statements, and for the internal control behind them. [us] [us1] We're responsible for [us2] the review, under the AICPA's standards. [us3] And we're required to be [us4] independent. [con] Then, at the very end, comes [ti2] the conclusion. [c1] Based on our review, we are [c2] "not aware of any material [c3] modifications that should be made," for the statements to be [c4] in accordance with GAAP. A modification is just a change. [mod] So in plain words, we [md2] noticed nothing big that has to change. [two] Put the two reports side by side, and they give [ti3] two kinds of answers. [v1] An audit report gives its answer [v1a] first. A review report gives it [v1b] last. [v2] The audit says, [v2a] "in our opinion." The review says, [v2b] "not aware of." [v3] The first is a statement about [v3a] the numbers. The second is about us, and [v3b] what we noticed. [neg] That's why some people call it [ng2] negative assurance. [sup] And what if Grizzly [ti4] adds something extra, like a schedule of its selling expenses? [su1] If we [su2] did our review work on that, too, our report says that we're [su3] not aware of anything there, either. [su4] If we [su5] didn't, it says that we give [su6] no assurance on it.
 
 ## The tents leave something out (tents)
 
@@ -279,12 +286,12 @@ doc Qualified Conclusion
 - @e1+0.1 __@e1b=line effect of the matter described__ in the
 - @e1+0.2 Basis for Qualified Conclusion
 - @e1+0.3 paragraph, we are __@e1c=line not aware of any__
-- @e1+0.4 material modifications...
+- @e1+0.4 material __@e2=line modifications__...
 [right]
 note @bas One more section first ;; __@bs2 What is wrong__, and what GAAP requires
 ```
 
-That was an easy one. Now change one fact. Grizzly makes its own tents. [m1] It counts the material [m2] and the labor in their cost, [m3] but it [ti1] leaves out the overhead, like the rent of the workshop. [gaap] GAAP wants [ga2] all three in the cost of inventory. [how] We ask Grizzly to fix it, and it [ti2] won't. So we ask two questions. [f1] Is it [f1a] material? Yes. Most of its inventory [f1b] is tents. [f0] If it weren't, our conclusion could stay as it is. [f2] Is it [f2a] pervasive, which means all through the statements? [f3] No, so it's [f3a] a qualified conclusion. [f4] If it were, we'd give [f4a] an adverse one: the statements are not in accordance with GAAP. [exc] The qualified report has one more section. [bas] It says [bs2] what's wrong, and what GAAP requires. Then comes the conclusion, with [ti3] two more words: [e1] [e1a] "except for the [e1b] effect of the matter described," we're [e1c] not aware of anything else.
+That was an easy one. Now change one fact. Grizzly makes its own tents. [m1] It counts the material [m2] and the labor in their cost, [m3] but it [ti1] leaves out the overhead, like the rent of the workshop. [gaap] GAAP wants [ga2] all three in the cost of inventory. [how] We ask Grizzly to fix it, and it [ti2] won't. So we ask two questions. [f1] Is it [f1a] material? Yes. Most of its inventory [f1b] is tents. [f0] If it weren't, our conclusion could stay as it is. [f2] Is it [f2a] pervasive, which means all through the statements? [f3] No, so it's [f3a] a qualified conclusion. [f4] If it were, we'd give [f4a] an adverse one: the statements are not in accordance with GAAP. [exc] The qualified report has one more section. [bas] It says [bs2] what's wrong, and what GAAP requires. Then comes the conclusion, with [ti3] two more words: [e1] [e1a] "except for the [e1b] effect of the matter described," we're [e1c] not aware of any other [e2] changes. So it tells the reader that the problem is in one place, and where to find it.
 
 ## When the company is in trouble (doubt)
 

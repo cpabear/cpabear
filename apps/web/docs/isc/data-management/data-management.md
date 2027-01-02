@@ -411,6 +411,34 @@ A star schema puts measurements in a fact table and descriptions in dimension ta
 
 </MultipleChoice>
 
+### Splitting a Sale into Facts and Dimensions {/* #splitting-a-sale-into-facts-and-dimensions */}
+
+One question decides where a value belongs: would anyone ever add it up? If so, it is a measurement, and it goes in the fact table. If not, it describes the event, and it goes in a dimension.
+
+**Example:** On March 14, Koala Inc., which sells bikes in 40 stores, sells 2 trail bikes to a customer named Juniper at its Denver store for \$1,200.
+
+| Value | Would you add it up? | Table |
+|---|---|---|
+| Quantity, 2 | Yes | Sales (fact) |
+| Amount, \$1,200 | Yes | Sales (fact) |
+| March 14, first quarter | No | Date (dimension) |
+| Juniper, in the West | No | Customer (dimension) |
+| Trail bike, in the Bikes category | No | Product (dimension) |
+| Denver | No | Store (dimension) |
+
+The fact row holds the two numbers and one key for each dimension. Its customer key is 88, for example, and row 88 of the customer table says that the customer is Juniper, in the West region.
+
+Every question is then answered the same way: choose the rows with the dimensions, and add up the facts. Suppose Koala wants its first-quarter sales in the West, and the fact table has these four sales, shown here with the region and the quarter that their keys lead to:
+
+| Customer | Region | Quarter | Amount |
+|---|---|---|---:|
+| Juniper | West | 1 | \$1,200 |
+| Fern | East | 1 | 90 |
+| Reed | West | 1 | 600 |
+| Reed | West | 2 | 30 |
+
+Two sales are both in the West and in the first quarter, so the answer is \$1,200 + \$600 = **\$1,800**. In SQL, that is a join from the fact table to each dimension the question uses, a `WHERE` on the dimensions' columns, and a `SUM` of the amount.
+
 ### The Grain of a Fact Table {/* #the-grain-of-a-fact-table */}
 
 Every fact table has a **grain**: the level of detail that one row represents. Polar Inc.'s sales fact table above has one row per sales line, the finest detail the sales system records. A fact table could instead hold one row per store per day, with each store's daily totals. The grain decides which questions the table can answer. A table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. A row of daily store totals cannot say which customers bought or which products, because those details were summed away before loading, and the row has no customer or product key to join to a dimension.
@@ -715,7 +743,13 @@ table Region | Not East? | Listed?
 
 Integration can be done by **ETL** into a central repository (the most common approach), by **data virtualization** (leaving the data in place and presenting a combined view), by **API integration** (systems exchanging data in real time), or by **manual consolidation** in spreadsheets, which carries the highest risk of error. Whatever the method, reconcile the integrated result back to the sources, for example by comparing record counts and control totals.
 
-**Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
+**Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The store has 640 customers and the ERP system has 360, but 40 of them buy through both, so the 1,000 customer records are only 960 customers. The two systems also use different customer IDs and date formats. The analyst takes these steps:
+
+1. **Match the formats.** Convert the store's dates to the ERP format.
+2. **Match the customers.** Build a mapping table that links each store customer ID to its ERP customer number, so that each of the 40 shared customers appears once.
+3. **Combine the sales.** Stack the two lists with `UNION ALL`. Plain `UNION` would drop one of two sales that look the same (see [Stacking Results with UNION](./sql-joins-and-query-review.md#stacking-results-with-union)).
+4. **Check the total.** The combined data must still come to \$10,000,000. Suppose that it comes to \$9,800,000. The missing \$200,000 has to be found before anyone uses the data.
+5. **Add the costs.** Bring in product costs from the ERP system, and compute each customer's margin.
 
 ```drawing
 id: FIG-ISC-00035
@@ -728,6 +762,25 @@ stack max=10000000 A combined data set that falls short
 - gray 9800000 $9,800,000 ;; Customers matched
 - green 200000 $200,000 ;; Dropped by the join?
 ```
+
+The mapping table is the first place to look. If the sales were matched to it with an inner join, every store customer with no row in it was dropped, with no warning. A [left join](./sql-joins-and-query-review.md#left-joins-and-finding-unmatched-records) with a test for NULL lists those customers and their sales:
+
+```sql
+SELECT s.StoreID, SUM(s.Amount) AS Sales
+FROM StoreSales AS s
+LEFT JOIN CustomerMap AS m ON s.StoreID = m.StoreID
+WHERE m.StoreID IS NULL
+GROUP BY s.StoreID
+```
+
+| StoreID | Sales |
+|---|---:|
+| S-2637 | 72000 |
+| S-2638 | 55000 |
+| S-2639 | 41000 |
+| S-2640 | 32000 |
+
+The four customers' sales come to \$200,000, which is the whole difference. They signed up after the mapping table was built. Once they have rows in it, the combined total agrees with the ledger, and the margins can be used. They show what neither system could show alone. Cedar Cafe bought \$90,000 wholesale and \$60,000 online, so it is one customer with \$150,000 of sales. Those goods cost Panda \$105,000, which leaves a gross margin of \$45,000, or 30%.
 
 <MultipleChoice id="MCQ-ISC-00131">
 

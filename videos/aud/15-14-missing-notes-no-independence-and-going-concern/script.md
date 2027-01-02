@@ -8,312 +8,298 @@ spoken: shine
 links: Sample Accountant's Reports: the chapter and practice questions
 ---
 
-## Three wrinkles, two reports (hook)
+## One problem, two answers (hook)
 
 ```screen
-# Three everyday problems change __@ti1 the whole report__
-[left 40]
-image compilation-review-notes-missing 4:3 w=540
-[right]
-big Compilation vs review under SSARSs
-list plain
-- @m1 __@m1a* Missing notes__ // omitted disclosures
-- @m2 __@m2a* No independence__ // a family or financial tie
-- @m3 __@m3a* Going concern__ // doubt about lasting a year
-small @std AICPA SSARSs: Statements on Standards for Accounting and Review Services
---- @pol
-# Meet Polar Bakery LLC and __@ti2 its CPA firm__
+# __@ti1 Three problems__ that change a CPA's report
+cards h=210
+- @p1 ![missing-invoice] __@p1a* Missing notes__
+- @p2 ![couple] __@p2a* No independence__
+- @p3 ![worried] __@p3a* Going concern__ ;; It may not survive
+--- @q
+# The answer depends on __@ti2 one question__
+buckets h=190
+- @c1 ![preparer] Was it __@c1a* compiled__?
+  - @c2 No assurance, // so no promise
+  - @c3 Mostly, __@c3a tell the reader__
+- @r1 ![review-talk] Was it __@r1a* reviewed__?
+  - @r2 Limited assurance: // "we are not aware of..."
+  - @r3 We need __@r3a something behind it__
+```
+
+[p1] A company leaves [p1a] the notes out of its financial statements. [p2] Or its CPA [p2a] isn't independent. [p3] Or there's doubt that it's [p3a] a going concern, which means that it might not survive the next year. [ti1] All three are common, and all three can change the CPA's report. [q] But how? That depends on [ti2] one question. Did the CPA compile these statements, or review them? [c1] A [c1a] compilation gives [c2] no assurance, so it makes no promise. Most of the time, [c3] we just have to [c3a] tell the reader. [r1] A [r1a] review gives [r2] limited assurance. It says that we're not aware of anything that should change. [r3] And for that, we need [r3a] something behind it. So the same problem can have two different answers. [title] In this video, we'll write both reports for one bakery. We'll look at [base] the two reports, and take out [notes] the notes in a compilation, and [rnotes] in a review. We'll see what happens when [indep] the CPA isn't independent. Then the bakery gets into [doubt] trouble. We'll see that in a review, and [cdoubt] in a compilation. And last, we'll put [both] two problems in one report.
+
+## The two reports before anything goes wrong (base)
+
+```screen
+# We have a bakery, and __@ti1 a bank that wants to see its numbers__
 [left 38]
-image partners 1:1 w=480
+image bakery 1:1 w=480
 [right]
 big Polar Bakery LLC
 list plain
-- @bk Private wholesale bakery // preparing __@bk2 Year 2 GAAP statements__
-- @cp Certified Public Accountant (CPA) firm: // __@cp2 Birch & Burrow CPAs__
-- @ln __@ln2 Lender__ asking for statements: // Kodiak Bank
-small @gp GAAP: Generally Accepted Accounting Principles
---- @why
-# The same wrinkle gets __@ti3 two different answers__
-table The wrinkle | Compilation | Review
-- @w1 Missing all notes | __@w1a* Allowed__, add paragraph | __@w1b=yellow* GAAP departure__
-- @w2 Not independent | __@w2a* Allowed__, final line | __@w2b=yellow* Decline or withdraw__
-- @w3 Doubt remains | __@w3a Optional__ EOM | __@w3b* Required__ section
-small @em EOM: emphasis-of-matter paragraph
-```
-
-Three everyday problems hit private-company financial statements: [m1] [m1a] missing notes, [m2] [m2a] no independence, [m3] and [m3a] going concern doubt. [std] Under the AICPA's Statements on Standards for Accounting and Review Services, or SSARSs, each one changes [ti1] the report completely depending on whether you compile or review. [pol] Meet Polar Bakery LLC and [ti2] its CPA firm. [bk] [gp] Polar Bakery prepares [bk2] Year 2 statements under GAAP, or Generally Accepted Accounting Principles. [cp] Our Certified Public Accountant, or CPA, firm is [cp2] Birch & Burrow CPAs, [ln] and its [ln2] lender, Kodiak Bank, wants the statements. [why] Look how [ti3] the two reports split. [w1] Omitting all notes is [w1a] allowed in a compilation, but a [w1b] GAAP departure in a review. [w2] No independence is [w2a] allowed in a compilation, but forces you to [w2b] decline or withdraw from a review. [w3] [em] Remaining going concern doubt gives an [w3a] optional emphasis-of-matter, or {EOM|E O M}, paragraph in a compilation, but a [w3b] required section in a review. [title] In this video, we'll review [base] the standard reports, work through [notes] missing notes, test [indep] no independence, trace [going] going concern doubt, check [scope] scope limits and dating, and put [matrix] every rule side by side.
-
-## Baseline: standard compilation vs review (base)
-
-```screen
-# Start with the standard __@ti1 compilation report__
-[left 38]
-image report 1:1 w=460
-[right]
-big Standard compilation under SSARSs
-list plain
-- @c1 __@c1a One short paragraph__: // no title, no addressee
-- @c2 __@c2a No assurance__, no opinion, // no conclusion
-- @c3 Not required to __@c3a verify__ management's data
---- @key
-# Now anchor on the standard __@ti2 review report__
+- @b1 Not a public company
+- @b2 Kodiak Bank wants its // __@b2a Year 2 statements__
+- @b3 Our rules: __@b3a* the AICPA's SSARSs__, // for accounting and review services
+--- @comp
+# A plain compilation is __@ti2 one paragraph__
+[left 60]
+doc No title
+- @c1 Management is responsible for the
+- @c1+0.1 ... statements of Polar Bakery LLC ...
+- @c2 and __@c2a=line* the related notes__ ... We did not
+- @c3 __@c3a=line audit or review__ ... nor provide
+- @c4 __@c4a=line any assurance__ ...
+--- @revw
+# A plain review __@ti3 promises a little more__
 [left 60]
 doc Independent Accountant's Review Report
-- @s1 Management is responsible for GAAP statements.
-- @s2 We are __@s2a=line required to be independent__...
-- @s3 Accountant's Conclusion (comes __@s3a* last__)
-- @s4 We are __@s4a=line* not aware of any material__
-- @s4+0.1 __@s4b=line* modifications__ that should be made...
+- @r2 We have reviewed ... the related notes ...
+- @r3 We are __@r3a=line* required to be independent__ ...
+- @r4 Based on our review, we are
+- @r4+0.1 __@r4a=line* not aware of any material__
+- @r4+0.2 __@r4b=line* modifications__ that should be made ...
 [right]
-note @s5 Work done ;; Inquiry and __@s5a analytical // procedures__
---- @lad
-# Where __@ti3 preparation__ sits on the ladder
-cards h=210
-- @l1 ![preparer] __@l1a Preparation__ ;; No report; legend // on __@l1b each page__
-- @l2 ![stamp] __@l2a Compilation__ ;; Report, __@l2b no assurance__
-- @l3 ![magnifier] __@l3a Review__ ;; __@l3b Limited assurance__, // independence required
+note @wat Three places to watch ;; __@wa1 Notes__, __@wa2 independence__, // and the __@wa3 last line__
 ```
 
-Anchor on the two standard SSARS reports first. [c1] A [ti1] compilation report is [c1a] one short paragraph with no title and no addressee. [c2] It gives [c2a] no opinion, conclusion, or assurance [c3] and states we did not [c3a] verify management's numbers. [key] A [ti2] review report looks like a brief audit report with a title and addressee. [s1] Management owns the statements. [s2] We state we are [s2a] required to be independent. [s5] We describe inquiry and [s5a] analytical procedures. [s3] And the conclusion comes [s3a] last: [s4] we are [s4a] [s4b] not aware of any material modifications. [lad] One step lower sits [ti3] preparation. [l1] A [l1a] preparation has no report, just a no-assurance legend on [l1b] each page. [l2] [l2a] Compilation adds a report with [l2b] no assurance. [l3] [l3a] Review adds independence and [l3b] limited assurance.
+Polar Bakery LLC bakes bread for grocery stores. [b1] It isn't a public company. [b2] But [ti1] Kodiak Bank wants to see its statements for [b2a] Year 2. We're its CPA firm, Birch & Burrow CPAs. [b3] And we follow [b3a] the SSARSs, the AICPA's standards for accounting and review services. [comp] Here's a plain compilation report. It has no title, and it's only [ti2] one paragraph. [c1] It says that management is responsible for the statements, [c2] and [c2a] the related notes. [c3] It says that we [c3a] did not audit or review them, [c4] and that we don't provide [c4a] any assurance. [revw] A plain review report [ti3] promises a little more. [r2] We reviewed the statements, and the notes. [r3] We are [r3a] required to be independent. [r4] And at the end, we are [r4a] not aware of any material [r4b] modifications that should be made. [wat] Keep your eye on three places: [wa1] the notes, [wa2] independence, [wa3] and that last line. Each problem will hit one of them.
 
-## Wrinkle 1: missing notes (notes)
+## No notes, in a compilation (notes)
 
 ```screen
-# In a compilation, __@ti1 omitting all notes__ is allowed
-[left 60]
-doc Compilation Report ;; Omitted Disclosures
-- @o1 Paragraph 1 __@o1a* drops "related notes"__.
-- @o2 Management __@o2a=line elected to omit__ // substantially all GAAP disclosures.
-- @o3 Statements are __@o3a=line* not designed for__ // uninformed users.
-[right]
-note @o4 Rule ;; Must __@o4a=yellow not be intended // to mislead__ users
---- @not
-# What a compilation report __@ti2 does not add__
+# The owner says, __@ti0 "Leave out the notes"__
 [left 38]
-image notes 1:1 w=460
+image bakery-partners-split 1:1 w=480
 [right]
-big Omitting substantially all disclosures
-list
-- (v@k1) @k1 Add the __@k1a warning paragraph__
-- (x@k2) @k2 Restricted-use alert: __@k2a=yellow not required__
-- (x@k3) @k3 List of omitted notes: __@k3a=yellow not included__
---- @prn
-# What about missing notes in __@ti6 a preparation__?
-[left 38]
-image contract 1:1 w=460
-[right]
-big Preparation under SSARSs
 list plain
-- @p1 Allowed if __@p1a not intended to mislead__
-- @p2 Indicate clearly on __@p2a* the face of the statements__
-- @p3 Keep the __@p3a no-assurance legend__ on each page
+- @ow They take __@owa too long__
+- @al In a compilation, it's __@ala* allowed__
+- @lim Only if nobody means // to __@lima=yellow mislead the bank__
+--- @cut
+# The report gets __@ti1 one cut__, and one more paragraph
+[left 60]
+doc No title
+- @n1 ... ~~__@n1a and the related notes__~~ ...
+- @n2 Management has __@n2a=line* elected to omit__
+- @n2+0.1 substantially all the disclosures ...
+- @n3 they __@n3a=line might influence__ the user's
+- @n3+0.1 conclusions ... not designed for those
+- @n4 who are __@n4a=line* not informed__ about such matters.
+--- @nots
+# What does the report __@ti2 leave out__?
+[left 38]
+image report 1:1 w=440
+[right]
+list
+- (x@x1) @x1 __@x1a A list__ of the missing notes
+- (x@x2) @x2 __@x2a A limit__ on who can use the report
 --- @one
-# Leaving out __@ti3=yellow just one note__ is different
+# Eight notes, and __@ti3=yellow one is missing__
 [left 38]
-image compilation-review-notes-missing 4:3 w=520
+image missing-invoice 4:3 w=500
 [right]
-big 8 notes included, lease note omitted
 list plain
-- @n1 With no notes, readers __@n1a see it right away__
-- @n2 With 8 of 9 notes, readers __@n2a=yellow cannot tell__
-- @n3 Treat it as a __@n3a* known GAAP departure__: // separate paragraph, or withdraw
---- @rvn
-# In a review, missing notes are a __@ti4=yellow GAAP departure__
-fork
-- @f1 Management refuses to add // required disclosures? | @f1n No > Unmodified conclusion
-- @f2 Is the omission __@f2a pervasive__? ;; Leaving out all notes usually is | @f2n No > __@f2b* Qualified conclusion__ ;; "Except for" + Basis
-- @f3 (end) __@f3a=yellow* Adverse conclusion__ // or withdraw
---- @dis
-# What the __@ti5 modified review report__ adds
-[left 60]
-doc Review Report ;; Omitted Disclosures
-- @d1 Basis section describes __@d2a=line omitted disclosures__.
-- @d3 If practical, __@d3a=line* includes omitted info__ // right in the review report.
-- @d4 Conclusion: __@d4a=line* "except for"__ // or __@d4b=line* "not in accordance"__.
-[right]
-note @d5 Never clean ;; Missing notes // __@d5a=yellow always modify__ // a review
+- @o1 No notes: the bank __@o1a can see it__
+- @o2 Eight notes, and nothing on the lease: // the bank __@o2a=yellow can't see it__
+- @o3 So it's __@o3a* a departure from GAAP__
+- @o4 One paragraph __@o4a says what's missing__
 ```
 
-Now test Wrinkle 1: Polar Bakery wants to omit the notes. In a compilation, [ti1] omitting substantially all disclosures is allowed [o4] if it is [o4a] not intended to mislead. Make two report edits. [o1] Paragraph one [o1a] drops "and the related notes." [o2] Add a paragraph stating management [o2a] elected to omit substantially all GAAP disclosures, [o3] and the statements are [o3a] not designed for uninformed users. [not] Notice what the compilation report [ti2] does not add: [k1] you add the [k1a] warning paragraph, [k2] but a restricted-use alert is [k2a] not required [k3] and you do [k3a] not list each omitted note. [prn] What about [ti6] a preparation? [p1] Omitting all notes is allowed if [p1a] not intended to mislead, [p2] as long as you state it clearly on [p2a] the face of the statements [p3] beside the [p3a] no-assurance legend on each page. [one] Watch this trap: Polar Bakery includes 8 notes and drops [ti3] just one, the lease note. [n1] With zero notes, readers [n1a] see it instantly. [n2] With 8 of 9, readers [n2a] cannot tell. [n3] So one missing note is a [n3a] known GAAP departure needing a departure paragraph or withdrawal. [rvn] Now move missing notes to a review, where they are always a [ti4] GAAP departure. [f1] If management refuses to add them, [f1n] an unmodified conclusion is out. [f2] Ask if the omission is [f2a] pervasive. [f2n] If not, give a [f2b] qualified conclusion. [f3] If substantially all notes are gone, that is usually pervasive: issue an [f3a] adverse conclusion, or withdraw. [dis] Look at [ti5] the modified review report. [d1] A Basis section describes [d2a] what was omitted. [d3] Where practical, [d3a] include the omitted information in the report. [d4] Then give an [d4a] "except for" or [d4b] "not in accordance" conclusion. [d5] Missing notes [d5a] always modify a review.
+The first problem. The bakery's owner says, [ti0] "Leave out the notes. [ow] They take [owa] too long." [al] In a compilation, that's [ala] allowed, [lim] as long as nobody means to [lima] mislead the bank. [cut] But we have to change the report in two places. First, [ti1] we make a cut. [n1] It can't mention [n1a] the related notes anymore, because there aren't any. Then we add a paragraph, and it says three things. [n2] Management has [n2a] elected to omit substantially all the disclosures. [n3] If they were here, they [n3a] might influence what the reader thinks. [n4] So these statements aren't designed for people who are [n4a] not informed about such matters. [nots] And what does the report [ti2] leave out? [x1] It doesn't have [x1a] a list of the missing notes. [x2] And it doesn't put [x2a] a limit on who can use it. [one] Now say that the bakery gives us eight notes, and [ti3] leaves out one, about its lease. That's different. [o1] With no notes at all, the bank [o1a] can see that they're missing. [o2] With eight, [o2a] it can't. [o3] So one missing note is [o3a] a departure from GAAP. [o4] And our report gets a paragraph that [o4a] says what's missing.
 
-## Wrinkle 2: lack of independence (indep)
+## The same notes, in a review (rnotes)
 
 ```screen
-# A partner's spouse buys __@ti1 bakery stock__
+# "Not aware of anything"? __@ti1=yellow But we are__
 [left 38]
-image couple 1:1 w=480
+image compilation-review-notes-missing 4:3 w=500
 [right]
-big Birch & Burrow CPAs lacks independence
 list plain
-- @i1 Partner's spouse owns __@i1a 10%__ // of Polar Bakery LLC
-- @i2 Another partner holds a __@i2a loan from the bakery__
-- @i3 Two separate ties __@i3a* impair independence__
---- @cmp
-# Compilation allows it: __@ti2 all reasons, or none__
-table Compilation report disclosure | Allowed?
-- @a1 "We are not independent with respect to // Polar Bakery LLC." (no reasons) | __@a1a* Yes__ (reasons optional)
-- @a2 States lack of independence + lists // __@a2a both__ stock and loan | __@a2b* Yes__ (all reasons given)
-- @a3 Lists __@a3a=yellow only__ the spouse's stock | __@a3b=yellow* No__ (must give all or none)
---- @rev
-# Review strictly __@ti3=yellow forbids__ lacking independence
-[left 38]
-image family-tree-independence 4:3 w=500
+- @a1 __@a1a GAAP requires__ those notes
+- @a2 We know that they are missing
+- @a3 So a clean conclusion is __@a3a=yellow* not possible__
+--- @how
+# How much is missing decides __@ti2 the conclusion__
+table Left out | Pervasive? | Conclusion
+- @h1 The lease note | __@h1a No__, one place | __@h1b* Qualified: "except for"__
+- @h2 All of the notes | __@h2a=yellow It can be__ | __@h2b=yellow* Adverse: // "not in accordance with" GAAP__
+--- @bas
+# The basis section __@ti3 tells the bank__ what's missing
+[left 60]
+doc Basis for Qualified Conclusion
+- @d1 GAAP requires a note on leases ...
+- @d2 Management has __@d2a=line omitted__ it ...
+- @d3 __@d3a=line* The bakery leases its ovens__
+- @d3+0.1 __@d3b=line* until Year 6__ ...
 [right]
-big Can disclosure save the review?
+note @d4 If it is practicable ;; __@d4a* We put the missing // facts in our report__
+```
+
+Now take out the same notes, in a review. Our conclusion says that we're not aware of anything that should change. [ti1] But we are. [a1] GAAP [a1a] requires those notes, [a2] and we know that they're missing. [a3] So a clean conclusion is [a3a] not possible. [how] Which one do we give? That depends on [ti2] how much is missing. [h1] If it's just the lease note, [h1a] it's in one place. So the conclusion is [h1b] qualified: "except for" this, we're not aware of anything. [h2] If all the notes are gone, [h2a] that can be pervasive, which means that it reaches all through the statements. Then the conclusion is [h2b] adverse: the statements are not in accordance with GAAP. [bas] Either way, there's a section called the basis, and it [ti3] tells the bank [d1] [d2] what was [d2a] left out. [d4] And if it's practicable, [d4a] we put the missing facts in our report. [d3] So here, we'd say that [d3a] the bakery leases its ovens [d3b] until Year 6. The owner didn't want to tell the bank. But the bank still finds out.
+
+## No independence (indep)
+
+```screen
+# __@ti1=yellow Two ties__ to the bakery
+[left 38]
+image couple 1:1 w=460
+[right]
+big Two of our partners
+list plain
+- @i1 One is married to somebody // who owns __@i1a=yellow 10% of the bakery__
+- @i2 One has __@i2a=yellow borrowed money from it__
+- @i3 So our firm is __@i3a* not independent__
+--- @say
+# In a compilation, we add __@ti2 one last line__
+table The last line of the report | Allowed?
+- @s1 "We are not independent with respect to // Polar Bakery LLC." | __@s1a* Yes__
+- @s2 The same, with the shares and the loan | __@s2a* Yes__
+- @s3 The same, with only the shares | __@s3a=yellow* No__
+text @s4 Give __@s4a* all the reasons__, or none
+--- @norev
+# In a review, __@ti3=yellow telling the bank isn't enough__
+[left 38]
+image signing-no 1:1 w=480
+[right]
 list
-- (x@b1) @b1 Review with disclosure: // __@b1a=yellow* strictly barred__
-- (v@b2) @b2 Must __@b2a* decline or withdraw__ // from the review
-- (v@b3) @b3 May step down to a // __@b3a compilation__ (no assurance)
---- @cmb
-# Both wrinkles in __@ti4 one compilation report__
-[left 60]
-doc Compilation Report ;; Polar Bakery LLC
-- @p1 Para. 1: Standard text, __@p1a no "related notes"__.
-- @p2 Para. 2: Elected to omit __@p2a all disclosures__.
-- @p3 Para. 3 (last): // "__@p3a=line* We are not independent__ // __@p3b=line* with respect to Polar Bakery LLC.__"
-[right]
-note @p4 Check the top ;; Never add a title // saying __@p4a=yellow "Independent"__
+- (x@v1) @v1 Review it, and say that // we're not independent
+- (v@v2) @v2 __@v2a* Turn it down__, or __@v2b* withdraw__
+- (v@v3) @v3 Offer __@v3a a compilation__ instead
+--- @jobs
+# One firm with a tie, and __@ti4 three jobs__
+table | Can we do it? | What the bank reads
+- @j1 Preparation | __@j1a Yes__ | __@j1b Nothing about it__: no report
+- @j2 Compilation | __@j2a Yes__ | __@j2b* "We are not independent"__
+- @j3 Review | __@j3a=yellow No__ | No review report
 ```
 
-Now test Wrinkle 2: lack of independence. [i1] A partner's spouse buys [ti1] bakery stock, [i1a] 10% of Polar Bakery LLC, [i2] and another partner has a [i2a] loan from the bakery. [i3] Both [i3a] impair independence. [cmp] In a compilation, Birch & Burrow may still proceed by adding a final paragraph. [a1] Saying "We are not independent" with no reasons is [a1a] allowed because reasons are optional. [a2] Listing [a2a] both the stock and the loan is [a2b] allowed too. [a3] Listing [a3a] only the stock is [a3b] wrong: the rule is [ti2] all reasons, or none. [rev] In a review, lack of independence is [ti3] strictly barred. [b1] No report disclosure [b1a] can cure it. [b2] Birch & Burrow must [b2a] decline or withdraw. [b3] It may offer a [b3a] compilation instead, disclosing lack of independence, though Kodiak Bank gets no assurance. [cmb] Put Wrinkles 1 and 2 together in [ti4] one three-paragraph compilation report. [p1] Paragraph 1 drops [p1a] "related notes." [p2] Paragraph 2 explains [p2a] omitted disclosures. [p3] Paragraph 3, always last, says [p3a] [p3b] "We are not independent with respect to Polar Bakery LLC." [p4] And never use a title claiming [p4a] "Independent."
+The second problem is about us. [ti1] [i1] One of our partners is married to somebody who [i1a] owns 10% of the bakery. [i2] And another partner has [i2a] borrowed money from it. [i3] So our firm is [i3a] not independent. [say] In a compilation, we can go on. We just add [ti2] one last line. [s1] "We are not independent with respect to Polar Bakery LLC." [s1a] And that's enough. We don't have to say why. [s2] We can also give the reasons, [s2a] the shares and the loan. [s3] But we can't name [s3a] only the shares, because the bank would think that there's nothing else. [s4] So we give [s4a] all the reasons, or none. [norev] And in a review? [v1] There, [ti3] telling the bank isn't enough. The report says that we're required to be independent, and we aren't. [v2] So we [v2a] turn the job down. Or if we've already started, we [v2b] withdraw. [v3] We can offer [v3a] a compilation instead. But it gives no assurance, so the bank has to be fine with that. [jobs] So here are [ti4] the three jobs that a CPA can do under the SSARSs. [j1] A preparation? [j1a] Yes. It has no report, so [j1b] we don't say anything about independence. [j2] A compilation? [j2a] Yes, [j2b] and the report says it. [j3] A review? [j3a] No.
 
-## Wrinkle 3: going concern doubt (going)
+## The bakery is in trouble, and it's a review (doubt)
 
 ```screen
-# Polar Bakery LLC faces __@ti1 going concern trouble__
+# The bakery has lost __@ti1=yellow its biggest customer__
+stack max=100
+- @t1 (hatch) 60 __@t1a 60%__ ;; One grocery chain: gone
+- @t4 green 40 __@t4a 40%__ ;; Everybody else
+text @t2 And now Kodiak Bank can ask for all of __@t2a=yellow its $300,000__ back
+--- @yr
+# GAAP makes management look __@ti6 one year ahead__
+timeline 0..18 pad=0
+- @y0 year gray 0..12 Year 3
+- @y0 year gray 12..18 Year 4
+- @y1 2.5 w=340 __@y1a March 15, Year 3__ ;; The statements are ready
+- @y2 span green 2.5..14.5 One year
+- @y3 14.5 w=340 __@y3a* March 15, Year 4__ ;; How far to look
+--- @chk
+# So in a review, __@ti2 we check four things__
 [left 38]
-image worried 1:1 w=480
+image review-talk 4:3 w=500
 [right]
-big Substantial doubt
-list plain
-- @g1 Loses its __@g1a largest grocery customer__
-- @g2 Breaches its __@g2a $300,000 Kodiak Bank loan__
-- @g3 GAAP review __@g3a* always checks four items__: // basis, evaluation, __@g3b plans, and notes__
---- @frm
-# What if the framework has __@ti6 no going concern rule__?
-[left 38]
-image law-books 1:1 w=460
-[right]
-big Special-purpose framework in a review
-list plain
-- @q1 Under GAAP: __@q1a always__ perform going concern steps
-- @q2 No framework rule: inquire __@q2a* only if signs exist__
-- @q3 Triggers: __@q3a prior-period doubt__ or // conditions noticed __@q3b during the review__
---- @grv
-# Going concern in __@ti2 a review report__
+list numbers
+- @k1 Is it right to assume that // the bakery __@k1a goes on__?
+- @k2 What did __@k2a management__ decide?
+- @k3 What are its __@k3a plans__?
+- @k4 What does __@k4a the note__ say?
+--- @two
+# Then __@ti3 two questions__ decide the report
 fork
-- @r1 Does __@r1a substantial doubt__ remain // after management's plans? | @r1n No > __@r1b No required section__ ;; Optional __@r1c* EOM paragraph__
-- @r2 Is Note 2's disclosure // __@r2a adequate__ under GAAP? | @r2n No > __@r2b=yellow* Qualified or adverse__ ;; GAAP departure
-- @r3 (end) __@r3a* Unmodified conclusion__ + // __@r3b* required separate section__
---- @gsc
-# Read the review's __@ti3 going concern section__
+- @f1 Does the note explain it // __@f1a well enough__? | @f1n No > __@f1b=yellow Qualified or adverse__ // conclusion
+- @f2 Does substantial doubt __@f2a remain__, // after the plans? | @f2n No > Nothing more. We may add // __@f2b an emphasis paragraph__.
+- @f3 (end) Clean conclusion, and __@f3a* a section of its own__
+small @f4 If management won't tell us its plans: the review is __@f4a=yellow incomplete__, and there is no report
+--- @sec
+# That section __@ti4 doesn't say "if"__
 [left 60]
 doc Substantial Doubt About the Entity's Ability to Continue as a Going Concern
-- @d1 Draws attention to __@d1a=line Note 2__ (conditions and plans).
-- @d2 States __@d2a=line* substantial doubt__ exists about // continuing as a __@d2b=line* going concern__.
-- @d3 States conclusion is __@d3a=line* not modified__.
+- @g1 As discussed in __@g1a=line Note 2__ ...
+- @g2 __@g2a=line* substantial doubt exists__ ...
+- @g3 Our conclusion is __@g3a=line* not modified__
+- @g3+0.1 with respect to this matter.
 [right]
-note @d4 Exact words ;; __@d4a=yellow No conditional phrasing__ // like "if refinancing fails"
---- @alv
-# When plans work: __@ti4 optional EOM paragraph__
+note @g4 Not allowed ;; __@g4a=yellow "If the bank // wants its money, // there may be doubt"__
+--- @cash
+# What if it uses __@ti5 the cash basis__, not GAAP?
 [left 38]
-image going-concern-lifeline 1:1 w=480
+image law-books 1:1 w=440
 [right]
-big Management's plans alleviate the doubt
-list
-- (v@v1) @v1 Note 2 discloses conditions and plans
-- (x@v2) @v2 Separate going concern section: // __@v2a not required__
-- (v@v3) @v3 Accountant __@v3a* may add an EOM paragraph__
---- @gcm
-# How a __@ti5 compilation__ handles going concern
-table Polar Bakery LLC situation | Compilation response
-- @c1 Doubt adequately // disclosed in Note 2 | __@c1a* Optional EOM paragraph__, // not required
-- @c2 Notes included, but // going concern note missing | __@c2a Known GAAP departure__: // separate paragraph
-- @c3 All notes omitted, and // silence would __@c3a=yellow mislead__ | __@c3b=yellow* Withdraw__: issue no report
-```
-
-Now test Wrinkle 3: [ti1] going concern trouble. [g1] Polar Bakery LLC loses its [g1a] largest grocery customer [g2] and breaches a covenant on its [g2a] $300,000 Kodiak Bank loan. [g3] Under GAAP, a review [g3a] always checks four items: going concern basis, management's evaluation, [g3b] management's plans, and disclosures. [frm] Contrast a framework with [ti6] no going concern rule. [q1] Under GAAP, you [q1a] always perform those four steps. [q2] Without a framework rule, you inquire [q2a] only when signs exist: [q3] [q3a] prior-period doubt or conditions noticed [q3b] during the review. [grv] Follow the fork for [ti2] a review report. [r1] Does [r1a] substantial doubt remain after management's plans? [r1n] If plans alleviate it, [r1b] no separate section is needed, just an optional [r1c] {EOM|E O M} paragraph. [r2] If doubt remains, is Note 2 [r2a] adequate? [r2n] If not, it is a GAAP departure: [r2b] qualified or adverse. [r3] If Note 2 is adequate, issue an [r3a] unmodified conclusion plus a [r3b] required separate section. [gsc] Look at [ti3] that separate review section. [d1] It points to [d1a] Note 2, [d2] uses the exact phrases [d2a] "substantial doubt" and [d2b] "going concern" [d4] with [d4a] no conditional phrasing, [d3] and states the conclusion is [d3a] not modified. [alv] Contrast that with plans that work. [v1] Note 2 still discloses the conditions and plans, [v2] a separate section is [v2a] not required, [v3] and you [v3a] may add an [ti4] optional {EOM|E O M} paragraph. [gcm] Now contrast [ti5] a compilation. [c1] With adequate disclosure in Note 2, you have an [c1a] optional {EOM|E O M} paragraph, not required. [c2] If notes are included without a required going concern note, treat it as a [c2a] known GAAP departure. [c3] If all notes are omitted and silence would [c3a] mislead Kodiak Bank, [c3b] withdraw.
-
-## Incomplete reviews, departures, and dating (scope)
-
-```screen
-# No disclaimer in __@ti1=yellow an incomplete review__
-[left 38]
-image torn-report 1:1 w=460
-[right]
-big @t0 Management refuses inquiries or // will not sign the representation letter
-list
-- (x@t1) @t1 Qualified conclusion for scope limit: // __@t1a=yellow unavailable__
-- (x@t2) @t2 Disclaimer of conclusion: // __@t2a=yellow* does not exist__
-- (v@t3) @t3 __@t3a* Issue no review report__
---- @dep
-# One known GAAP departure, __@ti2 two reports__
-table Known GAAP departure | Compilation | Review
-- @k1 Report change | __@k1a Separate paragraph__ // (never qualified) | __@k1b* Basis + Qualified__ // or __@k1c* Adverse__
-- @k2 Must CPA compute // unknown effect? | __@k2a=yellow No__: state effects // not determined | __@k2b=yellow No__: state effects // not determined
---- @unk
-# Unknown effect, or __@ti3 when to withdraw__
-[left 38]
-image ledger 1:1 w=460
-[right]
-big Handling uncorrected departures
 list plain
-- @u1 If management determined it, // __@u1a state the dollar effect__
-- @u2 If nobody determined it, // __@u2a* state effects have not been determined__
-- @u3 Compilation withdrawal: only if a paragraph // __@u3a=yellow* cannot adequately communicate__ the flaw // (then __@u3b no further services__)
---- @dat
-# Dating the report: __@ti4 completion vs evidence__
-timeline 0..10 pad=0
-- @d0 year gray 0..2 Year 2
-- @d0 year gray 2..10 Year 3
-- @d1 1.5 w=220 Dec 31 ;; Year-end
-- @d2 4.2 w=250 __@d2a* Feb 10__ ;; Compilation done // = report date
-- @d3 7.0 w=270 __@d3a* Mar 12__ ;; Review evidence and // rep letter = report date
-- @d4 9.3 w=230 Mar 19 ;; Delivered to bank // (date unchanged)
+- @e1 Its rules may not tell management // to look ahead
+- @e2 Then we ask only if there's // __@e2a* a sign of trouble__
 ```
 
-Three companion rules finish the set. [t0] First, what if management refuses inquiries or refuses to sign the representation letter during a review? [t1] A review has no qualified conclusion for a scope limit, [t1a] unavailable, [t2] and a disclaimer [t2a] does not exist. [t3] Because it is [ti1] incomplete, [t3a] issue no review report. [dep] Second, compare a known GAAP departure across [ti2] both reports. [k1] A compilation adds a [k1a] separate paragraph and is never qualified; a review adds a [k1b] Basis plus qualified or [k1c] adverse conclusion. [k2] Neither requires the CPA to compute an unknown dollar effect: [k2a] [k2b] no. [unk] [u1] If management determined the amount, [u1a] state it. [u2] If not, simply [u2a] state that the effects have not been determined. [u3] And in a compilation, [ti3] you withdraw only if a paragraph [u3a] cannot adequately communicate what is wrong with the statements as a whole, then provide [u3b] no further services on them. [dat] Third, check [ti4] report dating. [d0] [d1] Year 2 ends December 31. [d2] A compilation report is dated when compilation work finishes, [d2a] February 10. [d3] A review report is dated no earlier than sufficient review evidence including the signed representation letter, so both share [d3a] March 12. [d4] Delivery on March 19 changes nothing.
+The third problem is the biggest. The bakery has lost [ti1] its biggest customer. [t1] One grocery chain bought [t1a] 60% of its bread, and now it's gone. [t4] All the others buy [t4a] 40%. [t2] So the bakery broke a promise in its loan, and the bank can ask for all of [t2a] its $300,000 back. [yr] Will it last? GAAP makes management look [ti6] one year ahead. [y0] And that year doesn't start at year-end. [y1] It starts when the statements are ready to go out, and here, that's [y1a] March 15, Year 3. [y2] So management has to look [y3] as far as [y3a] March 15, Year 4. [chk] And in a review, [ti2] we check four things. [k1] Is it right to assume that the bakery [k1a] goes on? [k2] What did [k2a] management decide? [k3] What are its [k3a] plans? [k4] And what does [k4a] the note say? [two] Then [ti3] two questions decide our report. [f1] Does the note explain all this [f1a] well enough? [f1n] If not, it breaks GAAP, so the conclusion is [f1b] qualified or adverse. [f2] And does substantial doubt [f2a] remain, even after management's plans? [f2n] If the plans take care of it, we don't need anything more. We may add [f2b] an emphasis-of-matter paragraph, which just points to the note. [f3] But if the doubt remains, we keep a clean conclusion, and the report gets [f3a] a section of its own. [f4] And what if management won't even tell us its plans? Then the review is [f4a] incomplete. There's no disclaimer in a review, so we don't issue a report. [sec] Here it is. [g1] It sends the bank to [g1a] Note 2. [g2] It says that [g2a] substantial doubt exists. [g3] And it says that our conclusion is [g3a] not modified. [g4] What it can't do is [ti4] say "if." Something like, [g4a] "If the bank wants its money, there may be doubt." The doubt is already there, so we say so. [cash] What if the bakery used [ti5] the cash basis, and not GAAP? [e1] Those rules may not tell management to look ahead. [e2] Then we only ask about it if there's [e2a] a sign of trouble, from last year, or from what we see now.
 
-## All rules side by side (matrix)
+## The same trouble, in a compilation (cdoubt)
 
 ```screen
-# Compilation vs review: __@ti1 the full scorecard__
-table tight Issue | Compilation | Review
-- @x1 Omit all notes | __@x1a* Allowed__ + warning | __@x1b=yellow* GAAP departure__
-- @x2 Omit one note | Departure paragraph | Qualified or adverse
-- @x3 Not independent | __@x3a* Allowed__ + final line | __@x3b=yellow* Barred__
-- @x4 Doubt remains | Optional EOM | __@x4a* Required__ section
-- @x5 Scope limit | Withdraw if needed | __@x5a=yellow* No report__
-- @x6 Report date | Work completed | __@x6a* Same as rep letter__
---- @two
-# What if __@ti2 two issues__ happen at once?
+# In a compilation, __@ti1 we don't go looking__
 [left 38]
-image exam-desk 1:1 w=460
+image banker 1:1 w=480
 [right]
-big Review of Polar Bakery LLC
 list plain
-- @b1 Inventory omits overhead: // __@b1a* Qualified conclusion__
-- @b2 Note 2 adequately discloses // going concern: __@b2a* Separate section__
-- @b3 Answer: __@b3a* report carries both__
+- @a1 No questions about going concern
+- @a2 But now we __@a2a* know about it__
+- @a3 What does Kodiak Bank __@a3a get to see__?
+--- @tab
+# It depends on __@ti2 the notes__
+table The bakery's notes | Our report
+- @m1 Note 2 __@m1a explains it__ | __@m1b* Emphasis paragraph, if we want__
+- @m2 Notes, but __@m2a not this one__ | __@m2b=yellow* A departure, with a paragraph__
+- @m3 No notes __@m3a at all__ | __@m3b* Nothing about it is required__
+- @m4 The bank __@m4a would be misled__ | __@m4b=yellow* No report__
 ```
 
-Check [ti1] the full scorecard. [x1] Omitting all notes is [x1a] allowed in a compilation, but a [x1b] GAAP departure in a review. [x2] Omitting one note is a departure in both. [x3] No independence is [x3a] allowed in a compilation, [x3b] barred in a review. [x4] Remaining going concern doubt gives an optional {EOM|E O M} in a compilation, but a [x4a] required section in a review. [x5] Scope limit in a review means [x5a] no report. [x6] And the review date matches [x6a] the representation letter. [two] What if [ti2] two issues hit one review? [b1] Inventory omits overhead: [b1a] qualified conclusion. [b2] Note 2 discloses going concern doubt: [b2a] separate section. [b3] Handle each on its own: the report [b3a] carries both.
+Now the same bakery, in a compilation. [ti1] Here, we don't go looking for trouble. [a1] We don't have to ask about it. [a2] But now we [a2a] know. [a3] So what does Kodiak Bank [a3a] get to see? [tab] That depends on [ti2] the notes. [m1] If Note 2 [m1a] explains it, we can add an emphasis-of-matter paragraph. [m1b] But in a compilation, that's our choice. [m2] If there are notes, [m2a] but not this one, it's like the lease. [m2b] It's a departure, and it gets a paragraph. [m3] If the owner left out [m3a] all of the notes, [m3b] this one isn't required, either. [m4] But think about the bank. It might lend the bakery even more. So if we think that it [m4a] would be misled, [m4b] we don't issue the report.
 
-## Everything on one screen (recap)
+## Two problems in one report (both)
 
 ```screen
-# Missing notes, independence, and going concern
+# A compilation with __@ti1 no notes, and no independence__
+[left 60]
+doc No title
+- @p1 1. The usual paragraph, // without __@p1a=line "the related notes"__
+- @p2 2. Management has __@p2a=line elected to omit__ ...
+- @p3 3. We are __@p3a=line* not independent__ ...
+[right]
+note @p4 Check the top ;; Never __@p4a=yellow "Independent // Accountant's..."__
+--- @rboth
+# A review with __@ti2 a missing note, and real doubt__
+[left 38]
+image two-forms 1:1 w=460
+[right]
+list plain
+- @q1 The lease note is missing: // __@q1a* a qualified conclusion__
+- @q2 Note 2 explains the doubt: // __@q2a* a section of its own__
+- @q3 The report has __@q3a* both__
+--- @ord
+# The bank reads __@ti3 one report with both in it__
+[left 60]
+doc Independent Accountant's Review Report
+- @z1 __@z1a=line Basis for Qualified Conclusion__
+- @z1+0.1 No note on the leased ovens ...
+- @z2 __@z2a=line* Qualified Conclusion__
+- @z3 __@z3a=line* Substantial Doubt__ About ...
+- @z3+0.1 As discussed in Note 2 ...
+```
+
+Last, what if two of these happen at once? We do both. Take [ti1] a compilation with no notes, and a CPA who isn't independent. The report has three paragraphs. [p1] The usual one, but without [p1a] the related notes. [p2] The one that says what management [p2a] elected to omit. [p3] And at the very end, we are [p3a] not independent. [p4] And check the top. It can't have a title that says [p4a] "independent." [rboth] Now take [ti2] a review. [q1] The lease note is missing, so that's [q1a] a qualified conclusion. [q2] And there's real doubt, which Note 2 explains. So that's [q2a] a section of its own. [q3] One doesn't replace the other. The report has [q3a] both. [ord] So [ti3] this is what the bank reads. [z1] First, [z1a] the basis, with the lease that nobody mentioned. [z2] Then [z2a] the qualified conclusion, "except for." [z3] And then [z3a] the substantial doubt, with its own heading. Now the bank knows about both.
+
+## Compiled or reviewed? (recap)
+
+```screen
+# __@ti1 Compiled, or reviewed?__
 recap
-- @r1 :notebook-text: Missing notes (comp) | __@z1* Allowed__ + warning paragraph
-- @r2 :file-pen: Missing notes (review) | __@z2=yellow* GAAP departure__: qual, adverse, or quit
-- @r3 :link: No independence (comp) | __@z3* Allowed__: final line; all reasons or none
-- @r4 :shield-off: No independence (review) | __@z4=yellow* Strictly barred__: decline or withdraw
-- @r5 :triangle-alert: Going concern (review) | Remains + good note: __@z5* required section__
-- @r6 :calendar-range: Incomplete & dating | Review: __@z6=yellow* no disclaimer__; matches rep letter
+- @r1 :file-text: All notes missing | Compiled: __@z1* say so__. Reviewed: a new conclusion.
+- @r2 :file-x: One note missing | A departure from GAAP __@z2=yellow* in both__
+- @r3 :link: Not independent | Compiled: say so. Reviewed: __@z3=yellow* can't do it__
+- @r4 :triangle-alert: Doubt remains | Reviewed: __@z4* its own section__
+- @r5 :message-square: Doubt remains | Compiled: __@z5* our choice__
 ```
 
-Here it is on one screen. [r1] Missing all notes in a compilation is [z1] allowed with a warning paragraph. [r2] In a review, it is a [z2] GAAP departure. [r3] No independence in a compilation is [z3] allowed in a final line, giving all reasons or none. [r4] In a review, it is [z4] strictly barred. [r5] Remaining going concern doubt in a review calls for a [z5] required separate section, while eased doubt or a compilation allows an optional emphasis-of-matter paragraph. [r6] And an incomplete review has [z6] no disclaimer, while a finished review matches the representation letter's date.
+So for each problem, ask [ti1] if the statements were compiled, or reviewed. [r1] All the notes are missing? In a compilation, we [z1] say so. In a review, we change the conclusion. [r2] One note is missing? That's a departure from GAAP [z2] in both. [r3] We're not independent? In a compilation, we say that, too. But a review, [z3] we can't do. [r4] And if the doubt remains, a review report has [z4] a section of its own for it. [r5] In a compilation, a paragraph about it is [z5] our choice.
 
 ## Where to go next (outro)
 
-[links] Check whether you are compiling or reviewing before you edit a single line, because the same problem often flips the answer. [next] In our final AUD video, we open the Yellow Book to build a government audit finding piece by piece, handle officials' views, and check continuing education and peer review rules.
+[links] So before you change a word of a report, look at which report it is. [next] The next video is the last one on auditing. We'll build a finding for a government audit, and see what training and checks its auditors need.

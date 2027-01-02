@@ -86,7 +86,7 @@ text @owe Panda Industries __@owe+0.5* owed it at year-end__
 text @srl This is the __@srl+0.3* search for unrecorded liabilities__
 ```
 
-Panda Industries [lst] makes furniture, and we're its auditors. Here's the list of what it owes at year-end, [tot] $1.8 million. [wo] We're worried that some bills [ti1] were left off. [fst] So we pick 40 bills from the list, and we check them. [fst2] All correct. [snd] We check 40 more, [prf] and they're all correct. [drw] But in a drawer at the factory, there's a bill from [ced] Cedar Lumber, for [amt] $300,000. And it [ti2] isn't on the list. [evr] We could check every line, and [nev] we'd never find it. [thr] So don't start with a test. Start with [ti3] the worry. [s1] What could be wrong, in plain words? [a1] Some bills are missing. [s2] Which assertion is that? [a2] Completeness. [s3] And if we're right to worry, where would it show up? [a3] When somebody [ti4] finally pays that bill. [jan] So we look at Panda's big payments after year-end. [p1] On January 20, it paid Cedar Lumber $300,000, [p2] for wood that came on December 12. [ye] So on December 31, [owe] Panda already owed it, and it should've been on the list. [srl] That test is called the search for unrecorded liabilities.
+Panda Industries [lst] makes furniture, and we're its auditors. Here's the list of what it owes at year-end, [tot] $1.8 million. [wo] We're worried that some bills [ti1] were left off. [fst] So we pick 40 bills from the list, and we check them. [fst2] All correct. [snd] We check 40 more, [prf] and they're all correct. [drw] But in a drawer at the factory, there's a bill from [ced] Cedar Lumber, for [amt] $300,000. And it [ti2] isn't on the list. [evr] We could check every line, and [nev] we'd never find it. [thr] So don't start with a test. Start with [ti3] the worry. [s1] What could be wrong, in plain words? [a1] Some bills are missing. [s2] Which assertion is that? [a2] Completeness. [s3] And if we're right to worry, where would it show up? [a3] In the payments that come later. [jan] A missing bill shows up [ti4] when somebody finally pays it. So we look at Panda's big payments after year-end. [p1] On January 20, it paid Cedar Lumber $300,000, [p2] for wood that came on December 12. [ye] So on December 31, [owe] Panda already owed it, and it should've been on the list. [srl] That test is called the search for unrecorded liabilities.
 
 ## Nature: a better kind of test (nature)
 
@@ -101,6 +101,7 @@ cards h=230
 [left 38]
 image four-yes 1:1 w=500
 [right]
+text @bon Salespeople get __@bon+0.9 a bonus__ on every sale
 table tight Who we ask | Answer
 - @a1 The credit manager | __@a1+0.8 Yes__
 - @a2 An assistant | __@a2+0.4 Yes__
@@ -115,17 +116,17 @@ doc Harbor Hotels ;; Sent straight to the auditor
 - @har2 At | December 31
 - @har3 Signed | L. Ortiz, Treasurer
 [right]
-note @bon The risk is high ;; Salespeople get __@bon+0.4 a bonus__ // on every sale
+note @har0 We write to them ;; __@har0b They write back__ to us
 note @one One letter ;; Worth more than // __@one+0.6* four people inside__
 --- @kind
 # Nature __@ti3 matters most__
 table More convincing | Less convincing
-- @k1 __@k1+0.3 A letter__ from a customer | @j1 Asking the company's own people
-- @k2 Looking at __@k2+0.5 the items themselves__ | @j2 An estimate of the total
+- @k1 __@k1+0.3 Confirmation__: // a letter from a customer | @j1 __@j1+0.3 Inquiry__: // a question inside
+- @k2 __@k2+0.3 Test of details__: // the items themselves | @j2 __@j2+0.3 Analytical procedure__: // an estimate of the total
 text @k3 More of a weak test __@k3+0.7=yellow* does not make it strong__
 ```
 
-The higher the risk, the [cv] more persuasive your evidence has to be. It has to convince you. There are three ways to get there. [w1] Nature is [w1b] what kind of test you do. [w2] Timing is [w2b] when you do it. [w3] And extent is [w3b] how much you test. Start with nature. [cus] Say that we're worried that some of Panda's customers [ti1] don't even exist. [a1] We ask the credit manager, who says that they're all real. [a2] So we ask an assistant, [a3] and the sales manager, [a4] and the CFO. Now four people have told us yes. But [wk] all four of them work for Panda, [bon] and its salespeople get a bonus on every sale. [let] So we write to the customers, and [ti2] they write back to us. [har] Harbor Hotels says that it owes Panda [h84] $84,000, [har2] at December 31, [har3] and its treasurer signed it. [one] That one letter is worth more than all four people. [kind] So [ti3] nature matters most. [k1] A letter from outside beats [j1] a question inside. [k2] Looking at the items themselves usually beats [j2] an estimate of the total. [k3] And if a test is weak, doing more of it doesn't make it strong.
+The higher the risk, the [cv] more persuasive your evidence has to be. It has to convince you. There are three ways to get there. [w1] Nature is [w1b] what kind of test you do. [w2] Timing is [w2b] when you do it. [w3] And extent is [w3b] how much you test. Start with nature. [cus] Panda's salespeople get [bon] a bonus on every sale. So we're worried that some of its customers [ti1] don't even exist. [a1] We ask the credit manager, who says that they're all real. [a2] So we ask an assistant, [a3] and the sales manager, [a4] and the CFO. Now four people have told us yes. But [wk] all four of them work for Panda. [let] So we look for evidence from [ti2] outside. [har0] We write to the customers, and [har0b] they write back to us. [har] Harbor Hotels says that it owes Panda [h84] $84,000, [har2] at December 31, [har3] and its treasurer signed it. [one] That one letter is worth more than all four people. [kind] So [ti3] nature matters most. [k1] A confirmation, which is a letter from a customer, beats [j1] an inquiry, which is a question inside the company. [k2] A test of details looks at the items themselves, so it usually beats [j2] an analytical procedure, which estimates the total. [k3] And if a test is weak, doing more of it doesn't make it strong.
 
 ## Timing: when you test (timing)
 
@@ -160,8 +161,8 @@ The second is timing. We'd like to do some of the work [o] in the fall, before i
 stack max=60 If the risk were low
 - @lo gray 15 __@lo+0.4 15 customers__
 stack max=60 At Panda Industries, it is high
-- @hi green 60 __@hi+0.8 60 customers__ ;; __@les And more, if each one tells us less__
-text @eig 60 wrong tests are __@eig+1.4=yellow* still wrong__
+- @hi green 60 __@hi+0.8 60 customers__
+text @eig 60 wrong tests are __@eig2=yellow* still wrong__
 --- @zer
 # Can we ever __@ti2 skip the tests__?
 [left 38]
@@ -174,7 +175,7 @@ list plain
 - @z3 Our risk assessment __@z3+0.6 could be wrong__
 ```
 
-And the third is extent, how much you test. [lo] If the risk were low, we might write to 15 customers. [hi] At Panda, it's high, so say that we write to 60. We'd also test [les] more when each item tells us less. This is the one that most people think of first: the risk went up, [ti1] so take a bigger sample. [eig] But remember those 80 perfect tests. Get the test right first, and then decide how many. [zer] So if the risk is really low, can we [ti2] skip the tests? [zn] No. [z1] A significant account gets some substantive work in every audit, [rel] for each assertion where a material mistake is reasonably possible. [z2] That's true however good the controls are. [z3] Why? Because our risk assessment is a judgment, and we could be wrong.
+And the third is extent, how much you test. [lo] If the risk were low, we might write to 15 customers. [hi] At Panda, it's high, so say that we write to 60. This is the one that most people think of first: the risk went up, [ti1] so take a bigger sample. [eig] But think of that list of bills. If it's the wrong test, [eig2] doing it 60 times is still wrong. Get the test right first, and then decide how many. [zer] So if the risk is really low, can we [ti2] skip the tests? [zn] No. [z1] A significant account gets some substantive work in every audit, [rel] for each assertion where a material mistake is reasonably possible. [z2] That's true however good the controls are. [z3] Why? Because our risk assessment is a judgment, and we could be wrong.
 
 ## Four worries, four tests (match)
 
@@ -262,8 +263,8 @@ image paper-planes 1:1 w=500
 [right]
 big The people who run Panda Industries
 list plain
-- @ti1 They __@ti1b skip the reviews__
-- @ti1b They __@ti1c do not ask questions__
+- @sk They __@sk+0.3 skip the reviews__
+- @dq They __@dq+0.3 do not ask questions__
 --- @quo
 # Which account is __@ti4 that__?
 svg h=300
@@ -276,7 +277,7 @@ svg h=300
 text @fs A risk at the __@fs+0.3* financial statement level__
 text @nos __@nos+0.3=yellow No single test__ takes care of it
 --- @run
-# Change __@ti2 how you run the audit__
+# The answer is __@ti2 an overall response__
 cards h=230
 - @o1 ![team] __@o1+0.4 Experienced__ people ;; Supervised // __@o1b more closely__
 - @o2 ![calendar] More work __@o2+0.4 at year-end__ ;; In __@o2b more places__
@@ -293,7 +294,7 @@ list plain
 text @f1 __@f1* A qualified opinion__, __@f2* a disclaimer__, // or __@f3* we withdraw__, if we can
 ```
 
-So far, every worry was about one account. But what if the people who run Panda [ti1] don't care about controls? They [ti1b] skip the reviews, and they [ti1c] don't ask questions. [quo] Which account is [ti4] that? [al] It's all of them. [fs] That's a risk at the financial statement level, [nos] and no single test takes care of it. [run] So you change [ti2] how you run the whole audit. [o1] You put more experienced people on it, [o1b] and you supervise them more closely. [o2] You do more of the work at year-end, [o2b] and in more places. [o3] And you add some tests that the company [o3b] can't predict. [bad] Sometimes it's so bad that you have to ask [ti3] if you can audit the company at all. [b1] Say that management lies to you, [b2] or that most of the records are gone. [b3] More testing doesn't fix that, because the evidence would come from the same people, or the same records. [f1] So you may have to qualify your opinion, [f2] disclaim one, which means giving no opinion at all, [f3] or withdraw from the audit, where that's possible.
+So far, every worry was about one account. But what if the people who run Panda [ti1] don't care about controls? [sk] They skip the reviews, [dq] and they don't ask questions. [quo] Which account is [ti4] that? [al] It's all of them. [fs] That's a risk at the financial statement level, [nos] and no single test takes care of it. [run] So you need [ti2] an overall response. That means you change how you run the whole audit. [o1] You put more experienced people on it, [o1b] and you supervise them more closely. [o2] You do more of the work at year-end, [o2b] and in more places. [o3] And you add some tests that the company [o3b] can't predict. [bad] Sometimes it's so bad that you have to ask [ti3] if you can audit the company at all. [b1] Say that management lies to you, [b2] or that most of the records are gone. [b3] More testing doesn't fix that, because the evidence would come from the same people, or the same records. [f1] So you may have to qualify your opinion, [f2] disclaim one, which means giving no opinion at all, [f3] or withdraw from the audit, where that's possible.
 
 ## Before you pick a test (recap)
 
@@ -305,10 +306,10 @@ recap
 - @r3 :calendar: Timing | High risk: __@z3* at or near year-end__
 - @r4 :layers: Extent | High risk: more items. // Low risk: __@z4* never zero__
 - @r5 :triangle-alert: A surprise | __@z5* Change the plan__
-- @r6 :building-2: The whole company | Change __@z6* how you run the audit__
+- @r6 :building-2: The whole company | __@z6* An overall response__, not one test
 ```
 
-So before you pick a test, go in this order. [r1] Say what could be wrong, and [z1] name the assertion. [r2] Then nature comes [z2] first: which test would find that mistake? [r3] Then timing. High risk means [z3] at year-end, or close to it. [r4] Then extent. High risk means more items, and for a significant account, [z4] it's never zero. [r5] If something surprises you, [z5] change the plan. [r6] And if the worry is about the whole company, [z6] change how you run the audit.
+So before you pick a test, go in this order. [r1] Say what could be wrong, and [z1] name the assertion. [r2] Then nature comes [z2] first: which test would find that mistake? [r3] Then timing. High risk means [z3] at year-end, or close to it. [r4] Then extent. High risk means more items, and for a significant account, [z4] it's never zero. [r5] If something surprises you, [z5] change the plan. [r6] And if the worry is about the whole company, you need [z6] an overall response.
 
 ## Where to go next (outro)
 

@@ -32,6 +32,8 @@ graph TD
     style G fill:#ffd2cc,stroke:#333
 ```
 
+Enron shows what is at stake. In 1997, a partnership called Chewco paid \$383 million for an interest in another partnership, JEDI, in which Enron was also an investor. JEDI itself lent Chewco \$132 million of that price, and Chewco borrowed another \$240 million with Enron's guarantee. Enron did not put either partnership's debt on its balance sheet. Four years later, [Enron told the SEC](https://www.sec.gov/Archives/edgar/data/1024401/000095012901503835/h91831e8-k.txt) that both should have been consolidated from November 1997, which added \$628 million to the debt that it had reported for the end of 2000. The rules of that time were not today's VIE model, which came later, but the clues are the same ones to look for now: very little money of the owners' own, and a guarantee from somebody else.
+
 A few terms recur throughout. The **parent** holds a controlling financial interest in a **subsidiary**. The **noncontrolling interest (NCI)** is the part of a subsidiary's equity not owned by the parent. **Elimination entries** remove intercompany balances and transactions so the consolidated statements show only dealings with outsiders.
 
 <MultipleChoice id="MCQ-BAR-00632">
@@ -344,6 +346,55 @@ Because Cub's equity at risk is insufficient, Cub is a VIE, and the VIE model ap
 
 </MultipleChoice>
 
+### Example: Polar Inc. and Den Trucks {/* #example-polar-inc-and-den-trucks */}
+
+Polar Inc. rents out trucks and wants 100 more of them, but it does not want to show the debt. So a new company, Den Trucks LLC, buys the trucks for \$10,000,000. It borrows \$9,500,000 from a bank, and its owners put in \$500,000: outside investors pay \$450,000 for 90% of the votes, and Polar pays \$50,000 for 10%. Two contracts come with the deal. In the first, Polar chooses the trucks, the customers, and the prices, and the investors cannot cancel it. In the second, Polar guarantees the bank loan.
+
+By the votes, Polar would bear only 10% of a loss. The contracts say something else. Suppose that the trucks turn out to be worth \$2,000,000 less than Den Trucks paid. The investors lose the \$450,000 that they put in and nothing more. Polar loses its own \$50,000, and the guarantee costs it the other \$1,500,000.
+
+```drawing
+id: FIG-BAR-01533
+# 10% of the votes, and most of the loss
+text: Two bars show who would bear a $2,000,000 loss. By the votes, the outside investors would bear $1,800,000 and Polar Inc. $200,000. By the contracts, the investors bear $450,000, which is all that they put in, and Polar bears $1,550,000: its own $50,000 and $1,500,000 for the guarantee.
+slide: bar/10.1/loss/2
+stack max=2000000 By the votes
+- gray 1800000 $1,800,000 ;; Investors
+- green 200000 $200,000 ;; Polar
+stack max=2000000 By the contracts
+- gray 450000 $450,000 ;; Investors
+- green 1550000 $1,550,000 ;; Polar
+```
+
+The three questions, in order:
+
+1. **Does Polar have a variable interest?** Yes, it has two: its shares and its guarantee.
+2. **Is Den Trucks a VIE?** Yes. Its equity at risk is 5% of its total assets, and it could not borrow without the guarantee. Its owners as a group also lack power, because a contract gave the decisions away.
+3. **Is Polar the primary beneficiary?** Yes. It directs the activities that matter most, and it bears losses that could be significant. The investors have exposure but no power, and the bank has neither, since Polar stands behind its loan.
+
+So Polar consolidates all of Den Trucks, not 10% of it. Its investment of \$50,000 is eliminated, and the investors' \$450,000 becomes a noncontrolling interest. Here is Polar's balance sheet under each model:
+
+```statement
+Polar Inc.
+Balance Sheets
+Under each consolidation model
+
+| By the votes | Den Trucks consolidated
+Trucks | $40,000,000 | $50,000,000
+Investment in Den Trucks | 50,000 | -
+---
+  Total assets | $40,050,000 | $50,000,000
+===
+
+Bank loans | $18,000,000 | $27,500,000
+Noncontrolling interest | - | 450,000
+Polar Inc.'s equity | 22,050,000 | 22,050,000
+---
+  Total liabilities and equity | $40,050,000 | $50,000,000
+===
+```
+
+Polar's own equity does not change, but \$9,500,000 of debt that the votes kept out of sight is now in view. Two details follow from the rules above. Den Trucks holds only trucks and a loan, so it is not a business, and no goodwill can arise when Polar first consolidates it. And because Polar guaranteed the loan, the bank does have recourse to Polar's general credit, so the loan is not among the VIE liabilities that the next section says to show separately.
+
 ### Reassessment and Presentation of a VIE {/* #reassessment-and-presentation-of-a-vie */}
 
 <Picture name="magnifier" />
@@ -581,6 +632,8 @@ $$
 
 The retained investment is remeasured to fair value, which becomes its starting carrying amount (for example, under the equity method). Amounts in AOCI that relate to the subsidiary, such as the cumulative translation adjustment of a foreign subsidiary (see [Releasing the Cumulative Translation Adjustment](./foreign-currency-translation.md#releasing-the-cumulative-translation-adjustment)), are reclassified into the gain or loss.
 
+Selling shares is the usual way to lose control, but not the only one. The subsidiary may issue so many new shares that the parent's part falls too low, a contract that gave the parent control may end, or a court or a government may take over the subsidiary, as in a bankruptcy. The accounting is the same: the parent deconsolidates on the day that it loses control, and the gain or loss goes to net income. Until that day, the subsidiary's revenues and expenses stay in the consolidated income statement.
+
 Return to the original facts: Bear Co. owns 80% of Sloth Security, with net assets of \$1,000,000 and an NCI of \$200,000. Bear Co. sells 60% of Sloth for \$900,000 in cash and keeps 20%, which gives it significant influence. The retained 20% has a fair value of \$300,000. The gain is (\$900,000 + \$300,000 + \$200,000) - \$1,000,000 = \$400,000:
 
 ```journal
@@ -604,6 +657,19 @@ stack max=900000 The 20% that Bear keeps, worth $300,000
 - gray 200000 $200,000 ;; Carrying amount
 - green 100000 $100,000 ;; Gain
 ```
+
+Set side by side, the two kinds of sales differ in every line:
+
+| | Control is kept | Control is lost |
+|---|---|---|
+| The difference from the carrying amount | Additional paid-in capital | Net income |
+| Shares that the parent keeps | No change | Remeasured to fair value |
+| Goodwill | No change | Removed with the other net assets |
+| NCI | Adjusted at its carrying amount | Removed |
+| Related AOCI | Stays in equity; part may move to the NCI | Reclassified into the gain or loss |
+| Cash from the sale | Financing activities | Investing activities |
+
+The cash flow line follows the same logic: a trade between owners is financing, like an issue or a repurchase of the company's own shares, while giving up a business is investing, like the sale of any other long-term asset. An appraisal of the subsidiary matters only in the last column, and there only for the shares that the parent keeps.
 
 <MultipleChoice id="MCQ-BAR-00647">
 

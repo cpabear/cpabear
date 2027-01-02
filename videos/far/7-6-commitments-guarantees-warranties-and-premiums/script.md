@@ -32,10 +32,10 @@ small At December 31, 2025, rounded, from each company's Form 10-K for 2025
 table | Already happened | Still to come
 - @h1 {ford} | __@h1b The cars are sold__ | The repairs
 - @h2 {southwest-airlines} | An order is signed | __@h2b The planes, and the bill for them__
-text @rul A liability needs __@rul2* a past event__, and not only a plan to pay
+text @rul A liability needs __@rul2* a past event__, not a plan to pay
 ```
 
-Companies make promises that will [ti1] cost them money later. [a1] A commitment is a promise to [a1b] buy something. [a2] A guarantee is a promise to [a2b] pay another company's loan if it doesn't. [a3] A warranty is a promise to [a3b] fix what it sold. [a4] And a premium is a promise to [a4b] send a gift. [q1] For each one, is it [q1b] a liability today, and [q2] for how much? Here are two big ones, from the end of 2025. [fo] [f1] Ford expected to spend about [f2] $17 billion on warranty repairs and recalls. [f3] That was [f3b] on its balance sheet. [so] [s1] Southwest had firm orders for about [s2] $15 billion of Boeing planes. [s3] That was [s3b] in a note. [why] To see why, ask what has [ti3] already happened. [h1] Ford has [h1b] sold the cars, so it owes the repairs. [h2] Southwest's planes [h2b] haven't come yet, so it doesn't owe the money for them yet. [rul] A liability needs [rul2] a past event. [title] In this video, we'll see [commit] a promise to buy, [drop] what happens when the price falls, [gas] and a contract that you pay for either way. Then come [guarantee maximum] guarantees, [warranty change] warranties, [gifts] and gifts and rebates. Last, we'll see [all] where each one lands.
+Companies make promises that will [ti1] cost them money later. [a1] A commitment is a promise to [a1b] buy something. [a2] A guarantee is a promise to [a2b] pay another company's loan if it doesn't. [a3] A warranty is a promise to [a3b] fix what it sold. [a4] And a premium is a promise to [a4b] send a gift. [q1] For each one, is it [q1b] a liability today, and [q2] for how much? Here are two big ones, from the end of 2025. [fo] [f1] Ford expected to spend about [f2] $17 billion on warranty repairs and recalls. [f3] That was [f3b] on its balance sheet. [so] [s1] Southwest had firm orders for about [s2] $15 billion of Boeing planes. [s3] That was [s3b] in a note. [why] To see why, ask what has [ti3] already happened. [h1] Ford has [h1b] sold the cars, so it owes the repairs. [h2] Southwest has only signed an order. [h2b] The planes haven't come, so it doesn't owe the money for them yet. [rul] A liability needs [rul2] a past event. A plan to pay isn't enough. [title] In this video, we'll see [commit] a promise to buy, [drop] what happens when the price falls, [gas] and a contract that you pay for either way. Then come [guarantee maximum] guarantees, [warranty change] warranties, [gifts] and gifts and rebates. Last, we'll see [all] where each one lands.
 
 ## A promise to buy (commit)
 
@@ -77,7 +77,7 @@ columns h=360 bare lines=2
 small Firm orders with Boeing at December 31, 2025, from Southwest Airlines's Form 10-K for 2025
 ```
 
-[po] Let's follow one company. Polar Co. makes [po2] kettles, and it sells [po3] tea. In December of Year 1, [ti1] it orders a machine [p1] for [p1b] $800,000. [p2] It pays [p2b] $100,000 when it signs, [p3] and the machine will come [p3b] in June. [tim] Now look at [d3] [d3b] December 31. The machine [ti2] hasn't come, so Polar doesn't owe the rest of the price yet. [no] That means [no2] no liability. [jun] But a lot of money goes out next year, [nt] so a note tells readers about it. It gives what's [nt1] still to be paid, [nt2] [nt2b] $700,000. [dep] The $100,000 is on the books already, as [dep2] an asset. [sw] Southwest's note shows [ti3] how much, and when: [y1] about $4 billion in 2026, [y2] then less than $3 billion a year [y3] [y4] for three years, [y5] and even less [y6] after that.
+[po] Let's follow one company. Polar Co. makes [po2] kettles, and it sells [po3] tea. In December of Year 1, [ti1] it orders a machine [p1] for [p1b] $800,000. [p2] It pays [p2b] $100,000 when it signs, [p3] and the machine will come [p3b] in June. [tim] Now look at [d3] [d3b] December 31. The machine [ti2] hasn't come, so Polar doesn't owe the rest of the price yet. [no] That means [no2] no liability. [jun] But a lot of money goes out next year, [nt] so a note tells readers about it. It gives what's [nt1] still to be paid, [nt2] [nt2b] $700,000. [dep] The $100,000 is on the books already, as [dep2] an asset. [sw] Southwest's note gives the price of its planes, year by year, so readers see [ti3] how much, and when. [y1] About $4 billion goes out in 2026, [y2] then less than $3 billion a year [y3] [y4] for three years, [y5] and even less [y6] after that.
 
 ## When the price falls first (drop)
 
@@ -110,7 +110,7 @@ table What if | Loss in Year 1
 - @w3 Polar Co. __@w3b can cancel__ for free | @w3c __@w3d=yellow None__
 ```
 
-[c0] There's one exception, a promise to buy that does go on the books. Polar also orders copper, [c1] and it has to pay [c1b] $60,000 for it in March. [c2] By December 31, [ti1] the price has dropped, and that copper is worth only [c2b] $52,000. [c3] Polar [c3b] can't cancel, and it has [c3d] no firm sales that would make up the difference. [los] So the past event is here: [ti2] the price fell, and Polar can't get out. [dr] Debit [dr2] a loss of $8,000 now, [cr] and credit [cr2] a liability, [bef] before [bef2] any copper arrives. [mar] [in] In March, it goes into [in2] inventory at [ti4] $52,000, not $60,000. [cl] The other $8,000 [cl2] clears the liability, [ca] and the [ca2] $60,000 of cash goes out. [wha] Now change one fact, [ti3] and ask again. [w1] What if the price [w1b] goes up? [w1c] Then there's [w1d] no gain. Only losses are recorded early. [w2] What if firm sales contracts [w2b] cover half of the copper? [w2c] That half is protected, so the loss is [w2d] $4,000. [w3] And if Polar [w3b] can cancel for free, [w3c] there's [w3d] no loss at all.
+[c0] One promise to buy does go on the books. Polar also orders copper, [c1] and it has to pay [c1b] $60,000 for it in March. [c2] By December 31, [ti1] the price has dropped, and that copper is worth only [c2b] $52,000. [c3] Polar [c3b] can't cancel, and it has [c3d] no firm sales that would make up the difference. [los] So the past event is here: [ti2] the price fell, and Polar can't get out. [dr] Debit [dr2] a loss of $8,000 now, [cr] and credit [cr2] a liability, [bef] before [bef2] any copper arrives. [mar] [in] In March, it goes into [in2] inventory at [ti4] $52,000, not $60,000. [cl] The other $8,000 [cl2] clears the liability, [ca] and the [ca2] $60,000 of cash goes out. [wha] Now change one fact, [ti3] and ask again. [w1] What if the price [w1b] goes up? [w1c] Then there's [w1d] no gain. [w2] What if firm sales contracts [w2b] cover half of the copper? [w2c] That half is protected, so the loss is [w2d] $4,000. [w3] And if Polar [w3b] can cancel for free, [w3c] there's [w3d] no loss at all.
 
 ## Pay for it either way (gas)
 
@@ -139,7 +139,7 @@ doc Note: gas supply contract ;; December 31, Year 1, with 9 years left
 text @n4 The company expects to buy more, but it __@n4b=yellow* does not have to__
 ```
 
-Some commitments get a longer note. [g0] Polar signs what's called [g0b] a take-or-pay contract. [g1] A supplier builds a gas pipeline to Polar's factory, [g2] and Polar will pay at least [g2b] $50,000 a year for 10 years, [ti1] [g3] even if it uses [g3b] no gas at all. [thr] The rules call this [ti2] an unconditional purchase obligation, when three things are true. [t1] It's [t1b] noncancelable, or it would cost a lot to cancel. [t2] It was made to [t2b] help the supplier finance the pipeline. [t3] And it has [t3b] more than one year left. [nog] It still isn't a liability. But the note gives [n1] the fixed payments that are left. One year is over, so that's [n1c] nine times $50,000, or [n1b] $450,000. [n2] It gives [n2b] each of the next five years, [n3] and what Polar [n3b] bought this year. That was [n3c] $64,000, and Polar expects to buy that much again. [n4] But it [n4b] doesn't have to, so [ti3] only the fixed part counts.
+Some commitments get a longer note. [g0] Polar signs what's called [g0b] a take-or-pay contract. [g1] A supplier builds a gas pipeline to Polar's factory, [g2] and Polar will pay at least [g2b] $50,000 a year for 10 years, [ti1] [g3] even if it uses [g3b] no gas at all. [thr] The rules call this [ti2] an unconditional purchase obligation, when three things are true. [t1] It's [t1b] noncancelable, or it would cost a lot to cancel. [t2] It was made to [t2b] help the supplier finance the pipeline. [t3] And it has [t3b] more than one year left. [nog] It still isn't a liability. But the note gives [n1] the fixed payments that are left. One year is over, so that's [n1c] nine times $50,000, or [n1b] $450,000. [n2] It gives [n2b] each of the next five years, [n3] and what Polar [n3b] bought this year, [n3c] $64,000. [n4] It may buy that much again, but it [n4b] doesn't have to, so [ti3] only the fixed part counts.
 
 ## Standing ready to pay (guarantee)
 
@@ -170,7 +170,7 @@ columns h=380 $ bare
 text @k4 Income: __@k4b $6,000 a year__
 ```
 
-Next, guarantees. [b1] A supplier borrows [b1b] $600,000 for three years, and Polar [b1c] tells the bank that it'll pay if the supplier doesn't. That's really [ti1] two promises. [b2] One is to stand ready to pay, and that starts [b2b] on day one. [b3] The other is to actually pay, [b3b] only if the supplier doesn't. [boo] The first one [ti2] goes on the books right away, even if nobody expects Polar to pay. [e3] Record it at [e3b] fair value. The supplier isn't related to Polar, and it paid a normal fee of $18,000, so [e3c] the fee is the fair value. [e1] Debit cash, [e2] and credit [e2b] a guarantee liability. [e4] The chance of having to pay is separate. This is a loan, so it goes under [e4b] the credit loss rules. [fad] [k0] Then time passes. [k1] Every year, [ti3] Polar is released from some of the risk, [k2] so the liability goes down, [k3] until it's gone. [k4] And [k4b] $6,000 a year goes to income.
+Next, guarantees. [b1] A supplier borrows [b1b] $600,000 for three years, and Polar [b1c] tells the bank that it'll pay if the supplier doesn't. That's really [ti1] two promises. [b2] One is to stand ready to pay, [b2b] from day one. [b3] The other is to pay, [b3b] only if the supplier doesn't. [boo] The first one [ti2] goes on the books right away, even if nobody expects Polar to pay. [e3] Record it at [e3b] fair value. The supplier isn't related to Polar, and it paid a normal fee of $18,000, so [e3c] the fee is the fair value. [e1] Debit cash, [e2] and credit [e2b] a guarantee liability. [e4] The chance of having to pay is separate. This is a loan, so it goes under [e4b] the credit loss rules. [fad] [k0] The liability starts at $18,000. [k1] After one year, a third of the time is over, so [ti3] Polar is released from a third of the risk. That leaves $12,000. [k2] After two, it's $6,000, [k3] and after three, it's gone. [k4] So [k4b] $6,000 a year goes to income.
 
 ## The number in the note (maximum)
 
@@ -188,23 +188,24 @@ logo ford
 stack max=5400
 - @x1 gray 5400 __@x1b $5.4 billion__ ;; The most it could have to pay on its guarantees
 stack max=5400
-- @x2 green 92 __@x2b $92 million__ ;; On its books for guarantees and limited indemnities
+- @x2 green 92 __@x2b $92 million__ ;; On its books, with some other promises to pay
+text @x3 Only the note shows __@x3b how big the promise is__
 small Ford's Form 10-K for 2025, amounts at December 31, 2025
 --- @fee
 # What if there is __@ti3 no fee__?
 table A guarantee for | On the balance sheet | Note?
 - @v1 An unrelated company, for a fee | The fee | Yes
 - @v2 An unrelated company, __@v2b for nothing__ | @v2c __@v2d The fee it would charge__ | Yes
-- @v3 Its __@v3b parent, subsidiary, or // common-control affiliate__ | @v3c __@v3d=yellow* Nothing__ ;; Standalone statements | @v3e __@v3f* Yes__
+- @v3 Its __@v3b parent, its subsidiary, or // a company with the same owner__ | @v3c __@v3d=yellow* Nothing__ | @v3e __@v3f* Yes__
 text @v4 For nothing: __@v4b debit an expense__, because no cash came in
 ```
 
-The note gives a different number: [ti1] the most that Polar could ever have to pay. [m1] That's the whole [m1b] $600,000. [m2] Say that the supplier pledged [m2b] $150,000 of equipment to Polar. Don't subtract it. It gets [m2c] its own line. [m3] The note also gives [m3b] the liability on the books. [m4] And the chance of paying is [m4b] remote. [m5] Most remote losses need no note, but a guarantee gets one [m5b] anyway. [fg] For Ford, the two numbers [ti2] are far apart. [x1] The most it could have to pay was [x1b] $5.4 billion. [x2] On its books, it had [x2b] $92 million, which covers guarantees and limited indemnities. [fee] What if there's [ti3] no fee? [v1] We've seen a guarantee with one. [v2] If Polar guarantees an unrelated company's loan [v2b] for nothing, [v2c] it estimates [v2d] the fee it would've charged. [v4] Then it [v4b] debits an expense, because no cash came in. [v3] And if the loan is its [v3b] parent's, its subsidiary's, or a company under common control, [v3c] it records [v3d] nothing in standalone statements, and intercompany guarantees are eliminated in consolidation. [v3e] In standalone statements, it [v3f] still writes the note.
+The note gives a different number: [ti1] the most that Polar could ever have to pay. [m1] That's the whole [m1b] $600,000. [m2] The supplier has pledged [m2b] $150,000 of equipment to Polar. Don't subtract it. It gets [m2c] its own line. [m3] The note also gives [m3b] the liability on the books. [m4] And the chance of paying is [m4b] remote. [m5] But a guarantee gets a note [m5b] anyway. [fg] For Ford, the two numbers [ti2] are far apart. [x1] The most that it could have to pay on its guarantees was [x1b] $5.4 billion. [x2] On its books, it had only [x2b] $92 million, and that covers some other promises, too. [x3] So if you read only the balance sheet, you'd miss it. The note shows [x3b] how big the promise is. [fee] What if there's [ti3] no fee? [v1] With one, the fee goes on the books. [v2] If Polar guarantees an unrelated company's loan [v2b] for nothing, [v2c] it estimates [v2d] the fee it would've charged. [v4] Then it [v4b] debits an expense, because no cash came in. [v3] And what if the loan belongs to [v3b] its parent, its subsidiary, or another company with the same owner? [v3c] Then it records [v3d] nothing on its own statements. [v3e] But it [v3f] still writes the note.
 
 ## The kettles that will break (warranty)
 
 ```screen
-# __@ti1 Assurance or service__ warranty?
+# Is it an __@ti1 assurance or a service__ warranty?
 buckets h=200
 - @k1 ![kettle-repair] It comes with the kettle
   - @k2 __@k2b* Assurance-type__
@@ -231,7 +232,7 @@ tacct Warranty liability
 text @l7 Year 2's expense: __@l7b* $12,000__, not the $9,000 it spent
 ```
 
-Third, warranties, and there are two kinds: [ti1] assurance or service. [k1] If it comes with the kettle, and only promises that the kettle works, [k2] it's [k2b] an assurance-type warranty. [k3] The cost is an expense [k3b] when the kettle is sold. [k4] If the customer buys it separately, or it adds an extra service, [k5] it's [k5b] a service-type warranty. [k6] That's revenue, and Polar earns it [k6b] over the years it covers. [cnt] Polar's comes with the kettle, so it counts the repairs [ti2] before they happen. [w1] In Year 1, it sells 10,000 kettles. [w2] About 4% will break, [w3] so that's 400 repairs, [w4] at $25 each, [w5] or [w5b] $10,000. [w6] Debit [w6b] warranty expense, [w7] and credit [w7b] a liability. [tac] [l1] That opens the account. [l2] In Year 1, Polar spends [l2b] $3,000 on repairs. That [ti3] isn't a new expense. It comes out of the liability, [l3] and leaves [l3b] $7,000. [l4] In Year 2, it sells 12,000 kettles, and the same math adds [l4b] $12,000. [l5] Repairs take out [l5b] $9,000, on old kettles and new ones, [l6] and that leaves [l6b] $10,000. [l7] So Year 2's expense is [l7b] $12,000, whatever it spent.
+Third, warranties. There are two kinds, [ti1] assurance and service. [k1] If it comes with the kettle, and only promises that the kettle works, [k2] it's [k2b] an assurance-type warranty. [k3] The cost is an expense [k3b] when the kettle is sold. [k4] If the customer buys it separately, or it adds an extra service, [k5] it's [k5b] a service-type warranty. [k6] That's revenue, and Polar earns it [k6b] over the years it covers. [cnt] Polar's comes with the kettle, so it counts the repairs [ti2] before they happen. [w1] In Year 1, it sells 10,000 kettles. [w2] About 4% will break, [w3] so that's 400 repairs, [w4] at $25 each, [w5] or [w5b] $10,000. [w6] Debit [w6b] warranty expense, [w7] and credit [w7b] a liability. [tac] [l1] Here's that account. [l2] In Year 1, Polar spends [l2b] $3,000 on repairs. That [ti3] isn't a new expense. It comes out of the liability, [l3] and leaves [l3b] $7,000. [l4] In Year 2, it sells 12,000 kettles, and the same math adds [l4b] $12,000. [l5] Repairs take out [l5b] $9,000, on old kettles and new ones, [l6] and that leaves [l6b] $10,000. [l7] So Year 2's expense is [l7b] $12,000, whatever it spent.
 
 ## When the estimate was wrong (change)
 
@@ -266,7 +267,7 @@ text @j7 The older cars get __@j7b* a line of their own__
 small Ford's warranty liability in 2025, in billions of dollars, from its Form 10-K for 2025
 ```
 
-An estimate can be wrong. [r1] Say that at the end of Year 2, the kettles from Year 1 [ti1] are breaking more than expected, and they'll need [r1b] $3,000 more than Polar has left for them. [r5] That's [r5b] a change in estimate, not an error, [r4] so Polar [r4b] doesn't go back and change Year 1. [adj] The extra cost [ti3] goes in Year 2. [r2] Debit [r2b] warranty expense, [r3] and credit [r3b] the liability. [r6] Now the year's expense is [r6b] $15,000, [r7] and the liability is [r7b] $13,000. [fb] That's what Ford did in 2025. [j1] It started with $14 billion. [j2] It paid almost 6, [j3] and it added almost 7 for the cars it sold that year. [j4] Then it added more than 2 billion, because [ti2] older cars were costing more than it expected. [j5] [j6] It ended at about 17 billion. [j7] In the note, the older cars get [j7b] a line of their own, so you can see that the estimate changed.
+An estimate can be wrong. [r1] By the end of Year 2, the kettles from Year 1 [ti1] are breaking more than expected. They'll need [r1b] $3,000 more than Polar has left for them. [r5] That's [r5b] a change in estimate, not an error, [r4] so Polar [r4b] doesn't go back and change Year 1. [adj] The extra cost [ti3] goes in Year 2. [r2] Debit [r2b] warranty expense, [r3] and credit [r3b] the liability. [r6] Now the year's expense is [r6b] $15,000, [r7] and the liability is [r7b] $13,000. [fb] That's what Ford did in 2025. [j1] It started with $14.0 billion. [j2] It paid $5.7 billion, [j3] and it added $6.7 billion for the cars that it sold that year. [j4] Then it added $2.3 billion, because [ti2] older cars were costing more than it expected. [j5] [j6] It ended at $17.2 billion. [j7] In the note, the older cars get [j7b] a line of their own.
 
 ## Gifts and cash back (gifts)
 
@@ -288,14 +289,14 @@ journal December 31, Year 1
 - @o3 Dr __@o3b Premium expense__ | 6,000
 - @o4 Cr __@o4b Estimated premium liability__ | 6,000
 --- @mat
-# Some questions __@ti3 defer revenue__ instead
+# Some of the price can __@ti3 wait__ instead
 [left 38]
 image gift 1:1 w=440
 [right]
 list plain
 - @z1 The mug can be __@z1b part of what // the customer paid for__
-- @z2 Then some of the price waits // __@z2b until the mug is sent__
-- @z3 Use __@z3b* the method in the question__
+- @z2 A promise like that is often // __@z2b* a material right__
+- @z3 Then some of the revenue waits // __@z3b until the mug is sent__
 --- @reb
 # Cash back __@ti4* lowers revenue__
 statement Polar Co. ;; Kettle sales, Year 1 |
@@ -307,7 +308,7 @@ list plain
 - @i5 __@i5b* A refund liability__ for the last __@i5c $10,000__
 ```
 
-Last, the gift. [f1] Polar sends a mug to anyone who mails in [f1b] four labels from its tea. [f2] In Year 1, it sells 50,000 packs, with a label on each, and it expects to get [f2b] 40% of them back. [f3] That's 20,000 labels, [ti1] but it isn't 20,000 mugs. [f4] It takes four labels to get one, [f5] so it's 5,000 mugs, [f6] at $3 each. [f7] The cost is [f7b] $15,000, [owe] and [o0] all of it belongs in Year 1, with the sales. [o1] By December 31, [o1b] $9,000 of mugs have gone out, and that's expensed already. [o2] The other [o2b] $6,000 is [ti2] still owed. [o3] So debit [o3b] premium expense, [o4] and credit [o4b] a liability. [mat] Some questions [ti3] defer revenue instead. [z1] The mug is [z1b] part of what the customer paid for, [z2] so some of the price waits [z2b] until it's sent. [z3] Use [z3b] the method in the question. [reb] And what if Polar gives back cash? [i1] Say that it sells its kettles for $40, with a $10 rebate by mail. [i2] It [i2b] expects 3,000 customers to ask for it. [ti4] That lowers revenue. It isn't an expense, because it's part of the price going back. [i3] So revenue is [i3b] $370,000. [i4] Polar has paid [i4b] 2,000 of them, [i5] and [i5b] a refund liability holds the last [i5c] $10,000.
+Last, the gift. [f1] Polar sends a mug to anyone who mails in [f1b] four labels from its tea. [f2] In Year 1, it sells 50,000 packs, with a label on each, and it expects to get [f2b] 40% of them back. [f3] That's 20,000 labels, [ti1] but it isn't 20,000 mugs. [f4] It takes four labels to get one, [f5] so it's 5,000 mugs, [f6] at $3 each. [f7] The cost is [f7b] $15,000, [owe] and [o0] all of it belongs in Year 1, with the sales. [o1] By December 31, [o1b] $9,000 of mugs have gone out, and that's expensed already. [o2] The other [o2b] $6,000 is [ti2] still owed. [o3] So debit [o3b] premium expense, [o4] and credit [o4b] a liability. [mat] That's the traditional method, and the revenue rules often have another. [z1] They see the mug as [z1b] part of what the customer paid for, [z2] which they call [z2b] a material right. [z3] So there's no expense for a gift. [ti3] Some of the revenue waits [z3b] until the mug is sent. [reb] And what if Polar gives back cash? [i1] Its kettles sell for $40, with a $10 rebate by mail. [i2] It [i2b] expects 3,000 customers to ask for it. [ti4] That lowers revenue, because it's part of the price going back. [i3] So revenue is [i3b] $370,000. [i4] Polar has paid [i4b] 2,000 of them, [i5] and [i5b] a refund liability holds the last [i5c] $10,000.
 
 ## Where each one lands (all)
 
@@ -318,14 +319,7 @@ table | Balance sheet: liability | Income statement
 - @s2 Guarantee | __@s2b $12,000__ | @s2c Income of $6,000
 - @s3 Warranty | __@s3b $7,000__ | @s3c Expense of $10,000
 - @s4 Mugs | __@s4b $6,000__ | @s4c Expense of $15,000
---- @lef
-# The liability is only __@ti3* what is left__
-stack max=15 Warranty expense: $10,000
-- @g1 gray 3 __@g1b $3,000__ ;; Repaired
-- @g2 green 7 __@g2b $7,000__ ;; Liability
-stack max=15 Premium expense: $15,000
-- @g3 gray 9 __@g3b $9,000__ ;; Sent
-- @g4 green 6 __@g4b $6,000__ ;; Liability
+text @s5 The expense is the whole year. The liability is __@s5b* what is left__
 --- @nts
 # The biggest numbers are __@ti2 in the notes__
 cards h=200
@@ -334,7 +328,7 @@ cards h=200
 - @u3 ![stand-ready] The guarantee ;; __@u3b $600,000__ at the most
 ```
 
-Put it all together. [ti1] Leave out the rebates, and here's Polar at the end of Year 1. [s1] The copper is a liability of [s1b] $8,000, [s1c] and a loss. [s2] The guarantee is [s2b] $12,000, [s2c] with $6,000 earned. [s3] For the warranty, it's [s3b] $7,000 on the balance sheet, [s3c] but $10,000 of expense. [s4] And for the mugs, [s4b] $6,000, [s4c] but $15,000 of expense. [lef] Why are those two different? The expense is the whole year's cost. The liability is only [ti3] what's left, [g1] [g2] after [g1b] the repairs that Polar has [g2b] already made, [g3] [g4] and [g3b] the mugs that it has [g4b] already sent. [nts] The biggest numbers are [ti2] in the notes: [u1] [u1b] $700,000 for the machine, [u2] [u2b] $450,000 for the gas, [u3] and [u3b] $600,000 for the guarantee.
+Put it all together. [ti1] Leave out the rebates, and here's Polar at the end of Year 1. [s1] The copper is a liability of [s1b] $8,000, [s1c] and a loss. [s2] The guarantee is [s2b] $12,000, [s2c] with $6,000 earned. [s3] The warranty is [s3b] $7,000 on the balance sheet, [s3c] but the expense is $10,000. [s4] The mugs are [s4b] $6,000, [s4c] but the expense is $15,000. Why? [s5] The expense is the whole year's cost, and the liability is only [s5b] what's left to pay. [nts] The biggest numbers are [ti2] in the notes: [u1] [u1b] $700,000 for the machine, [u2] [u2b] $450,000 for the gas, [u3] and [u3b] $600,000 for the guarantee.
 
 ## The whole thing on one screen (recap)
 
@@ -349,7 +343,7 @@ recap
 - @r6 :banknote: Cash back | __@r6b* Less revenue__
 ```
 
-Here it is on one screen. [r1] A promise to buy gets [r1b] a note, for what's left to pay. [r2] If the order is firm and the price falls, record [r2b] a loss now. [r3] A guarantee goes on the books at [r3b] fair value, with the maximum in a note. [r4] A warranty is [r4b] an expense at the sale, and repairs only lower the liability. [r5] A free gift is [r5b] an expense too, once you've divided by the labels. [r6] And cash back means [r6b] less revenue.
+Here it is on one screen. [r1] A promise to buy gets [r1b] a note, for what's left to pay. [r2] If the order is firm and the price falls, record [r2b] a loss now. [r3] A guarantee goes on the books at [r3b] fair value, with the maximum in a note. [r4] A warranty is [r4b] an expense at the sale, and repairs only lower the liability. [r5] A free gift is [r5b] an expense for each mug. [r6] And cash back means [r6b] less revenue.
 
 ## Where to go next (outro)
 

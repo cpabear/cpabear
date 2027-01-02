@@ -1,237 +1,357 @@
 ---
 number: 12.9
-title: Simulation: // fix a draft SOC 2 report
-subtitle: Ferrisgate Logistics, and ten passages to check
+title: Fix a draft SOC 2 report, // line by line
+subtitle: Sun Bear Inc., and every sentence in the auditor's report
 bear: trophy
-strip: What we covered | What we found | The last page
-links: This simulation, more like it, and the chapter
+spoken: shine
+links: Reporting on SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
-## Work that nobody did (hook)
+## A draft that sounds good (hook)
 
 ```screen
-# Three sentences from the draft
+# Every sentence __@a0 has to be true__
+[left 42]
+image signs-report 1:1 w=480
+[right]
+big In a SOC 2 report, an auditor says
+list plain
+- @a1 What they __@a1b did__
+- @a2 What they __@a2b found__
+- @a3 And what they __@a3b think__
+--- @b0
+# The SOC 2 report on __@b1 Sun Bear Inc.__
+[left 42]
+image dentist-chair 1:1 w=500
+[right]
+list plain
+- @b2 It books __@b2b appointments for dentists__
+- @b3 Somebody has written __@b3b a draft__
+--- @c0
+# It says two things that __@c3=yellow nobody checked__
 doc Independent Service Auditor's Report ;; Draft
-- @b1 ... our examination included tests of ==@bb1 those controls==.
-- @b2 We tested the complementary user entity controls at ==@bb2 a sample of five user entities==.
-- @b3 It has been subjected to the procedures applied in our examination, and accordingly, ==@bb3 we express an opinion on it==.
+- @c1 Polar Inc. hosts the system, and __@c1b* its controls were effective__.
+- @c2 Management has trained a second approver, and __@c2b* we consider the matter closed__.
 ```
 
-Your firm has just finished a {SOC 2|sock two} examination, and a staff accountant has drafted the report. It sounds very good. [b1] They tested the controls at the company that hosts the system. [b2] They went to five of the customers. [b3] They even examined what management had to say. There's one problem. [bb1] Nobody did that. [bb2] Nobody did that, either. [bb3] Or that. And on March 6, this goes to the client, with your firm's name on it. [title] You're the senior on the job. Let's work the whole simulation, and fix it.
+In a {SOC 2|sock two} report, an auditor says [a1] what they [a1b] did, [a2] what they [a2b] found, [a3] and what they [a3b] think. So every sentence [a0] has to be true. This is about checking a draft, one line at a time, before anybody signs it. [pause 0.8] [b0] Say that you're the senior on a job. Your firm has just finished a {SOC 2|sock two} examination of [b1] Sun Bear. [b2] It books [b2b] appointments for dentists. [b3] A staff accountant has written [b3b] a draft of the report, and it sounds very good. [c0] [c1] It says that the company that hosts the system [c1b] has good controls. [c2] And it says that a problem in May [c2b] has been taken care of. But [c3] nobody at your firm ever checked either one. And this goes out with your firm's name on it. [title] In this video, we'll fix the whole draft. First, [whole] what the finished report looks like, and [files] what's in your own files. Then we go line by line. [period] The dates, [fence] the work that nobody did, and [rules] the standards. Then it's [may] what went wrong in May, [gate] how to write it, and [fix] what management says about it. After that come [opinion] the opinion, and [last] the last two lines. And then we'll put it [done] all together.
 
-## What is on the screen (view)
+## Start with the finished report (whole)
 
 ```screen
-# Ten underlined passages in one draft
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@und) box 2006,230,940,1400 ;; 1
-- @und box 192,1338,972,54 ;; 2
+# What does the __@d0 finished report__ look like?
+[left 42]
+image report-anatomy 1:1 w=500
 [right]
 list numbers
-- @exh Exhibits ;; A memo, an exception, and management's response
-- @und The draft ;; Ten underlined passages
-note @act For each passage ;; Keep it, change it, or delete it
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+- @d1 __@d1b What you looked at__, and when
+- @d2 __@d2b The standards__ that you followed
+- @d3 __@d3b The reason__ for a qualified opinion
+- @d4 __@d4b The opinion__
+- @d5 __@d5b Who__ may read it
+- @d6 __@d6b The firm, the city, and the date__
+--- @e0
+# Why does it go __@e0b in that order__?
+cards h=300
+- @e1 ![empty-lot] First, the scope ;; @e1b The opinion is __@e1c only about that__
+- @e2 ![broken-pattern] Next, the reason ;; @e2b The opinion __@e2c points back to it__
+- @e3 ![calendar] Last, the date ;; @e3b It waits for __@e3c the last evidence__
 ```
 
-Here it is, in our practice exam view, and the link's below the video. [exh] There are three exhibits, [open] and each one opens beside the task. [und] In the draft, ten passages are underlined. You worked one like this in 10.9. You click a passage, [act] and then you keep it, swap it for another version, or delete it. Some of them are right already, so don't change something just because you can.
+Start at the end. What does [d0] the finished report look like? The auditor's part is only a few pages, and it goes in an order. [d1] First comes [d1b] what you looked at, and for which dates. That's the scope. [d2] Then [d2b] the standards that you followed. [d3] If the opinion's qualified, [d3b] the reason is next, [d4] and after it comes [d4b] the opinion. [d5] Then [d5b] who may read the report. [d6] And at the bottom, there's [d6b] your firm's name, the city, and the date. [e0] And why [e0b] in that order? [e1] The scope's first, [e1b] because the opinion [e1c] can only be about that. [e2] The reason is before the opinion, [e2b] because the opinion [e2c] points back to it. [e3] And the date's last, [e3b] because it waits for [e3c] the last thing that you need.
 
-## What each exhibit is for (plan)
-
-```screen
-# One tells you what was done, and by when
-table Exhibit | <What to take from it
-- @x1 Engagement Completion Memo | <What the team did, what it decided, and the dates
-- @x2 Summary of A1.2 Exception | <What failed, for how long, and why
-- @x3 Section V: Management's Response | <What management says, and nobody tested
-```
-
-[x1] The memo's the one that you'll use the most. It says what the team did and didn't do, what it concluded, and when each thing was finished. Read it first, and keep it open. [x2] The second one has the whole story of one exception, for {A1.2|A one point two}. That's the criterion about backups. [x3] And the third is management's response. Remember whose words those are.
-
-## Your turn first (try)
+## Get your own files out (files)
 
 ```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 18 minutes
-- @no Decide all ten before you open **Show Correct Answer**
+# Don't start __@f0b=yellow with the draft__
+[left 42]
+image photo-against-room 1:1 w=500
 [right]
-countdown Come back when you're done
-image signs-report 1:1 w=280
+list plain
+- @f1 Your files say __@f1b what really happened__
+- @f2 So the draft has to __@f2b* match your files__
+--- @g0
+# __@g0b Four things__ from your files
+table Question | What your files say
+- @g1 Which period? | July 1, Year 1, to __@g1b June 30, Year 2__
+- @g2 What did nobody test? | Polar Inc., and __@g2b what the dentists do__
+- @g3 What went wrong? | __@g3b One problem, in May__
+- @g4 When did things finish? | __@g4b Three dates in August__
 ```
 
-Now try it yourself. [go] Open it from the link below. [time] Give it about 18 minutes, [no] and decide all ten before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
+But [f0b] don't start with the draft. Start with your own files, [f1] because they say [f1b] what really happened. [f2] The draft has to [f2b] match them. [g0] So take a sheet of paper, and write down [g0b] four things. [g1] Which period did you test? July 1 to [g1b] June 30, a whole year. [g2] What did nobody test? Polar, which hosts the system, [g2b] and the things that the dentists have to do themselves. [g3] What went wrong? [g3b] One problem, in May. [g4] And when did each thing finish? There are [g4b] three dates, all in August.
 
-## Two to leave alone (keep)
-
-```screen
-strip 1
-# Two passages are right, so leave them alone
-table The draft says | <Tempting | <Why not
-- @k1 Throughout the period January 1 to December 31 | <@k1b As of December 31 | <@k1c That's a Type 1
-- @k2 Attestation standards of the AICPA | <@k2b Generally accepted auditing standards | <@k2c Those are for financial statements
-```
-
-Good, you're back. Let's start with two that are right. [k1] The draft says, "throughout the period January 1 to December 31." The memo says that it's a Type 2, for that whole year. So it stays. [k1b] "As of December 31" [k1c] is how you'd write a Type 1. There's another choice that runs the period up to the date of the report, but nobody tested January and February. [k2] And further down, the draft says that you followed the attestation standards of the {AICPA|A I C P A}. That stays, too. [k2b] Auditing standards [k2c] are for an audit of financial statements, and this isn't one.
-
-## Outside the fence (fence)
+## One day, or a whole year? (period)
 
 ```screen
-strip 1
-# The team only examined Ferrisgate
-svg h=410
-<rect x="4" y="66" width="480" height="330" rx="24" fill="var(--ahead)" fill-opacity=".35" /><rect data-at="fe" data-fx="sweep" data-hide="1" x="-1" y="27.4" width="330" height="14.8" fill="var(--marker)" /><text x="4" y="40" font-weight="500">What we examined</text><icon name="truck" x="244" y="120" size="120" /><text x="244" y="296" text-anchor="middle" font-weight="500">Ferrisgate</text><text x="244" y="342" text-anchor="middle">RouteLedger</text><g data-at="f1" data-fx="fade"><icon name="server" x="620" y="28" size="84" /><text x="704" y="62" font-weight="500">Cirrane</text><text x="704" y="108">Hosts RouteLedger</text></g><rect data-at="f1b" data-fx="sweep" data-hide="1" x="1195.0" y="72.4" width="446.9" height="14.8" fill="var(--marker)" /><text data-at="f1b" data-fx="fade" data-hide="1" x="1200" y="85">Named, and not examined</text><g data-at="f2" data-fx="fade"><icon name="users" x="620" y="162" size="84" /><text x="704" y="196" font-weight="500">The customers</text><text x="704" y="242">Have four controls to do</text></g><rect data-at="f2b" data-fx="sweep" data-hide="1" x="1195.0" y="206.4" width="427.4" height="14.8" fill="var(--marker)" /><text data-at="f2b" data-fx="fade" data-hide="1" x="1200" y="219">Listed, and not evaluated</text><g data-at="f3" data-fx="fade"><icon name="scroll-text" x="620" y="296" size="84" /><text x="704" y="330" font-weight="500">Section V</text><text x="704" y="376">Management's response</text></g><rect data-at="f3b" data-fx="sweep" data-hide="1" x="1195.0" y="340.4" width="442.5" height="14.8" fill="var(--marker)" /><text data-at="f3b" data-fx="fade" data-hide="1" x="1200" y="353">Read, and no opinion on it</text>
-```
-
-Now for those three sentences. Ferrisgate makes software that plans deliveries for trucks, and it's called RouteLedger. [fe] That's what the team examined. Everything else is outside the fence. [f1] Cirrane hosts RouteLedger on its servers. The memo says that Cirrane didn't want to take part, so it's carved out. [f1b] The report names it, and says that you didn't examine its controls. [f2] The customers have four controls of their own to do. The memo says that you didn't test those. [f2b] So the report says that they're necessary, and that you haven't evaluated them. [f3] And Section {V|five} is management's own response. [f3b] You read it, and you don't give an opinion on it.
-
-## Which version of the sentence? (carve)
-
-```screen
-strip done 1 @g3 Only Ferrisgate
-# Carved out doesn't mean left out
-[left 68]
-table The choices about Cirrane | <What's wrong with it
-- @g1 "... included tests of those controls" | <Nobody tested them
-- @g2 "... does not identify Cirrane" | <It has to, ==@nm even with a carve-out==
-- @g4 "We tested ...", without an assertion | <Nobody tested them
-- (hl@g3h) @g3 "... did not extend to Cirrane's controls" | <Nothing
+# The draft says __@h1=yellow "as of June 30"__
+[left 42]
+image calendar 1:1 w=440
 [right]
-image sql-table-join 1:1 w=350
+list plain
+- @h0 The draft: one day, __@h1b=yellow June 30__
+- @h2 Your tests: __@h2b a whole year__
+- @h2c So it's __@h2d a Type 2 report__
+- @h3 Fixed: "throughout the period // __@h3b* July 1 to June 30__"
+--- @i0
+# The period is __@i3 the time that you tested__
+timeline 0..14
+- @i1 span green 0..12 You tested controls in this year
+- @i1 0.02 ;; July 1
+- @i1 12 ;; June 30
+- @i2 13.6 ^ August ;; You finished
+text @i4 "As of" one day would be right __@i4b for a Type 1__
 ```
 
-For Cirrane, there are four versions, and it's worth looking at the ones that you shouldn't pick. [g1] The draft says that you tested its controls. You didn't. [g2] The next one says that because Cirrane's carved out, the description doesn't even name it. That's the trap. Carved out doesn't mean left out. [nm] The description still has to name Cirrane, and list the kinds of controls that Ferrisgate counts on it to have. [g4] The next one says that you tested them, but Cirrane didn't sign an assertion. You still didn't test them. [g3] So it's this one. [g3h] The examination didn't extend to Cirrane's controls. That's part one.
+Now the first line of the draft. [h0] It says that you've examined Sun Bear's description [h1] [h1b] as of June 30. That's one day. But you tested [h2] the controls [h2b] for a whole year, [h2c] so this is [h2d] a Type 2 report. [h3] It has to say, [h3b] "throughout the period July 1 to June 30." [i0] [i1] And should the period run until August, [i2] when you finished? No. You didn't test any controls in July or August. [i3] It's the time that you tested, and not the time that you worked. [i4] And "as of" is fine [i4b] for a Type 1, because that one's only about one day.
 
-## Twenty-three mornings (days)
+## Work that nobody did (fence)
 
 ```screen
-strip 2
-# Somebody has to look every morning
-[left 64]
-list numbers
-- @e1 Every night, the backups are copied to a second region
-- @e2 Every morning, an engineer reads the report and signs it
-- @e3 Anything that failed runs again the same day
+# The draft says that __@j1=yellow Polar Inc. was tested__
+[left 42]
+image cloud-hosts-duties 1:1 w=500
 [right]
-image soc-trust-boundary 1:1 w=390
---- @e4
-strip 2
-# Nobody looked for 23 mornings
-svg h=330
-<rect data-at="n1+0.00" data-fx="pop" x="4" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.00" class="gr" d="M14 82H46M14 96H36" fill="none" /><rect data-at="n1+0.05" data-fx="pop" x="66" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.05" class="gr" d="M76 82H108M76 96H98" fill="none" /><rect data-at="n1+0.10" data-fx="pop" x="128" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.10" class="gr" d="M138 82H170M138 96H160" fill="none" /><rect data-at="n1+0.15" data-fx="pop" x="190" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.15" class="gr" d="M200 82H232M200 96H222" fill="none" /><rect data-at="n1+0.20" data-fx="pop" x="252" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.20" class="gr" d="M262 82H294M262 96H284" fill="none" /><rect data-at="n1+0.25" data-fx="pop" x="314" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.25" class="gr" d="M324 82H356M324 96H346" fill="none" /><rect data-at="n1+0.30" data-fx="pop" x="376" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.30" class="gr" d="M386 82H418M386 96H408" fill="none" /><rect data-at="n1+0.35" data-fx="pop" x="438" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.35" class="gr" d="M448 82H480M448 96H470" fill="none" /><rect data-at="n1+0.40" data-fx="pop" x="500" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.40" class="gr" d="M510 82H542M510 96H532" fill="none" /><rect data-at="n1+0.45" data-fx="pop" x="562" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.45" class="gr" d="M572 82H604M572 96H594" fill="none" /><rect data-at="n1+0.50" data-fx="pop" x="624" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.50" class="gr" d="M634 82H666M634 96H656" fill="none" /><rect data-at="n1+0.55" data-fx="pop" x="686" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.55" class="gr" d="M696 82H728M696 96H718" fill="none" /><rect data-at="n1+0.60" data-fx="pop" x="748" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.60" class="gr" d="M758 82H790M758 96H780" fill="none" /><rect data-at="n1+0.65" data-fx="pop" x="810" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.65" class="gr" d="M820 82H852M820 96H842" fill="none" /><rect data-at="n1+0.70" data-fx="pop" x="872" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.70" class="gr" d="M882 82H914M882 96H904" fill="none" /><rect data-at="n1+0.75" data-fx="pop" x="934" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.75" class="gr" d="M944 82H976M944 96H966" fill="none" /><rect data-at="n1+0.80" data-fx="pop" x="996" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.80" class="gr" d="M1006 82H1038M1006 96H1028" fill="none" /><rect data-at="n1+0.85" data-fx="pop" x="1058" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.85" class="gr" d="M1068 82H1100M1068 96H1090" fill="none" /><rect data-at="n1+0.90" data-fx="pop" x="1120" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.90" class="gr" d="M1130 82H1162M1130 96H1152" fill="none" /><rect data-at="n1+0.95" data-fx="pop" x="1182" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+0.95" class="gr" d="M1192 82H1224M1192 96H1214" fill="none" /><rect data-at="n1+1.00" data-fx="pop" x="1244" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+1.00" class="gr" d="M1254 82H1286M1254 96H1276" fill="none" /><rect data-at="n1+1.05" data-fx="pop" x="1306" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+1.05" class="gr" d="M1316 82H1348M1316 96H1338" fill="none" /><rect data-at="n1+1.10" data-fx="pop" x="1368" y="62" width="52" height="70" rx="6" fill="#ffffff" style="filter:drop-shadow(0 4px 9px rgb(28 30 33 / 16%))" /><path data-at="n1+1.10" class="gr" d="M1378 82H1410M1378 96H1400" fill="none" /><text data-at="n1" data-fx="fade" x="4" y="40" font-weight="500">September 8</text><text data-at="n1+1" data-fx="fade" x="1420" y="40" text-anchor="end" font-weight="500">September 30</text><rect data-at="n2" data-fx="sweep" data-hide="1" x="-1" y="177.4" width="219" height="14.8" fill="var(--marker)" /><text data-at="n1" data-fx="fade" x="4" y="190">23 mornings with nobody's name on the report</text><g data-at="n4" data-fx="fade"><icon name="rotate-ccw" x="1560" y="62" size="70" /><text x="1680" y="40" text-anchor="end" font-weight="500">October 2</text><text x="1680" y="190" text-anchor="end">Run again</text></g><rect data-at="n3+0.00" data-fx="pop" data-hide="1" x="4" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.06" data-fx="pop" data-hide="1" x="66" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.12" data-fx="pop" data-hide="1" x="128" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.18" data-fx="pop" data-hide="1" x="190" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.24" data-fx="pop" data-hide="1" x="252" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.30" data-fx="pop" data-hide="1" x="314" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.36" data-fx="pop" data-hide="1" x="376" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.42" data-fx="pop" data-hide="1" x="438" y="258" width="52" height="52" rx="6" fill="var(--green)" /><rect data-at="n3+0.48" data-fx="pop" data-hide="1" x="500" y="258" width="52" height="52" rx="6" fill="var(--green)" /><text data-at="n3" data-fx="fade" data-hide="1" x="576" y="296" font-weight="500">The copy failed on 9 of the 23</text>
-note @n5 Nothing else would've caught it ;; @n6 So A1.2 wasn't met, and it's only A1.2
-```
-
-Part two is the exception. [e1] Every night, Ferrisgate copies its backups to a second region. [e2] Every morning, an engineer reads the report, signs it, [e3] and gets anything that failed run again the same day. [e4] In September, that engineer left, and nobody took over. [n1] So from September 8 to September 30, there are 23 mornings with nobody's name on them. The sample found three, and then the team went [n2] and looked at all 23, like you did in 12.4. [n3] On nine of them, the copy had failed. [n4] Nobody ran those again until October 2. [n5] And nothing else would've noticed. [n6] So the memo says that {A1.2|A one point two} wasn't met, that it's material, and that it stays in that one criterion.
-
-## Which gate? (basis)
-
-```screen
-strip 2
-# Four reasons to pick from, and the exhibits rule out three
-[left 68]
-table The reason | <What the exhibits say | <So
-- @h1 The design was bad | <The control is suitably designed | <No
-- @h2 The description is wrong | <It follows the criteria | <No
-- @h3 You couldn't get evidence | <You looked at all 23 days | <No
-- (hl@h4h) @h4 It didn't operate | <Not from September 8 to 30 | <@h4h Yes
+list plain
+- @j2 Polar Inc. __@j2b hosts the system__
+- @j3 It didn't want to take part, // so __@j3b=yellow nobody tested it__
+- @j4 The word for that: __@j4b* carved out__
+--- @k0
+# Do you just __@k1=yellow cross it out__?
+[left 42]
+image strike-line 1:1 w=500
 [right]
-image data-center 1:1 w=340
-```
-
-So what does the paragraph before the opinion say? It's four versions again, and they're the gates from 12.7. [h1] The draft says that the design was bad. Was it? If that engineer had been there every morning, it would've worked, and the exhibit says that it's suitably designed. [h2] Is the description wrong? The memo says that it isn't. [h3] Were you unable to get the evidence? You looked at all 23 days. You know exactly what happened. [h4] So the control didn't operate effectively throughout the period. [h4h] That's the one to pick.
-
-## The sentence that has to go (delete)
-
-```screen
-strip 2
-# This one can't be fixed, so delete it
-doc Draft
-- ~~@m1 Management assigned a new engineer to the review rotation~~ // ~~@m1+0.4 on October 2, Year 2, and failed jobs now page the on-call~~ // ~~@m1+0.8 engineer, so ==@m0 we consider the matter resolved.==~~
-[left 50]
-note @m2 "It was corrected in the period" ;; @m3 It still didn't work for 23 days
+list plain
+- @k2 No. Readers __@k2b need to know__ about it
+- @k3 Out of the work: __@k3b yes__
+- @k4 Out of the report: __@k4b=yellow* no__
+--- @l0
+# So __@l0b name it__ in the report
+doc Scope ;; Fixed
+- @l1 __@l1b Polar Inc.__ hosts the booking system ...
+- @l2 Our examination __@l2b did not extend__ to the controls of Polar Inc.
+text @l2c A dentist can ask for __@l2d* Polar Inc.'s own report__
+--- @l3
+# Did the dentists __@l3b do their part__?
+[left 42]
+image left-but-still-has-keys 1:1 w=480
 [right]
-note @m4 "It's described in Section IV" ;; @m5 No, in Section V
+list plain
+- @l4 When somebody leaves, // the dentist has to __@l4b tell Sun Bear Inc.__
+- @l6 The draft says that __@l6b=yellow they do__
+- @l7 Fixed: "We have // __@l5* not evaluated__ those controls"
 ```
 
-The next sentence starts out fine. Management got a new engineer on October 2, and failed jobs now page somebody. That's what management says. And then the draft says, "so [m0] we consider the matter resolved." You never looked at that. [m1] So this one goes. You don't change it, you delete it. There are two versions that try to save it. [m2] One says that they corrected it before the end of the year, so it doesn't affect your opinion. [m3] But the opinion's about the whole period, and it didn't work for 23 days of it. [m4] The other one says that the fix is in Section {IV|four}, with your tests. [m5] It's in Section {V|five}, with the rest of management's response.
+The next line says that Polar's controls [j1] were effective. [j2] Polar [j2b] hosts the system. [j3] But it didn't want to take part, so [j3b] nobody at your firm tested anything there. [j4] The word for that is [j4b] carved out. [k0] So do you just [k1] cross that line out? [k2] No, because readers [k2b] need to know that Polar's there. [k3] You left it out [k3b] of your work. [k4] You can't leave it out [k4b] of the report. [l0] So you say [l0b] who it is, [l1] [l1b] and what it does. And then you say, [l2] "Our examination [l2b] did not extend to the controls of Polar Inc." [l2c] Now a dentist knows to ask for [l2d] Polar's own report. [l3] It's the same with the dentists, who have [l3b] their own part to do. [l4] When somebody leaves, the dentist has to [l4b] tell Sun Bear. [l6] The draft says that [l6b] they do. But you never looked. So the report says that it's necessary, and [l7] that [l5] you haven't evaluated it.
 
-## Two words before the opinion (except)
+## Which standards? (rules)
 
 ```screen
-strip 2
-# Read the draft's opinion again
+# The wrong __@m0=yellow set of standards__
+table Standards | What they are for
+- @m1 __@m1b=yellow Auditing__ standards | __@m1c Financial statements__
+- @m2 __@m2b* Attestation__ standards | Other things, like __@m2c a system's controls__
+text @m3 Both come from __@m3b the AICPA__
+--- @n0
+# One line is __@n2 already right__
+[left 42]
+image blueprint-small-edits 1:1 w=500
+[right]
+list plain
+- @n1 "Controls may fail, and next year // __@n1b may be different__"
+- @n3 True, and __@n3b it belongs there__
+- @n4 So __@n4b* leave it alone__
+```
+
+After that, the draft says that you followed generally accepted [m0] auditing standards. That sounds right. [m1] But [m1b] auditing standards are [m1c] for an audit of financial statements, and there aren't any here. [m2] This is an examination of something else, [m2c] the controls of a system. So it follows [m2b] the attestation standards. [m3] Those are [m3b] from the {AICPA|A I C P A}, too, and that's what the line has to say. [n0] [n1] Then there's a line about the limits of controls. They can fail, and next year [n1b] may be different. What's wrong with that one? Nothing. [n2] [n3] It's true, and [n3b] it belongs there. [n4] So [n4b] leave it alone. Don't change a good line, only because you've got a pen in your hand.
+
+## What went wrong in May (may)
+
+```screen
+# Sun Bear Inc. changes its software __@o1 all the time__
+[left 42]
+image cicd-release-gate 1:1 w=520
+[right]
+list plain
+- @o2 60 changes a month, // or __@o2b 720 in the year__
+- @o3 A second programmer __@o3b has to approve__ // every one of them
+--- @p0
+# You tested __@p0b 40 of the 720__
+[left 54]
+svg h=450 w=720
+<many name="code-xml" count="40" across="8" x="10" y="10" size="62" step="88" green="5" data-at="p1" />
+[right]
+list plain
+- @p1b __@p1c=yellow 5 had no approval__
+- @p3 That's __@p3b one in eight__
+- @p2a And all five were __@p2* in May__
+--- @q0
+# Why __@q0b only in May__?
+[left 42]
+image no-review 1:1 w=500
+[right]
+list plain
+- @q1 The approver __@q1b was away__ all month
+- @q2 Somebody had __@q2b=yellow turned that step off__
+--- @r0
+# So you look at __@r0b all 60 changes__ from May
+[left 54]
+svg h=450 w=740
+<many name="code-xml" count="60" across="10" x="10" y="10" size="52" step="72" green="8" data-at="r2" />
+[right]
+list plain
+- @r1 Approved: __@r1b=yellow none__
+- @r2 Broke something: __@r2b 8__
+- @r3 Did anything catch it? __@r3b=yellow* No__
+--- @s0
+# Criterion CC8.1 __@s1=yellow isn't met__
+[left 42]
+image one-bad-apple 1:1 w=520
+[right]
+list plain
+- @s2 It would matter to a reader, // so it's __@s2b material__
+- @s3 It stays in one criterion, // so it __@s3b* isn't pervasive__
+```
+
+Now for the hard part, which is what went wrong. Sun Bear changes its software [o1] all the time. [o2] There are 60 changes a month, and that's [o2b] 720 in the year. [o3] Before one goes live, a second programmer [o3b] has to approve it. [p0] You tested [p0b] 40 of them. [p1] [p1b] And [p1c] five had no approval. [p3] That's [p3b] one in eight. [p2a] And all five were [p2] in May. [q0] So you asked what was different [q0b] about May. [q1] The person who approves the changes [q1b] was away for the whole month, [q2] and somebody had [q2b] turned that step off. [r0] Then you went through [r0b] all 60 changes from May. [r1] How many were approved? [r1b] None. [r2] And [r2b] eight of them broke something. One of those sent people the wrong time for their appointment, [r3] and [r3b] nothing else caught it. [s0] So {CC8.1|C C eight point one}, the criterion about changes, [s1] isn't met. [s2] That would matter to a reader, so it's [s2b] material. [s3] But it stays in that one criterion, so it [s3b] isn't pervasive.
+
+## Write down what happened (gate)
+
+```screen
+# The draft __@t0=yellow blames the design__
+cards h=300
+- @t1 ![bike-design] Design ;; Eleven months // __@t1b went well__
+- @t2 ![no-review] Operation ;; In May, // __@t2b=yellow nobody did it__
+text @t3 And the draft has __@t3b=yellow* no numbers__
+--- @u0
+# The reason, __@u0b with the facts in it__
+doc Basis for Qualified Opinion ;; Fixed
+- @u1 Changes have to be approved __@u1b before they are released__.
+- @u2 For __@u2b all 60 changes__ released in May, Year 2, there was no approval.
+- @u3 The controls __@u3b* were not operating effectively__ ...
+- @u4 ... to meet __@u4b criterion CC8.1__.
+```
+
+How does the draft explain that? [t0] It says that the controls weren't suitably designed. But was the design bad? [t1] For the other 11 months, people followed it, [t1b] and it worked. [t2] In May, [t2b] nobody did it. So it's about the operation, and not the design. And [t3] the draft has [t3b] no numbers, so a reader can't see how bad it was. [u0] Put [u0b] the facts in. [u1] What should've happened? Somebody approves each change [u1b] before it's released. [u2] What did happen? For [u2b] all 60 changes in May, there was no approval. [u3] So the controls [u3b] weren't operating effectively, [u4] and you name [u4b] the criterion that they didn't meet.
+
+## The fix, and whose story it is (fix)
+
+```screen
+# __@v1=yellow "We consider the matter closed"__
+[left 42]
+image lectern 1:1 w=500
+[right]
+list plain
+- @v2 Who says it's fixed? __@v2b Management__
+- @v3 Did you test that? __@v3b=yellow No__
+- @v4 So __@v4b* take the line out__
+--- @w0
+# What if it __@w0b really is fixed__?
+timeline 0..14
+- @w1 span green 0..12 The year that your opinion is about
+- @w2 10.5 ;; May
+- @w3 12.7 ^ July ;; A second approver
+text @w4 May is __@w4b* still in the year__, so the opinion stays the same
+--- @x0
+# Management's side goes __@x0b in Section V__
+[left 42]
+image typewriter 1:1 w=460
+[right]
+list plain
+- @x1 It's at __@x1b the back of the report__
+- @x2 Your opinion __@x2b=yellow* doesn't cover it__
+```
+
+And then the draft goes on. Management has trained a second approver, and [v1] "we consider the matter closed." [v2] Who says that they trained somebody? [v2b] Management does. [v3] Did you test it? [v3b] No. [v4] So [v4b] take that line out. You don't change it, you delete it. [w0] And what if it [w0b] really is fixed? [w1] Your opinion's about the whole year. [w3] They trained that person in July, after the year was over. [w2] And May [w4] [w4b] is still in it, so your opinion stays the same. [x0] Management can still tell its side of the story. It goes [x0b] in Section {V|five}, [x1] at [x1b] the back of the report, [x2] and the report says that your opinion [x2b] doesn't cover it.
+
+## Two missing words (opinion)
+
+```screen
+# The draft gives __@y1=yellow a clean opinion__
 doc Opinion ;; Draft
-- In our opinion, ==@w0 in all material respects== ...
-note @wa That's a clean opinion ;; @wb Right after a paragraph about what failed
---- @w1
-strip done 2 @w1 Qualified, for A1.2
-# The opinion needs an "except for"
-doc Opinion
-- In our opinion, ==@w1 except for the effects of the matter== ==@w1+0.5 described in the preceding paragraph==, in all material respects ...
-[left 50]
-note @w2 "We do not express an opinion" ;; @w3 For when you couldn't find out
+- @y0 In our opinion, in all material respects, ...
+- @y1b the controls __@y1c=yellow operated effectively__ ...
+text @y1d Right after a paragraph that says __@y1e=yellow* something failed__
+--- @y2
+# Two words are missing: __@y2b "except for"__
+doc Opinion ;; Fixed
+- In our opinion, __@y2c* except for the effects of the matter__ ... in the preceding paragraph, ... the controls operated effectively ...
+--- @z0
+# Is __@z0b qualified__ the right one?
+table Opinion | When you use it | Here
+- @z1 Adverse | It reaches __@z1b nearly everything__ | __@z1c=yellow One criterion__
+- @z2 Disclaimer | You __@z2b couldn't find out__ | __@z2c=yellow You did__
+- @z3 Qualified | Material, but __@z3b in one place__ | __@z3c* Yes__
+text @z4 The description and the design: __@z4b still clean__
+```
+
+After the reason comes the opinion. [y0] The draft says, "In our opinion, in all material respects," and then that [y1b] the controls [y1c] worked. [y1] That's a clean opinion, [y1d] right after a paragraph that says [y1e] something failed. [y2] Two words are missing, and they're [y2b] "except for." [y2c] Except for the effects of the matter in the paragraph before. [z0] But is [z0b] qualified the right one? Check the other two. [z1] Adverse is for a problem that reaches [z1b] nearly everything, and [z1c] this is one criterion. [z2] A disclaimer's for when you [z2b] couldn't find out, and [z2c] you looked at every change in May. [z3] So it's material, [z3b] it's in one place, and [z3c] it's qualified. [z4] And that's for the operation. Your opinions on the description and the design [z4b] are still clean.
+
+## Who may read it, and the date (last)
+
+```screen
+# "Anybody __@aa1=yellow may read this report__"
+[left 42]
+image readers-by-name 1:1 w=500
 [right]
-note @w4 "Without regard to the matter" ;; @w5 A clean opinion, with a new name
+list plain
+- @aa2 Sun Bear Inc., and __@aa2b dentists who use it__
+- @aa3 Dentists who __@aa3b might sign up__
+- @aa4 __@aa4b Regulators__, and a few others
+- @aa5 For everybody else: __@aa5b* a SOC 3__
+--- @bb0
+# Which date goes __@bb0b at the bottom__?
+timeline 0..23
+- @bb1 3 ^ August 3 ;; Tests are done
+- @bb2 10 ;; August 10 // Your files // are checked
+- @bb3 17 ^ __@bb5* August 17__ ;; Final description, // __@bb3b signed assertion__
+- @bb4 20 ;; August 20 // You mail it
+text @bb6 No earlier than __@bb6b the last evidence__ that you need
 ```
 
-And then comes the opinion. The draft goes straight to [w0] "in all material respects." [wa] That's a clean opinion, [wb] right after a paragraph that says something failed. It's material, and it stays in one criterion, so it's qualified. [w1] "Except for the effects of the matter described in the preceding paragraph." [w2] One of the others says that you don't express an opinion. [w3] That's a disclaimer, and you had all the evidence. [w4] And one says, "without regard to the matter." [w5] That's telling the reader to ignore it.
+There are two lines left. The draft says that [aa1] anybody may read this report. But not everybody knows enough to use it, so it's restricted. [aa2] It's for Sun Bear, [aa2b] and the dentists who use it now. [aa3] It's for the ones who [aa3b] might sign up, too, [aa4] and for [aa4b] regulators, and a few others. [aa5] For everybody else, there's [aa5b] a {SOC 3|sock three}. [pause 0.8] [bb0] And the last line is [bb0b] the date. [bb1] The draft says August 3, because that's when you finished your tests. [bb2] On August 10, somebody finished checking your files. [bb3] On August 17, Sun Bear sent you its final description, [bb3b] and the assertion, which is the statement that its management signs. [bb4] And on August 20, you mail the report. So which is it? Your opinion's about that description. [bb6] You don't have [bb6b] all of your evidence until you have that, [bb5] so it's August 17.
 
-## The last page (last)
-
-```screen
-strip done 3 @d3 March 4, Year 3
-# The report is dated when the last evidence is in
-timeline 0..16 pad=170
-- @d1 1 w=300 February 20 ;; Tests done
-- @d2 8 ^ w=360 February 27 ;; Files reviewed
-- @d3 13 w=440 March 4 ;; Final description, and signed assertion
-- @d4 15 ^ w=300 March 6 ;; Delivery
-note @u1 Who may read it? ;; @u1b The draft has the full list, so keep it
-note @u2 "Anyone" ;; @u2+1 That would be a SOC 3
-```
-
-There are two passages left. The first is who may use the report. [u1] The draft lists Ferrisgate, its customers, its business partners, their practitioners, possible customers, and regulators, as long as they know enough to understand it. [u1b] That's right, so keep it. [u2] If it said that anybody could read it on the website, that'd be a {SOC 3|sock three}. And the last one's the date. [d1] The draft says February 20, and that's when the tests were done. [d2] On the 27th, you finished reviewing your files. [d4] On March 6, it goes to the client. But your opinion covers the description, and management's assertion. When did you get the final ones? [d3] On March 4. You can't have all your evidence before that, so that's the date.
-
-## All ten (done)
+## The finished report (done)
 
 ```screen
-# Three stay, six change, and one goes
-[left 68]
-stack max=10 Ten passages
-- @t1 gray 3 Keep 3
-- @t2 green 6 Change 6
-- @t3 dark 1 Delete 1
-table tight Keep | <Change | <Delete
-- @t1 The period | <@t2 Cirrane, the customers, Section V | <@t3 "Resolved"
-- @t1 The standards | <@t2 The reason, the opinion |
-- @t1 Who may use it | <@t2 The date |
+# The finished report, __@cc0 line by line__
+table Line | Draft | Fixed
+- @cc1 The period | As of June 30 | __@cc1b The whole year__
+- @cc2 Polar Inc. | Effective | __@cc2b Not examined__
+- @cc3 Standards | Auditing | __@cc3b Attestation__
+- @cc4 May | Bad design | __@cc4b Operation, 60 of 60__
+--- @cc5a
+# The other four lines
+table Line | Draft | Fixed
+- @cc5 The fix | Closed | __@cc5b Deleted__
+- @cc6 Opinion | Clean | __@cc6b "Except for"__
+- @cc7 Readers | Anybody | __@cc7b Restricted__
+- @cc8 Date | August 3 | __@cc8b* August 17__
+--- @dd0
+# __@dd0b=yellow Two places__ where people slip
+[left 42]
+image careless 1:1 w=500
 [right]
-image cicd-release-gate 1:1 w=340
+list numbers
+- @dd1 They cross Polar Inc. // __@dd1b=yellow out of the report__
+- @dd2 They let __@dd2b=yellow a fix in July__ // change an opinion about May
 ```
 
-So that's all ten. [t1] Three were right, and you left them alone. [t2] Six needed another version. [t3] And one had to go. If you changed all ten, look again at those first three. On the exam, leaving a good sentence alone counts just as much as fixing a bad one.
+So here's the finished report, [cc0] line by line. [cc1] The period is [cc1b] the whole year, because that's what you tested. [cc2] Polar's in it, [cc2b] and it says that you didn't examine it. [cc3] The standards are [cc3b] the attestation standards. [cc4] The problem in May is about [cc4b] operation, and it has its numbers, all 60. [cc5a] [cc5] The line about the fix [cc5b] is gone. [cc6] The opinion says [cc6b] "except for." [cc7] The readers [cc7b] are restricted. [cc8] And the date is [cc8b] August 17, when the last of your evidence came in. [dd0] There are [dd0b] two places where people slip. [dd1] They cross Polar [dd1b] out of the report, when they only left it out of the work. [dd2] And they let [dd2b] a fix in July change an opinion about May.
 
-## The habits to keep (recap)
+## How to check any draft (recap)
 
 ```screen
-# Before you sign anybody's draft
-[left 66]
+# How do you check __@r0 any draft__?
 recap
-- @r1 For each claim | Who did that work, and where is it?
-- @r2 For each problem | Description, design, or operation?
-- @r3 For management's answers | Section V, and nowhere else
-- @r4 For the date | When did the last evidence come in?
-[right]
-image tracker 1:1 w=360
+- @r1 :folder-open: Your files | Open them __@r1b* before the draft__
+- @r2 :search: "We tested" | __@r2b* Find the work__
+- @r3 :triangle-alert: A problem | Description, design, or operation? __@r3b* With numbers__
+- @r4 :message-square: Management's answer | __@r4b* In Section V__
+- @r5 :calendar: The date | __@r5b* The last evidence__
 ```
 
-Here's what to keep, for this kind of simulation, and for your first job. [r1] Whenever a report claims that you did something, find the work. [r2] When something went wrong, ask if it's the description, the design, or the operation, because each one has its own words. [r3] Keep management's answers to your findings in a section of their own. [r4] And for the date, look for the last piece of evidence.
+So here's how to check [r0] any draft. [r1] Open your own files [r1b] before you read it. [r2] When it says that you tested something, [r2b] find the work. [r3] When something went wrong, ask if it's the description, the design, or the operation, [r3b] and give the numbers. [r4] Keep management's answers [r4b] in a section of their own. [r5] And for the date, look for [r5b] the last piece of evidence.
 
 ## The end of the series (outro)
 

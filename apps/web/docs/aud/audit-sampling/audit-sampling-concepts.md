@@ -122,6 +122,15 @@ svg h=360 w=760
 
 **Is the population complete?** Before selecting the sample, the auditor obtains evidence that the listing to be sampled is complete, for example by footing Bear Co.'s receivables listing and agreeing its total to the general ledger. Auditing standards require this whenever the auditor samples from information the entity produced. A sample drawn from a listing that leaves out one branch office says nothing about that branch.
 
+**Example.** Panda Hardware Inc. has 3,010 customers who owe it money, and its general ledger puts the total at \$4,800,000. Before the auditor picks any of them:
+
+- **Foot the listing.** It adds up to only \$4,500,000, which is \$300,000 less than the ledger.
+- **Find out why.** One store was left off. None of its customers could have been selected, so the store is added, and the listing now agrees with the ledger.
+- **Set aside the biggest balances.** Ten customers owe \$1,800,000 of the total. The auditor tests all ten, which is not sampling.
+- **Sample the rest.** The auditor picks 60 of the other 3,000 customers, who owe \$3,000,000. What the sample shows is projected to that **\$3,000,000**, never to the whole \$4,800,000.
+
+A huge sample does not make up for the wrong list. In 1936, the Literary Digest, a magazine, mailed ballots to 10 million people to ask who should be the next president. Almost 2.4 million came back, and they said that Alf Landon would win with 54% of the vote. Franklin Roosevelt won with more than 60%. The magazine's list came largely from telephone books and lists of car owners, and only about one person in four answered, so the people in the sample were not like all the voters ([Lohr and Brick, 2017](https://doi.org/10.1515/spp-2016-0006)). An auditor can go wrong in the same two ways: with a listing that leaves somebody out, and by ignoring the items that nobody answers for.
+
 The auditor also defines the **sampling unit**, the individual item selected (a customer balance, an invoice, one day's reconciliation, or, in probability-proportional-to-size sampling, a single dollar), and decides what counts as a deviation or a misstatement before testing begins.
 
 <MultipleChoice id="MCQ-AUD-00604">
@@ -298,6 +307,14 @@ svg h=820
 <text x="0" y="676"><tspan font-weight="500">Block</tspan><tspan dx="22" class="ax">One run, such as all of December</tspan></text>
 <many name="file-text" count="40" across="20" x="0" y="700" size="34" step="41" green="37 38 39 40" />
 ```
+
+**Example.** To pick 60 of 3,000 customer balances by systematic selection:
+
+- **Interval:** 3,000 ÷ 60 = every **50th** customer.
+- **Random start:** a number from 1 to 50, drawn by a computer, such as 17.
+- **Sample:** customers 17, 67, 117, 167, and so on to the end of the list.
+
+Before using an interval, the auditor asks whether the list has a pattern of the same length. If a payroll list runs by teams of 50, each with its supervisor first, an interval of 50 picks either supervisors alone or no supervisor at all. Another interval, or random selection, avoids the problem.
 
 <MultipleChoice id="MCQ-AUD-00608">
 

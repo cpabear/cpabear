@@ -148,6 +148,14 @@ A **private foundation** is a Section 501(c)(3) organization that is not a publi
 
 The Gates Foundation calls itself a private foundation. Each year it has to pay out an amount for charity that is based on the size of its assets, and it owes the 1.39% excise tax on its net investment income. Beside it is Gates Philanthropy Partners, which uses donors' gifts to fund grants that fit the foundation's mission. That one is a public charity, with neither the payout nor the tax ([2025 guide to its tax returns](https://docs.gatesfoundation.org/documents/9.0_guide_to_financials%20and%20tax%20returns_may%202025.pdf)).
 
+> **Example:** Marcus and his family run the Bear Family Foundation, which has \$3,000,000 of investments. This year it receives \$200,000 from Marcus, earns \$80,000 of interest and dividends and \$50,000 of net capital gains, pays \$30,000 to have its investments managed, and makes grants to local schools.
+>
+> - **Tax on net investment income:** Net investment income is \$80,000 + \$50,000 - \$30,000 = \$100,000, and the tax is 1.39% × \$100,000 = **\$1,390**. Marcus's gift is not investment income, and the grants are not a cost of investing, so neither changes the base.
+> - **Minimum distribution:** It must pay out about 5% × \$3,000,000 = **\$150,000** a year. Most of that goes out as grants, and the rest of its money can stay invested.
+> - **Self-dealing:** Marcus is a substantial contributor, so the foundation cannot buy a building from him, **even at a fair price**. The sale itself is the violation, whoever gains from it.
+
+A public charity has none of these three rules. If it pays an insider too much, the intermediate sanctions described above fall on the insider, and the charity usually keeps its exemption.
+
 <Picture name="gift" />
 
 Donors to a private nonoperating foundation face **lower deduction limits**: generally **30%** of AGI for cash (versus 60% for a public charity) and **20%** for capital gain property (versus 30%), and gifts of appreciated property other than publicly traded stock are generally deductible only at basis.
@@ -358,6 +366,30 @@ Tax-exempt status does not shield an organization from tax on an unrelated busin
   - Activities carried on primarily for the **convenience** of the organization's members, students, patients, officers, or employees (such as a hospital cafeteria or university laundry)
   - Selling **donated merchandise** (such as a charity thrift shop or donated used-book sale)
   - Passive investment income, including **dividends, interest, royalties, and rents from real property**, unless the income comes from **debt-financed property**
+
+> **Example:** Bruin Animal Rescue, a public charity, opens a cafe for the public. The cafe is a business, it runs all year, and selling lunch has nothing to do with rescuing animals, so its profit is unrelated business income, even though the rescue spends all of it on the animals. What counts is how the money is earned, not how it is spent. The cafe sells \$60,000 of food and has \$39,000 of costs. Because its gross income is at least \$1,000, the rescue files Form 990-T.
+
+```drawing
+id: FIG-REG-01414
+# The profit is taxed, less $1,000
+text: A running total: cafe sales, $60,000; the cafe's costs, minus $39,000; the specific deduction, minus $1,000; unrelated business taxable income, $20,000. The tax is 21% of $20,000, or $4,200.
+slide: reg/14.5/side/2
+bridge h=370 $
+- (start) Cafe sales | 60000
+- Its costs | -39000
+- Specific // deduction | -1000
+- (total) Taxed | 20000
+eq $20,000 × 21% | = __$4,200__
+[phone]
+table Bruin Animal Rescue's cafe | Amount
+- Cafe sales | $60,000
+- Its costs | (39,000)
+- Specific deduction | (1,000)
+- (total) Taxed | $20,000
+eq $20,000 × 21% | = __$4,200__
+```
+
+The exception for debt-financed property matters most for rent. Suppose that the rescue also rents out an office. The rent is normally excluded, but if the rescue still owes half of what it paid for the building, about half of the net rent is taxed. The rule keeps exempt organizations from buying businesses and buildings with borrowed money and paying the loans off with untaxed income.
 
 ---
 

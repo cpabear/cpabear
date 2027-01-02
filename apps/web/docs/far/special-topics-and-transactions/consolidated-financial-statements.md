@@ -216,6 +216,37 @@ stack max=490000 Whose it is
 - dark 18000 $18,000 ;; NCI
 ```
 
+Say that Polar also paid \$20,000 of dividends, \$16,000 of them to Bear. In its own books, Bear raised the investment by its share of the income and lowered it by the dividend:
+
+```journal
+Bear's own books
+Dr. Investment in Polar[a]              72,000
+    Cr. Equity in Polar's earnings[r]           72,000
+```
+
+```journal
+Bear's own books
+Dr. Cash[a]                             16,000
+    Cr. Investment in Polar[a]                  16,000
+```
+
+The worksheet turns both around, which brings the investment back to what Bear paid for it. The dividend entry also takes out the \$4,000 that Polar paid to the noncontrolling shareholders:
+
+```journal
+Worksheet
+Dr. Equity in Polar's earnings[r]       72,000
+    Cr. Investment in Polar[a]                  72,000
+```
+
+```journal
+Worksheet
+Dr. Investment in Polar[a]              16,000
+Dr. Noncontrolling interest[e]           4,000
+    Cr. Dividends declared (Polar)[e]           20,000
+```
+
+From there, the worksheet is the same as under the cost method. If you forget the first worksheet entry, consolidated net income comes out at \$562,000 (\$490,000 + \$72,000), because Bear's share of Polar's income is in it twice.
+
 <MultipleChoice id="MCQ-FAR-00638">
 
 Bear Co. owns 90% of Polar Co. and uses the equity method in its own books. For Year 2, Polar reported net income of \$200,000, and depreciation of the acquisition-date fair value adjustments was \$20,000. Bear's separate net income was \$612,000, including \$162,000 of equity in Polar's earnings. There were no intercompany sales. What amount should be reported as consolidated net income for Year 2?
@@ -499,6 +530,12 @@ chart h=520 x=0..5 y=0..80000:20000 $ xt="0 Sold, 2 Year 2, 5 Year 5"
 - line green 0,50000 5,0 at=1,12000 ;; For the group
 ```
 
+<RealExample logos="john-deere" title="Tractors that Deere sells to itself, then rents out">
+
+Deere's equipment business sells some of its new machines, at a profit, to Deere's own finance company, which rents them out to customers and depreciates them. The group has not earned that profit, because the machines never left it. So when Deere consolidates, it takes out the margin on those machines, and with it the extra depreciation that came from the higher price ([earnings release for fiscal 2026](https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm)).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00642">
 
 In Year 1, Bear Co. sold land that had cost it \$100,000 to Polar Co., its 80%-owned subsidiary, for \$130,000. In Year 3, Polar sold the land to an unrelated buyer for \$150,000. What amount should be reported as a gain on the sale of land in the consolidated income statement for Year 3?
@@ -696,6 +733,16 @@ When one affiliate buys another affiliate's bonds from outside investors, **whos
 
 In **Year 2 and subsequent years**, the issuer still records interest expense and the affiliate holding the bonds still records interest revenue. Because their unamortized discounts or premiums differ by the constructive gain or loss, the two interest amounts are unequal: after a constructive gain, the holder's interest revenue **exceeds** the issuer's interest expense each year by the annual amortization of that constructive gain (and the reverse after a constructive loss). Eliminating both interest revenue and interest expense on the worksheet removes that piecemeal amortization so the consolidated group never double-counts the constructive gain or loss already recognized in full in the year of purchase.
 
+Say that Polar has \$100,000 of 6% bonds outstanding, with \$4,000 of discount left to amortize and five years to go. On January 1, Year 1, Bear buys all of them from outside investors for \$91,000. Polar carries the bonds at \$96,000, so the constructive gain is \$5,000, and all of it is in consolidated net income for Year 1. Using the straight-line method, the two companies then record these amounts in their own books:
+
+| Each year, Years 1 to 5 | Polar's interest expense | Bear's interest revenue |
+|---|---:|---:|
+| Interest paid in cash (6%) | \$6,000 | \$6,000 |
+| Discount amortized (÷ 5 years) | 800 | 1,800 |
+| **Total** | **\$6,800** | **\$7,800** |
+
+Bear's revenue is \$1,000 more than Polar's expense, and over five years, those differences add up to the same \$5,000. The group has reported that gain already, so each year's worksheet takes out both the \$6,800 and the \$7,800.
+
 ---
 
 ## Noncontrolling Interest in Net Income {/* #noncontrolling-interest-in-net-income */}
@@ -731,6 +778,14 @@ Net income attributable to Bear Co. | $483,200
 The NCI balance in equity grows by the NCI's share of income and shrinks by dividends paid to the noncontrolling shareholders. Starting from \$160,000 at acquisition, it would be \$176,800 at year-end if Polar paid no dividends. Losses are attributed the same way, even if they drive the NCI balance below zero.
 
 If Bear later buys or sells some Polar shares but keeps control, the change is a transaction between owners, not a sale of a business. No gain or loss is recognized: the NCI balance is adjusted for the change in ownership, and any difference between the price and that adjustment goes to Bear's additional paid-in capital. Losing control is different: the subsidiary is deconsolidated and a gain or loss is recognized, as the BAR chapter on [consolidated financial statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md#control-is-lost-deconsolidation) shows.
+
+Take the NCI balance of \$176,800 above, which is for 20% of Polar. If Bear pays \$90,000 for another 10% of Polar, it buys half of the noncontrolling shareholders' part, so half of the balance, \$88,400, leaves the NCI. The other \$1,600 of the price lowers Bear's additional paid-in capital:
+
+```journal
+Dr. Noncontrolling interest[e]          88,400
+Dr. Additional paid-in capital (Bear)[e] 1,600
+    Cr. Cash[a]                                 90,000
+```
 
 <RealExample logos="walmart" title="Two stakes that changed, with no gain or loss">
 
@@ -821,9 +876,25 @@ Basic EPS is computed for the parent's common stockholders. Net income attributa
 
 **Income statement.** Include 100% of the parent's revenues and expenses for the full year and 100% of the subsidiary's revenues and expenses for the **post-acquisition period only**. Eliminate intercompany revenues and expenses, then divide consolidated net income between the NCI and the parent, as shown above.
 
-**Comprehensive income.** The other comprehensive income (OCI) items of the parent and subsidiary are combined, and comprehensive income is divided between the parent and the NCI in the same way.
+**Comprehensive income.** The other comprehensive income (OCI) items of the parent and subsidiary are combined, and comprehensive income is divided between the parent and the NCI in the same way. If 80%-owned Polar has a \$10,000 unrealized gain on available-for-sale debt securities, all \$10,000 is in consolidated OCI, and then \$8,000 is attributable to Bear and \$2,000 to the NCI. Bear's own OCI items belong to Bear alone.
 
-**Statement of changes in equity.** Show the parent's equity accounts (common stock, additional paid-in capital, retained earnings, and accumulated other comprehensive income) and, in a separate column, the NCI balance and its changes.
+**Statement of changes in equity.** Show the parent's equity accounts (common stock, additional paid-in capital, retained earnings, and accumulated other comprehensive income) and, in a separate column, the NCI balance and its changes. For the [four-column worksheet](#worked-example-four-column-consolidation-worksheet) above, with Bear's equity accounts added together in one column, the statement looks like this:
+
+```statement
+Bear Co. and Subsidiary
+Consolidated Statement of Changes in Equity
+Year Ended December 31, Year 1
+
+| Bear Co. stockholders | Noncontrolling interest | Total
+January 1, after the acquisition | $1,100,000 | $160,000 | $1,260,000
+Net income | 348,000 | 17,000 | 365,000
+Dividends | (100,000) | (4,000) | (104,000)
+---
+December 31 | $1,348,000 | $173,000 | $1,521,000
+===
+```
+
+The NCI's ending balance, \$173,000, is the same one that the balance sheet reports.
 
 <Picture name="park-deal" />
 
@@ -890,7 +961,7 @@ Bear Co. reports consolidated net income of \$500,000, of which \$16,800 is attr
 id: FIG-FAR-00297
 # Paying for control is investing, and paying the NCI is financing
 text: A timeline. The cash that Bear pays to get control, $600,000 net of the cash that Polar holds, is an investing outflow. Once Bear has control, the $90,000 for another 10% of Polar and the $5,000 of dividends to the noncontrolling shareholders are financing outflows.
-slide: far/14.4/cash/3
+slide: far/14.7/cash/6
 timeline 0..12 pad=0
 - span gray 0..4 Investing
 - span green 4..12 Financing

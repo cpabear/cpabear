@@ -11,7 +11,7 @@ The REG blueprint does not stop at computing ordinary business income. For both 
 
 There is often something to find. In December 2009, the [Government Accountability Office](https://www.gao.gov/products/gao-10-195) reported on S corporation returns for tax years 2003 and 2004. About 68% of them misreported at least one item, small errors included, and the most frequent error was a deduction for an expense that did not qualify.
 
-This chapter starts with how to work a diagnostic message, a one-page classification reference, and twenty items placed on both returns. Then come a worked review of a small partnership's Form 1065 and two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
+This chapter starts with how to work a diagnostic message, a one-page classification reference, and twenty items placed on both returns. Then come worked reviews of two small partnerships' Forms 1065 and two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
 
 ## How to work a diagnostic message {/* #how-to-work-a-diagnostic-message */}
 
@@ -417,7 +417,7 @@ The items fall into four groups, and each has a reason:
 id: FIG-REG-00261
 # What waits for items 5 to 10 on the owner's return
 text: Three groups. Dividends and the long-term gain meet a rate of their own. The Section 179 deduction, the gift, and the bank interest each count toward a limit. The interest on a city's bonds is not taxed, but it still raises basis.
-slide: reg/13.4/own/2
+slide: reg/13.4/own/3
 buckets h=190
 - ![shares] __A rate__
   - Dividends
@@ -698,7 +698,20 @@ When a partner's interest changes during the year, a partnership closes its book
 
 <Picture name="jar-plain" />
 
-Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.) A reviewer ties the schedule to Schedule K: the year's income and deductions should match, and the distributions should equal Schedule K, line 16d. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
+Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.)
+
+The schedule has a column for each kind of profit, because the cash that comes out of each is taxed in its own way:
+
+| Column | What it holds | Cash from it |
+|---|---|---|
+| (a) Accumulated adjustments account | Income from S corporation years, which the shareholders have been taxed on | Tax free, up to stock basis |
+| (b) Undistributed taxable income previously taxed | Profit from S corporation years before 1983, so it is almost always empty | Generally tax free |
+| (c) Accumulated earnings and profits | Profit from C corporation years, which the shareholders have not been taxed on | A dividend |
+| (d) Other adjustments account | Mostly tax-exempt income, less the expenses related to it | Tax free, up to stock basis |
+
+Cash takes the columns in that order, from (a) to (d). In each column, lines 1 to 5 bring in the opening balance and the year's items, line 6 adds them up, line 7 takes off the distributions, and line 8 is the balance that opens the next year.
+
+A reviewer ties the schedule to the rest of the return. Line 2 or line 4 is the ordinary income or loss on page 1, line 22. The other income and deductions come from Schedule K. Distributions from every column but (c) should equal Schedule K, line 16d, and they are on the shareholders' Schedules K-1. A dividend from column (c) goes on Schedule K, line 17c, instead, and the shareholders get it on Form 1099-DIV. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
 
 <MultipleChoice id="MCQ-REG-00816">
 
@@ -787,11 +800,87 @@ small The other $10,000 of distributions reduces stock basis, not AAA.
 
 </MultipleChoice>
 
+#### A good year and a bad year on Schedule M-2 {/* #a-good-year-and-a-bad-year-on-schedule-m-2 */}
+
+<Picture name="boat" />
+
+Polar Marine Inc., which builds small boats, was once a C corporation and is now an S corporation. Claire owns all of its stock and has plenty of stock basis. In 2026, it has \$85,000 of ordinary business income, \$3,000 of interest, \$4,000 of tax-exempt interest, an \$18,000 Section 179 deduction, \$5,000 of charitable contributions, and a \$2,000 fine, and it pays Claire \$60,000.
+
+| Schedule M-2, 2026 | AAA | Accumulated E&P | Other adjustments |
+|---|---:|---:|---:|
+| 1. Balance, January 1 | \$36,000 | \$27,000 | \$2,000 |
+| 2. Ordinary income | 85,000 | | |
+| 3. Other additions | 3,000 | | 4,000 |
+| 5. Other reductions | (25,000) | | |
+| 6. Lines 1 to 5 together | 99,000 | 27,000 | 6,000 |
+| 7. Distributions | (60,000) | 0 | 0 |
+| 8. Balance, December 31 | \$39,000 | \$27,000 | \$6,000 |
+
+Line 5 is the deduction, the gifts, and the fine: \$18,000 + \$5,000 + \$2,000 = \$25,000. AAA covers the whole \$60,000, so none of it is a dividend.
+
+In 2027, the company has an ordinary loss of \$70,000 and \$4,000 of interest, and it pays Claire \$50,000. Before the cash, the year takes away more than it adds, and that changes the order:
+
+- **The net negative adjustment** is \$70,000 - \$4,000 = \$66,000. It waits until after the cash.
+- **The cash** takes AAA from \$39,000 to zero. The other \$11,000 comes from accumulated E&P, so it is a **dividend**, and E&P falls to \$16,000.
+- **The net loss** then takes AAA to **(\$66,000)**.
+
+On the form, the loss is above the distributions, so line 6 shows AAA of \$39,000 + \$4,000 - \$70,000 = (\$27,000), and line 7 still takes off \$39,000. That looks wrong, and it is right. The \$39,000 is on Schedule K, line 16d, and the \$11,000 on line 17c and Claire's Form 1099-DIV.
+
+Two mistakes in a draft are worth looking for here. Taking all \$50,000 out of AAA leaves it at (\$77,000) and misses the dividend. Taking the loss first leaves AAA at (\$27,000), with nothing to pay out, so the dividend comes to \$27,000, all of the E&P.
+
+A negative AAA also matters in the years after it. Say that the company earns \$50,000 in 2028. AAA is then still at (\$16,000), so if Claire takes out \$10,000 that year, all of it is a dividend. New profit has to fill the hole before any more cash can come out of AAA:
+
+```drawing
+id: FIG-REG-01419
+# The profit has to fill the hole first
+text: A running total of Polar Marine's AAA. It ends 2027 at negative $66,000. Income of $50,000 in 2028 and $30,000 in 2029 brings it to $14,000 at the end of 2029.
+slide: reg/13.11/later/2
+bridge h=380 $ min=-66000
+- (start) AAA at the // end of 2027 | -66000
+- Income // in 2028 | 50000
+- Income // in 2029 | 30000
+- (total) AAA at the // end of 2029 | 14000
+```
+
+An S corporation with no accumulated E&P does not need AAA to work out the tax on its distributions, since there is no dividend to find. The [instructions to the form](https://www.irs.gov/instructions/i1120s) still recommend that every S corporation keep the account, because it may matter after a merger with a company that has E&P.
+
+Owners look at a running total like this one when the S years are about to end. Before Duluth Holdings, which sells work clothes, sold stock to the public in November 2015, [it planned](https://www.sec.gov/Archives/edgar/data/1649744/000119312515371181/d70652ds1a.htm) one last distribution to its S corporation shareholders. It estimated the payment at \$51.1 million, "equal to 100% of our cumulative undistributed taxable income."
+
 ### Partners' capital accounts {/* #partners-capital-accounts */}
 
 Each partner's Schedule K-1, item L, reports the partner's capital account on the **tax basis**: beginning capital, plus cash and the adjusted basis of property contributed (less any liabilities the partnership assumed with it), plus the partner's share of the year's income, including tax-exempt income, minus the partner's share of losses and deductions, including nondeductible expenses, minus cash distributed and the partnership's basis in any property distributed. Fair market values do not enter it.
 
 Tax capital is not outside basis. Outside basis also includes the partner's share of partnership liabilities, so for most partners the two differ by about that share. That is also why a partner's tax capital account can be negative while outside basis, which never goes below zero, is positive: deductions financed with partnership debt reduce capital, but the debt keeps adding to basis.
+
+Two other amounts are easy to misplace. A **guaranteed payment** is pay, not a share of the profit, so it never enters item L: the partnership deducts it before it splits the profit, and paying it is not a distribution. And a partner who buys an interest from another partner takes over the seller's tax capital account as it stands, while the buyer's outside basis starts with the price paid, so the two can differ by more than a share of the debt.
+
+**Example.** Three Paws Bakery is a general partnership owned by Ben (50%), Maya (40%), and Leo (10%). In 2026, Ben contributes an oven worth \$22,000, with an adjusted basis of \$15,000 and no loan on it. He also receives \$20,000 of cash and a van worth \$14,000, in which the bakery's basis is \$9,000. Maya receives \$55,000 of cash, much of it borrowed, and Leo \$4,000. The bakery's income and deductions for the year net to \$60,000, after a \$20,000 guaranteed payment to Maya for running the kitchen.
+
+| Tax capital, 2026 | Ben | Maya | Leo | Total |
+|---|---:|---:|---:|---:|
+| January 1 | \$24,000 | \$6,000 | \$8,000 | \$38,000 |
+| Oven, at its basis | 15,000 | 0 | 0 | 15,000 |
+| Share of the year | 30,000 | 24,000 | 6,000 | 60,000 |
+| Distributions | (29,000) | (55,000) | (4,000) | (88,000) |
+| December 31 | \$40,000 | (\$25,000) | \$10,000 | \$25,000 |
+
+- **Ben's distributions** count the van at its basis: \$20,000 + \$9,000 = \$29,000.
+- **Maya's account** is below zero, and nothing is wrong. The bakery owes a bank \$120,000, so her outside basis is 40% × \$120,000 - \$25,000 = **\$23,000**. Ben's is 50% × \$120,000 + \$40,000 = **\$100,000**.
+- **The total** has to equal the ending balance on Schedule M-2, which follows the capital of the whole partnership.
+
+When tax software flags an account like Maya's, the reviewer does not raise it to zero or add the loan to it. The reviewer leaves it alone and notes the debt that explains it.
+
+```drawing
+id: FIG-REG-01409
+# The loan counts in only one of Ben's numbers
+text: Ben's tax capital account is $40,000. His outside basis is $100,000: the same $40,000, and his 50% share of the bakery's $120,000 bank loan, $60,000.
+slide: reg/12.10/basis/2
+stack max=100000 Ben's tax capital account: $40,000
+- gray 40000 $40,000 ;; What he put in, earned, and took out
+stack max=100000 Ben's outside basis: $100,000
+- gray 40000 $40,000 ;; The same amount
+- green 60000 $60,000 ;; His 50% of the loan
+```
 
 <MultipleChoice id="MCQ-REG-00818">
 
@@ -930,6 +1019,20 @@ An accrual-method business normally deducts an expense in the year it is incurre
 Two kinds of payment follow different rules. Guaranteed payments to partners are excepted: the partnership deducts them in the year it accrues them, and the partner reports them for that same year. And a bonus to an employee who owns no interest is deductible when accrued only if it is paid within 2½ months after year end; paid later, it is deferred compensation, deductible when paid. A reviewer therefore compares the year-end accrued liabilities with the list of owners.
 
 > **Example:** Bear Co., an accrual-method, calendar-year S corporation, accrues year-end bonuses of \$10,000 to Jamie, who owns 3% of its stock, and \$10,000 to a warehouse supervisor who owns none. Both are paid on February 15, 2027. Bear deducts the supervisor's bonus in 2026 and Jamie's in 2027, the year Jamie includes it in income.
+
+**Example.** On December 31, 2026, Three Paws Bakery, an accrual-method, calendar-year partnership, owes five bills for 2026, and its draft Form 1065 deducts all \$41,000 of them. Everyone it owes uses the cash method.
+
+| Owed on December 31, 2026 | Paid in 2027 | Deducted in |
+|---|---|---|
+| \$9,000 of rent to Leo, a 10% partner | January 15 | 2027 |
+| \$2,000 of interest to Ben, a 50% partner | January 15 | 2027 |
+| \$20,000 guaranteed payment to Maya, a 40% partner | January 15 | 2026 |
+| \$7,000 bonus to a baker who is not an owner | February 10 | 2026 |
+| \$3,000 bonus to a cashier who is not an owner | April 20 | 2027 |
+
+- **Deducted for 2026:** \$20,000 + \$7,000 = **\$27,000**, so the draft's deductions are \$14,000 too high.
+- **The correction** raises ordinary business income by \$14,000, and each partner's K-1 by a share of it. Ben's share of income and his tax capital account both rise by \$7,000.
+- **Schedule M-1** explains the difference from the books, which still show all five as expenses of 2026. It adds back \$14,000 for 2026, and subtracts \$14,000 for 2027, when those three bills are paid and deducted.
 
 <MultipleChoice id="MCQ-REG-00822">
 
@@ -1492,6 +1595,121 @@ table | Amount
 ```
 
 </MultipleChoice>
+
+---
+
+## A second review: Sloth Bear Chairs (Form 1065) {/* #a-second-review-sloth-bear-chairs-form-1065 */}
+
+<Picture name="bamboo-chairs" />
+
+The second review is about how the partners are paid, and how far one mistake there can travel. Sloth Bear Chairs LP is a calendar-year limited partnership that makes and sells bamboo chairs. Dottie, who makes the chairs, and Marvin, who runs the shop, are general partners with 40% each. Rufus is a limited partner with 20%, who put in \$200,000 and does not work there. The software raised one message on the draft of the 2026 return. The draft has seven mistakes.
+
+### The draft and the agreement {/* #the-draft-and-the-agreement */}
+
+| Draft Form 1065, page 1 | Amount | What is in it |
+|---|---:|---|
+| Chairs sold | \$800,000 | |
+| Line 7, other income | 20,000 | Scrap bamboo \$5,000, dividends on stock \$15,000 |
+| Bamboo and other materials | (250,000) | |
+| Line 9, salaries and wages | (200,000) | Employees only |
+| Line 10, guaranteed payments | (90,000) | Marvin \$60,000, Dottie \$30,000 |
+| Line 13, rent | (50,000) | |
+| Line 15, interest | (10,000) | "Interest" to Rufus |
+| Line 16, depreciation | (70,000) | Regular \$30,000, Section 179 on a saw \$40,000 |
+| Line 21, other deductions | (50,000) | Shipping, power, and phones \$45,000, a gift to an animal shelter \$2,000, insurance on Marvin's life \$3,000 |
+| **Line 23, ordinary business income** | **\$100,000** | |
+
+On Schedule K, the draft has \$90,000 of guaranteed payments for services on line 4a, \$190,000 on line 14a, and \$100,000 of cash distributions on line 19a. Nothing is on lines 4b, 6, 12, 13a, or 18c.
+
+The partnership agreement says what each payment to a partner is:
+
+- **Marvin** gets \$5,000 a month for running the shop, with or without a profit.
+- **Dottie** gets \$2,500 a month as an advance on her share of the profit.
+- **Rufus** gets 5% a year on the \$200,000 that he put in, with or without a profit.
+
+### What each partner was paid {/* #what-each-partner-was-paid */}
+
+Start with the partners, because their pay changes page 1, and page 1 changes everything after it. Ask of each payment whether it is owed without a profit.
+
+| Payment | Owed without a profit? | What it is | Where it goes |
+|---|---|---|---|
+| Marvin, \$60,000 | Yes | Guaranteed payment for services | Page 1, line 10; Schedule K, line 4a |
+| Dottie, \$30,000 | No | Distribution, taken early | Schedule K, line 19a |
+| Rufus, \$10,000 | Yes | Guaranteed payment for the use of capital | Page 1, line 10; Schedule K, line 4b |
+
+Rufus is a partner and not a lender, so what the ledger calls interest is not interest. It is still deducted, on line 10 and not on line 15. Dottie's \$30,000 is not deducted at all. The deduction for payments to partners falls from \$100,000 to \$70,000, and ordinary business income rises by \$30,000.
+
+### What leaves page 1 {/* #what-leaves-page-1 */}
+
+Four more amounts do not belong on page 1, and the software noticed only the saw. Its message said that Form 4562 has \$40,000 of Section 179 expense and that Schedule K has none.
+
+- **Dividends, \$15,000,** go on Schedule K, line 6, because they can have a tax rate of their own.
+- **Section 179 expense, \$40,000,** goes on line 12, because each partner has limits of their own. The \$30,000 of regular depreciation stays.
+- **The gift, \$2,000,** goes on line 13a. Each partner deducts a share of it.
+- **The life insurance, \$3,000,** goes on line 18c. The partnership would get the money if Marvin died, and that money is usually tax free, so nobody deducts the cost. It still reduces each partner's basis.
+
+Page 1 is now \$805,000 of sales and scrap, less \$500,000 for materials, wages, and rent, \$70,000 of guaranteed payments, \$30,000 of depreciation, and \$45,000 of other deductions. Ordinary business income is **\$160,000**.
+
+```drawing
+id: FIG-REG-01410
+# The corrections add $60,000 to page 1
+text: A running total. The draft's ordinary business income is $100,000. Taking out the dividends subtracts $15,000. Dottie's advance adds back $30,000, the saw adds back $40,000, and the gift and the insurance add back $5,000. The corrected total is $160,000.
+slide: reg/12.7/total/2
+bridge h=400 $
+- (start) The draft | 100000
+- Dividends | -15000
+- Dottie's // advance | +30000
+- The saw | +40000
+- The gift and // the insurance | +5000
+- (total) Correct | 160000
+[phone]
+table Line 23 | Amount
+- The draft | $100,000
+- Dividends | (15,000)
+- Dottie's advance | 30,000
+- The saw | 40,000
+- The gift and the insurance | 5,000
+- (total) Correct | $160,000
+```
+
+### Self-employment income and the K-1s {/* #self-employment-income-and-the-k-1s */}
+
+The seventh mistake is line 14a. The draft added its whole \$100,000 of ordinary business income to its \$90,000 of guaranteed payments. But a limited partner's share of the income generally does not count, and neither does pay for the use of capital. Start from the corrected total and keep the general partners' shares, \$64,000 each. Then add Marvin's \$60,000 for services: \$128,000 + \$60,000 = **\$188,000**.
+
+That is only \$2,000 away from the draft's \$190,000. The draft's total was \$60,000 too low, but the draft also counted Dottie's \$30,000 advance and Rufus's \$32,000 share, and the mistakes nearly canceled out. An amount that looks about right still has to be traced.
+
+Everything else is split 40%, 40%, and 20%:
+
+| Schedule K | Total | Dottie | Marvin | Rufus |
+|---|---:|---:|---:|---:|
+| Line 1, ordinary business income | \$160,000 | \$64,000 | \$64,000 | \$32,000 |
+| Line 4a, guaranteed payments for services | 60,000 | 0 | 60,000 | 0 |
+| Line 4b, guaranteed payments for capital | 10,000 | 0 | 0 | 10,000 |
+| Line 6, dividends | 15,000 | 6,000 | 6,000 | 3,000 |
+| Line 12, Section 179 expense | 40,000 | 16,000 | 16,000 | 8,000 |
+| Line 13a, charitable contributions | 2,000 | 800 | 800 | 400 |
+| Line 14a, self-employment earnings | 188,000 | 64,000 | 124,000 | 0 |
+| Line 18c, nondeductible expenses | 3,000 | 1,200 | 1,200 | 600 |
+| Line 19a, cash distributions | 130,000 | 52,000 | 52,000 | 26,000 |
+
+Distributions are the \$100,000 that the partners got in December plus Dottie's \$30,000 advance. Her 40% of the \$130,000 is \$52,000. She had \$30,000 of it early, so her check in December was only \$22,000.
+
+As a last check, the books agree. With Dottie's advance taken out of the expenses, they show net income of \$130,000. Add the \$70,000 of guaranteed payments and the \$3,000 that is not deductible, and Schedule M-1 comes to \$203,000. The Analysis of Net Income (Loss) on the corrected return is the same: \$160,000 + \$70,000 + \$15,000 - \$40,000 - \$2,000 = \$203,000.
+
+### A message that needs only a note {/* #a-message-that-needs-only-a-note */}
+
+After the corrections, the message about the saw is gone, and the software has a new one: Rufus's K-1 has nothing in box 14, self-employment earnings. That is right, because Rufus is a limited partner and his \$10,000 is pay for the use of his money. Leave the box empty, and write down what you found and which paper shows it.
+
+Now change one fact. If the agreement owed Dottie her \$30,000 with or without a profit, it would be a guaranteed payment, and ordinary business income would be \$130,000. The partnership's income and its pay to the partners would still come to \$230,000, but they would be divided in another way:
+
+| Share of income and guaranteed payments | An advance | Owed without a profit | Change |
+|---|---:|---:|---:|
+| Dottie | \$64,000 | \$82,000 | \$18,000 |
+| Marvin | 124,000 | 112,000 | (12,000) |
+| Rufus | 42,000 | 36,000 | (6,000) |
+| **Together** | **\$230,000** | **\$230,000** | **\$0** |
+
+So open the agreement before you judge any payment to a partner. The ledger shows who got the money, and only the agreement says what it was for.
 
 ---
 

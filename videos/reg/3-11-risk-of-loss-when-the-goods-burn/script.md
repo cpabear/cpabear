@@ -145,7 +145,7 @@ list plain
 small Amazon, Conditions of Use, August 14, 2026
 ```
 
-How do you know which one you have? Look for three letters, FOB, and then a place. It means [ti1] free on board. [f1] FOB [f1w] shipping point [f1x] is [f1y] a shipment contract. [f2] FOB [f2w] destination [f2x] is [f2y] a destination contract. [f3] {FAS|F A S} is for ships. The seller leaves the goods next to the ship, [f3x] and it's [f3y] shipment, too. [f4] And if the contract says [f4w] nothing, [f4x] it's [f4y] shipment. [cif] Now be careful with [ti2] {CIF|C I F}. [c1] That's [c1w] cost, insurance, and freight. [c2] The seller [c2w] pays for all of it, so it looks like the seller has the risk the whole way. [c3] But it's still [c3w] a shipment contract. [c4] Paying for the trip [c4w] doesn't keep the risk. [ama] So what about something that you [ti3] order online? [a1] As of 2026, Amazon's terms say that the risk passes to you "[a1w] upon our delivery to the carrier." [a2] That's [a2w] a shipment contract. [a3] That's only about [a3w] the terms, though, and not about what Amazon does when a box gets lost.
+How do you know which one you have? Look for three letters, FOB, and then a place. The letters mean [ti1] free on board. [f1] FOB [f1w] shipping point [f1x] is [f1y] a shipment contract. [f2] FOB [f2w] destination [f2x] is [f2y] a destination contract. [f3] {FAS|F A S} is for ships. The seller leaves the goods next to the ship, [f3x] and it's [f3y] shipment, too. [f4] And if the contract says [f4w] nothing, [f4x] it's [f4y] shipment. [cif] Now be careful with [ti2] {CIF|C I F}. [c1] That's [c1w] cost, insurance, and freight. [c2] The seller [c2w] pays for all of it, so it looks like the seller has the risk the whole way. [c3] But it's still [c3w] a shipment contract. [c4] Paying for the trip [c4w] doesn't keep the risk. [ama] So what about something that you [ti3] order online? [a1] As of 2026, Amazon's terms say that the risk passes to you "[a1w] upon our delivery to the carrier." [a2] That's [a2w] a shipment contract. [a3] That's only about [a3w] the terms, though, and not about what Amazon does when a box gets lost.
 
 ## When somebody breaks the deal (breach)
 
@@ -165,7 +165,7 @@ timeline 0..10
 - @b1 1.6 w=340 October 1 ;; __@b1w The skis are ready__
 - @b2 5 w=360 October 4 ;; __@b2w It cancels the order__
 - @b3 8.4 w=340 October 9 ;; __@b3w The skis burn__
-text @b4 They were __@b4w the right skis__, set aside for Grizzly Inc.
+text @b4 They were __@b4w the right skis__, set aside for Grizzly Inc. // The UCC calls these goods __@b5 identified__
 --- @sta
 # Who __@ti3 pays for these__?
 stack @k1 max=20000 The skis: __@k1w $20,000__
@@ -174,7 +174,7 @@ stack @k1 max=20000 The skis: __@k1w $20,000__
 text @k4 But only for __@k4w a reasonable time__
 ```
 
-So far, both of them did what they promised. But say that Polar ships [ti1] the wrong skis. [w1] These are [w1w] for children. It's a shipment contract, so you'd think that the risk passed at the truck. [w2] But Grizzly [w2w] can send these skis back. [w3] So the risk [w3w] stays with Polar, [w4] until it [w4w] fixes the order, or Grizzly accepts them anyway. If they burn on the way, it's Polar's loss. [bac] Now what if it's Grizzly that [ti2] backs out? [b1] Polar has [b1w] the skis ready, [b4] and they're [b4w] the right ones, set aside for Grizzly. [b2] On October 4, Grizzly [b2w] cancels, with no good reason. [b3] And on October 9, the skis [b3w] burn in Polar's warehouse. [sta] So who [ti3] pays for these? [k1] They were worth [k1w] $20,000. [k2] Polar's insurance covers [k2w] $12,000. [k3] And Grizzly has to pay [k3w] the other $8,000, because it broke the deal. [k4] But that's only for [k4w] a reasonable time. Polar can't leave them there all winter.
+So far, both of them did what they promised. But say that Polar ships [ti1] the wrong skis. [w1] These are [w1w] for children. It's a shipment contract, so you'd think that the risk passed at the truck. [w2] But Grizzly [w2w] can send these skis back. [w3] So the risk [w3w] stays with Polar, [w4] until it [w4w] fixes the order, or Grizzly accepts them anyway. If they burn on the way, it's Polar's loss. [bac] Now what if it's Grizzly that [ti2] backs out? [b1] Polar has [b1w] the skis ready, [b4] and they're [b4w] the right ones, set aside for Grizzly. The {UCC|U C C} calls goods like that [b5] identified. [b2] On October 4, Grizzly [b2w] cancels, with no good reason. [b3] And on October 9, the skis [b3w] burn in Polar's warehouse. [sta] So who [ti3] pays for these? [k1] They were worth [k1w] $20,000. [k2] Polar's insurance covers [k2w] $12,000. [k3] And Grizzly has to pay [k3w] the other $8,000, because it broke the deal. [k4] But that's only for [k4w] a reasonable time. Polar can't leave them there all winter.
 
 ## When there is no truck (pickup)
 
@@ -202,7 +202,7 @@ table Who sold him the skis | When did the risk pass? | Does he pay?
 - @r2 Liv | @r2x! __@r2w On January 5__ | @r2y! __@r2z* Yes__
 ```
 
-What if there's no carrier? Abe wants one pair of skis, and he's going to [ti1] pick them up himself. Then it depends on who's selling. [m1] Say that he buys them from [m1w] a store. [m2] That's a merchant, [m3] so the risk passes when he [m3w] gets the skis, and not before. [n1] Or say that he buys them from [n1w] Liv, who's selling her own. [n2] She isn't a merchant, [n3] so the risk passes [n3t] on tender, as soon as she tells him that the skis [n3w] are ready. [tim] Now try it with dates. [d1] On January 5, he gets a call. [d1w] "They're ready, come any time." [d4] So they're sitting there, [d4w] waiting for him. [d2] On January 7, there's [d2w] a fire. It's nobody's fault, [d5] but the skis are [d5w] gone. [d3] And on January 8, [d3w] Abe comes, [ti2] one day too late. [who] So does he [ti3] still have to pay? [pause 1] [r1] If it was the store, [r1x] the risk [r1w] never passed, [r1y] so [r1z] no. [r2] If it was Liv, [r2x] it passed [r2w] on January 5, when she called. [r2y] So [r2z] yes, he does.
+What if there's no carrier? Abe wants one pair of skis, and he's going to [ti1] pick them up himself. Then it depends on who's selling. [m1] Say that he buys them from [m1w] a store. [m2] That's a merchant, [m3] so the risk passes when he [m3w] gets the skis, and not before. [n1] Or say that he buys them from [n1w] Liv, who's selling her own. [n2] She isn't a merchant, [n3] so the risk passes [n3t] on tender, as soon as she tells him that the skis [n3w] are ready. [tim] Now try it with dates. [d1] On January 5, he gets a call. [d1w] "They're ready, come any time." [d4] So they're sitting there, [d4w] waiting for him. [d2] On January 7, there's [d2w] a fire. It's nobody's fault, [d5] but the skis are [d5w] gone. [d3] And on January 8, [d3w] Abe comes, [ti2] one day too late. [who] So does he [ti3] still have to pay? [r1] If it was the store, he had to get the skis first, and he never did. [r1x] So the risk [r1w] never passed, [r1y] and [r1z] no, he doesn't pay. [r2] If it was Liv, [r2x] the risk passed [r2w] on January 5, when she called. [r2y] So [r2z] yes, he pays, for skis that he never got.
 
 ## When you can send them back (back)
 
@@ -213,7 +213,7 @@ buckets h=190
   - @a2 Abe wants to __@a2w try them__
   - @a3 The risk is __@a3w* the store's__, // until he says yes
 - @b1 ![ski-shop] __@b1w* Sale or return__
-  - @b2 Grizzly Inc. wants to __@b2w sell them__
+  - @b2 Grizzly Inc. takes 30 pairs __@b2w to sell__
   - @b3 The risk is __@b3w=yellow* Grizzly Inc.'s__, // once it gets them
 --- @exp
 # Who __@ti2 pays to send them back__?
@@ -222,7 +222,7 @@ table What kind of sale? | Who pays, and has the risk on the way?
 - @x2 Or return, __@x2w to sell again__ | @x2x! __@x2y=yellow* The buyer__
 ```
 
-What if you're allowed to send the goods back? Say that a store lets Abe take a pair of skis home, [ti1] to try them for a week. [a1] That's called [a1w] a sale on approval. [a2] He only wants to [a2w] see if he likes them, [a3] so the risk is still [a3w] the store's, until he says yes. [b1] It's different with [b1w] a sale or return. [b2] Say that Grizzly takes 30 pairs to [b2w] sell in its shop, and it can send back the ones that it doesn't sell. [b3] Then the risk is [b3w] Grizzly's, as soon as it gets them. [exp] So who [ti2] pays to send them back? [x1] If Abe only had them [x1w] to try, [x1x] it's [x1y] the seller. [x2] If Grizzly took them [x2w] to sell, [x2x] it's [x2y] the buyer. And whoever pays has the risk on the way back, too.
+What if you're allowed to send the goods back? Say that a store lets Abe take a pair of skis home, [ti1] to try them for a week. [a1] That's called [a1w] a sale on approval. [a2] He only wants to [a2w] see if he likes them, [a3] so the risk is still [a3w] the store's, until he says yes. [b1] It's different with [b1w] a sale or return. [b2] Say that Grizzly takes 30 pairs [b2w] to sell in its shop, and it can send back the ones that it doesn't sell. [b3] Then the risk is [b3w] Grizzly's, as soon as it gets them. [exp] So who [ti2] pays to send them back? [x1] If Abe only had them [x1w] to try, [x1x] it's [x1y] the seller. And if they get lost on the way back, that's the seller's loss, too. [x2] If Grizzly took them [x2w] to sell again, [x2x] it's [x2y] the buyer, and the risk on the way back is the buyer's, too.
 
 ## When the goods stay where they are (stored)
 
@@ -237,7 +237,7 @@ list plain
 - @h2 Or when the warehouse __@h2w* says that // the skis are the buyer's__
 ```
 
-And sometimes, [ti1] nothing moves at all. [h0] Say that the skis are in [h0w] somebody else's warehouse, and Grizzly's going to leave them there. [h1] So the risk passes when Grizzly gets [h1w] a negotiable warehouse receipt, a piece of paper that stands for the skis. [h2] Or it passes when the warehouse [h2w] tells Grizzly that the skis are now its own.
+And sometimes, [ti1] nothing moves at all. [h0] Say that the skis are in [h0w] somebody else's warehouse, and Grizzly's going to leave them there. [h1] Then the risk passes when Grizzly gets [h1w] a negotiable warehouse receipt. That's a piece of paper, and whoever holds it can claim the skis. [h2] Or it passes when the warehouse [h2w] tells Grizzly that the skis are now its own.
 
 ## Who owns them? (owner)
 
@@ -280,6 +280,7 @@ image abe 1:1 w=500 | @ab Abe
 big @w1! __@w1w* Abe keeps it__
 list plain
 - @w2 He __@w2w did not know__, and it was // a shop that sells clocks
+- @w5 He is __@w5w* a buyer in the ordinary course__
 - @w3 This is called __@w3w* entrusting__
 - @w4 Liv can __@w4w sue the shop__
 --- @bou
@@ -293,12 +294,12 @@ note @n2 Dot has __@n2w* voidable title__ ;; It holds, until Liv __@n5 cancels t
 --- @dot
 # Dot __@ti3 had it first__, and now Abe has it
 table How did Dot get it? | Who keeps it?
-- @v1 __@v1w The check bounced__, // and Dot sold it to Abe | @v1x! __@v1y* Abe__, if he paid and did not know
+- @v1 __@v1w The check bounced__, // and Dot sold it to Abe | @v1x! __@v1y* Abe__, if he is // __@v1z a good faith purchaser for value__
 - @v2 The check bounced, and Dot // __@v2w gave it to Abe__ | @v2x! __@v2y=yellow Liv__
 - @v3 Dot __@v3w stole it__, // and sold it to Abe | @v3x! __@v3y=yellow* Liv__
 ```
 
-One more thing. What if [ti1] the wrong person sells the goods? [k1] Liv leaves an old clock at a shop, [k1w] to be fixed. [k2] But the shop [k2w] sells clocks, too, [k3] and by mistake, it [k3w] sells hers to Abe. [get] So who [ti2] gets the clock? [ab] [w1] [w1w] Abe does. [w2] He [w2w] didn't know, and he bought it from a shop that sells clocks. [w3] Leaving your things with a shop like that is called [w3w] entrusting. [w4] Liv can [w4w] sue the shop, but she can't take the clock from Abe. [bou] Now say that there's no shop, and somebody named Dot [ti4] buys the clock from Liv. [n0] Dot pays [n0w] with a check, [n1] and it [n1w] bounces. [n2] So all that Dot has is [n2w] voidable title. [n3] That means that Liv can [n3w] cancel the sale, [n5] and take the clock back. [n4] But what if Dot [n4w] sells it to Abe first? [dot] It depends on what [ti3] Dot and Abe did. [v1] If Abe paid for it, even a low price, and didn't know about [v1w] the check, [v1x] then [v1y] he keeps it. [v2] What if it was [v2w] a present? Abe paid nothing for it, [v2x] so [v2y] Liv gets it back. [v3] And what if Dot [v3w] stole it? Then Dot never owned it, and had nothing to sell. [v3x] So [v3y] Liv gets it back, even if Abe paid.
+One more thing. What if [ti1] the wrong person sells the goods? [k1] Liv leaves an old clock at a shop, [k1w] to be fixed. [k2] But the shop [k2w] sells clocks, too, [k3] and by mistake, it [k3w] sells hers to Abe. [get] So who [ti2] gets the clock? [ab] [w1] [w1w] Abe does. [w2] He [w2w] didn't know, and he bought it from a shop that sells clocks. [w5] The law calls him [w5w] a buyer in the ordinary course of business. [w3] And leaving your things with a shop like that is called [w3w] entrusting. [w4] Liv can [w4w] sue the shop, but she can't take the clock from Abe. [bou] Now say that there's no shop, and somebody named Dot [ti4] buys the clock from Liv. [n0] Dot pays [n0w] with a check, [n1] and it [n1w] bounces. [n2] So all that Dot has is [n2w] voidable title. [n3] That means that Liv can [n3w] cancel the sale, [n5] and take the clock back. [n4] But what if Dot [n4w] sells it to Abe first? [dot] It depends on what [ti3] Dot and Abe did. [v1] Take [v1w] the bad check first. If Abe paid for the clock, even a low price, and didn't know about the check, [v1x] then [v1y] he keeps it. He's [v1z] a good faith purchaser for value. [v2] What if it was [v2w] a present? Abe paid nothing for it, [v2x] so [v2y] Liv gets it back. [v3] And what if Dot [v3w] stole it? Then Dot never owned it, and had nothing to sell. [v3x] So [v3y] Liv gets it back, even if Abe paid.
 
 ## Find the moment (recap)
 

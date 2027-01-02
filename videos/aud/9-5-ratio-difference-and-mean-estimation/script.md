@@ -134,9 +134,9 @@ list plain
 - @p3 Times 4,000: // __@p32* nearly half a million dollars__
 --- @grp
 # So sort them into __@ti3 groups__ first
-image three-groups 2:1 w=900
+image three-groups 2:1 w=820
 big @str __@str2* Stratification__
-text @str Each group is a stratum, and the auditor samples each one on its own
+text @str Inside each group, the items __@alik* are a lot alike__, // and each group gets __@owt a test of its own__
 --- @shr
 # Few items, and __@ti4 a lot of the money__
 columns h=410
@@ -148,7 +148,7 @@ columns h=410
 text @tst The auditor can test __@tst2* all 20 pianos__, and needs fewer items in total
 ```
 
-So why is the mean so far off? [o1] The 100 instruments in our sample cost [o12] $320 on the books, on average. [o2] But all 4,000 of them only average [o22] $300. So we happened to pick [ti1] a few too many expensive ones, [o3] and this method [o32] makes the whole inventory look that expensive. [fish] And when the items are very different, [ti2] one big one can move the average a lot. [p1] Say that one more of our 100 is a piano, and it costs [p12] $12,000. [p2] The average goes up by [p22] about $120. [p3] Multiply that by 4,000, and it's [p32] nearly half a million dollars. [grp] So the auditor sorts the items into [ti3] groups first. [str] That's called [str2] stratification. Inside each group, the items are a lot alike, so the average doesn't jump around. [shr] Look at Polar's inventory. [g1] The 20 pianos are half of one percent of the items, and they're [ti4] 20% of the money. [g2] The guitars and violins are 12% and 40%. [g3] And the small ones are most of the items, and only 40% of the money. [tst] So we can test [tst2] all 20 pianos, and sample the other two groups. And we need fewer items in total.
+So why is the mean so far off? [o1] The 100 instruments in our sample cost [o12] $320 on the books, on average. [o2] But all 4,000 of them only average [o22] $300. So we happened to pick [ti1] a few too many expensive ones, [o3] and this method [o32] makes the whole inventory look that expensive. [fish] And when the items are very different, [ti2] one big one can move the average a lot. [p1] Say that one more of our 100 is a piano, and it costs [p12] $12,000. [p2] The average goes up by [p22] about $120. [p3] Multiply that by 4,000, and it's [p32] nearly half a million dollars. [grp] So the auditor sorts the items into [ti3] groups first. [str] That's called [str2] stratification. Inside each group, the items [alik] are a lot alike, so the average doesn't jump around. And each group gets [owt] a test of its own. [shr] Look at Polar's inventory. [g1] The 20 pianos are half of one percent of the items, and they're [ti4] 20% of the money. [g2] The guitars and violins are 12% and 40%. [g3] And the small ones are most of the items, and only 40% of the money. [tst] So we can test [tst2] all 20 pianos, and sample the other two groups. And we need fewer items in total.
 
 ## Which one to use (choose)
 
@@ -164,7 +164,7 @@ text @w1 The bookkeeper __@w11=yellow forgot a 5% discount__: __@w12* use the ra
 chart h=520 x=0..900 y=0..60:20 $ xt="0 $0, 450 A $450 instrument, 900 A $900 one"
 - line gray 0,0 900,45
 - @l2 line green 0,16 900,16 dur=2.4 at=560,7 ;; $16 too much on each
-text @w2 The bookkeeper added __@w21=yellow $16 of selling costs__ to each: __@w22* use the difference__
+text @w2 __@w21=yellow $16 of selling costs__ on every item: __@w22* use the difference__
 --- @wt
 # Can you __@ti2 trust the records__?
 [left 40]
@@ -184,7 +184,7 @@ list plain
 - @f2 With few or none, use // __@f22* monetary unit sampling__ (MUS)
 ```
 
-So which one do you use? Ask what kind of mistake it is. Say that the suppliers gave Polar 5% off, [w1] and the bookkeeper [w11] forgot to take it off. [l1] Then [cg] a cheap guitar is wrong by a little, and [xg] an expensive one is wrong by a lot. The mistake [ti1] grows with the price, so you [w12] use the ratio. [l2] [w2] Now say that the bookkeeper added [w21] $16 of selling costs to every item. They don't belong in inventory, and it's [ti4] the same $16 on a harmonica and on a piano, so you [w22] use the difference. [wt] And what if you can't [ti2] trust the records? [t1] If the item-by-item records are a mess, you use [t12] the mean, [t2] because it doesn't need them. [t3] But it usually takes [t32] the largest sample. [few] And last, did you find [ti3] enough mistakes? [f1] The ratio and the difference both need [f12] a fair number of them in the sample. [f2] If you find only a few, or none, [f22] monetary unit sampling is usually the better choice.
+So which one do you use? Ask what kind of mistake it is. Say that the suppliers gave Polar 5% off, [w1] and the bookkeeper [w11] forgot to take it off. [l1] Then [cg] a cheap guitar is wrong by a little, and [xg] an expensive one is wrong by a lot. The mistake [ti1] grows with the price, so you [w12] use the ratio. [l2] [w2] Now say that the bookkeeper added [w21] $16 of selling costs to every item. Those costs don't belong in inventory. And this time, it's [ti4] the same $16 on a harmonica as it is on a piano. The price has nothing to do with it. So you [w22] use the difference. [wt] And what if you can't [ti2] trust the records? [t1] If the item-by-item records are a mess, you use [t12] the mean, [t2] because it doesn't need them. [t3] But it usually takes [t32] the largest sample. [few] And last, did you find [ti3] enough mistakes? [f1] The ratio and the difference both need [f12] a fair number of them in the sample. [f2] If you find only a few, or none, [f22] monetary unit sampling is usually the better choice.
 
 ## A mistake that looks like bad luck (oneoff)
 
@@ -230,8 +230,8 @@ timeline 1040..1240 pad=0
 - @e3 1065 w=260 $1,065,000
 - @e3 1215 w=260 $1,215,000
 - @e5 1200 ^ w=320 __@e52 $1,200,000__ ;; On the books
+text @prc $75,000: the __@prc1 allowance for sampling risk__, or __@prc2* the precision__
 text @in The books are __@in2* inside the range__, so the sample supports them
-text @prc The $75,000 is __@prc2* the precision__: the allowance for sampling risk
 --- @out
 # Test more, and the range __@ti2 gets narrower__
 timeline 1040..1240 pad=0
@@ -260,11 +260,11 @@ image strike-line 1:1 w=470
 [right]
 doc Uncorrected misstatements ;; Polar Inc., Year 1
 - @lst2 Inventory, projected | $60,000
-- @lst3 ... |
+- @lst3 Other accounts | ...
 text @lst4 Small ones can __@lst5* add up__
 ```
 
-An estimate from a sample is never exactly right, so it comes with [ti1] a range. Take [e1] the ratio estimate, [e12] $1,140,000, and say that the allowance for sampling risk is $75,000. [prc] That's also called [prc2] the precision. [e2] So we go $75,000 each way, [e3] and the range goes from $1,065,000 to $1,215,000. [e5] The books say [e52] $1,200,000. [in] That's [in2] inside, so our sample supports the books. [out] What if we test more items, and get the same estimate? A larger sample makes the range [ti2] narrower. [o2] Say that it's only $50,000 each way. [o3] Now it stops at $1,190,000, [o9] and the books say [o9b] $1,200,000. [ou] That's [ou2] outside, [ou3] so we look further, or we [ou4] propose an adjustment. [rk] And [ti5] either answer can be wrong. [i1] If we accept books that are materially wrong, that's [i12] incorrect acceptance. It hurts [i13] effectiveness, because our opinion may be wrong. [i2] If we reject books that are fine, that's [i22] incorrect rejection. It only hurts [i23] efficiency, because we do extra work. [tol] And what if you didn't use [ti3] statistics to plan the sample? Then there's no range to work out. [j1] You still [j12] project the mistakes, [j2] and you [j22] compare that with tolerable misstatement. [j3] And [j32] if it's close, you test more, because the sample could have been unlucky. [lst] And even if you accept the inventory, the amount that you projected goes [ti4] on the list of misstatements [lst2] that the company didn't correct. [lst3] The other accounts are on it, too, [lst4] and small ones can [lst5] add up.
+An estimate from a sample is never exactly right, so it comes with [ti1] a range. Take [e1] the ratio estimate, [e12] $1,140,000. [prc] Say that the [prc1] allowance for sampling risk is $75,000. The exam may call that [prc2] the precision. [e2] So we go $75,000 each way, [e3] and the range goes from $1,065,000 to $1,215,000. [e5] The books say [e52] $1,200,000. [in] That's [in2] inside, so our sample supports the books. [out] What if we test more items, and get the same estimate? A larger sample makes the range [ti2] narrower. [o2] Say that it's only $50,000 each way. [o3] Now it stops at $1,190,000, [o9] and the books say [o9b] $1,200,000. [ou] That's [ou2] outside, [ou3] so we look further, or we [ou4] propose an adjustment. [rk] And [ti5] either answer can be wrong. [i1] If we accept books that are materially wrong, that's [i12] incorrect acceptance. It hurts [i13] effectiveness, because our opinion may be wrong. [i2] If we reject books that are fine, that's [i22] incorrect rejection. It only hurts [i23] efficiency, because we do extra work. [tol] And what if you didn't use [ti3] statistics to plan the sample? Then there's no range to work out. [j1] You still [j12] project the mistakes, [j2] and you [j22] compare that with tolerable misstatement. [j3] And [j32] if it's close, you test more, because the sample could have been unlucky. [lst] And even if you accept the inventory, the amount that you projected goes [ti4] on the list of misstatements [lst2] that the company didn't correct. [lst3] The other accounts are on it, too, [lst4] and small ones can [lst5] add up.
 
 ## A real one: $269 million (humana)
 
@@ -309,7 +309,7 @@ text @dsp Humana __@dsp2=yellow* disagreed__ with the findings and questioned th
 text @nf It is an estimate, not __@nf2=yellow a finding of fraud__
 ```
 
-Here's a real one. It's a government audit of payments, not of financial statements, and [ti1] Humana disputed it. [h1] Medicare [h12] pays Humana more for a member who's sicker. [h2] In 2021, auditors reported on [h22] about 256,000 members in one of its contracts. [h3] They looked at the medical records of [h32] 200 of them. [tab] And they went [ti2] one group at a time, by how sick the members were. [v3] Take the group with [v31] the highest risk scores. [v4] They tested 100 of those members, and Humana was overpaid by about $183,000. [v5] That's [v52] $1,827 a member. [v6] Times about 85,000 members, [v7] it's $155.6 million. [df] We'd call that [df2] the difference method. That's our name for it, and not the report's. [v8] Then they added the groups up. [v81] The lowest scores, [v82] the middle, [v83] and the highest. [v9] It comes to [v92] [ti4] $269 million. [rng] And there was [n1] a range, too. [n2] They asked for [ti3] the low end back, [n22] $197.7 million. [dsp] Humana [dsp2] disagreed with the findings, and with the way that they did the sample. [nf] And it's an estimate of overpayments, [nf2] not a finding of fraud.
+Here's a real one. It's a government audit of payments, not of financial statements, and [ti1] Humana disputed it. [h1] Medicare [h12] pays Humana more for a member who's sicker. [h2] In 2021, auditors reported on [h22] about 256,000 members in one of its contracts. [h3] They looked at the medical records of [h32] 200 of them. [tab] And they went [ti2] one group at a time, by how sick the members were. [v3] Take the group with [v31] the highest risk scores. [v4] They tested 100 of those members, and Humana was overpaid by about $183,000. [v5] That's [v52] $1,827 a member. [v6] Times about 85,000 members, [v7] it's $155.6 million. [df] We'd call that [df2] the difference method. That's our name for it, and not the report's. [v8] Then they added the groups up. [v81] The lowest scores came to $20.6 million, [v82] the middle group to 92.8, [v83] and the highest to 155.6. [v9] That makes [v92] [ti4] $269 million, from a sample of 200 people. [rng] And there was [n1] a range, too. [n2] They asked for [ti3] the low end back, [n22] $197.7 million. [dsp] Humana [dsp2] disagreed with the findings, and with the way that they did the sample. [nf] And it's an estimate of overpayments, [nf2] not a finding of fraud.
 
 ## The whole thing on one screen (recap)
 

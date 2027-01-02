@@ -1,340 +1,258 @@
 ---
 number: 9.13
 title: The QBI deduction // above the income limits
-subtitle: Wages, property, service businesses, and the phase-in
+subtitle: One couple's return, from the profit to the deduction
 bear: pie
 voice: Reece
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---
 
-## Two guardrails at higher income (hook)
+## Where did $16,000 go? (hook)
 
 ```screen
-# Above the threshold, QBI hits __@ti1* two guardrails__
-[left 38]
-image qbi-wage-guardrail 1:1 w=480
-[right]
-big @h1 Up to __@h1b 20%__ of qualified business income
-list plain
-- @h2 Guardrail 1: __@h2b* W-2 wages and property__
-- @h3 Guardrail 2: __@h3b=yellow* service businesses__ drop to zero
-small QBI: qualified business income
---- @zn
-# Three zones decide __@ti2 which rule applies__
-table Taxable income before QBI (2026) | Single | Joint return
-- @z1 Limits begin above | ((@z1b=black $201,750)) | ((@z1c $403,500))
-- @z2 Phase-in width | __@z2b $75,000__ | __@z2c $150,000__
-- @z3 Limits apply in full above | ((@z3b=black $276,750)) | ((@z3c $553,500))
---- @wd
-# Starting in 2026, __@ti3 the QBI phase-in__ is wider
-columns h=320 $
-- (legend) gray Joint phase-in width
-- @w1 Through 2025 | ((@w1b=black 100000))
-- @w2 From 2026 on | ((@w2b 150000))
-text @w3 For 2027, thresholds rise to __@w3b $208,300__ single and __@w3c $416,600__ joint
-```
-
-[h1] Below the thresholds, the QBI deduction is simply [h1b] 20% of qualified business income. Above them, it hits [ti1] two guardrails. [h2] For a regular business, [h2b] W-2 wages and qualified property cap what you claim. [h3] For a [h3b] specified service business, the deduction drops to zero. [zn] Three zones of taxable income before QBI decide [ti2] which rule applies. [z1] For 2026, the limits start above [z1b] $201,750 single and [z1c] $403,500 joint. [z2] From there, a phase-in band stretches [z2b] $75,000 single and [z2c] $150,000 on a joint return. [z3] Past the top of each band, [z3b] single or [z3c] joint, both limits apply in full. [wd] Starting in 2026, [ti3] the QBI phase-in is wider: [w1] up from [w1b] $100,000 joint [w2] to [w2b] $150,000. [w3] In 2027, inflation lifts those starting lines again for both [w3b] single and [w3c] joint filers. [title] In this video, we'll [schedc] turn Schedule C profit into QBI, then work [guardrail] the wage and property guardrail above the range. Next we'll test [property] when property beats wages, draw [sstb] the service business cliff, and walk through [phasein] the joint phase-in. Then we'll see [sstbmid] how a service business shrinks twice, and finish with [cap] the final taxable income cap.
-
-## From Schedule C profit to QBI (schedc)
-
-```screen
-# Meet Milo and Tessa, __@ti1 filing jointly in 2026__
+# Milo does __@ti1=yellow not get 20%__ of his profit
 [left 40]
-image couple 1:1 w=500 | @mi Milo | @te Tessa
+image umbrella-bench 1:1 w=520
 [right]
+big @a0 The QBI deduction: // __@a0b up to 20%__
 list plain
-- @c1 Milo owns __@c1b Grizzly Millwork Co.__, // a sole proprietorship
-- @c2 Schedule C net profit: __@c2b $340,000__
-- @c3 Tessa earns __@c3b $160,000__ of W-2 wages // at Polar Inc.
---- @br
-# Schedule C net profit is __@ti2=yellow not QBI yet__
-bridge h=390 $
-- @b1 (start) Schedule C profit | ((@b1b=black 340000))
-- @b2 Half of SE tax | ((@b2b=black -15992))
-- @b3 Health insurance | ((@b3b=black -12008))
-- @b4 SEP plan | ((@b4b=black -12000))
-- @b5 (total) QBI | ((@b5b 300000))
-small SE tax: self-employment tax. SEP: simplified employee pension.
---- @out
-# Only the business's __@ti3 net ordinary income__ counts
-buckets h=210
-- @o1 ![workshop] Counts as QBI
-  - @o1 __@o1b* Adjusted Schedule C profit__ // from a U.S. business
-- @o2 ![coins] Never QBI
-  - @o2 Tessa's __@o2b=yellow W-2 wages__ from Polar Inc.
-  - @o3 Personal __@o3b=yellow interest and capital gains__
-  - @o4 A partner's __@o4b=yellow guaranteed payments__
-text @o5 The QBI deduction __@o5b=yellow* does not lower__ self-employment tax
+- @a1 Milo makes umbrellas, // and his profit is __@a1b $340,000__
+- @a2 20% of that would be __@a2b $68,000__
+- @a3 But he deducts only __@a3b* $52,000__
+small The qualified business income (QBI) deduction, for 2026
+--- @b0
+# The missing $16,000 is __@ti2 two times $8,000__
+bridge h=420 min=30000 max=70000 $
+- @b1 (start) 20% of // his profit | 68000
+- @b2 Profit is // not QBI | ((@b2b=black -8000))
+- @b3 His income is // above a limit | ((@b3b=black -8000))
+- @b4 (total) green He // deducts | ((@b4b 52000))
 ```
 
-[mi] Meet Milo [te] and Tessa, [ti1] filing jointly in 2026. [c1] Milo runs [c1b] Grizzly Millwork, a custom woodworking shop, as a sole proprietorship. [c2] His Schedule C net profit is [c2b] $340,000. [c3] Tessa earns [c3b] $160,000 of W-2 wages at Polar, and they have investment income too. [br] Before touching any guardrail, compute QBI, because Schedule C profit is [ti2] not QBI yet. [b1] Start with [b1b] $340,000, then subtract business deductions taken on Schedule 1. [b2] First, half of Milo's self-employment tax, [b2b] $15,992. [b3] Next, his self-employed health insurance, [b3b] $12,008. [b4] Last, his [b4b] $12,000 {SEP|S E P} contribution. [b5] That leaves exact QBI of [b5b] $300,000. [out] Remember what stays out, because only [ti3] net ordinary business income counts. [o1] [o1b] Milo's adjusted profit counts. [o2] Tessa's [o2b] W-2 wages stay out. [o3] Personal [o3b] interest, dividends, and capital gains stay out, [o4] and for partnerships, [o4b] guaranteed payments stay out too. [o5] Also, QBI cuts income tax only; it [o5b] never lowers self-employment tax.
+[a0] If you own a business, the qualified business income deduction, or QBI deduction, can be [a0b] up to 20% of what the business earns. [a1] Milo makes umbrellas, and in 2026, his profit is [a1b] $340,000. [a2] 20% of that would be [a2b] $68,000. [ti1] But he doesn't get that much. [a3] He deducts [a3b] $52,000. [b0] [b1] So where did the other $16,000 go? [ti2] Two things took $8,000 each. [b2] The first is that [b2b] his profit isn't his QBI yet. [b3] And the second is that [b3b] his income is above a limit, [b4] so he ends up with [b4b] $52,000. [title] In this video, we'll follow that number the whole way. We'll get [qbi] from his profit to his QBI, [range] see how far over the line his income is, and then [limit] work out what the limit takes. After that, we'll [facts] change the facts, [serv] and give him another kind of business. And we'll end with [last] his finished return.
 
-## The wage and property guardrail (guardrail)
+## From the profit to QBI (qbi)
 
 ```screen
-# Above the ceiling, __@ti1 the guardrail applies in full__
-[left 38]
-image qbi-wage-guardrail 1:1 w=460
+# Meet __@ti1 Milo and Tessa__
+[left 42]
+image couple 1:1 w=520 | @mi Milo | @te Tessa
 [right]
-big @g0 Taxable income before QBI: __@g0b $600,000__
 list plain
-- @g1 Well above the __@g1b $553,500__ joint ceiling
-- @g2 Tentative deduction: // 20% × $300,000 = __@g2b $60,000__
---- @in
-# Two shop numbers __@ti5 set the guardrail__
-buckets h=220
-- @i1 ![pay-stubs] W-2 wages paid
-  - @i1 Grizzly Millwork Co. paid // __@i1b $80,000__ to employees
-- @i2 ![workshop] Qualified property (UBIA)
-  - @i2 Shop equipment cost: // __@i2b $400,000__
-small UBIA: unadjusted basis immediately after acquisition
---- @tw
-# Compare two formulas, and take __@ti2* the greater one__
-table Grizzly Millwork Co. | Computation | Limit
-- @t1 Formula 1: __@t1a* 50% of wages__ | 50% × $80,000 | ((@t1b $40,000))
-- @t2 Formula 2: __@t2a 25% of wages__ | 25% × $80,000 | $20,000
-- @t3 Plus __@t3a 2.5% of UBIA__ | 2.5% × $400,000 | 10,000
-- (total) @t4 Formula 2 total | | ((@t4b=black $30,000))
-text @t5 Greater guardrail: __@t5b* $40,000__
---- @ls
-# Then take __@ti3* the lesser__ of tentative and guardrail
-columns h=340 $
-- @l1 gray Tentative: // 20% of QBI | ((@l1b=black 60000))
-- @l2 green Greater // guardrail | ((@l2b 40000))
-text @l3 Milo deducts __@l3b* $40,000__, losing $20,000 to the limit
---- @hi
-# What if Milo paid __@ti4 $150,000__ in W-2 wages?
-columns h=340 $
-- @w1 green Tentative: // 20% of QBI | ((@w1b 60000))
-- @w2 gray 50% of // $150,000 wages | ((@w2b=black 75000))
-text @w3 The guardrail __@w3b=yellow* never raises__ the deduction above 20%
+- @c1 Milo owns the business himself, // so it is on __@c1b Schedule C__
+- @c2 Tessa works for __@c2b Polar Inc.__
+- @c3 For 2026, they file __@c3b* a joint return__
+--- @d0
+# Three deductions __@ti2 come off the profit__ first
+bridge h=420 min=200000 max=350000 $
+- @d1 (start) Schedule C // profit | ((@d1b=black 340000))
+- @d2 Half of self- // employment tax | ((@d2b=black -16000))
+- @d3 Health // insurance | ((@d3b=black -12000))
+- @d4 Retirement // plan | ((@d4b=black -12000))
+- @d5 (total) green QBI | ((@d5b 300000))
+small Half of the tax is rounded. To the dollar, it is $15,992.
+--- @e0
+# They are easy to miss, because they are __@ti3=yellow on Schedule 1__
+table Where does it go? | Schedule C | Schedule 1
+- @e1 What the cloth costs | ((@e1b=black Yes)) |
+- @e2 The three deductions | | ((@e2b* Yes))
+text @e3 With the profit from Schedule C alone, // __@e3b=yellow his QBI would be too high__
+--- @f0
+# So that is where __@ti4 the first $8,000__ went
+columns h=380 $
+- @f1 gray 20% of // his profit | ((@f1b=black 68000))
+- @f2 green 20% of // his QBI | ((@f2b 60000))
+text @f4 $60,000 is __@f4b the tentative deduction__
 ```
 
-[g0] Suppose Milo and Tessa's taxable income before QBI is [g0b] $600,000, all ordinary income. [g1] That sits past the [g1b] joint ceiling, so [ti1] the guardrail applies in full. [g2] Milo's tentative deduction is 20% of QBI, or [g2b] $60,000. [in] Two shop numbers [ti5] set the guardrail. [i1] His shop paid [i1b] $80,000 of W-2 wages to employees, [i2] and owns equipment with an original cost, called {UBIA|U B I A}, of [i2b] $400,000. [tw] Compute both formulas and pick [ti2] the greater one. [t1] [t1a] Formula 1 is 50% of wages: [t1b] $40,000. [t2] Formula 2 takes [t2a] 25% of wages, $20,000, [t3] plus [t3a] 2.5% of {UBIA|U B I A}, $10,000. [t4] Formula 2 totals [t4b] $30,000. [t5] The greater guardrail is [t5b] $40,000. [ls] Now flip direction and take [ti3] the lesser of tentative and guardrail. [l1] Tentative is [l1b] $60,000, [l2] and the guardrail is [l2b] $40,000, [l3] so Milo deducts [l3b] $40,000. [hi] What if Milo paid [ti4] $150,000 of wages instead? [w2] Half of wages jumps to [w2b] $75,000, above [w1] [w1b] $60,000. [w3] He still stops at $60,000, because the guardrail [w3b] never raises the deduction above 20% of QBI.
+This is [mi] Milo, and this is [te] Tessa, [ti1] who's married to him. [c1] He owns the business himself, so it's on [c1b] a Schedule C. [c2] She works for [c2b] another company, [c3] and they file [c3b] a joint return. [d0] Start with Milo's profit, [d1] [d1b] $340,000. Three deductions [ti2] come off it before we can call it QBI. [d2] One is half of his self-employment tax, [d2b] about $16,000. [d3] The next is his own health insurance, [d3b] $12,000. [d4] And the last is what he puts in his retirement plan, [d4b] another $12,000. [d5] So his QBI is [d5b] $300,000. [e0] Why would somebody miss these? Look at where they go on the return. [e1] What he pays for cloth is [e1b] on Schedule C, so it's in the profit already. [e2] But these three are [ti3] [e2b] on Schedule 1. [e3] So if you only copy the profit from Schedule C, [e3b] his QBI comes out too high. [f0] Now take 20%. [f1] From the profit, it would be [f1b] $68,000. [f2] But from his QBI, it's [f2b] $60,000. So that's [ti4] the first $8,000. [f4] The exam may call this [f4b] the tentative deduction. It only means that we aren't finished.
 
-## When property beats wages (property)
+## How far over the line? (range)
 
 ```screen
-# Now Milo buys __@ti1 a shop building and machines__
-[left 38]
-image factory-machine 1:1 w=480
-[right]
-list plain
-- @p1 QBI stays __@p1b $300,000__
-- @p2 W-2 wages stay __@p2b $80,000__
-- @p3 Qualified property (UBIA) // rises to __@p3b $1,400,000__
---- @pw
-# Now __@ti2 Formula 2 wins__ the guardrail
-columns h=340 $
-- @q1 gray 50% of // W-2 wages | ((@q1b=black 40000))
-- @q2 green 25% wages + // 2.5% UBIA | ((@q2b 55000))
-eq @q3 __@q3a $20,000__ + __@q3b $35,000__ | @q4 = ((@q4b $55,000))
---- @ub
-# What counts in __@ti3 unadjusted basis__?
+# First, find their __@ti1 taxable income__
+table Milo and Tessa for 2026 | Amount
+- @g1 Milo's profit, less the three deductions | ((@g1b=black $300,000))
+- @g2 Tessa's pay from Polar Inc. | ((@g2b=black 95,700))
+- @g3 A long-term gain on stock | ((@g3b=black 100,000))
+- (total) @g4 AGI | ((@g4b=black $495,700))
+- @g5 Standard deduction | ((@g5b=black (32,200)))
+- (total) @g6 Taxable income before the QBI deduction | ((@g6b* $463,500))
+--- @h0
+# On a joint return, the limits start __@ti2 above $403,500__
+stack max=150000 The range for 2026: $403,500 to __@h1 $553,500__
+- @h2 green 60000 __@h2b $60,000__ ;; How far over they are
+- @h3 (hatch) 90000 __@h3b $90,000__ ;; Still to go
+eq @h4 $60,000 ÷ $150,000 | @h5 = ((@h5b* 40%))
+text @h6 For 2027, the limits start above __@h6b $416,600__
+```
+
+Whether there's a limit at all depends on their income, and not only on Milo's. [g1] So start with the business, [g1b] $300,000 after those deductions. [g2] Add what Tessa earns, [g2b] $95,700. [g3] They also sold some stock, with a long-term gain of [g3b] $100,000. [g4] That makes their AGI [g4b] $495,700. [g5] Take off the standard deduction, [g5b] $32,200. [g6] So before the QBI deduction, their [ti1] taxable income is [g6b] $463,500. [h0] On a joint return for 2026, the limits start [ti2] above $403,500. They come in little by little, [h1] up to $553,500. [h2] Milo and Tessa are [h2b] $60,000 over the line, [h3] with [h3b] $90,000 still to go. [h4] So divide $60,000 by $150,000. [h5] They're [h5b] 40% of the way, and that's how much of the limit they'll get. [h6] For 2027, that first line goes up a little, to [h6b] $416,600, and you'd do everything else the same way.
+
+## What the limit takes (limit)
+
+```screen
+# The limit comes from __@ti1 two facts__ about the business
+buckets h=230
+- @i1 ![pay-stubs] The wages it pays
+  - @i2 __@i2b $80,000__ of W-2 wages
+- @i3 ![factory-machine] The property it owns
+  - @i4 It cost __@i4b $400,000__
+text @i5 At a high income, the full 20% is for a business // that __@i5b hires people__ or __@i5c owns property__
+--- @j0
+# Work out both, and take __@ti2* the larger one__
+table Milo's business | Amount
+- @j1 50% of the wages | ((@j1b* $40,000))
+- @j2 25% of the wages | __@j2b $20,000__
+- @j3 2.5% of the property | __@j3b 10,000__
+- (total) @j4 Together | ((@j4b=black $30,000))
+text @j5 So his limit is __@j5b $40,000__
+--- @k0
+# He loses only __@ti3 40% of the difference__
+table Milo's deduction | Amount
+- @k1 20% of his QBI | __@k1b $60,000__
+- @k2 His limit | __@k2b (40,000)__
+- (total) @k3 The difference | ((@k3b=black $20,000))
+- @k4 40% of the difference | ((@k4b=black 8,000))
+- (total) @k5 He deducts $60,000 - $8,000 | ((@k5b* $52,000))
+```
+
+So what's the limit? It comes from [ti1] two facts about the business. [i1] The first is the wages it pays to its workers, [i2] and that's [i2b] $80,000. [i3] The second is the property it owns, like the sewing machines, [i4] and all of it together cost [i4b] $400,000. [i5] The idea is that when your income is high, you get the full deduction only if your business [i5b] hires people, or [i5c] owns the things that it works with. [j0] There are two ways to work it out. [j1] One is 50% of the wages, [j1b] $40,000. [j2] The other is 25% of the wages, [j2b] $20,000, [j3] plus 2.5% of the property, [j3b] $10,000. [j4] Together, that's [j4b] $30,000. [ti2] You get to use the larger one, [j5] so Milo's limit is [j5b] $40,000. [k0] Now bring in the 40%. [k1] 20% of his QBI was [k1b] $60,000, [k2] and the limit is [k2b] $40,000. [k3] The difference is [k3b] $20,000. [k4] Because they're 40% of the way, he loses only [ti3] 40% of that, [k4b] $8,000. [k5] And there it is: [k5b] $52,000.
+
+## Change the facts (facts)
+
+```screen
+# What if he __@ti1 hires more people__?
+columns h=360 $
+- @l1 green 20% of // his QBI | ((@l1b 60000))
+- @l2 gray Half of $150,000 // of wages | ((@l2b=black 75000))
+text @l3 The limit is higher, so he gets __@l3b* the whole $60,000__
+--- @m0
+# What if he __@ti2 buys his own building__?
+table Wages are still $80,000 | Amount
+- @m1 25% of the wages | $20,000
+- @m2 2.5% of $1,400,000 of property | ((@m2b=black 35,000))
+- (total) @m3 His limit is now this one | ((@m3b $55,000))
+- @m4 40% of the $5,000 difference | ((@m4b=black (2,000)))
+- (total) @m5 He deducts $60,000 - $2,000 | ((@m5b* $58,000))
+--- @n0
+# What counts as __@ti3 property__ here?
 [left 38]
 image warehouse 1:1 w=460
 [right]
 list plain
-- @u1 UBIA is the __@u1b* original cost__ of // depreciable property
-- @u2 Years of depreciation // __@u2b* do not lower it__
---- @zr
-# No wages and no property means __@ti4=yellow $0 above the range__
+- @n1 __@n1b What it cost__, before any depreciation
+- @n2 Not __@n2b=yellow the land__
+- @n3 For __@n3b* 10 years__, or longer if its // depreciation takes longer
+small UBIA: unadjusted basis immediately after acquisition
+--- @o0
+# What if he has __@ti4=yellow no workers and no property__?
+table He rents, and he hires contractors | Amount
+- @o1 The limit | ((@o1b=black $0))
+- @o2 40% of the $60,000 difference | ((@o2b=black 24,000))
+- (total) @o3 He deducts $60,000 - $24,000 | ((@o3b $36,000))
+text @o4 Above the range, he would deduct __@o4b=yellow nothing__
+--- @y0
+# What if their income goes __@ti6 above the range__?
+table With a gain of $250,000 | Amount
+- @y1 Taxable income before the QBI deduction | ((@y1b=black $613,500))
+- @y2 Where the range ends | __@y2b 553,500__
+- @y3 20% of his QBI | 60,000
+- (total) @y4 He deducts his limit, and no more | ((@y4b* $40,000))
+text @y2c Above the range, he gets __@y2d all of the limit__, not 40% of it
+--- @p0
+# What if there were __@ti5 two equal partners__?
+table | The business | Each partner
+- @p1 QBI | $300,000 | ((@p1b $150,000))
+- @p2 Wages | 80,000 | ((@p2b 40,000))
+- @p3 Property | 400,000 | ((@p3b 200,000))
+text @p4 Each partner has __@p4b a limit of their own__ // And each business __@p5b* usually has its own, too__
+```
+
+Now let's change one fact at a time. What if Milo [ti1] hires more people, and pays $150,000 of wages? [l1] 20% of his QBI is still [l1b] $60,000. [l2] But now half of the wages is [l2b] $75,000. [l3] The limit is above that, so there's nothing to lose, and he gets [l3b] the whole $60,000. He doesn't get more, though. [m0] What if he keeps his wages at $80,000, but [ti2] buys his own building? Say that his property now cost $1,400,000. [m1] 25% of the wages is $20,000, [m2] and 2.5% of the property is [m2b] $35,000. [m3] So now this one is the larger, [m3b] $55,000. [m4] That's $5,000 below the $60,000, and he loses 40% of it, [m4b] $2,000. [m5] He deducts [m5b] $58,000. [n0] The exam calls this property {UBIA|U B I A}, so let's see [ti3] what counts. [n1] It's [n1b] what he paid, and depreciation doesn't lower it. [n2] It has to be property that you can depreciate, so [n2b] the land is out. [n3] And it counts for [n3b] 10 years, or longer, if it takes longer to depreciate, as a building does. [o0] What if he rents his space, and hires only contractors? They don't get a W-2, so he has [ti4] no wages and no property. [o1] Then his limit is [o1b] zero. [o2] The difference is the whole $60,000, and he loses 40% of it, [o2b] $24,000. [o3] He deducts [o3b] $36,000. [o4] And above the range, he'd get [o4b] nothing. [y0] Next, put his workers and his property back. What if they'd sold more stock, and their gain were $250,000? [y1] Their taxable income would be [y1b] $613,500. [y2] That's [ti6] past the end of the range, [y2b] $553,500, [y2c] so now he gets [y2d] all of the limit, and not 40% of it. [y3] 20% of his QBI is still $60,000, [y4] but he can deduct only [y4b] $40,000. [p0] And what if it's a partnership, with [ti5] two equal partners? [p1] Each one counts half of everything: [p1b] $150,000 of QBI, [p2] [p2b] $40,000 of wages, [p3] and [p3b] $200,000 of property. [p4] Then each one works out [p4b] the limit on their own return, with their own income. And if one person owns two businesses, each business [p5b] usually has a limit of its own, too.
+
+## If he were an accountant (serv)
+
+```screen
+# An accountant has __@ti1 a service business__
 [left 38]
-image desk 1:1 w=460
+image preparer 1:1 w=460
 [right]
+big @q1 SSTB: // __@q1b* specified service trade or business__
 list plain
-- @z1 Solo owner using __@z1b contractors only__
-- @z2 W-2 wages: $0. UBIA: $0.
-- @z3 Guardrail is __@z3b=yellow* $0__, even for a non-SSTB
-small SSTB: specified service trade or business
+- @q2 Such as __@q2b health, law, accounting__, // and consulting
+- @q3 But not __@q3b engineering or architecture__
+--- @r0
+# First, he counts only __@ti2* the 60% that is left__
+table The same numbers | All of it | __@r1 60%__
+- @r2 QBI | $300,000 | ((@r2b=black $180,000))
+- @r3 Wages | 80,000 | ((@r3b=black 48,000))
+- @r4 Property | 400,000 | ((@r4b=black 240,000))
+text @r0b 40% of the range is used up, so 60% is left
+--- @s0
+# Then he takes __@ti3 the same steps__
+table Milo, if he were an accountant | Amount
+- @s1 20% of $180,000 of QBI | ((@s1b=black $36,000))
+- @s2 The limit: 50% of $48,000 of wages | ((@s2b=black (24,000)))
+- (total) @s3 The difference | $12,000
+- @s4 40% of the difference | ((@s4b=black 4,800))
+- (total) @s5 He deducts $36,000 - $4,800 | ((@s5b* $31,200))
+--- @t0
+# The same numbers, at __@ti4 three incomes__
+table Taxable income on a joint return | Umbrellas | Accounting
+- @t1 Up to $403,500 | __@t1b $60,000__ | __@t1b $60,000__
+- @t2 $463,500 | __@t2b $52,000__ | __@t2c $31,200__
+- @t3 Above $553,500 | ((@t3b $40,000)) | ((@t3c=black $0))
 ```
 
-Now change one fact. Suppose Grizzly Millwork [ti1] buys its own shop building and heavier machines. [p1] QBI stays [p1b] $300,000, [p2] and wages stay [p2b] $80,000. [p3] Qualified property, {UBIA|U B I A}, jumps to [p3b] $1,400,000. [pw] Run both formulas again, and now [ti2] Formula 2 wins. [q1] Half of wages is still [q1b] $40,000. [q2] Under Formula 2, [q3] 25% of wages is [q3a] $20,000, plus 2.5% of the property is [q3b] $35,000. [q4] Together, that's [q2b] [q4b] $55,000, lifting Milo's deduction to $55,000. [ub] Watch what [ti3] {UBIA|U B I A} means: unadjusted basis immediately after acquisition. [u1] It's generally the [u1b] original cost of depreciable property used in the business, [u2] and depreciation [u2b] never lowers it. [zr] Now check the flip side. [z1] If a solo owner hires only [z1b] independent contractors and owns no depreciable property, [z2] both wages and {UBIA|U B I A} are zero. [z3] Both formulas give [z3b] zero, so above the range, even a non-SSTB gets [ti4] nothing.
+Now let's give him another business, with the same numbers. Say that Milo is [ti1] an accountant. [q1] That makes it an SSTB, which is short for [q1b] specified service trade or business. [q2] Those are businesses like [q2b] health, law, accounting, and consulting. [q3] But [q3b] engineering and architecture aren't on that list. [r0] In the range, a service business has one more step, and it comes first. [r0b] They're 40% of the way, [r1] so he counts only [ti2] the 60% that's left. [r2] That's [r2b] $180,000 of QBI, [r3] [r3b] $48,000 of wages, [r4] and [r4b] $240,000 of property. [s0] Then he takes [ti3] the same steps as before. [s1] 20% of his QBI is [s1b] $36,000. [s2] Half of the wages is [s2b] $24,000, and that's the larger limit again. [s3] The difference is $12,000, [s4] and he loses 40% of it, [s4b] $4,800. [s5] So he deducts [s5b] $31,200. [t0] Here are both businesses at [ti4] three incomes. [t1] Up to $403,500, they're the same, [t1b] $60,000 each. [t2] At $463,500, it's [t2b] $52,000 for umbrellas, [t2c] and $31,200 for accounting. [t3] And above $553,500, the whole limit applies. The umbrellas still give him [t3b] $40,000, but accounting gives him [t3c] nothing.
 
-## The service business cliff (sstb)
+## The last check, and the return (last)
 
 ```screen
-# An SSTB faces __@ti1 a complete cutoff__ above the range
-text @s0 SSTB: __@s0b* specified service trade or business__
-cards h=155
-- @s1 ![doctor] Health
-- @s2 ![lawyer] Law
-- @s3 ![preparer] Accounting
-- @s4 ![musician] Performing arts
-- @s5 ![client-visit] Consulting
-- @s6 ![share-price] Finance and // brokerage
---- @mr
-# Three more fields __@ti4 on the service list__
-cards h=220
-- @s7 ![insurance] __@s7b Actuarial science__
-- @s8 ![stadium-seats] __@s8b Athletics__
-- @s9 ![signing] Principal asset of // __@s9b* reputation or skill__
---- @ex
-# Two fields the exam loves: __@ti2* not SSTBs__
-cards h=240
-- @e1 ![engineer] __@e1b* Engineering__ ;; Uses the wage and // property guardrail
-- @e2 ![model-tower] __@e2b* Architecture__ ;; Uses the wage and // property guardrail
---- @cl
-# Above the range, __@ti3* wages cannot save an SSTB__
-table Same $600,000 joint income | Grizzly Millwork Co. | Kodiak Advisory LLP
-- @k1 Business type | Millwork (non-SSTB) | __@k1b=yellow Accounting (SSTB)__
-- @k2 QBI | $300,000 | $300,000
-- @k3 W-2 wages paid | $80,000 | __@k3b $500,000__
-- (total) @k4 QBI deduction | ((@k4b $40,000)) | ((@k4c=black $0))
-text @k5 Past the ceiling, an SSTB gets __@k5b=yellow* zero__, whatever it pays
+# The last check: __@u0b 20% of taxable income__, __@ti1 less the gain__
+table Milo and Tessa | Amount
+- @u1 Taxable income before the QBI deduction | $463,500
+- @u2 Less their long-term gain | ((@u2b=black (100,000)))
+- (total) @u3 What is left | ((@u3b=black $363,500))
+- (total) @u4 20% of it | ((@u4b $72,700))
+text @u5 $52,000 is less than that, so __@u5b* it stands__
+--- @v0
+# Now __@ti2 finish the return__
+[left 34]
+image tax-return 1:1 w=420
+[right]
+doc Milo and Tessa's tax return ;; 2026
+- @v1 AGI | __@v1b $495,700__
+- @v2 Standard deduction | __@v2b (32,200)__
+- @v3 (hl@v3b) QBI deduction | (52,000)
+- @v4 (total) Taxable income | ((@v4b $411,500))
+--- @w0
+# It lowers __@ti3 only the income tax__
+cards h=360
+- @w0 ![tax-return] The income tax ;; __@w0b Goes down__
+- @w1 ![form] Their AGI ;; __@w1b Stays the same__
+- @w2 ![coins] Self-employment tax ;; __@w2b* Stays the same__
 ```
 
-Now look at the second guardrail. [s0] A [s0b] specified service trade or business, or SSTB, hits [ti1] a complete cutoff above the range. The list covers fields built on personal skill: [s1] health, [s2] law, [s3] accounting, [s4] performing arts, [s5] consulting, [s6] and financial, investing, or brokerage services. [mr] Three more sit [ti4] on the list: [s7] [s7b] actuarial science, [s8] [s8b] athletics, [s9] and any business whose main asset is the [s9b] reputation or skill of its owners or staff. [ex] Two fields look like professional services, yet Congress carved them out as [ti2] not SSTBs: [e1] [e1b] engineering [e2] and [e2b] architecture. Both follow the regular wage and property guardrail. [cl] Compare two firms at $600,000 of joint taxable income. [k1] Grizzly Millwork is a regular business; Kodiak Advisory is [k1b] an accounting firm, an SSTB. [k2] Both have $300,000 of QBI. [k3] Even if Kodiak pays [k3b] $500,000 in wages, [k4] Milo deducts [k4b] $40,000 while Kodiak gets [k4c] zero. [k5] Past the ceiling, [ti3] wages cannot save an SSTB; it gets [k5b] zero.
+There's one last check, and everybody has to pass it. The deduction can't be more than [u0b] 20% of their taxable income, [ti1] without the gain. [u1] So start with $463,500, [u2] and take out the long-term gain, [u2b] $100,000. [u3] That leaves [u3b] $363,500, [u4] and 20% of it is [u4b] $72,700. [u5] Milo's $52,000 is less than that, so [u5b] it stands. [v0] Now we can [ti2] finish the return. [v1] Their AGI is [v1b] $495,700. [v2] The standard deduction is [v2b] $32,200. [v3] The QBI deduction comes next, [v3b] $52,000. [v4] And their taxable income is [v4b] $411,500. [w0] And notice what it lowers. The income tax [w0b] goes down, [ti3] and that's all. [w1] Their AGI [w1b] stays where it was, [w2] and so does [w2b] his self-employment tax.
 
-## Inside the joint phase-in: non-SSTB (phasein)
-
-```screen
-# Now bring their income __@ti5 inside the joint range__
-[left 38]
-image couple 1:1 w=460
-[right]
-big @j1 Taxable income before QBI: __@j1b $463,500__
-list plain
-- @j2 Joint range: __@j2b $403,500 to $553,500__
-- @j3 Back to __@j3b $80,000__ wages and $400,000 equipment
---- @ph
-# First, measure __@ti1 how far into the range__ they sit
-stack @f0 max=150000 Joint range width: $150,000
-- @f1 green 60000 __@f1b $60,000__ ;; Over $403,500
-- @f2 (hatch) 90000 __@f2b $90,000__ ;; Left in range
-eq @f3 $60,000 ÷ $150,000 | @f4 = ((@f4b 40%)) phase-in
---- @sh
-# Find the __@ti2 shortfall__ below 20% of QBI
-table Grizzly Millwork Co. (non-SSTB) | Amount
-- @a1 Tentative: 20% of $300,000 QBI | ((@a1b=black $60,000))
-- @a2 Greater guardrail: 50% of $80,000 wages | ((@a2b=black 40,000))
-- (total) @a3 Shortfall (excess) | ((@a3b $20,000))
-text @a4 Only __@a4b* 40% of the shortfall__ is taken away
---- @mb
-# Milo deducts __@ti3 $52,000__ inside the range
-bridge h=380 min=0 max=60000 $
-- @m1 (start) 20% of QBI | ((@m1b=black 60000))
-- @m2 40% of $20,000 | ((@m2b=black -8000))
-- @m3 (total) green Deduction | ((@m3b 52000))
---- @nw
-# What if the guardrail __@ti4 already beats__ 20% of QBI?
-table Grizzly Millwork Co. with $150,000 wages | Amount
-- @n1 Tentative: 20% of QBI | ((@n1b=black $60,000))
-- @n2 Greater guardrail: 50% of wages | ((@n2b=black 75,000))
-- @n3 Shortfall | __@n3b $0__
-- (total) @n4 Deduction inside the range | ((@n4b $60,000))
-```
-
-Now move [ti5] inside the joint phase-in range. [j1] Bring Milo and Tessa's taxable income before QBI down to [j1b] $463,500, [j2] right inside [j2b] the joint phase-in band. [j3] Keep Grizzly Millwork back at its original [j3b] $80,000 of wages and $400,000 of shop equipment. [ph] Step one is finding [ti1] how far into the range they sit. [f0] [f1] They're [f1b] $60,000 over the line, [f2] with [f2b] $90,000 still to go. [f3] Divide $60,000 by $150,000, [f4] and they're [f4b] 40% of the way in. [sh] Next, find the [ti2] shortfall. [a1] 20% of QBI is [a1b] $60,000. [a2] The greater guardrail is 50% of wages, [a2b] $40,000. [a3] The shortfall is [a3b] $20,000. [a4] At 40% into the range, only [a4b] 40% of that shortfall is lost. [mb] [m1] Start at [m1b] $60,000. [m2] Take off 40% of $20,000, or [m2b] $8,000. [m3] Milo deducts [ti3] [m3b] $52,000. [nw] What if Milo's guardrail [ti4] already beats 20% of QBI? [n1] With tentative at [n1b] $60,000 [n2] and 50% of wages at [n2b] $75,000, [n3] the shortfall is [n3b] zero, [n4] so he keeps all [n4b] $60,000.
-
-## Inside the phase-in: an SSTB shrinks twice (sstbmid)
+## The steps, in order (recap)
 
 ```screen
-# An SSTB in the range goes through __@ti1* two steps__
-svg h=380
-<trail y="210" stops="r1 340, r2 1060" />
-<g data-at="r1"><icon name="scissors" x="340" y="96" size="72" class="green" /><text x="340" y="285" text-anchor="middle" hl="r1b*">Step 1: Keep 60%</text><text class="ax" x="340" y="335" text-anchor="middle">Shrink QBI, wages, and UBIA</text></g>
-<g data-at="r2"><icon name="sliders-horizontal" x="1060" y="96" size="72" class="green" /><text x="1060" y="285" text-anchor="middle" hl="r2b*">Step 2: Apply 40%</text><text class="ax" x="1060" y="335" text-anchor="middle">Phase in the wage shortfall</text></g>
---- @st1
-# Step 1: keep only __@ti2* the remaining 60%__
-table Kodiak Advisory LLP (SSTB) | Full | __@k0 60% kept__
-- @k1 QBI | $300,000 | __@k1b $180,000__
-- @k2 W-2 wages | 80,000 | __@k2b 48,000__
-- @k3 UBIA | 400,000 | __@k3b 240,000__
-- @k4 20% of reduced QBI | | ((@k4b=black $36,000))
-- @k5 Greater reduced guardrail | | ((@k5b=black 24,000))
---- @st2
-# Step 2: take off __@ti3 40% of the new shortfall__
-bridge h=380 min=0 max=36000 $
-- @n1 (start) 20% of reduced QBI | ((@n1b=black 36000))
-- @n2 40% of $12,000 | ((@n2b=black -4800))
-- @n3 (total) green SSTB deduction | ((@n3b 31200))
-text @n4 New shortfall: $36,000 - $24,000 = __@n4b $12,000__
---- @ch
-# Same profit, same income, __@ti4 two different curves__
-chart h=470 x=360..600 y=0..70000:20000 $ xt="403.5 $403.5k, 463.5 $463.5k, 553.5 $553.5k"
-- @ch vline gray 403.5
-- @ch vline gray 553.5
-- @ch line dark 360,60000 403.5,60000 dur=0.4
-- @c1 line green 403.5,60000 553.5,40000 600,40000 at=562,48000 dur=1.2 ;; Non-SSTB
-- @c2 line gray 403.5,60000 433.5,44800 463.5,31200 493.5,19200 523.5,8800 553.5,0 600,0 at=562,12000 dur=1.4 ;; SSTB
-- @p1 (ring@p1b) dot green 463.5,52000 at=476,61000 ;; $52,000
-- @p2 (ring@p2b) dot gray 463.5,31200 at=438,16000 ;; $31,200
-small Joint taxable income before QBI, in thousands (2026)
-```
-
-Now run those same numbers for Kodiak Advisory, an SSTB. Inside the range, an SSTB goes through [ti1] two steps. [r1] [r1b] First, since 40% of the range is used up, keep only the remaining 60% of QBI, wages, and {UBIA|U B I A}. [r2] [r2b] Second, apply the 40% shortfall rule to those reduced numbers. [st1] Run Step 1 and keep [ti2] [k0] 60%. [k1] QBI falls to [k1b] $180,000, [k2] wages to [k2b] $48,000, [k3] and {UBIA|U B I A} to [k3b] $240,000. [k4] 20% of reduced QBI is [k4b] $36,000. [k5] 50% of reduced wages is [k5b] $24,000, beating Formula 2's $18,000. [st2] Now Step 2. [n4] The new shortfall is [n4b] $12,000. [n1] Start at [n1b] $36,000, [n2] and subtract [ti3] 40% of $12,000, or [n2b] $4,800. [n3] The SSTB deduction is [n3b] $31,200. [ch] Compare both businesses across the range. [c1] A regular business falls straight to $40,000. [c2] An SSTB curves sharply down to zero. At that same income, [ti4] identical profit gives Milo [p1] [p1b] $52,000 and an SSTB [p2] [p2b] $31,200.
-
-## The final taxable income cap (cap)
-
-```screen
-# Every QBI problem ends with __@ti1* the overall cap__
-[left 36]
-image tax-return 1:1 w=440
-[right]
-big @v1 20% × (taxable income - __@v1b* net capital gain__)
-list plain
-- @v2 With no capital gain: // 20% × $463,500 = __@v2b $92,700__
-- @v3 Milo's $52,000 __@v3b passes easily__
---- @cg
-# Now add a __@ti2 $223,500 long-term capital gain__
-table Taxable income is still $463,500 | Amount
-- @x1 Taxable income before QBI | $463,500
-- @x2 Less net capital gain | __@x2b=yellow (223,500)__
-- (total) @x3 Ordinary base | ((@x3b=black $240,000))
-- @x4 20% overall cap | ((@x4b $48,000))
---- @cp
-# The overall cap pulls Milo down to __@ti5 $48,000__
-columns h=340 $
-- @p1 gray After phase-in | ((@p1b=black 52000))
-- @p2 green 20% overall cap | ((@p2b 48000))
-text @p3 Capital gains already get lower rates, so they __@p3b leave the base__
---- @fk
-# One path for __@ti3 every QBI problem__
-fork
-- @y1 Above $403,500 joint ($201,750 single)? | @y1+1.3 No > Full 20% of QBI
-- @y2 Is it an SSTB? | @y2+1.2 Yes > Cutoff or shrink twice
-- @y3 Above $553,500 ($276,750 single)? | @y3+1.3 No > Phase in shortfall
-- @y4 (end) Apply full guardrail, then __@y4b* 20% overall cap__
---- @ls2
-# What if the business had __@ti4 a net QBI loss__?
-[left 36]
-image worthless 1:1 w=440
-[right]
-list plain
-- @z1 Zero QBI deduction __@z1b this year__
-- @z2 Net loss __@z2b* carries forward__ to reduce // next year's QBI
-- @z3 Example: -$40,000 carryover cuts // $300,000 QBI to __@z3b $260,000__
---- @rt
-# Qualified REIT dividends skip __@ti6* both guardrails__
-[left 36]
-image coins 1:1 w=440
-[right]
-list plain
-- @q1 Ordinary dividends from a // __@q1b real estate investment trust__ (REIT)
-- @q2 __@q2b* 20% deduction__ at any income
-- @q3 Skips SSTB and wage limits; // still under __@q3b the overall 20% cap__
-```
-
-Every QBI problem ends with [ti1] the overall cap: [v1] 20% of taxable income before QBI, minus [v1b] net capital gain. [v2] With no capital gain, 20% of taxable income is [v2b] $92,700, [v3] so Milo's $52,000 [v3b] passes easily. [cg] Now suppose that same income includes a [ti2] $223,500 long-term capital gain. [x1] Start with total taxable income [x2] and take out [x2b] the capital gain. [x3] That leaves [x3b] $240,000, [x4] and 20% of that is [x4b] $48,000. [cp] Compare the two numbers. [p1] Milo had [p1b] $52,000 after the phase-in, [p2] but the overall cap is [p2b] $48,000, pulling him down to [ti5] $48,000. [p3] Capital gains already get preferred rates, so they [p3b] leave the base. [fk] Follow one path on [ti3] every QBI problem. [y1] First, check if taxable income crosses the threshold. [y2] Next, check if it's an SSTB. [y3] For a regular business, check inside versus above the range, [y4] apply the guardrail, and finish with [y4b] the overall 20% cap. [ls2] Two quick rules round out the topic. First, what if a business has [ti4] a net QBI loss? [z1] You get no deduction [z1b] this year, [z2] and the loss [z2b] carries forward to reduce next year's QBI. [z3] For instance, a $40,000 loss carryover would trim $300,000 of next year's QBI to [z3b] $260,000. [rt] Second, qualified REIT dividends skip [ti6] both guardrails. [q1] These are ordinary dividends from a [q1b] real estate investment trust. [q2] Investors get a [q2b] 20% deduction at any income, [q3] with no service or wage limits, still subject to [q3b] the overall 20% cap.
-
-## Above the limits on one screen (recap)
-
-```screen
-# Six rules __@ti1 above the QBI limits__
+# From __@ti1 the profit to the deduction__
 recap
-- @r1 :calculator: Schedule C | Subtract __@r1b* half SE tax, health, SEP__
-- @r2 :shield: Guardrail | Greater of __@r2b* 50% wages__ or __@r2c* 25% + 2.5% UBIA__
-- @r3 :factory: Property | UBIA is __@r3b* original cost__
-- @r4 :ban: SSTB | __@r4b=yellow* Zero above range__; engineering safe
-- @r5 :percent: Phase-in | Non-SSTB __@r5b* shortfall__; SSTB shrinks twice
-- @r6 :scale: Final cap | __@r6b* 20% of taxable income__ less gains
+- @x1 :store: QBI | The profit, less __@x1b* the three on Schedule 1__
+- @x2 :ruler: Income | How much of __@x2b* the range__ is used up?
+- @x3 :hammer: The limit | __@x3b* 50% of wages__, or 25% plus 2.5% of property
+- @x4 :percent: In the range | Lose only __@x4b* that share__ of the difference
+- @x5 :calculator: A service business | Count __@x5b* what is left__ first; above it, nothing
+- @x6 :scale: The last check | __@x6b* 20% of taxable income__, less the gain
 ```
 
-Here are six rules [ti1] above the QBI limits. [r1] Turn Schedule C profit into QBI by subtracting [r1b] half of self-employment tax, health insurance, and {SEP|S E P} contributions. [r2] Above the range, cap a regular business at the greater of [r2b] 50% of wages or [r2c] 25% of wages plus 2.5% of {UBIA|U B I A}. [r3] {UBIA|U B I A} stays at [r3b] original cost, unaffected by depreciation. [r4] An SSTB gets [r4b] zero above the range, while engineering and architecture are safe. [r5] Inside the range, phase in the [r5b] shortfall for a regular business, and shrink an SSTB twice. [r6] And always end with [r6b] 20% of taxable income minus net capital gain.
+So here are [ti1] the steps, in order. [x1] Get from the profit to QBI, and don't forget [x1b] the three deductions on Schedule 1. [x2] Find the taxable income, and how much of [x2b] the range it has used up. [x3] Work out the limit: [x3b] 50% of the wages, or 25% of them plus 2.5% of the property, whichever is larger. [x4] In the range, you lose only [x4b] that share of the difference. [x5] A service business first counts only [x5b] what's left of its numbers, and above the range, it gets nothing. [x6] And at the end, check it against [x6b] 20% of taxable income, less the net capital gain.
 
 ## Where to go next (outro)
 
-[links] Once you know which zone taxable income sits in, every QBI limit falls into place in order. [next] In the next video, we move from taxable income to the tax itself, and see how the tax is stacked through the brackets and long-term capital gains. [date] Nice work getting through this one.
+[links] If you can do Milo's return both ways, for umbrellas and for accounting, you can do any of these. [next] In the next video, we'll take taxable income and get to the tax itself, and you'll see how the tax is stacked in layers. [date] Nice work getting through this one.

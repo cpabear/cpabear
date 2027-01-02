@@ -451,7 +451,7 @@ tacct Construction in progress
 
 ## Leases (GASB 87) {/* #leases-gasb-87 */}
 
-A government that leases an asset as lessee recognizes a **lease liability** and an intangible right-to-use **lease asset** at the start of the lease. GASB uses the term "lease asset" rather than FASB's "right-of-use asset," and it has a single lessee model: there is no operating and finance lease split. Short-term leases (a maximum possible term of 12 months or less) are exempt.
+A government that leases an asset as lessee recognizes a **lease liability** and an intangible right-to-use **lease asset** at the start of the lease. GASB uses the term "lease asset" rather than FASB's "right-of-use asset," and it has a single lessee model: there is no operating and finance lease split. Short-term leases (a maximum possible term of 12 months or less) are exempt. Count every option to extend, even one that the government does not plan to use: an 8-month lease that could be extended for another 8 months could run for 16 months, so it is not short-term.
 
 - The **lease liability** is the present value of the payments expected during the lease term.
 - The **lease asset** is the lease liability, plus payments made at or before commencement and initial direct costs needed to place the asset into service, less lease incentives received.
@@ -470,6 +470,13 @@ Annual amortization is \$420,000 ÷ 5 = \$84,000:
 Dr. Amortization Expense (General Government)[x] 84,000
 Cr. Accumulated Amortization (Lease Asset)[ca] 84,000
 ```
+
+The lease liability comes down in a different way. Each payment first covers the interest on the balance, and only the rest pays down the liability. Suppose the interest rate is 5% and the first payment, due at the end of Year 1, is \$97,000:
+
+- **Interest:** \$420,000 × 5% = **\$21,000**, which is an expense.
+- **Principal:** \$97,000 - \$21,000 = **\$76,000**, which lowers the liability to \$344,000.
+
+So at the end of Year 1, the lease asset is \$336,000 and the lease liability is \$344,000. The two start out equal and then drift apart. Year 1's total expense is \$84,000 + \$21,000 = \$105,000.
 
 If the lease is paid from a governmental fund, the fund records the lease at commencement as an expenditure (capital outlay) and an other financing source, each equal to the initial lease liability, just as it would for a bond-financed purchase. **Subscription-based IT arrangements** (GASB 96), such as cloud software subscriptions, follow the same pattern with a subscription asset and subscription liability.
 
@@ -557,7 +564,7 @@ Bear City subscribes to a permitting system for five years. The present value of
 id: FIG-BAR-00231
 # Three costs go in the asset, and two are expensed
 text: The $585,000 that Bear City's permitting system costs. The subscription asset gets $550,000: $400,000 for the present value of the payments, $90,000 paid at commencement, and $60,000 for configuring and testing. The other $35,000, for choosing the vendor and training staff, is expensed.
-slide: bar/14.9/sbita/2
+slide: bar/14.9/sbita/3
 stack max=550000 In the subscription asset: $550,000
 - gray 400000 $400,000 ;; Payments to come
 - dark 90000 $90,000 ;; Paid at the start
@@ -682,6 +689,29 @@ stairs
 - Does a system // track and assess it? | No > Depreciate it
 - Is it kept at the // set condition? | No > Depreciate it
 - (end) Expense the // upkeep instead
+```
+
+To see what the choice does to the numbers, take Sun Bear County. It built \$60,000,000 of roads with an expected life of 40 years, and it has set a condition level of 70 out of 100.
+
+- **With depreciation:** the county would expense \$60,000,000 ÷ 40 = \$1,500,000 a year, besides its repairs. After 10 years, it would report the roads at \$45,000,000.
+- **With the modified approach:** the county expenses only the \$3,000,000 or so a year that it spends to keep the score above 70. After 10 years, it still reports the roads at **\$60,000,000**.
+- **A new lane:** at the end of Year 10, the county adds a lane for \$8,000,000. The roads can carry more cars, so the cost is capitalized, and the roads go up to **\$68,000,000**.
+- **The condition is lost:** in Year 13, after the money for repairs is cut, the score falls well below 70, and engineers expect the roads to last 34 more years. The county starts depreciating \$68,000,000 ÷ 34 = **\$2,000,000 a year**. Years 1 to 12 are not restated, and there is no catch-up entry.
+
+```drawing
+id: FIG-BAR-01525
+# No depreciation until the roads stop being kept up
+text: Two lines for the same $60 million of roads over 46 years. With depreciation, the carrying amount falls by $1.5 million a year and reaches zero in Year 40. Under the modified approach, it stays at $60 million, goes up to $68 million when a lane is added at the end of Year 10, and stays there until Year 13, when depreciation of $2 million a year begins.
+slide: bar/14.5/idea
+chart h=480 x=0..46 y=0..80:20 $ xt="0 New, 10 Year 10, 20 Year 20, 30 Year 30, 40 Year 40"
+- line gray 0,60 40,0 at=7,26 ;; With depreciation
+- line green 0,60 10,60 10,68 12,68 46,0 at=15,74 ;; Modified approach, until Year 13
+small In millions
+[phone]
+chart h=480 x=0..46 y=0..80:20 $ xt="0 New, 20 Year 20, 40 Year 40"
+- line gray 0,60 40,0 at=3,16 ;; Depreciated
+- line green 0,60 10,60 10,68 12,68 46,0 at=23,64 ;; Modified
+small In millions. The modified approach ends in Year 13.
 ```
 
 <MultipleChoice id="MCQ-BAR-01114">

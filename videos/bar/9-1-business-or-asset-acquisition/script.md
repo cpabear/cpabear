@@ -4,160 +4,253 @@ title: A business, or just // a group of assets?
 subtitle: The same price on the same street, and two different answers
 bear: scale
 voice: Gillian
+spoken: shine
+links: Business Combinations: the chapter, its practice questions, and a simulation
 ---
 
 ## Two bakeries (hook)
 
 ```screen
-# Same street, same price, same day
-[left 48]
-image bakery 1:1 w=440
-[right]
-table | Empty | Busy
-- @a1 Price | $2,100,000 | $2,100,000
-- @a2 Lawyers | $60,000 | $60,000
-- (hl@a3+0.8) @a3 Goodwill | None | $100,000
+# Is it __@ti1* a business__, or __@ti2* a group of assets__?
+cards h=270
+- @a ![closed-office] One bakery ;; Closed __@a2 for a year__
+- @b ![waiting-line] Another bakery ;; __@b2 A line__ at the door
+--- @pan
+# Panda Industries __@ti3 buys them both__
+table  | Closed bakery | Busy bakery
+- @p1 Price | __@p1b $2,100,000__ | __@p1b $2,100,000__
+- @p2 Lawyers | __@p2b $60,000__ | __@p2b $60,000__
+- @p3 Goodwill | None | __@p3b* Yes__
+- @p4 The lawyers are... | @p4 Part of the cost | @p4 __@p4b* An expense__
 ```
 
-Here are two bakeries on the same street. One's been closed for a year. The other one has a line at the door. Panda Industries bought them both on the same day, [a1] and it paid $2,100,000 for each one, [a2] plus $60,000 for the lawyers. It's the same price, and the same buyer. [a3] But when Panda records them, only one has goodwill. For one of them, the lawyers are an expense, and for the other, they're part of an asset. [title] In this video, you'll see the two questions that decide it. You have to ask them in the right order, because the first one can end it.
+When a company buys a shop, a factory, or another company, it has to ask what it really bought. Is it [ti1] a business, or is it just [ti2] a group of assets? The accounting isn't the same. So take two bakeries on the same street. [a] One has been closed [a2] for a year. [b] The other one has [b2] a line at the door. [pan] Panda Industries [ti3] buys them both, on the same day. [p1] It pays [p1b] $2,100,000 for each one, [p2] plus [p2b] $60,000 for the lawyers. It's the same price, and the same buyer. [p3] But when Panda records them, only the busy one has [p3b] goodwill. [p4] And only there are the lawyers [p4b] an expense. [title] In this video, we'll look at [parts] what Panda got for its money, and ask [screen] two questions, [process] in order. We'll record [business] the busy bakery, [empty] and the closed one. Then we'll compare [differences] the rules, [drug] and follow one unfinished drug.
 
 ## What came with the price (parts)
 
 ```screen
-# Where is the value?
-[left 66]
-stack max=2300 The empty bakery: $2,000,000 of assets
-- @b1 green 1900 95% ;; Building
-- @b2 gray 100 5% ;; Ovens
-stack @c max=2300 The busy bakery: $2,000,000 of assets
-- @c1 gray 1100 55% ;; Building
-- @c2 gray 400 20% ;; Ovens
-- @c3 gray 500 25% ;; Trade name
-text @d Is almost all of it in **one asset**?
+# What is in __@ti1 the closed bakery__?
+[left 38]
+image closed-office 1:1 w=450
 [right]
-image handover 1:1 w=380
+stack max=2000000 Assets at fair value: __@s1 $2,000,000__
+- @b1 green 1900000 __@b1b 95%__ ;; Building, __@b1c $1,900,000__
+- @b2 gray 100000 __@b2b 5%__ ;; Ovens
+--- @bus
+# In the busy one, the value is __@ti2 spread out__
+[left 38]
+image bakery 1:1 w=450
+[right]
+stack max=2000000 Assets at fair value: __@s2 $2,000,000__
+- @c1 dark 1100000 __@c1b 55%__ ;; Building
+- @c2 gray 400000 __@c2b 20%__ ;; Ovens
+- @c3 green 500000 __@c3b 25%__ ;; __@c3c Trade name__
 ```
 
-First, look at what Panda got, at fair value. The assets in each bakery are worth $2 million. [b1] In the empty one, the building is $1,900,000 of that. That's 95%. [b2] The rest is a few old ovens. [c] Now the busy one. [c1] The building is 55%. [c2] The ovens are 20%, [c3] and the name over the door is 25%. People know that name. [d] So here's the first question. Is almost all of the value in one asset? In the empty bakery, it is. Panda paid for a building, and some ovens came with it. In the busy one, no single thing has almost all of the value.
+So what did Panda get? [ti1] In the closed bakery, the assets are worth [s1] $2,000,000 at fair value. That's what they'd sell for today. [b1] The building, with the land under it, is [b1c] $1,900,000 of that. So it's [b1b] 95%. [b2] The other [b2b] 5% is a few old ovens. [bus] The busy bakery has [s2] $2,000,000 of assets, too. But there, the value is [ti2] spread out. [c1] The building is [c1b] 55%. [c2] The ovens are [c2b] 20%. [c3] And the last [c3b] 25% is [c3c] the trade name. That's the name over the door. People know it, so it's worth something.
 
-## The screen comes first (screen)
+## The screen test comes first (screen)
 
 ```screen
-# The first question can end it
-flow
-- @q1 Is almost all of the value in one asset? ;; Or in one group that is alike | @y1 Yes > @y1 Not a business | No
-- @q2 Did it come with a process that matters? | @n2 No > @n2 Not a business | Yes
-- @e (end) A business
+# Question one is __@ti1* the screen test__
+[left 38]
+image magnifier 1:1 w=430
+[right]
+big @q1 Is __@q1b* substantially all__ of the // fair value in one asset?
+list plain
+- @q2 It means nearly all ;; In practice, __@q2b about 90%__ or more
+- @q3 If yes, stop there ;; You bought __@q3b* just assets__
+- @q4 The closed bakery: __@q4b 95%__ ;; __@q4c* Just assets__
+--- @alike
+# Assets that are alike __@ti2 count as one__
+[left 42]
+image seven-rentals 1:1 w=490
+[right]
+list plain
+- @h1 A row of houses for rent ;; __@h1b* One group__, if they are nearly the same
+- @h2 A building and a trade name ;; __@h2b=yellow* Never one group__
+--- @staff
+# Two bakers __@ti3=yellow can't change the answer__
+[left 42]
+image three-workers 4:3 w=540
+[right]
+list plain
+- @k1 Employees come along ;; It __@k1b feels like a business__
+- @k2 But __@k2b the screen comes first__ ;; 95% is in one asset
+- @k3 So it is still __@k3b* just assets__
 ```
 
-That question is called the screen test, and you have to do it first. [q1] If substantially all of the fair value is in one asset, stop there. [y1] It's not a business. The same goes for a group of assets that are alike. If you buy ten houses that are almost the same, that counts as one. So for the empty bakery, we're done. We don't even look at anything else that came with it, and that's where people go wrong. They see that some employees came along, and they think that it has to be a business. But the screen comes first. [q2] The busy bakery gets past the screen, so it needs the second question. [n2] If it didn't come with a real process, it still isn't a business. [e] If it did, it is.
+The first question is called [ti1] the screen test. [q1] Is [q1b] substantially all of the fair value in one asset? [q2] That means nearly all of it. The rule doesn't give a number, but in practice, people look for [q2b] about 90% or more. [q3] If the answer is yes, you stop right there. You bought [q3b] just assets. [q4] In the closed bakery, [q4b] 95% is in the building. So that one is [q4c] just assets, and we're done with it. [alike] One more thing about the screen. Assets that are alike [ti2] count as one. [h1] Say that you buy a row of houses to rent out, and they're nearly the same. That's [h1b] one group, so it's just assets, too. [h2] But a building and a trade name are [h2b] never one group. You can touch one of them, and you can't touch the other. [staff] Now, here's where people go wrong. Say that two bakers come along with the closed bakery. [k1] Then it [k1b] feels like a business, doesn't it? [k2] But [k2b] the screen comes first, and it already gave you the answer. [ti3] So the bakers can't change it. [k3] It's still [k3b] just assets.
 
 ## What makes it a business (process)
 
 ```screen
-# Things, and people who know what to do with them
-svg h=330
-<trail y="150" stops="i1 280, i2 840, i3 1400" />
-<g data-at="i1"><icon name="cooking-pot" x="280" y="50" size="70" /><text x="280" y="232" text-anchor="middle" font-weight="500">Inputs</text><text x="280" y="282" text-anchor="middle" class="ax">Building, ovens, name</text></g>
-<g data-at="i2"><icon name="users" x="840" y="50" size="70" /><text x="840" y="232" text-anchor="middle" font-weight="500">A process that matters</text><text x="840" y="282" text-anchor="middle" class="ax">Bakers who know how</text></g>
-<g data-at="i3"><icon name="croissant" x="1400" y="50" size="70" /><text x="1400" y="232" text-anchor="middle" font-weight="500">Outputs</text><text x="1400" y="282" text-anchor="middle" class="ax">Bread, and customers</text></g>
-note @p1 It takes both ;; @p2 Flour and an oven are not enough by themselves
+# __@ti0 Question two__: __@ti1* inputs, and a process__
+cards join=+|= h=230
+- @i1 ![oven] Inputs ;; The building, the ovens, __@i1b the name__
+- @i2 ![baking] A process ;; __@i2b Bakers__ who know how
+- @i3 ![waiting-line] Outputs ;; __@i3b Bread__ that people buy
+--- @sub
+# __@ti2* Substantive__ means that it really matters
+buckets h=220
+- @u1 ![recipe-yield] __@u1b* It counts__
+  - @u2 Making __@u2b the bread__
+- @v1 ![bookkeeper] __@v1b=yellow* Not by itself__
+  - @v2 Sending out __@v2b the bills__
+--- @nosales
+# What if there are __@ti3 no sales yet__?
+[left 38]
+image lab 1:1 w=440
+[right]
+big @n0 It can still be a business, // if it comes with
+list plain
+- @n1 __@n1b* A skilled team__ ;; Its own employees
+- @n2 Something to __@n2b* turn into a product__ ;; Such as a drug that they are working on
 ```
 
-So what are you looking for? [i1] An input is something that you can use. The building, the ovens, the name. [i2] A process is what turns it into something. At the busy bakery, that's the bakers. They have recipes, they know the order of the work, and they do it every night. [i3] Together, they help to make something that people buy. [p1] You need at least one input, and one process that really matters. [p2] An oven and a pile of flour won't make bread by themselves. The busy bakery has both, so Panda bought a business.
+The busy bakery gets past the screen, since no single asset has nearly all of the value. So now, [ti0] question two. Did it come with [ti1] inputs, and a process? [i1] An input is something that you can use. The building, the ovens, and [i1b] the name. [i2] A process is what turns it into something. Here, that's [i2b] the bakers. They know the recipes, they know the order of the work, and they do it every night. [i3] Together, they make an output. That's [i3b] bread that people buy. [sub] And the process has to be [ti2] substantive. That means that it really matters. [u1] Baking [u1b] counts, [u2] because without it, you can't make [u2b] the bread. [v1] But if the only thing that came along was somebody who [v2] sends out [v2b] the bills, that's [v1b] not enough by itself. The busy bakery has the bakers, so Panda bought a business. [nosales] What about a young company that has [ti3] no sales yet? [n0] It can still be a business. But then it has to come with [n1] [n1b] a skilled team of its own employees, [n2] and something that they can [n2b] turn into a product.
 
-## Record the busy one (business)
+## Record the busy bakery (business)
 
 ```screen
-# The business: fair value, and goodwill for the rest
-[left 62]
+# __@ti0 ASC 805__: a business goes in __@ti1 at fair value__
+[left 38]
+image bakery 1:1 w=440
+[right]
+table The busy bakery | Fair value
+- @f1 Building | __@f1b $1,100,000__
+- @f2 Ovens | __@f2b 400,000__
+- @f3 Trade name | __@f3b 500,000__
+- (total) @f4 The assets | __@f4b $2,000,000__
+--- @gw
+# The rest of the price __@ti2* is goodwill__
+[left 38]
+image waiting-line 1:1 w=450
+[right]
+eq $2,100,000 | @g1 - $2,000,000 | @g2 = ((@g2b* $100,000))
+list plain
+- @g3 __@g3b The bakers__, and the line at the door ;; Worth something, but __@g4 not on any list__ of assets
+--- @je
+# The lawyers are __@ti3* an expense__
 journal The busy bakery
 - @j1 Dr Building | 1,100,000
 - @j2 Dr Ovens | 400,000
 - @j3 Dr Trade name | 500,000
-- (hl@j4+0.6) @j4 Dr Goodwill | 100,000
-- @j5 Dr Legal expense | 60,000
-- @j6 Cr Cash | 2,160,000
-[right]
-note @g The extra ;; Paid $2,100,000 // for $2,000,000
-image working-capital-pipes 1:1 w=310
+- @j4 Dr __@j4b* Goodwill__ | 100,000
+- @j5 Dr __@j5b* Legal expense__ | 60,000
+- @j6 Cr Cash | __@j6b 2,160,000__
 ```
 
-Let's record that one. In a business combination, everything goes on the books at its fair value. [j1] The building, [j2] the ovens, [j3] and the trade name, even if the old owner never had it on the books. That's $2 million. [g] But Panda paid $2,100,000. [j4] The extra $100,000 is goodwill. It's for things like the bakers, and the line at the door. And the lawyers? They helped Panda to buy the bakery, but they aren't part of the bakery. [j5] So they're an expense. [j6] And the credit is $2,160,000 of cash.
+Let's record that one. The rules for buying a business are in [ti0] ASC 805. It calls the deal a business combination. Each asset goes on the books [ti1] at its fair value. [f1] The building, at [f1b] $1,100,000. [f2] The ovens, at [f2b] $400,000. [f3] And the trade name, at [f3b] $500,000, even though the old owner never had it on the books. [f4] That's [f4b] $2,000,000. [gw] But Panda paid $2,100,000. [g1] Take away the $2,000,000 of assets, [g2] and there's [g2b] $100,000 left. That's [ti2] goodwill. [g3] It's for things like [g3b] the bakers, and the line at the door. They're worth something, but [g4] you can't put them on a list of assets. [je] Now the entry. [j1] Debit the building, [j2] the ovens, [j3] and the trade name. [j4] Then debit [j4b] goodwill. [j5] What about the lawyers? They helped Panda to buy the bakery, but they aren't part of it. So they're [ti3] [j5b] an expense. [j6] And credit cash for [j6b] $2,160,000, all that Panda paid.
 
-## Record the empty one (try)
+## Record the closed bakery (empty)
 
 ```screen
-# What goes on the books for the building?
-[left 60]
-table tight The empty bakery | Amount
-- @f1 Price | $2,100,000
-- @f2 Lawyers | $60,000
-- @f3 Building, fair value | $1,900,000
-- @f4 Ovens, fair value | $100,000
+# Here, the lawyers are __@ti1* part of the cost__
+[left 38]
+image lawyer 1:1 w=450
 [right]
-countdown
-image shareholders 1:1 w=290
---- @done
-# The assets take all of the cost, and nothing is left
-[left 66]
-stack max=2300 The cost: $2,160,000
-- @m1 green 2052 95% ;; Building, $2,052,000
-- @m2 gray 108 5% ;; Ovens, $108,000
-journal The empty bakery
-- @k1 Dr Building | 2,052,000
-- @k2 Dr Ovens | 108,000
-- @k3 Cr Cash | 2,160,000
+table What it cost | Amount
+- @m1 Price | __@m1b $2,100,000__
+- @m2 Lawyers | __@m2b 60,000__
+- (total) @m3 Cost of the assets | ((@m3b $2,160,000))
+--- @share
+# Share the cost out __@ti2* by fair value__
+table The closed bakery | Fair value | Share | Its cost
+- @r1 Building | $1,900,000 | @r1b __@r1c 95%__ | @r1d ((@r1e $2,052,000))
+- @r2 Ovens | 100,000 | @r2b __@r2c 5%__ | @r2d ((@r2e 108,000))
+- (total) @r3 In all | $2,000,000 | 100% | __@r3b $2,160,000__
+--- @ent
+# Nothing is left over __@ti3* for goodwill__
+[left 36]
+image closed-office 1:1 w=430
 [right]
-image cash 1:1 w=380
+journal The closed bakery
+- @o1 Dr Building | __@o5=black 2,052,000__
+- @o2 Dr Ovens | 108,000
+- @o3 Cr Cash | 2,160,000
+list plain
+- @o4 The building is worth __@o4b=yellow $1,900,000__ ;; For a group of assets, __@o6 cost is the rule__
+--- @low
+# A great price __@ti4 works the same way__
+table If the cost is __@l1 $1,800,000__ | Fair value | Share | Its cost
+- @l2 Building | $1,900,000 | 95% | __@l2b $1,710,000__
+- @l3 Ovens | 100,000 | 5% | __@l3b 90,000__
+- (total) @l4 In all | $2,000,000 | 100% | @l4b $1,800,000
+text @l5 Less than they are worth, and __@l5b* no gain__
 ```
 
-Now the empty one. It's not a business, so there's no goodwill, and the lawyers aren't an expense. They're part of what the assets cost. So all of the cost has to land on the building and the ovens. You share it out by fair value. [f1] The price is $2,100,000, [f2] plus $60,000. [f3] The building is worth $1,900,000, [f4] and the ovens are worth $100,000. What goes on the books for the building? [stop] Stop the video here, and work it out. [pause 8] [done] Panda spent $2,160,000. [m1] The building is 95% of the value, so it takes 95% of the cost. That's $2,052,000. [m2] The ovens take the other 5%, $108,000. [k1] So the building goes on the books for more than it's worth. [k2] That feels strange, but here, cost is the rule. [k3] And all of the cash has found a home, with no goodwill.
+Now the closed bakery. It's just assets, so there's no goodwill, and the lawyers aren't an expense. They're [ti1] part of what the assets cost. [m1] The price was [m1b] $2,100,000, [m2] and the lawyers were [m2b] $60,000. [m3] So the assets cost [m3b] $2,160,000. [share] All of that has to land on the building and the ovens, so you share it out [ti2] by fair value. [r1] The building is $1,900,000 of the $2,000,000. [r1b] That's [r1c] 95%, so it takes 95% of the cost. [r1d] That's [r1e] $2,052,000. [r2] The ovens are worth $100,000. [r2b] They take the other [r2c] 5%, [r2d] which is [r2e] $108,000. [r3] And together, that's all of [r3b] the $2,160,000. [ent] So here's the entry. [o1] Debit the building, [o2] debit the ovens, [o3] and credit cash. [o4] The building is worth [o4b] $1,900,000, [o5] and it's on the books for more than that. It looks strange, but for a group of assets, [o6] cost is the rule. And there's nothing left over [ti3] for goodwill. [low] What if Panda had gotten a great price? It [ti4] works the same way. Say that the whole cost, lawyers included, was only [l1] $1,800,000. [l2] The building takes 95% of it, [l2b] $1,710,000, [l3] and the ovens take 5%, [l3b] $90,000. [l4] [l4b] So both of them go on the books for [l5] less than they're worth. And there's [l5b] no gain.
 
 ## The other differences (differences)
 
 ```screen
-# Five things change with one answer
-table | A business | Just assets
-- @d1 You paid extra | Goodwill | Spread over the assets
-- @d2 You paid too little | @d2b A gain | @d2c Spread over the assets
-- @d3 Deal costs | An expense | Part of the cost
-- @d4 You may owe more later | @d4b Fair value, today | @d4c When it is probable
-- @d5 Unfinished research | @d5b An asset | @d5c Usually an expense
+# What changes __@ti1 with the price__?
+table  | A business | Just assets
+- @d1 You paid extra | __@d1b* Goodwill__ | @d1c __@d1d* Spread it__ over the assets
+- @d2 You got a great price | @d2b __@d2c* A gain__ | @d2d __@d2e* No gain__
+--- @more
+# What changes __@ti2 with everything else__?
+table  | A business | Just assets
+- @d3 Costs of the deal | __@d3b* An expense__ | @d3c __@d3d* Part of the cost__
+- @d4 You may owe more later | @d4b __@d4c* Fair value__, on day one | @d4d When it is __@d4e* probable__, // and you can estimate it
+- @d5 Unfinished research | @d5b __@d5c* An asset__ | @d5d Usually __@d5e* an expense__
 ```
 
-You've seen two of the differences. [d1] When you pay extra for a business, it's goodwill. For assets, you spread it. [d3] And the costs of the deal are an expense, or part of the cost. Here are the other three. [d2] What if Panda got a great price? [d2b] With a business, there's a gain. [d2c] With assets, there's no gain. They just go on the books for less. [d4] What if Panda might have to pay more later? [d4b] With a business, you measure that at fair value on the first day. [d4c] With assets, you usually wait until it's probable, and you can estimate it. [d5] And the last one is research that isn't finished. [d5b] With a business, it's an asset. [d5c] With assets, it's usually an expense. That one is worth a closer look.
+So one answer changes a lot. Start with [ti1] the price. [d1] If you pay extra for a business, that's [d1b] goodwill. [d1c] For a group of assets, you [d1d] spread it over them. [d2] What if you get a great price? [d2b] With a business, you can have [d2c] a gain. [d2d] With assets, as you saw, there's [d2e] no gain. [more] Now [ti2] everything else. [d3] The costs of the deal are [d3b] an expense, [d3c] or [d3d] part of the cost. [d4] Sometimes, you promise to pay more later, if things go well. [d4b] For a business, you measure that promise at [d4c] fair value on the first day. [d4d] For assets, you usually wait until it's [d4e] probable, and you can estimate it. [d5] And the last one is research that isn't finished. [d5b] In a business, it's [d5c] an asset. [d5d] In a group of assets, it's usually [d5e] an expense. That one needs a closer look.
 
 ## One unfinished drug (drug)
 
 ```screen
-# The same drug can be an expense or an asset
-stack max=5400 Panda buys a tiny company: $5,000,000
-- @g1 green 4800 96% ;; One unfinished drug
-- @g2 gray 200 4% ;; Lab tools
-text @g3 Not a business, so **$4,800,000 is an expense on day one**
+# One unfinished drug is __@ti1 nearly all of the value__
+[left 38]
+image lab-bundle-price 1:1 w=430
+[right]
+stack max=5000000 Panda Industries pays __@s5 $5,000,000__
+- @g1 green 4800000 __@g1b 96%__ ;; One drug, __@g1c $4,800,000__
+- @g2 gray 200000 4% ;; Lab tools
+text @g3 __@g3b* In-process research and development__ // (IPR&D)
+--- @exp
+# Bought with just assets: __@ti2* an expense__
+[left 38]
+image medicine 1:1 w=450
+[right]
+list plain
+- @e1 The screen says // __@e1b just assets__
+- @e2 No other use for the project ;; @e2 __@e2b* $4,800,000 of expense__ on day one
+- @e3 It has another use ;; @e3 Then it is __@e3b* an asset__
+--- @ast
+# Bought with a business: __@ti3* an asset__
 timeline 0..12 pad=60 w=420 h=200
-- @h1 0 Bought with a business ;; $4,800,000 asset
-- @h2 5 The drug is finished
-- @h2 span green 5..12 Amortize it
-- @h1 span gray 0..5 Don't amortize, but test it
+- @h1 0 Day one ;; $4,800,000 asset
+- @h2 span gray 0..5 Indefinite life
+- @h3 5 The drug is finished
+- @h3 span green 5..12 Amortize it
+list plain
+- @h5 Until it is finished ;; __@h5b* Don't amortize it__, but __@h6* test it every year__
+- @h4 If Panda Industries gives up on it ;; __@h4b=yellow* Write off the asset__
+--- @later
+# The work __@ti4 after the deal__ is an expense
+table The drug | Just assets | A business
+- @w1 On day one | __@w1b* Expense__ | @w1c __@w1d* Asset__
+- @w2 Money spent on it later | __@w2b* Expense__ | __@w2b* Expense__
 ```
 
-Say that Panda goes into medicine, and it pays $5 million for a tiny company. [g1] The company has one drug that isn't finished, and that's 96% of the value. [g2] The rest is some lab tools. The screen says that it's not a business. [g3] So if the drug project isn't good for anything else, Panda has an expense of $4,800,000 on the first day. Now say that the same drug comes with a whole company. Other products, a factory, and a team of scientists. That's a business. [h1] So the drug goes on the balance sheet at $4,800,000. Nobody knows how long it'll last, so you don't amortize it yet, but you test it for impairment at least once a year. [h2] If the drug is finished, you start to amortize it. And if Panda gives up on it, you write it off. It's the same drug, and the same money. What came with it decides.
+Say that Panda pays [s5] $5,000,000 for a tiny company. [g1] It has one drug that isn't finished, worth [g1c] $4,800,000. That's [g1b] 96%, [ti1] nearly all of the value. [g2] The other 4% is some lab tools. [g3] The drug project is called [g3b] in-process research and development, or {IPR&D|I P R and D}. [exp] [e1] The screen test says that this is [e1b] just assets. [e2] And nobody can use this project for anything else. So Panda has [e2b] $4,800,000 of [ti2] expense on the first day. [e3] If the project did have another use in the future, it would be [e3b] an asset. [ast] Now say that the same drug comes with a whole business. There are other products, a factory, and a team of scientists. [ti3] Now it's an asset. [h1] It goes on the balance sheet at $4,800,000. [h2] Nobody knows yet how long it will last, so its life is called indefinite. So [h5] Panda [h5b] doesn't amortize it, but it [h6] tests it for impairment at least once a year. [h3] When the drug is finished, Panda starts to amortize it. [h4] And if Panda gives up on the drug, it has to [h4b] write off the asset. [later] What about the work [ti4] after the deal? [w1] On day one, the drug was [w1b] an expense, [w1c] or [w1d] an asset. [w2] But the money that Panda spends on it later is [w2b] research expense, both times. You never add it to the asset.
 
-## Before you answer (recap)
+## Two questions, in order (recap)
 
 ```screen
-# Two questions, in this order
+# Ask __@ti1 two questions, in this order__
 tree
-- @t1 Almost all of the value in one asset?
-  - @t2 Yes ;; Assets, no goodwill
-  - @t3 No, so did a process come with it?
-    - @t4 No ;; Assets, no goodwill
-    - @t5 ==@t5 Yes== ;; A business, with goodwill
+- @t1 Is nearly all of the value in one asset?
+  - @t2 Yes ;; __@t2b* Just assets__
+  - @t3 No: is there a process that matters?
+    - @t4 No ;; __@t4b* Just assets__
+    - @t5 Yes ;; __@t5b* A business__
 ```
 
-So here's the whole thing. [t1] Is almost all of the value in one asset, or in a group that's alike? [t2] If it is, stop. You bought assets, and there's no goodwill. [t3] If it isn't, ask if a process came with it, one that matters. [t4] If there wasn't one, you still bought assets. [t5] And if there was, it's a business.
+So here's how to do it every time. There are [ti1] two questions, and the order matters. [t1] First, is nearly all of the value in one asset, or in one group that's alike? [t2] If it is, stop. You bought [t2b] just assets. Share out the whole cost, lawyers and all. [t3] If it isn't, ask whether you got inputs and a process that matters. [t4] If you didn't, it's still [t4b] just assets. [t5] And if you did, it's [t5b] a business, with fair values, and goodwill for the rest.
 
 ## Where to go next (outro)
 

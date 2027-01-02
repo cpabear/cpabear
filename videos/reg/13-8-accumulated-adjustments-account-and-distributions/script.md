@@ -67,11 +67,11 @@ stack max=60000 The cash: $60,000
 - @n3 green 50000 __@n3b $50,000__ ;; Tax free: the stock basis
 - @n4 dark 10000 __@n4b $10,000__ ;; Capital gain
 list plain
-- @n5 None of it is __@n5b* a dividend__
+- @n5 __@n5b* None of it__ is a dividend
 - @n6 The owner was __@n6b taxed on the profit already__
 ```
 
-So, the easy case. If a corporation has always been an S corporation, you can [ti1] skip the layers. [n0] You only need [n0b] the owner's stock basis. [n1] Say that it's [n1b] $50,000, after the year's income went in, [n2] and the owner takes out [n2b] $60,000. [spl] [n3] The first [n3b] $50,000 is tax free. [n4] The other $10,000 [tn] goes past the basis, so it's [n4b] a capital gain. [n5] And that's all. None of it is [n5b] a dividend, [n6] because the owner was [n6b] taxed on the profit already, in the year when it was earned.
+So, the easy case. If a corporation has always been an S corporation, you can [ti1] skip the layers. [n0] You only need [n0b] the owner's stock basis. [n1] Say that it's [n1b] $50,000, after the year's income went in, [n2] and the owner takes out [n2b] $60,000. [spl] [n3] The first [n3b] $50,000 is tax free. [n4] The other $10,000 [tn] goes past the basis, so it's [n4b] a capital gain. And that's all. [n5] [n5b] None of it is a dividend, [n6] because the owner was [n6b] taxed on the profit already, in the year when it was earned.
 
 ## Two kinds of profit (two)
 
@@ -198,7 +198,7 @@ stack max=75000 The same cash: $75,000
 - @l3 green 70000 __@l3b $70,000__ ;; Out of AAA, tax free
 - @l4 dark 5000 __@l4b $5,000__ ;; Dividend
 --- @wro
-# How much is the dividend? __@ti4 Three wrong answers__
+# There are __@ti4=yellow three ways to get it wrong__
 table Wade takes out $75,000 | Dividend
 - @x1 __@x1c Done right__ | __@x1b* $15,000__
 - @x2 Forget the old earnings | ((@x2b=black $0))
@@ -206,7 +206,7 @@ table Wade takes out $75,000 | Dividend
 - @x4 Pay the old earnings out first | ((@x4b=black $25,000))
 ```
 
-Now let's pay some cash. In 2026, [d1] Bear Co. only [d1b] breaks even, and Wade takes out [ti1] $75,000. [d2] His basis is still [d2b] $85,000. That's more than the cash. [d3] So is all of it [d3b] tax free? In a company that was never a C corporation, it would be. [dr] But here, the old earnings are [ti2] in the way. [e1] The first layer is AAA, so [e1b] $60,000 comes out tax free. [e2] The next layer is the old C corporation earnings. The other [e2b] $15,000 comes from there, and it's a dividend. [e3] The third layer is the rest of Wade's basis, but the cash never gets that deep. [aft] And what does that leave him? [f1] His basis was [f1b] $85,000. [f2] The $60,000 out of AAA [f2b] lowers it. [f3] The dividend [ti3] doesn't touch it, [f3b] because he pays tax on it. [f4] So he ends with [f4b] $25,000. [f5] And Bear Co. still has [f5b] $10,000 of the old earnings. [inc] What if Bear Co. had [ti6] earned $10,000 that year? [l1] AAA starts at [l1b] $60,000. [l5] The year's income [l2b] goes in first, and that adds [l2c] $10,000 before the cash comes out. [l3] So AAA covers [l3b] $70,000 of the cash, [l4] and only [l4b] $5,000 is a dividend. [wro] Back to the year when it broke even. An exam question can offer you [ti4] three wrong answers here. [x1] Done [x1c] right, the dividend is [x1b] $15,000. [x2] Forget the old earnings, and you get [x2b] zero. [x3] Put the $4,000 of tax-exempt interest into AAA, and you get [x3b] $11,000. [x4] And pay the old earnings out first, and you get [x4b] $25,000.
+Now let's pay some cash. In 2026, [d1] Bear Co. only [d1b] breaks even, and Wade takes out [ti1] $75,000. [d2] His basis is still [d2b] $85,000. That's more than the cash. [d3] So is all of it [d3b] tax free? In a company that was never a C corporation, it would be. [dr] But here, the old earnings are [ti2] in the way. [e1] The first layer is AAA, so [e1b] $60,000 comes out tax free. [e2] The next layer is the old C corporation earnings. The other [e2b] $15,000 comes from there, and it's a dividend. [e3] The third layer is the rest of Wade's basis, but the cash never gets that deep. [aft] And what does that leave him? [f1] His basis was [f1b] $85,000. [f2] The $60,000 out of AAA [f2b] lowers it. [f3] The dividend [ti3] doesn't touch it, [f3b] because he pays tax on it. [f4] So he ends with [f4b] $25,000. [f5] And Bear Co. still has [f5b] $10,000 of the old earnings. [inc] What if Bear Co. had [ti6] earned $10,000 that year? [l1] AAA starts at [l1b] $60,000. [l5] The year's income [l2b] goes in first, and that adds [l2c] $10,000 before the cash comes out. [l3] So AAA covers [l3b] $70,000 of the cash, [l4] and only [l4b] $5,000 is a dividend. [wro] Back to the year when it broke even. There are [ti4] three ways to get that dividend wrong. [x1] Done [x1c] right, the dividend is [x1b] $15,000. [x2] Forget the old earnings, and you get [x2b] zero. [x3] Put the tax-exempt interest into AAA, and you get [x3b] $11,000. [x4] And pay the old earnings out first, and you get [x4b] $25,000.
 
 ## All the way to the bottom (deep)
 
@@ -229,7 +229,8 @@ svg h=640
 <path d="M300 577V620" pathLength="1000" data-at="h4" data-fx="draw" data-d="0.8" style="stroke-dasharray:1000;stroke:var(--quiet);stroke-width:12;fill:none" />
 <text x="660" y="280" font-weight="500" data-at="start">1. AAA</text><text x="1190" y="280" data-at="h1" hl="h1b">$60,000 tax free</text>
 <text x="660" y="446" font-weight="500" data-at="start">2. Old C earnings</text><text x="1190" y="446" data-at="h2" hl="h2b=yellow">$25,000 dividend</text>
-<text x="660" y="544" font-weight="500" data-at="start">3. The rest of his basis</text><text x="1190" y="544" data-at="h3" hl="h3b">$25,000 tax free</text>
+<text x="660" y="520" font-weight="500" data-at="start">3. The rest of his basis</text><text x="1190" y="520" data-at="h3" hl="h3b">$25,000 tax free</text>
+<text x="660" y="564" class="ax" data-at="h3" hl="h3a">$85,000 - $60,000</text>
 <text x="660" y="615" font-weight="500" data-at="start">4. Past his basis</text><text x="1190" y="615" data-at="h4" hl="h4b=yellow">$10,000 gain</text>
 --- @sum
 # Only $35,000 of it __@ti2 is taxed__
@@ -259,7 +260,7 @@ list plain
 - @k3 So the next time, // __@k3b* only his basis counts__
 ```
 
-What if he takes out [ti1] $120,000 instead? Now the cash goes all the way down. [h1] AAA is first, and [h1b] $60,000 is tax free. [h2] Then come the old C corporation earnings, all [h2b] $25,000 of them, and that's a dividend. [h3] Below that is the rest of his basis. It was $85,000, AAA used up $60,000, so [h3b] $25,000 is left. That's tax free, too. [h4] And the last [h4b] $10,000 is past his basis, so it's a capital gain. [sum] Now add it up. [i1] There's [i1b] $60,000 tax free. [i2] There's a dividend of [i2b] $25,000. [i3] There's another [i3b] $25,000 tax free, [i4] and a gain of [i4b] $10,000. [i5] So [i5b] $85,000 is tax free, which is exactly his basis, and only [i5c] $35,000 [ti2] is taxed. That's a good check: the tax-free part can never be more than his basis. [sml] AAA is tax free, too, but [ti3] only up to his basis. Say that his basis were just $50,000. [j1] The [j1b] $60,000 still comes out of AAA, [j2] but only [j2b] $50,000 of it is tax free, [j3] and [j3b] $10,000 is a capital gain. [gon] One more thing about the $120,000. [k1] It used up [k1b] all $25,000 of [ti5] the old earnings. [k2] The S years [k2b] don't add any new ones. [k3] So the next time, it's the easy case again, and [k3b] only his basis counts.
+What if he takes out [ti1] $120,000 instead? Now the cash goes all the way down. [h1] AAA is first, and [h1b] $60,000 is tax free. [h2] Then come the old C corporation earnings, all [h2b] $25,000 of them, and that's a dividend. [h3] Below that is the rest of his basis. It was [h3a] $85,000, and AAA used up $60,000, so [h3b] $25,000 is left. That's tax free, too. [h4] And the last [h4b] $10,000 is past his basis, so it's a capital gain. [sum] Now add it up. [i1] There's [i1b] $60,000 tax free. [i2] There's a dividend of [i2b] $25,000. [i3] There's another [i3b] $25,000 tax free, [i4] and a gain of [i4b] $10,000. [i5] So [i5b] $85,000 is tax free, which is exactly his basis, and only [i5c] $35,000 [ti2] is taxed. That's a good check: the tax-free part can never be more than his basis. [sml] AAA is tax free, too, but [ti3] only up to his basis. Say that his basis were just $50,000. [j1] The [j1b] $60,000 still comes out of AAA, [j2] but only [j2b] $50,000 of it is tax free, [j3] and [j3b] $10,000 is a capital gain. [gon] One more thing about the $120,000. [k1] It used up [k1b] all $25,000 of [ti5] the old earnings. [k2] The S years [k2b] don't add any new ones. [k3] So the next time, it's the easy case again, and [k3b] only his basis counts.
 
 ## A year with a loss (lossy)
 

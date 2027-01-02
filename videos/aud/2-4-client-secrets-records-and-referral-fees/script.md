@@ -29,7 +29,8 @@ image cash-watch 1:1 w=480
 list plain
 - @fiv Secret news about __@fiv+0.8 five audit clients__
 - @tra The friend made more than __@tra2 $1.2 million__ // on their shares
-- @rol The partner got __@rol+0.4=yellow cash and a Rolex__
+- @rol The partner got __@rol+0.4=yellow cash and a Rolex__, // and later __@ple pleaded guilty__
+- @nac KPMG was __@nac+0.5 not accused__
 small @rol SEC (Securities and Exchange Commission), // press release 2013-58
 --- @res
 # So KPMG __@ti3 lost its independence__
@@ -55,7 +56,7 @@ list plain
 small @cos Herbalife, Form 10-K for 2013
 ```
 
-Your client tells you [ti1] its secrets: [ea] what it earns, [ow] what it owes, [pl] and what it's going to do next. [tru] It has to know that [tru2] you won't tell anybody. [kp] In 2013, it came out that a partner at {KPMG|K P M G} [ti2] had told a friend [fiv] secret news about five of the firm's audit clients. [tra] The friend bought and sold their shares, and made more than [tra2] $1.2 million. [rol] The partner got cash, and a Rolex, and later pleaded guilty. {KPMG|K P M G} wasn't accused of anything. [res] But it wasn't [ti3] independent anymore, so it resigned as the auditor of two of those clients, [hb] Herbalife [sk] and Skechers. [wd] And it said that it, quote, [wd1] "had no option but to withdraw its audit reports" on Herbalife. [aga] [y1] That was 2010, [y2] 2011, [y3] and 2012. [ti4] Another firm had to audit all three years again, [cos] and with the other costs that came with it, Herbalife spent about $20.4 million. [mat] There were no material changes. [title] In this video, we follow one small bakery and its accountants. We'll see [ask tools law] who may hear its secrets, [paid] whose money the firm may take, [records clock] and what happens to the bakery's papers when it leaves. [firm] Then we'll look at who can own an accounting firm.
+Your client tells you [ti1] its secrets: [ea] what it earns, [ow] what it owes, [pl] and what it's going to do next. [tru] It has to know that [tru2] you won't tell anybody. [kp] In 2013, it came out that a partner at {KPMG|K P M G} [ti2] had told a friend [fiv] secret news about five of the firm's audit clients. [tra] The friend bought and sold their shares, and made more than [tra2] $1.2 million. [rol] The partner got cash, and a Rolex, [ple] and later pleaded guilty. [nac] {KPMG|K P M G} wasn't accused of anything. [res] But it wasn't [ti3] independent anymore, so it resigned as the auditor of two of those clients, [hb] Herbalife [sk] and Skechers. [wd] And it said that it, quote, [wd1] "had no option but to withdraw its audit reports" on Herbalife. [aga] [y1] That was 2010, [y2] 2011, [y3] and 2012. [ti4] Another firm had to audit all three years again, [cos] and with the other costs that came with it, Herbalife spent about $20.4 million. [mat] There were no material changes. [title] In this video, we follow one small bakery and its accountants. We'll see [ask tools law] who may hear its secrets, [paid] whose money the firm may take, [records clock] and what happens to the bakery's papers when it leaves. [firm] Then we'll look at who can own an accounting firm.
 
 ## A stranger asks (ask)
 
@@ -81,9 +82,9 @@ text @con4 Then you share that, and __@con4+0.8 nothing more__
 --- @exc
 # When can you talk __@ti3 without her consent__?
 cards h=230
-- @e1 ![law-books] __@e1+0.4 Standards__ ;; When professional // standards require it
-- @e2 ![courthouse] A subpoena, // or a summons ;; __@e2b* Valid, and enforceable__
-- @e3 ![statehouse] __@e3+0.4 Another law__ ;; When a law or // a regulation requires it
+- @e1 ![law-books] __@e1+0.9 Standards__ ;; When they require it
+- @e2 ![courthouse] A subpoena, // or a summons ;; @e2b __@e2b* Valid__, // and enforceable
+- @e3 ![statehouse] __@e3+0.8 Another law__ ;; Or a regulation
 --- @prof
 # And you can talk to __@ti5 the profession__
 cards h=230
@@ -99,9 +100,18 @@ list
 - (x@b1) @b1 The buyer on the phone
 - (x@b2) @b2 __@b2+0.2=yellow Ruth's own bank__, // even if she wants the loan
 text @b3 They can __@b3+0.3* ask Ruth__
+--- @sale
+# What if somebody wants to buy __@ti6 the firm__?
+[left 38]
+image confidential-envelope-lock 1:1 w=500
+[right]
+list plain
+- @sa1 Then the buyer may look at // __@sa1b client files__, without Ruth's consent
+- @sa2 But first, the firm makes sure that // they __@sa2b* stay secret__
+- @sa3 Like with __@sa3+0.3 a written agreement__
 ```
 
-[ru] Ruth owns Cub Bakery. [hon] Honeycomb and Hollow keeps her books, does her tax return, and audits her statements. [ti1] [pri] It's a private company, so we use the AICPA's rules. [str] One day, the phone rings at the firm. [buy] It's a bigger bakery, and it wants to buy Ruth's. How much does she [ti2] make in a month? They're friendly, and it might even help her. [con] But you need her specific consent. [con2] She has to say yes to this buyer, [con3] and to this number. [con4] If she does, you tell them that, and nothing more. [exc] There are a few times when you can talk [ti3] without it. [e1] When professional standards require it. [e2] When there's a subpoena or a summons, and it's [e2b] valid and enforceable. [e3] And when another law requires it. [prof] You can also talk to [ti5] the profession itself. [e4] To a peer reviewer, who checks the firm's work. [e5] To the AICPA, a state society, or a state board, when it looks into something. [e6] And you can file a complaint with one of those three. [ban] So who can't you [ti4] talk to? [b1] The buyer on the phone. [b2] And Ruth's own bank. That one feels harmless, because she wants the loan. [b3] But the bank can ask Ruth.
+[ru] Ruth owns Cub Bakery. [hon] Honeycomb and Hollow keeps her books, does her tax return, and audits her statements. [ti1] [pri] It's a private company, so we use the AICPA's rules. [str] One day, the phone rings at the firm. [buy] It's a bigger bakery, and it wants to buy Ruth's. How much does she [ti2] make in a month? They're friendly, and it might even help her. [con] But you need her specific consent. [con2] She has to say yes to this buyer, [con3] and to this number. [con4] If she does, you tell them that, and nothing more. [exc] There are a few times when you can talk [ti3] without it. [e1] When professional standards require it. [e2] When there's a subpoena or a summons, and it's [e2b] valid and enforceable. [e3] And when another law requires it. [prof] You can also talk to [ti5] the profession itself. [e4] To a peer reviewer, who checks the firm's work. [e5] To the AICPA, a state society, or a state board, when it looks into something. [e6] And you can file a complaint with one of those three. [ban] So who can't you [ti4] talk to? [b1] The buyer on the phone. [b2] And Ruth's own bank. That one feels harmless, because she wants the loan. [b3] But the bank can ask Ruth. [sale] And what if somebody wants to buy [ti6] the accounting firm itself? That's different. [sa1] That buyer may look at [sa1b] client files, without asking Ruth. [sa2] But first, the firm has to make sure that [sa2b] they stay secret, [sa3] like with a written agreement.
 
 ## A chatbot is a stranger, too (tools)
 
@@ -143,7 +153,7 @@ list plain
 - @su3 A mistake by the tool is __@su3+0.5* still his mistake__
 ```
 
-The next month, [th] Theo has a long sales report from Cub. He's on the firm's staff, and he wants [ti1] a quick summary. [fr] So he opens a free chatbot. [tm] But its terms say that the company behind it can keep whatever he types, and use it. [way] So [ti2] follow the numbers. [w1] Ruth gave them to the firm, [w2] and Theo has them. [w3] If he puts them into the chatbot, [w4] a stranger has them, too. [sam] It's the same as telling that buyer on the phone. [how] That doesn't mean that he [ti3] can't use AI. [h1] First, the firm tells Ruth that it uses an outside tool. [h2] Then it needs a contract that makes the provider keep her data secret, [h2a] and a good reason to believe that it can. [h2b] Or it needs Ruth's specific consent. [h3] And after that, Theo [ti4] checks what comes back. [su] What if the summary says that she sold $41,000 of bread in May, [su2] and the report says $14,000? [su3] It's still his work, so it's his mistake.
+The next month, [th] Theo has a long sales report from Cub. He's on the firm's staff, and he wants [ti1] a quick summary. [fr] So he opens a free chatbot. [tm] But its terms say that the company behind it can keep whatever he types, and use it. [way] So [ti2] follow the numbers. [w1] Ruth gave them to the firm, [w2] and Theo has them. [w3] If he puts them into the chatbot, [w4] a stranger has them, too. [sam] Under the Code, that's telling a third party, the same as telling that buyer on the phone. [how] That doesn't mean that he [ti3] can't use AI. [h1] First, the firm tells Ruth that it uses an outside tool. [h2] Then it needs a contract that makes the provider keep her data secret, [h2a] and a good reason to believe that it can. [h2b] Or it needs Ruth's specific consent. [h3] And after that, Theo [ti4] checks what comes back. [su] What if the summary says that she sold $41,000 of bread in May, [su2] and the report says $14,000? [su3] It's still his work, so it's his mistake.
 
 ## If the client breaks the law (law)
 
@@ -189,10 +199,15 @@ table AICPA's Code | A client you audit or review | Any other client
 - @t1 Commission | @t1a __@t1a+0.2=yellow* No__, even if disclosed | @t1b Yes, if disclosed
 - @t2 Referral fee | @t2a Yes, __@t2a+0.2* if disclosed__ | @t2a+0.6 Yes, if disclosed
 - @t3 Contingent fee | @t3a __@t3a+0.2=yellow* No__ | @t3b Yes, but never for a tax return // or a refund claim
-small @t1a Also no: with an examination of prospective financial information, // or a compilation for third parties that does not disclose a lack of independence
+small @also The same "no": an examination of __@also2+0.5 prospective financial information__, // and a compilation for third parties that __@also4 does not disclose a lack of independence__
+--- @exf
+# Two fees __@ti4 don't count as contingent__
+cards h=230
+- @x1 ![judge] A court sets the fee ;; Or __@x1b another public authority__
+- @x2 ![tax-return] A tax dispute ;; The fee follows what __@x2b a court // or the tax agency__ finds
 ```
 
-Now [ti1] two people offer the firm money. [o1] An insurance broker says, get Ruth to buy her policy from us, and we'll send you [o1b] $900. [o2] And another {CPA|C P A} firm says, send her to us for her sales tax, and we'll send you [o2b] $1,500. They sound the same, but they aren't. [wha] Ask [ti2] what you're recommending. [c1] The first one is a commission. [c2] You're paid to recommend something that somebody else sells. [c3] With a client that you audit, [c3b] you can't take it. [r1] The second is a referral fee, [r2] because it's for the services of a {CPA|C P A}. [r3] You can take that with any client, [r3b] as long as you tell her. [tbl] So you need the kind of fee, and [ti3] the kind of client. [t1] For a commission, [t1a] it's no with an audit or a review client, and telling her doesn't help. [t1b] With other clients, it's fine if you tell them. [t2] For a referral fee, [t2a] you just have to tell them. [t3] And a contingent fee, where you get a share of the result, [t3a] is a no with audit clients, too. [t3b] With the others, it's fine, but never for a tax return, or a claim for a refund.
+Now [ti1] two people offer the firm money. [o1] An insurance broker says, get Ruth to buy her policy from us, and we'll send you [o1b] $900. [o2] And another {CPA|C P A} firm says, send her to us for her sales tax, and we'll send you [o2b] $1,500. They sound the same, but they aren't. [wha] Ask [ti2] what you're recommending. [c1] The first one is a commission. [c2] You're paid to recommend something that somebody else sells. [c3] With a client that you audit, [c3b] you can't take it. [r1] The second is a referral fee, [r2] because it's for the services of a {CPA|C P A}. [r3] You can take that with any client, [r3b] as long as you tell her. [tbl] So you need the kind of fee, and [ti3] the kind of client. [t1] For a commission, [t1a] it's no with an audit or a review client, and telling her doesn't help. [t1b] With other clients, it's fine if you tell them. [t2] For a referral fee, [t2a] you just have to tell them. [t3] And a contingent fee, where you get a share of the result, [t3a] is a no with audit clients, too. [t3b] With the others, it's fine, but never for a tax return, or a claim for a refund. [also] And two other jobs count like an audit here: [also2] an examination of a forecast, and a compilation for outsiders that [also4] doesn't say that you aren't independent. [exf] Some fees look contingent, but [ti4] they don't count. [x1] One is a fee that a court sets, [x1b] or another public authority. [x2] The other is in a tax dispute, when the fee depends on what [x2b] a court or the tax agency finds.
 
 ## She wants her papers back (records)
 
@@ -252,9 +267,19 @@ big @dis __@dis* An act discreditable__
 list plain
 - @dis2 The Code's name for something // that __@dis2+0.8 discredits the profession__
 - @dis3 Keeping a client's own records // is __@dis3+0.6 the classic one__
+--- @oda
+# What else is __@ti3=yellow on that list__?
+[left 38]
+image exam-desk 1:1 w=500
+[right]
+list
+- (x@z1) @z1 __@z1+0.6 Not filing__ your own tax return, // or not paying the tax
+- (x@z2) @z2 Letting __@z2+0.4 false entries__ into the books
+- (x@z3) @z3 __@z3+0.2 Discrimination__ or harassment, // once a ruling is final
+- (x@z4) @z4 Asking for __@z4b=yellow* CPA exam questions__, // or giving them away
 ```
 
-And you can't take forever. [asks] Say that Ruth asks on September 3. [win] The firm answers as soon as practicable, and it has [ti1] 45 days at most. [due] That's October 18. [unu] It only gets longer if something unusual gets in the way. [fee] It can charge a reasonable fee for the time that it takes to find the papers, and copy them. [keep] But what if it [ti2] just keeps her bank statements, to make her pay? [dis] That's called an act discreditable. [dis2] It's the Code's name for something that hurts the whole profession, [dis3] and keeping a client's own records is the classic one.
+And you can't take forever. [asks] Say that Ruth asks on September 3. [win] The firm answers as soon as practicable, and it has [ti1] 45 days at most. [due] That's October 18. [unu] It only gets longer if something unusual gets in the way. [fee] It can charge a reasonable fee for the time that it takes to find the papers, and copy them. [keep] But what if it [ti2] just keeps her bank statements, to make her pay? [dis] That's called an act discreditable. [dis2] It's the Code's name for something that hurts the whole profession, [dis3] and keeping a client's own records is the classic one. [oda] What else is [ti3] on that list? [z1] Not filing your own tax return, or not paying the tax. [z2] Letting false entries into a company's books. [z3] Discrimination or harassment at work, once a ruling is final. [z4] And one for you, right now: asking for [z4b] {CPA|C P A} exam questions, or giving them away.
 
 ## Who can own a CPA firm? (firm)
 

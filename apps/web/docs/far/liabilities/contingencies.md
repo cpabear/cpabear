@@ -418,7 +418,7 @@ In December, Polar Co. discovers that 400 space heaters it sold in the fall have
 id: FIG-FAR-00152
 # An unasserted claim gets one more question
 text: Two questions, in order. Will somebody probably make the claim? If not, there is no entry and no note. Is the loss probable, and can it be estimated? If not, it is disclosed, unless the loss is remote. With two yes answers, the loss is accrued.
-slide: far/7.4/claims/2
+slide: far/7.5/claims
 stairs
 - Will somebody // probably claim? | No > No entry, and no note
 - Is the loss probable // and estimable? | No > Disclose it ;; Unless it is remote
@@ -551,7 +551,7 @@ Suppose Kodiak's policy covers the lawsuit above a \$75,000 deductible and the i
 id: FIG-FAR-00153
 # The two amounts are owed by, and to, different parties
 text: The insurer owes Kodiak $125,000, which is an asset. Kodiak owes the plaintiff $200,000, which is a liability. The insurer and the plaintiff are different parties, so the two amounts are not netted.
-slide: far/7.4/insurance/2
+slide: far/7.4/what
 svg w=1800 h=350
 <g><picture name="insurance" x="170" y="250" width="260" height="240" /><text x="170" y="310" text-anchor="middle" font-weight="500">Insurer</text></g>
 <g><picture name="office" x="904" y="250" width="240" height="240" /><text x="904" y="310" text-anchor="middle" font-weight="500">Kodiak</text></g>
@@ -805,7 +805,7 @@ Dr. Environmental remediation expense[x] 750,000
 id: FIG-FAR-00155
 # Three parties pay for the one that cannot
 text: Two bars of the $2,000,000 cleanup. By shares, Bear has $600,000 (30%), the two other paying parties have $1,000,000 (50%), and the insolvent party has $400,000 (20%). In the end, Bear pays $750,000 and the two others pay $1,250,000.
-slide: far/7.4/cleanup/3
+slide: far/7.5/share/2
 stack max=2000000 Shares of the $2,000,000 cleanup
 - green 600000 $600,000 ;; Bear: 30%
 - gray 1000000 $1,000,000 ;; Two others: 50%
@@ -1279,6 +1279,12 @@ timeline 0..10
 - 8.6 w=400 The judgment is final ;; Record the gain
 - span gray 1..8.6 A note, at most
 ```
+
+<RealExample logos="apple" title="A big verdict that is not income yet">
+
+In November 2025, a jury told Apple to pay \$634 million to Masimo for infringing a patent. Masimo's [notes](https://www.sec.gov/Archives/edgar/data/937556/000093755626000017/R32.htm) tell readers about the verdict, but there is no such gain in its income statement for the year, which ended on January 3, 2026. In July 2026, the court entered final judgment, and [both sides appealed](https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/R20.htm). A verdict that is still being fought is a gain contingency, however large it is.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00378">
 

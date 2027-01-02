@@ -33,7 +33,7 @@ list plain
 - (x@six) @six __@six+0.4=yellow Six lines are wrong__
 ```
 
-Cub Company [ti1] makes lamps, and [owe] it owes its bank [owe2] $150,000. [con] The bank has one condition. Every December 31, Cub's current assets have to be [two] at least [two2] twice its current liabilities. [bk] Now it's December 31, and here's what Cub's [ti2] new bookkeeper came up with. [ca] Current assets are $450,000, [cl] and current liabilities are $170,000. [rat] That's a current ratio of about [r1] 2.65, [safe] so Cub looks safe. [bal] And the draft balances, [bal2] to the dollar. [six] But six of its lines are wrong. [title] In this video, we'll go through [papers] the papers behind the draft, and correct it one line at a time. There's [cash] the cash, [customers supplier] two amounts that were netted, [lot] an empty lot, [own] the company's own shares, and [loan] the loan. And at the end, [finish] we'll see if Cub still passes.
+Cub Company [ti1] makes lamps, and a lot depends on its balance sheet this year. [owe] It owes its bank [owe2] $150,000. [con] The bank has one condition. Every December 31, Cub's current assets have to be [two] at least [two2] twice its current liabilities. [bk] Now it's December 31, and Cub's [ti2] new bookkeeper has made a draft of the balance sheet. [ca] Current assets are $450,000, [cl] and current liabilities are $170,000. [rat] That's a current ratio of about [r1] 2.65, [safe] so Cub looks safe. [bal] And the draft balances, [bal2] to the dollar. [six] But six of its lines are wrong. [title] In this video, we'll go through [papers] the papers behind the draft, and correct it one line at a time. There's [cash] the cash, [customers supplier] two amounts that were netted, [lot] an empty lot, [own] the company's own shares, and [loan] the loan. And at the end, [finish] we'll see if Cub still passes.
 
 ## The draft, and the papers behind it (papers)
 
@@ -44,20 +44,20 @@ statement Cub Co. ;; Assets |
 - @as Cash | $120,000
 - @as Accounts receivable, net | 150,000
 - @as Inventories | 180,000
-- @as (total) Total current assets | 450,000
-- @as Property and equipment, net | 400,000
-- @as Investment in own shares | 40,000
+- @as (total) __@as2 Total current assets__ | 450,000
+- @as3 Property and equipment, net | 400,000
+- @as3 Investment in own shares | 40,000
 - (double) @a1 Total assets | ((@a1 $890,000))
 [right]
 statement Cub Co. ;; Liabilities and equity |
 - @li Accounts payable | $130,000
 - @li Accrued liabilities | 40,000
-- @li (total) Total current liabilities | 170,000
+- @li (total) __@li3 Total current liabilities__ | 170,000
 - @li2 Bank loan | 150,000
 - @li2 Stockholders' equity | 570,000
 - (double) @a2 Total | ((@a2 $890,000))
 [full]
-text @pr It balances, but __@pr2=yellow that proves very little__
+text @pr It balances, but __@pr2=yellow that proves very little__: an amount can still be __@pr3 in the wrong place__
 --- @out
 # Compare each line with __@ti2 the paper behind it__
 cards h=165
@@ -81,7 +81,7 @@ list plain
 - (v@okk) @okk __@okk+0.3 Leave this line alone__
 ```
 
-[as] Here's the draft for [ti1] December 31. The assets are on the left, [li] and the right side shows [li2] who has a claim to them. Assets come to [a1] $890,000, [a2] and so does the other side. [pr] So it balances, but [pr2] that doesn't prove much. An amount can sit in the wrong place, and the totals will never tell you. [out] That's why you compare each line with [ti2] the paper behind it. We have [p1] a letter from the bank, [p2] an aging, which lists what each customer owes, [p3] a supplier's statement, [p4] the file on an empty lot, [p5] a broker's statement, [p6] and the loan agreement. [cnt] There's a seventh paper, the count sheet. [c1] Somebody counted $130,000 of finished lamps, [c2] and $50,000 of parts. [c3] That's $180,000. [inv] The draft has $180,000, too, so [ti3] they agree. [okk] Leave that line alone. Not everything in a draft is wrong.
+[as] Here's the draft for [ti1] December 31. The assets are on the left. [as2] $450,000 of them are current, [as3] and the rest are long-term. [li] On the right are the liabilities, [li3] with $170,000 current, [li2] and then the loan and the equity. Assets come to [a1] $890,000, [a2] and so does the other side. [pr] So it balances, but [pr2] that doesn't prove much. An amount can sit [pr3] in the wrong place, and the totals will never tell you. [out] That's why you compare each line with [ti2] the paper behind it. We have [p1] a letter from the bank, [p2] an aging, which lists what each customer owes, [p3] a supplier's statement, [p4] the file on an empty lot, [p5] a broker's statement, [p6] and the loan agreement. [cnt] There's a seventh paper, the count sheet. [c1] Somebody counted $130,000 of finished lamps, [c2] and $50,000 of parts. [c3] That's $180,000. [inv] The draft has $180,000, too, so [ti3] they agree. [okk] Leave that line alone. Not everything in a draft is wrong.
 
 ## What the bank's letter says (cash)
 
@@ -94,7 +94,8 @@ image locked-fund 1:1 w=460
 doc Letter from the bank ;; December 31
 - @k1 Checking | $70,000
 - @k2 (hl@k3) Released only to pay for a paint machine | 50,000
-- (total) Total | $120,000
+- @k0 (total) Total | ((@k0b=black $120,000))
+text @kd Cash in the draft: __@kd2 $120,000__
 --- @why
 # What can this cash __@ti2 be spent on__?
 buckets h=230
@@ -112,7 +113,7 @@ journal December 31, Year 2
 eq @f1 __@f1+0.5 $400,000__ | @f2 ÷ $170,000 | @rat = ((@rat+0.6 2.35))
 ```
 
-The draft has $120,000 of cash. The bank's letter agrees with that total, but it lists two accounts. [k1] There's $70,000 in checking. [k2] The other one holds $50,000, and [ti1] it's locked. [k3] The bank only releases it to pay for a new paint machine. [why] So ask what each dollar [ti2] can be spent on. [w1] The money in checking can pay for anything, [w1b] so it's [w1c] a current asset. [w2] The rest can only buy a machine. That's a noncurrent asset, [w2b] and the cash that's waiting to buy it is [w2c] noncurrent, too. [mar] Cub will pay for the machine in March, just a few months from now, but [mar2] that changes nothing. What counts is what the cash is for. [ent] So it gets [ti3] a line of its own, further down. [e1] Debit restricted cash, [e2] and credit cash. [f1] Current assets drop to $400,000. [f2] Current liabilities are still $170,000, [rat] and the ratio is already down to 2.35.
+[kd] The draft has [kd2] $120,000 of cash. [k0] The bank's letter agrees with [k0b] that total, but it lists two accounts. [k1] There's $70,000 in checking. [k2] The other one holds $50,000, and [ti1] it's locked. [k3] The bank only releases it to pay for a new paint machine. [why] So ask what each dollar [ti2] can be spent on. [w1] The money in checking can pay for anything, [w1b] so it's [w1c] a current asset. [w2] The rest can only buy a machine. That's a noncurrent asset, [w2b] and the cash that's waiting to buy it is [w2c] noncurrent, too. [mar] Cub will pay for the machine in March, just a few months from now, but [mar2] that changes nothing. What counts is what the cash is for. [ent] So it gets [ti3] a line of its own, further down. [e1] Debit restricted cash for $50,000, [e2] and credit cash. [f1] Current assets drop to $400,000. [f2] Current liabilities are still $170,000, [rat] and the ratio is already down to 2.35.
 
 ## Two customers who paid twice (customers)
 
@@ -145,7 +146,7 @@ journal December 31, Year 2
 eq @f1 $410,000 | @f2 ÷ $180,000 | @rat = ((@rat+0.5 2.28))
 ```
 
-Next, the aging. Its total [ti1] agrees with the draft, so it's tempting to stop there. But look inside it. [t1] Most customers still owe money, $168,000 in all. [t2] Then there's a minus, for $10,000. [t2b] Two customers paid the same bill twice. [t3] Take off the allowance as well, [t4] and you get the $150,000 in the draft. [flip] But those two customers don't owe anything. [fl1] They've paid too much, [ti2] so Cub owes them. [fl2] That's [fl3] a liability. [fl4] And it doesn't make what the other customers owe [fl5] any smaller. [ent] So [ti3] show both. [e1] Debit accounts receivable, [e2] and credit a current liability for the credit balances. [f1] Current assets go up by $10,000, [f2] and so do current liabilities. [rat] The ratio slips to 2.28.
+Next, the aging. Its total [ti1] agrees with the draft, so it's tempting to stop there. But look inside it. [t1] Most customers still owe money, $168,000 in all. [t2] Then there's a minus, for $10,000. [t2b] Two customers paid the same bill twice. [t3] Take off the allowance, $8,000 for customers who may never pay, [t4] and you get the $150,000 in the draft. [flip] But those two customers don't owe anything. [fl1] They've paid too much, [ti2] so Cub owes them. [fl2] That's [fl3] a liability. [fl4] And it doesn't make what the other customers owe [fl5] any smaller. [ent] So [ti3] show both. [e1] Debit accounts receivable for $10,000, [e2] and credit a current liability, customer credit balances. [f1] Current assets go up to $410,000, [f2] and current liabilities go up to $180,000. [rat] The ratio slips to 2.28.
 
 ## A supplier that is a customer, too (supplier)
 
@@ -161,10 +162,10 @@ doc Kodiak Corp.'s statement
 text @s3 In the draft: __@s4=yellow $35,000__
 --- @gap
 # Where did __@ti2 $20,000__ go?
-stack max=55000 What Cub Co. owes Kodiak Corp.
+stack max=55000 What Cub Co. owes
 - @gap gray 35000 $35,000 ;; In the draft
 - @s6 (hatch) 20000 __@s6+0.3 $20,000__ ;; Taken off
-text @s7 Kodiak Corp. owes Cub Co. that much __@s7+0.6 for lamps__
+text @s7 Kodiak Corp. owes that much __@s7+0.6 for lamps__, so the draft __@s8=yellow nets them__
 --- @net
 # Netting them takes __@ti3 a right of setoff__
 list numbers
@@ -197,7 +198,7 @@ table Cub Co. | Current assets | Current liabilities | Current ratio
 - @r3 (total) Kodiak Corp. | $430,000 | $200,000 | ((@r3+0.6 2.15))
 ```
 
-The next one is easy to miss. Kodiak sells lampshades to Cub, and it [ti1] buys lamps from Cub, too. [s1] Its statement says that Cub owes it [s2] $55,000. [s3] But the draft has only [s4] $35,000 for Kodiak. [gap] So [ti2] where's the other $20,000? [s6] The bookkeeper took it off, [s7] because Kodiak owes Cub that much for lamps. [net] You can only do that when you have [ti3] a right of setoff, and it takes four things. [n1] The two owe each other amounts that can be determined. [n2] Cub has the right to set one off against the other. [n3] It means to do it. [n4] And the right would hold up in law. [no] No contract gives Cub that right, so [no2] show both. [ap] You can see how that looks at [ti4] Apple. [ap1] In 2026, it had [ap1b] $39.9 billion coming from [ap2] manufacturers that buy parts from it. [ap3] And it owed [ap3b] $82.3 billion to [ap4] its suppliers. [ap5] Those are two amounts, on two sides of the balance sheet. [ent] So put Kodiak's $20,000 back [ti5] on both sides. [e1] Debit accounts receivable, [e2] and credit accounts payable. [e3] Now the payable agrees with Kodiak's statement. [both] Look at what these last two corrections did. [b1] We started with 2.35. [b2] Each one added the same amount to both sides, [r3] and now it's 2.15. When a ratio is above 1, [ti6] that always brings it down.
+The next one is easy to miss. Kodiak sells lampshades to Cub, and it [ti1] buys lamps from Cub, too. [s1] Its statement says that Cub owes it [s2] $55,000. [s3] But the draft has only [s4] $35,000 for Kodiak. [gap] So [ti2] where's the other $20,000? [s6] The bookkeeper took it off. [s7] Kodiak owes Cub that much for lamps, so the draft shows only the difference. [s8] That's called netting. [net] You can only net two amounts when you have [ti3] a right of setoff, and it takes four things. [n1] The two owe each other amounts that can be determined. [n2] Cub has the right to take one off the other, and pay the difference. [n3] It means to do it. [n4] And the right would hold up in law. [no] No contract gives Cub that right, so [no2] show both. [ap] You can see how that looks at [ti4] Apple. [ap1] In 2026, it had [ap1b] $39.9 billion coming from [ap2] manufacturers that buy parts from it. [ap3] And it owed [ap3b] $82.3 billion to [ap4] its suppliers. [ap5] Those are two amounts, on two sides of the balance sheet. [ent] So put Kodiak's $20,000 back [ti5] on both sides. [e1] Debit accounts receivable for $20,000, [e2] and credit accounts payable for the same amount. [e3] Now the payable has all $55,000, so it agrees with Kodiak's statement. [both] Look at what these last two corrections did. [b1] We started with 2.35. [b2] Each one added the same amount to both sides, [r3] and now it's 2.15. When a ratio is above 1, [ti6] that always brings it down.
 
 ## An empty lot (lot)
 
@@ -231,7 +232,7 @@ journal December 31, Year 2
 text @nor Noncurrent before, and noncurrent after: __@nor2 the ratio stays at 2.15__
 ```
 
-Now for property and equipment. [u1] Cub works with $310,000 of it every day. [u2] The other $90,000 is an empty lot, and [ti1] nobody's using it. [deed] So read the file on it. [d1] There's nothing on the lot, [d2] and [ti2] the plan is right here. [d3] Cub bought it to sell one day, when the price goes up. [d4] It isn't looking for a buyer yet. [where] A piece of land can go to [ti3] three places, depending on what you're doing with it. [h1] If Cub worked there, it would be property and equipment. [h3] If it were up for sale, and met all six tests for held for sale, it would get a line of its own. [h2] But Cub is only waiting for a better price, [h2b] and that makes it an investment. [ent] So [ti4] move it. [e1] Debit an investment in land, [e2] and credit land. [nor] It was noncurrent before, and it's noncurrent now, [nor2] so the ratio doesn't move.
+Now for property and equipment. [u1] Cub works with $310,000 of it every day. [u2] The other $90,000 is an empty lot, and [ti1] nobody's using it. [deed] So read the file on it. [d1] There's nothing on the lot, [d2] and [ti2] the plan is right here. [d3] Cub bought it to sell one day, when the price goes up. [d4] It isn't looking for a buyer yet. [where] A piece of land can go to [ti3] three places, depending on what you're doing with it. [h1] If Cub worked there, it would be property and equipment. [h3] If it were up for sale, and met all six tests for held for sale, it would get a line of its own. [h2] But Cub is only waiting for a better price, [h2b] and that makes it an investment. [ent] So [ti4] move it. [e1] Debit an investment in land for $90,000, [e2] and credit land, which is part of property and equipment. [nor] It was noncurrent before, and it's noncurrent now, [nor2] so the ratio stays at 2.15.
 
 ## The company's own shares (own)
 
@@ -256,15 +257,15 @@ text @e3 No gain or loss: __@e3+0.6=yellow never on a company's own shares__
 --- @eff
 strip done 5 @same 2.15
 # Both totals __@ti3 fall by $40,000__
-columns h=380 max=920 $
-- (legend) gray Total assets, in thousands
+columns h=380 max=920000 $
+- (legend) gray Total assets
 - (legend) green Stockholders' equity
-- @a1 Before | ((@a1+0.4=black 920)) | ((@q1=black 570))
-- @a2 After | ((@a2+0.4 880)) | ((@q2 530))
+- @a1 Before | ((@a1+0.4=black 920000)) | ((@q1=black 570000))
+- @a2 After | ((@a2+0.4 880000)) | ((@q2 530000))
 text @same __@same+0.3 The ratio stays at 2.15__
 ```
 
-The next line is an investment of $40,000, and the broker's statement shows what's in it. [b1] The shares are [b2] Cub's own. [b3] It bought them back from its shareholders. [ti1] But a company can't own a piece of itself, [as] so that's not an asset. [ts] It's treasury stock, which is a minus in equity. [ent] So take it off the assets. [e1] Debit treasury stock, [ti2] which brings equity down, [e2] and credit the investment. [e3] There's no gain or loss, and there never is one on a company's own shares. [eff] What does that do? [ti3] Two totals go down. [a1] Total assets were $920,000 after our other corrections, [a2] and now they're $880,000. [q1] Equity goes from $570,000 [q2] to $530,000. [same] Nothing here is current, so the ratio stays where it was.
+The next line is an investment of $40,000, and the broker's statement shows what's in it. [b1] The shares are [b2] Cub's own. [b3] It bought them back from its shareholders. [ti1] But a company can't own a piece of itself, [as] so that's not an asset. [ts] It's treasury stock, which is a minus in equity. [ent] So take it off the assets. [e1] Debit treasury stock for $40,000, [ti2] which brings equity down, [e2] and credit the investment. [e3] There's no gain or loss, and there never is one on a company's own shares. [eff] What does that do? [ti3] Two totals go down. [a1] Total assets were $920,000 after our other corrections, [a2] and now they're $880,000. [q1] Equity goes from $570,000 [q2] to $530,000. [same] Nothing here is current, so the ratio stays where it was.
 
 ## The loan comes last (loan)
 
@@ -285,7 +286,7 @@ stack max=150000 The loan
 - @i1 green 30000 __@i1+0.3 $30,000__ ;; Due June 30
 - @i2 gray 120000 __@i2+0.3 $120,000__ ;; Later
 eq @i3 $430,000 | @i4 ÷ $230,000 | @i5 = ((@i5+0.4 1.87))
-text @i6 The bank wants 2.0: __@i6+0.6=yellow Cub Co. broke a covenant__
+text @i6 The bank wants 2.0. That promise is __@i6b a covenant__, and Cub Co. __@i6c=yellow broke it__
 --- @call
 # Now __@ti3 the bank can call__ all of it
 [left 40]
@@ -310,15 +311,15 @@ small Benihana Inc.'s Form 10-K/A, year ended March 28, 2004
 --- @fin
 strip done 6 @x3 1.23
 # The final ratio is __@ti5 not even close__
-columns h=360 max=450 $
-- (legend) gray Current assets, in thousands
+columns h=360 max=450000 $
+- (legend) gray Current assets
 - (legend) green Current liabilities
-- @fin The draft | 450 | 170
-- @x1 Corrected | ((@x1+0.5=black 430)) | ((@x2 350))
+- @fin The draft | 450000 | 170000
+- @x1 Corrected | ((@x1+0.5=black 430000)) | ((@x2 350000))
 eq @x3 $430,000 ÷ $350,000 = ((@x3+0.5 1.23))
 ```
 
-We left the loan for last on purpose, because its answer depends on all the others. [g1] The agreement says that $30,000 is due every June 30. [g2] It says [ti1] that the current ratio has to be at least 2.0. [g3] And if it isn't, the bank may call the whole loan, [g5] with no time to fix it. [g4] The draft has all of it in noncurrent. [first] So [ti2] start with the next payment. [i1] It's due within a year, so $30,000 is current, [i2] and for the moment, the other $120,000 isn't. [i3] Take the $430,000 of current assets, [i4] and divide by $230,000. [i5] That's 1.87. [i6] The bank wants 2.0. A promise like that is called a covenant, and Cub has broken it. The draft was hiding that. [call] Now [ti3] the bank can ask for everything. [y1] Did it waive that right for more than a year? No, it hasn't waived anything. [y2] Is there time to fix it, and will Cub probably do that? No again. [y3] So the whole loan is [y4] current. [ben] The restaurant company [ti4] Benihana got this wrong in 2004. [bn1] It had $18.5 million of bank debt in long-term liabilities. [bn2] It had broken a covenant, [bn3] and the bank's waiver didn't cover the year ahead. [bn4] So it filed its annual report again, with that debt in current. [fin] Back to Cub. [x1] Current assets are $430,000, [x2] and current liabilities are now $350,000. [x3] The ratio is really 1.23, [ti5] and the bank wanted 2.
+We left the loan for last on purpose, because its answer depends on all the others. [g1] The agreement says that $30,000 is due every June 30. [g2] It says [ti1] that the current ratio has to be at least 2.0. [g3] And if it isn't, the bank may call the whole loan, [g5] with no time to fix it. [g4] The draft has all of it in noncurrent. [first] So [ti2] start with the next payment. [i1] It's due within a year, so $30,000 is current, [i2] and for the moment, the other $120,000 isn't. [i3] Take the $430,000 of current assets, [i4] and divide by $230,000. [i5] That's 1.87. [i6] The bank wants 2.0. A promise like that is called [i6b] a covenant, and Cub has [i6c] broken it. The draft was hiding that. [call] Now [ti3] the bank can ask for everything. [y1] Did it waive that right for more than a year? No, it hasn't waived anything. [y2] Is there time to fix it, and will Cub probably do that? No again. [y3] So the whole loan is [y4] current. [ben] The restaurant company [ti4] Benihana got this wrong in 2004. [bn1] It had $18.5 million of bank debt in long-term liabilities. [bn2] It had broken a covenant, [bn3] and the bank's waiver didn't cover the year ahead. [bn4] So it filed its annual report again, with that debt in current. [fin] Back to Cub. [x1] Current assets are $430,000, [x2] and current liabilities are now $350,000. [x3] The ratio is really 1.23, [ti5] and the bank wanted 2.
 
 ## The finished balance sheet (finish)
 
@@ -337,7 +338,7 @@ statement Cub Co. ;; Assets |
 - @s5 (double) Total assets | ((@s5+0.3 $880,000))
 [right]
 statement Cub Co. ;; Liabilities and equity |
-- @li Accounts payable | $150,000
+- @li __@l0 Accounts payable__ | $150,000
 - @l1 __@l1+0.2 Customer credit balances__ | 10,000
 - @l1 Accrued liabilities | 40,000
 - @l2 __@l2+0.2 Bank loan__ | 150,000
@@ -353,6 +354,8 @@ chart h=520 x=0..6.6 y=0..3:1 xt="0 Draft, 1 Cash, 2 Customers, 3 Supplier, 4 Lo
 - @w1 dot green 0,2.65
 - @w4 dot green 6,1.23
 - @w2! ring 3,2.15 w=40 h=40
+- @w2b! note 3,2.52 ;; 2.15
+- @w5! ring 4.5,2.15 w=230 h=40
 - @w1b! note 0.5,2.66 ;; 2.65
 - @w4b! note 6.35,1.23 ;; 1.23
 --- @cmp
@@ -367,7 +370,7 @@ table Cub Co. | Draft | Finished
 text @m7 And __@m7+0.8 net income never changed__
 ```
 
-[as] Here's [ti1] the finished balance sheet. [s1] Current assets are $430,000. [s2] The locked cash [s3] and the lot have lines of their own, [s4] and property and equipment is what Cub really uses. [li] On the other side, [l1] the two customers are there, [l2] and so is the whole loan. [l3] Current liabilities are $350,000. [l4] And in equity, [l5] treasury stock is a minus. [s5] It balances again, [l6] at $880,000. [way] Now look at [ti2] how the ratio got there. [w1] It started at [w1b] 2.65. [w2] The cash and the two netted amounts brought it down a little at a time, [w3] but it was still above 2. [w4] Then came the loan, and it dropped to [w4b] 1.23. [cmp] If you only looked at total assets, [m1] you'd think that [m2] [ti3] nothing much happened. [m3] But working capital, which is current assets minus current liabilities, went from $280,000 [m4] to $80,000. [m5] The ratio went from 2.65 [m6] to 1.23. [m7] And net income never changed at all, so the income statement wouldn't have warned you.
+[as] Here's [ti1] the finished balance sheet. [s1] Current assets are $430,000. [s2] The locked cash, $50,000, [s3] and the lot, $90,000, have lines of their own, [s4] and property and equipment is the $310,000 that Cub really uses. [li] On the other side, [l0] accounts payable has Kodiak's whole bill, [l1] the two customers are there, [l2] and so is the whole loan. [l3] Current liabilities are $350,000. [l4] And in equity, [l5] treasury stock is a minus. [s5] It balances again, [l6] at $880,000. [way] Now look at [ti2] how the ratio got there. [w1] It started at [w1b] 2.65. [w2] The cash and the two netted amounts brought it down to [w2b] 2.15, [w3] and that was still above the 2.0 that the bank wants. [w5] The lot and the shares didn't move it, because neither one is current. [w4] Then came the loan, and it dropped to [w4b] 1.23. [cmp] If you only looked at total assets, [m1] you'd think that [m2] [ti3] nothing much happened. [m3] But working capital, which is current assets minus current liabilities, went from $280,000 [m4] to $80,000. [m5] The ratio went from 2.65 [m6] to 1.23. [m7] And net income never changed at all, so the income statement wouldn't have warned you.
 
 ## The whole thing on one screen (recap)
 
@@ -379,10 +382,10 @@ recap
 - @r3 :truck: Supplier's statement | @r3b Both amounts, __@r3b+0.3* not the net__
 - @r4 :trees: File on the lot | @r4b Waiting for a better price: __@r4b+0.3* an investment__
 - @r5 :chart-pie: Broker's statement | @r5b Own shares: __@r5b+0.3* a minus in equity__
-- @r6 :file-text: Loan agreement | @r6b __@r6b+0.3 Last__, with the ratio worked again
+- @r6 :file-text: Loan agreement | @r6b __@r6b+0.3 Last__, with __@r6c* the corrected ratio__
 ```
 
-Here it is on one screen. [r1] In the bank's letter, look for cash that's locked away for something noncurrent, [r1b] and take it out of current assets. [r2] In the aging, look for credit balances. [r2b] They're liabilities. [r3] With a supplier, [r3b] show what you owe and what you're owed, not the net. [r4] Read the file on the lot. [r4b] Land that's only waiting for a better price is an investment. [r5] The company's own shares [r5b] are a minus in equity. [r6] And do the loan last, [r6b] because you need the corrected ratio to know which side it's on. A draft that balances isn't finished. It's ready to be checked, [ti1] one line at a time.
+Here it is on one screen. [r1] In the bank's letter, look for cash that's locked away for something noncurrent, [r1b] and take it out of current assets. [r2] In the aging, look for credit balances. [r2b] They're liabilities. [r3] With a supplier, [r3b] show what you owe and what you're owed, not the net. [r4] Read the file on the lot. [r4b] Land that's only waiting for a better price is an investment. [r5] The company's own shares [r5b] are a minus in equity. [r6] And do the loan last, [r6b] because you need [r6c] the corrected ratio to know which side it's on. A draft that balances isn't finished. It's ready to be checked, [ti1] one line at a time.
 
 ## Where to go next (outro)
 

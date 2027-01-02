@@ -1176,6 +1176,8 @@ Under AICPA auditing standards, the auditor assesses inherent risk and control r
 
 **Example:** The auditor tests Bear Co.'s three-way match (purchase order, receiving report, and vendor invoice) on a sample of 50 purchases and finds no deviations. Control risk for the occurrence of purchases and existence of accounts payable is assessed as low, so the auditor vouches a smaller sample of recorded disbursements than it otherwise would.
 
+A smaller sample is a change in **extent**, and there are two other ways to do less. The auditor can change the **nature** of the work, such as by comparing monthly totals with an expectation rather than examining documents one by one, or its **timing**, such as by doing some of it in October rather than after year-end.
+
 Even with excellent controls, substantive procedures can be reduced but never eliminated for the relevant assertions of significant classes of transactions, account balances, and disclosures. The [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md) chapter shows how control risk fits into the audit risk model.
 
 <MultipleChoice id="MCQ-AUD-00501">
@@ -1194,6 +1196,18 @@ Honeycomb & Hollow LLP evaluates the design and implementation of Panda Industri
 Under AICPA auditing standards, the auditor assesses inherent risk and control risk separately. Tests of operating effectiveness can support control risk below the maximum; without them, control risk is at the maximum, so the risk of material misstatement equals inherent risk, here moderate, and substantive procedures are designed for that level. Evaluating design and implementation is part of every audit's risk assessment, but it does not by itself support a lower control risk.
 
 </MultipleChoice>
+
+### What a Failed Control Changes {/* #what-a-failed-control-changes */}
+
+A control can fail its test although every amount behind it was right. Suppose a manager at Panda Medical Inc. has to approve each credit for returned goods. The auditor tests 50 credits, and 4 have no approval. The deviation rate is 4 ÷ 50 = 8%, and the tolerable rate is 6%. All four credits were small, and their amounts were correct. That does not save the control: the test was about the approval, not the amount, and without the approval nobody may stop the next credit that is wrong.
+
+The auditor then has three things to do:
+
+1. **Raise control risk** to the maximum, or close to it, for the assertions that the control was meant to protect, and **expand the substantive procedures** to match.
+2. Or look for a **compensating control**, another control that does the same job, such as a controller's monthly review of every credit over a set amount. The auditor has to test that one too before relying on it.
+3. In either case, ask why the control failed, and evaluate the deviations as a possible **control deficiency**.
+
+A failed control does not by itself change the opinion on the financial statements. If the expanded procedures show that the amounts are not materially misstated, that opinion can still be unmodified.
 
 ---
 
@@ -1252,6 +1266,29 @@ table Price | Approved | Not approved
 ```
 
 </MultipleChoice>
+
+### Sizing a Dual-Purpose Sample {/* #sizing-a-dual-purpose-sample */}
+
+Because the sample has to be large enough for both objectives, its size is the **larger** of the two that the auditor would have used for separate tests, not their sum. The auditor then performs both tests on every item.
+
+**Example:** For Panda Medical Inc.'s sales invoices, the test of the credit approval needs 60 invoices. The test of the amounts needs 40, if control risk is low.
+
+- **Sample size:** the auditor selects 60 invoices, the larger number, and checks both the approval and the amount on all 60.
+- **Result of the control test:** 6 invoices have no approval. The deviation rate is 6 ÷ 60 = 10%, over the tolerable rate of 6%, so control risk goes to the maximum.
+- **New need for the details:** with control risk at the maximum, the test of the amounts needs 90 invoices.
+- **Additional invoices:** 90 - 60 = **30**, from the same population.
+
+The plan called for checking the amounts on only 40, but the auditor checked them on all 60, and all 60 count.
+
+```drawing
+id: FIG-AUD-01746
+# The invoices already checked still count
+text: With control risk at the maximum, the test of the amounts needs 90 invoices. The auditor has checked 60 already, so 30 more are needed.
+bridge h=340
+- (start) Needed now | 90
+- Checked already | -60
+- (total) Still to check | 30
+```
 
 ---
 

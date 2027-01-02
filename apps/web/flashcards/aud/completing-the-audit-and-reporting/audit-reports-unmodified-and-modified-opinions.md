@@ -143,7 +143,7 @@ Critical vs. key audit matters: when reported
 ???
 
 - **CAMs (issuer):** required for most issuer audits.
-- **KAMs (nonissuer):** only if the auditor is **engaged to report them**, or law or regulation requires it. They are the matters of **most significance** in the audit, chosen from those communicated to governance.
+- **KAMs (nonissuer):** only if the auditor is **engaged to report them**. They are the matters of **most significance** in the audit, chosen from those communicated to governance.
 
 ## cams-kams-modified-opinions
 title: CAMs and KAMs with modified opinions

@@ -36,7 +36,7 @@ stack @p1 max=53.6 The penalty for not reporting the account
 small United States v. Warner, federal appeals court in Chicago, 2015
 ```
 
-A tax return leaves you with two more jobs, and [ti1] neither one is on the return. [keep] First, you have to [keep2] keep the proof for what you deducted, or [why] you can lose the deduction. [rep] And if you have bank accounts in another country, you may have to [rep2] report them. Forget that, and it can [why2] cost far more. [ty] Look at the creator of [ti2] Beanie Babies, the little stuffed animals. [swiss] The creator hid money in [swiss2] a Swiss bank, [pled] and pleaded guilty to [pled2] tax evasion. [paid] The creator [paid2] paid the tax, and then a separate penalty. [t1] The tax was [t2] $5.6 million. [p1] And the penalty for not reporting the account was [p2] $53.6 million. That's [ti3] almost ten times the tax. [title] In this video, we'll see [proof] what proves a deduction, and [cohan] why you can't guess. We'll go through [papers] the papers, and see [shift] when the IRS has to do the proving. Then we'll see [fbar who] who reports an account, [where] where the report goes, and [miss bittner] what it costs to forget.
+A tax return leaves you with two more jobs, and [ti1] neither one is on the return. [keep] First, you have to [keep2] keep the proof for what you deducted, or [why] you can lose the deduction. [rep] And if you have bank accounts in another country, you may have to [rep2] report them. Forget that, and it can [why2] cost far more. [ty] Look at the creator of [ti2] Beanie Babies, the little stuffed animals. [swiss] The creator hid money in [swiss2] a Swiss bank, [pled] and pleaded guilty to [pled2] tax evasion. [paid] The creator [paid2] paid the tax, and then a separate penalty. [t1] The tax was [t2] $5.6 million. [p1] And the penalty for not reporting the account was [p2] $53.6 million. That's [ti3] almost ten times the tax, and we'll see where that number came from. [title] In this video, we'll see [proof] what proves a deduction, and [cohan] why you can't guess. We'll go through [papers] the papers, and see [shift] when the IRS has to do the proving. Then we'll see [fbar who] who reports an account, [where] where the report goes, and [miss bittner] what it costs to forget.
 
 ## The proof is up to you (proof)
 
@@ -78,7 +78,7 @@ text @est For these, __@est2=yellow* an estimate does not count__
 [left 38]
 image theater 1:1 w=480
 [right]
-big @coh __@coh2 George M. Cohan__
+big @coh __@coh2 George M. Cohan__, in the 1920s
 list plain
 - @c55 He deducted about __@c55b $55,000__ // of travel and entertaining
 - @c0 The tax board allowed __@c0b=yellow* nothing__
@@ -111,10 +111,19 @@ table The cost | The rule | A receipt?
 - @p1 Hotel, $64 | __@p1c Any amount__ for a room | @p1b __@p1b+0.2* Yes__
 - @p2 Taxi, $60 | Other costs, __@p2c under $75__ | @p2b __@p2b+0.2 No, but write it down__
 - @p3 Train, $75 | Other costs, __@p3c $75 or more__ | @p3b __@p3b+0.2* Yes__
---- @ch
-# She gives __@ti2 $250 in cash__ to a music school
+--- @cg
+# A gift of money needs __@tg something in writing__
 [left 38]
 image donation-jar 1:1 w=460
+[right]
+big @cg1 __@cg1b Any amount__, even $20
+list plain
+- @cg2 __@cg2b A bank record__, // such as a card statement
+- @cg3 Or __@cg3b a note from the charity__, // with its name, the date, and the amount
+--- @ch
+# Then she gives __@ti2 $250__ to a music school
+[left 38]
+image letter 1:1 w=460
 [right]
 big @ch1 At $250 or more, she needs // __@ch2* a letter from the charity__
 list plain
@@ -129,9 +138,10 @@ big @gu1 Property __@gu2 over $5,000__
 list plain
 - @gu3 The letter from the charity
 - @gu4 And, in most cases, // __@gu5* a qualified appraisal__
+- @gu6 Not for __@gu7 stock on an exchange__
 ```
 
-So when does Marta need [ti1] a receipt? [p1] For a hotel, she needs one for [p1c] any amount. Even for a $64 room, [p1b] yes. [p2] Her other travel costs have a line at $75. A $60 taxi is [p2c] under it, so [p2b] no receipt, but she still writes down when, where, and why. [p3] A train ticket for exactly $75 [p3c] is on the line, so [p3b] yes. [ch] Gifts to charity have their own line. Say she gives [ti2] $250 in cash to a music school that's a charity. [ch1] At $250 or more, she needs [ch2] a letter from the charity. [ch3] Her bank statement [ch4] isn't enough. [ch5] And she needs that letter [ch6] by the time she files, not two years later, when the IRS asks. [gu] What if she gives [ti3] an old guitar that's worth $8,000? [gu1] For property [gu2] over $5,000, [gu3] she needs the letter, [gu4] and in most cases, also [gu5] an appraisal by a qualified appraiser.
+So when does Marta need [ti1] a receipt? [p1] For a hotel, she needs one for [p1c] any amount. Even for a $64 room, [p1b] yes. [p2] Her other travel costs have a line at $75. A $60 taxi is [p2c] under it, so [p2b] no receipt, but she still writes down when, where, and why. [p3] A train ticket for exactly $75 [p3c] is on the line, so [p3b] yes. [cg] Gifts to charity have their own rules. [cg1] For money, [cg1b] any amount, even $20, [tg] she needs something in writing. [cg2] That can be [cg2b] a bank record, such as a card statement. [cg3] Or it can be [cg3b] a note from the charity, with its name, the date, and the amount. [ch] Then she gives [ti2] $250 to a music school that's a charity. [ch1] At $250 or more, she needs [ch2] a letter from the charity. [ch3] This time, her bank statement [ch4] isn't enough. [ch5] And she needs that letter [ch6] by the time she files, not two years later, when the IRS asks. [gu] What if she gives [ti3] an old guitar that's worth $8,000? [gu1] For property [gu2] over $5,000, [gu3] she needs the letter, [gu4] and in most cases, also [gu5] an appraisal by a qualified appraiser. [gu6] One exception is [gu7] stock that trades on an exchange, because the market already says what it's worth.
 
 ## When the IRS has to prove it (shift)
 
@@ -259,7 +269,7 @@ table | The FBAR | Form 8938
 - @m3 One instead of the other? | __@m3b=yellow* No__ | __@m3c=yellow* No__
 ```
 
-Now, where does it go? [ti1] Not in with her tax return. [g1] It's [g1b] FinCEN Form 114, [lap] and Marta files it [g2] [g2b] online, with FinCEN. [g3] That's the Financial Crimes Enforcement Network, [g3b] which is part of the Treasury. [dl] It covers one calendar year, and [ti2] it's due when her tax return is. [a15] That's [a15b] April 15 of the next year. [o15] If she misses that, she has until [o15b] October 15. [au] And that's [au2] automatic, so she doesn't even have to ask. [fm] Then there's [ti3] another form, and the exam likes to mix them up. Form 8938 is about foreign assets, too. [m1] But that one goes to [m1b] the IRS, with the return. [m2] And it starts [m2b] at higher amounts. [m3] So can she file one instead of the other? [m3b] [m3c] No. Some people need both.
+Now, where does it go? [ti1] Not in with her tax return. [g1] It's [g1b] FinCEN Form 114, [lap] and Marta files it [g2] [g2b] online, with FinCEN. [g3] That's the Financial Crimes Enforcement Network, [g3b] which is part of the Treasury. [dl] Each report covers one calendar year. Say these accounts are from Year 1. [ti2] The report is due when her tax return is. [a15] That's [a15b] April 15 of Year 2. [o15] If she misses that, she has until [o15b] October 15. [au] And that's [au2] automatic, so she doesn't even have to ask. [fm] Then there's [ti3] another form, and the exam likes to mix them up. Form 8938 is about foreign assets, too. [m1] But that one goes to [m1b] the IRS, with the return. [m2] And it starts [m2b] at higher amounts. [m3] So can she file one instead of the other? [m3b] [m3c] No. Some people need both.
 
 ## What it costs to forget (miss)
 

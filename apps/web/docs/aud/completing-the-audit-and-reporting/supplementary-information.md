@@ -70,6 +70,8 @@ The auditor does not audit RSI. Instead, the auditor applies **limited procedure
 
 These procedures are designed to catch information that is missing, inconsistent, or clearly not prepared according to the guidelines. They do not provide any assurance.
 
+**Example:** The GASB requires Panda County to present its general fund budget next to what it really spent. The schedule shows that roads cost \$8,600,000, against a budget of \$8,000,000. The auditor asks how the county prepared the schedule, compares the \$8,600,000 with the statements and with what it knows from the audit, and gets management's answers in writing. To cover the schedule, it does not check the amount against bills or test the controls over it, and it gives no opinion or assurance on it.
+
 <MultipleChoice id="MCQ-AUD-00985">
 
 Bear City presents management's discussion and analysis (MD&A), a budgetary comparison schedule, and a pension schedule as required supplementary information. Which of the following is one of the limited procedures the auditor applies to this information?
@@ -310,6 +312,17 @@ fork
 <Picture name="exhibits" />
 
 **Example:** Panda Industries, a private company, includes a consolidating schedule that breaks its results out by subsidiary. The auditor reconciles each column to the subsidiaries' trial balances used in the audit and the totals to the consolidated financial statements, inquires about the eliminations, and obtains written representations. The Supplementary Information section of the report states that the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
+
+**Example:** Panda County is a local government. Its basic statements show three small funds in one column, with a total of \$3,700,000, and the county engages the auditor to report on a combining statement that shows them one by one. Materiality for these funds is \$300,000. The auditor finds an error that the county will not correct:
+
+| Small funds | On the combining statement | In the records |
+|---|---:|---:|
+| Library | \$2,100,000 | \$1,600,000 |
+| Buses | 900,000 | 1,400,000 |
+| Parks | 700,000 | 700,000 |
+| **Total** | **\$3,700,000** | **\$3,700,000** |
+
+The basic statements show only the total, and the total is right, so the opinion on them does not change. But \$500,000 is in the wrong fund on the combining statement, and that is more than \$300,000. So the auditor modifies its opinion on the combining statement and describes the error.
 
 :::tip
 

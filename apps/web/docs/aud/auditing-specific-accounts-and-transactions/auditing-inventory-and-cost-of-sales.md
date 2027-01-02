@@ -330,6 +330,19 @@ Inventory is measured at the lower of cost and net realizable value, so the audi
 
 </MultipleChoice>
 
+#### Testing the Prices on the Inventory List {/* #testing-the-prices-on-the-inventory-list */}
+
+<Picture name="price-list" />
+
+After the count, the client puts a price on every line of the final inventory list. The auditor compares the prices of purchased goods with the suppliers' invoices, recalculates quantity times price on each line, adds up the list, and checks that the costing method is the same as last year's. The auditor picks the invoice that fits the method. Under FIFO, the goods still on hand are the ones bought last, so their cost comes from the latest invoices, working back until the invoices cover the quantity on hand.
+
+**Example.** Panda Components Co. uses FIFO and has 3,000 chips and 4,000 plastic cases on hand.
+
+- **Chips.** It bought 6,000 chips in June at \$3.50 and 5,000 in November at \$4.00. All 3,000 that are left come from November, so the \$4.00 on the list is right.
+- **Plastic cases.** The list has them at \$10.00, and the invoice says \$1.00. Somebody put the decimal point in the wrong place. Inventory is overstated by 4,000 × \$9.00 = **\$36,000**, and cost of sales is understated by as much.
+
+An error like this one is easy to find by sorting the list: a price that is ten times last year's, or a cost above the selling price, stands out.
+
 ### Fixed Overhead and Abnormal Capacity {/* #fixed-overhead-and-abnormal-capacity */}
 
 For manufactured goods, testing cost includes testing how fixed production overhead is assigned to units. GAAP allocates fixed overhead on the basis of the plant's **normal capacity**, the production expected over a number of periods under normal circumstances. When production is abnormally low, because of a strike, a long shutdown, or a collapse in demand, the fixed overhead per unit does not rise. The overhead left unallocated is expensed in the period it is incurred, rather than loaded into inventory as the cost of idle plant. In a period of abnormally high production, the rate per unit falls, so inventory is not carried above actual cost.
@@ -498,6 +511,36 @@ Because cost of sales equals beginning inventory plus purchases minus ending inv
 
 </MultipleChoice>
 
+#### What Gross Margin and Turnover Can Tell {/* #what-gross-margin-and-turnover-can-tell */}
+
+<Picture name="inventory-buildup" />
+
+**Gross margin** is what is left of each dollar of sales after the cost of what was sold. An error moves it in a direction that can be worked out from the formula for cost of sales:
+
+| The error, in a periodic system | Cost of sales | Gross margin |
+|---|---|---|
+| Ending inventory is too high | Too low | Too high |
+| Ending inventory is too low | Too high | Too low |
+| A purchase is left out, but the goods are counted | Too low | Too high |
+| A sale is left out, and the goods have left | No effect | Too low |
+
+**Example.** Panda Components Co. usually earns 30%. In December, with \$400,000 of sales, its books show 39%, although its prices and its suppliers have not changed. The plastic cases above explain it: with inventory \$36,000 too high, cost of sales is \$244,000 rather than \$280,000, and gross profit is \$156,000 rather than \$120,000.
+
+**Inventory turnover** is cost of sales divided by **average** inventory. It uses cost of sales, not sales, because inventory is carried at cost. Dividing 365 by the turnover gives the days that goods wait before they are sold.
+
+**Example.** Panda Components' cost of sales is \$3,200,000, and its inventory went from \$600,000 to \$1,000,000, an average of \$800,000. It sold its inventory 4 times, where it was 6 times last year, so goods now wait 91 days instead of 61. Inventory is growing faster than sales. That can mean old goods that need a write-down, or inventory that is overstated, so the auditor looks at the aging report and goes back to the count.
+
+```drawing
+id: FIG-AUD-01727
+# Goods wait a month longer than last year
+text: Two columns of days that goods wait before they are sold. Last year, with a turnover of 6 times, 61 days. This year, with a turnover of 4 times, 91 days.
+slide: aud/10.10/ratios/5
+columns h=380 max=105
+- gray Last year, // turnover of 6 | 61
+- green This year, // turnover of 4 | 91
+small Days that goods wait before they are sold
+```
+
 ### Opening Inventory in a First-Year Audit {/* #opening-inventory-in-a-first-year-audit */}
 
 Cost of sales depends on two inventory balances, not one. In a first-year audit, the auditor did not observe the count at the beginning of the year, yet an error in opening inventory flows straight into this year's cost of sales and net income. AICPA auditing standards (GAAS) require the auditor to obtain sufficient appropriate evidence about whether the opening balances contain misstatements that materially affect the current period's financial statements.
@@ -557,7 +600,7 @@ When the auditor cannot obtain sufficient appropriate evidence about opening inv
 
 ## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
-Finally, the auditor checks that the notes disclose the costing method, the major categories of inventory (raw materials, work in process, finished goods), significant write-downs, and any inventory **pledged as collateral**. Bear Co., for example, uses FIFO and reports \$2.1 million of raw materials, \$0.8 million of work in process, and \$3.5 million of finished goods. The auditor agrees these amounts to the final inventory listing and confirms that the note discloses the \$1.2 million of finished goods pledged under the company's revolving credit facility, which the bank confirmation also reported.
+Finally, the auditor checks that the notes disclose the costing method, the major categories of inventory (raw materials, work in process, finished goods), significant write-downs, and any inventory **pledged as collateral**. Bear Co., for example, uses FIFO and reports \$2.1 million of raw materials, \$0.8 million of work in process, and \$3.5 million of finished goods. The auditor agrees these amounts to the final inventory listing and confirms that the note discloses the \$1.2 million of finished goods pledged under the company's revolving credit facility, which the bank confirmation also reported. The pledged goods stay in inventory, because Bear still owns them. And the bank's confirmation does not take the place of the note, because the people who read the statements never see it. The pledge also does not move the goods to noncurrent assets, since Bear can go on selling them. If Bear refused to add a material pledge to its note, the statements would depart from GAAP, and the auditor would modify the opinion (see [Presentation and Disclosure](auditing-receivables-and-revenue.md#presentation-and-disclosure) for receivables, which also covers how to find a note that is missing).
 
 :::warning[Common Exam Trap]
 

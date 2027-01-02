@@ -80,6 +80,8 @@ stairs
 
 </RealExample>
 
+An ad can still be an offer when it is clear, definite, and leaves nothing to negotiate. In the 1890s, an English company advertised a smoke ball that was supposed to keep influenza away. It promised 100 pounds to anyone who used the ball three times a day for two weeks, as directed, and still caught influenza, and it said that it had put 1,000 pounds in the bank to show that it meant it. A woman used the ball as directed and caught influenza. In 1892, the [English Court of Appeal](https://en.wikisource.org/wiki/Carlill_v_Carbolic_Smoke_Ball_Company) held that the company had to pay her. The ad told people exactly what to do and what they would get, and the money in the bank made the promise sound serious. It was an offer of a **unilateral contract**, so she accepted it by doing what it asked, with no need to write to the company first.
+
 An offer ends in any of these ways:
 
 - **Revocation** by the offeror before acceptance. An offeror may generally revoke at any time, even after promising to keep the offer open, unless the offeree paid for that promise (an **option contract**) or the UCC's merchant firm offer rule applies. Once the offeree of a unilateral contract starts the requested performance, the offeror must give a reasonable time to finish.
@@ -122,6 +124,10 @@ timeline 0..31
 <Picture name="postbox" />
 
 Under the common law **mirror image rule**, an acceptance must match the offer exactly. A response that changes the terms is a **counteroffer**, which rejects the original offer. (The UCC relaxes this rule for sales of goods.)
+
+Two responses are neither an acceptance nor a counteroffer. An **inquiry** asks whether the offeror might consider other terms, without refusing the ones on the table, so the offer stays open. And **silence** generally is not acceptance, even when the offer says that it will be. Silence can count in a few cases, such as when the parties' earlier dealings make it reasonable to expect an offeree who does not want the deal to say so.
+
+> **Example:** Ava offers to play the guitar at Grizzly Inc.'s lodge on ten Saturdays for \$6,000. If Grizzly answers, "Yes, for \$5,000," it has made a counteroffer, and it can no longer accept Ava's offer. If it asks, "Would you ever play for \$5,000?", it has made an inquiry, and it may still accept at \$6,000. If it never answers, there is no contract, even if Ava wrote, "If I hear nothing from you, we have a deal."
 
 Under the **mailbox rule**, an acceptance sent by an authorized means is effective when it is **dispatched**, not when it arrives. Every other communication (offers, revocations, rejections, and counteroffers) is effective only when **received**.
 
@@ -176,10 +182,28 @@ small Each letter counts from the date highlighted.
 
 <Picture name="scale" />
 
-**Consideration** is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. Two things are **not** consideration:
+**Consideration** is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. Giving up something that one has a legal right to do counts as well. In 1869, an uncle promised his nephew \$5,000 if he would not drink, smoke, swear, or gamble until he was 21, and the nephew kept to it. In 1891, [New York's highest court](https://static.case.law/ny/124/html/0538-01.html) held that the promise was binding, even though keeping it was good for the nephew, because he had limited his freedom in exchange for it.
+
+<RealExample logos="nestle" title="Three wrappers that went into the trash">
+
+<Picture name="record" />
+
+What one side asks for does not have to be worth anything. In 1957, Nestle in Britain sold a pop record by mail for 1 shilling and 6 pence plus three wrappers from its chocolate bars. It threw the wrappers away. A music publisher, whose royalty depended on the price of the record, asked the courts whether the wrappers were part of that price. In 1959, [Britain's highest court](https://lawcarenigeria.com/?p=47209) said that they were. Nestle had asked for them, and that was enough.
+
+</RealExample>
+
+Two things are **not** consideration:
 
 - **Past consideration:** a promise to pay for something already done.
 - **A preexisting duty:** a promise to do what one is already obligated to do. Under common law, a modification that increases one party's price without any new duty for the other party is unenforceable. Under the UCC, a good-faith modification of a contract for the sale of goods needs no new consideration.
+
+An **illusory promise** gives nothing either, because it leaves the promisor free to do as it likes: "I will buy your widgets if I feel like it." A promise to buy everything that one needs from a seller (a **requirements contract**), or to sell everything that one makes to a buyer (an **output contract**), is not illusory, because the quantity is set by what the party needs or makes in good faith.
+
+> **Example:** Jack agrees to paint Lily's shop for \$10,000. Halfway through, he says that he will not finish for less than \$12,000, and Lily signs a note that promises the extra \$2,000. Jack cannot collect it, because he already had to finish the job. Putting the promise in writing proves that Lily made it, but not that she got anything for it. If Jack also paints the kitchen, which was not part of the job, that is new consideration, and he may collect.
+
+<Picture name="fishermen" />
+
+The same thing happened in 1900, when fishermen signed on in San Francisco for a season in Alaska at \$50 or \$60 each, plus two cents for each red salmon. At a remote harbor they stopped work and demanded \$100. Nobody could be found to replace them, so the company's man there agreed. The company later refused to pay the extra, and in 1902 a [federal appeals court](https://static.case.law/f/117/html/0099-01.html) sided with it. The fishermen had promised only the work that they were already bound to do.
 
 A promise can be enforced without consideration under **promissory estoppel**, when the promisor should expect the promisee to rely on it, the promisee does rely on it to their detriment, and injustice can be avoided only by enforcing it.
 
@@ -268,7 +292,17 @@ table Bear gives | What is new | Owes
 
 ### Capacity and Legality {/* #capacity-and-legality */}
 
-**Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter, that they actually receive. That value may be less than the contract price, and a minor who disaffirms owes nothing for necessaries not yet furnished. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
+**Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. The adult on the other side has no such choice. A minor who keeps the benefits of the contract for more than a reasonable time after reaching that age, or who says that the deal stands, **ratifies** it and can no longer cancel. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter, that they actually receive. That value may be less than the contract price, and a minor who disaffirms owes nothing for necessaries not yet furnished. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
+
+<RealExample logos="facebook" title="A boy, a game, and a saved card number">
+
+According to a lawsuit in California, a boy asked his mother in 2011 to let him spend \$20 on a Facebook game with her card. Facebook kept the card number, and he went on buying, thinking that he was spending only game money. The charges came to several hundred dollars. Facebook argued that children cannot undo purchases that they have already enjoyed. In 2012, a [federal court](https://static.case.law/f-supp-2d/905/html/0989-01.html) let the children's claim go on, and repeated an older court's warning: "One deals with infants at his peril." (In law, an infant is anyone under age.) It was an early ruling, and it did not decide who would win.
+
+</RealExample>
+
+<Picture name="guest-check" />
+
+Drinking alone is not enough to cancel a contract. The person has to have been too intoxicated to understand what the contract was, and most courts also ask whether the other party had reason to know it. In December 1952, two men talked over drinks in a restaurant in Virginia. On the back of a restaurant check, one of them wrote that he and his wife would sell their farm for \$50,000, and both of them signed. Later he said that it had been a joke. In 1954, [Virginia's highest court](https://static.case.law/va/196/html/0493-01.html) made them sell. He had understood what he was doing, and until the paper was signed, nothing that he said or did had told the buyer that he was joking. A court goes by what a person's words and acts reasonably mean, and not by a secret intention. The case also shows how little a signed writing needs, even for land.
 
 <MultipleChoice id="MCQ-REG-00124">
 
@@ -1042,7 +1076,27 @@ Many duties depend on **conditions**. A **condition precedent** must occur befor
 
 Under common law, a party who has **substantially performed** in good faith has met its obligation and may recover the contract price, minus damages for minor defects. A **material breach**, by contrast, excuses the other party from performing and gives it a claim for damages. For sales of goods, the UCC instead applies a **perfect tender** rule.
 
+> **Example:** Honey Entertainment hires Nick to repair an old carousel for \$30,000 and pays him \$20,000 along the way. He finishes on time, but by an honest mistake he uses another gold paint than the one in the contract, which costs \$1,200 to fix. He has substantially performed, so Honey still owes him \$30,000 - \$20,000 - \$1,200 = **\$8,800**. Had he left out half of the horses, that would have been a material breach, and Honey could have stopped paying and sued him.
+
+```drawing
+id: FIG-REG-01420
+# He still gets the price, less the harm
+text: A bridge from the $30,000 price, less the $20,000 that Honey Entertainment has already paid and $1,200 for the wrong paint, to the $8,800 that it still owes Nick.
+slide: reg/3.8/nearly/2
+bridge h=430 $
+- (start) The price | 30,000
+- Already paid | -20,000
+- The wrong paint | -1,200
+- (total) Still owed | 8,800
+```
+
+<Picture name="pipes" />
+
+What counts as the harm matters when a small slip would cost a fortune to undo. A builder finished a country house in New York for more than \$77,000. The contract called for one brand of pipe, and by an oversight some of the pipe was another brand of the same quality, most of it already inside the walls. The owner held back the last \$3,483.46. In 1921, [New York's highest court](https://static.case.law/ny/230/html/0239-01.html) ruled for the builder. When replacing the work would cost far more than the slip matters, the owner may take off only the **difference in value**, which here was close to nothing, and not the cost of tearing out the walls. That mercy is for a slip that is "unintentional and trivial", in the court's words, and not for a builder who cuts corners on purpose.
+
 An **anticipatory repudiation**, a clear statement before performance is due that a party will not perform, lets the other party treat the contract as breached and sue immediately.
+
+> **Example:** Joy hires Kit on April 1 to cook at her summer camp from June 1. On April 20, Kit writes, "I took another job, so I will not be there." Joy does not have to wait until June. She may hire another cook and sue Kit at once. Had Kit written only "I might be a little late," that would not have been a clear no, and if Joy had canceled because of it, she would have broken the contract herself.
 
 <MultipleChoice id="MCQ-REG-00134">
 
@@ -1109,7 +1163,16 @@ fork
 
 Courts apply these excuses narrowly. When Massachusetts barred restaurants from serving anyone inside in the spring of 2020, Caffe Nero had a lease in Boston that let it run a cafe there "and for no other purpose." In 2021, a [Massachusetts trial court](https://www.nutter.com/assets/htmldocuments/UMNV%20v.%20Caffe%20Nero.pdf) excused its rent for the time that the ban lasted. The same year, a [federal court in New York](https://law360.com/articles/1363241/attachments/0) held that Gap still owed rent for two stores in Manhattan. It had closed them for the pandemic, but from June it was allowed to hand orders to customers at the curb, so the lease still had a purpose. In 2023, a [Massachusetts appeals court](https://natlawreview.com/article/frustration-purpose-defense-still-frustrating-commercial-tenants) also turned down the excuse, for a tenant that was closed for three months of a ten-year lease.
 
+The test for impossibility is whether **anybody** could perform, not whether this party can. Suppose that Nick has not started on Honey's carousel yet:
+
+- **The carousel burns down**, or a new law bans the ride. Nobody can do the job, so the contract is discharged. The same is true if Nick dies and was chosen for his own skill.
+- **He is offered a better job** in another city, or his only helper quits. Somebody could still do the work, so he is not excused, and stopping would be a breach.
+- **The price of paint goes up**, and a job that he expected to cost him \$20,000 will cost \$23,000. That is an ordinary business risk, and it is his.
+- **A flood that nobody expected takes away the only bridge**, and bringing everything in by small boats would raise his cost to \$100,000. The work is possible, but it has become extremely and unreasonably expensive, so a court may excuse him for commercial impracticability.
+
 The agreement in an accord and satisfaction does not discharge the original obligation by itself. The **accord** (the promise to accept a substitute performance) only suspends the original obligation, and the **satisfaction** (carrying out that performance) discharges it. If the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A **novation** or other substituted contract is different: the new agreement itself replaces the old obligation at once.
+
+> **Example:** Honey owes Nick \$8,800 but is short of cash. On July 1, he agrees to take a small boat for the whole debt. That is the accord, and the \$8,800 is only waiting. When Honey delivers the boat on July 15, that is the satisfaction, and the debt is gone. If the boat never comes, Nick may sue for the \$8,800 or for the boat.
 
 <MultipleChoice id="MCQ-REG-00135">
 
@@ -1159,7 +1222,19 @@ Liquidated damages can be a large sum and still not be a penalty. A fan signed u
 
 </RealExample>
 
+<RealExample logos="tyson-foods" title="Tyson had to buy the company after all">
+
+Specific performance is rare, and a whole company can be unique enough for it. On January 1, 2001, Tyson agreed to buy IBP, the country's largest beef company, for \$30 a share. Both companies then had a bad winter, and Tyson called the deal off. In June, a [Delaware court](https://static.case.law/a2d/789/html/0014-01.html), applying New York's contract law, found that Tyson had no right to, and that "it was having buyer's regret." Money would have been hard to measure and would not have made up for the deal, so the court ordered Tyson to go through with it. Tyson [acquired IBP](https://www.sec.gov/Archives/edgar/data/100493/000010049301500040/form10k_92901.htm) that year.
+
+</RealExample>
+
 The injured party has a **duty to mitigate**: it must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided. **Punitive damages** are generally **not** available for breach of contract. They are possible only when the breach also involves a tort such as fraud.
+
+<RealExample logos="texaco" title="Three billion dollars to punish Texaco">
+
+Texaco was not sued for breaking a contract. In January 1984, Pennzoil had a deal to buy part of Getty Oil. Texaco offered more and got the company, and Pennzoil sued Texaco for getting Getty to break the deal. Knowingly getting somebody to break a contract is a **tort**, so punitive damages were possible. A Texas jury gave Pennzoil \$7.53 billion for its loss and \$3 billion to punish Texaco. In 1987, a [Texas appeals court](https://static.case.law/sw2d/729/html/0768-01.html) let the first amount stand and said that the second should be cut to \$1 billion.
+
+</RealExample>
 
 > **Example:** Polar Co. hires Cub Painting to paint its offices for \$20,000. Cub quits before starting, and Polar hires another painter at the going rate of \$26,000. Polar's compensatory damages are \$6,000, the extra cost of getting the performance it was promised. If Polar had turned down a \$22,000 bid and paid a pricier painter \$26,000, it could recover only \$2,000, because the other \$4,000 was a loss it could have avoided.
 
@@ -1211,6 +1286,34 @@ small The $10,000 of rent is out too: Cub had no reason to know of it.
 ```
 
 </MultipleChoice>
+
+### A Dining Hall With No Roof {/* #a-dining-hall-with-no-roof */}
+
+<Picture name="empty-hall" />
+
+Most damages questions are the same few steps, taken in order. In October, Joy hires Moe to build a dining hall at her summer camp for \$200,000. The contract says that it has to be ready by June 1, when the camp opens. In March, after Joy has paid him \$60,000, Moe leaves for a better job, and the hall has no roof. That is a material breach, so Joy may stop paying and sue.
+
+1. **Extra cost.** A new builder finishes the hall for \$170,000. Joy would have paid Moe another \$140,000, so her extra cost is \$170,000 - \$140,000 = \$30,000. The new builder's whole bill is not her loss.
+2. **Other losses, if foreseeable.** The hall is late, and Joy cancels the first week of camp, which would have earned \$15,000. Moe knew the opening date from the contract, so that counts. She also loses \$80,000 from a TV show that was going to film there. Moe did not know about the show when he signed, so that does not count. Telling him in January would not have changed this, because he had already agreed on his price.
+3. **Less what she could have avoided.** Another builder, just as good and just as fast, had offered to finish for \$160,000, and Joy had no good reason to turn that bid down. So \$10,000 comes off.
+
+Moe owes Joy \$30,000 + \$15,000 - \$10,000 = **\$35,000**.
+
+```drawing
+id: FIG-REG-01392
+# What Moe owes Joy, one step at a time
+text: A bridge from Joy's extra cost of $30,000, plus $15,000 for the lost week of camp, less $10,000 for the better bid that she turned down, to the $35,000 that Moe owes.
+slide: reg/3.9/mitigate/3
+bridge h=440 $
+- (start) Extra cost | 30,000
+- Lost week | +15,000
+- Better bid | -10,000
+- (total) Moe owes | 35,000
+```
+
+The same question works when the customer is the one who breaks the contract. Suppose that Joy cancels before Moe has done anything or been paid, and that the hall would have cost him \$175,000 to build. The promise would have left him \$200,000 - \$175,000 = \$25,000 better off, so that is what she owes him.
+
+The contract itself may set the amount. A clause that charges Moe \$1,000 for each day that he is late is probably reasonable, because nobody could say in October how much a late opening would cost. Eight days late would then cost him \$8,000, and Joy would not have to prove her loss. A clause that charged \$100,000 a day would be far more than she could lose, so it would be a **penalty**, and void.
 
 ---
 

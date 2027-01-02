@@ -325,6 +325,8 @@ Because the cause was known and bounded in time, Honeycomb & Hollow obtained all
 
 **Classification: operating deviation.** Automatic disabling backed by a daily check for failures would meet the 24-hour requirement if it worked. It stopped working for 18 days, and the monitoring meant to catch that failure did not operate either. The cause is systematic within the window: every termination in it failed, 18 of the year's 210 (8.6%). The root cause also raises questions for change management (CC8.1) and monitoring (CC7.2).
 
+The case also shows the limit of testing an automated control once. The connector does the same thing every time until something around it changes, and here the HR upgrade did. A single termination traced in December would have passed and said nothing about February, so one test speaks for the whole year only when changes were controlled all year (see [Testing Automated Controls](./evaluating-soc-2-controls.md#testing-automated-controls)).
+
 **Is the criterion met? No.** Four deviations in 25 far exceed what the sample can tolerate, and no other control would have removed access in time: production sign-in uses an authenticator app on the user's own phone, so collecting a laptop does not cut off access, and the quarterly access review came too late. Three privileged accounts were left active on a platform holding the financial data of 1,850 businesses. That no one used them is good fortune, not a control.
 
 **Report effect.** The result reads:
@@ -502,6 +504,10 @@ A deletion commitment is tested against its own words. If a service organization
 
 A service organization can design around this in several ways. It can state the commitment to match what it does, for example that data is deleted from production within 90 days and from backups when they expire, within 13 months, and describe that in its system description. It can encrypt each customer's data with that customer's own key and destroy the key at deletion, which leaves the backup copies unreadable (often called crypto-shredding). Or it can keep backups for a short enough time that they expire within the deadline. If none of these is in place and the commitment says every copy is deleted by the deadline, the control cannot meet the commitment even if every deletion script runs perfectly: a design deficiency for C1.2 and P4.3. A script that skipped one customer, as in Case 4, is a deviation; a script that was never meant to reach the backups is a gap in design.
 
+Destroying a key works only when the customer has a key of its own. If one key protects every customer's backups, the service organization cannot destroy it without losing the data of the customers who stayed, so the encryption does nothing for the one who left.
+
+To test a promise about "all systems," the service auditor lists every place where the data goes: the live databases, a standby copy that takes over if the first one fails, backups, files that someone exported, and other companies that received some of it. For each place it asks what deletes the data and by when. A place with no answer, or with a date past the deadline, is the finding, whether or not anyone ever restores an old copy.
+
 <Picture name="backup-ages-out" />
 
 **Example:** **Panda Industries** promises to delete a customer's data from all systems, backups included, within 90 days after the contract ends, and it keeps nightly backups for 35 days. The last backup holding the data expires 35 days after the production data is deleted, so Panda's deletion script must run by day 55. A script scheduled for day 90 would leave copies until day 125: a design deficiency, however reliably the script runs.
@@ -544,8 +550,8 @@ A deletion commitment is tested against its words. Bear promised erasure from al
 | Case | Category & Criteria | What the Evidence Showed | Classification & Report Effect |
 |---|---|---|---|
 | **Case 1: Processing Integrity** | PI1.2 (completeness of inputs) | Import check caught bad record counts cleanly, but no control detected a missing daily file | Design deficiency; test results show "no exceptions noted" on existing control, yet opinion on design (and Type 2 operation) is modified for PI1.2 |
-| **Case 2: Availability** | A1.2, A1.3 (backups and recovery testing) | One missed quarterly restore test exceeded tolerable rate, but another tested failover control met the recovery objective | Operating deviation reported in test results; unmodified opinion because another tested control satisfied the criterion in time |
-| **Case 3: Security** | CC6.2 (timely access removal) | Multiple late removals clustered during a staffing gap (systematic cause), with no compensating control | Operating deviation above tolerable rate; exception reported and opinion on operating effectiveness modified for CC6.2 even though no unauthorized access occurred |
+| **Case 2: Availability** | A1.3 (testing recovery) | One missed quarterly restore test exceeded tolerable rate, but the annual disaster recovery exercise, tested separately, restored every database in time | Operating deviation reported in test results; unmodified opinion because another tested control satisfied the criterion in time |
+| **Case 3: Security** | CC6.2 (timely access removal) | Late removals clustered in the 18 days after a system upgrade broke the connector (systematic cause), with no other control that removed access in time | Operating deviation above tolerable rate; exception reported and opinion on operating effectiveness modified for CC6.2 even though no unauthorized access occurred |
 | **Case 4: Confidentiality & Privacy** | C1.2, P4.3 (timely data disposal) | One isolated missed deletion in 40 contracts within tolerable rate; legal-hold records kept as allowed by policy are not deviations | Isolated operating deviation reported with unmodified opinion; failing to cover backup copies in a "delete from all systems" promise is a design deficiency |
 
 ---

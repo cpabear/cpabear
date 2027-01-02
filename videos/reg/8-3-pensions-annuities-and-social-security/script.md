@@ -47,7 +47,7 @@ text @l1 The share of people who pay tax on their benefits
 small Congressional Research Service, RL32552, 2019
 ```
 
-Retired people get money from [ti1] many places. [a] It can be a pension, [b] an account that they saved in, [c] or Social Security. Each one's taxed in its own way, [key] but they all start with one question. [key2] Was this money taxed before? [ida] The first monthly Social Security check went out [ti2] in 1940, [i0] to Ida May Fuller, a retired legal secretary [i1] in [i1b] Vermont. [i2] It was for [i2b] $22.54. [i3] And nobody paid income tax on those benefits [i3b] until 1984. [law] In 1983, a new law [ti3] drew a line. [ln1] It was at [ln2] $25,000 of income, [ln3] for somebody single. [ln4] Over that, [ln4b] some of the benefits are taxed. [ln5] And it has [ln5b] never gone up, even though pay and prices have. [l1] So the tax reaches [ti4] more and more people. [l2] The commission behind the idea expected [l2b] about 10% of them to pay. [l3] By 2019, a report said it was [l3b] about half. [title] In this video, we'll use [once] our question on a pension and a Roth, [ann] split up an annuity, and [live] see what happens if somebody lives longer than expected. Then we'll find [prov] the number that decides Social Security, and [tax less] how much of it is taxed. We'll also see [early] what it costs to take money out too soon, and [all] add up a whole year.
+Retired people get money from [ti1] many places. [a] It can be a pension, [b] an account that they saved in, [c] or Social Security. Each one's taxed in its own way, [key] but they all start with one question. [key2] Was this money taxed before? [ida] The first monthly Social Security check went out [ti2] in 1940, [i0] to Ida May Fuller, a retired legal secretary [i1] in [i1b] Vermont. [i2] It was for [i2b] $22.54. [i3] And nobody paid income tax on those benefits [i3b] until 1984. [law] In 1983, a new law [ti3] drew a line. [ln1] It was at [ln2] $25,000 of income, [ln3] for somebody single. [ln4] Over that, [ln4b] some of the benefits are taxed. [ln5] And it has [ln5b] never gone up, even though pay and prices have. [l1] So the tax reaches [ti4] more and more people. [l2] In 1983, the commission behind the idea expected [l2b] about 10% of the people who get benefits to pay tax on them. [l3] By 2019, a report to Congress said that it was [l3b] about half. [title] In this video, we'll use [once] our question on a pension and a Roth, [ann] split up an annuity, and [live] see what happens if somebody lives longer than expected. Then we'll find [prov] the number that decides Social Security, and [tax less] how much of it is taxed. We'll also see [early] what it costs to take money out too soon, and [all] add up a whole year.
 
 ## The one question (once)
 
@@ -56,7 +56,7 @@ Retired people get money from [ti1] many places. [a] It can be a pension, [b] an
 [left 38]
 image vera 1:1 w=480 | @ve Vera
 [right]
-table Vera's year |
+table Vera's year, at 68 |
 - @a Pension | $24,000
 - @b 401(k) | 10,000
 - @c Roth IRA | 6,000
@@ -126,8 +126,8 @@ An annuity has both kinds of money, too. [an] When Vera retired, she gave an ins
 
 ```screen
 # What if she lives __@ti1 longer__?
-chart h=470 x=0..24 y=0..100000:25000 $ xt="0 Start, 12 Year 12, 20 Year 20, 24 Year 24"
-- @ln line green 0,100000 20,0 at=11,78000 dur=2 ;; Her own money, still to come back
+chart h=470 x=0..24 y=0..100000:25000 $ xt="0 Start, 12 Year 12, 20 Year 20"
+- @ln line green 0,100000 20,0 at=11,78000 dur=2 ;; $5,000 less to come back, every year
 - @z (ring@z2) dot green 20,0 at=20.5,22000 ;; All of it is back
 text @aft After year 20, __@aft2=yellow* all $8,000 is income__, every year
 --- @dy
@@ -245,11 +245,24 @@ table From a traditional IRA |
 - @k2 10% more, before age 59½ | ((@k2b $3,000))
 --- @ex
 # Some reasons __@ti2 stop the 10%__
-table Where the money is | Reasons that work
-- @x1 Any of them | Death, disability, __@x1b medical bills over // 7.5% of AGI__, or equal payments for life
-- @x2 Only an IRA | __@x2b College__, a first home, or health // insurance while out of work
-- @x3 Only a plan at work | Leaving that job __@x3b in or after the year // you turn 55__, or a court order in a divorce
-text @x4 The exam likes to __@x4b=yellow* mix up the last two__
+[left 38]
+image hospital 1:1 w=460
+[right]
+big @x1 From any retirement account
+list plain
+- @x1a The owner __@x1a2 dies, or has a disability__
+- @x1b Big __@x1b2 medical bills__: // over 7.5% of adjusted gross income
+- @x1c __@x1c2 Equal payments__, for life
+--- @lst
+# Two lists to __@ti5=yellow keep apart__
+buckets h=200
+- @x2 ![piggybank] Only from an IRA
+  - @x2a College
+  - @x2b A first home, up to $10,000
+  - @x2c Health insurance, while out of work
+- @x3 ![office] Only from a plan at work
+  - @x3a Leaving that job __@x3b* in or after // the year you turn 55__
+  - @x3c A court order in a divorce
 --- @sw
 # What if the money is for __@ti3 college__?
 buckets h=210
@@ -263,13 +276,13 @@ text @y5 The reason only __@y5b takes away the 10%__
 --- @ro
 # Or he can __@ti4 put it back__
 timeline 0..90 pad=110
-- @ro 0 w=300 Kai takes it out
+- @ro 0 w=300 Day 0 ;; He takes it out
 - @rr 60 w=380 __@rr2* Day 60__ ;; The last day to move it
 - @rs span green 0..60 A rollover: no tax, and no 10%
 text @rt It has to go into __@rt2 another retirement account__
 ```
 
-So far, everybody was old enough. [ka] But Kai's [ti1] only 40, and he takes $30,000 out of a traditional IRA to buy a boat. [k1] All of it is [k1b] income. [k2] And because he isn't 59 and a half yet, there's 10% more, which is [k2b] $3,000. [ex] Some reasons [ti2] stop the 10%. [x1] A few work for any account, such as disability, or [x1b] medical bills over 7.5% of AGI. [x2] Some work only for an IRA, such as [x2b] college, a first home, or health insurance while you're out of work. [x3] And some work only for a plan at your job. The big one is leaving that job [x3b] in or after the year you turn 55. [x4] The exam likes to [x4b] mix up those last two. [sw] So what if Kai needs the $30,000 for [ti3] college? [y1] If it comes from his IRA, [y2] there's [y2b] no 10%. [y3] But if it comes from a 401(k), [y4] he owes [y4b] the $3,000. And both times, it's still income. [y5] The right reason only [y5b] takes away the 10%. [ro] There's one more way out. He can [ti4] put it back. [rr] If he moves the money within [rr2] 60 days [rt] into [rt2] another retirement account, that's a rollover, [rs] and there's no tax at all.
+So far, everybody was old enough. [ka] But Kai's [ti1] only 40, and he takes $30,000 out of a traditional IRA to buy a boat. [k1] All of it is [k1b] income. [k2] And because he isn't 59 and a half yet, there's 10% more, which is [k2b] $3,000. [ex] Some reasons [ti2] stop the 10%. [x1] These work for any retirement account. [x1a] The owner [x1a2] dies, or has a disability. [x1b] There are big [x1b2] medical bills, over 7.5% of adjusted gross income. [x1c] Or the money's paid out in [x1c2] equal payments, for life. [lst] Then there are two lists to [ti5] keep apart. [x2] Some reasons work only for an IRA. [x2a] That's college, [x2b] a first home, up to $10,000, [x2c] and health insurance while you're out of work. [x3] Others work only for a plan from your job. [x3a] The big one is leaving that job [x3b] in or after the year you turn 55. [x3c] The other is a court order in a divorce. [sw] So what if Kai needs the $30,000 for [ti3] college? [y1] If it comes from his IRA, [y2] there's [y2b] no 10%. [y3] But if it comes from a 401(k), [y4] he owes [y4b] the $3,000. And both times, it's still income. [y5] The right reason only [y5b] takes away the 10%. [ro] There's one more way out. Kai might change his mind about the boat, and then he can [ti4] put the money back. [rr] He has [rr2] 60 days to do it. [rt] And it has to go into [rt2] another retirement account. [rs] That's called a rollover. There's no tax on it, and no 10%.
 
 ## Vera's whole year (all)
 

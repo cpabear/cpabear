@@ -267,6 +267,17 @@ svg w=760 h=700
 <text x="90" y="643" font-weight="500">The balance sheet</text><text x="90" y="691">An unmodified opinion</text>
 ```
 
+**Example.** Kodiak Outfitters Inc. hires its first auditor in March of Year 1. The auditor counts the ending inventory on December 31, but it cannot get evidence about the opening inventory. Suppose that the opening inventory is \$500,000 too high:
+
+| Year 1 | In the books | It should be |
+|---|---:|---:|
+| Opening inventory | \$11,000,000 | \$10,500,000 |
+| Purchases | 38,000,000 | 38,000,000 |
+| Less: ending inventory | (12,000,000) | (12,000,000) |
+| **Cost of goods sold** | **\$37,000,000** | **\$36,500,000** |
+
+Cost of goods sold is \$500,000 too high, so income before taxes is \$500,000 too low. But retained earnings were \$500,000 too high on January 1, before taxes, and the year's income takes the same amount back out. By December 31, they are right again. That is why a problem in opening inventory can reach the statements that cover the whole year and leave the ending balance sheet alone.
+
 What is not allowed is a **piecemeal opinion**. When the auditor expresses an adverse opinion or disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on a single statement or on specific elements, accounts, or items of the statements. Such an opinion would contradict, and appear to outweigh, the overall conclusion. The first-year example above is different: there the auditor issues separate opinions on separate statements, and no opinion covers the statements as a whole.
 
 <MultipleChoice id="MCQ-AUD-00872">
@@ -322,18 +333,31 @@ table | Sloth's request | One by one
 
 Sometimes the engagement itself covers less than a complete set of financial statements. A buyer may want only an audited balance sheet, or a licensor only an audited schedule of the royalties it is owed. AICPA auditing standards (GAAS) also govern audits of a **single financial statement** or of a **specific element, account, or item** of a financial statement. Such an engagement is not a scope limitation. If the auditor's access to the records is not limited and it performs every procedure it considers necessary, reporting on the balance sheet alone is simply a narrower reporting objective, and the opinion on that statement can be unmodified. Materiality is set for the statement or element being reported on, which is usually lower than materiality for the complete set, so an audit of one account often calls for more work on that account than the audit of the complete set did.
 
-The harder case is an element of statements that received an adverse opinion or a disclaimer. The piecemeal rule above bars an unmodified opinion on any part of the statements in the same report. In a **separate** report, the auditor may still express an unmodified opinion on a specific element, but only if no law or regulation prohibits it, the report is not published together with the report containing the adverse opinion or disclaimer, and the element is not a major portion of the complete set. A single financial statement is always treated as a major portion, so an unmodified opinion on, say, the balance sheet is not allowed even in a separate report.
+**Example.** Kodiak Outfitters Inc. pays rent on one store as a percentage of the store's sales, and the landlord wants those sales audited. For the complete set of statements, the auditor set materiality at \$200,000, which is 5% of income before taxes of \$4,000,000. For the store's sales, it uses 2% of \$1,200,000, or \$24,000. Now suppose that \$40,000 of orders picked up at the store were left out of its sales. In the audit of the complete set, that is not material. In the audit of the store's sales, it is. So the auditor has to look for much smaller misstatements, and it tests many more of the store's sales.
 
-**Example.** Honeycomb & Hollow LLP disclaims an opinion on the complete financial statements of Bear Co., a nonissuer. Bear's licensor asks for an audited schedule of the royalties Bear owes it, a small item in Bear's statements. The firm may audit the schedule and express an unmodified opinion on it in a separate report that is not published with the disclaimer. It may not issue a separate unmodified opinion on Bear's income statement.
+```drawing
+id: FIG-AUD-01738
+# A smaller audit looks for smaller mistakes
+text: Two bars on one scale. Materiality for the complete set of statements is $200,000, which is 5% of income before taxes of $4,000,000. Materiality for the sales of one store is $24,000, which is 2% of its sales of $1,200,000.
+slide: aud/14.6/mat
+stack max=200000 The complete set of statements
+- gray 200000 $200,000 ;; 5% of income before taxes of $4,000,000
+stack max=200000 The sales of one store
+- green 24000 __$24,000__ ;; 2% of its sales of $1,200,000
+```
+
+The harder case is an element of statements that received an adverse opinion or a disclaimer. The piecemeal rule above bars an unmodified opinion on any part of the statements in the same report. In a **separate** report, the auditor may still express an unmodified opinion on a specific element, but only if the report is not published together with the report containing the adverse opinion or disclaimer, the element is not a major portion of the complete set, and the element is not, and is not based on, stockholders' equity or net income. A bonus figured on net income fails the last test, since net income depends on nearly every account. A single financial statement is always treated as a major portion, so an unmodified opinion on, say, the balance sheet is not allowed even in a separate report.
+
+**Example.** Honeycomb & Hollow LLP disclaims an opinion on the complete financial statements of Bear Co., a nonissuer. Bear's licensor asks for an audited schedule of the royalties Bear owes it on its sales, a small item in Bear's statements. The firm may audit the schedule and express an unmodified opinion on it in a separate report that is not published with the disclaimer. It may not issue a separate unmodified opinion on Bear's income statement.
 
 ```drawing
 id: FIG-AUD-00357
 # After a disclaimer, can a separate report on one part be unmodified? (AICPA)
-text: Three questions under AICPA auditing standards (GAAS) about a separate report on one part of Bear's statements. If a law or regulation prohibits the opinion, if it is published together with the disclaimer, or if the part is a major portion of the statements, as a single statement always is, an unmodified opinion is not allowed. If the three answers are no, as for the royalty schedule, it is allowed.
+text: Three questions under AICPA auditing standards (GAAS) about a separate report on one part of Bear's statements. If it is published together with the disclaimer, if the part is a major portion of the statements, as a single statement always is, or if the part is based on net income or equity, as a bonus on profit is, an unmodified opinion is not allowed. If the three answers are no, as for the royalty schedule, it is allowed.
 fork
-- Does a law or regulation prohibit it? | Yes > Not allowed
 - Is it published with the disclaimer? | Yes > Not allowed
 - Is it a major portion of the statements? | Yes > Not allowed, as for the income statement
+- Is it based on net income or equity? | Yes > Not allowed, as for a bonus on profit
 - (end) Allowed, as for the royalty schedule
 ```
 
@@ -371,18 +395,18 @@ table | Limited objective | Scope limitation
 
 <MultipleChoice id="MCQ-AUD-00875">
 
-After an adverse opinion on Sloth Security's financial statements, the auditor separately audits accounts receivable, which are 7% of total assets, and finds no misstatements. No law prohibits a report on them, and it would not be published with the adverse opinion. Which of the following may the auditor issue?
+After an adverse opinion on Sloth Security's financial statements, the auditor separately audits accounts receivable, which are 7% of total assets, and finds no misstatements. A report on them would not be published with the adverse opinion. Which of the following may the auditor issue?
 
 - An unmodified opinion on the balance sheet, in a separate report
   > A single financial statement is treated as a major portion of the complete set. After an adverse opinion on the complete set, an unmodified opinion on the balance sheet is not allowed, even in a separate report.
 - [o] An unmodified opinion on the receivables, in a separate report
-  > The receivables are a specific element that is not a major portion of the statements, no law or regulation prohibits the opinion, and the report will not be published with the adverse opinion. All three conditions are met.
+  > The receivables are not a major portion of the statements and are not based on equity or net income, and the report will not be published with the adverse opinion. All three conditions are met.
 - An unmodified opinion on the receivables, in the existing report
   > An opinion on a specific element in the report that contains the adverse opinion would be a piecemeal opinion, which would contradict the overall conclusion and appear to outweigh it.
 - No opinion on the receivables, in any report, after an adverse opinion
   > An adverse opinion on the complete set does not rule out every later opinion on its parts. A separate report on a specific element is allowed when the conditions are met.
 
-After an adverse opinion or a disclaimer on the complete set, the same report may not include an unmodified opinion on any part of the statements. In a separate report, the auditor may express an unmodified opinion on a specific element only if no law or regulation prohibits it, the report is not published together with the report containing the adverse opinion, and the element is not a major portion of the complete set. Sloth's receivables, at 7% of total assets, are not a major portion, and the other two conditions are met. A single financial statement, such as the balance sheet, is always treated as a major portion, so it cannot receive an unmodified opinion even in a separate report.
+After an adverse opinion or a disclaimer on the complete set, the same report may not include an unmodified opinion on any part of the statements. In a separate report, the auditor may express an unmodified opinion on a specific element only if the report is not published together with the report containing the adverse opinion, the element is not a major portion of the complete set, and the element is not, and is not based on, stockholders' equity or net income. Sloth's receivables, at 7% of total assets, are not a major portion, and the other two conditions are met. A single financial statement, such as the balance sheet, is always treated as a major portion, so it cannot receive an unmodified opinion even in a separate report.
 
 </MultipleChoice>
 
@@ -546,7 +570,7 @@ Several reporting situations have their own chapters. Comparative financial stat
 | **General requirements (SEJEC)** | Professional **s**kepticism, **e**thics/independence, professional **j**udgment, sufficient appropriate **e**vidence, and **c**ompliance with standards |
 | **Forming the opinion** | Weigh sufficiency/appropriateness of evidence, uncorrected misstatements, qualitative accounting practices and bias, framework compliance, overall fair presentation, final analytical review, and completion matters |
 | **Different opinions vs. piecemeal opinions** | Separate opinions on separate statements (e.g., unmodified on balance sheet, qualified/disclaimer on income statement when opening inventory is unverified) are allowed; a **piecemeal opinion** alongside an adverse opinion or disclaimer in the same report is prohibited |
-| **Single statement or element** | Narrower objective, not a scope limitation; after an adverse opinion or disclaimer, a separate unmodified opinion on an element is allowed only if not prohibited by law, not published together, and not a major portion (a single statement is always a major portion) |
+| **Single statement or element** | Narrower objective, not a scope limitation; after an adverse opinion or disclaimer, a separate unmodified opinion on an element is allowed only if not published together, not a major portion (a single statement is always a major portion), and not based on equity or net income |
 | **Group audits (nonissuers)** | Risk-based approach with component performance materiality below group performance materiality; either involve a **component auditor** as part of the engagement team (no report reference) or divide responsibility by making reference to a **referred-to auditor** (not named unless it consents and its report is presented) |
 | **Group audits (issuers)** | Lead auditor must verify its own participation is sufficient (weighing risks and importance); dividing responsibility names the referred-to auditor, refers to its report, and states the magnitude audited |
 

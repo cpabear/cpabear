@@ -5,319 +5,296 @@ subtitle: Moving assets into and out of a C corporation, and picking the right y
 bear: scale
 voice: Tegan
 spoken: shine
-strip: Property in | Lease vs. buy | Property out | Timing tools
-links: Tax Planning for C Corporations: the chapter, practice questions, and a simulation
+strip: Property in | Rent it instead | Property out | The right year
+links: Tax Planning for C Corporations: the chapter, its practice questions, and a simulation
 ---
 
-## Moving property across the corporate wall, and timing (hook)
+## Clara's list for November (hook)
 
 ```screen
-# Moving property through a C corp __@ti1 can cost thousands__
-[left 38]
-image handover 1:1 w=460
+# A corporation and its owner are __@ti1* two taxpayers__
+[left 42]
+image owner-and-company-bridge 4:3 w=560
 [right]
-big @op Two walls surround a C corporation
+big @op Property can move // __@op1 from one to the other__
 list plain
-- @in __@inb* Property in__ can lock up gains // or step down losses
-- @ou __@oub* Property out__ triggers double tax // or erases a loss
-- @tm Smart __@tmb* timing__ puts deductions // in higher-value years
---- @three
-# Three planning fronts after formation
-cards h=200
-- @c1 ![assets] __@c1b Property in__ ;; Section 351, loss step-down, and leasing
-- @c2 ![rental] __@c2b Property out__ ;; Appreciated double tax vs. selling loss assets
-- @c3 ![tax-return] __@c3b Year-end timing__ ;; Bonuses, charity, methods, and capital losses
---- @warn
-# Why C corps treat gains and losses __@ti2 unevenly__
-buckets h=170
-- @w1 ![wall] __@w1b Appreciated property__
-  - @w2 Trapped in a __@w2b* double-tax__ system
-  - @w3 21% corporate tax plus dividend tax
-- @w4 ![bills] __@w4b Depreciated property__
-  - @w5 Losses __@w5b=yellow* blocked or erased__ on transfers
-  - @w6 Must sell to an __@w6b unrelated buyer__ to deduct
+- @op2 When it does, // __@op3=yellow somebody may owe tax__
+- @op4 And __@op5 the right year__ matters, too
+--- @cla
+# Clara owns all of __@cl1 Kodiak Corp.__
+[left 38]
+image kayak-shop 1:1 w=460
+[right]
+big @cl2 It makes __@cl3 kayaks__
+small @cl4 Her list for November 2026:
+list plain
+- @p1 She has __@p1b a machine__ to put in
+- @p2 She has __@p2b a lot__ that it could use
+- @p3 She wants __@p3b a cabin__ that it owns
+- @p4 And there are __@p4b bonuses and gifts__ to pay
 ```
 
-Forming a C corporation is only day one. Afterward, [ti1] moving property across the corporate wall can cost thousands. [op] [in] Moving [inb] property in can lock up gains or step down built-in losses. [ou] Taking [oub] property out triggers double tax on gains and wipes out losses completely. [tm] And year-end [tmb] timing shifts income and deductions into higher-value years. [three] We'll cover three fronts: [c1] [c1b] property in or leasing instead, [c2] [c2b] property out, [c3] and [c3b] timing tools. [warn] Notice why C corporations treat gains and losses [ti2] unevenly. [w1] [w1b] Appreciated property [w2] sits behind a [w2b] double-tax wall: [w3] 21% inside plus dividend tax on exit. [w4] [w4b] Depreciated property hits the opposite trap: [w5] losses are [w5b] blocked or erased, [w6] so you must sell to an [w6b] unrelated buyer to deduct them. [title] We'll follow Clara and Kodiak Corp. through [propin] loss contributions, [lease] leasing instead of contributing, [propout] property distributions, [bonuses] bonuses and [bunch] charitable bunching, [methods] accounting levers, and [caploss] capital loss timing.
+A corporation and its owner are [ti1] two separate taxpayers. [op] So when property moves [op1] from one to the other, [op2] [op3] somebody may owe tax. This is planning for a C corporation that's already up and running. [op4] It's also about picking [op5] the right year for a deduction. [cla] Clara owns all of [cl1] Kodiak Corp. [cl2] It makes [cl3] kayaks. [cl4] It's November 2026, and she has a list. [p1] She has [p1b] a machine that she wants to put into the company. [p2] She has [p2b] a lot next door that it could use. [p3] She'd like [p3b] a cabin that the company owns. [p4] And there are [p4b] bonuses and gifts to pay. [title] In this video, we'll find a cheaper way to do each one. We'll look at property that goes in [propin] at a loss, [lease] property that should stay outside, [propout] and property that comes out. Then we'll pick the right year for [bonuses] bonuses, [charity] for gifts to charity, [tools] and for a few other things.
 
-## Contributing property after formation (propin)
+## A machine that lost value (propin)
 
 ```screen
 strip 1
-# Section 351 still requires __@ti1 80% control__ after formation
-[left 40]
-image section-351-control 6:5 w=480
-[right]
-big @s1 Clara owns 100% of Kodiak Corp.
-list plain
-- @s2 Transferors must hold __@s2b* 80% control__ right after
-- @s3 Clara owns 100%, clearing __@s3b Section 351__ alone
-- @s4 A minority owner alone triggers a __@s4b=yellow taxable sale__
---- @loss
-# Contributing loss property triggers __@ti2 anti-loss-duplication__
+# The machine is worth __@lo1 less than she paid__
 [left 38]
-image factory-machine 1:1 w=450
+image machine-setup 1:1 w=440
 [right]
-big @lo Clara contributes depreciated equipment
+table Clara's machine | Amount
+- @l1 Her basis | ((@l1b=black $150,000))
+- @l2 What it is worth | (110,000)
+- (total) @l3 Her loss | ((@l3b $40,000))
+--- @in
+# If she puts it in, there is __@in1=yellow* no loss to deduct__
+[left 38]
+image paid-in-shares 1:1 w=460
+[right]
+big @in2 Section 351: // property in, stock out
 list plain
-- @l1 Adjusted basis: __@l1b $120,000__
-- @l2 Fair market value: __@l2b $80,000__ ($40,000 built-in loss)
-- @l3 Clara recognizes __@l3b=yellow* $0 loss__ under Section 351
+- @in3 She holds __@in4 80% or more__ afterward
+- @in5 So there is __@in6 no gain__ on the way in
+- @in7 And __@in8=yellow no loss__, either
 --- @step
-# Default rule: corporate basis __@ti3 steps down__
-stack max=120000 Clara's new stock basis (substituted)
-- @b1 gray 120000 $120,000 ;; __@b1b Keeps the $40,000 loss__ in her stock
-stack max=120000 Kodiak Corp.'s equipment basis (default)
-- @b2 green 80000 $80,000 ;; __@b2b* Stepped down to fair market value__
-- @b3 (hatch) 40000 $40,000 ;; __@b3b=yellow Removed__ to stop double loss
-text @b4 Sold for $75,000: Kodiak Corp.'s loss is only __@b4b $5,000__
+# The loss is there __@st0 once, not twice__
+stack max=150000 The basis of her new stock
+- @b1 gray 150000 __@b1b $150,000__ ;; The $40,000 loss is still in here
+stack max=150000 Kodiak Corp.'s basis in the machine
+- @b2 green 110000 __@b2b* $110,000__ ;; What it is worth
+- @b3 (hatch) 40000 __@b3b=yellow $40,000__ ;; Cut off
+small @b4 Or they can both elect to cut the stock's basis instead
 --- @best
-strip done 1 @x3 Sell to stranger
-# Do not sell to Kodiak Corp.: watch __@ti4 Section 267__
-[left 38]
-image signing-no 1:1 w=440
-[right]
-list plain
-- @x1 Joint election: cut __@x1b stock basis__ to $80,000 so Kodiak Corp. keeps $120,000
-- @x2 Selling loss property to a >50%-owned corp: __@x2b=yellow* disallowed__
-- @x3 __@x3b* Better move__: sell to a stranger, deduct __@x3c $40,000__, contribute cash
-small @x4 Under $1 million capital: take new __@x4b Section 1244__ shares so a later loss stays ordinary
+strip done 1 @x3 Sell it first
+# The better way is to __@x0 sell it to a stranger__
+buckets h=190
+- @x1 ![pocket-to-pocket] Sell it to Kodiak Corp.
+  - @x1b She owns __@x1c more than half__
+  - @x2 __@x2b=yellow* No loss__ for her
+- @x3 ![handshake] Sell it to a stranger
+  - @x4 __@x4b* $40,000 of loss__, this year
+  - @x5 She puts in __@x5b $110,000 of cash__
 ```
 
-Start with moving property into an existing C corporation. [s1] Clara owns 100% of Kodiak Corp. [s2] Section 351 applies after formation too, so transferors need [ti1] [s2b] 80% control right after. [s3] Clara clears [s3b] Section 351 alone, [s4] whereas a minority owner alone faces a [s4b] taxable exchange. [loss] Clara contributes [lo] depreciated equipment: [l1] [l1b] $120,000 basis, [l2] [l2b] $80,000 fair market value, a $40,000 built-in loss. [l3] Under Section 351, she recognizes [l3b] zero loss. [step] To prevent deducting the same loss twice, [ti2] anti-loss-duplication applies. [b1] Clara's stock keeps her $120,000 basis, [b1b] holding the loss once. [b2] By default, Kodiak's equipment basis [ti3] [b2b] steps down to $80,000, [b3] [b3b] removing the $40,000 loss. [b4] Sold for $75,000, Kodiak's loss is only [b4b] $5,000. [best] [x1] Together, they can elect to cut Clara's [x1b] stock basis to $80,000 so Kodiak keeps $120,000. Want the deduction today? Don't sell to Kodiak: because Clara owns over 50%, [ti4] Section 267 [x2] [x2b] disallows it. [x3] The [x3b] better move is selling to a stranger, deducting [x3c] $40,000 now, and contributing the cash. [x4] Under $1 million capital, take new [x4b] Section 1244 shares for cash so a later loss stays ordinary.
+Start with the machine. [l1] Clara's basis in it is [l1b] $150,000, [l2] and it's worth only $110,000. [lo1] So it's worth less than she paid, [l3] and there's [l3b] a $40,000 loss in it. Kodiak could use that machine. [in] But if she puts it in, she gets [in1] no loss to deduct. That's because of [in2] Section 351. [in3] It applies when the people who put property in hold [in4] at least 80% of the stock right after, and Clara holds all of it. [in5] So there's [in6] no tax on a gain, [in7] and there's [in8] no deduction for a loss, either. [step] The $40,000 is still there, but the law wants it deducted [st0] once, not twice. [b1] Clara's new stock takes her old basis, [b1b] $150,000, so the loss is waiting in her stock. [b2] Kodiak's basis in the machine is cut down to [b2b] $110,000, which is what it's worth. [b3] The other [b3b] $40,000 is gone for the company. [b4] They can also elect to do it the other way around, and cut her stock's basis instead. [best] But maybe she wants the loss now. [x0] Then somebody else has to buy the machine. [x1] It can't be Kodiak. [x1b] She owns [x1c] more than half of it, and a loss on a sale between the two [x2] is [x2b] disallowed. [x3] So she sells it to a stranger, for what it's worth. [x4] She takes [x4b] the $40,000 loss this year, [x5] and she puts in [x5b] the $110,000 of cash.
 
-## Leasing property instead of contributing (lease)
+## A lot that will grow (lease)
 
 ```screen
 strip 2
-# Why lock an __@ti1 appreciating building__ in a C corp?
+# This lot will __@ap1 go up in value__
 [left 38]
-image office 1:1 w=450
+image parking-lot 1:1 w=460
 [right]
-big @ap Clara owns a building worth $300,000
+big @ap Her basis in the lot is // __@ap2 $100,000__
 list plain
-- @a1 Her adjusted basis is __@a1b $180,000__
-- @a2 Contributing gives Kodiak Corp. a __@a2b $180,000__ basis
-- @a3 Every future dollar of growth faces __@a3b=yellow* double tax__
+- @ap3 One day, it may sell for __@ap4 $400,000__
+- @ap5 That's __@ap6* a $300,000 gain__
+- @ap7 Who should own it __@ap8 by then__?
+--- @two
+# Inside the company, the gain is __@tw0=yellow* taxed twice__
+table The same $300,000 gain | Kodiak Corp. owns it | Clara owns it
+- @t1 The company's tax, 21% | ((@t1b=black $63,000)) | @t1c $0
+- @t2 Clara's tax, 20% | ((@t2b=black 47,400)) | @t3 60,000
+- (total) @t4 All the tax | ((@t5 $110,400)) | ((@t6 $60,000))
+small @t7 Without the 3.8% tax on investment income. Her 47,400 is 20% of the $237,000 left for a dividend.
 --- @rent
-# Better plan: keep the building and __@ti2 lease it__
-svg h=265
-<building x="560" y="0" width="460" height="240" />
-<g><text x="790" y="138" text-anchor="middle" font-weight="500">Kodiak Corp.</text><text class="ax" x="790" y="186" text-anchor="middle">Deducts $36,000 rent</text></g>
-<g data-at="r1"><icon name="user-round" x="120" y="84" size="68" /><text x="120" y="200" text-anchor="middle" font-weight="500">Clara (or LLC)</text><text class="ax" x="120" y="242" text-anchor="middle">Owns building</text></g>
-<g data-at="r2"><icon name="landmark" x="1460" y="84" size="68" /><text x="1460" y="200" text-anchor="middle" font-weight="500">Tax saved</text><text class="ax" x="1460" y="242" text-anchor="middle">$7,560 at 21%</text></g>
-<road y="124" from="530" to="190" around="360" data-at="r1" class="green" />
-<g data-at="r1"><icon name="banknote" x="360" y="90" size="60" class="green" /><text class="ax" x="360" y="200" text-anchor="middle">$36,000/yr rent</text></g>
-<road y="124" from="1050" to="1390" around="1220" data-at="r2" />
-<g data-at="r2"><icon name="receipt-text" x="1220" y="90" size="60" /><text class="ax" x="1220" y="200" text-anchor="middle">21% deduction</text></g>
-text @r3 Rent pulls cash out __@r3b* taxed once__, with no FICA or SE tax
---- @exit
-strip done 2 @ex2 One tax on exit
-# On exit, leasing __@ti3 skips the corporate tax__
-[left 38]
-image keys 1:1 w=440
-[right]
-big @ex Suppose the building grows to $500,000
+# So she keeps the lot, and __@re0* rents it out__
+svg h=370
+<picture name="brown-portrait" x="130" y="190" width="210" height="220" />
+<text x="130" y="350" text-anchor="middle" font-weight="500">Clara</text>
+<picture name="kayak-mold" x="1430" y="190" width="270" height="240" />
+<text x="1430" y="350" text-anchor="middle" font-weight="500">Kodiak Corp.</text>
+<arrow x="290" y="90" width="960" class="gray" data-at="r1" text="The company may use her lot" />
+<g transform="translate(1540 0) scale(-1 1)"><arrow x="290" y="210" width="960" class="green" data-at="r2" /></g>
+<text x="770" y="262" text-anchor="middle" data-at="r2" hl="r2b">Rent: $30,000 a year</text>
 list plain
-- @ex1 Clara sells personally: __@ex1b* one level of tax__
-- @ex2 No 21% corporate tax and no __@ex2b dividend__ layer
-- @ex3 Keep rent at __@ex3b=yellow fair market value__, or excess is a dividend
+- @r3 The company deducts it, and saves __@r3b $6,300 a year__
+--- @fair
+strip done 2 @ex4 One tax at the end
+# The rent has to be __@fa0=yellow* a fair price__
+[left 38]
+image scale 1:1 w=430
+[right]
+list plain
+- @ex1 Fair rent is __@ex1b deducted__
+- @ex2 A dividend is __@ex2b=yellow not__
+- @ex3 Rent above a fair price // __@ex3b=yellow* counts as a dividend__
 ```
 
-What about appreciated real estate? [ap] Clara owns an [ti1] appreciating building worth $300,000 [a1] with a [a1b] $180,000 basis. [a2] Contributing it gives Kodiak her [a2b] $180,000 basis, [a3] locking all growth inside [a3b] double tax. [rent] Instead, keep the building personally or in an LLC and [ti2] lease it to Kodiak at market rent, say $36,000 a year. [r1] Kodiak deducts $36,000 of rent instead of a nondeductible dividend, [r2] saving $7,560 at 21%. [r3] Clara reports rental income offset by depreciation, pulling cash out [r3b] taxed once with no FICA or SE tax. [exit] On exit, [ex] if the building hits $500,000, [ex1] Clara sells personally with [ex1b] one tax layer, [ex2] [ti3] skipping corporate tax and [ex2b] dividends. [ex3] Keep rent at [ex3b] fair market value, or excess rent becomes a constructive dividend.
+Next, the lot. [ap] Clara's basis in it is [ap2] $100,000, and it's going to [ap1] go up in value. [ap3] Say that one day it sells for [ap4] $400,000. [ap5] That's [ap6] a $300,000 gain. [ap7] So who should own it [ap8] by then? [two] If Kodiak owns it, [tw0] that gain is taxed twice. [t1] First, the company pays 21%, and that's [t1b] $63,000. [t2] The rest, $237,000, goes to Clara as a dividend. Say she pays 20% on that, or [t2b] $47,400. [t4] All together, it's [t5] $110,400. [t1c] If Clara owns the lot herself, the company pays nothing. [t3] She pays 20% of the gain, once, [t6] and that's $60,000. [t7] To keep it simple, we've left out the extra tax on investment income. [rent] So she shouldn't put the lot in. She keeps it, and she [re0] rents it out. [r1] Kodiak gets to use the lot, [r2] and it pays her rent, say [r2b] $30,000 a year. She reports that as income. [r3] And Kodiak deducts it, which saves [r3b] $6,300 of tax a year. [fair] But the rent has to be [fa0] a fair price. Why? [ex1] The company can deduct [ex1b] fair rent, [ex2] and it [ex2b] can't deduct a dividend. [ex3] So if it pays her too much, the extra [ex3b] counts as a dividend. [ex4] And when she sells the lot one day, there's just one tax.
 
-## Distributing property out of the corp (propout)
+## Taking property out (propout)
 
 ```screen
 strip 3
-# Distributing appreciated property __@ti1 taxes it twice__
-[left 38]
-image deed 1:1 w=440
+# What if the company __@ca0 gives Clara the cabin__?
+[left 42]
+image cabin 1:1 w=500
 [right]
-big @ap Kodiak Corp. distributes land to Clara
-list plain
-- @d1 Fair market value: __@d1b $300,000__
-- @d2 Kodiak Corp.'s adjusted basis: __@d2b $180,000__
-- @d3 Kodiak Corp. has ample __@d3b E&P__
+table Kodiak Corp.'s cabin | Amount
+- @c1 What it is worth | ((@c1b=black $250,000))
+- @c2 Its basis | (90,000)
+- (total) @c3 Gain inside it | ((@c3b $160,000))
 --- @dbl
-# The combined bill on that land: __@ti2 $96,600__
-bridge h=300 max=110000 $
-- @t1 (start) Kodiak Corp.: 21% × $120,000 gain | ((@tv1 25,200))
-- @t2 Clara: 23.8% × $300,000 dividend | ((@tv2 +71,400))
-- @t3 (total) Combined tax | ((@tv3 96,600))
-text @t4 Clara takes a __@t4b $300,000__ basis, with zero cash changing hands
+# The company is taxed __@db2 as if it sold the cabin__
+bridge h=290 max=95000 $
+- @d1 (start) The company: 21% of $160,000 | ((@d1b 33600))
+- @d2 Clara: 20% of $250,000 | ((@d2b +50000))
+- @d3 (total) All the tax | ((@d3b 83600))
+small @ep The dividend: what it's worth, up to the company's __@ep1 earnings and profits__
+text @db0 __@db0=yellow* Taxed twice__, and __@d4b* nobody got any cash__ to pay it
 --- @dep
-# Depreciated property: __@ti3 sell first__, then pay cash
-columns h=320 max=70000 $
-- (legend) gray Distribute equipment directly
-- (legend) green Sell to stranger, distribute $40,000 cash
-- @p1 Corporate loss deducted | ((@pv1=black 0)) | ((@pv2 60000))
-- @p2 Corporate tax saved (21%) | ((@pv3=black 0)) | ((@pv4 12600))
-small @p3 Equipment basis $100,000, fair market value $40,000; Clara's dividend is __@p3b $40,000__ either way
+# What about a machine worth __@de0 less than its basis__?
+text An old machine: its basis is __@k1 $80,000__, and it's worth __@k2 $30,000__
+table The company can | Give it to Clara | Sell it first
+- @e1 Its loss | ((@e1b=black $0)) | @e4 ((@e4b $50,000))
+- @e2 Tax saved, at 21% | $0 | @e5 ((@e5b $10,500))
+- @e3 What Clara gets | The machine | @e6 $30,000 of cash
+text @e7 Given to her, the loss is __@e8=yellow* gone for good__
 --- @mir
-strip done 3 @m2 Sell loss first
-# The mirror rule for __@ti4 property going out__
-[left 38]
-image scale 1:1 w=440
-[right]
-list plain
-- @m1 __@m1b Appreciated property__: avoid distributing unless a capital loss offsets the gain
-- @m2 __@m2b* Depreciated property__: never distribute directly; loss vanishes forever
-- @m3 Always __@m3b* sell at the corporate level__ first, then distribute cash
+strip done 3 @m3 Sell losses first
+# Gains count on the way out, and __@mi0=yellow losses don't__
+buckets h=190
+- @m1 ![trend] A gain
+  - @m1b Going out, it __@m1c is taxed__
+  - @m1d So __@m1e* leave it in__
+- @m2 ![share-drop] A loss
+  - @m2b Going out, it __@m2c=yellow isn't deducted__
+  - @m2d So __@m2e* sell it__
 ```
 
-Now move property out of the corporation. [ap] Kodiak Corp. distributes land [d1] worth [d1b] $300,000 [d2] with a [d2b] $180,000 basis [d3] and ample [d3b] E&P. Distributing appreciated property [ti1] taxes it twice. [dbl] [t1] First, Kodiak is taxed as if it sold the land: 21% of $120,000 is [tv1] $25,200. [t2] Second, Clara reports a $300,000 dividend at 23.8%, or [tv2] $71,400. [t3] Total tax: [ti2] [tv3] $96,600. [t4] Clara gets a [t4b] $300,000 basis, with zero cash changing hands. [dep] Now try depreciated equipment: [p3] $100,000 basis, worth $40,000. Distribute it directly, and Kodiak deducts [pv1] zero loss, [pv3] saving zero tax, while Clara takes a $40,000 basis and the $60,000 loss disappears forever. Instead, [ti3] sell first to an unrelated buyer for $40,000 and distribute the cash. [p1] Kodiak deducts [pv2] $60,000, [p2] saving [pv4] $12,600 at 21%, while Clara gets the same [p3b] $40,000 dividend. [mir] Remember the mirror rule for [ti4] property going out: [m1] avoid distributing [m1b] appreciated property unless an expiring capital loss absorbs the gain, [m2] and never distribute [m2b] depreciated property directly. [m3] [m3b] Sell at the corporate level first.
+Now the other direction. Kodiak owns a cabin by a lake, and Clara wants it. [ca0] Can the company just give it to her? [c1] The cabin is worth [c1b] $250,000, [c2] and the company's basis is $90,000. [c3] So there's [c3b] $160,000 of gain inside. [dbl] When a corporation hands property to its owner, it's taxed [db2] as if it had sold it. [d1] So Kodiak owes 21% of that gain, or [d1b] $33,600. [d2] And Clara has a dividend. [ep] It's everything that the cabin is worth, as long as the company has that much in [ep1] earnings and profits. At 20%, that's [d2b] $50,000. [db0] It's taxed twice. [d3] Together, they pay [d3b] $83,600, and [d4b] nobody got any cash to pay it with. [dep] What if the property is worth [de0] less than its basis? Say that Kodiak has an old machine. Its basis is [k1] $80,000, and it's worth [k2] $30,000. [e1] If the company gives it to Clara, its loss is [e1b] zero. The law doesn't allow one, [e2] so there's no tax saved. [e3] Clara gets the machine, and her basis is only what it's worth. [e7] So the loss is [e8] gone for good. [e4] If the company sells it to a stranger first, it deducts [e4b] $50,000. [e5] That saves [e5b] $10,500. [e6] And Clara can still have the $30,000, in cash. [mir] So gains count on the way out, and [mi0] losses don't. [m1] If property has a gain inside, [m1b] the gain [m1c] is taxed on the way out. [m1d] So [m1e] leave it in, if you can. [m2] If property has a loss inside, [m2b] the loss [m2c] isn't deducted on the way out. [m2d] [m3] So [m2e] sell it, and pay out the cash.
 
-## Year-end bonuses and charitable gifts (bonuses)
+## Bonuses: which year? (bonuses)
 
 ```screen
 strip 4
-# Accrual-method bonuses: the __@ti1 2½-month rule__
+# When does the company __@ti0 deduct a bonus__?
 [left 38]
-image calendar 1:1 w=440
+image pay-stubs 1:1 w=440
 [right]
-big @bn Fixed and accrued on December 31, 2026
+big @bo Kodiak Corp. uses // __@bo1 the accrual method__
 list plain
-- @b1 Paid by __@b1b* March 15, 2027__: deductible in 2026
-- @b2 Paid __@b2b=yellow after March 15__: waits until 2027
-- @b3 Owed to a __@b3b=yellow* >50% owner__: Section 267 defers until paid
+- @bo2 It deducts __@bo3 what it owes__
+- @bo4 So the amount has to be // __@bo5 fixed by December 31__
+--- @tes
+# Then a bonus has to __@te0 pass two tests__
+fork
+- @f2 Does the worker own half of it or less? | No > In the year it's paid
+- @f3 Is it paid by March 15, 2027? | No > In 2027
+- @f4 (end) Deducted in 2026
 --- @btab
-# Four bonuses accrued on __@ti2 December 31, 2026__
-table Recipient (cash-method) | Amount | Paid in 2027 | Deduct in
-- @r1 Unrelated staff | $80,000 | March 10 | @d1 __@d1b* 2026__
-- @r2 30% shareholder-manager | 50,000 | March 1 | @d2 __@d2b* 2026__
-- @r3 Clara (60% owner-president) | ((@rv3 40,000)) | February 1 | @d3 __@d3b=yellow* 2027__
-- @r4 Unrelated staff | ((@rv4 30,000)) | April 1 | @d4 __@d4b=yellow* 2027__
-text @r5 Deduct __@r5b $130,000__ in 2026; __@r5c $70,000__ waits until 2027
---- @ch
-# Charitable gifts: __@ti3 April 15__ and a __@ti4 1% floor__
-[left 40]
-image charitable-floor-lanes 4:3 w=470
-[right]
-big @ch1 Accrual-method C corporations
-list plain
-- @ch2 Board-authorized gift paid by __@ch2b* April 15__: deduct in 2026
-- @ch3 Starting 2026: deductible only __@ch3b* above 1%__ up to __@ch3c 10%__ of modified taxable income
+# Three bonuses, all __@tj0 owed on December 31__
+table Who gets it | Amount | Paid | Deducted in
+- @r1 The people in the shop | @r1a $90,000 | @r1b March 5, 2027 | __@r1c* 2026__
+- @r2 The people in the office | @r2a 35,000 | @r2b March 25, 2027 | __@r2c=yellow* 2027__
+- @r3 Clara | @r3a 60,000 | @r3b February 1, 2027 | __@r3c=yellow* 2027__
+text @r4 In 2026: __@r4b $90,000__. In 2027: __@r4c $95,000__.
+text @r5 To count in 2026, Clara's has to be __@r5b* paid by December 31__
 ```
 
-Now switch to year-end timing for an accrual, calendar-year C corporation. [bn] Start with bonuses fixed on December 31, 2026. [b1] Under the [ti1] two-and-a-half-month rule, bonuses to unrelated employees paid by [b1b] March 15, 2027 are deducted in 2026. [b2] Pay [b2b] after March 15, and the deduction waits until 2027. [b3] And under Section 267, a bonus owed to a [b3b] more-than-50% cash-method owner waits until paid, even if paid in January. [btab] Test four bonuses accrued [ti2] December 31, 2026. [r1] $80,000 to unrelated staff, paid March 10: [d1] [d1b] 2026. [r2] $50,000 to a 30% manager, paid March 1: not over 50%, so [d2] [d2b] 2026. [r3] [rv3] $40,000 to Clara, a 60% owner, paid February 1: Section 267 pushes it to [d3] [d3b] 2027. [r4] [rv4] $30,000 to staff paid April 1: past March 15, so [d4] [d4b] 2027. [r5] That's [r5b] $130,000 in 2026 and [r5c] $70,000 waiting. [ch] Next, charity. [ch1] Don't confuse the bonus date with charity: [ch2] a board-authorized gift counts for 2026 if paid by [ti3] [ch2b] April 15, the 15th day of the fourth month. [ch3] Starting in 2026, corporate gifts face a [ti4] [ch3b] 1% floor alongside the [ch3c] 10% cap.
+Now for the end of the year. Which year does Kodiak [ti0] deduct a bonus in? [bo] It uses [bo1] the accrual method, [bo2] so it usually deducts [bo3] what it owes, even before it pays. [bo4] So first, the amount of the bonus has to be [bo5] fixed by December 31. [tes] Then it has to [te0] pass two tests. [f2] Does the worker own half of the company or less? [f3] And is it paid within two and a half months, which means by March 15? If it passes both, [f4] Kodiak deducts it in 2026. [btab] Let's try three of them, [tj0] all owed on December 31. [r1] The people in the shop get [r1a] $90,000, [r1b] and it's paid on March 5. That's in time, [r1c] so it's a 2026 deduction. [r2] The people in the office get [r2a] $35,000, [r2b] paid on March 25. That's too late, [r2c] so it waits until 2027. [r3] And Clara gets [r3a] $60,000, [r3b] paid on February 1. That's in time, but she owns more than half. So Kodiak deducts it when she reports it, [r3c] and that's 2027. [r4] So it deducts [r4b] $90,000 in 2026, [r4c] and the other $95,000 in 2027. [r5] And if Clara's bonus should count in 2026, she has to get [r5b] the money by December 31.
 
-## Bunching charity over the 1% floor (bunch)
+## Gifts to charity: every other year (charity)
 
 ```screen
-# Bunching $80,000 into one year saves __@ti1 $4,200__
-stack max=80000 Giving $40,000 each year ($20,000 floor twice)
-- @s1 (hatch) 40000 $40,000 ;; __@s1b=yellow Lost under 1% floor__
-- @s2 gray 40000 $40,000 ;; Deducted over 2 years
-stack max=80000 Giving all $80,000 in 2026 ($20,000 floor once)
-- @s3 (hatch) 20000 $20,000 ;; __@s3b Floor paid once__
-- @s4 green 60000 $60,000 ;; __@s4b* Deducted in 2026__
-eq @s5 Extra $20,000 deduction × 21% | @s6 = ((@sv6 **$4,200 saved**))
---- @fl
-# Amounts below 1% are usually __@ti2=yellow lost forever__
+# From 2026, gifts to charity have __@ch0* a floor and a cap__
+text @c0 Kodiak Corp. has __@c0b $3 million__ of taxable income a year
+svg h=400
+<rect x="0" y="60" width="1560" height="86" fill="var(--track)" />
+<rect x="0" y="60" width="156" height="86" fill="var(--ahead)" data-at="c1" />
+<rect x="156" y="60" width="1000" height="86" fill="var(--tint)" data-at="c3" />
+<line x1="156" y1="40" x2="156" y2="166" stroke="var(--text)" stroke-width="4" data-at="c1" />
+<line x1="1156" y1="40" x2="1156" y2="166" stroke="var(--text)" stroke-width="4" data-at="c2" />
+<text x="0" y="222" data-at="c1" hl="c1b">Floor: 1%</text>
+<text x="0" y="268" class="ax" data-at="c1">$30,000</text>
+<text x="1156" y="222" text-anchor="middle" data-at="c2" hl="c2b">Cap: 10%</text>
+<text x="1156" y="268" text-anchor="middle" class="ax" data-at="c2">$300,000</text>
+<text x="656" y="118" text-anchor="middle" data-at="c3" hl="c3b">Deducted</text>
+<text x="1358" y="118" text-anchor="middle" data-at="c5" hl="c5b">Carried forward</text>
+<text x="0" y="372" data-at="c4" hl="c4b">Under the floor: usually lost for good</text>
+--- @bun
+# One big gift pays for __@bu0* the floor only once__
+table $100,000 over two years | $50,000 a year | $100,000 in one year
+- @s1 Under the floor | @s1a ((@s1b=black $60,000)) | @s3 ((@s3b=black $30,000))
+- @s2 Deducted | @s2a ((@s2b=black 40,000)) | @s4 ((@s4b 70,000))
+eq @s5 $30,000 | @s5b × 21% | @s6 = ((@s6b $6,300 saved))
+--- @apr
+# A gift has __@ap0 a month longer__ than a bonus
 [left 38]
-image donation-jar 1:1 w=440
+image weigh-dates 4:3 w=500
 [right]
-big @f1 On $2,000,000 of modified taxable income
 list plain
-- @f2 Floor is __@f2b $20,000__ (1%); cap is __@f2c $200,000__ (10%)
-- @f3 Excess over 10% carries forward __@f3b 5 years__
-- @f4 Under-floor amounts carry forward __@f4b=yellow* only__ if the 10% cap was exceeded
+- @a1 The board approves it // by __@a1b December 31, 2026__
+- @a2 The company pays // by __@a2b* April 15, 2027__
+- @a3 It can be __@a3b deducted in 2026__
+small @a4 For a company on the accrual method
 ```
 
-Watch how bunching beats that 1% floor. With $2,000,000 of modified taxable income each year, Kodiak's floor is $20,000. Giving $40,000 in 2026 and $40,000 in 2027 loses $20,000 twice: [s1] [s1b] $40,000 disappears under the floor, [s2] deducting just $40,000 total. Bunch all $80,000 into 2026: [s3] pay the [s3b] $20,000 floor once, [s4] and deduct [s4b] $60,000. [s5] That extra $20,000 times 21% [s6] saves [ti1] [sv6] $4,200. [fl] Why can't Kodiak carry forward the lost $20,000? [f1] On $2,000,000 of income, [f2] the floor is [f2b] $20,000 and the cap is [f2c] $200,000. [f3] Gifts above 10% carry forward [f3b] five years. [f4] Amounts below 1% carry forward [f4b] only from a year that also exceeded the 10% cap; otherwise they are [ti2] lost forever.
+Kodiak also gives to charity. Starting in 2026, a corporation's gifts have [ch0] a floor and a cap. [c0] Say that it has [c0b] $3 million of taxable income a year. [c1] The floor is [c1b] 1% of that, or $30,000. [c2] The cap is [c2b] 10%, or $300,000. [c3] It [c3b] deducts what's in between. [c4] What's under the floor is [c4b] usually lost for good. [c5] And what's over the cap is [c5b] carried forward, for up to five years. Now, that floor comes off every single year. [bun] So say that Kodiak wants to give $100,000 over two years. [s1] [s1a] If it gives $50,000 each year, it loses $30,000 twice. That's [s1b] $60,000, [s2] [s2a] and it deducts only [s2b] $40,000. [s3] What if it gives all of it in one year? [bu0] Then it pays for the floor only once, [s3b] $30,000, [s4] and it deducts [s4b] $70,000. [s5] That's $30,000 more, [s5b] and at 21%, [s6] it saves [s6b] $6,300. [apr] The date to know here is [ap0] a month later than the one for bonuses. [a1] If the board approves a gift [a1b] by December 31, [a2] and the company pays it [a2b] by April 15, [a3] it can choose to [a3b] deduct it in 2026. [a4] That's for companies on the accrual method, like Kodiak.
 
-## Cash vs. accrual and cost recovery (methods)
+## Other ways to pick the year (tools)
 
 ```screen
-# Cash vs. accrual: __@ti1 how much timing room__ you have
-buckets h=180
-- @m1 ![cash] __@m1b Cash method__
-  - @m2 Smaller C corps under gross receipts test
-  - @m3 Shift timing by __@m3b* billing or paying__ in Dec vs. Jan
-- @m4 ![invoice] __@m4b Accrual method__
-  - @m5 Income fixed when __@m5b shipped or earned__
-  - @m6 Changing an invoice date alone __@m6b=yellow* fails__
---- @cr
-# Accrual levers: __@ti2 depreciation, research, and interest__
+# Will tax rates __@ra0 go up next year__?
 [left 40]
-image obbba-cost-recovery-flow 4:3 w=470
+image deferred-tax-rate-staircase 4:3 w=500
 [right]
+big @ra1 Then take income __@ra2* now__
 list plain
-- @c1 __@c1b* 100% bonus depreciation__: permanent; elect out class by class
-- @c2 __@c2b* Section 179__: expense chosen equipment up to the cap
-- @c3 __@c3b Domestic research__: deduct now, or amortize over 60+ months
-- @c4 __@c4b Section 163(j)__: 30% limit again adds back depreciation and amortization
+- @ra3 And save deductions __@ra4* for later__
+- @ra5 If rates will go down, __@ra6 turn it around__
+--- @lev
+# Three choices __@le0 move the year__
+table The company can take | All now | Or over time
+- @v1 The cost of a machine | @v1a __@v1b Bonus depreciation__ | @v1c __@v1d Elect out__ of it
+- @v2 Research in the U.S. | @v2a __@v2b Deduct it__ | @v2c __@v2d 60 months__ or more
+- @v3 Gain on a sale that is // paid in installments | @v3c __@v3d Elect out__ // of the method | @v3a __@v3b As the cash comes__
 --- @pre
-# Prepaid expenses: the __@ti3 12-month rule__
-[left 38]
-image weigh-dates 4:3 w=470
-[right]
-big @pr Paid on December 1, 2026
-list plain
-- @p1 1-year policy ending __@p1b* Nov 30, 2027__: deduct in 2026
-- @p2 1-year policy starting __@p2b=yellow Feb 1, 2027__: runs into 2028, capitalize
-- @p3 2-year policy starting __@p3b=yellow Dec 1, 2026__: over 12 months, capitalize
---- @rt
-# The basic rule when __@ti4 tax rates change__
-table Expected rate shift | Income | Deductions
-- @u1 __@u1b* Rates rising__ (say 21% to 28%) | __@u1c Accelerate now__ | __@u1d Defer to next year__
-- @u2 __@u2b Rates falling__ | Defer to next year | Accelerate now
-text @u3 Installment sales: __@u3b* elect out__ to pull gain into a low-rate year
+# Paying early: __@pr0* the 12-month rule__
+text @i0 On November 1, 2026, Kodiak Corp. pays __@i0b $18,000__ for __@i0c a year of insurance__
+svg h=400
+<line x1="260" y1="40" x2="260" y2="330" stroke="var(--line)" stroke-width="3" />
+<line x1="1300" y1="40" x2="1300" y2="330" stroke="var(--text)" stroke-width="3" />
+<text x="0" y="28" class="ax">2026</text>
+<text x="280" y="28" class="ax">2027</text>
+<text x="1320" y="28" class="ax">2028</text>
+<text x="87" y="92" data-at="i1" hl="i1b">Starts November 1: deducted in 2026</text>
+<bar x="87" y="112" width="1040" class="green" data-at="i1" />
+<text x="433" y="242" data-at="i2" hl="i2b">Starts March 1: spread out</text>
+<bar x="433" y="262" width="1040" class="gray" data-at="i2" />
+<text x="1300" y="376" text-anchor="middle" data-at="i3" hl="i3b">The end of next year</text>
+--- @spr
+strip done 4 @sp4 Know the dates
+# The second policy is __@sp0 spread over two years__
+blocks 12 ;; March 2027 | February 2028
+- @sp1 green 10
+- @sp2 gray 2
+table $18,000, or __@mo $1,500 a month__ | Months | Deducted
+- @sp1 In 2027 | 10 | ((@sp1b $15,000))
+- @sp2 In 2028 | 2 | ((@sp2b=black $3,000))
 ```
 
-Your accounting method sets [ti1] how much timing room you have. [m1] [m1b] Under the cash method, [m2] open to smaller C corporations meeting the gross receipts test, [m3] you shift timing by [m3b] billing or paying across year-end. [m4] [m4b] Under the accrual method, [m5] income fixes when goods are [m5b] shipped or services earned, [m6] so moving an invoice date alone [m6b] fails. [cr] Accrual C corporations still control [ti2] depreciation, research, and interest: [c1] elect out of permanent [c1b] 100% bonus depreciation class by class to defer deductions; [c2] pick assets under [c2b] Section 179; [c3] deduct or amortize [c3b] domestic research over {60+ months|sixty or more months}; [c4] and under [c4b] Section 163(j), the 30% interest limit again adds back depreciation and amortization. [pre] For prepaid bills, use [ti3] the 12-month rule. [pr] Pay on December 1, 2026: [p1] a one-year policy ending [p1b] November 30, 2027 is deductible now; [p2] one starting [p2b] February 1, 2027 runs into 2028, [p3] and a two-year policy starting [p3b] December 1 tops 12 months, so both are capitalized. [rt] Follow one rule when [ti4] tax rates change: [u1] [u1b] rates rising, [u1c] accelerate income and [u1d] defer deductions; [u2] [u2b] rates falling, flip both. [u3] On installment sales, [u3b] elect out when rates rise or carryforwards expire.
+What else can move from one year to another? Say that tax rates are going to [ra0] go up next year. [ra1] Then a company wants its income [ra2] now, while the rate is low. [ra3] And it saves its deductions [ra4] for later, when they're worth more. [ra5] If rates are going down, [ra6] turn it around. [lev] So look for [le0] choices that move the year. [v1] When Kodiak buys a machine, [v1a] it can deduct all of it now, with [v1b] bonus depreciation. [v1c] Or it can [v1d] elect out, and spread the cost over several years. [v2] For research that's done in the U.S., [v2a] it can [v2b] deduct the cost right away, [v2c] or over [v2d] 60 months or more. [v3] And if it sells land and gets paid in installments, [v3a] the gain normally comes in [v3b] as the cash comes. [v3c] But it can [v3d] elect out, and take all of the gain this year. [pre] [i0] On November 1, 2026, Kodiak pays [i0b] $18,000 for [i0c] a year of insurance. Can it deduct all of it in 2026? That depends on [pr0] the 12-month rule. The coverage can't run for more than 12 months, [i3] and it can't go past [i3b] the end of next year. [i1] If it starts on November 1, it's over by the end of October, 2027, so [i1b] all of it is deducted now. [i2] If it starts on March 1, it runs into 2028. Then the cost has to be [i2b] spread out. [spr] It's [sp0] spread over the two years that it covers, at [mo] $1,500 a month. [sp1] Ten months are in 2027, so that's [sp1b] $15,000. [sp2] And [sp4] two are in 2028, for the other [sp2b] $3,000.
 
-## Capital loss carrybacks and rate shifts (caploss)
-
-```screen
-# Corporate capital losses: __@ti1 3 years back, 5 forward__
-[left 38]
-image hourglass 1:1 w=440
-[right]
-big @cl Capital losses offset capital gains only
-list plain
-- @c1 __@c1b=yellow* Never__ offset a corporation's ordinary income
-- @c2 Carried __@c2b* back 3 years__ first for a refund
-- @c3 Remainder carries __@c3b forward 5 years__ as short-term capital loss
---- @shift
-strip done 4 @sh3 Wait for 28%
-# Timing a $100,000 capital loss when __@ti2 rates rise__
-timeline 0..10 pad=0 w=360
-- @sh1 year gray 0..4.8 Prior 3 yrs (21%)
-- @sh2 year green 4.8..10 Next yr (28%)
-- @sh1 2.4 __@sh1b Take loss now__ ;; Carryback at 21% = $21,000
-- @sh2 7.4 __@sh2b* Wait for next year__ ;; Offsets 28% gain = $28,000
-eq @sh3 Waiting for the higher-rate gain saves | @sh4 ((@sv4 **$7,000 more**))
-small @sh5 The 28% rate is an exam illustration, not current law
---- @harv
-# Expiring carryforward? __@ti3 Harvest a gain__ right away
-[left 38]
-image safe 1:1 w=440
-[right]
-list plain
-- @h1 Sell appreciated stock and __@h1b* buy it right back__
-- @h2 __@h2b Section 1091__ wash sales block only losses, __@h2c=yellow never gains__
-- @h3 Net __@h3b Section 1231__ gains work too, after the 5-year lookback
-```
-
-Finish with corporate capital losses, because their special rules create two sharp timing moves. [cl] Unlike individuals, a C corporation uses capital losses only against capital gains, [c1] [c1b] never against ordinary income. [c2] A net loss goes [ti1] [c2b] back three years first for a tax refund, [c3] then carries [c3b] forward five years as a short-term capital loss before expiring. [shift] Watch how that meets a [ti2] rate increase from 21% to 28% on a $100,000 loss. [sh1] [sh1b] Take it now, and it carries back at 21% for a $21,000 refund. [sh2] [sh2b] Wait for a 28% capital gain next year, and it saves $28,000, [sh3] [sh4] [sv4] $7,000 more. [sh5] Again, 28% is just a rate-change exam illustration. [harv] Conversely, if an old five-year carryforward is about to expire, [ti3] harvest a gain before year-end: [h1] sell appreciated stock and [h1b] buy it right back the next day, stepping up basis tax-free, [h2] because [h2b] Section 1091 wash sales block only losses, [h2c] never gains. [h3] Net [h3b] Section 1231 gains on business property work too, once you clear the five-year lookback.
-
-## Property and timing on one screen (recap)
+## Clara's list, done (recap)
 
 ```screen
-# C corporation property and timing, in six moves
+# Before property moves, __@ti look for the better way__
 recap
-- @r1 :arrow-down-circle: Loss property in | @r1b Basis __@z1* steps down__; sell to a stranger first
-- @r2 :key-round: Lease, do not contribute | @r2b Deductible rent; __@z2* one tax on exit__
-- @r3 :arrow-up-circle: Property out | @r3b Appreciated = double tax; __@z3* sell loss assets__ first
-- @r4 :calendar: Bonuses vs. charity | @r4b Bonuses __@z4* March 15__ (not >50%); charity __@z4b* April 15__
-- @r5 :heart-handshake: 1% charitable floor | @r5b __@z5* Bunch gifts__ into one year to save tax
-- @r6 :clock: Methods and capital losses | @r6b Rates up: income now; __@z6* 3 back, 5 forward__
+- @r1 :trending-down: Property in, __@r1a* at a loss__ | @r1b Sell it to a stranger first
+- @r2 :key-round: Property that will __@r2a* grow__ | @r2b Keep it, and rent it out
+- @r3 :package-open: Property out, __@r3a* with a gain__ | @r3b Taxed twice
+- @r4 :wallet: __@r4* Bonuses__ | @r4b Paid by March 15, if they own half or less
+- @r5 :heart-handshake: __@r5* Gifts__ to charity | @r5b One big year, paid by April 15
+- @r6 :calendar-days: If rates __@r6a* go up__ | @r6b Income now, deductions later
 ```
 
-Here are all six moves on one screen. [r1] Don't contribute depreciated property to a C corporation: [r1b] anti-loss-duplication [z1] steps the corporation's basis down to fair market value, so sell to an unrelated buyer first instead of a {>50%-owned|more than fifty percent owned} corporation under Section 267. [r2] Lease appreciating buildings to the company instead of contributing them [r2b] for deductible rent and [z2] one level of tax on exit. [r3] Going out, appreciated property bears double tax, [r3b] and you should always [z3] sell depreciated assets at the corporate level before distributing cash. [r4] Know the accrual deadlines: [r4b] [z4] March 15 for bonuses to non-majority employees, and [z4b] April 15 for board-authorized charity. [r5] Under the 1% corporate charitable floor, [r5b] [z5] bunch charitable gifts into one year. [r6] And when rates rise, pull income forward and push deductions back, [r6b] tracking corporate capital losses [z6] three years back and five forward.
+So before any property moves, [ti] look for the better way. [r1] If it would go in [r1a] at a loss, [r1b] sell it to a stranger first, and put in the cash. [r2] If it's going to [r2a] grow, [r2b] keep it outside, and rent it to the company. [r3] If it would come out [r3a] with a gain, [r3b] it's taxed twice. [r4] For bonuses, [r4b] the date is March 15, and an owner with more than half is different. [r5] For gifts to charity, [r5b] try one big year, and the date is April 15. [r6] And if rates are going to [r6a] go up, [r6b] take the income now, and the deductions later.
 
 ## Where to go next (outro)
 
-[links] That's C corporation property planning and year-end timing. [next] In the next video, we look at leaving S corporation status, splitting the year, and pulling cash out tax-free during the transition window. [date] Thanks for your time.
+[links] So Clara sells the machine, keeps the lot, and forgets about the cabin. [next] In the next video, a company stops being an S corporation in the middle of a year. Its owners have only so long to take their old profits out tax free. [date] Thanks for your time.

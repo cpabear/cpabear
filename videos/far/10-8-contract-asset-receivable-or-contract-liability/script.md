@@ -32,7 +32,7 @@ small In billions, at the end of 2025. Rounded, from Lockheed Martin's Form 10-K
 cards h=270
 - @w1 ![calendar] Receivable ;; __@w1b Only time__
 - @w2 ![phone-ribbon] Contract asset ;; __@w2b Something else__
-- @w3 ![coin-jar] Contract liability ;; __@w3b=yellow The work is still owed__
+- @w3 ![coin-jar] Contract liability ;; __@w3b=yellow Work still owed__
 ```
 
 A contract is [ti1] two promises. [h1] The company promises goods or services, [h2] and the customer promises to pay. [h3] When one of them goes first, [h3b] the balance sheet shows it, on one of three lines. [tm] Lockheed Martin has [ti2] all three. At the end of 2025, it had [m1] [m1b] $3.9 billion of receivables, [m2] [m2b] $13 billion of contract assets, [m3] and [m3b] $11.4 billion of contract liabilities. [why] The names sound alike, but they tell a reader different things about [ti3] the money. [w1] With a receivable, [w1b] only time stands in the way. [w2] With a contract asset, [w2b] something else has to happen first. [w3] And with a contract liability, [w3b] you still owe the work. [title] In this video, we'll learn [ask] two questions that sort them. Then we'll make one sale under [both days deposit due] four sets of payment terms. We'll look at [plan] a plan that's paid up front, and [held] money that's held back on a building. And we'll see [net] what you can't net, and [show] what readers get to see.
@@ -52,9 +52,10 @@ cards h=280
 - @d1 ![oven] An oven ;; __@d1b $6,000__
 - @d2 ![mixer] A mixer ;; __@d2b $3,000__
 text @d3 Two promises, __@d3b $9,000 in all__, and a year that ends on __@d4* December 31__
+text @d5 Only __@d5b* the payment terms__ will change
 ```
 
-So ask [ti1] two questions. [q1] First, who's gone first? [q1n] If it's the customer, you have a contract liability. [q2] If it's the company, is its money waiting for anything but time? [q2y] If it is, that's a contract asset. [q3] If not, it's a receivable. [q4] Notice what we didn't ask: [q4b] whether there's a bill. [deal] Let's try it. Panda Industries sells kitchen machines, and a bakery wants two of them: [ti2] [d1] an oven for [d1b] $6,000, [d2] and a mixer for [d2b] $3,000. [d3] That's [d3b] $9,000 in all, and each machine is a promise of its own. Panda's year ends on [d4] December 31. The sale stays the same all the way through. Only the payment terms change.
+So ask [ti1] two questions. [q1] First, who's gone first? [q1n] If it's the customer, you have a contract liability. [q2] If it's the company, is its money waiting for anything but time? [q2y] If it is, that's a contract asset. [q3] If not, it's a receivable. [q4] Notice what we didn't ask: [q4b] whether there's a bill. [deal] Let's try it. Panda Industries sells kitchen machines, and a bakery wants two of them: [ti2] [d1] an oven for [d1b] $6,000, [d2] and a mixer for [d2b] $3,000. [d3] That's [d3b] $9,000 in all, and each machine is a promise of its own. Panda's year ends on [d4] December 31. [d5] The sale stays the same all the way through. Only [d5b] the payment terms change.
 
 ## Due once both have arrived (both)
 
@@ -126,11 +127,11 @@ image oven 1:1 w=400
 table On December 31 | Terms 1 | Terms 2
 - @c1 Revenue | $6,000 | $6,000
 - @c2 The money waits for | __@c2b=yellow the mixer__ | __@c2c the calendar__
-- @c3 If the mixer never comes | Panda Industries // has a problem | The $6,000 // is still due
+- @c3 If the mixer never comes | Panda Industries // has a problem | The $6,000 // __@c3b is still due__
 - @c4 On the balance sheet | Contract asset | __@c4b* Receivable__
 ```
 
-Now change one fact. [ti1] Each machine is due 30 days after it arrives. [b1] The oven comes in December, just like before. [b2] But this time, its $6,000 is due in 30 days, whatever happens with the mixer. [b3] Only time stands in the way, so it's [b3b] a receivable. [en2] In the entry, [ti3] only the debit is different. [w4] It goes straight to [w4b] accounts receivable. [w5] The credit is still [w5b] $6,000 of revenue, on the same day. [cmp] Now put the two side by side. [c1] The revenue is the same, $6,000. [c2] But under the first terms, the money waits for [c2b] the mixer, and under the second, it waits for [c2c] the calendar. [c3] So if the mixer never comes, the first Panda has a problem, and the second one still gets paid for the oven. That's [ti2] a different risk, [c4] and it's why they get [c4b] different lines.
+Now change one fact. [ti1] Each machine is due 30 days after it arrives. [b1] The oven comes in December, just like before. [b2] But this time, its $6,000 is due in 30 days, whatever happens with the mixer. [b3] Only time stands in the way, so it's [b3b] a receivable. [en2] In the entry, [ti3] only the debit is different. [w4] It goes straight to [w4b] accounts receivable. [w5] The credit is still [w5b] $6,000 of revenue, on the same day. [cmp] Now put the two side by side. [c1] The revenue is the same, $6,000. [c2] But under the first terms, the money waits for [c2b] the mixer, and under the second, it waits for [c2c] the calendar. [c3] So if the mixer never comes, the first Panda has a problem, and the second one [c3b] still gets paid for the oven. That's [ti2] a different risk, [c4] and it's why they get [c4b] different lines.
 
 ## A deposit with the order (deposit)
 
@@ -140,9 +141,10 @@ svg h=370
 <picture name="panda-shop" x="150" y="290" width="250" height="250" /><text class="ax" x="150" y="350" text-anchor="middle">Panda Industries</text>
 <picture name="bakery" x="1430" y="290" width="250" height="250" /><text class="ax" x="1430" y="350" text-anchor="middle">The bakery</text>
 <path d="M310 106H1270" fill="none" style="stroke:var(--road);stroke-width:3;stroke-dasharray:4 14;stroke-linecap:round" />
-<text class="ax" x="790" y="80" text-anchor="middle" data-at="k2">No machines until January</text>
+<text class="ax" x="790" y="80" text-anchor="middle" data-at="k2">Both machines in January, and $7,000 due 30 days later</text>
 <arrow x="310" y="180" width="960" height="92" class="green" way="back" data-at="k1" text="$2,000, in December" />
 </svg>
+text @k4 The customer __@k4b has gone first__
 text @k3 On December 31: __@k3b* a contract liability, $2,000__
 --- @kd
 # Cash in, but __@ti2=yellow no revenue__
@@ -163,7 +165,7 @@ journal January, both machines arrive
 image delivery-truck 1:1 w=400
 ```
 
-Under the third terms, [k1] the bakery pays [ti1] a $2,000 deposit when it orders, and the rest 30 days after delivery. [k2] Both machines come in January. So this time, the customer went first. Panda has its money, and it hasn't delivered anything. [k3] On December 31, that's [k3b] a contract liability. [kd] In December, [n1] debit [n1b] cash, [n2] and credit [n2b] the contract liability. There's [ti2] no revenue yet, because the bakery has nothing yet. [kj] In January, both machines arrive, and [ti3] that settles what Panda owes. [n3] So debit [n3b] the contract liability. [n4] Debit [n4b] accounts receivable for the other $7,000, [n5] and now, credit [n5b] all $9,000 of revenue.
+Under the third terms, [k1] the bakery pays [ti1] a $2,000 deposit when it orders, in December. [k2] Both machines come in January, and the other $7,000 is due 30 days after that. [k4] So this time, [k4b] the customer went first. Panda has some of its money, and it hasn't delivered anything. [k3] On December 31, that's [k3b] a contract liability. [kd] In December, [n1] debit [n1b] cash, [n2] and credit [n2b] the contract liability. There's [ti2] no revenue yet, because the bakery has nothing yet. [kj] In January, both machines arrive, and [ti3] that settles what Panda owes. [n3] So debit [n3b] the contract liability. [n4] Debit [n4b] accounts receivable for the other $7,000, [n5] and now, credit [n5b] all $9,000 of revenue.
 
 ## Due before anything arrives (due)
 
@@ -231,7 +233,7 @@ table December 31 |
 - @v3 (total) Contract liability, 9 × $2,500 | ((@v3b $22,500))
 ```
 
-A plan that's paid up front works like that deposit, but it runs down a month at a time. [s1] On October 1, a customer pays [ti1] Cub Entertainment [s1b] $30,000 [s2] for [s2b] 12 months of shows. [s3] That's [s3b] $2,500 a month. [pe] The cash goes in [ti3] once. [p5] Debit cash, and credit [p5b] a contract liability, for all $30,000. [p6] Then, each month, debit [p6b] the liability, and credit [p6c] $2,500 of revenue. [blk] By December 31, [v1] three months are gone, [v2] so Cub has earned [v2b] $7,500. [v3] It still owes [ti2] nine months, and that's [v3b] $22,500 of contract liability.
+A plan that's paid up front works like that deposit, but it runs down a month at a time. [s1] On October 1, a customer pays [ti1] Cub Entertainment [s1b] $30,000 [s2] for [s2b] 12 months of shows. [s3] That's [s3b] $2,500 a month. [pe] The cash goes in [ti3] once. [p5] Debit cash, and credit [p5b] a contract liability, for all $30,000. [p6] Then, each month, Cub gives the customer a month of shows. So debit [p6b] the liability, and credit [p6c] $2,500 of revenue. [blk] By December 31, [v1] three months are gone, [v2] so Cub has earned [v2b] $7,500. [v3] It still owes [ti2] nine months, and that's [v3b] $22,500 of contract liability.
 
 ## Money held back on a building (held)
 
@@ -320,7 +322,7 @@ list plain
 small Rounded, from T-Mobile's Form 10-K for 2025
 ```
 
-So here's our sale again, with [ti1] four different year-ends. [o1] [o1b] A contract asset. [o2] [o2b] A receivable. [o3] [o3b] A contract liability. [o4] And [o4b] a receivable with [o4c] a contract liability. [nam] On a real balance sheet, you may find [ti2] other names. [i1] At T-Mobile, most of the contract assets are inside [i1b] other current assets. [i2] And the contract liabilities are mostly inside [i2b] deferred revenue. That's allowed, [i3] as long as readers can tell a contract asset [i3b] from a receivable. [not] The notes fill in [ti3] the rest. T-Mobile started 2025 with [u1] $1.22 billion of contract liabilities. [u2] During the year, almost all of it, [u2b] $1.17 billion, [u3] became revenue. [u4] The notes give [u4b] the opening and closing balances, too. [u5] And contract assets get tested for [u5b] credit losses, just like receivables, since a customer might not pay.
+So here's our sale again, with [ti1] four different year-ends. [o1] If the money waits for the mixer, it's [o1b] a contract asset. [o2] If it only waits for the calendar, it's [o2b] a receivable. [o3] If a deposit comes first, it's [o3b] a contract liability. [o4] And if the money is due before delivery, it's [o4b] a receivable and [o4c] a contract liability. [nam] On a real balance sheet, you may find [ti2] other names. [i1] At T-Mobile, most of the contract assets are inside [i1b] other current assets. [i2] And the contract liabilities are mostly inside [i2b] deferred revenue. That's allowed, [i3] as long as readers can tell a contract asset [i3b] from a receivable. [not] The notes fill in [ti3] the rest. T-Mobile started 2025 with [u1] $1.22 billion of contract liabilities. [u2] During the year, almost all of it, [u2b] $1.17 billion, [u3] became revenue. [u4] The notes give [u4b] the opening and closing balances, too. [u5] And contract assets get tested for [u5b] credit losses, just like receivables, since a customer might not pay.
 
 ## The whole thing on one screen (recap)
 

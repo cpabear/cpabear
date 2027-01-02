@@ -34,7 +34,7 @@ list plain
 # CrowdStrike says that a loss is __@rp2* reasonably possible__
 logo crowdstrike
 text @q "...it is __@q1=line not possible to estimate__ the amount of any loss..."
-small @q CrowdStrike Holdings, Form 10-Q for October 31, 2026, Note 11, on the lawsuits from that day
+small @q CrowdStrike Holdings, Form 10-Q for October 31, 2026
 table That loss |
 - @res Explained in the notes | __@res+0.7 Yes__
 - @res2 Recorded, with no estimate | __@res2+0.9=yellow No__
@@ -59,23 +59,23 @@ list plain
 # How likely is a loss? There are __@ti2 only three answers__
 svg h=300
 <path d="M0 118H420" stroke="var(--line)" stroke-width="54" /><path d="M440 118H980" stroke="var(--line)" stroke-width="54" /><path data-at="z1" d="M1000 118H1420" stroke="var(--tint)" stroke-width="54" />
-<g data-at="z3"><text x="0" y="60" font-weight="500" hl="z3x">Remote</text><text x="0" y="206" class="ax" hl="z3y">The chance is slight</text></g>
-<g data-at="z2"><text x="440" y="60" font-weight="500" hl="z2x">Reasonably possible</text><text x="440" y="206" class="ax" hl="z2y">Everything in between</text></g>
-<g data-at="z1"><text x="1000" y="60" font-weight="500" hl="z1x">Probable</text><text x="1000" y="206" class="ax" hl="z1y">It is likely</text></g>
+<g data-at="z3"><text x="0" y="60" font-weight="500">Remote</text><text x="0" y="206" class="ax" hl="z3y">The chance is slight</text></g>
+<g data-at="z2"><text x="440" y="60" font-weight="500">Reasonably possible</text><text x="440" y="206" class="ax" hl="z2y">Everything in between</text></g>
+<g data-at="z1"><text x="1000" y="60" font-weight="500">Probable</text><text x="1000" y="206" class="ax" hl="z1y">It is likely</text></g>
 --- @pic
 # Each answer has __@ti3 its own result__
 svg h=520
 <rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="70" font-weight="500" hl="hd">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500" hl="chk">We check</text>
 <path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
-<g data-at="p1"><text x="40" y="166" hl="p1x">Probable</text></g><g data-at="p1b"><text x="640" y="166" hl="p1c">Records it, with a note</text><text x="640" y="210" hl="p1n">No estimate? Only a note</text></g><g data-at="c1"><text x="1140" y="166" hl="c1x">The amount</text></g>
+<g data-at="p1"><text x="40" y="166">Probable</text></g><g data-at="p1b"><text x="640" y="166" hl="p1c">Records it, with a note</text><text x="640" y="210" hl="p1n">No estimate? Only a note</text></g><g data-at="c1"><text x="1140" y="166" hl="c1x">The amount</text></g>
 <path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
-<g data-at="p2"><text x="40" y="290" hl="p2x">Reasonably possible</text></g><g data-at="p2b"><text x="640" y="290" hl="p2c">Explains it in a note</text></g><g data-at="c2"><text x="1140" y="290" hl="c2x">The note</text></g>
+<g data-at="p2"><text x="40" y="290">Reasonably possible</text></g><g data-at="p2b"><text x="640" y="290" hl="p2c">Explains it in a note</text></g><g data-at="c2"><text x="1140" y="290" hl="c2x">The note</text></g>
 <path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
-<g data-at="p3"><text x="40" y="414" hl="p3x">Remote</text></g><g data-at="p3b"><text x="640" y="414" hl="p3c">Usually says nothing</text></g><g data-at="c3"><text x="1140" y="414">That the lawyer</text><text x="1140" y="458" hl="c3x*">really said so</text></g>
+<g data-at="p3"><text x="40" y="414">Remote</text></g><g data-at="p3b"><text x="640" y="414" hl="p3c">Usually says nothing</text></g><g data-at="c3"><text x="1140" y="414">That the lawyer</text><text x="1140" y="458" hl="c3x*">really said so</text></g>
 ```
 
-We audit [kod] Kodiak Corp. [sod] It bottles soda, [priv] and it isn't a public company. There are three lawsuits against it. [w1] A worker got hurt. [w2] Another company says that Kodiak copied its trademark. [w3] And a supplier wants more money. For each one, there's [ti1] one question: how likely is a loss? [lk] And there are [ti2] only three answers. [z1] One is [z1x] probable, which means that a loss is [z1y] likely. [z3] One is [z3x] remote, which means that the chance is [z3y] slight. [z2] And [z2x] reasonably possible is [z2y] everything in between. [pic] Each answer that [hd] a lawyer gives us has [ti3] its own result. [p1] If it's [p1x] probable, [p1b] Kodiak [p1c] records the loss now, if it can estimate it, and adds a note. If it can't, there's [p1n] only a note. [p2] If it's [p2x] reasonably possible, [p2b] Kodiak only [p2c] explains it in a note. [p3] And if it's [p3x] remote, [p3b] it usually [p3c] says nothing at all. [chk] So what do we check? [c1] For the first, [c1x] the amount. [c2] For the second, [c2x] the note. [c3] And for the third, that the lawyer [c3x] really said so, because every company would like that answer.
+We audit [kod] Kodiak Corp. [sod] It bottles soda, [priv] and it isn't a public company. There are three lawsuits against it. [w1] A worker got hurt. [w2] Another company says that Kodiak copied its trademark. [w3] And a supplier wants more money. For each one, there's [ti1] one question: how likely is a loss? [lk] And there are [ti2] only three answers. [z1] One is probable, which means that a loss is [z1y] likely. [z3] One is remote, which means that the chance is [z3y] slight. [z2] And reasonably possible is [z2y] everything in between. [pic] Each answer that [hd] a lawyer gives us has [ti3] its own result. [p1] If it's probable, [p1b] Kodiak [p1c] records the loss now, if it can estimate it, and adds a note. If it can't, there's [p1n] only a note. [p2] If it's reasonably possible, [p2b] Kodiak only [p2c] explains it in a note. [p3] And if it's remote, [p3b] it usually [p3c] says nothing at all. [chk] So what do we check? [c1] For the first, [c1x] the amount. [c2] For the second, [c2x] the note. [c3] And for the third, that the lawyer [c3x] really said so, because every company would like that answer.
 
 ## The case nobody mentioned (find)
 
@@ -121,9 +121,9 @@ svg h=330
 <g data-at="s4"><icon name="mail-open" x="1400" y="86" size="50" /><text x="1400" y="236" text-anchor="middle" hl="s4b*">The auditor</text><text x="1400" y="284" text-anchor="middle" class="ax">gets the answer</text></g>
 --- @r0
 # Who sends it __@r0b depends on the company__
-table Kind of company | Who sends it? | The rule
-- @r1 Not a public company | __@r1b* The auditor__ | AICPA auditing standards (GAAS)
-- @r2 A public company | __@r2b* The company__ | PCAOB standards
+table Is it public? | Who sends it? | The rules
+- @r1 No | __@r1b* The auditor__ | __@r1c AICPA__
+- @r2 Yes | __@r2b* The company__ | __@r2c PCAOB__
 text @r3 Either way, the lawyer __@r3b answers the auditor__
 --- @in
 # What does the letter __@ti2 ask for__?
@@ -137,7 +137,7 @@ list numbers
 - @l4 A date __@l4+0.8 close to our report__ ;; Not October, __@oct for a report in March__
 ```
 
-Who writes the letter? [s1] The client does, [s1b] on its own paper, because the lawyer works for Kodiak, and not for us. [s2] Then [s2b] we send it. [s3] And [s3b] the lawyer answers [s4] straight [s4b] to us. It [ti1] comes to us so that nobody can change it on the way. [r0] But who sends the letter [r0b] depends on the company. [r1] If it isn't public, the AICPA has [r1b] the auditor send it. [r2] If it is, the PCAOB has [r2b] the company send it. [r3] Either way, the lawyer [r3b] answers the auditor. [in] So what does the letter [ti2] ask for? [l1] Kodiak lists each case, and says how it thinks that the case will end. [l2] The lawyer gives us their own view: [l2b] how likely a loss is, [l2c] and how much. [l3] The lawyer also tells us if a case is missing. [l4] And we want a date that's close to our report. An answer from October doesn't help much [oct] in March.
+Who writes the letter? [s1] The client does, [s1b] on its own paper, because the lawyer works for Kodiak, and not for us. [s2] Then [s2b] we send it. [s3] And [s3b] the lawyer answers [s4] straight [s4b] to us. It [ti1] comes to us so that nobody can change it on the way. [r0] But who sends the letter [r0b] depends on the company. [r1] If it isn't public, like Kodiak, we follow [r1c] the AICPA's rules, and [r1b] the auditor sends it. [r2] If it is public, we follow [r2c] the PCAOB's rules, and [r2b] the company sends it. [r3] Either way, the lawyer [r3b] answers the auditor. [in] So what does the letter [ti2] ask for? [l1] Kodiak lists each case, and says how it thinks that the case will end. [l2] The lawyer gives us their own view: [l2b] how likely a loss is, [l2c] and how much. [l3] The lawyer also tells us if a case is missing. [l4] And we want a date that's close to our report. An answer from October doesn't help much [oct] in March.
 
 ## Claims that nobody has made (claims)
 
@@ -175,31 +175,32 @@ svg h=520
 <rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500">We check</text>
 <path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
-<text x="40" y="166" hl="b1p">Probable</text><g data-at="b1"><text x="40" y="210" class="ax" hl="b1x">The worker's injury</text></g><g data-at="b1b"><text x="640" y="166" hl="b1b2*">Records $200,000</text></g><g data-at="b1c"><text x="640" y="210" hl="b1d">Note: up to $150,000 more</text></g><text x="1140" y="166">The amount</text>
+<text x="40" y="166" hl="b1p">Probable</text><g data-at="b1"><text x="40" y="210" class="ax" hl="b1x">Injury</text></g><text data-at="b1r" x="150" y="210" class="ax">$240,000 to $400,000</text><g data-at="b1b"><text x="640" y="166" hl="b1b2*">Records $240,000</text></g><g data-at="b1c"><text x="640" y="210" hl="b1d">Note: up to $160,000 more</text></g><text x="1140" y="166">The amount</text>
 <path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
-<text x="40" y="290">Reasonably possible</text><g data-at="b2"><text x="40" y="334" class="ax" hl="b2x">The trademark</text></g><g data-at="b2b"><text x="640" y="290" hl="b2c*">Note: up to $600,000</text></g><text x="1140" y="290">The note</text>
+<text x="40" y="290">Reasonably possible</text><g data-at="b2"><text x="40" y="334" class="ax" hl="b2x">The trademark</text></g><g data-at="b2b"><text x="640" y="290" hl="b2c*">Note: up to $700,000</text></g><text x="1140" y="290">The note</text>
 <path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
 <text x="40" y="414">Remote</text><g data-at="b3"><text x="40" y="458" class="ax" hl="b3x">The supplier</text></g><g data-at="b3b"><text x="640" y="414" hl="b3c*">Nothing</text></g><text x="1140" y="414">That the lawyer</text><text x="1140" y="458">really said so</text>
 --- @lo
 # Why record __@ti2 the low end__?
-stack max=350 The worker's injury: probable
-- @lo2 green 200 ((@lo2+0.5 $200,000)) ;; Record it
-- @hi gray 150 ((@hi+0.5=black $150,000)) ;; Say in the note that it could be this much more
-text @best Nothing in there is __@best+0.6* a better guess__. // If one were, Kodiak Corp. __@bt+0.5 would record it__.
+stack max=400 The worker's injury: __@rng $240,000 to $400,000__
+- @lo2 green 240 ((@lo2+0.5 $240,000)) ;; Record it
+- @hi gray 160 ((@hi+0.5=black $160,000)) ;; In the note
+text @best No amount in there is __@best+0.9* a better guess__
+text @bt If one were, Kodiak Corp. __@bt+0.9 would record it__
 --- @b2
 # The other two __@ti3 are easier__
 svg h=520
 <rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500">We check</text>
 <path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
-<text x="40" y="166">Probable</text><g><text x="40" y="210" class="ax">The worker's injury</text></g><g><text x="640" y="166">Records $200,000</text></g><g><text x="640" y="210">Note: up to $150,000 more</text></g><text x="1140" y="166">The amount</text>
+<text x="40" y="166">Probable</text><g><text x="40" y="210" class="ax">The worker's injury</text></g><g><text x="640" y="166">Records $240,000</text></g><g><text x="640" y="210">Note: up to $160,000 more</text></g><text x="1140" y="166">The amount</text>
 <path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
-<text x="40" y="290" hl="b2p">Reasonably possible</text><g data-at="b2"><text x="40" y="334" class="ax" hl="b2x">The trademark</text></g><g data-at="b2b"><text x="640" y="290" hl="b2c*">Note: up to $600,000</text></g><text x="1140" y="290">The note</text>
+<text x="40" y="290" hl="b2p">Reasonably possible</text><g data-at="b2"><text x="40" y="334" class="ax" hl="b2x">The trademark</text></g><g data-at="b2b"><text x="640" y="290" hl="b2c*">Note: up to $700,000</text></g><text x="1140" y="290">The note</text>
 <path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
 <text x="40" y="414" hl="b3p">Remote</text><g data-at="b3"><text x="40" y="458" class="ax" hl="b3x">The supplier</text></g><g data-at="b3b"><text x="640" y="414" hl="b3c*">Nothing</text></g><text x="1140" y="414">That the lawyer</text><text x="1140" y="458" hl="b3q+0.4">really said so</text>
 ```
 
-The letters come back, so let's put each one [ti1] in its place. [b1] The first is about [b1x] the injury. The lawyer says that a loss is [b1p] probable, from $200,000 to $350,000. [b1b] So Kodiak [b1b2] records $200,000, [b1c] and the note says that it could be [b1d] $150,000 more. [lo] Why [ti2] the low end? [lo2] The loss is somewhere from $200,000 [hi] to $350,000, [best] and nothing in there is a better guess. If one amount were better, [bt] Kodiak would record that one. [b2] The other two [ti3] are easier. The second is about [b2x] the trademark. A loss is [b2p] reasonably possible, up to $600,000. [b2b] That's [b2c] a note, and only a note. [b3] The third is about [b3x] the supplier. [b3q] "This action will not result in any liability to the company." That's clear. It's [b3p] remote, [b3b] so Kodiak says [b3c] nothing.
+The letters come back, so let's put each one [ti1] in its place. [b1] The first is about [b1x] the injury. The lawyer says that a loss is [b1p] probable, from [b1r] $240,000 to $400,000. [b1b] So Kodiak [b1b2] records $240,000, [b1c] and the note says that it could be [b1d] $160,000 more. [lo] Why [ti2] the low end? The loss is somewhere in [rng] this range, [best] and no amount in there is a better guess than the others. [lo2] So Kodiak records the lowest one, [hi] and the rest goes in the note. [bt] If one amount were a better guess, it would record that one. [b2] The other two [ti3] are easier. The second is about [b2x] the trademark. A loss is [b2p] reasonably possible, up to $700,000. [b2b] That's [b2c] a note, and only a note. [b3] The third is about [b3x] the supplier. [b3q] "This action will not result in any liability to the company." That's clear. It's [b3p] remote, [b3b] so Kodiak says [b3c] nothing.
 
 ## Words that only sound good (careful)
 
@@ -209,9 +210,9 @@ svg h=520
 <rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500" data-at="b4z">Which row?</text>
 <path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
-<text x="40" y="166">Probable</text><text x="40" y="210" class="ax">The worker's injury</text><text x="640" y="166">Records $200,000</text><text x="640" y="210">Note: up to $150,000 more</text><g data-at="b4z"><text x="1140" y="166" hl="n1=yellow">The drivers?</text></g>
+<text x="40" y="166">Probable</text><text x="40" y="210" class="ax">The worker's injury</text><text x="640" y="166">Records $240,000</text><text x="640" y="210">Note: up to $160,000 more</text><g data-at="b4z"><text x="1140" y="166" hl="n1=yellow">The drivers?</text></g>
 <path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
-<text x="40" y="290">Reasonably possible</text><text x="40" y="334" class="ax">The trademark</text><text x="640" y="290">Note: up to $600,000</text><g data-at="b4z"><text x="1140" y="290" hl="n2=yellow">The drivers?</text></g>
+<text x="40" y="290">Reasonably possible</text><text x="40" y="334" class="ax">The trademark</text><text x="640" y="290">Note: up to $700,000</text><g data-at="b4z"><text x="1140" y="290" hl="n2=yellow">The drivers?</text></g>
 <path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
 <text x="40" y="414">Remote</text><text x="40" y="458" class="ax">The supplier</text><text x="640" y="414">Nothing</text><g data-at="b4z"><text x="1140" y="414" hl="n3=yellow">The drivers?</text></g>
 --- @mean
@@ -256,10 +257,10 @@ list plain
 # What did each one __@ti2 tell the auditor__?
 logo healthcare-services-group
 [left 50]
-doc The lawyers' letters ;; Every quarter
+doc The lawyers' letters
 - @l1 __@l1b* Settlement talks__
 [right]
-doc The auditor's papers ;; What management said
+doc What management said
 - @m1 __@m1b=yellow* No significant changes__
 [full]
 small @l1 SEC, order against Healthcare Services Group, Inc., August 24, 2021
@@ -288,7 +289,7 @@ timeline 0..12 pad=0
 - @yr year gray 0..5.6 Year 1
 - @fe0 year gray 5.6..12 Year 2
 - @yr0 1.4 w=250 __@yr0+0.4 The injury__
-- @yr 5.6 w=300 December 31 ;; Records __@yr2 $200,000__
+- @yr 5.6 w=300 December 31 ;; Records __@yr2 $240,000__
 - @fe 8.5 w=300 __@fe+0.4 February__ ;; Settles for __@fe2 $280,000__
 - @is 11.2 w=260 The statements ;; Come out
 --- @t3
@@ -297,22 +298,31 @@ svg h=520
 <rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500">We check</text>
 <path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
-<text x="40" y="166">Probable</text><text x="40" y="210" class="ax">The worker's injury</text><g data-at="t3b"><text x="640" y="166" hl="t3c*">Records $280,000</text></g><g data-at="t3d"><text x="640" y="210" class="ax">Not $200,000</text></g><text x="1140" y="166">The amount</text>
+<text x="40" y="166">Probable</text><text x="40" y="210" class="ax">The worker's injury</text><g data-at="t3b"><text x="640" y="166" hl="t3c*">Records $280,000</text></g><g data-at="t3d"><text x="640" y="210" class="ax">Not $240,000</text></g><text x="1140" y="166">The amount</text>
 <path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
-<text x="40" y="290">Reasonably possible</text><text x="40" y="334" class="ax">The trademark</text><text x="640" y="290">Note: up to $600,000</text><text x="1140" y="290">The note</text>
+<text x="40" y="290">Reasonably possible</text><text x="40" y="334" class="ax">The trademark</text><text x="640" y="290">Note: up to $700,000</text><text x="1140" y="290">The note</text>
 <path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
 <text x="40" y="414">Remote</text><text x="40" y="458" class="ax">The supplier</text><text x="640" y="414">Nothing</text><text x="1140" y="414">That the lawyer</text><text x="1140" y="458">really said so</text>
+--- @jan
+# What if the lawsuit __@ti4 only comes in January__?
+timeline 0..12 pad=0
+- @jan year gray 0..6.6 Year 1
+- @jan year gray 6.6..12 Year 2
+- @ac 4.4 w=300 __@ac+0.5 December 12__ ;; A truck hits a fence
+- @jan 6.6 w=260 December 31
+- @su 8.6 w=260 __@su+0.3 January 20__ ;; The lawsuit
+text @cau What caused it was __@cau+0.9* in Year 1__, // so it belongs to __@cau2 Year 1's statements__
 --- @g
 # What if Kodiak Corp. is __@ti3 the one suing__?
 buckets h=200
 - @g1 ![gavel] It may lose
-  - @g1b Records the loss when it is __@g1c* probable__
+  - @g1b Records the loss when it is __@g1c* probable__, // and there is an estimate
 - @g2 ![coin-jar] It __@g2w may win__
   - @g2b Records the gain when it is __@g2c* realized__
   - @g3 Until then, __@g3+0.5 a careful note__ // that __@g3b* promises nothing__
 ```
 
-Cases don't wait for our report. [yr0] Kodiak's worker was hurt in Year 1, [yr] and at December 31, it recorded [yr2] $200,000. [fe0] Then, [fe] in February, it settles for [fe2] $280,000, [ti1] after the year ended, [is] but before the statements come out. [t3] The lawsuit was already there in December. So [ti2] December's number changes. [t3b] Kodiak records [t3c] $280,000, [t3d] and not $200,000. [g] Now turn it around. What if Kodiak is [ti3] the one suing? [g1] A loss is recorded [g1b] as soon as it's [g1c] probable, if it can be estimated. [g2] A gain has to wait. [g2b] Even if Kodiak [g2w] wins in court, and the other side appeals, it records nothing until the gain is [g2c] realized. [g3] Until then, it can only write a careful note, one that [g3b] doesn't promise the money.
+Cases don't wait for our report. [yr0] Kodiak's worker was hurt in Year 1, [yr] and at December 31, it recorded [yr2] $240,000. [fe0] Then, [fe] in February, it settles for [fe2] $280,000, [ti1] after the year ended, [is] but before the statements come out. [t3] The lawsuit was already there in December. So [ti2] December's number changes. [t3b] Kodiak records [t3c] $280,000, [t3d] and not $240,000. [jan] And what if a lawsuit [ti4] only comes in January? [ac] Say that one of Kodiak's trucks hits a fence on December 12, [su] and the owner sues on January 20. [cau] What caused it happened in Year 1. So if a loss is probable, and Kodiak can estimate it, it goes in [cau2] Year 1's statements. [g] Now turn it around. What if Kodiak is [ti3] the one suing? [g1] A loss is recorded [g1b] as soon as it's [g1c] probable, if it can be estimated. [g2] A gain has to wait. [g2b] Even if Kodiak [g2w] wins in court, and the other side appeals, it records nothing until the gain is [g2c] realized. [g3] Until then, it can only write a careful note, one that [g3b] doesn't promise the money.
 
 ## When nobody answers (silent)
 
@@ -321,18 +331,19 @@ Cases don't wait for our report. [yr0] Kodiak's worker was hurt in Year 1, [yr] 
 [left 38]
 image empty-mailbox 1:1 w=480
 [right]
+text @oth If we __@oth+0.9 can't get the evidence__ another way:
 table Who said no? | The opinion
-- @s1 __@s1+0.6 Kodiak Corp.__ | @s1b __@s1b+0.3=yellow* Qualified__, disclaimer, or withdraw
-- @s2 __@s2+0.4 The lawyer__ | @s2b __@s2b+0.3=yellow* Qualified__, or disclaimer
-small @s2c Either row: when other procedures can't supply the evidence
+- @s1 __@s1+0.6 Kodiak Corp.__ | @s1b __@s1b+0.3=yellow* Qualified__, or __@s1c=yellow a disclaimer__, // or we __@s1d withdraw__
+- @s2 __@s2+0.4 The lawyer__ | @s2b __@s2b+0.3=yellow* Qualified__, or __@s2c=yellow a disclaimer__
 --- @lim
-# But __@ti2 some limits are fine__
+# These __@ti2 don't change the opinion__
 [left 38]
 image height-bar 1:1 w=480
 [right]
 list ticks
-- @s3 The lawyer skips cases __@s3+1.2* under an amount // that we agreed on__
+- @s3 The lawyer skips cases __@s3+1.2* under an amount // that we agreed on__, such as __@s3b $50,000__
 - @s4 Nobody can tell __@s4+1.1* how the case ends__, // and __@s4b the note says so__
+- @s5 The case is big, and __@s5b* the statements // have it right__
 --- @in
 # Two other letters __@ti3=yellow don't replace it__
 [left 38]
@@ -352,7 +363,7 @@ big @qt We __@why* ask why__
 text @qt2 It may be about __@qt2+0.7 advice that // Kodiak Corp. didn't take__
 ```
 
-And sometimes the answer never comes. Then [ti1] the opinion may change. [s1] If Kodiak won't let us ask its lawyer, management is stopping our work, [s1b] so it's a qualified opinion if material, or a disclaimer or withdrawal if pervasive. [s2] If the lawyer won't answer, [s2c] and other procedures can't supply the evidence, [s2b] it's a qualified opinion if material, or a disclaimer of opinion if pervasive. [lim] But [ti2] some limits are fine. [s3] The lawyer may skip small cases, under an amount that we agreed on, such as $50,000. [s4] Or nobody can tell how the case ends, and [s4b] the note says so. [in] Two other letters help, but they [ti3] don't replace this one. [i1] One is from the company's own lawyer. [rpm] The SEC said that at {RPM|R P M}, a paint company, [rpm2] the company's lawyer knew about trouble with the government, and [rpm3] didn't tell the audit committee. [i3] The other is management's letter to us, at the end of the audit. [qt] And what if [ti4] the lawyer quits? We [why] ask why. [qt2] Sometimes, it's because the client didn't take the lawyer's advice.
+And sometimes the answer never comes. [oth] If we can't get the evidence in another way, either, then [ti1] the opinion may change. [s1] Say that Kodiak won't let us ask its lawyer. If the effect could be material, the opinion is [s1b] qualified. If it could be pervasive, too, and reach all through the statements, it's [s1c] a disclaimer, which means that we give no opinion, [s1d] or we withdraw. [s2] Or say that the lawyer won't answer. [s2b] It's qualified again, [s2c] or a disclaimer. [lim] But three things [ti2] don't change it. [s3] The lawyer may skip small cases, under an amount that we agreed on, such as [s3b] $50,000. [s4] Nobody may be able to tell how a case ends, as long as [s4b] the note says so. [s5] And a very big case is fine, too, if [s5b] the statements have it right. [in] Two other letters help, but they [ti3] don't replace this one. [i1] One is from the company's own lawyer. [rpm] The SEC said that at {RPM|R P M}, a paint company, [rpm2] the company's lawyer knew about trouble with the government, and [rpm3] didn't tell the audit committee. [i3] The other is management's letter to us, at the end of the audit. [qt] And what if [ti4] the lawyer quits? We [why] ask why. [qt2] Sometimes, it's because the client didn't take the lawyer's advice.
 
 ## The whole thing on one screen (recap)
 

@@ -22,6 +22,8 @@ An organization must pass two tests. The first looks at its governing documents;
 | **Organizational test** | The articles of incorporation, trust instrument, or articles of association must **limit the organization's purposes** to exempt purposes, must not empower it to engage (other than insubstantially) in activities that do not further those purposes, and must dedicate its assets to exempt purposes if it dissolves |
 | **Operational test** | The organization must be **operated exclusively** for exempt purposes, which in practice means its primary activities further those purposes and no more than an insubstantial part of its activities does not |
 
+> **Example:** Sam drafts articles of incorporation for the Bear Creek Museum. They limit the museum to teaching the public about the town's history, which is an educational purpose, but say that Sam's family gets the collection if the museum ever closes. The draft fails the organizational test, even if the museum is run perfectly and never closes, because its assets are not dedicated to exempt purposes. It passes once the articles leave the collection to another §501(c)(3) organization or to a government for a public purpose.
+
 <MultipleChoice id="MCQ-TCP-00468">
 
 Bruin Literacy Fund is drafting the articles of incorporation it will file with its Form 1023 to be recognized under Section 501(c)(3). Which of the following provisions would cause it to fail the organizational test?
@@ -220,12 +222,15 @@ table Source | Support | Public
 | **Political campaign activity** | Participating or intervening in any campaign for or against a candidate for public office is **absolutely prohibited** |
 | **Substantial nonexempt activity** | More than an insubstantial amount of activity outside the exempt purposes, including unrelated business that becomes a primary activity, fails the operational test |
 | **Failure to file** | Not filing the required annual return for **3 consecutive years** results in **automatic revocation** |
+| **Violating public policy** | The organization's purposes and activities may not be illegal or contrary to **established public policy**, such as the policy against racial discrimination in education |
 
 :::warning
 
 The political campaign prohibition has no substantiality threshold, and neither does the ban on private inurement. Endorsing a candidate, contributing to a campaign, or publishing statements for or against a candidate can cost a §501(c)(3) organization its exemption even if it happens only once. Lobbying on legislation, by contrast, is allowed as long as it is not substantial.
 
 :::
+
+The public policy rule comes from a real case. Bob Jones University, a religious school, had rules that barred interracial dating and marriage among its students. In January 1976, the IRS revoked its exemption. The university argued that the Code exempts religious and educational organizations without mentioning race. In 1983, the Supreme Court [upheld the revocation](https://www.law.cornell.edu/supremecourt/text/461/574): an organization that wants the exemption must serve a public purpose and may not act contrary to established public policy, and racial discrimination in education violates a fundamental one. So having a purpose on the §501(c)(3) list is necessary, but it is not enough.
 
 <MultipleChoice id="MCQ-TCP-00472">
 
@@ -821,6 +826,8 @@ Two other limits apply. A payment for an acknowledgment in a periodical the orga
 
 > **Example:** Polar Bank pays the Bear Museum \$50,000 to sponsor its annual exhibition. The museum's banners read "This exhibition is made possible by Polar Bank," with the bank's logo and web address. The payment is a qualified sponsorship payment, and none of it is unrelated business income. If the banners read "Polar Bank: the lowest mortgage rates in the city," they would be advertising.
 
+> **Example:** Suppose that Polar Bank pays \$5,000 instead, and the museum gives it an advertisement in the exhibition program that is worth \$2,000. The other \$3,000 is still a qualified sponsorship payment. The \$2,000 is a payment for advertising, tested under the general rules for unrelated business income.
+
 <MultipleChoice id="MCQ-TCP-00485">
 
 The Bear Museum, an educational Section 501(c)(3) organization, receives \$40,000 from each of four companies to sponsor its annual three-month exhibition. Which of the following companies makes a qualified sponsorship payment?
@@ -909,6 +916,8 @@ When an exempt organization buys income-producing property with borrowed money, 
 > 2. **Rent included in gross UBTI:** about 60% × \$100,000 = **\$60,000**, even though real property rent is normally excluded
 > 3. **Deductions against it:** 60% of the building's depreciation and interest expense
 
+For a **gain on the sale** of the property, the numerator changes: it is the *highest* acquisition indebtedness at any time in the 12 months that end on the date of sale. So paying off the mortgage the week before closing does not help. An organization that pays off the debt and waits more than 12 months to sell has no debt in that period, and none of its gain is debt-financed.
+
 <MultipleChoice id="MCQ-TCP-00487">
 
 Panda Charitable Foundation, a Section 501(c)(3) organization formed as a nonprofit corporation, owns an office building that it bought partly with a mortgage and rents to unrelated tenants. The building is not used for any exempt purpose, and Panda has no other unrelated business. For 2026:
@@ -955,6 +964,20 @@ small The $72,000 that is left, less $1,000, makes $71,000.
 Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (the siloing rule). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
 
 > **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
+
+A return usually has several kinds of income at once, so sort them first, then compute each business, and then take the one deduction.
+
+> **Example:** The Bear Creek Museum, a §501(c)(3) corporation, sells admission tickets and history books, which further its educational purpose and are not taxed. It also sells souvenir mugs, runs a commuter parking lot, and sells advertising in its magazine, all of them regularly carried on and unrelated. And it rents out an office building for \$30,000, with \$10,000 of expenses. The building's average acquisition indebtedness is \$200,000 and its average adjusted basis is \$500,000, so it is 40% debt-financed.
+>
+> | Business | Income | Deductions | Counted |
+> |---|---:|---:|---:|
+> | Mugs | \$48,000 | \$33,000 | \$15,000 |
+> | Parking lot | 88,000 | 50,000 | 38,000 |
+> | Office building, at 40% | 12,000 | 4,000 | 8,000 |
+> | Magazine advertising | 20,000 | 26,000 | 0 |
+> | **Total** | | | **\$61,000** |
+>
+> UBTI is \$61,000 - \$1,000 = **\$60,000**, and the tax is 21% × \$60,000 = **\$12,600**. The \$6,000 advertising loss counts as zero this year and carries forward against later advertising income. That the museum spends all of its profits on free classes for children changes nothing, because the use of the money does not make the activity related.
 
 ```drawing
 id: FIG-TCP-00100
@@ -1022,7 +1045,7 @@ table Activity | Net | Taxed
 | Qualifying | Organizational test (purposes limited, assets dedicated) and operational test (operated exclusively for exempt purposes) |
 | Exempt purposes | Religious, charitable, scientific, public safety testing, literary, educational, amateur sports, preventing cruelty |
 | Applying | Form 1023 or 1023-EZ; within 27 months for retroactive recognition; churches need not apply |
-| Losing exemption | Private inurement, private benefit, substantial lobbying, any campaign intervention, substantial nonexempt activity, 3 years without filing |
+| Losing exemption | Private inurement, private benefit, substantial lobbying, any campaign intervention, substantial nonexempt activity, acting against established public policy, 3 years without filing |
 | §4958 | 25% tax on the insider's excess benefit, 200% if uncorrected, 10% on approving managers |
 | §4960 and §4968 | 21% tax on pay over \$1,000,000 to any employee; tiered 1.4%, 4%, or 8% tax on large private college endowments |
 | UBTI test | Trade or business, regularly carried on, not substantially related |

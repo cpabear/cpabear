@@ -8,323 +8,280 @@ spoken: shine
 links: Legal Duties and Responsibilities: the chapter, its practice questions, and a simulation
 ---
 
-## Keeping a client's secrets (hook)
+## A secret that got out (hook)
 
 ```screen
-# A CPA sees everything, and __@ti1 keeps it shut__
+# A CPA knows __@ti1 what nobody else knows__
+[left 38]
+image filing-cabinet 1:1 w=480
+[right]
+big @a1 What a client tells its CPA // is __@a1b* confidential__
+list plain
+- @a2 But some people __@a2b may see it__
+- @a3 So __@a3b what__ may a CPA tell?
+- @a4 And __@a4b to whom__?
+--- @cs
+# Can a CPA __@cs1 warn other people__?
 [left 46]
-image confidential-envelope-lock 16:9 w=640
+image pay-window 1:1 w=480
 [right]
-big @h1 Confidentiality is __@h1b* the default rule__
+big @b1 1978: a firm's client is // __@b1b a payroll company__ in Ohio
 list plain
-- @h2 Never share client data // __@h2b* without consent__
-- @h3 Unless a clear exception // __@h3b lets you, or makes you__
---- @two
-# Two sets of rules __@ti2 guard the file__
-buckets h=210
-- @t1 ![locked-files] __@t1b* Federal tax law__
-  - @t2 Covers tax return data
-  - @t3 Wants __@t3b* written consent__
-- @t4 ![law-books] __@t4b* The AICPA Code__
-  - @t5 Covers all confidential data
-  - @t6 Lists specific __@t6b exceptions__
-small AICPA: American Institute of Certified Public Accountants
-```
-
-Clients hand their CPA bank statements, payroll ledgers, and contracts, and the starting rule is plain: [ti1] keep it shut. [h1] Confidentiality is [h1b] the default rule. [h2] You never disclose client data [h2b] without consent, [h3] unless a clear exception [h3b] lets you or forces you to speak. [two] Two sets of rules [ti2] guard the file. [t1] [t1b] Federal tax law [t2] protects tax return data [t3] and demands [t3b] written consent. [t4] [t4b] The AICPA Code [t5] covers all confidential client data [t6] and lists specific [t6b] exceptions. [title] In this video, we'll trace [consent] written consent and penalties, [exceptions] requests that skip consent, and [sale] selling a CPA firm versus selling a client. Then we'll cover [safeguards] data breach rules, [papers] working-paper ownership, [dispute] returning files in a fee fight, and [summons] IRS summonses.
-
-## Written consent for tax returns (consent)
-
-```screen
-# Meet Nora and __@ti0 Kodiak Corp.__
-[left 48]
-image client-visit 16:9 w=660 | @k0 Kodiak Corp. | @n0 Nora
-[right]
-list plain
-- @m1 Nora is a CPA at // __@m1b Pine & Cedar LLP__
-- @m2 She prepares federal returns // for __@m2b Kodiak Corp.__
---- @cal
-# Polar Bank calls for __@ti1 Kodiak Corp.'s return__
+- @b2 It is __@b2b=yellow $150,000 short__ of cash
+- @b3 Some of its customers // are __@b3b the firm's clients, too__
+- @b4 Warn them? // The company says __@b4b=yellow no__
+--- @cl
+# The accountants __@cl1=yellow called them anyway__
 [left 38]
 image phonecall 1:1 w=480
 [right]
+big @c1 They told them not to send // __@c1b any more money__
 list plain
-- @c1 Polar Bank asks Nora // to email __@c1b last year's return__
-- @c2 The owner said yes // __@c2b=yellow on the phone__
-big @c4 Not yet: tax law requires // __@c4b* written consent__
---- @frm
-# The consent __@ti2 sets strict limits__
-[left 50]
-doc Written consent ;; Kodiak Corp.
-- (hl@d1b) @d1 What | 2026 corporate return
-- (hl@d2b) @d2 To | Polar Bank
-- (hl@d3b) @d3 Signed | Kodiak Corp.'s owner
-[right]
-big @d4 Now Nora can send // __@d4b* that return only__
-list plain
-- @d5 __@d5b=yellow Nothing else__ in the file
-- @d6 And to __@d6b=yellow nobody else__
---- @pen
-# Sharing without consent __@ti3=yellow costs real money__
-stack @p1 max=12500 Civil penalty: __@p1b $250__ per disclosure, capped at __@p1c $10,000 a year__
-- @p2 gray 1500 __@p2b $1,500__ ;; 6 clients' returns
-stack @p3 max=12500 50 clients' returns in one year: $12,500 before the cap
-- @p4 green 10000 __@p4b* $10,000__ ;; Annual cap
-- @p5 (hatch) 2500 $2,500 ;; Above the cap
---- @crm
-# Knowing or reckless sharing __@ti4=yellow is a crime__
-cards h=240
-- @k1 ![bills] __@k1b Civil penalty__ ;; __@k1c* $250__ each, // up to __@k1d* $10,000__ a year
-- @k2 ![handcuffs] __@k2b Misdemeanor__ ;; Up to __@k2c=yellow* $1,000__ fine, // __@k2d=yellow* 1 year__ in prison, or both
-text @k3 Using return data without consent // __@k3b=yellow breaks the same rule__
-```
-
-[n0] Meet Nora, [m1] a CPA at [m1b] Pine and Cedar. [m2] She prepares federal tax returns for [k0] [ti0] [m2b] Kodiak Corp. [cal] One morning, Polar Bank calls for [ti1] Kodiak's return to close a loan. [c1] The banker asks Nora to email [c1b] last year's return right away. [c2] Kodiak's owner already said yes [c2b] on the phone. [c4] Not enough. Tax law requires [c4b] written consent before disclosing return data. [frm] Once signed, that consent [ti2] sets strict limits. [d1] It names [d1b] the 2026 corporate return, [d2] names [d2b] Polar Bank, [d3] and carries [d3b] the owner's signature. [d4] Nora may send [d4b] that return only, [d5] [d5b] nothing else, [d6] and to [d6b] nobody else. [pen] Skipping written consent [ti3] costs real money. [p1] The civil penalty is [p1b] $250 per unauthorized disclosure or use, capped at [p1c] $10,000 a year. [p2] Sharing 6 clients' data costs [p2b] $1,500. [p3] Sharing 50 clients' data would hit $12,500, [p4] so the [p4b] $10,000 annual cap [p5] stops the rest. [crm] And knowing or reckless disclosure [ti4] is a crime. [k1] Beyond the [k1b] civil penalty of [k1c] $250 up to [k1d] $10,000 a year, [k2] a [k2b] federal misdemeanor brings up to a [k2c] $1,000 fine, [k2d] one year in prison, or both. [k3] Reusing return data to pitch another service without consent [k3b] breaks the same rule.
-
-## When no consent is needed (exceptions)
-
-```screen
-# Tax law allows __@ti1 three everyday steps__
-cards h=230
-- @e1 ![envelope] __@e1b* Filing the return__ ;; Why the client // hired Nora
-- @e2 ![team] __@e2b* Inside the firm__ ;; Staff working // on the return
-- @e3 ![gavel] __@e3b* A court order__ ;; Valid legal // requirement
---- @aic
-# The AICPA Code lists __@ti2 four more openings__
-cards h=190
-- @a1 ![gavel] __@a1b* Subpoena // or summons__ ;; Valid and // enforceable
-- @a2 ![audit] __@a2b* Peer // review__ ;; Quality review // of the firm
-- @a3 ![hearing] __@a3b* Ethics // inquiry__ ;; AICPA or // state board
-- @a4 ![law-books] __@a4b* Standards // and law__ ;; Required // by rules
---- @who
-# Five requests at Nora's desk: __@ti3 who gets a yes__?
-table Who asks for Kodiak Corp.'s file? | Need consent?
-- @w1 A valid subpoena from a court | @w1b! __@w1c* No__
-- @w2 The firm's peer reviewer | @w2b! __@w2c* No__
-- @w3 The state board of accountancy | @w3b! __@w3c* No__
-- @w4 Polar Bank, for a loan | @w4b! __@w4c=yellow* Yes__
-- @w5 A reporter checking a story | @w5b! __@w5c=yellow* Yes__
---- @cpr
-# Confidential is __@ti4=yellow not__ the same as privileged
+- @c2 They did not say __@c2b the secret itself__
+- @c3 __@c3b=yellow 10 days later__, the payroll // company closed
+--- @rul
+# Keeping a secret is __@ru1 a legal duty__
 [left 38]
-image shield 1:1 w=460
+image gavel 1:1 w=460
 [right]
+big @d1 "not a mere ethical duty, // it is __@d2=line a legal duty__ as well"
 list plain
-- @x1 __@x1b* Confidential__: Nora's duty // not to share voluntarily
-- @x2 It __@x2b=yellow yields__ to a valid // subpoena or summons
-- @x3 __@x3b* Privileged__: the client's right // to block disclosure in court
+- @d3 Advice that comes from a secret // __@d3b=yellow gives it away__
+- @d4 The firm was __@d4b=yellow liable__ to its client
+small Wagenheim v. Alexander Grant & Co., Ohio appeals court, 1983
 ```
 
-Some disclosures cannot wait for a signature. Federal tax rules allow [ti1] three everyday steps without consent. [e1] [e1b] Filing the return with tax authorities. [e2] Sharing data [e2b] inside the firm with staff working on it. [e3] And obeying [e3b] a valid court order. [aic] The AICPA Code adds [ti2] four main openings for CPAs. [a1] A valid, enforceable [a1b] subpoena or summons. [a2] A [a2b] peer review or quality review. [a3] An [a3b] ethics inquiry from the AICPA, a state society, or a state board of accountancy. [a4] And complying with [a4b] professional standards and laws. [who] Test five requests at Nora's desk to see [ti3] who needs consent. [w1] A valid court subpoena? [w1b] [w1c] No consent needed. [w2] The firm's peer reviewer? [w2b] [w2c] No. [w3] A state board inquiry? [w3b] [w3c] No. [w4] Polar Bank on a loan? [w4b] [w4c] Yes, written consent required. [w5] A reporter checking a story? [w5b] [w5c] Yes. [cpr] As we saw in the video on confidentiality and privilege, confidential is [ti4] not privileged. [x1] [x1b] Confidentiality is Nora's duty not to share voluntarily, [x2] so it [x2b] yields to a valid subpoena. [x3] Only [x3b] privilege blocks disclosure in court.
+A CPA knows things about a client that [ti1] nobody else knows. [a1] What a client tells its CPA is [a1b] confidential, so the CPA has to keep it private. [a2] But there are some people who [a2b] may see it. [a3] So [a3b] what may a CPA tell, [a4] and [a4b] to whom? [cs] Here's a real case. Can a CPA [cs1] warn other people? [b1] In 1978, one accounting firm had a client in Ohio, [b1b] a payroll company. It held its customers' money, and paid their workers. [b2] The firm saw that it was [b2b] $150,000 short of cash. [b3] And some of its customers were [b3b] the firm's clients, too. [b4] The firm wanted to warn them, and the payroll company said [b4b] no. [cl] The accountants [cl1] called them anyway. [c1] They told them [c1b] not to send any more money. [c2] They didn't say [c2b] the secret itself. [c3] But [c3b] ten days later, the payroll company closed. [rul] In 1983, a court said that keeping a client's secrets is, quote, [d1] not a mere ethical duty, it is [ru1] [d2] a legal duty as well. [d3] And advice that comes from a secret [d3b] gives it away. [d4] So the firm was [d4b] liable to its client. [title] In this video, we'll see [two] the two rules that protect a client, and [cost] what it costs to break them. Then we'll see [who] who doesn't need consent, [sale] what changes when a business is for sale, and [tools] what you can give to an AI tool. And last, [papers] whose papers they are.
 
-## Selling the firm, or the client (sale)
+## Two rules protect the client (two)
 
 ```screen
-# Pine & Cedar LLP may __@ti1 sell its practice__
+# What does Nora know about __@ti1 Kodiak Corp.__?
+[left 38]
+image cabinet-guard 1:1 w=480 | @no Nora
+[right]
+big @n1 Nora is __@n1b its CPA__
+list plain
+- @n2 She prepares __@n2b its tax return__
+- @n3 She also knows that it wants // to __@n3b sell one of its stores__
+--- @tw
+# __@ti2 Two rules__ protect all that
+buckets h=210
+- @t1 ![tax-return] Federal tax law
+  - @t1a Covers what she gets // for __@t1b the tax return__
+  - @t1c She may not __@t1d tell it, or use it__
+- @t2 ![law-books] The AICPA Code
+  - @t2a Covers __@t2b everything confidential__
+  - @t2c So __@t2d the store__, too
+big @t3 Both rules ask for the client's __@t3b* consent__
+small AICPA: American Institute of Certified Public Accountants
+--- @us
+# She told nobody, and __@ti3=yellow it still takes consent__
+[left 38]
+image policy-office 1:1 w=460
+[right]
+list plain
+- @u1 Nora would like to sell Kodiak Corp. // __@u1b an insurance policy__
+- @u2 To set the price, she looks at // __@u2b its tax return__
+- @u3 That is __@u3b=yellow a use__ of the return
+big @u4 She needs a consent first, // and it has to be __@u4b* in writing__
+```
+
+This is [no] Nora. [n1] She's [n1b] the CPA for [ti1] Kodiak Corp. [n2] She prepares [n2b] its tax return. [n3] And she also knows that it wants to [n3b] sell one of its stores. Nobody else knows that yet. [tw] There are [ti2] two rules that protect all that. [t1] Federal tax law covers what she gets [t1a] for [t1b] the tax return. [t1c] She may not [t1d] tell it to anybody, or use it for anything else. [t2] The AICPA Code is the CPAs' own rule book. [t2a] It covers [t2b] everything that's confidential, [t2c] so that means [t2d] the store, too. [t3] And both of them ask for the same thing, the client's [t3b] consent. [us] It isn't only about telling people. [u1] Say that Nora would like to sell Kodiak [u1b] an insurance policy. [u2] To set the price, she looks at [u2b] its tax return. She [ti3] told nobody. [u3] But that's [u3b] a use of the return. [u4] So she needs a consent first, and for tax information, it has to be [u4b] in writing.
+
+## What it costs to break them (cost)
+
+```screen
+# The tax law charges __@ti1 $250 each time__
+stack @s1 max=15000 The returns of 8 clients
+- @s1b green 2000 __@s1c $2,000__
+stack @s2 max=15000 The returns of 60 clients
+- @s3 green 10000 __@s3b* $10,000__ ;; The most in one year
+- @s4 (hatch) 5000 $5,000 ;; Not charged
+--- @cr
+# If she knew it, it can be __@ti2=yellow a crime__
+[left 38]
+image handcuffs 1:1 w=460
+[right]
+big @k1 She did it __@k1b knowingly__, // or she __@k1c did not care__
+list plain
+- @k2 A fine of up to __@k2b=yellow $1,000__
+- @k3 Up to __@k3b=yellow 1 year__ in prison, or both
+- @k4 And the state board can act // against __@k4b her license__
+```
+
+So what does it cost to break the tax rule? [ti1] It's $250, each time. [s1] Say that Nora gives the returns of 8 clients to an insurance company, without consent. [s1b] That's [s1c] $2,000. [s2] For 60 clients, it would be $15,000. [s3] But the most that she can pay in one year is [s3b] $10,000, [s4] so the rest isn't charged. [cr] And it can get worse. [k1] If she did it [k1b] knowingly, or she just [k1c] didn't care, it can be [ti2] a crime. [k2] Then there's a fine of up to [k2b] $1,000, [k3] and up to [k3b] a year in prison, or both. [k4] And the state board can act against [k4b] her license.
+
+## Who does not need consent? (who)
+
+```screen
+# __@ti1 Four times__, Nora does not need consent
+cards h=230
+- @e1 ![gavel] A subpoena // or a summons ;; If it is __@e1b valid__
+- @e2 ![magnifier] A review // of her firm ;; By a CPA from // __@e2b another firm__
+- @e3 ![hearing] An ethics // inquiry ;; AICPA, or // __@e3b the state board__
+- @e4 ![law-books] The law and // the standards ;; What they // __@e4b make her do__
+--- @sub
+# Is it __@ti4 a real subpoena__?
+[left 38]
+image lawyer 1:1 w=480
+[right]
+big @i1 Another company's lawyer // writes to Nora
+list plain
+- @i2 A letter that __@i2b asks nicely__: // Kodiak Corp. has to consent
+- @i3 A subpoena from __@i3b a court__: // she has to follow it
+- @i4 She hands over what it asks for, // and __@i4b nothing more__
+--- @el
+# Everybody else has __@ti2=yellow to wait__
+[left 38]
+image consultant 1:1 w=480
+[right]
+list plain
+- @f1 A bank: what was __@f1b last year's profit__?
+- @f2 A reporter: is __@f2b a store for sale__?
+- @f3 The owner's son: // how much does __@f3b the company make__?
+big @f4 Not without __@f4b* Kodiak Corp.'s consent__
+--- @fk
+# __@ti5 Two questions__, before she tells anybody
+fork
+- @w1 Did the client consent? | @w1b Yes > She may tell, as far as the consent goes
+- @w2 Is it one of the four? | @w2b Yes > She may tell, as far as it is needed
+- @w3 (end) She says no
+```
+
+There are [ti1] four times when Nora doesn't need consent. [e1] The first is a subpoena, or a summons. That's an official order to hand something over, and she has to follow it, if it's [e1b] valid. [e2] The second is a review of her own firm. Every few years, a CPA from [e2b] another firm looks at how well it works, and has to see some files. [e3] The third is an ethics inquiry, from the AICPA or from [e3b] the state board. [e4] And the last is the law, and the professional standards. She can always do what they [e4b] make her do. [sub] But look twice at the first one. [i1] Say that another company is suing Kodiak, and its lawyer writes to Nora. Is that [ti4] a real subpoena? [i2] A letter that only [i2b] asks nicely isn't. So Kodiak has to consent first. [i3] If it's a valid subpoena from [i3b] a court, she has to follow it, whatever Kodiak says. [i4] But she hands over what it asks for, and [i4b] nothing more. [el] Everybody else has [ti2] to wait. [f1] A bank calls Nora, and asks about [f1b] last year's profit. [f2] A reporter wants to know if [f2b] a store is for sale. [f3] Then the owner's son calls, and asks how much [f3b] the company makes. [f4] She tells all three the same thing: not without [f4b] the company's consent. [fk] So there are [ti5] two questions, before she tells anybody anything. [w1] Did the client consent? [w1b] If yes, she may tell, as far as the consent goes. [w2] If not, is it one of the four? [w2b] If yes, she may tell what's needed for that. [w3] And if it's neither, she says no.
+
+## Is it the firm, or the client, that is for sale? (sale)
+
+```screen
+# __@ti1 Nora's own firm__ may be for sale
 [left 46]
 image handshake 16:9 w=640
 [right]
 list plain
-- @s1 Oakwood CPAs LLP wants // to buy __@s1b the firm__
-- @s2 Under the __@s2c AICPA Code__, it may // review __@s2b sample client files__
-- @s3 Allowed without consent, with // __@s3b* confidentiality precautions__
---- @cli
-# Now flip it: __@ti2=yellow the client is for sale__
-[left 38]
-image pass-file 1:1 w=480
-[right]
-list plain
-- @b1 Polar Inc. wants to buy // __@b1b Kodiak Corp.__
-- @b2 It asks Nora for __@b2b three years // of working papers__
-- @b3 It offers to sign // __@b3b=yellow a confidentiality agreement__
-big @b4! Still __@b4b=yellow* no__: only Kodiak Corp. // can consent
---- @cmp
-# Whose business is for sale __@ti3 changes the rule__
-buckets h=210
-- @m1 ![handshake] __@m1b* Selling the CPA firm__
-  - @m2 Prospective purchase, sale, // or merger of the practice
-  - @m3 Review allowed with // __@m3b* confidentiality precautions__
-- @m4 ![locked-files] __@m4b* Selling the client__
-  - @m5 Buyer wants the client's // tax working papers
-  - @m6 Needs __@m6b=yellow* client's written consent__
---- @ai
-# Outside and AI tools take __@ti4 two steps__
-[left 38]
-image laptop 1:1 w=480
-[right]
-list numbers
-- @i1 __@i1b* Inform the client__ before using // a third-party provider
-- @i2 Hold a __@i2b* confidentiality contract__, // or get __@i2c* specific consent__
-note @i3 A free public AI tool that trains on your inputs __@i3b=yellow breaks the rule__
-```
-
-Now watch the exam's favorite trap. Suppose Pine and Cedar is thinking of [ti1] selling its practice. [s1] Oakwood CPAs wants to buy [s1b] the firm, [s2] and asks to inspect [s2b] sample client files. Under the [s2c] AICPA Code, a CPA may allow that due-diligence review without client consent, [s3] if the firm takes [s3b] written confidentiality precautions. [cli] Now flip it: [ti2] the client is for sale. [b1] Polar Inc. wants to buy [b1b] Kodiak Corp., [b2] and asks Nora for [b2b] three years of working papers. Kodiak has not consented. [b3] Polar even offers [b3b] a confidentiality agreement. [b4] Still [b4b] no. [cmp] Whose business is for sale [ti3] changes the rule. [m1] [m1b] Selling the CPA firm [m2] carries a narrow review exception [m3] backed by [m3b] confidentiality precautions. [m4] [m4b] Selling the client [m5] carries none: [m6] a buyer's promise never replaces [m6b] the client's written consent. [ai] Cloud software, outsourced preparers, and AI tools take [ti4] two steps. [i1] First, [i1b] inform the client. [i2] Second, hold a [i2b] confidentiality contract with the provider, or get [i2c] specific consent. [i3] Pasting a client's ledger into a free public AI tool that trains on inputs [i3b] breaks the rule.
-
-## Keeping client data safe (safeguards)
-
-```screen
-# Tax preparers must __@ti1 safeguard client data__
-[left 38]
-image privacy-shredder-vault 1:1 w=480
-[right]
-big @g1 Treated as __@g1b* financial institutions__
-list plain
-- @g2 Under the __@g2b Gramm-Leach-Bliley Act__
-- @g3 Must protect client data // security and confidentiality
-- @g4 Must keep a __@g4b* written security plan__
---- @ftc
-# Stolen laptop? Take __@ti2 two steps__
-stairs
-- @q1 Was __@q1b* unencrypted__ // client data exposed? | @q1+1.2 No > No FTC notice
-- @q2 Were __@q2b* 500 or more__ // customers affected? | @q2+1.2 No > No FTC notice
-- @q3 (end) Notify the FTC // __@q3b* within 30 days__
-small FTC: Federal Trade Commission (Safeguards Rule)
---- @dt
-# Count __@ti3 30 days__ from discovery
-timeline pad=40 0..40
-- @t1 5 w=320 __@t1b May 2__ ;; Laptop theft discovered
-- @t2 35 w=340 __@t2b* June 1__ ;; Last day to notify FTC
-- @t3 span green 5..35 __@t3b As soon as possible, at most 30 days__
-small FTC: Federal Trade Commission
---- @scn
-# Three stolen laptops, __@ti4 three results__
-table What was on the stolen laptop | Must notify the FTC?
-- @n1 650 clients, __@n1b unencrypted__ | @n1c! __@n1d* Yes__, within 30 days
-- @n2 650 clients, __@n2b encrypted__ | @n2c! __@n2d=yellow No__
-- @n3 420 clients, __@n3b unencrypted__ | @n3c! __@n3d=yellow No__ (under 500)
-small FTC: Federal Trade Commission
-```
-
-Confidentiality also covers data security. Federal privacy law requires tax preparers to [ti1] safeguard client data. [g1] Under [g2] the [g2b] Gramm-Leach-Bliley Act, preparers count as [g1b] financial institutions. [g3] Nora's firm must protect client records [g4] and maintain a [g4b] written security plan. [ftc] Suppose a thief steals a firm laptop holding returns. Under the {FTC|F T C}'s Safeguards Rule, take [ti2] two steps. [q1] First, was [q1b] unencrypted data exposed? If encryption locked the thief out and the key stayed safe, no notice is due. [q2] Second, were [q2b] 500 or more customers affected? [q3] If yes to both, notify the {FTC|F T C}, the Federal Trade Commission, [q3b] within 30 days. [dt] Count [ti3] 30 days from discovery, not from the theft itself. [t1] Discover the breach on [t1b] May 2, [t3] and report [t3b] as soon as possible, [t2] by [t2b] June 1 at the latest. [scn] Check [ti4] three stolen laptops. [n1] 650 clients, [n1b] unencrypted? [n1c] [n1d] Yes, notify within 30 days. [n2] 650 clients, [n2b] encrypted? [n2c] [n2d] No. [n3] 420 clients, [n3b] unencrypted? [n3c] [n3d] No, under 500.
-
-## Who owns the working papers (papers)
-
-```screen
-# Nora's working papers belong to __@ti1* Nora__
-[left 38]
-image filing-cabinet 1:1 w=480
-[right]
-big @o1 Even though Kodiak Corp. // __@o1b paid the fee__
-list plain
-- @o2 Schedules, analyses, and notes // are __@o2b* working papers__
-- @o3 They are the __@o3b* CPA's property__
-- @o4 Kodiak Corp. has __@o4b=yellow no ownership right__
---- @who
-# What counts as a __@ti1b working paper__?
-buckets h=210
-- @p1 ![notes] __@p1b* Nora's working papers__
-  - @p2 Depreciation schedules and // tax calculations
-  - @p3 Adjusting entries and // engagement notes
-- @p4 ![three-folders] __@p4b* Kodiak Corp.'s records__
-  - @p5 Bank statements, invoices, // and receipts
-  - @p6 Original contracts and // prior tax returns
---- @sep
-# Ownership and confidentiality are __@ti2 two separate rules__
-svg h=480
-<g data-at="x1"><picture name="notes" x="280" y="245" width="240" height="215" /><text x="280" y="310" text-anchor="middle" font-weight="500" hl="x1b*">Ownership</text><text class="ax" x="280" y="356" text-anchor="middle">Belongs to the CPA</text></g>
-<g data-at="x2"><picture name="locked-files" x="1220" y="245" width="240" height="215" /><text x="1220" y="310" text-anchor="middle" font-weight="500" hl="x2b*">Confidentiality</text><text class="ax" x="1220" y="356" text-anchor="middle">Protects the client</text></g>
-<road y="145" from="460" to="1040" data-at="x3" />
-<text data-at="x3" x="750" y="96" text-anchor="middle" hl="x3b=yellow">Neither cancels the other</text>
-<text data-at="x4" x="750" y="452" text-anchor="middle" hl="x4b">Nora keeps them, yet still needs consent to share them</text>
-```
-
-Next, who owns the papers in the file? [o1] Even though Kodiak Corp. [o1b] paid the fee, paying buys Nora's service, not her work file. [o2] The schedules, analyses, and notes she creates are her [o2b] working papers. [o3] They belong to [ti1] [o3b] Nora, not the client. [o4] Kodiak has [o4b] no ownership right in them. [who] Separate [ti1b] working papers from client records right away. [p1] [p1b] Nora's working papers include [p2] depreciation schedules, tax calculations, [p3] adjusting entries, and engagement notes. [p4] [p4b] Kodiak's own records include [p5] bank statements, invoices, receipts, [p6] original contracts, and prior returns. [sep] Keep [ti2] two separate rules apart. [x1] [x1b] Ownership sits with the CPA. [x2] [x2b] Confidentiality protects the client. [x3] [x3b] Neither cancels the other. [x4] Nora keeps the papers, [x4b] yet still needs Kodiak's written consent before showing them to Polar Inc.
-
-## Returning records in a fee dispute (dispute)
-
-```screen
-# Kodiak Corp. leaves and owes __@ti1=yellow $6,000__
-[left 38]
-image worried 1:1 w=480
-[right]
-list plain
-- @f1 It ends the engagement // and asks for __@f1b all its files__
-- @f2 It still owes __@f2b $6,000__ for // this year's finished return
-big @f4! __@f4b=yellow* Client records go back__ // even if fees are unpaid
---- @fk
-# Sort every paper with __@ti2 two questions__
-fork
-- @r1 Did Nora prepare // this paper? | @r1b No > __@r1c* Return it now__
-- @r2 Is the fee for this // specific paper unpaid? | @r2b No > __@r2c* Return it now__
-- @r3 (end) Nora may __@r3b* hold it back__
---- @tbl
-# Five items in Nora's folder
-table Item in the folder | What must Nora do?
-- @i1 Bank statements and invoices | @i1b! __@i1c* Return now__ (client records)
-- @i2 Outside equipment appraisal | @i2b! __@i2c* Return now__ (third-party record)
-- @i3 Last year's filed return | @i3b! __@i3c* Return now__ (already delivered)
-- @i4 This year's undelivered return | @i4b! __@i4c May hold__ until $6,000 is paid
-- @i5 Nora's working papers | @i5b! __@i5c Keep__ (Nora's property)
-text @i6 Nora may keep __@i6b copies__ of everything she returns
---- @st
-# One narrow exception: __@ti3 a state-law lien__
-[left 38]
-image ledger 1:1 w=460
-[right]
-list plain
-- @l1 Most states bar holding // client records for unpaid fees
-- @l2 Where state law allows a lien, // Circular 230 requires two things:
-- @l3 Return papers that __@l3b* must be attached__ // to the tax return
-- @l4 Give __@l4b* reasonable access__ // to review and copy the rest
-```
-
-Now add a fee dispute. Kodiak Corp. leaves Nora while owing [ti1] $6,000. [f1] It demands [f1b] all its files. [f2] The unpaid [f2b] $6,000 is for this year's finished corporate return. [f4] Under Circular 230, [f4b] client records must go back promptly on request, even when fees are unpaid. [fk] Sort every sheet with [ti2] two questions. [r1] Did Nora prepare it? [r1b] If not, [r1c] return it now. [r2] Is the fee for that specific work product still unpaid? [r2b] If not, [r2c] return it now. [r3] Only if both are yes may Nora [r3b] hold it back. [tbl] Run five items through that filter. [i1] Bank statements and invoices? [i1b] [i1c] Return now. [i2] A third-party equipment appraisal? [i2b] [i2c] Return now. [i3] Last year's filed return, already delivered? [i3b] [i3c] Return now. [i4] This year's undelivered return, tied to the unpaid $6,000? Nora [i4b] [i4c] may hold it until paid. [i5] Her working papers? [i5b] [i5c] Keep them. [i6] And she may keep [i6b] copies of everything she returns. [st] Watch one narrow nuance: [ti3] a state-law lien. [l1] Most states ban holding client records. [l2] Where state law allows a lien, Circular 230 still requires Nora to [l3] return papers that [l3b] must be attached to the return, [l4] and give [l4b] reasonable access to review and copy the rest.
-
-## When the IRS sends a summons (summons)
-
-```screen
-# Owning the papers __@ti1=yellow never blocks a summons__
+- @g1 Another CPA firm wants __@g1b to buy it__
+- @g2 It asks to look at __@g2b some client files__
+big @g3 The AICPA Code allows it, // __@g3b* without consent__
+text @g4 The buyer should sign that it // __@g4b keeps them confidential__
+--- @cf
+# What if __@ti2=yellow her client__ is for sale?
 [left 46]
 image confidential-envelope-lock 16:9 w=640
 [right]
+big @h1 Polar Inc. wants to buy // __@h1b Kodiak Corp.__
 list plain
-- @s1 The IRS may summon records // from __@s1b* anyone__ holding them
-- @s2 Obeying a valid summons // __@s2b does not break__ the AICPA Code
-- @s3 Ownership gives Nora // __@s3b=yellow no right to refuse__
---- @wp
-# Routine workpapers are not __@ti2 attorney work product__
-buckets h=210
-- @w1 ![audit] __@w1b* Routine CPA workpapers__
-  - @w2 Made for tax returns or // financial statement audits
-  - @w3 __@w3b=yellow* No work-product privilege__
-- @w4 ![lawyer] __@w4b* Attorney work product__
-  - @w5 Made __@w5b* in anticipation of litigation__
-  - @w6 __@w6b Qualified protection__ in federal law
---- @blk
-# What can still __@ti3 stop an IRS summons__?
-list ticks
-- (v@k1) @k1 Tax advice in a __@k1b* noncriminal__ federal tax matter
-- (v@k2) @k2 Work for a lawyer under a __@k2b* Kovel arrangement__
-- (x@k3) @k3 Return worksheets or __@k3b=yellow audit tax workpapers__
---- @fif
-# The Fifth Amendment __@ti4=yellow does not follow the papers__
-[left 38]
-image courthouse 1:1 w=480
-[right]
-big @v1 The privilege is __@v1b* personal__
-list plain
-- @v2 Protects an individual against // __@v2b self-incrimination__
-- @v3 Does __@v3b=yellow not protect__ records // sitting in Nora's office
-- @v4 Never applies to a // __@v4b=yellow corporation__ like Kodiak Corp.
+- @h2 It asks for __@h2b 3 years__ // of Nora's papers
+- @h3 It will sign that it // __@h3b keeps them confidential__
+big @h4 It is __@h4b=yellow* still no__
+--- @wb
+# Whose business __@ti3 is for sale__?
+table | The CPA's firm | The CPA's client
+- @m1 The buyer promises to keep it quiet | @m1a __@m1a+0.2 Enough__ | @m1b __@m1b+0.2=yellow Not enough__
+- @m2 The client's consent | @m2a Not needed | @m2b __@m2b+0.2* Needed__
 ```
 
-One last twist ties ownership to disclosure. Suppose the IRS serves a summons on Nora for her working papers. [ti1] Owning them never blocks a summons. [s1] The IRS can summon relevant records from [s1b] anyone holding them, including the CPA. [s2] Obeying a valid summons [s2b] never violates the AICPA Code, [s3] and owning the file gives Nora [s3b] no right to refuse. [wp] Nor can Nora claim [ti2] attorney work product for ordinary files. [w1] [w1b] Routine CPA workpapers, including an auditor's tax accrual workpapers, [w2] are made for filing returns or auditing, [w3] so federal law gives [w3b] no work-product privilege. [w4] [w4b] Attorney work product grants [w6] [w6b] qualified protection only for materials prepared [w5] [w5b] in anticipation of litigation. [blk] So what can still [ti3] stop an IRS summons? [k1] Tax advice under the tax practitioner privilege in a [k1b] noncriminal federal matter. [k2] Or confidential work a lawyer hires Nora to do under a [k2b] Kovel arrangement. [k3] Return worksheets and [k3b] audit tax workpapers stay open. [fif] And the Fifth Amendment [ti4] does not follow the papers. [v1] That privilege is [v1b] personal, [v2] protecting an individual against [v2b] self-incrimination. [v3] It does [v3b] not shield records sitting in Nora's office, [v4] and never protects a [v4b] corporation like Kodiak Corp.
+Now, say that [ti1] Nora's own firm is for sale. [g1] Another CPA firm wants [g1b] to buy it. [g2] Before it pays, it asks to look at [g2b] some client files. [g3] The AICPA Code allows that, [g3b] without asking every client. [g4] But Nora's firm has to be careful, so the buyer should sign that it [g4b] keeps them confidential. [cf] And what if [ti2] her client is for sale? [h1] Polar wants to buy [h1b] Kodiak. [h2] It asks Nora for [h2b] three years of her papers. [h3] And it's happy to sign that it [h3b] keeps them confidential, just like the other buyer. [h4] But this time, it's [h4b] still no. [wb] So always ask whose business [ti3] is for sale. [m1] If it's the CPA's firm, the buyer's promise [m1a] is enough. If it's the client, [m1b] it isn't. [m2] The consent that you [m2a] didn't need before, [m2b] you need now. Kodiak may be glad to give it, because it wants the sale. But somebody has to ask.
 
-## What a CPA may tell, on one screen (recap)
+## Outside help, and AI (tools)
 
 ```screen
-# Keep it shut, unless __@ti1 a rule opens it__
-recap
-- @r1 :file-pen: Tax return data | Needs __@r1b* written consent__
-- @r2 :gavel: Subpoena or summons | Comply, __@r2b* no consent needed__
-- @r3 :handshake: Selling the CPA firm | Review with __@r3b* confidentiality terms__
-- @r4 :shield: Data breach | __@r4b* 500+ unencrypted__: FTC in 30 days
-- @r5 :folder: Working papers | Owned by __@r5b* the CPA__, still confidential
-- @r6 :undo-2: Client records | __@r6b* Return promptly__, even if unpaid
+# May Nora use __@ti1 outside help__?
+[left 38]
+image robot 1:1 w=460
+[right]
+big @o1 Another company's program, // or __@o1b an AI tool__
+list numbers
+- @o2 She __@o2b* tells the client__ first
+- @o3 She has __@o3b* a contract__ // that keeps the data confidential
+text @o4 No contract? Then she needs // the client's __@o4b consent__
+--- @abr
+# Will the tax papers __@ti4 go abroad__?
+[left 38]
+image globe 1:1 w=460
+[right]
+list plain
+- @j1 Nora's firm has workers // __@j1b in another country__
+- @j2 They could __@j2b type in__ Kodiak Corp.'s numbers
+big @j3 Kodiak Corp. consents first, // __@j3b* in writing__
+--- @ch
+# Not every AI tool __@ti2 is the same__
+buckets h=210
+- @p1 ![contract] The firm's AI tool
+  - @p1a It comes with __@p1b a contract__
+  - @p1c It may not __@p1d keep the data__
+- @p2 ![smartphone] A free public chatbot
+  - @p2a It may __@p2b=yellow keep what she types__
+  - @p2c So she __@p2d=yellow may not use it__ for this
 ```
 
-Keep the map clear: keep it shut unless [ti1] a rule opens it. [r1] Sharing or reusing tax return data requires [r1b] written consent, or brings civil penalties and a misdemeanor. [r2] A valid subpoena, summons, peer review, or ethics inquiry needs [r2b] no client consent. [r3] Selling the CPA firm allows prospective review under [r3b] confidentiality precautions, while selling the client still needs consent. [r4] An unencrypted breach of [r4b] 500 or more customers must reach the {FTC|F T C} within 30 days of discovery. [r5] Working papers belong to [r5b] the CPA, yet stay confidential and open to a summons. [r6] And client records go [r6b] back promptly, even when fees are unpaid.
+Nora's firm doesn't do everything alone. [o1] It uses other companies' programs, and now, [o1b] AI tools. But then that other company can see the client's data, too. So may she use [ti1] outside help? Yes, in two steps. [o2] First, she [o2b] tells the client. [o3] Then she needs [o3b] a contract, where the other company promises to keep the data confidential. [o4] If there's no contract like that, she needs the client's [o4b] consent. [abr] And there's one more question for a tax return. Will the papers [ti4] go abroad? [j1] Say that Nora's firm has workers [j1b] in another country. [j2] They could [j2b] type in the numbers for Kodiak's tax return. It's the same firm, and they're only helping. [j3] But the papers leave the United States, so Kodiak has to consent first, [j3b] in writing. [ch] So not every AI tool [ti2] is the same. Say that she has a long list of Kodiak's customers, and she'd like a summary. [p1] The firm pays for an AI tool, [p1a] and it comes with [p1b] a contract. [p1c] The tool may not [p1d] keep the data, so that's fine. [p2] A free public chatbot is different. [p2a] It may [p2b] keep what she types, and learn from it. [p2c] So she [p2d] may not use it for this.
+
+## Whose papers are they? (papers)
+
+```screen
+# Kodiak Corp. leaves, and wants __@ti1 all the papers__
+[left 38]
+image three-folders 1:1 w=480
+[right]
+big @q1 It still owes Nora __@q1b=yellow $4,000__
+list plain
+- @q2 Her __@q2b working papers__ are hers
+- @q3 It pays for __@q3b her work__, // not for her papers
+- @q4 Its own __@q4b records__ are its own
+--- @st
+# Which papers __@ti2 go back__?
+table In Nora's folder | What she does
+- @r1 Bank statements and invoices | @r1b __@r1b+0.2* Gives them back__
+- @r2 Last year's return, filed and paid for | @r2b __@r2b+0.2* Gives it back__
+- @r3 This year's return, done but not paid for | @r3b __@r3b+0.2 It can wait__ for the $4,000
+- @r4 Her checklists, and her own notes | @r4b __@r4b+0.2 Keeps them__
+--- @bl
+# What if the $4,000 is for __@ti4 something else__?
+[left 38]
+image tax-return 1:1 w=460
+[right]
+list plain
+- @x1 Say that Kodiak Corp. has // __@x1b paid for__ this year's return
+- @x2 The $4,000 is for __@x2b other work__
+big @x3 Then the return __@x3b* goes back__
+text @x4 She can only hold a paper for // __@x4b its own fee__
+--- @sl
+# Some states let her __@ti5 hold the client's records__
+[left 38]
+image statehouse 1:1 w=480
+[right]
+big @y1 Until the client __@y1b pays its bill__
+list plain
+- @y2 She still gives back what must be // __@y2b attached to the tax return__
+- @y3 The client may __@y3b see and copy__ // the other records that it needs for its taxes
+--- @ow
+# They are hers, and __@ti3=yellow still confidential__
+[left 38]
+image locked-files 1:1 w=460
+[right]
+list ticks
+- (v@v1) @v1 Nora __@v1b owns__ her working papers
+- (x@v2) @v2 She may not __@v2b=yellow show them__ to Polar Inc.
+- (x@v3) @v3 She may not __@v3b=yellow refuse__ a valid subpoena
+```
+
+Last, Kodiak moves to another CPA, and it wants [ti1] all the papers. [q1] But it still owes Nora [q1b] $4,000. [q2] Her [q2b] working papers are hers. Those are the papers that she made to do the job. [q3] Kodiak pays for [q3b] her work, and not for her papers. [q4] But its own [q4b] records belong to Kodiak, even if it never pays. [st] So which ones [ti2] go back? [r1] The bank statements and invoices came from Kodiak, [r1b] so they go back. [r2] Last year's return is filed, and paid for, [r2b] so that goes back, too. [r3] This year's return is done, but that's what the $4,000 is for. [r3b] So that one can wait. [r4] And her checklists, and the notes that she made for herself? [r4b] She keeps those. [bl] But what if the $4,000 is for [ti4] something else? [x1] Say that Kodiak has [x1b] paid for this year's return, [x2] and the $4,000 is for [x2b] other work. [x3] Then the return [x3b] goes back. [x4] She can only hold a paper for [x4b] its own fee. [sl] There's one exception. Some states let a CPA [ti5] hold even the client's own records, [y1] until the client [y1b] pays its bill. [y2] Even there, she gives back what has to be [y2b] attached to the tax return. [y3] And the client may [y3b] see and copy the other records that it needs for its taxes. [ow] But remember, they're hers, and they're [ti3] still confidential. [v1] Nora [v1b] owns them. [v2] But she may not [v2b] show them to Polar, even after Kodiak has left. [v3] And if a court sends a valid subpoena, she may not [v3b] refuse, only because she owns them.
+
+## Who may see a client's file? (recap)
+
+```screen
+# Who may see __@ti1 a client's file__?
+recap
+- @r1 :lock: Confidential | Nobody, without __@k1* consent__
+- @r2 :file-text: Tax information | The consent is __@k2* in writing__
+- @r3 :gavel: No consent needed | A valid __@k3* subpoena__, a review, an inquiry
+- @r4 :handshake: The firm is for sale | The buyer, if it __@k4* promises__
+- @r5 :store: The client is for sale | Only if __@k5* the client agrees__
+- @r6 :folder: Working papers | The CPA's, and __@k6* still confidential__
+```
+
+So, who may see [ti1] a client's file? [r1] Nobody, without the client's [k1] consent. [r2] For tax information, that consent has to be [k2] in writing. [r3] You don't need it for a valid [k3] subpoena, a review of your firm, or an ethics inquiry. [r4] If your own firm is for sale, the buyer may look, if it [k4] promises to keep it confidential. [r5] If your client is for sale, the buyer may look only if [k5] the client agrees. [r6] And your working papers are yours, but they're [k6] still confidential.
 
 ## Where to go next (outro)
 
-[links] Before you hand over any sheet from a client's folder, ask two questions: who owns this paper, and which rule lets you show it? [next] Next, we move into business law, starting with how an agency begins and what an agent owes the principal. [date] Rest your eyes for a minute first.
+[links] So before you hand over a paper, ask whose secret is in it. Then ask them first. [next] In the next video, somebody signs a contract for a company, and nobody at the company said that they could. We'll see when the company has to pay anyway. [date] Rest your eyes for a minute first.

@@ -26,20 +26,20 @@ logo apple
 image bond 1:1 w=480
 [right]
 table Apple's bonds due in 2043 |
-- @face Printed on them | ((@face2 $3.00 billion))
+- @face Their __@fcv* face value__ | ((@face2 $3.00 billion))
 - @paid Paid by the buyers | ((@paid2 $2.98 billion))
 text @whyq Why sell a bond __@whyq2=yellow for less__?
 small From Apple's prospectus supplement, April 2013
 --- @why
 # The price is __@why2* not always the face value__
 buckets h=200
-- @lo ![coins-down] A discount
+- @lo ![sale-coat] __@lo3 A discount__
   - @lo Buyers pay __@lo2 less__ than the face
-- @hi ![coins] A premium
+- @hi ![auction] __@hi3 A premium__
   - @hi Buyers pay __@hi2 more__ than the face
 ```
 
-A bond is [ti1] a loan that's cut into equal pieces, [many] so that many investors can lend to one company. [thou] A piece is typically $1,000, [prom] and the company promises to pay it back on a set date. [ap] In April 2013, Apple sold some bonds, and [ap2] borrowed for 30 years. [face] The amount printed on them was [face2] $3 billion, and that's what Apple will pay back in 2043. [paid] But the buyers paid [paid2] $2.98 billion. [whyq] Why would anybody sell a bond [whyq2] for less than the amount that's printed on it? [why] That's this whole topic. The price is [why2] not always the face value. [lo] It can be [lo2] less, which is a discount, [hi] or [hi2] more, which is a premium. [title] In this video, we'll look at [promises] what a bond promises, [kinds] the kinds of bonds, and [seesaw] why the price moves. Then we'll [price] work out a price, put a discount [books] on the books, and turn it around [premium] into a premium. And we'll see what happens [later] when rates change later, and where [costs] the cost of selling bonds goes.
+A bond is [ti1] a loan that's cut into equal pieces, [many] so that many investors can lend to one company. [thou] A piece is typically $1,000, [prom] and the company promises to pay it back on a set date. [ap] In April 2013, Apple sold some bonds, and [ap2] borrowed for 30 years. [face] The amount printed on a bond is called [fcv] its face value. Here it was [face2] $3 billion, and that's what Apple will pay back in 2043. [paid] But the buyers paid [paid2] $2.98 billion. [whyq] Why would anybody sell a bond [whyq2] for less than the amount that's printed on it? [why] That's this whole topic. The price is [why2] not always the face value. [lo] When buyers pay [lo2] less than the face value, that's called [lo3] a discount. [hi] When they pay [hi2] more, it's called [hi3] a premium. [title] In this video, we'll look at [promises] what a bond promises, [kinds] the kinds of bonds, and [seesaw] why the price moves. Then we'll [price] work out a price, put a discount [books] on the books, and turn it around [premium] into a premium. And we'll see what happens [later] when rates change later, and where [costs] the cost of selling bonds goes.
 
 ## Two promises in every bond (promises)
 
@@ -53,6 +53,7 @@ list plain
 - @b5 It sells bonds: __@b52 $500,000__
 - @y5 Due in __@y52 five years__
 - @r8 Interest at __@r82 8%__, paid twice a year
+- @sr The __@sr2* stated rate__, or __@sr3* coupon rate__
 --- @cash
 # The cash is __@fix* the same, whatever the market does__
 timeline 0..10 pad=80 w=300
@@ -73,9 +74,9 @@ list plain
 - @p2 __@p2b Face value__: $500,000, once, __@p2c at maturity__
 ```
 
-Let's use one company for all of it. [ti1] Grizzly Inc. sells camping gear, and it wants to [new] open new stores. [b5] So it sells [b52] $500,000 of bonds, [y5] due in [y52] five years. [r8] They pay [r82] 8% interest, twice a year. That 8% is the stated rate, or the coupon rate. [cash] So a bond makes two promises. [cps] The first is the interest. [p1] Those payments are called [p1b] coupons. Take 8% of $500,000, for half a year, and each one is [p1c] $20,000. [last] [p2] The second is [p2b] the face value, $500,000, paid once, [p2c] at maturity. Both are written on the bond. So the cash that Grizzly pays is [fix] the same, whatever the market does.
+Let's use one company for all of it. [ti1] Grizzly Inc. sells camping gear, and it wants to [new] open new stores. [b5] So it sells [b52] $500,000 of bonds, [y5] due in [y52] five years. [r8] They pay [r82] 8% interest, twice a year. [sr] That 8% has two names: [sr2] the stated rate, or [sr3] the coupon rate. [cash] So a bond makes two promises. [cps] The first is the interest. [p1] Those payments are called [p1b] coupons. Take 8% of $500,000, for half a year, and each one is [p1c] $20,000. [last] [p2] The second is [p2b] the face value, $500,000, paid once, [p2c] at maturity. Both are written on the bond. So the cash that Grizzly pays is [fix] the same, whatever the market does.
 
-## Five kinds of bonds (kinds)
+## Six kinds of bonds (kinds)
 
 ```screen
 # What stands __@ti1* behind the bond__?
@@ -91,9 +92,19 @@ cards h=230
 - @k4 ![phonecall] __@k4+0.2 Callable__ ;; The company can // pay it off early
 - @k5 ![envelope] __@k5+0.2 Zero-coupon__ ;; Pays only // at the end
 text @deep A zero-coupon bond sells at __@deep2* a deep discount__
+--- @ser
+# Does it come due __@ser2 all at once__?
+stack @term max=400000 __@term2* A term bond__: all on one date
+- @term+0.3 gray 400000 $400,000 ;; Year 4
+stack @sb max=400000 __@sb2* A serial bond__: a part at a time
+- @sb+0.3 green 100000 $100,000 ;; Year 1
+- @sb+0.6 green 100000 $100,000 ;; Year 2
+- @sb+0.9 green 100000 $100,000 ;; Year 3
+- @sb+1.2 green 100000 $100,000 ;; Year 4
+text @spr Price __@spr2 each part alone__, then add them up
 ```
 
-Bonds come in several kinds, and you need to know the names. The first two are about what stands [ti1] behind the bond. [k1] A debenture is unsecured. [k1b] There's nothing behind it but the company's [k1c] credit. [k2] A secured bond [k2b] has [k2c] collateral, such as a factory. [more] Three more can be [ti2] different in other ways. [k3] A convertible bond can be turned into common stock. [k4] A callable bond is one that the company can call back, and pay off early, at a set price. [k5] And a zero-coupon bond pays no interest along the way. It pays its face value at the end, [deep] so it sells at [deep2] a deep discount.
+Bonds come in several kinds, and you need to know the names. The first two are about what stands [ti1] behind the bond. [k1] A debenture is unsecured. [k1b] There's nothing behind it but the company's [k1c] credit. [k2] A secured bond [k2b] has [k2c] collateral, such as a factory. [more] Three more can be [ti2] different in other ways. [k3] A convertible bond can be turned into common stock. [k4] A callable bond is one that the company can call back, and pay off early, at a set price. [k5] And a zero-coupon bond pays no interest along the way. It pays its face value at the end, [deep] so it sells at [deep2] a deep discount. [ser] The last kind doesn't come due [ser2] all at once. [term] With a normal bond, called [term2] a term bond, the whole face value is due on one date. [sb] With [sb2] a serial bond, a part of it is due on each of several dates. [spr] To price one, find the present value of [spr2] each part alone, with its own interest, and add them up.
 
 ## Why the price moves (seesaw)
 
@@ -230,10 +241,12 @@ chart h=560 x=0..10 y=440..560:20 $ xt="0 Issued, 10 Maturity" right=190
 - @bot line green 0,461.4 1,464.5 2,467.7 3,471.1 4,474.6 5,478.4 6,482.3 7,486.4 8,490.7 9,495.2 10,500 at=2.4,449 ;; With a discount
 - @fin! ring 10,500
 - @fin! note 8.75,520 ;; $500,000
+- @bot! note 0.15,451 ;; $461,391
+- @top! note 0.15,526 ;; $542,651
 small @cvb Carrying value, in thousands of dollars
 ```
 
-Now turn it around. Say that [ti1] the market rate is 6%. The same bonds sell for $542,651. [a1] Debit cash for that. [a3] Bonds payable is still $500,000. [a2] The extra goes to premium on bonds payable. [cmp] Put the two side by side. [c1] The face value is the same. [c2] A discount is subtracted, [c3] and [ti2] a premium is added. [c4] That gives you each carrying value. [gain] And the premium [gain2] isn't a gain. Investors paid it up front, because the coupons are higher than the market's. So a premium [gain3] lowers Grizzly's interest, over the life of the bonds. [quo] By the way, bond prices are quoted as [quo2] a percent of the face value. [q1] 100 is [q1b] par. [q2] Grizzly's bonds would sell at [q2b] about 92.3 with the discount, [q3] and at [q3b] about 108.5 with the premium. [q4] So if you read that bonds were sold at 102, that's [q4b] 102% of the face value. [cvb] Now look at what comes next. The carrying value moves a little every period. [bot] With a discount, it goes up. [top] With a premium, it goes down. [fin] And both [ti3] end at the face value, on the day that the bonds are due.
+Now turn it around. Say that [ti1] the market rate is 6%. The same bonds sell for $542,651. [a1] Debit cash for that. [a3] Bonds payable is still $500,000. [a2] The extra goes to premium on bonds payable. [cmp] Put the two side by side. [c1] The face value is the same. [c2] A discount is subtracted, [c3] and [ti2] a premium is added. [c4] That gives you each carrying value. [gain] And the premium [gain2] isn't a gain. Investors paid it up front, because the coupons are higher than the market's. So a premium [gain3] lowers Grizzly's interest, over the life of the bonds. [quo] By the way, bond prices are quoted as [quo2] a percent of the face value. [q1] 100 is [q1b] par. [q2] Grizzly's bonds would sell at [q2b] about 92.3 with the discount, [q3] and at [q3b] about 108.5 with the premium. [q4] So if you read that bonds were sold at 102, that's [q4b] 102% of the face value. [cvb] Now look at what comes next. The carrying value moves a little every period. [bot] With a discount, it goes up from $461,391. [top] With a premium, it goes down from $542,651. [fin] And both [ti3] end at the face value, on the day that the bonds are due.
 
 ## When market rates change later (later)
 
@@ -246,6 +259,7 @@ list plain
 - @l1 The market rate goes up __@l1b to 12%__
 - @l2 The bond's price __@l2b goes down__
 - @l3 Grizzly Inc.'s books // __@l3b* keep using 10%__
+- @l4 It owes __@l4b the same payments__
 --- @ap
 # Apple's debt, __@ti2 on the books and in the market__
 logo apple
@@ -256,7 +270,7 @@ stack max=78 The fair value of the same bonds
 small September 26, 2026. Rounded, from Apple's Form 10-K for fiscal 2026
 ```
 
-What if market rates change [ti1] after the bonds are sold? [l1] Say that they go up [l1b] to 12%. [l2] In the market, the price of Grizzly's bonds [l2b] goes down. [l3] But Grizzly's books [l3b] keep using 10%, the market rate on the day it sold them. It still owes the same payments. [ap] Look at Apple. It borrowed at very low rates around 2020, and then rates went up. [a1] In September 2026, all of its bonds were on its balance sheet at about [a1n] $78 billion. [a2] In the market, they were worth about [a2n] $64 billion. Both numbers are in its annual report: [ti2] one on the balance sheet, and one in the notes to the statements.
+What if market rates change [ti1] after the bonds are sold? [l1] Say that they go up [l1b] to 12%. [l2] In the market, the price of Grizzly's bonds [l2b] goes down. [l3] But Grizzly's books [l3b] keep using 10%, the market rate on the day it sold them. [l4] After all, it still owes [l4b] the same payments. [ap] Look at Apple. It borrowed a lot when rates were very low, and then rates went up. [a1] In September 2026, all of its bonds were on its balance sheet at about [a1n] $78 billion. [a2] In the market, they were worth about [a2n] $64 billion. Both numbers are in its annual report: [ti2] one on the balance sheet, and one in the notes to the statements.
 
 ## What it costs to sell bonds (costs)
 
@@ -281,7 +295,7 @@ statement Grizzly Inc. ;; Balance sheet | Day one
 - @s1 __@s1+0.2 Bonds payable__ | $500,000
 - @s2 __@s2+0.2 Less unamortized discount__ | (38,609)
 - @s3 __@s3+0.2 Less debt issue costs__ | (12,000)
-- @s4 (double) __@s4+0.2 Net carrying amount__ | $449,391
+- @s4 (double) __@s4+0.2 Net carrying amount__ | ((@s4b $449,391))
 --- @more
 # So __@ti4* the borrowing costs more__
 table Grizzly Inc.'s bonds | Without the costs | With them
@@ -289,7 +303,17 @@ table Grizzly Inc.'s bonds | Without the costs | With them
 - @m2 __@m2+0.2 Cash it pays back__ | $700,000 | $700,000
 - @m3 __@m3+0.2 Rate for each period__ | 5% | ((@m3n About 5.332%))
 - @m4 __@m4+0.2 First period's interest__ | $23,070 | ((@m4n $23,962))
-text @life Amortization rises to __@life3 $3,962__ (carrying amount __@life4 $453,353__): // the $12,000 becomes __@life2 interest expense__, too
+text @life Over the life of the bonds, the $12,000 __@life2* becomes interest expense__, too
+--- @loc
+# One exception: __@loc1 a line of credit__
+[left 38]
+image safe 1:1 w=470
+[right]
+big @lc1 The right to borrow later, __@lc2 for a fee__
+list plain
+- @lc3 Nothing borrowed yet, so there is // __@lc4 no debt to subtract it from__
+- @lc5 The fee can be __@lc6* an asset__
+- @lc7 It is spread __@lc8 evenly__ over the term
 --- @ap
 # Apple's 2043 bonds had __@ti5 both__
 logo apple
@@ -301,7 +325,7 @@ table When it sold them |
 small Rounded, from Apple's prospectus supplement, April 30, 2013. The fee is called an "underwriting discount" there.
 ```
 
-[ti1] Selling bonds isn't free, either. There are [c1] lawyers, [c2] accountants, and [c3] underwriters to pay. [tw] Say that it costs Grizzly [tw2] $12,000. Where does that go? [j0] [n1] It's [n1b] not an asset, and it's [n2] not an expense today. [e1] Debit debt issue costs, [e2] and credit cash. [n3] It's [n3b] a contra-liability, so [ti2] it comes off the debt, the way a discount does. [bs] Start with [s1] the face value. [s2] Subtract the discount, [s3] and the issue costs. [s4] The net carrying amount is $449,391, and that's all the cash that Grizzly [ti3] got to keep. [more] What does that do to the interest? [m1] Grizzly keeps less, [m2] but it still pays back the same $700,000. [ti4] So the borrowing costs more. [m3] The effective rate goes from 5% a period to [m3n] about 5.332%, [m4] and the first period's interest goes up to [m4n] $23,962. [life] After the $20,000 coupon, amortization is [life3] $3,962, bringing the carrying amount to [life4] $453,353, so the issue costs become [life2] interest expense, too, over the life of the bonds. [ap] Now go back to Apple, because its bond had [ti5] both. [p1] The face value was $3 billion. [p2] The discount was $17.5 million, [p3] and the banks' fee was $21 million. [p4] So Apple got [p4n] about $2.96 billion.
+[ti1] Selling bonds isn't free, either. There are [c1] lawyers, [c2] accountants, and [c3] underwriters to pay. [tw] Say that it costs Grizzly [tw2] $12,000. Where does that go? [j0] [n1] You might think it's an asset, or an expense. It's [n1b] not an asset, and it's [n2] not an expense today. [e1] Debit debt issue costs, [e2] and credit cash. [n3] It's [n3b] a contra-liability, so [ti2] it comes off the debt, the way a discount does. [bs] Start with [s1] the face value. [s2] Subtract the discount, [s3] and the issue costs. [s4] The net carrying amount is [s4b] $449,391. And that's all the cash that Grizzly [ti3] got to keep. [more] What does that do to the interest? [m1] Grizzly keeps less, [m2] but it still pays back the same $700,000. [ti4] So the borrowing costs more. [m3] The effective rate goes from 5% a period to [m3n] about 5.332%, [m4] and the first period's interest goes up to [m4n] $23,962. [life] So over the life of the bonds, the $12,000 [life2] becomes interest expense, too. [loc] There's one exception, [loc1] a line of credit. [lc1] A company pays a bank for the right to borrow later, and the bank charges [lc2] a fee. [lc3] Nothing has been borrowed yet, so there may be [lc4] no debt to subtract that fee from. [lc5] So the company can show it as [lc6] an asset, [lc7] and spread it [lc8] evenly over the term of the line. [ap] Now go back to Apple, because its bond had [ti5] both. [p1] The face value was $3 billion. [p2] The discount was $17.5 million, [p3] and the banks' fee was $21 million. [p4] So Apple got [p4n] about $2.96 billion.
 
 ## The whole thing on one screen (recap)
 

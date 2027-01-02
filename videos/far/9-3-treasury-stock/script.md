@@ -91,7 +91,7 @@ statement Polar Co. ;; Stockholders' equity | Before | After
 - @k1 __@k1b Treasury stock, at cost__ | - | ((@k1c=black (35,000)))
 - (total) @k2 Total equity | $400,000 | ((@k2b $365,000))
 --- @cnt
-# It has issued 10,000 shares, and __@ti4 9,000 are outstanding__
+# It has __@l0 issued 10,000__ shares, and __@ti4 9,000 are outstanding__
 blocks 10 ;; Each block is 1,000 shares |
 - @l1 green 9
 - @l2 gray 1
@@ -101,7 +101,7 @@ list plain
 - @l3 A dividend of $1 a share would cost __@l3b $9,000__, not $10,000
 ```
 
-Let's do it with numbers. Polar Co. makes skis, and [ti1] it buys back 1,000 of its own shares. [s1] They have a par of [s1b] $5, [s2] and when they were new, they sold for [s2b] $25. [s3] Now it pays [s3b] $35 each, [s4] or [s4b] $35,000. [bj] Most companies use the cost method, and it looks at [ti2] only what they paid. [j1] Debit [j1b] treasury stock, because it makes equity smaller. [j2] Credit [j2b] cash. [j3] The $5 of par and the old $25 [j3b] don't matter yet. [bs] On the balance sheet, treasury stock is [ti3] one line, at the end of equity. [k1] Here, [k1b] that line is [k1c] $35,000, and it's subtracted. [k2] So total equity falls from $400,000 to [k2b] $365,000, which is what Polar paid. [cnt] Count the shares, too. Polar has issued 10,000. [l2] Now [l2b] 1,000 are in treasury, [l1] so [l1b] 9,000 are [ti4] outstanding. [l3] If it declares a dividend of $1 a share, that costs [l3b] $9,000.
+Let's do it with numbers. Polar Co. makes skis, and [ti1] it buys back 1,000 of its own shares. [s1] They have a par of [s1b] $5, [s2] and when they were new, they sold for [s2b] $25. [s3] Now it pays [s3b] $35 each, [s4] or [s4b] $35,000. [bj] Most companies use the cost method, and it looks at [ti2] only what they paid. [j1] Debit [j1b] treasury stock, because it makes equity smaller. [j2] Credit [j2b] cash. [j3] The $5 of par and the old $25 [j3b] don't matter yet. [bs] On the balance sheet, treasury stock is [ti3] one line, at the end of equity. [k1] Here, [k1b] that line is [k1c] $35,000, and it's subtracted. [k2] So total equity falls from $400,000 to [k2b] $365,000, which is what Polar paid. [cnt] Count the shares, too. Polar has [l0] issued 10,000, and that number hasn't changed. [l2] But now [l2b] 1,000 of them are in treasury, [l1] so only [l1b] 9,000 are [ti4] outstanding. [l3] That's the number that gets paid. If Polar declares a dividend of $1 a share, it costs [l3b] $9,000, and not $10,000.
 
 ## Selling above cost (above)
 
@@ -120,9 +120,9 @@ journal Sells 400 shares at $40
 --- @gain
 # What if somebody __@ti3 calls it a gain__?
 table | Right | Wrong
-- @d1 Net income, before tax | No change | ((@d1b=black +$2,000))
-- @d2 APIC, treasury stock | +$2,000 | @d2 No change
-- (total) @d3 Total equity | +$16,000 | @d3 +$16,000
+- @d1 Net income, before tax | No change | __@d1b=yellow +$2,000__
+- @d2 APIC, treasury stock | +$2,000 | @d2 __@d2b=yellow No change__
+- (total) @d3 Total equity | +$16,000 | @d3 ((@d3b=black +$16,000))
 text @d4 Total equity __@d4b hides the mistake__, and income is too high
 --- @land
 # So far, equity has __@ti4 $16,000 back__
@@ -131,11 +131,11 @@ statement Polar Co. ;; Stockholders' equity | After buying | After selling 400
 - APIC, common | 200,000 | 200,000
 - @n6 __@n6b APIC, treasury stock__ | - | ((@n6c=black 2,000))
 - Retained earnings | 150,000 | 150,000
-- @n7 Treasury stock, at cost | (35,000) | ((@n7b=black (21,000)))
+- @n7 Treasury stock, __@n7c at $35__ | (35,000) | ((@n7b=black (21,000)))
 - (total) @n8 Total equity | $365,000 | ((@n8b $381,000))
 ```
 
-Next, Polar sells 400 of those shares [ti1] at $40. [a0] That's $16,000 of cash. [a1] They cost $35 each, or [a1b] $14,000, [a2] so there's [a2b] $2,000 more. [a3] It looks like a gain, but [a3b] it isn't one. It came [a4] from the new owners, and a company doesn't earn income by selling its own stock. [aj] So put it in [ti2] paid-in capital. [c1] Debit [c1b] cash for all of it. [c2] Credit treasury stock for [c2b] the cost of those 400, because they're sold. [c3] And credit [c3b] APIC, treasury stock, for the extra. [gain] What if somebody [ti3] calls it a gain? [d1] Then net income is [d1b] too high, [d2] and paid-in capital is too low. [d3] But total equity comes out the same, [d4] so it [d4b] hides the mistake. [land] Here's the balance sheet now. [n6] There's [n6b] a new line, for [n6c] the $2,000. [n7] Treasury stock is down to [n7b] $21,000, which is 600 shares at $35. [n8] And total equity is [n8b] $381,000, so [ti4] all $16,000 is back in.
+Next, Polar sells 400 of those shares [ti1] at $40. [a0] That's $16,000 of cash. [a1] They cost $35 each, or [a1b] $14,000, [a2] so there's [a2b] $2,000 more. [a3] It looks like a gain, but [a3b] it isn't one. It came [a4] from the new owners, and a company doesn't earn income by selling its own stock. [aj] So put it in [ti2] paid-in capital. [c1] Debit [c1b] cash for all of it. [c2] Credit treasury stock for [c2b] the cost of those 400, because they're sold. [c3] And credit [c3b] APIC, treasury stock, for the extra. [gain] What if somebody [ti3] calls it a gain? [d1] Then net income is [d1b] $2,000 too high, [d2] and paid-in capital is [d2b] $2,000 too low. [d3] But net income ends up in equity, too. So total equity [d3b] comes out the same either way, [d4] and it [d4b] hides the mistake. [land] Here's the balance sheet now. [n6] There's [n6b] a new line, for [n6c] the $2,000. [n7] Treasury stock is down to [n7b] $21,000, which is [n7c] 600 shares at $35. [n8] And total equity is [n8b] $381,000, so [ti4] all $16,000 is back in.
 
 ## Selling below cost (below)
 
@@ -222,7 +222,7 @@ stack max=35000 1,000 shares, bought at $35
 - @q2 green 20000 __@q2b $20,000__ ;; The old APIC, at $20
 - @q3 dark 10000 __@q3b=yellow $10,000__ ;; Retained earnings
 text @q4 They first sold for $25, so __@q4b* $10 a share is extra__
-text @q5 Below $25 goes to __@q5b APIC, treasury stock__
+text @q5 Had they cost less than $25: __@q5b APIC, treasury stock__
 --- @pj
 # So the buyback entry has __@ti3 three debits__
 journal Buys back 1,000 at $35
@@ -270,8 +270,8 @@ small Apple's Form 10-K for fiscal 2026
 journal Retires 200 treasury shares
 - @v1 Dr Common stock | __@v1b 1,000__
 - @v2 Dr APIC, common | __@v2b 4,000__
-- @v3 Dr Retained earnings | __@v3b=yellow 2,000__
-- @v4 Cr Treasury stock | __@v4b 7,000__
+- @v3 Dr Retained earnings, 200 × $10 | __@v3b=yellow 2,000__
+- @v4 Cr Treasury stock, 200 × $35 | __@v4b 7,000__
 text @v5 GAAP allows other splits: use this one __@v5b=yellow* unless a question says not to__
 --- @less
 # What if they had cost __@ti3 only $20__?
@@ -281,14 +281,14 @@ table 200 shares, first sold at $25 | Cost $35 | Cost $20
 - (total) @x3 The difference | ($2,000) | ((@x3b=black $1,000))
 - @x4 Where it goes | @x4 __@x4b=yellow Out of retained earnings__ | @x5 __@x5b* Into APIC__
 --- @after
-# Retiring them __@ti4 lowers the shares issued__
+# Retiring 200 __@ti4 lowers the shares issued__
 table | Before | After
 - @y1 Shares issued | 10,000 | ((@y1b 9,800))
 - @y2 Shares outstanding | 9,000 | @y2 __@y2b 9,000__
 - @y3 Total equity | $365,000 | @y3 __@y3b $365,000__
 ```
 
-A company can also cancel the shares, which is called retiring them. That's what Apple does. [u1] In fiscal 2026, it bought back [u1b] $86.5 billion of its stock. [u2] It [ti1] doesn't keep the shares. It [u2b] retires them, so its balance sheet has no treasury stock. [u3] And the shares issued and the shares outstanding are [u3b] the same number. [rj] Now go back to the cost method, when Polar had all 1,000, and say it retires 200 [ti2] that cost $35. [v1] Take out [v1b] the par, [v2] and [v2b] the APIC from when they were new. [v3] The other $10 a share comes out of [v3b] retained earnings. [v4] And the [v4b] treasury stock is gone. [v5] GAAP allows other ways to split the cost, but use this one, [v5b] unless the question tells you to do something else. [less] What if they'd cost [ti3] only $20? [x1] The same $5,000 comes out, [x2] but they cost only $4,000. [x3] So there's [x3b] $1,000 left over. [x4] When they cost more, the difference [x4b] comes out of retained earnings. [x5] When they cost less, it goes [x5b] into APIC, and never into income. [after] What does retiring change? [y1] [ti4] Shares issued go down [y1b] by 200. [y2] Shares outstanding [y2b] don't, [y3] and total equity [y3b] doesn't, either. It already fell when Polar bought them.
+A company can also cancel the shares, which is called retiring them. That's what Apple does. [u1] In fiscal 2026, it bought back [u1b] $86.5 billion of its stock. [u2] It [ti1] doesn't keep the shares. It [u2b] retires them, so its balance sheet has no treasury stock. [u3] And the shares issued and the shares outstanding are [u3b] the same number. [rj] Now go back to the cost method, when Polar had all 1,000, and say it retires 200 [ti2] that cost $35. [v1] Take out [v1b] the par, [v2] and [v2b] the APIC from when they were new. [v3] The other $10 a share comes out of [v3b] retained earnings. [v4] And credit [v4b] treasury stock for what those 200 cost. [v5] GAAP allows other ways to split the cost, but use this one, [v5b] unless the question tells you to do something else. [less] What if they'd cost [ti3] only $20? [x1] The same $5,000 comes out, [x2] but they cost only $4,000. [x3] So there's [x3b] $1,000 left over. [x4] When they cost more, the difference [x4b] comes out of retained earnings. [x5] When they cost less, it goes [x5b] into APIC, and never into income. [after] What does retiring change? [y1] [ti4] Shares issued go down by the 200, to [y1b] 9,800. [y2] Shares outstanding [y2b] don't change, because these weren't outstanding anyway. [y3] And total equity [y3b] doesn't change, either. It already fell when Polar bought them.
 
 ## Shares for free (donate)
 

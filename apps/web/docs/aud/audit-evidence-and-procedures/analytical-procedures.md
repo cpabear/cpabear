@@ -44,13 +44,22 @@ svg h=470
 
 ### Ratios That Point to Misstatements {/* #ratios-that-point-to-misstatements */}
 
-Ratio analysis pays off when the auditor knows which way a misstatement would push a ratio. Two ratios do much of the work for receivables and inventory.
+Ratio analysis pays off when the auditor knows which way a misstatement would push a ratio. Two ratios do much of the work for receivables and inventory, and a third, gross margin, helps with sales.
 
 <Picture name="dusty-coats" />
 
 **Days' sales in receivables** is year-end accounts receivable divided by average daily credit sales (credit sales divided by 365). Fictitious credit sales and accounts that will never be collected both swell receivables relative to sales, so the ratio rises. A rise with no change in credit terms or customers points the auditor toward the **existence** and **valuation** of receivables and the **occurrence** of revenue.
 
 **Inventory turnover** is cost of goods sold divided by average inventory. Obsolete goods that should have been written down, or quantities overstated in the count, swell inventory without adding to cost of goods sold, so turnover falls. A fall points toward the **valuation** and **existence** of inventory.
+
+**Gross margin** is gross profit divided by sales, and it can move either way. A made-up sale adds revenue with no cost of goods sold, because no goods left the building, so the margin rises. Say that a real sale of \$200 costs \$120, a margin of 40%. Add a made-up sale of \$200 with no cost, and sales of \$400 carry only \$120 of cost, a margin of 70%. A margin that falls while the rest of the industry holds steady points toward the **valuation** of inventory and the **cutoff** of revenue. When prices and costs have not changed, a margin that moves needs a reason.
+
+| If this happened | Days' sales in receivables | Inventory turnover | Assertion |
+|---|---|---|---|
+| Credit sales that never took place | Up | No change | Occurrence of revenue, existence of receivables |
+| Customers who cannot pay, with no allowance for them | Up | No change | Valuation of receivables |
+| Obsolete goods, not written down | No change | Down | Valuation of inventory |
+| Goods counted twice | No change | Down | Existence of inventory |
 
 **Example:** Kodiak Corp.'s credit terms and customers did not change in Year 2.
 
@@ -78,7 +87,7 @@ columns h=320 % lines=1
 - green Inventories | 58%
 ```
 
-Receivables grew about twice as fast as sales, and inventories about three times as fast. The company put the higher receivables down to "increased sales in 1997." In November 1998 it [restated the year](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-002145.txt), and net earnings fell to \$38 million. The ratios did not prove that anything was wrong. They showed where to look.
+Receivables grew about twice as fast as sales, and inventories about three times as fast. Days' sales in receivables went from 79 to 92, and although Sunbeam reported a profit, its operations used about \$8 million of cash. The company put the higher receivables down to "increased sales in 1997." In November 1998 it [restated the year](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-002145.txt), and net earnings fell to \$38 million. The ratios did not prove that anything was wrong. They showed where to look.
 
 </RealExample>
 
@@ -710,6 +719,8 @@ The auditor investigates any difference above the threshold. AICPA auditing stan
 2. **Corroborates** the explanation with evidence; an explanation alone is not evidence
 3. Performs **other procedures** if the explanation cannot be corroborated
 
+**Example:** Panda Properties' electricity cost \$900,000 in Year 1 and \$905,000 in Year 2. Next to last year, nothing stands out. But the price of electricity rose 10%, and the buildings used the same amount of power, so the auditor expected \$990,000. The books are \$85,000 short of that, and a bill may be missing.
+
 A difference that cannot be explained and corroborated means the procedure has not provided the planned assurance. The auditor treats it as a potential misstatement, evaluates it with the other misstatements found in the audit, and usually performs tests of details on the account.
 
 For every substantive analytical procedure, AICPA auditing standards require the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB standards require the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
@@ -878,6 +889,8 @@ small The green band is the expectation, give or take $40,000
 
 You could run the same procedure on a real company. Domino's [annual report for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm) says that each U.S. store owes 6% of its sales to an advertising fund. Take the sales of all U.S. stores, subtract those of the stores that Domino's owns, and franchisees sold about \$9.6 billion. That subtraction is ours, and so is the expectation: 6% of those sales, or about \$575 million. Domino's recorded about \$559 million of advertising fees from them, less than 3% lower. The report has an explanation: some stores pay less because of "certain incentives and waivers." An auditor would ask for the list of waivers and see whether it adds up to the difference.
 
+The difference can also be in the expectation. The stores generally pay a royalty of 5.5% of sales too, so the same \$9.6 billion gives about \$527 million, and Domino's recorded about \$677 million. That is about \$150 million more, but the line is called "royalties and fees," and it also holds a technology fee, which was 37.5 cents for each digital order that year. An auditor would add that fee to the expectation and then compare again.
+
 </RealExample>
 
 <MultipleChoice id="MCQ-AUD-00533">
@@ -919,6 +932,8 @@ Near the end of the audit, the auditor steps back and reads the financial statem
 
 If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud**, such as revenue that rose sharply in the last month of the year while cash collections did not.
 
+That is why revenue belongs in this review under both sets of standards, and PCAOB standards ask the auditor to compare it through the end of the period. Management's explanations need support here too. If an explanation is implausible, conflicts with other evidence, or is too vague to check, the auditor performs more procedures instead of accepting it.
+
 <MultipleChoice id="MCQ-AUD-00534">
 
 The auditor's overall review of Grizzly Inc. shows that December revenue was 30% of the year's revenue, compared with about 10% in prior years, and that receivables nearly doubled. None of the audit procedures performed addressed December sales. What should the auditor do?
@@ -935,6 +950,37 @@ The auditor's overall review of Grizzly Inc. shows that December revenue was 30%
 The overall review near the end of the audit asks whether the statements, read as a whole, are consistent with what the auditor learned. If it reveals a previously unrecognized risk of material misstatement, the auditor revises the risk assessment and performs additional procedures before issuing the report. Revenue that spikes in the last month while receivables pile up is a classic sign of improper revenue recognition, so the auditor also considers whether it points to a risk of fraud, for example by testing December sales for cutoff and occurrence.
 
 </MultipleChoice>
+
+### When Two Amounts Do Not Fit Together {/* #when-two-amounts-do-not-fit-together */}
+
+An account can look reasonable next to last year and still conflict with another account. Reading related amounts side by side is what the overall review adds to the tests of each account.
+
+**Example:** The audit of Grizzly Supply Co., a private company that sells tools to builders, is almost done. Its salespeople earn a commission of 5% of sales. The auditor compares the audited amounts of two years:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Sales, January to November | \$7,200,000 | \$7,000,000 |
+| Sales, December | 800,000 | 3,000,000 |
+| Sales for the year | 8,000,000 | 10,000,000 |
+| Receivables at year-end | 900,000 | 2,800,000 |
+| Sales commissions | 400,000 | 404,000 |
+
+- **Too much change:** December went from 10% of the year's sales to 30%, and receivables tripled. Few of the auditor's tests covered December.
+- **Too little change:** Commissions look fine next to last year, but 5% of \$10,000,000 is \$500,000, so the books are \$96,000 short. Turned around, \$404,000 ÷ 5% = \$8,080,000, so nobody earned a commission on \$1,920,000 of the recorded sales.
+
+```drawing
+id: FIG-AUD-01708
+# Nobody earned a commission on $1,920,000 of sales
+text: Grizzly Supply Co. recorded $10,000,000 of sales. The commissions in the books, $404,000 at 5%, pay for only $8,080,000 of them. Nobody earned a commission on the other $1,920,000.
+slide: aud/8.15/quiet/4
+stack max=10000000 Sales in the books: $10,000,000
+- gray 8080000 $8,080,000 ;; With a commission
+- green 1920000 $1,920,000 ;; With none
+```
+
+Management says that customers ordered early to beat a price increase in January, and that the salespeople gave up their commissions on those orders. The auditor finds no announcement of new prices and no signed agreement, so neither explanation is supported. January's credit memos then show that customers returned \$1,900,000 of the goods shipped in December. Without those sales, sales are \$8,100,000, a 5% commission is \$405,000, and receivables are \$900,000, and the amounts fit together again.
+
+The auditor has found a risk that planning missed, and it may be fraud. Before issuing the report, the auditor revises the risk assessment, inspects orders and shipping records for December's sales, asks customers about any right to return the goods, and takes the matter to those charged with governance if it may involve fraud.
 
 ---
 

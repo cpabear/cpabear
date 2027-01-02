@@ -63,10 +63,10 @@ buckets h=190
   - @c2 __@c2 A review__
 - @s3 ![warehouse] __@s3+0.3 Over $20 million__
   - @c3 __@c3 An audit__
-small Yearly receipts. Small Business Administration rule // __@old effective December 17, 2024__
+small Yearly receipts. Small Business Administration rule // __@old published December 17, 2024__
 ```
 
-Preparation and compilation are two jobs that a CPA can do on [stm] a company's financial statements, [work] and they come with [ti1] no promise. [prm] The CPA [pr2] doesn't say that the numbers are right. [look] Now, a reader can't see that [ti2] just by looking. [same] A page that nobody checked [sm2] looks the same as one that somebody did. [tell] So most of the rules here are about one thing: how do you [tl2] tell the reader? [scl] The exam's word for the promise is assurance. [rea] An audit gives [re2] reasonable assurance. [lim] A review gives [li2] limited assurance. [non] And preparation and compilation give none at all. [sba] So who would [who1] be happy with none? Take the {SBA|S B A}, the Small Business Administration. [prog] It has a program that helps [pg2] small disadvantaged companies win government contracts, [send] and each year, they [sd2] send in their statements. [sizes] How much assurance it asks for [ti3] depends on their size. [s3] With yearly receipts of more than $20 million, [c3] it's an audit. [s2] From $7.5 to $20 million, [c2] a review is enough. [s1] And under that, [c1] a compilation will do. Those are the sizes since [old] a rule from December 2024. [title] In this video, we'll do [prep] a preparation and [comp] a compilation, read [report] the report line by line, and then change the facts: [change] the notes are missing, [land] a number is wrong, or [later] we learn something too late.
+Preparation and compilation are two jobs [work] that a CPA can do on [stm] a company's financial statements, and they come with [ti1] no promise. [prm] The CPA [pr2] doesn't say that the numbers are right. [look] Now, a reader can't see that [ti2] just by looking. [same] A page that nobody checked [sm2] looks the same as one that somebody did. [tell] So most of the rules here are about one thing: how do you [tl2] tell the reader? [scl] The exam's word for the promise is assurance. [rea] An audit gives [re2] reasonable assurance. [lim] A review gives [li2] limited assurance. [non] And preparation and compilation give none at all. [sba] So who would [who1] be happy with none? Take the {SBA|S B A}, the Small Business Administration. [prog] It has a program that helps [pg2] small disadvantaged companies win government contracts, [send] and each year, they [sd2] send in their statements. [sizes] How much assurance it asks for [ti3] depends on their size. [s3] With yearly receipts of more than $20 million, [c3] it's an audit. [s2] From $7.5 to $20 million, [c2] a review is enough. [s1] And under that, [c1] a compilation will do. Those are the sizes since [old] a rule from December 2024. [title] In this video, we'll do [prep] a preparation and [comp] a compilation, read [report] the report line by line, and then change the facts: [change] the notes are missing, [land] a number is wrong, or [later] we learn something too late.
 
 ## Meet Panda Industries (ours)
 
@@ -129,7 +129,7 @@ doc Panda Industries ;; Balance sheet, December 31, Year 1
 - @who Cash | $50,000
 - @who Inventory | 100,000
 - @who Land | 650,000
-- @who (total) Total assets | $800,000
+- @who (total) Total assets | __@tas $800,000__
 - @leg "__@leg=line No assurance is provided__ // __@lg2=line on these financial statements__."
 [right]
 note @each On __@ea2* each page__ ;; Not only the first
@@ -142,7 +142,7 @@ cards h=230
 - @w3 ![signing-no] __@w3a Withdraw__ ;; We leave the job
 ```
 
-Let's start with a preparation. Panda gives us its records, [pt] and we [ti1] put them together into [pt2] financial statements. [chk] We don't [ck2] check the records, [rep] and we don't [rp2] write a report. [prob] That leaves [ti4] a problem. The bank has our pages, and no report to go with them. [how] So how will it know that [hw2] nobody checked them? [who] The answer is [ti2] on the page itself. At the bottom, it says, quote, [leg] "No assurance is provided [lg2] on these financial statements." [each] And it has to be on [ea2] each page, because one page can end up on somebody's desk without the others. [cant] What if we [ti3] can't put it there? Say that Panda's software won't let us add a line. Then we have three choices. [w1] We can write [w1a] a disclaimer, which makes it clear that there's no assurance. [w2] We can do [w2a] a compilation instead, because that comes with a report. [w3] Or we can [w3a] withdraw.
+Let's start with a preparation. Panda gives us its records, [pt] and we [ti1] put them together into [pt2] financial statements. [chk] We don't [ck2] check the records, [rep] and we don't [rp2] write a report. [prob] That leaves [ti4] a problem. The bank has our pages, and no report to go with them. [how] So how will it know that [hw2] nobody checked them? [who] The answer is [ti2] on the page itself. Here's Panda's balance sheet: cash, inventory, and land, [tas] $800,000 in all. And at the bottom, it says, quote, [leg] "No assurance is provided [lg2] on these financial statements." [each] And it has to be on [ea2] each page, because one page can end up on somebody's desk without the others. [cant] What if we [ti3] can't put it there? Say that Panda's software won't let us add a line. Then we have three choices. [w1] We can write [w1a] a disclaimer, which makes it clear that there's no assurance. [w2] We can do [w2a] a compilation instead, because that comes with a report. [w3] Or we can [w3a] withdraw.
 
 ## What a preparation can leave out (leave)
 
@@ -151,32 +151,37 @@ Let's start with a preparation. Panda gives us its records, [pt] and we [ti1] pu
 [left 60]
 doc Panda Industries ;; Balance sheet, December 31, Year 1
 - @face Substantially __@fc2=line all disclosures__
-- @face+0.1 required by accounting principles
-- @face+0.2 generally accepted in the United
-- @face+0.3 States of America are
-- @face+0.4 __@fc3=line not included__.
+- @face+0.1 required by accounting principles...
+- @face+0.2 are __@fc3=line not included__.
 [right]
 note @ok1 The page __@ok2 says so__ ;; On the face of the statements
 note @mis Nobody means to __@mi2 mislead__ ;; Then it is allowed
 --- @fut
-# A look ahead needs __@ti2 its assumptions__
+# We can prepare __@ti4 a look ahead__, too
+buckets h=210
+- @fc1 ![telescope] __@fo2* A forecast__
+  - @fc1 What management // __@fo3 expects to happen__
+- @pj1 ![second-plant] __@pj2* A projection__
+  - @pj1 What if it __@pj3 builds // a second plant__?
+--- @asm
+# A look ahead __@ti2 needs its assumptions__
 [left 38]
 image second-plant 1:1 w=480
 [right]
-big What if it builds a second plant?
 list
 - (v@sum) @sum __@sm3* The significant assumptions__
-- (v@hyp) @hyp Which one is __@hy2 hypothetical__: // the second plant
-- (v@limit) @limit The __@lm2 limits__ of the numbers
+- (v@hyp) @hyp In a projection, which one is // __@hy2 hypothetical__: the second plant
+- (v@limit) @limit And the __@lm2 limits__ of its numbers
+text @nolf Without them, __@nol=yellow we do not prepare it__
 --- @cons
 # Is it a preparation __@ti3 at all__?
 fork
 - @q1 (no) Are the statements // the main point of the job? ;; We were hired for __@cf a cash flow model__ | @no1 No > __@no2=yellow Consulting__
-- (end) A preparation, under the SSARS
+- (end) A preparation, __@yes whatever the contract calls it__
 small @new Also excluded: __@nw2 business valuation, litigation support__, or CFO advisory work
 ```
 
-Now Panda's owner asks us to [ti1] leave out the notes. In a preparation, we can leave out substantially all of the disclosures, if two things are true. [face] The page [fc2] says that they're [fc3] missing, [ok1] right on [ok2] the face of the statements. [mis] And nobody's trying to [mi2] mislead anyone. [fut] We can also prepare a look ahead, like a projection of next year if Panda builds a second plant. But there, [ti2] the assumptions have to stay. [sum] We can't leave out the summary of [sm3] significant assumptions, because without it, the numbers mean nothing. [hyp] And a projection has to say which assumption is [hy2] hypothetical, [limit] and describe [lm2] its limits. [cons] And one more job looks like a preparation, and [ti3] isn't. Say that Panda hires us as consultants, to build [cf] a cash flow model, and it happens to produce monthly statements. [q1] Were the statements the main point? [no1] No. So it's [no2] consulting, and these rules don't apply. [new] The same goes for consulting jobs like [nw2] business valuation, litigation support, or CFO advisory work.
+Now Panda's owner asks us to [ti1] leave out the notes. That's allowed in a preparation, if two things are true. [face] The page [fc2] says that they're [fc3] missing, [ok1] right on [ok2] the face of the statements. [mis] And nobody's trying to [mi2] mislead anyone. [fut] So far, those numbers are about the past. We can prepare [ti4] a look ahead, too. [fc1] [fo2] A forecast shows what management [fo3] expects to happen next year. [pj1] [pj2] A projection shows a what-if: what would happen if Panda [pj3] builds a second plant? [asm] But a look ahead [ti2] needs its assumptions. [sum] This time, we can't leave out the summary of [sm3] significant assumptions, because without it, the numbers mean nothing. [hyp] And a projection has to say which assumption is [hy2] hypothetical. Here, that's the second plant. [limit] It also has to describe [lm2] the limits of its numbers. [nolf] If Panda won't include all that, [nol] we don't prepare it. [cons] And one more job looks like a preparation, and [ti3] isn't. Say that Panda hires us as consultants, to build [cf] a cash flow model, and it happens to produce monthly statements. [q1] Were the statements the main point? [no1] No. So it's [no2] consulting, and these rules don't apply. [new] The same goes for consulting jobs like [nw2] business valuation, litigation support, or CFO advisory work. But if the statements are the main point, it's a preparation, [yes] whatever the contract calls it.
 
 ## Compilation: read, but don't test (comp)
 
@@ -260,7 +265,7 @@ list plain
 - @nas Our report gives __@ns2=yellow* no assurance on it__, // either
 ```
 
-Then comes [ti1] the report. It's one paragraph, and it does two things. [p1] First, it says whose numbers these are. "[p1a] Management is responsible" for them. [p2] And it says what our job was: we performed [p2a] a compilation, under the standards that we just met. [p3] Then it says [ti2] what we didn't do. We [p3a] "did not audit or review" the statements, and we weren't [p3b] required to perform [p3c] any procedures to verify them. [p4] And we don't express [p4a] an opinion, or [p4c] a conclusion, or provide [p4b] any assurance. Every word that might sound like a promise [all] gets a no. [form] The form is simple, too. An audit report needs a title. This one [ti3] doesn't. [one] It's [on3] a single paragraph, [sgn] with our [sgb] signature, our city and state, [dat] and the date. That's the day [da2] we finished the compilation work. [sup] And what if Panda [ti4] adds something, like a schedule of its shop expenses? That's supplementary information. [xtra] GAAP [xt2] doesn't require it, but a reader might think that we stand behind it. [nas] So our report says that there's [ns2] no assurance on that, either.
+Then comes [ti1] the report. It's one paragraph, and it does two things. [p1] First, it says whose numbers these are. "[p1a] Management is responsible" for them. [p2] And it says what our job was: we performed [p2a] a compilation, under the standards that we just met. [p3] Then it says [ti2] what we didn't do. We [p3a] "did not audit or review" the statements, and we weren't [p3b] required to perform any procedures [p3c] to verify them. In plain words, nobody checked. [p4] And we don't express [p4a] an opinion, or [p4c] a conclusion, or provide [p4b] any assurance. Every word that might sound like a promise [all] gets a no. [form] The form is simple, too. An audit report needs a title. This one [ti3] doesn't. [one] It's [on3] a single paragraph, [sgn] with our [sgb] signature, our city and state, [dat] and the date. That's the day [da2] we finished the compilation work. [sup] And what if Panda [ti4] adds something, like a schedule of its shop expenses? That's supplementary information. [xtra] GAAP [xt2] doesn't require it, but a reader might think that we stand behind it. [nas] So our report says that there's [ns2] no assurance on that, either.
 
 ## Missing notes, and a shareholder (change)
 
@@ -311,7 +316,7 @@ text @gaap GAAP keeps land __@ga2* at cost__
 # First, we __@ti2 ask management to fix it__
 fork
 - @f1 Does management refuse? ;; It __@f1b likes the new number__ | @f2 No > Nothing to report
-- @f3 Can one more paragraph make it clear? ;; To a reader of our report | @f4 No > __@f5=yellow We withdraw__
+- @f3 Can one more paragraph make it clear? | @f4 No > __@f5=yellow We withdraw__
 - @f6 (end) __@f6b* We issue the report__, with the paragraph
 --- @par
 # So __@ti3 the report__ tells the reader
@@ -329,7 +334,7 @@ note @unk No amount? ;; The report says that // __@un2 nobody has worked it out_
 note @pre In a preparation? ;; __@pr3 The statements__ say it, // since there is no report
 ```
 
-Next, a number that's wrong. Panda paid [co2] $650,000 for its land. [cost] An appraiser says it's worth more, so Panda shows it [ti1] at $900,000. [app] That's [ap2] $250,000 too much, [gaap] because GAAP keeps land [ga2] at cost. We noticed it, so we can't ignore it. [ask] First, we [ti2] ask management to fix it. [f2] If it does, there's nothing to report. [f1] But Panda [f1b] likes the new number, and it refuses. [f3] So can one more paragraph make the problem clear to a reader? [f4] If it can't, [f5] we withdraw. [f6] Here it can, so we [f6b] issue the report, [par] and [ti3] the report explains it. GAAP requires land to be [pc] stated at cost. [ef] And if Panda had done that, land and equity would be [ef2] $250,000 lower. [unk] What if management never worked out the amount? We don't have to do it for them. The report just says that [un2] nobody has. [pre] And in a preparation, there's no report to put it in, so [pr3] the statements have to say it themselves.
+Next, a number that's wrong. Panda paid [co2] $650,000 for its land. [cost] An appraiser says it's worth more, so Panda shows it [ti1] at $900,000. [app] That's [ap2] $250,000 too much, [gaap] because GAAP keeps land [ga2] at cost. We noticed it, so we can't ignore it. [ask] First, we [ti2] ask management to fix it. [f2] If it does, there's nothing to report. [f1] But Panda [f1b] likes the new number, and it refuses. [f3] So can one more paragraph make the problem clear to a reader? [f4] If too much is wrong for that, [f5] we withdraw. [f6] Here it can, so we [f6b] issue the report, [par] and [ti3] the report explains it. GAAP requires land to be [pc] stated at cost. [ef] And if Panda had done that, land and equity would be [ef2] $250,000 lower. [unk] What if management never worked out the amount? We don't have to do it for them. The report just says that [un2] nobody has. [pre] And in a preparation, there's no report to put it in, so [pr3] the statements have to say it themselves.
 
 ## We learn something too late (later)
 
@@ -358,7 +363,7 @@ list plain
 - @law And we think about __@lw2 a lawyer__
 ```
 
-One last change. [rd] We dated our compilation report [rd2] February 10. [may] In May, we hear about [ti1] a room full of chairs. [flood] Water had ruined them back in December, and they're still on the balance sheet. [true] So it was [tr2] already true on the date of our report. [s1] The job's over, but [ti2] we can't just let it go. We [s1a] talk to management. [s2] We find out if the statements need [s2a] to be revised. [s3] If they do, is management [s3a] telling the people who rely on them? [s4] If it isn't, [s4a] we act. [stp] We tell management that we'll try to [sp2] stop people from using our report, [law] and we think about calling [lw2] a lawyer. All of that goes for a review, too.
+One last change. [rd] We dated our compilation report [rd2] February 10. [may] In May, we hear about [ti1] a room full of chairs. [flood] Water had ruined them back in December, and they're still on the balance sheet. [true] So it was [tr2] already true on the date of our report, and that's what matters. [s1] The job's over, but [ti2] we can't just let it go. We [s1a] talk to management. [s2] We find out if the statements need [s2a] to be revised. [s3] If they do, is management [s3a] telling the people who rely on them? [s4] If it isn't, [s4a] we act. [stp] We tell management that we'll try to [sp2] stop people from using our report, [law] and we think about calling [lw2] a lawyer. All of that goes for a review, too.
 
 ## Two jobs, side by side (recap)
 
@@ -373,7 +378,7 @@ recap
 - @r6 :triangle-alert: A known mistake | __@z6* A paragraph__, or we withdraw
 ```
 
-So here are both jobs, side by side. [r1] The assurance is [z1] none, and none. [r2] A preparation has no report, so [z2] each page has to say it. [r3] In a compilation, we [z3] read the statements, and a report says it for us. [r4] If we aren't independent, we [z4] say so in the compilation report. In a preparation, we don't have to. [r5] The notes can be left out of both, as long as [z5] the reader is told, and nobody means to mislead. [r6] And if we know that a number is wrong, and management won't fix it, the compilation report gets [z6] one more paragraph, or we withdraw.
+So here are both jobs, side by side. [r1] Neither one gives [z1] any assurance. [r2] A preparation has no report, so [z2] each page has to say it. [r3] In a compilation, we [z3] read the statements, and a report says it for us. [r4] If we aren't independent, we [z4] say so in the compilation report. In a preparation, we don't have to. [r5] The notes can be left out of both, as long as [z5] the reader is told, and nobody means to mislead. [r6] And if we know that a number is wrong, and management won't fix it, the compilation report gets [z6] one more paragraph, or we withdraw.
 
 ## Where to go next (outro)
 

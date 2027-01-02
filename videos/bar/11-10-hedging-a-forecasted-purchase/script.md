@@ -1,154 +1,271 @@
 ---
 number: 11.10
 title: Hedging a purchase // that has not happened
-subtitle: Cash flow hedges, AOCI reclassification, option time value, and discontinuing hedges under ASC 815
+subtitle: A gain that waits for the copper
 bear: hourglass
 voice: Gillian
 spoken: shine
+links: Derivatives and Hedge Accounting: the chapter, its practice questions, and a simulation
 ---
 
-## How a hedge waits for a purchase that is still in the future (hook)
+## A gain, and no copper yet (hook)
 
 ```screen
-# A cash flow hedge parks gains in __@ti1 AOCI until earnings are hit__
-[left 40]
-image forecast-hedge-shield 1:1 w=480
+# Panda Industries needs __@ti copper in March__
+[left 42]
+image forecast-hedge-shield 1:1 w=500
 [right]
-big @one Buying inventory or equipment // does __@one2=yellow* NOT__ release AOCI yet
 list plain
-- @a1 __@a1a* Forward gains__ sit in OCI // while the purchase is forecasted
-- @a2 __@a2a* Inventory__ books at actual spot // (no basis adjustment!)
-- @a3 __@a3a* Reclassify__ only when COGS // or depreciation hits earnings
---- @far
-# Where FAR stops, and __@ti2 BAR tests the timing__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Records inventory and equipment // at historical cost when bought
-- @b1 ![shield] BAR
-  - @b2 Tracks __@b3* AOCI release__ into COGS, // option time value, and __@b4* discontinued hedges__
+- @a It is __@a1 October__, and the price may go up
+- @b So it locks the price __@b1* today__
+- @c By December 31, that deal is worth __@c1* $50,000__
+- @d And it has __@d1=yellow not bought a single pound__
+- @e Is that a profit? __@e1* Not yet__
 ```
 
-When a company locks in the price of next quarter's copper or next year's foreign-currency machine, it's hedging a transaction that hasn't happened yet. [ti1] Under ASC 815, a cash flow hedge parks derivative gains and losses in accumulated other comprehensive income, or {AOCI|A O C I}, until the hedged item actually affects net income. [one] Here's the rule that catches candidates on BAR: [one2] buying the inventory or equipment does not release {AOCI|A O C I} yet! [a1] [a1a] Forward gains sit quietly in {OCI|O C I} before the purchase. [a2] On purchase day, [a2a] inventory goes on the balance sheet at the actual cash paid, with zero basis adjustment under US GAAP. [a3] You [a3a] reclassify {AOCI|A O C I} only later, when cost of goods sold or depreciation hits earnings. [far] In FAR, [f1] [f2] you record inventory and machines at cost. [b1] In [ti2] BAR, [b2] you trace [b3] AOCI reclassification into COGS, option time value, and [b4] when a discontinued hedge releases AOCI early. [title] In this video, we'll follow [copper] Panda Industries' forecasted copper purchase into COGS, trace [machine] Grizzly's euro machine into depreciation, split [options] option intrinsic value from time value, and test [stop] when discontinuing a hedge leaves AOCI alone versus dumping it into earnings.
+What happens when you hedge a purchase that hasn't happened yet? [a] It's [a1] October, [ti] and Panda Industries is going to need copper in March. It's worried that the price will go up. [b] So it makes a deal that locks the price [b1] today. [c] By the end of the year, copper costs more, and that deal is worth [c1] $50,000. [d] But Panda [d1] hasn't bought a single pound yet. [e] So did it make a profit? [e1] Not yet. That gain has to wait, and the question is how long. [title] In this video, we'll follow it [plan wait copper] until the copper is sold. [falls machine] We'll try a lower price, and a machine. [option] Then we'll use an option, [late] and at the end, we'll see what happens if the purchase never comes.
 
-## Hedging a copper purchase (copper)
+## A price for March, set in October (plan)
 
 ```screen
-# Timeline: __@ti1 500,000 lbs of copper__ locked at $4.00/lb
-timeline 0..12
-- @t1 0 Oct 1 ;; Lock forward at $4.00/lb // (500,000 lbs)
-- @t2 5 ^ Mar 1 ;; Spot = $4.20/lb // Settle forward +$100k
-- @t3 5 Mar 1 ;; Buy copper for // $2,100,000 cash
-- @t4 11 Q2 ;; Sell 60% of goods // Release $60k AOCI to COGS
---- @entries
-# Purchase vs. sale: __@ti2 no basis adjustment__
-[left 50]
-journal Mar 1 (settle & buy copper)
-- @j1 Dr Cash (forward gain) | 100,000
-- @j2 Cr OCI (cash flow hedge) | 100,000
-- @j3 Dr Inventory (500k × $4.20) | 2,100,000
-- @j4 Cr Cash | 2,100,000
+# The deal is __@ti a forward contract__
+[left 38]
+image padlock 1:1 w=420
 [right]
-journal Q2 (sell 60% of copper)
-- @j5 Dr Cost of goods sold | 1,260,000
-- @j6 Cr Inventory (60%) | 1,260,000
-- @j7 Dr OCI (reclassification) | 60,000
-- @j8 Cr Cost of goods sold | 60,000
---- @net
-# Net Q2 COGS lands right on the __@ti3 $4.00/lb locked price__
-[left 66]
-bridge h=440 $k
-- @b1 (start) COGS at $4.20 spot (300k lbs) | 1,260
-- @b2 green Release 60% of AOCI gain | -60
-- @b3 (total) Net COGS ($4.00/lb locked) | 1,200
-text @b4 Remaining __@b4a* $40,000 stays in AOCI__ until the last 40% of inventory is sold
-[right]
-image forecast-hedge-shield 1:1 w=400
+list plain
+- @f0 You agree __@f0b on a price now__, and buy later
+table Panda Industries' deal | 
+- @f1 Copper it expects to buy | @f1a __@f1b 500,000 pounds__
+- @f2 The price, locked in | @f2a __@f2b $4.00 a pound__
+- (total) @f3 So the copper should cost | ((@f3b $2,000,000))
+--- @ki
+# Has the copper __@ki1 been ordered__?
+buckets h=230
+- @n1 ![calendar] Not yet
+  - @n2 What you will pay __@n2b can still change__
+  - @n3 __@n3b* A cash flow hedge__
+- @o1 ![contract] Yes, at a fixed price
+  - @o2 What you will pay __@o2b is set__, but what the order is worth can change
+  - @o3 __@o3b* A fair value hedge__
+--- @pr
+# Only a purchase that is __@pr1 probable__ counts
+list numbers
+- @p1 It will __@p1b probably happen__
+- @p2 Someone __@p2b outside the group__ sells it
+- @p3 Day one: you write down __@p3b what you will buy, and by when__
 ```
 
-Follow Panda Industries step by step. [t1] On October 1, Panda expects to buy [ti1] 500,000 pounds of copper in March and enters a forward contract to buy at $4.00 a pound, designated as a cash flow hedge. [t2] By March 1, the spot price climbs to $4.20. Panda's forward settles for a $100,000 cash gain, 500,000 pounds times 20 cents. [t3] On the same day, Panda buys the copper at the $4.20 market price for $2,100,000 cash. [t4] In Q2, Panda manufactures and sells 60% of the copper. [entries] Watch the journal entries, because US GAAP allows [ti2] no basis adjustment to inventory! [j1] [j2] Settling the forward debits Cash $100,000 and credits OCI $100,000. [j3] [j4] Buying the copper debits Inventory for the full actual $2,100,000 paid, not $2,000,000. [j5] [j6] When Panda sells 60% in Q2, regular COGS is 60% of $2,100,000, or $1,260,000. [j7] [j8] That same quarter, Panda reclassifies 60% of the AOCI gain, debiting OCI $60,000 and crediting COGS $60,000. [net] Look at the bridge: [b1] $1,260,000 spot COGS [b2] minus $60,000 released from AOCI [b3] gives $1,200,000 net COGS, [ti3] exactly $4.00 a pound on 300,000 pounds! [b4] And the other [b4a] $40,000 waits in AOCI until the remaining 40% sells.
+[ti] The deal is called a forward contract. [f0] You agree [f0b] on a price now, and you buy later. [f1] Panda expects to buy [f1a] [f1b] 500,000 pounds, [f2] and the price in the contract is [f2a] [f2b] $4.00 a pound. [f3] So it wants its copper to cost [f3b] $2,000,000, whatever happens. [ki] Now, which kind of hedge is this? It depends on whether the copper [ki1] has been ordered. [n1] Panda hasn't ordered any yet. [n2] So what it'll pay [n2b] can still change, [n3] and that makes this [n3b] a cash flow hedge. [o1] If it had already signed an order at a fixed price, [o2] what it pays [o2b] would be set. Then only the value of that order could change, [o3] and it'd be [o3b] a fair value hedge. [pr] You also can't hedge a wish. The purchase has to be [pr1] probable. [p1] That means it'll [p1b] probably happen. [p2] The seller has to be [p2b] outside the group. [p3] And on day one, Panda writes down [p3b] what it's going to buy, and by when.
 
-## Hedging a forecasted equipment purchase (machine)
+## The gain goes around profit (wait)
 
 ```screen
-# Grizzly Industries buys a __@ti1 €1,000,000 machine__ (10-yr life)
-table Line item (Year 1 after purchase) | Amount | Why?
-- @m1 Machine recorded on Jan 1 | $1,040,000 | Actual spot paid (no basis cut)
-- @m2 Forward gain parked in AOCI | $40,000 | Hedged at $1.00 vs. $1.04 spot
-- @m3 Year 1 depreciation (10-yr SL) | $104,000 | $1,040,000 ÷ 10 years
-- @m4 AOCI released in Year 1 | ($4,000) | $40,000 ÷ 10 years (same line)
-- (total) @m5 __@m5a=arrow Net Year 1 depreciation__ | ((@nd $100,000)) | Matches $1,000,000 hedged cost
---- @bal
-# End of Year 1 balances on Grizzly's __@ti2 balance sheet__
+# Each time copper goes up, __@ti the contract gains__
+timeline 0..3 pad=150
+- @t1 span green 0..2 No copper yet
+- @t3c span gray 2..3 Copper to use and sell
+- @t1 0 October 1 ;; __@t1b $4.00__
+- @t2 1 December 31 ;; __@t2b $4.10__
+- @t3 2 March 15 ;; __@t3b $4.20__
+- @t4 3 December 31, Year 2 ;; __@t4b 60% is sold__
+text @u A contract to buy at $4.00 __@ub is worth more each time__
+--- @ye
+# At year-end, __@ye1 the gain goes to OCI__
+journal December 31, Year 1
+- @a Dr __@ab Forward contract__ | 50,000
+- @b Cr __@bb* Other comprehensive income__ | 50,000
+text @c 500,000 pounds × $0.10 = ((@cb $50,000))
+text @d OCI is part of equity, and __@db not part of profit__
+--- @ma
+# In March, Panda Industries __@ma1 closes the contract__
+journal March 15, Year 2
+- @e Dr __@eb Cash__ | 100,000
+- @f Cr __@fb Forward contract__ | 50,000
+- @g Cr __@gb* Other comprehensive income__ | 50,000
+text @e0 500,000 pounds × $0.20 = $100,000
+text @h It all waits in equity, in __@hb* accumulated OCI, or AOCI__
+```
+
+Let's watch the price of copper. [t1] On October 1, it's [t1b] $4.00. [t2] By December 31, it's [t2b] $4.10. [t3] And on March 15, when Panda buys, it's [t3b] $4.20. [ti] Each time copper goes up, the contract gains, [u] because Panda can still buy at $4.00, [ub] and that's worth more and more. [t3c] After March, Panda has the copper, [t4] and by the end of Year 2, it's sold [t4b] 60% of what it makes from it. [ye] So look at the first year-end. [c] The contract is 10 cents a pound better than the market, and that's [cb] $50,000. [a] The contract [ab] goes on the balance sheet at that value. [b] And the gain goes [bb] to other comprehensive income, or {OCI|O C I}. [d] That's a part of equity, [db] and it isn't part of profit. [ye1] So Year 1's profit doesn't change at all. [ma] In March, the contract [ma1] is closed. [e0] By now, it's gained 20 cents a pound. [e] So Panda collects [eb] $100,000 in cash. [f] The contract, which was on the books at $50,000, [fb] is gone. [g] And the other $50,000 is new, [gb] so it goes to {OCI|O C I}, too. [h] So now there's $100,000 waiting in equity. The account is called [hb] accumulated {OCI|O C I}, or {AOCI|A O C I}.
+
+## Follow the copper, not the contract (copper)
+
+```screen
+# The copper goes in at __@ti* what Panda Industries paid__
+journal March 15, Year 2
+- @a Dr __@ab Inventory__ | 2,100,000
+- @b Cr __@bb Cash__ | 2,100,000
+text @c 500,000 pounds × __@cb $4.20__
+text @d The gain __@db=yellow does not come off the cost__
+--- @bu
+# Buying copper is __@bu1=yellow not an expense__
 [left 40]
-image factory-machine 1:1 w=450
+image warehouse 1:1 w=460
 [right]
-table End of Year 1 | Carrying balance
-- @e1 Machine, net of accum. dep. | ((@c1=black $936,000))
-- @e2 Remaining AOCI hedge gain | ((@c2 $36,000))
-note @e3 Same-line presentation ;; Reclassify AOCI into __@e3a* depreciation expense__, the exact line the machine hits
+list plain
+- @x1 Cash turned into copper: __@x1b one asset for another__
+- @x2 So nothing is __@x2b in profit__ yet
+- @x3 And the gain has __@x3b* nothing to go with__
+--- @se
+# The wait ends when __@se1* the copper is sold__
+journal December 31, Year 2
+- @e Dr __@eb Cost of goods sold__ | 1,260,000
+- @f Cr __@fb Inventory__ | 1,260,000
+text @g 60% of $2,100,000
+--- @sp
+# 60% of the copper takes __@sp1 60% of the gain__
+stack max=100000 The gain in AOCI: $100,000
+- @h green 60000 __@hb $60,000__ ;; Moves to cost of // goods sold in Year 2
+- @i gray 40000 __@ib $40,000__ ;; Waits with the // unsold copper
+--- @re
+# It lowers __@re1 cost of goods sold__
+journal December 31, Year 2
+- @j Dr __@jb Other comprehensive income__ | 60,000
+- @k Cr __@kb* Cost of goods sold__ | 60,000
+text @l This move out of OCI is called __@lb a reclassification__
+--- @ne
+# The copper ends up costing __@ne1* $4.00 a pound__
+bridge h=420 $
+- @m (start) At the // market price | 1260000
+- @n green The gain | -60000
+- @o (total) Cost of // goods sold | 1200000
+text @p $1,200,000 ÷ 300,000 pounds = ((@pb $4.00))
 ```
 
-The exact same rule holds for depreciable equipment. Grizzly Industries hedges a forecasted [ti1] 1-million-euro machine purchase at $1.00 per euro. When Grizzly buys the machine on January 1, the euro has strengthened to $1.04. [m1] Grizzly records the machine at the actual cash price of $1,040,000, again with no basis reduction. [m2] The $40,000 forward gain sits in AOCI. [m3] Over its 10-year straight-line life, gross depreciation is $104,000 a year. [m4] Each year, Grizzly releases one-tenth of AOCI, $4,000, as a credit to depreciation expense, [m5] [m5a] bringing net depreciation to [nd] $100,000 a year. [bal] Watch the [ti2] Year 1 ending balance sheet trap: [e1] net equipment carries at [c1] $936,000 ($1,040,000 minus $104,000), not $900,000, [e2] while [c2] $36,000 remains in AOCI. [e3] Always present the AOCI reclassification on the [e3a] exact same income statement line as the hedged item: COGS for inventory, depreciation for equipment, interest for debt.
+On the same day, Panda buys the copper. [c] It pays the market price, [cb] $4.20, [a] so [ti] what goes into [ab] inventory is $2,100,000, [b] the [bb] cash that it paid. [d] And here's the trap. The gain [db] doesn't come off that cost. [bu] It doesn't go to profit yet, either, because buying copper [bu1] isn't an expense. [x1] Panda's cash turned into copper, and that's just [x1b] one asset for another. [x2] So there's nothing [x2b] in profit yet, [x3] and the gain has [x3b] nothing to go with. [se] The wait ends [se1] when the copper is sold. By the end of Year 2, Panda has sold 60%. [g] 60% of $2,100,000 is $1,260,000, [e] and that goes [eb] to cost of goods sold, [f] [fb] out of inventory. [sp] So the same share [sp1] of the gain goes with it. [h] [hb] $60,000 moves to cost of goods sold. [i] The other [ib] $40,000 keeps waiting, because that copper is still there. [re] Here's the entry. [j] You take $60,000 out [jb] of {OCI|O C I}, [k] and it lowers [kb] cost of goods sold, [re1] the same line that the copper is on. [l] That move has a name: [lb] a reclassification. [ne] And look at what it does. [m] The copper that was sold had cost $1,260,000. [n] Take away the $60,000, [o] and you're at $1,200,000. [p] That's for 300,000 pounds, so it comes to [pb] $4.00 a pound. [ne1] And that's the price that Panda locked in.
 
-## Options: intrinsic value versus time value (options)
+## What if the price falls? (falls)
 
 ```screen
-# Every option premium holds __@ti1 two pieces__
-stack max=100 Option fair value ($100 example)
-- @s1 green 65 $65 ;; __@s1a* Intrinsic value__ (in-the-money payoff)
-- @s2 gray 35 $35 ;; __@s2a* Time value__ (upside optionality left)
---- @opt
-# How ASC 815 treats __@ti2 excluded time value__
-buckets h=190
-- @i1 ![coins] __@i1a* Intrinsic value (included)__
-  - @i2 Moves with spot price // beyond the strike price
-  - @i3 Effective hedge piece: // parks in __@i3a* OCI__ until release
-- @t1 ![hourglass] __@t1a* Time value (excluded)__
-  - @t2 Shrinks toward zero // as expiration nears
-  - @t3 __@t3a* Amortize systematically__ // from OCI into earnings over hedge life
+# Locked at $4.00, the cost is __@ti* the same either way__
+table If copper in March is at | $4.20 | $3.90
+- @a Paid for the copper | @a1 $2,100,000 | @a2 $1,950,000
+- @b Less a gain, or plus a loss | @b1 __@b1b -100,000__ | @b2 __@b2b=yellow +50,000__
+- (total) @c What the copper really costs | @c1 ((@c1b $2,000,000)) | @c2 ((@c2b $2,000,000))
+text @d A loss waits in AOCI, too, and __@db raises cost of goods sold__ later
+--- @wh
+# Without hedge accounting, __@wh1=yellow the gain comes too early__
+table Where the $100,000 goes | Year 1 | Year 2
+- @e No hedge accounting | @e1 __@e1b=yellow $50,000__ in profit | @e2 $50,000 in profit
+- @f A cash flow hedge | @f1 Nothing | @f2 __@f2b* $60,000__ with the copper sold
+text @f3 The other $40,000 __@f3b waits for the rest of the copper__
 ```
 
-What if a company hedges with an option instead of a forward, paying a premium for one-sided protection? [ti1] An option's fair value breaks into two pieces: [s1] [s1a] intrinsic value, how far in the money the option is today, [s2] and [s2a] time value, the extra price investors pay for the chance the market moves further before expiration. [opt] Under ASC 815, a company may designate only the intrinsic value in the hedge and exclude [ti2] time value from effectiveness testing. [i1] [i1a] Changes in intrinsic value [i2] [i3] park in [i3a] OCI and release when the hedged transaction hits earnings. [t1] [t1a] What about the excluded time value? [t2] Under current ASC 815, instead of swinging wildly through earnings each quarter, the company records the initial time value in OCI and [t3] [t3a] amortizes it systematically into earnings over the life of the hedge, matching the cost of protection cleanly to the period protected.
+What if copper falls instead? [a] [a1] At $4.20, Panda paid $2,100,000, [b] and [b1] the contract gave [b1b] $100,000 back. [c] [c1] So the copper really cost [c1b] $2,000,000. Now say that copper is at $3.90. [a2] Then Panda pays only $1,950,000. But it promised to buy at $4.00, so [b2] it loses [b2b] $50,000 on the contract. [c2] And the copper still costs [c2b] $2,000,000. [ti] That's the whole point of it. [d] The loss waits in {AOCI|A O C I} as well, and later, it [db] raises cost of goods sold. [wh] So why go to all this trouble? [e] Without hedge accounting, every change in the contract goes straight to profit. [e1] [e1b] $50,000 would be in Year 1, [wh1] before there was any copper, [e2] and the rest in Year 2. [f] With it, [f1] Year 1 shows nothing, [f2] and [f2b] $60,000 shows up in Year 2, right next to the copper that it belongs to. [f3] The rest [f3b] comes later, with the rest of the copper.
 
-## Discontinuing hedge accounting (stop)
+## The same wait, for a machine (machine)
 
 ```screen
-# Discontinuing is __@ti1 prospective__; ask what happens to AOCI
-buckets h=190
-- @f1 ![bond] __@f1a* Fair value hedge stops__
-  - @f2 Basis adjustment __@f2a* stays__ // in the hedged item's carrying value
-  - @f3 Amortize over remaining life // (Grizzly: __@f3a* $30k ÷ 3 yrs = $10k/yr__)
-- @c1 ![shield] __@c1a* Cash flow hedge stops__
-  - @c2 Dedesignated or minor delay: // __@c2a* AOCI STAYS in AOCI__
-  - @c3 Forecasted deal __@c3a=yellow probable not to occur__: // dump AOCI to earnings __@c3b=yellow* immediately__
---- @panda
-# Panda Industries tests __@ti2 three discontinued cash flow hedges__
-[left 66]
-table Discontinued cash flow hedge | AOCI balance | Reclassify NOW?
-- @p1 Delayed 1 month (within 2 mo) | $12,000 gain | __@a1* No (stays in AOCI)__
-- @p2 Dedesignated (copper still bought) | $18,000 gain | __@a2* No (stays in AOCI)__
-- @p3 Customer order canceled | $30,000 gain | __@a3=yellow* Yes: $30,000 to earnings__
+# Grizzly Inc. will buy __@ti a machine in Germany__
+[left 38]
+image pounds-to-dollars 1:1 w=470
 [right]
-image shield 1:1 w=400
+table The machine | 
+- @a Its price | @a1 __@a1b €600,000__
+- @b The euro, locked in | @b1 __@b1b $1.10__
+- @c The euro on the day it pays | @c1 __@c1b $1.16__
+- @d Paid for the machine | @d1 ((@d1b=black $696,000))
+- @e Gain on the contract, in AOCI | @e1 ((@e1b $36,000))
+--- @de
+# The gain leaves __@de1* as the machine is depreciated__
+table The first of 6 years | Machine | Gain in AOCI
+- @f January 1 | @f1 $696,000 | @f2 $36,000
+- @g One year out of 6 | @g1 __@g1b (116,000)__ | @g2 __@g2b (6,000)__
+- (total) @h December 31 | @h1 ((@h1b=black $580,000)) | @h2 ((@h2b $30,000))
+--- @eu
+# In profit, the euro __@eu1* stays at $1.10__
+[left 40]
+image factory-machine 1:1 w=460
+[right]
+text @i Depreciation expense in Year 1:
+eq @i1 $116,000 | @i2 - $6,000 | @i3 = ((@i3+0.3 $110,000))
+text @j At the locked price:
+eq @j1 €600,000 | @j1+0.4 × $1.10 | @j1+0.8 ÷ 6 | @j2 = ((@j2+0.3 $110,000))
 ```
 
-Finish with the exam's favorite ASC 815 question: what happens when a hedge ends early, fails effectiveness, or is dedesignated? [ti1] Discontinuing hedge accounting is always prospective, never restating prior periods, and any ongoing derivative now goes straight to earnings. What about amounts already recorded? [f1] [f1a] For a fair value hedge, the cumulative basis adjustment [f2] [f2a] stays inside the hedged debt or asset and [f3] amortizes to earnings over its remaining life, like Grizzly Industries amortizing a [f3a] $30,000 bond adjustment at $10,000 a year over three remaining years. [c1] [c1a] For a cash flow hedge, memorize the golden trigger: [c2] if management simply dedesignates the hedge or the purchase slips slightly, [c2a] existing AOCI stays in AOCI until the original transaction affects earnings! [c3] Reclassify AOCI into earnings [c3b] immediately only when the forecasted transaction becomes [c3a] probable not to occur, meaning unlikely even within an extra two-month grace period. [panda] Test [ti2] Panda Industries' three hedges at year-end: [p1] a one-month shipping delay stays inside the two-month window, so the $12,000 gain [a1] stays in AOCI. [p2] A dedesignated hedge where Panda will still buy the copper also [a2] stays in AOCI. [p3] Only the canceled customer order makes the transaction probable not to occur, forcing Panda to release [a3] $30,000 to earnings right now.
+It works the same way for a machine. Only the wait is longer. Grizzly is going to buy one [ti] in Germany, [a] and the price is [a1] [a1b] 600,000 euros. [b] It locks the euro at [b1] [b1b] $1.10. [c] On the day that it pays, a euro costs [c1] [c1b] $1.16. [d] So Grizzly pays [d1] [d1b] $696,000, and that's what the machine goes on the books at. [e] The contract has gained 6 cents a euro, [e1] [e1b] $36,000, and it's in {AOCI|A O C I}. [de] When does a machine reach profit? A little each year, [de1] as it's depreciated. [f] This one lasts 6 years. [f1] So $696,000 divided by 6 [g] [g1] is [g1b] $116,000 of depreciation. [f2] And one sixth of the gain, [g2] [g2b] $6,000, comes out with it. [h] At the end of the year, the machine is at [h1] [h1b] $580,000, [h2] and [h2b] $30,000 of the gain is still waiting. [eu] So what does Grizzly show in profit? [i] Depreciation is [i1] $116,000, [i2] minus the $6,000, [i3] and that's $110,000. [j] Now check it. [j1] Take 600,000 euros at $1.10, and divide by 6, [j2] and you get the same $110,000. [eu1] It's as if the euro had never moved.
 
-## The whole thing on one screen (recap)
+## A right instead of a promise (option)
 
 ```screen
-# Hedging a forecasted purchase under ASC 815
+# Bear Co. would rather have __@ti a right__ than a promise
+[left 40]
+image beans 1:1 w=480
+[right]
+list plain
+- @a A forward: you __@ab have to buy__
+- @b An option: you __@bb may buy__, or let it go
+- @c It can buy 150,000 pounds __@cb at $3.00__
+- @d That right costs __@db* $18,000__, for 6 months
+--- @tw
+# Three months later, it has __@tw1 two parts__
+stack max=38000 The option, with coffee at $3.20: $38,000
+- @e green 30000 __@eb $30,000__ ;; Intrinsic value: // what using it saves today
+- @f gray 8000 __@fb $8,000__ ;; Time value: // the chance of more
+text @e0 150,000 pounds × $0.20 = $30,000
+--- @go
+# The two parts often __@go1 go to different places__
+buckets h=220
+- @g ![coins] Intrinsic value
+  - @g1 It __@g1b does the hedging__
+  - @g2 To OCI, __@g2b* to wait for the beans__
+- @h ![hourglass] Time value
+  - @h1 The __@h1b cost of being protected__
+  - @h2 $18,000 ÷ 6 = $3,000 a month, __@h2b* to expense__
+--- @de
+# So here are __@de1 Bear Co.'s first three months__
+table Since October 1 | Change | Goes to
+- @k Intrinsic value, up | @k1 $30,000 | @k2 __@k2b OCI__
+- @l Time value, 3 months of cost | @l1 (9,000) | @l2 __@l2b* Expense__
+- @m The rest of its $10,000 fall | @m1 (1,000) | @m2 __@m2b OCI__
+text @j Or a company may choose to put __@jb all of it in earnings__ as it happens
+```
+
+With a forward, [a] you [ab] have to buy, even if the price falls. Bear Co. buys coffee beans, and it would rather have [ti] a right. [b] That's an option: you [bb] may buy, or you can let it go. [c] Bear's option is for 150,000 pounds [cb] at $3.00, and that's what coffee costs today. [d] For that right, it pays [db] $18,000, and it lasts for 6 months. [tw] Three months later, coffee is at $3.20, and the option is worth $38,000. That value has [tw1] two parts. [e0] Using it today would save 20 cents a pound. [e] That's [eb] $30,000, and it's called intrinsic value. [f] The other [fb] $8,000 is time value. People pay that for the chance that coffee goes up even more. [go] And the two parts often [go1] go to different places. [g] Intrinsic value [g1] [g1b] does the hedging. [g2] So it goes to {OCI|O C I}, [g2b] to wait for the beans. [h] Time value is different. [h1] It's [h1b] the cost of being protected. On the first day, it was the whole $18,000. [h2] So Bear spreads that over the 6 months, and [h2b] expenses $3,000 a month. [de] So here's what happened [de1] in the first three months. [k] Intrinsic value went [k1] from nothing to $30,000, [k2] and that's [k2b] in {OCI|O C I}. [l] Three months of cost [l1] are $9,000, [l2] and that's [l2b] an expense. [m] But time value fell by $10,000 in all. So there's [m1] another $1,000, [m2] and it goes [m2b] to {OCI|O C I}. [j] A company may also choose to put [jb] every change in time value in earnings as it happens.
+
+## What if the copper never comes? (late)
+
+```screen
+# A late purchase gets __@ti two more months__
+timeline 0..9 pad=100
+- @a span green 0..6 The time it wrote down
+- @b span gray 6..8 Two more months
+- @a 0 October 1
+- @a 6 __@ab March 31__
+- @b 8 __@bb May 31__
+text @c If it will still come in that time, __@cb* the gain stays in AOCI__
+--- @wa
+# Ask if the purchase __@wa1 will still happen__
+table What happened | The gain in AOCI
+- @d It is a month late | @d1 __@d1b Stays__
+- @e You end the hedge, and still buy | @e1 __@e1b Stays__
+- @f Now it only might happen | @f1 __@f1b Stays__, but the hedge is over
+- @g It __@gb=yellow probably won't happen__ | @g1 __@g1b* To profit, right away__
+--- @ca
+# Panda Industries __@ca1 drops the product__ on December 31
+journal December 31, Year 1
+- @h Dr __@hb Other comprehensive income__ | 50,000
+- @i Cr __@ib* Gain on forward contract__ | 50,000
+text @j From now on, changes in the contract skip OCI, // and __@jb go straight to profit__
+```
+
+Last question: what if the purchase is late, or never comes? [a] When Panda set up the hedge, it wrote down that it'd buy by [ab] March 31. [b] The rules give it [ti] two more months after that, [bb] so until May 31. [c] If the copper will still come in that time, [cb] the gain stays where it is. [wa] So always ask whether the purchase [wa1] will still happen. [d] If it's only a month late, [d1] the gain [d1b] stays. [e] If Panda ends the hedge, but it's still going to buy, [e1] it [e1b] stays as well. [f] And if the purchase isn't probable anymore, but it still might happen, the hedge is over. [f1] Even then, the gain [f1b] stays. [g] There's only one case where it moves: the purchase [gb] probably won't happen at all. [g1] Then the gain goes [g1b] to profit, right away. [ca] So say that on December 31 of Year 1, Panda [ca1] drops the product that needed the copper. [h] The $50,000 comes [hb] out of {OCI|O C I}, [i] and it's [ib] a gain in profit that same day. [j] And if Panda keeps the contract, every change from now on skips {OCI|O C I}, and [jb] goes straight to profit.
+
+## Six things to remember (recap)
+
+```screen
+# Hedging __@ti a purchase to come__
 recap
-- @r1 :shield: Cash flow hedge | Park derivative gains/losses in __@r1a* OCI__ until earnings are affected
-- @r2 :package: No basis adjustment | Record inventory or equipment at __@r2a* actual cash paid__
-- @r3 :layers: Same-line release | Reclassify AOCI into __@r3a* COGS or depreciation__ as goods sell or depreciate
-- @r4 :hourglass: Option time value | Exclude from effectiveness and __@r4a* amortize systematically__ to earnings
-- @r5 :refresh-cw: Fair value hedge stop | Keep basis adjustment in carrying value and __@r5a* amortize__ over remaining life
-- @r6 :alert-triangle: Cash flow hedge stop | Keep AOCI unless forecasted deal is __@r6a* probable NOT to occur__
+- @r1 :pause: Before you buy | @r1b Gains and losses __@r1c* wait in AOCI__
+- @r2 :package: The day you buy | @r2b The asset goes in __@r2c* at what you paid__
+- @r3 :shopping-cart: Inventory | @r3b The gain moves __@r3c* as you sell it__
+- @r4 :settings: A machine | @r4b The gain moves __@r4c* as you depreciate it__
+- @r5 :hourglass: Time value | @r5b Usually spread __@r5c* over the option's life__
+- @r6 :circle-x: It won't happen | @r6b The gain goes to profit __@r6c* right away__
 ```
 
-Here's the whole sequence. [r1] A cash flow hedge parks derivative gains and losses in [r1a] OCI until the hedged item hits net income. [r2] Under US GAAP, there is no basis adjustment: record inventory or equipment at [r2a] actual spot cost paid. [r3] Release AOCI into the exact same income line, [r3a] COGS or depreciation, matching the period earnings are affected. [r4] For options, excluded time value [r4a] amortizes systematically into earnings over the hedge life. [r5] When a fair value hedge stops, the basis adjustment stays in carrying value and [r5a] amortizes over remaining life. [r6] When a cash flow hedge stops, AOCI stays put unless the forecasted transaction is [r6a] probable not to occur, which dumps AOCI into earnings immediately.
+So let's put [ti] it all together. [r1] Before you buy, [r1b] gains and losses [r1c] wait in {AOCI|A O C I}. [r2] On the day that you buy, [r2b] the asset goes on the books [r2c] at what you paid, and the gain keeps waiting. [r3] For inventory, [r3b] the gain moves [r3c] as you sell it. [r4] For a machine, [r4b] it moves [r4c] as you depreciate it. [r5] An option's time value is [r5b] usually spread [r5c] over its life. [r6] And if the purchase probably won't happen, [r6b] the gain goes to profit [r6c] right away.
 
 ## Where to go next (outro)
 
-[links] Whenever a BAR question gives you a cash flow hedge of a future purchase, ask one question before touching net income: has the hedged item hit the income statement yet? [next] Next, we stay in Unit 11 for the lessor's operating lease, variable lease payments, and subleases under ASC 842. [date] Grab a pencil.
+[links] So whenever you see a hedge of a future purchase, don't ask if the company has bought the thing. Ask if the thing has reached the income statement. [next] In the next video, we'll go back to leases, and we'll sit in the owner's chair this time. [date] Have a pencil ready.

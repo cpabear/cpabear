@@ -90,7 +90,7 @@ Nonissuer's Other Information section: when included
 
 ???
 
-When the auditor has obtained **some or all of the other information by the report date**. If it has obtained none by then, the section is left out.
+When the auditor has obtained **all of the other information by the report date**. If any of it is still to come, the section is left out.
 
 ## other-information-section-contents
 title: The Other Information section

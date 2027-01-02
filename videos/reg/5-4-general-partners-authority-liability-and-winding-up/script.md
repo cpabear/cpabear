@@ -58,7 +58,7 @@ text @nvr __@wh2 They were never met__
 small @tex __@txl Texas law__, decided by the Supreme Court of Texas
 ```
 
-[ti1] A general partnership is [two] [tw2] two or more people [own] running a business together, [ow2] as owners, [prf] and for [pr2] a profit. [sgn] Why does it matter if you're in one? Because [sg2] one partner can sign a contract, [sg3] and bind all the others. [dbt] And [db2] if the business can't pay, each of them [db3] can owe the whole debt. [pip] In 2011, [et2] Energy Transfer and Enterprise Products [ti2] looked into building an oil pipeline together. [pap] Their papers said that [pa2] nobody was bound yet. [brd] First, [br2] both boards had to approve it, [con] and [co2] a final contract had to be signed. [jv] But the two teams [ti3] worked together, and told customers that it was [jv2] a "{50/50 JV|fifty-fifty J V}", a joint venture. [lft] Then [lf2] Enterprise left, and did a pipeline with another company. [jur] A jury decided that they [ju2] had become partners, [jdg] and the judgment was [m535] more than $535 million. [tex] In 2020, the Supreme Court of Texas said that under [txl] Texas law, the two were [nop] not partners. [why] Their papers had set [wh3] two conditions, [nvr] and [wh2] they were never met, so Enterprise didn't have to pay. [title] In this video, we'll see how a partnership [begin split] starts, and shares its money. Then [sign unusual] who can sign for it, [debts leave] who pays its debts, and [closing close short] how it all ends.
+[ti1] A general partnership is [two] [tw2] two or more people [own] running a business together, [ow2] as owners, [prf] and for [pr2] a profit. [sgn] Why does it matter if you're in one? Because [sg2] one partner can sign a contract, and it binds [sg3] all of them, even the ones who never saw it. [dbt] And [db2] if the business can't pay its bills, each partner can owe [db3] the whole debt. [pip] In 2011, [et2] Energy Transfer and Enterprise Products [ti2] looked into building an oil pipeline together. [pap] Their papers said that [pa2] nobody was bound yet. [brd] First, [br2] both boards had to approve it, [con] and [co2] a final contract had to be signed. [jv] But the two teams [ti3] worked together, and told customers that it was [jv2] a "{50/50 JV|fifty-fifty J V}", a joint venture. [lft] Then [lf2] Enterprise left, and did a pipeline with another company. [jur] A jury decided that they [ju2] had become partners, [jdg] and the judgment was [m535] more than $535 million. [tex] In 2020, the Supreme Court of Texas said that under [txl] Texas law, the two were [nop] not partners. [why] Their papers had set [wh3] two conditions, [nvr] and [wh2] they were never met, so Enterprise didn't have to pay. [title] In this video, we'll see how a partnership [begin split] starts, and shares its money. Then [sign unusual] who can sign for it, [debts leave] who pays its debts, and [closing close short] how it all ends.
 
 ## It can start without any papers (begin)
 
@@ -91,10 +91,11 @@ list plain
 - @v2 Ordinary matters: __@v2x* a majority__
 - @v3 Anything else, or a new partner: // __@v3x* all of them__
 - @v4 Pay for work: __@v4x=yellow* none__
+- @v5 The books: __@v5x any partner may look__
 small @rup RUPA, the __@ru2 Revised Uniform Partnership Act__
 ```
 
-That case got so far because a partnership can start so easily. [ti1] Three friends open a coffee roastery: [d] Dana, [e] Eli, [f] and Fay. [shk] They shake hands, and agree to [sh2] share the profit. [now] And from then on, [no2] they're partners. Nobody has to file anything. [frm] It can start [ti2] with [fr2] a written agreement, [spk] or [sp2] a spoken one, [act] or just with [ac2] how people act. [qte] In the pipeline case, Texas law said that it counts [qt2] regardless of whether they [qt3] intend to create a partnership. [def] So what about everything that our three never talked about? [ti3] State law decides it. [rup] It's usually based on [ru2] the Revised Uniform Partnership Act, or RUPA. [v1] Every partner gets [v1x] one equal vote. [v2] For ordinary matters, [v2x] a majority is enough. [v3] Anything out of the ordinary takes [v3x] all of them, and so does a new partner. [v4] And nobody gets [v4x] a salary, except for closing the business down.
+That case got so far because a partnership can start so easily. [ti1] Three friends open a coffee roastery: [d] Dana, [e] Eli, [f] and Fay. [shk] They shake hands, and agree to [sh2] share the profit. [now] And from then on, [no2] they're partners. Nobody has to file anything. [frm] It can start [ti2] with [fr2] a written agreement, [spk] or [sp2] a spoken one, [act] or just with [ac2] how people act. [qte] In the pipeline case, Texas law said that it counts [qt2] regardless of whether they [qt3] intend to create a partnership. [def] So what about everything that our three never talked about? [ti3] State law decides it. [rup] It's usually based on [ru2] the Revised Uniform Partnership Act, or RUPA. [v1] Every partner gets [v1x] one equal vote. [v2] For ordinary matters, [v2x] a majority is enough. [v3] Anything out of the ordinary takes [v3x] all of them, and so does a new partner. [v4] Nobody gets [v4x] a salary, except for the work of closing the business down. [v5] And [v5x] any partner may look at the books.
 
 ## How they share the money (split)
 
@@ -104,7 +105,7 @@ columns h=330 $ lines=1 max=60000
 - (legend) gray __@put Put in__
 - (legend) green __@get Share of a $90,000 profit__
 - @p1 Dana | ((@p1x=black 60000)) | @g1 ((@g1x 30000))
-- @p2 Eli | 30000 | @g1+0.4 30000
+- @p2 Eli | ((@p2x=black 30000)) | @g1+0.4 30000
 - @p3 Fay | ((@p3x=black 10000)) | @g1+0.8 30000
 text @eq If they agree on nothing else, it is __@eq2* equal__
 --- @chg
@@ -114,9 +115,20 @@ table A $20,000 loss | Profits | The loss
 - @c30 Eli | ((@c30x 30%)) | @l2 ((@l2x 6,000))
 - @c20 Fay | ((@c20x 20%)) | @l3 ((@l3x 4,000))
 text @fol Losses __@fo2* follow the profits__
+--- @sel
+# Can Fay __@ti3 sell her share__?
+[left 38]
+image seat-for-sale 1:1 w=470
+[right]
+big @sel2 She sells it to her cousin Gus
+list
+- (v@gs1) He gets __@gs2* her part of the profit__
+- (x@gs3) He is __@gs4=yellow* not a partner__
+- (x@gs5) No vote, and no right to sign
+text @gs6 To become one, he needs __@gs7* all the partners__
 ```
 
-Now the money. [p1] Dana [put] puts in [p1x] $60,000, [p2] Eli 30, [p3] and Fay [p3x] only 10. In the first year, they [get] make $90,000. How much of it is Dana's? [g1] It's [g1x] $30,000, and [ti1] so is everybody else's. [eq] Unless the partners agree on something else, they share the profit [eq2] equally, no matter what each one put in. [chg] Now say that they did agree on something: [c50] 50% of the profit for Dana, [c30] [c30x] 30 for Eli, [c20] and [c20x] 20 for Fay. Then the roastery loses $20,000, and [ti2] the agreement doesn't say a word about losses. [fol] So the losses [fo2] follow the profits. [l1] Dana takes half, [l1x] $10,000. [l2] Eli takes [l2x] 6, [l3] and Fay takes [l3x] 4. From here on, we'll go back to equal shares.
+Now the money. [p1] Dana [put] puts in [p1x] $60,000, [p2] Eli puts in [p2x] $30,000, [p3] and Fay [p3x] only $10,000. In the first year, they [get] make $90,000. How much of it is Dana's? [g1] It's [g1x] $30,000, and [ti1] so is everybody else's. [eq] Unless the partners agree on something else, they share the profit [eq2] equally, no matter what each one put in. [chg] Now say that they did agree on something: [c50] 50% of the profit for Dana, [c30] [c30x] 30% for Eli, [c20] and [c20x] 20% for Fay. Then the roastery loses $20,000, and [ti2] the agreement doesn't say a word about losses. [fol] So the losses [fo2] follow the profits. [l1] Dana takes half, [l1x] $10,000. [l2] Eli takes [l2x] $6,000, [l3] and Fay takes [l3x] $4,000. From here on, we'll go back to equal shares. [sel] One more thing about the money. Can Fay [ti3] sell her share of it? [sel2] She can, to her cousin Gus. [gs1] From then on, Gus gets [gs2] her part of the profit. [gs3] But he [gs4] isn't a partner. [gs5] He has no vote, and he can't sign for anything. [gs6] To become a partner, he needs [gs7] all of them to agree.
 
 ## Eli orders too many beans (sign)
 
@@ -155,7 +167,7 @@ list plain
 - @nbd So the partnership // is __@nb2=yellow* not bound__
 ```
 
-Next, who can sign? [bns] Eli sees a good price on coffee beans. [lim] The three had agreed on [ti1] a limit: nobody orders more than [li2] $5,000 without asking the others. [ord] He orders [or2] $12,000 of beans anyway, in the partnership's name. [hv] Does the partnership [hv2] have to pay? [ask] Ask two questions. [q1] First, does it look like [q1x] ordinary business? Sure. A roastery buys beans. [q2] And second, is the limit [q2x] news to the seller? It is. Nobody had told it. [bnd] So [bn2] the partnership is bound, for the whole order. [agt] Here's why. Every partner is [ti2] an agent of the partnership, and a seller can rely on that. [prt] A limit only protects you from people who [pr2] know about it. [owe] Eli isn't free, though. He broke the agreement, so he [ow2] owes the partnership for what it loses. [chg] Now change one fact. Last month, Eli showed this seller the agreement, so the seller [ti3] had read the limit. [dc2] Over $5,000, all three have to agree. [kno] Then the seller [kn2] knew that Eli couldn't sign this order alone, [nbd] and the partnership [nb2] isn't bound.
+Next, who can sign? [bns] Eli sees a good price on coffee beans. [lim] The three had agreed on [ti1] a limit: nobody orders more than [li2] $5,000 without asking the others. [ord] He orders [or2] $12,000 of beans anyway, in the partnership's name. [hv] Does the partnership [hv2] have to pay? [ask] Ask two questions. [q1] First, does it look like [q1x] ordinary business? Sure. A roastery buys beans all the time. [q2] And second, is the limit [q2x] news to the seller? It is. Nobody at the roastery had told it about one. [bnd] So [bn2] the partnership is bound, for the whole order. [agt] Here's why. Every partner is [ti2] an agent of the partnership, and a seller can rely on that. [prt] A limit only protects you from people who [pr2] know about it. [owe] Eli isn't free, though. He broke the agreement, so he [ow2] owes the partnership for what it loses. [chg] Now change one fact. Last month, Eli showed this seller the agreement, so the seller [ti3] had read the limit. [dc2] Over $5,000, all three have to agree. [kno] Then the seller [kn2] knew that Eli couldn't sign this order alone, [nbd] and the partnership [nb2] isn't bound.
 
 ## Three things that are never ordinary (unusual)
 
@@ -169,11 +181,11 @@ cards h=270
 # So how many partners __@ti2 does it take__?
 table What Eli signs | Who has to agree
 - @bne An order for __@bn3 coffee beans__ | __@one2* One partner__ is enough
-- @all The sale of __@bl2 the building__ | __@al2* All of them__
+- @all The sale of __@bl2 the building__ | __@al0+0.2 The others, too__: __@al2* all of them__
 text @knw It does not matter __@kn2=yellow* what the buyer knew__
 ```
 
-But some things are never ordinary for a coffee roastery. [b1] Say that Eli signs a contract to [b1x] sell its building. [b2] Or he [b2x] guarantees a loan for his brother, in the partnership's name. [b3] Or he [b3x] rents space to open a bike shop. [ti1] One partner can't do any of these alone. [all] So [ti2] how many does it take? [bne] For [bn3] the beans, [one2] one partner was enough. But the sale of [bl2] the building binds the partnership only if the others really agreed. And unless their agreement says something else, that means [al2] all of them. [knw] And this time, it doesn't help the buyer that it [kn2] knew nothing.
+But some things are never ordinary for a coffee roastery. [b1] Say that Eli signs a contract to [b1x] sell its building. [b2] Or he [b2x] guarantees a loan for his brother, in the partnership's name. [b3] Or he [b3x] rents space to open a bike shop. [ti1] One partner can't do any of these alone. [all] So [ti2] how many does it take? [bne] For [bn3] the beans, [one2] one partner was enough. But the sale of [bl2] the building binds the partnership only if [al0] the others really agreed. And unless their agreement says something else, that means [al2] all of them. [knw] And this time, it doesn't help the buyer that it [kn2] knew nothing.
 
 ## Who pays when the money runs out? (debts)
 
@@ -184,7 +196,7 @@ stack max=30000 What it owes
 - @lef green 18000 __@le2* $18,000__ ;; Still owed
 text @fir Creditors generally go after __@fi2* the partnership first__
 --- @six
-# Who pays the other $18,000?
+# Who pays the other __@six2 $18,000__?
 cards h=250
 - @an1 ![dana] __@an1+0.1 Dana__ ;; Can owe $18,000
 - @an2 ![eli] __@an2+0.1 Eli__ ;; Can owe $18,000
@@ -201,7 +213,7 @@ buckets h=210
   - @wai The creditor __@wa2=yellow does not wait__ for that
 ```
 
-Now the bills come in. [ti1] The partnership owes $30,000, for the beans and a few other things, [has] and all it has is [ha2] $12,000. [fir] Creditors generally have to [fi2] go after the partnership first, so they take that. [lef] There's still [le2] $18,000 to pay. [six] So is that $6,000 from each partner? No. [jsl] They're [js2] jointly and severally liable. [an1] That means a creditor can ask Dana for all $18,000. [an2] Or Eli. [an3] Or Fay, who put in the least, and never saw the order. [own] And it can take [mon] their own money, even a house. The law calls that [ti2] unlimited personal liability. [pik] The creditor picks who to ask, and can ask for [ow3] all of it. [amg] [am2] The partners still share the loss equally, but only [am3] among themselves. [wai] The creditor [wa2] doesn't have to wait until they've settled it.
+Now the bills come in. [ti1] The partnership owes $30,000, for the beans and a few other things, [has] and all it has is [ha2] $12,000. [fir] Creditors generally have to [fi2] go after the partnership first, so they take that. [lef] There's still [le2] $18,000 to pay. [six] Who pays [six2] that? Do they each pay a third? No. [jsl] They're [js2] jointly and severally liable. [an1] That means a creditor can ask Dana for all $18,000. [an2] Or Eli. [an3] Or Fay, who put in the least, and never saw the order. [own] And it can take [mon] their own money, even a house. The law calls that [ti2] unlimited personal liability. [pik] The creditor picks who to ask, and can ask for [ow3] all of it. [amg] [am2] The partners still share the loss equally, but only [am3] among themselves. [wai] The creditor [wa2] doesn't have to wait until they've settled it.
 
 ## Fay leaves, and Ivy joins (leave)
 
@@ -264,7 +276,7 @@ cards h=270
 - @w3 ![cash] __@w3x Pay everybody__
 ```
 
-[ti1] Two words here look alike. [dis] [di2] Dissociation is when [di3] one partner leaves. [how] They withdraw, die, are expelled, or [ho2] go bankrupt. [goo] The others can buy that partner's share, and [go2] go on, as they did with Fay. [dsl] [ds2] Dissolution is when the whole partnership [ds3] starts to close. [why] What [ti2] starts that? [t1] [t1x] All the partners agree. [t2] Or [t2x] the time that they'd agreed on is over. [t3] Or the business becomes [t3x] illegal, [t4] or [t4x] a court orders it. [t5] And if they never set a time, [t5x] one partner's notice of leaving can do it. [wnd] After that comes [wn2] winding up. [w1] They [w1x] finish the work, [w2] [w2x] sell what's left, [w3] and [w3x] pay everybody.
+[ti1] Two words here look alike. [dis] [di2] Dissociation is when [di3] one partner leaves. [how] They withdraw, die, are expelled, or [ho2] go bankrupt. [goo] The others can buy that partner's share, and [go2] go on, as they did with Fay. [dsl] [ds2] Dissolution is when the whole partnership [ds3] starts to close. [why] What [ti2] starts that? [t1] [t1x] All the partners agree. [t2] Or [t2x] the time that they'd agreed on is over. [t3] Or the business becomes [t3x] illegal, [t4] or [t4x] a court orders it. [t5] And if they never set a time, [t5x] one partner's notice of leaving can do it. [wnd] After that comes [wn2] winding up, and that's the work of closing. [w1] The partners [w1x] finish the work, [w2] [w2x] sell what's left, [w3] and [w3x] pay everybody.
 
 ## Closing the roastery (close)
 
@@ -297,7 +309,7 @@ eq @dt $10,000 + $60,000 = ((@dt2 $70,000)) for Dana
 text @mis If you forget the loss, you get __@mi2=yellow $80,000__
 ```
 
-So let's close the roastery. Go back to the first three. All of them agree to stop. [bk] On the books, everything it owns is worth [bk2] $180,000. [sld] It sells for [sl2] $150,000. [los] Before anybody gets paid, [ti1] share that loss. It's $30,000, so it's [lo2] $10,000 each. [acc] It comes off [ti2] their capital accounts, each one's part of the business. [c1] Dana starts with [c1x] 70, [c2] and [c2x] loses 10. [c3] So she has [c3x] 60 left, Eli has [c3y] 30, and Fay has [c3z] 10. [csh] Now hand out the cash. [o1] [o1x] Outside creditors go first, with $40,000. [o2] Dana had lent the partnership 10, so for that part, [o2x] she's a creditor, too. [o3] Then come the partners. [o3x] Dana gets her 60, [o4] Eli 30, [o5] and Fay 10, and nothing is left. [dt] So how much does Dana get in all? [dt2] $70,000. [mis] If you got [mi2] 80, you forgot her share of the loss.
+So let's close the roastery. Go back to the first three. All of them agree to stop. [bk] On the books, everything it owns is worth [bk2] $180,000. [sld] It sells for [sl2] $150,000. [los] Before anybody gets paid, [ti1] share that loss. It's $30,000, so it's [lo2] $10,000 each. [acc] It comes off [ti2] their capital accounts, each one's part of the business. [c1] Dana starts with [c1x] $70,000, [c2] and [c2x] $10,000 comes off. [c3] So she has [c3x] $60,000 left, Eli has [c3y] $30,000, and Fay has [c3z] $10,000. [csh] Now hand out the cash. [o1] [o1x] Outside creditors go first, with $40,000. [o2] Dana had lent the partnership $10,000, so for that part, [o2x] she's a creditor, too. [o3] Then come the partners. [o3x] Dana gets her $60,000, [o4] Eli gets $30,000, [o5] and Fay gets $10,000, and nothing is left. [dt] So how much does Dana get in all? [dt2] $70,000. [mis] If you got [mi2] $80,000, you forgot her share of the loss.
 
 ## What if it sells for less? (short)
 
@@ -305,7 +317,7 @@ So let's close the roastery. Go back to the first three. All of them agree to st
 # Now it sells for only __@ti1 $105,000__
 columns h=400 $ max=70000 lines=1
 - (legend) gray __@bef Before the sale__
-- (legend) green __@aft After a loss of $25,000 each__
+- (legend) green __@aft After a $75,000 loss, $25,000 each__
 - @bef Dana | 70000 | @a1 ((@a1x 45000))
 - @bef+0.2 Eli | 40000 | @a2 ((@a2x 15000))
 - @bef+0.4 Fay | 20000 | @a3 ((@a3x -5000))
@@ -321,7 +333,7 @@ list plain
 text @lst She put in __@ls2 the least__, // and her part of the loss was __@ls3=yellow* just as big__
 ```
 
-Now change one number. It all sells for only [ti1] $105,000. [bef] The accounts start in the same place, [aft] but the loss is $75,000 this time, so it's 25 each. [a1] That leaves Dana with [a1x] 45, [a2] Eli with [a2x] 15, [a3] and Fay [a3x] 5 below zero. [def] A partner who ends up below zero has to [ti2] pay that in. [pd] Here's why. After the creditors, there's [pd2] $55,000 left. [ow] But Dana and Eli are owed [ow3] 60. [gap] So Fay's [ga2] $5,000 fills the gap. [lst] She put in [ls2] the least, but losses are shared equally, so [ls3] her part was just as big, and she ran out first.
+Now change one number. It all sells for only [ti1] $105,000. [bef] The accounts start in the same place, [aft] but the loss is $75,000 this time, so it's $25,000 each. [a1] That leaves Dana with [a1x] $45,000, [a2] Eli with [a2x] $15,000, [a3] and Fay [a3x] $5,000 below zero. [def] A partner who ends up below zero has to [ti2] pay that in. [pd] Here's why. After the creditors, there's [pd2] $55,000 left. [ow] But Dana and Eli are owed [ow3] $60,000. [gap] So Fay's [ga2] $5,000 fills the gap. [lst] She put in [ls2] the least, but losses are shared equally, so [ls3] her part was just as big, and she ran out first.
 
 ## The whole thing on one screen (recap)
 

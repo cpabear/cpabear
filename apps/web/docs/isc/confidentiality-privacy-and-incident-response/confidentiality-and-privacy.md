@@ -112,6 +112,21 @@ cards h=190
 | **SHA-256** (part of SHA-2) | 256 bits | Current standard |
 | **SHA-3** | 224 to 512 bits | Newer standard, built on a different design |
 
+**Example:** Wren emails Moss a bid for a used ferry. The SHA-256 hash of the text `Wren bids $84,000` begins `9dc3d1a4498b`. Change one digit, to `Wren bids $34,000`, and the hash begins `0fbe2a33a823`. Nothing about the second hash hints that the two messages are nearly the same.
+
+Hashing also does part of the work in a **digital signature**. The sender's software hashes the message and signs the hash with the sender's private key, which takes far less work than signing a long file. The recipient's software checks the signature with the sender's public key, hashes the message that arrived, and compares the two hashes. If they match, the message came from the holder of the private key, and nobody changed it on the way. If one digit was altered, they differ, and the check fails. This is why a broken algorithm matters: an attacker who can make two files with the same hash can move a real signature from one to the other.
+
+```drawing
+id: FIG-ISC-00796
+# A signature also shows that nothing changed
+text: Wren's computer hashes the bid and signs the hash with Wren's private key. Moss's computer checks the signature with Wren's public key and hashes the bid that arrived. If the two hashes are the same, nobody changed the bid.
+slide: isc/10.1/hash/2
+cards h=230
+- ![laptop] Wren hashes the bid ;; And signs the hash
+- ![boat] Moss hashes what arrives ;; And checks the signature
+- ![puzzle-fit] The two hashes match ;; __Nobody changed it__
+```
+
 <MultipleChoice id="MCQ-ISC-00539">
 
 Polar Inc. stores each customer's bank account number so that it can send refunds to that account later. It wants the stored numbers to be unreadable to anyone who steals a copy of the customer database. Which method should Polar apply to the account numbers it stores?
@@ -489,6 +504,8 @@ DLP tools work in three steps. They **inspect content** for patterns such as car
 
 DLP is only as good as its rules. It can protect only the kinds of data it has been configured to recognize, so its rules must track the organization's data classification scheme and be updated as new kinds of sensitive data appear.
 
+A rule also needs a threshold, and either mistake in setting it has a cost. A limit that is too low stops honest work: if one Social Security number is enough to block an email, a reply to a customer about the customer's own policy is held. That is a **false positive**, and when there are too many of them, people ignore the alerts or find a way around the tool. A limit that is too high lets real leaks through without an alert, which is a **false negative**, and nobody learns of it. So a company sets each limit by how sensitive the data is and who is sending it, and adjusts it as it reviews what the tool has stopped and what it has missed.
+
 ```drawing
 id: FIG-ISC-00115
 # Three steps stop 500 numbers at the door
@@ -532,6 +549,8 @@ DLP inspects content, so it is blind to content it cannot read, and the largest 
 Organizations close these gaps in several ways. **TLS inspection** at a web proxy decrypts outbound traffic, lets the DLP tool inspect it, and re-encrypts it before sending it on; because it exposes employees' traffic, policies usually exempt sites such as banks and health care providers and tell employees about the monitoring. **Endpoint DLP** sees data on the device before it is encrypted for sending. And many organizations block, or hold for review, outbound files that DLP cannot open, such as encrypted or password-protected attachments. Content inside images, such as a photo of a document, can be read only if the tool applies optical character recognition first.
 
 **Example:** **Illini Security**'s network DLP blocks email containing Social Security numbers. An employee uploads a spreadsheet of customer Social Security numbers to a personal file-sharing site over HTTPS, and no alert fires, because the upload was encrypted. Turning on TLS inspection at the web proxy, with the usual exemptions, lets the DLP tool see such uploads.
+
+A report that says "3 blocked" therefore counts only what the tool saw. To evaluate DLP, compare the channels it watches with all the ways that data can leave (email, web uploads, USB drives, printers, cloud sharing links), and compare its rules with everything the company classifies as confidential. Then send a file of made-up numbers out through each channel to see whether the tool stops it, and find out who reads the alerts and how soon. An alert on a Friday afternoon about an employee who is leaving that day does little good if nobody opens it until Monday.
 
 <MultipleChoice id="MCQ-ISC-00550">
 
@@ -644,7 +663,11 @@ $$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annua
 
 **Example:** **Bear Co.** values its customer database at \$4,000,000 and estimates that a breach would cost 50% of that value, so the SLE is \$2,000,000. It expects a breach once every 10 years, an ARO of 0.1, so the ALE is \$200,000. Encrypting the database and adding endpoint DLP would cost \$50,000 a year and cut the expected rate to once every 25 years (an ARO of 0.04), for an ALE of \$80,000. The controls are worth \$200,000 - \$80,000 - \$50,000 = \$70,000 a year, so Bear should adopt them.
 
-The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
+The control that removes the most risk is not always the one worth the most. Suppose a stronger package would cut breaches to once every 50 years (an ARO of 0.02) but cost \$150,000 a year. Its ALE is only \$40,000, and yet it is worth just \$200,000 - \$40,000 - \$150,000 = \$10,000 a year, against \$70,000 for the cheaper controls.
+
+A control can also lower the SLE rather than the ARO, as encryption does when it makes the stolen records unreadable and removes the notification costs. If encryption alone left Bear with breaches as often as before, but cut the loss from each one from 50% of the database's value to 10%, the SLE would fall to \$400,000 and the ALE to \$400,000 × 0.1 = \$40,000.
+
+The inputs are estimates, often rough ones. The method's value is that it states the cost of a control and the risk it removes in the same units.
 
 ```drawing
 id: FIG-ISC-00116
@@ -753,6 +776,14 @@ Controls start with **data classification**, because the organization cannot pro
 A **retention schedule** sets how long each class of data is kept: long enough to meet legal, regulatory, contractual, and business needs, and no longer. Data kept past its purpose adds cost and risk without adding value, since every extra record is one more that can be breached. Privacy rules make the point directly: the GDPR's storage limitation principle and privacy criterion P4 both require personal information to be kept only as long as needed, and the confidentiality criteria expect confidential information to be protected from erasure during its retention period (C1.1) and destroyed when that period ends (C1.2).
 
 Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88, revised in 2025) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field; it does nothing to solid-state drives or flash memory, which store data electronically. Overwriting is also unreliable on solid-state drives, which spread data across spare memory blocks that ordinary overwriting cannot reach. Crypto-shredding is often the only practical method in the cloud, where the customer cannot reach the provider's drives and copies of its data may sit in replicas and backups; it works only if the data was encrypted from the start and the keys were kept apart from it. Whatever the method, the organization should document the destruction.
+
+**Example:** **Snow Cub Ski Rental** replaces a server and says that all of its old disks were shredded. Its list of the disks taken out, by serial number, has 12, and the shredding company's certificates of destruction cover 11. Comparing the two finds a disk that nobody can account for, which the question "Do you shred your old disks?" would not have found.
+
+<RealExample logos="morgan-stanley" title="Old hard drives on an auction site">
+
+In 2022, Morgan Stanley Smith Barney agreed to pay a \$35 million penalty to settle an SEC case about the personal information of about 15 million customers. The SEC's order, as its [press release](https://www.sec.gov/newsroom/press-releases/2022-168) describes it, found that the firm had hired a moving and storage company, with no experience or expertise in destroying data, to retire thousands of hard drives and servers. The mover sold devices to a third party, and some of them were resold on an internet auction site with customers' data still on them. The firm got some of the devices back, but not most of them. It consented to the order without admitting or denying the findings.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-ISC-00555">
 
@@ -894,6 +925,8 @@ The confidentiality category has two criteria: C1.1, identifying and maintaining
 | **P7** | Quality | Personal information is kept accurate, complete, and relevant |
 | **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
+P4 follows personal information to the end of its life in three criteria: P4.1 limits its use to the purposes identified, P4.2 is about keeping it no longer than those purposes need, and P4.3 is about disposing of it securely. So a finding about customer data that outlived its deletion date belongs to P4.3 for the personal information in it and to C1.2 for the confidential information.
+
 <MultipleChoice id="MCQ-ISC-00559">
 
 After an intrusion exposed 8,000 customers' records, Polar Inc. notified its regulator on time but never told the customers, although it had committed to do so within 30 days. Its privacy notice clearly describes how it collects and uses personal information. To which group of SOC 2® privacy criteria does this finding relate?
@@ -910,6 +943,41 @@ After an intrusion exposed 8,000 customers' records, Polar Inc. notified its reg
 The privacy criteria follow personal information through its life. P1 deals with the privacy notice, the statement of the entity's practices, while P6 deals with disclosing personal information to third parties and notifying people when it is breached. The two words are easy to confuse. Polar's privacy notice was fine, but Polar broke its commitment to tell affected customers about the breach, so the finding relates to P6.
 
 </MultipleChoice>
+
+#### One Member From P1 to P8 {/* #one-member-from-p1-to-p8 */}
+
+The eight groups come in the order in which a company meets a person's details, so the easiest way to learn them, and to test them, is to follow one person.
+
+**Example:** Nora joins **Polar Fitness**, a gym, in February. An auditor follows her details through it:
+
+- **Notice (P1).** The sign-up form says what the gym collects and why, before she hands anything over.
+- **Choice and consent (P2).** The box for offers starts empty, and she leaves it empty. The gym's record shows her "no," with the date and the time.
+- **Collection (P3).** The form asks for her employer, and nobody knows why. The gym should not collect it: a finding.
+- **Use, retention, and disposal (P4).** In March she gets a text about a sale. Every night the gym copies its member list to the company that sends its texts, and the copy leaves out the column with the members' choices: a finding, and it affects every member who said no. A former member's record, past the gym's limit of 12 months, is gone from the member list, but a trainer still has the name and phone number in a folder of exercise plans: a second finding. Another former member is suing the gym, and the lawyers have told it in writing to keep everything. That **legal hold** overrides the 12 months, so keeping that record is not a finding.
+- **Access (P5).** In April she asks what the gym holds about her and corrects her phone number. The gym confirms that it is her, searches every system, and answers in 19 days.
+- **Disclosure and notification (P6).** The gym pays six companies that receive members' details, and five have signed a contract that protects them. The auditor starts from the payments, because the folder of contracts cannot show the one that is missing.
+- **Quality (P7).** Her new number is right on the member list, in billing, and at the texting company.
+- **Monitoring and enforcement (P8).** She had complained about the text in March. The gym apologized and took her off the list by hand, but nobody asked how it had happened, so the others who said no would get the next one: a finding.
+
+```drawing
+id: FIG-ISC-00811
+# Nora's "no" never reached the company that texts
+text: The path of a choice at Polar Fitness. The member list says no to offers. The copy made every night has names and phone numbers, and no column for the choice. So the texting company sends offers to everybody.
+slide: isc/10.10/text
+svg h=436
+<picture name="customer-cards" x="220" y="200" width="200" height="200" /><picture name="broken-bridge" x="840" y="200" width="200" height="200" /><picture name="phone-return" x="1460" y="200" width="200" height="200" />
+<trail y="268" stops="220, 840, 1460" />
+<text x="220" y="358" text-anchor="middle" font-weight="500">The member list</text><text x="220" y="410" text-anchor="middle">Offers: no</text>
+<text x="840" y="358" text-anchor="middle" font-weight="500">The nightly copy</text><text x="840" y="410" text-anchor="middle" hl="now=yellow">No column for "no"</text>
+<text x="1460" y="358" text-anchor="middle" font-weight="500">The texting company</text><text x="1460" y="410" text-anchor="middle">Sends to everybody</text>
+[phone]
+timeline 0..2
+- 0 The member list ;; Offers: no
+- 1 The nightly copy ;; __=yellow No column for "no"__
+- 2 The texting company ;; Sends to everybody
+```
+
+Nora's details were locked away the whole time, and no one broke in. The gym used them in a way that she had refused, which is why strong security does not by itself protect privacy. And the first screen looked fine: the choice was lost two systems later, so follow a choice to the last system that uses it.
 
 ---
 
@@ -928,6 +996,10 @@ The blueprint asks you to walk through an organization's procedures relevant to 
 | **Vendor management** | Contracts with confidentiality and data protection terms for vendors that handle the data |
 
 **Example:** **Illini Entertainment**'s policy requires access to customer personal data to be removed within 24 hours of an employee's termination. In a walkthrough, the auditor finds that two terminated employees kept access for 15 days. The policy is suitably designed but was not followed, so this is an **operating deviation**.
+
+Two questions sort a finding. If everybody follows the procedure, does it keep the promise that the policy makes? If not, the finding is a design deficiency. If so, did they follow it? If not, it is an operating deviation. A nightly job that leaves customers' marketing choices out of the list it sends to a vendor runs exactly as built, every night, and still breaks the promise, so it is a matter of design. One vendor without the contract that the policy requires of every vendor is a matter of operation.
+
+A walkthrough has a limit, too. Following one case shows that a procedure exists and makes sense. It does not show that the procedure worked all year, which takes a test of many cases from across the period.
 
 <MultipleChoice id="MCQ-ISC-00560">
 
@@ -961,6 +1033,33 @@ A walkthrough traces one request from start to finish and compares each step wit
 <Picture name="erase-one-customer" />
 
 **Example:** **Kingfisher Industries**, which is subject to the GDPR, receives an erasure request on March 3. The walkthrough shows the request logged that day, the requester's identity confirmed through her account, her data deleted from the customer database and the email platform, the catalog vendor told to delete her address, and a reply sent on March 24, within the one-month limit.
+
+The auditor then picks a second request. Jonas, another customer, asked to be deleted as well, and Kingfisher says that his request was "logged on March 10 and answered within a month." Each step is compared with the procedure:
+
+| Step | What the File Shows | Result |
+|---|---|---|
+| Log it the day it arrives | He emailed the help desk on March 5, and it was logged on March 10 | Not done: the month runs from March 5 |
+| Confirm who is asking | He gave his name and address | Not done: anyone who has seen his mail knows both |
+| Delete from every system | Deleted from both systems on March 18 | Done |
+| Tell the recipients | Nothing in the file | Not done: the catalog vendor still has his address |
+| Reply within one month | April 8 | Not done: the reply was due by April 5 |
+
+```drawing
+id: FIG-ISC-00797
+# The month starts when the email arrives
+text: A timeline of Jonas's request. His email reached the help desk on March 5, and Kingfisher logged it on March 10. The month runs from March 5, so the reply was due by April 5. It went out on April 8, three days late.
+slide: isc/10.5/jonas/2
+timeline 0..40 pad=150 h=440
+- 2 March 5 ;; It arrived
+- 7 ^ March 10 ;; It was logged
+- 33 April 5 ;; Reply due
+- 36 ^ April 8 ;; __=yellow 3 days late__
+- span green 2..33 One month
+```
+
+Kingfisher's procedure has the right steps, and its people did not follow them, so these are **operating deviations**, and training is part of the answer. If the procedure had never said to tell the vendor, everybody could follow it and the vendor would still never be told. That would be a **design deficiency**, and only a change to the procedure would fix it. The log itself needs a check too, since it holds only the requests that someone logged: trace a sample from the help desk's mailbox into the log to find any that were missed.
+
+The right to erasure also has limits. A controller may keep what it needs for a legal claim or to meet another law, such as the invoices that a tax law makes it keep. It may not keep the rest for that reason. If Kingfisher were suing a customer over an unpaid bill, it could keep the bill and the letters about it, and would still have to take her name off the catalog list. It would also reply within the month, saying what it kept and why, and that she may complain to a supervisory authority.
 
 <MultipleChoice id="MCQ-ISC-00561">
 

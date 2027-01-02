@@ -5,229 +5,248 @@ subtitle: What counts, how much fits, and who receives it
 bear: scale
 voice: Boyd
 spoken: shine
-strip: What counts | AGI limits | Foundations | Bargain sales
-links: Health Accounts, Deductions, and Estimated Tax: the chapter, practice questions, and a simulation
+strip: What counts | How much fits | Foundations | Bargain sales
 ---
 
-## Four rules behind one deduction (hook)
+## Why not all $80,000? (hook)
 
 ```screen
-# A charitable gift faces __@ti1 four rules__
-[left 42]
-image charitable-floor-lanes 3:2 w=540
+# A gift to charity isn't __@ti1=yellow always a full deduction__
+[left 40]
+image shares 1:1 w=460
 [right]
-big @sec Section 170 deduction
-list plain
-- @r1 __@r1+0.2 What you give__: // value or basis
-- @r2 __@r2+0.2 How much fits__: // AGI limits and the __@r2b OBBBA__ floor
-- @r3 __@r3+0.2 Who receives it__: // public charity or foundation
-- @r4 __@r4+0.2 What comes back__: // bargain sales and debt
---- @nora
-# Follow __@ti2 one donor__ through all four
+table Nora's gift of stock, in 2026 | Amount
+- @a What it's worth | __@a1 $80,000__
+- @b What she deducts this year | ((@b1=black $59,000))
+--- @four
+# Ask four __@ti2 questions__
 [left 38]
-image library-gift 1:1 w=480
+image scale 1:1 w=450
 [right]
-big @nm Nora, single, in 2026
-list plain
-- @agi Adjusted gross income: __@ag2 $200,000__
-- @itm She __@itm+0.3 itemizes__ her deductions
-- @gft Same generosity, // __@gft2* very different tax results__
+list numbers
+- @q1 What did you give?
+- @q2 __@q2b How much fits__ this year?
+- @q3 Who gets it?
+- @q4 __@q4b What came back__?
 ```
 
-Giving to charity under [sec] Section 170 does not always let you deduct the sticker price of what you hand over. [ti1] Four rules decide how much lowers your tax. [r1] First, the kind of property you give decides whether you start with fair market value or tax basis. [r2] Second, percentage-of-AGI ceilings and the new [r2b] {OBBBA|O B B B A} floor limit what fits this year. [r3] Third, a public charity and a private family foundation follow different rules. [r4] Fourth, getting cash or mortgage relief back turns a gift into a bargain sale. [nora] Let's follow [ti2] one donor through all four. [nm] Nora is single in 2026, [agi] with [ag2] $200,000 of adjusted gross income, [itm] and she itemizes. [gft] Watch how the same generosity produces [gft2] very different deductions. [title] In this video, we'll work through [value] value versus basis, [limits] the four percentage ceilings, [obbba] the new 0.5% floor and top-bracket cap, [foundation] private foundations, and [bargain] bargain sales.
+When you give something to charity, you can't always [ti1] deduct all of it. Nora gave a library some stock. [a] It's worth [a1] $80,000, and she's had it for years. [b] And this year, she can only deduct [b1] $59,000. Why? [four] To get it right, you ask four [ti2] questions. [q1] What did you give? Some gifts count for less than they're worth. [q2] How much of it fits [q2b] this year? That depends on your income. [q3] Who gets it? It could be a public charity, or a family's own foundation. [q4] And did [q4b] anything come back to you, like money? [title] In this video, we'll go through all four: [value] what counts, [limits] how much fits, [floor] the new cuts that start in 2026, [foundation] private foundations, [bargain] and bargain sales.
 
-## What counts: value or basis (value)
+## What counts: value or cost (value)
 
 ```screen
 strip 1
-# __@ti1 Three questions__ decide value or basis
+# When can you deduct __@ti1 what it's worth__?
 stairs
-- @q1 Held more // than __@q1b one year__? | @q1c No > Basis
-- @q2 Worth more // than __@q2b your basis__? | @q2c No > Fair market value
-- @q3 Stock, land, or // __@q3b related use__? | @q3c No > Basis
-- @fn (end) Deduct fair // __@fn+0.2 market value__
+- @q1 Is it worth more // than you paid? | @q1c No > Sell it
+- @q2 Have you had it // over a year? | @q2c No > What you paid
+- @q3 If it's a thing, // will they use it? | @q3c No > What you paid
+- @q4 (end) Deduct // what it's worth
 --- @gifts
-# Nora's three appreciated gifts to __@ti2 public charities__
-table Asset given | Held | Basis | Value | Starts at
-- @g1 Kodiak Corp. stock | 4 years | $12,000 | $40,000 | ((@d1 $40,000))
-- @g2 Grizzly Inc. stock | __@h8=yellow 8 months__ | 10,000 | 16,000 | ((@d2 $10,000))
-- @g3 Painting, to a hospital | 5 years | 8,000 | 22,000 | ((@d3 $8,000))
-text @app Property worth over __@ap5* $5,000__ generally needs __@apq a qualified appraisal__
---- @traps
-strip done 1 @sell FMV or basis
-# Two mistakes that __@ti3 waste tax savings__
-cards h=240
-- @art ![painter] __@art+0.2 Unrelated use__ ;; Hospital auctions the painting: // __@art2=yellow* basis only ($8,000)__
-- @los ![share-drop] __@los+0.2 Loss property__ ;; Polar Inc. stock ($25,000 basis, // worth $15,000): __@los2=yellow* loss gone__
-text @sell Better move: __@sell2* sell the loser__, deduct the loss, and give the cash
+# Three gifts, and __@ti2 three answers__
+table What Nora gives | She paid | It's worth | It counts as
+- @g1 Kodiak Corp. stock, 4 years | $24,000 | $80,000 | ((@d1 $80,000))
+- @g2 Grizzly Inc. stock, __@h8=yellow 8 months__ | 10,000 | 16,000 | ((@d2=black $10,000))
+- @g3 A painting, for a hospital to sell | 8,000 | 22,000 | ((@d3=black $8,000))
+--- @museum
+# The same painting, __@ti3 two charities__
+buckets h=210
+- @m1 ![painting-sale] A hospital sells it
+  - @m2 Deduct __@m2b=yellow what she paid: $8,000__
+- @m3 ![museum-banner] A museum hangs it
+  - @m4 Deduct __@m4b* what it's worth: $22,000__
+--- @apb
+# Over $5,000? __@ti4 Somebody has to price it__
+cards h=260
+- @ap ![painting] A painting, or land ;; Needs __@ap2* a qualified appraisal__
+- @ap3 ![shares] Stock that trades ;; No appraisal: // __@ap4 the price is public__
 ```
 
-Start with what you give to a public charity. [ti1] Three questions decide fair market value or basis. [q1] First, did you hold the property for more than [q1b] one year? [q1c] If not, it is ordinary income property, just like inventory, and your deduction stops at basis; watch restricted stock units too, because their holding period starts when shares are delivered, not when granted. [q2] Second, is it worth more than [q2b] your basis? [q2c] If it dropped in value, you stop at fair market value. [q3] Third, is it stock, land, or tangible personal property the charity puts to [q3b] a related exempt use? [q3c] If not, back to basis. [fn] Three yeses, and you deduct full fair market value while the built-in gain escapes capital gains tax forever. [gifts] Test Nora's three appreciated gifts to [ti2] public charities. [g1] Her Kodiak shares were held four years, giving a double tax win: she deducts [d1] $40,000 and never pays capital gains tax on the $28,000 gain. [g2] Her Grizzly shares were held only [h8] eight months, so she gets just her [d2] $10,000 basis; waiting four more months would unlock the extra $6,000. [g3] Her painting goes to a hospital to auction, an unrelated use, stopping at her [d3] $8,000 basis; a museum displaying it would allow all $22,000. [app] Noncash gifts worth over [ap5] $5,000 generally require [apq] a qualified appraisal. [traps] Avoid [ti3] two costly mistakes. [art] Unrelated use cuts tangible personal property back to [art2] basis. [los] And giving Polar stock bought for $25,000 and worth $15,000 deducts $15,000 while [los2] wiping out the $10,000 capital loss forever. [sell] Always [sell2] sell the loser first, claim the loss against other gains, and donate the cash.
+Start with what counts. Sometimes you deduct [ti1] what the gift is worth, and sometimes, only what you paid for it. [q1] So first, is it worth more than you paid? [q1c] If your stock is down, don't give it away. Sell it, take the loss, and give the cash. [q2] Have you had it for more than a year? [q2c] If not, you only deduct what you paid. [q3] And if it's a thing, like a painting, will the charity use it in its work? [q3c] If it's just going to sell it, you only deduct what you paid. [q4] If it gets past all three, you deduct what it's worth, and nobody ever taxes the gain. [gifts] So here are [ti2] three gifts from Nora. [g1] She's had her Kodiak stock for four years, so it counts as [d1] $80,000. [g2] She's only had Grizzly for [h8] eight months, so that's the [d2] $10,000 that she paid. [g3] And she gives a hospital a painting, and the hospital will sell it. So it's [d3] $8,000. [museum] But it matters [ti3] who gets that painting. [m1] The hospital sells it, [m2] so she only deducts [m2b] $8,000. [m3] If she gives it to a museum, and they hang it on the wall, [m4] she deducts [m4b] $22,000. [apb] Either way, she's deducting more than $5,000. So [ti4] somebody has to say what it's really worth. [ap] For a painting, or for land, she needs [ap2] a qualified appraisal. [ap3] For stock that trades on an exchange, she doesn't, because [ap4] anybody can look up the price.
 
-## Percentage of AGI limits (limits)
+## How much fits this year (limits)
 
 ```screen
-strip 2
-# Four __@ti1 AGI ceilings__, by property and charity
-columns h=300 max=65
-- @c60 gray Cash, // public | ((@p60=black 60%))
-- @c50 gray Ordinary or // basis election | ((@p50=black 50%))
-- @c30 gray LTCG public // or cash fdn. | ((@p30=black 30%))
-- @c20 green LTCG, // foundation | ((@f20 20%))
-text @perm The __@pr6* 60% cash ceiling__ for public charities is permanent under OBBBA
+strip done 1 @c60 Value or cost
+strip 2 @lm
+# Each kind of gift has a limit: __@ti1 a share of your AGI__
+columns h=330 % max=70
+- @c60 Cash, // to a charity | ((@p60=black 60%))
+- @c50 Property, at // what you paid | ((@p50=black 50%))
+- @c30 Stock or land, // at its value | ((@p30=black 30%))
+- @c20 Stock or land, to // a foundation | ((@p20=black 20%))
 --- @cap
-# At $200,000 AGI, the __@ti2 30% ceiling__ is $60,000
-stack max=80000 Nora gives $80,000 of long-term Kodiak Corp. stock to a public charity
-- @alw green 60000 __@v60 $60,000__ ;; Allowed in 2026 (30% of AGI)
-- @cfw (hatch) 20000 __@v20 $20,000__ ;; Carries forward __@yr5* up to 5 years__
-text @elc Electing __@el2 basis instead of value__ lifts the ceiling from 30% to __@el5 50%__
---- @carry
-# Excess gifts carry forward __@ti3 five years__
-[left 38]
-image calendar 1:1 w=450
-[right]
-big @cfh Two rules for excess gifts
-list plain
-- @cf1 Excess over any AGI ceiling // carries forward __@cf5* up to 5 years__
-- @cf2 Carryforwards stay in their // __@cf2b original percentage tier__
-- @cf3 Electing __@cf3b basis for 50%__ only helps // when built-in gain is small
---- @nonitm
-# Non-itemizers get a __@ti4 new cash deduction__ in 2026
+# Nora's AGI is $200,000, so __@ti2 her limit is $60,000__
+stack max=80000 Her gift of Kodiak Corp. stock: $80,000
+- @alw green 60000 __@v60 $60,000__ ;; Fits this year: 30% of AGI
+- @cfw (hatch) 20000 __@v20 $20,000__ ;; Too much
+--- @fwd
+# The rest __@ti3 waits, for up to five years__
+timeline 2025.5..2031.7 pad=80
+- @y0 2026 2026: the gift
+- @y1 2027 2027
+- @y1 2028 2028
+- @y1 2029 2029
+- @y1 2030 2030
+- @y2 2031 2031: the last year
+- @y1 span green 2026.5..2031.5 __@y1b $20,000__ left to use
+text @y3 It keeps __@y3b* its own 30% limit__
+--- @el
+# Or she can __@ti4 choose what she paid__, and a 50% limit
+cap @e0 The new limit: 50% of $200,000, or __@e0b $100,000__
+table The same $80,000 of stock | If she paid $24,000 | If she paid $72,000
+- @e1 At its value, this year | $60,000 | $60,000
+- @e2 At what she paid, this year | ((@e2b=black $24,000)) | ((@e2c $72,000))
+text @e3 She gives up __@e3b=yellow* the rest for good__
+```
+
+Next, how much of it fits? [lm] There's a limit for every kind of gift, and it's [ti1] a share of your adjusted gross income, your {AGI|A G I}. [c60] Cash to a public charity has the highest one, [p60] 60%. [c50] If you give property, and you only get to deduct what you paid, it's [p50] 50%. [c30] If it's stock or land that you've had for over a year, and you deduct what it's worth, it's [p30] 30%. [c20] And if that goes to a private foundation, it's [p20] 20%. [cap] Now, Nora's {AGI|A G I} is $200,000. She gave stock to a library, at its value, so [ti2] 30% is $60,000. [alw] That's [v60] how much fits this year, [cfw] and the other [v20] $20,000 is too much. [fwd] She doesn't lose it. [ti3] It waits. [y0] She gave it in 2026, [y1] so she can use [y1b] the $20,000 in any of the next five years, [y2] through 2031. [y3] But it keeps [y3b] the same 30% limit. [el] There's one more choice. She can [ti4] deduct only what she paid, [e0] and then her limit goes up to 50%. That's [e0b] $100,000. Is that better? [e1] The regular way, she gets $60,000 this year. [e2] She paid $24,000, so if she chooses that, she only gets [e2b] $24,000. But say that she'd paid $72,000. Then she gets [e2c] all $72,000 now. [e3] She gives up [e3b] the rest for good, so it only makes sense if the stock hasn't gone up much.
+
+## Two cuts that start in 2026 (floor)
+
+```screen
+# First cut: __@ti1 half a percent of AGI__
+cap @s0 New in 2026, __@s0b if you itemize__
+table Nora, with AGI of $200,000 | Amount
+- @s1 The gift that fits | $60,000
+- @s2 The first 0.5% of AGI | __@s2b=yellow (1,000)__
+- (total) @s3 She deducts | ((@s3b $59,000))
+text @s4 She is over a limit, so the __@s4b $1,000 waits, too__: __@s4c* $21,000__ in all
+--- @ni
+# No itemizing? __@ti2 Cash still counts__
 [left 38]
 image donation-jar 1:1 w=450
 [right]
-big @obn Under OBBBA, starting in 2026
-list plain
-- @ni1 Single filers: up to __@ni1b* $1,000__ // on top of the standard deduction
-- @ni2 Joint filers: up to __@ni2b* $2,000__ // for cash gifts to public charities
-- @daf Donor-advised funds __@daf2=yellow* do not qualify__ // (though great for bunching itemized gifts)
-```
-
-Next come the [ti1] four percentage-of-AGI ceilings. [c60] Cash to a public charity reaches [p60] 60% of AGI, [perm] and [pr6] {OBBBA|O B B B A} made that 60% ceiling permanent. [c50] Ordinary income property, unrelated-use property, or long-term property where you elect basis stops at [p50] 50%. [c30] Long-term capital gain property at fair market value stops at [p30] 30% for a public charity, and cash to a private foundation sits at 30% too. [c20] Long-term property to a private foundation drops to [f20] 20%. [cap] On Nora's $200,000 AGI, say she donates $80,000 of appreciated Kodiak stock to a public charity. Her [ti2] 30% ceiling allows [alw] [v60] $60,000 in 2026. [cfw] The extra [v20] $20,000 carries forward [yr5] up to five years. [elc] Electing [el2] basis lifts the limit to [el5] 50%, or $100,000. [carry] Remember [cfh] two carryforward rules. [cf1] Any excess over a ceiling carries forward [ti3] [cf5] five years before expiring, [cf2] keeping its [cf2b] original percentage tier. [cf3] And electing [cf3b] basis for the 50% cap only pays off when appreciation is small. [nonitm] What if a donor takes the standard deduction? [obn] Starting in 2026 under {OBBBA|O B B B A}, non-itemizers get [ti4] a new cash deduction: [ni1] up to [ni1b] $1,000 single [ni2] or [ni2b] $2,000 jointly for cash to public charities. [daf] Donor-advised funds [daf2] never qualify for that break, even though they work well for bunching itemized gifts.
-
-## The 0.5% floor and the 35% cap (obbba)
-
-```screen
-strip done 2 @net $49,000
-# Starting in 2026, a __@ti1 0.5% AGI floor__ trims itemized gifts
-[left 38]
-image tax-return 1:1 w=450
-[right]
-table Nora, AGI $200,000 | 2026
-- @s1 Kodiak Corp. stock (value) | $40,000
-- @s2 Grizzly Inc. stock (basis) | 10,000
-- @s3 Total gifts under OBBBA | $50,000
-- @flr Less __@fl2=yellow* 0.5% of AGI__ | ((@f1 (1,000)))
-- @net (total) Deductible gift | ((@d49 $49,000))
---- @cap37
-# In the 37% bracket, the __@ti2 2/37 limit__ caps savings at 35%
-bridge h=320 $ max=80000
+table With the standard deduction | Up to
+- @n1 Single | ((@n1b $1,000))
+- @n2 Joint return | ((@n2b $2,000))
+text @n3 Not for stock, and __@n3b=yellow* not for a donor-advised fund__
+--- @top
+# Second cut: __@ti3 for the 37% bracket__
+table A couple with a lot more income | 2026
+- @t1 Taxable income | $800,000
+- @t2 Add back itemized deductions | 74,000
+- @t3 Where the 37% bracket starts | __@t3b (768,700)__
+- (total) @t4 Over the line by | ((@t4b=black $105,300))
+text @t5 Use the __@t5b* smaller number: $74,000__
+--- @cut
+# They lose __@ti4 2/37__, so a dollar saves __@k6* 35 cents__
+bridge h=330 $ max=80000
 - @b1 (start) Itemized // deductions | 74000
-- @b2 Less 2/37 // reduction | ((@cut -4000))
-- @b3 (total) green Allowed // deductions | ((@alw7 70000))
-eq @chk $70,000 × 37% = $25,900 | @eq2 = __@eq3* 35% of $74,000__
-small @ob37 OBBBA (2026 joint): taxable income __@ti8 $800,000__ before rule; 37% bracket starts at __@br7 $768,700__
---- @trap37
-# Add deductions back __@ti3 before testing__ the 37% line
-[left 38]
-image marked-return 1:1 w=460
-[right]
-big @ex Taxable income before rule: __@t75 $750,200__
-list plain
-- @add Plus itemized deductions: __@sum $824,200__
-- @ovr Over $768,700 bracket start: __@ov5 $55,500__
-- @red Reduction: 2/37 of $55,500 = __@c3=yellow* $3,000__
-- @aft Applies __@af2 after__ SALT cap and 0.5% floor
+- @b2 2/37 of it | ((@b2b=black -4000))
+- @b3 (total) They deduct | ((@b3b 70000))
+eq @k1 37% × $70,000 = __@k2 $25,900__ | @k3 = __@k4 35% of $74,000__
 ```
 
-Starting in 2026, {OBBBA|O B B B A} added two trims on top of the AGI limits. First, [ti1] a 0.5% AGI floor trims every itemized charitable gift. [s1] Take Nora's $40,000 of Kodiak stock [s2] and $10,000 basis for her Grizzly stock. [s3] Together that is $50,000, well within her ceilings. [flr] Subtract [fl2] half of 1% of her $200,000 AGI, or [f1] $1,000. [net] She deducts [d49] $49,000. Always apply the floor to AGI, never to the gift. [cap37] Second, for top-bracket donors, [ob37] {OBBBA|O B B B A} repealed the old Pease rule and created [ti2] the {2/37|two thirty-sevenths} limit. It cuts itemized deductions by two thirty-sevenths of the lesser of total itemized deductions, or taxable income plus itemized deductions above the 37% bracket start, [br7] $768,700 jointly in 2026. [ti8] Say a couple has $800,000 of taxable income before this rule [b1] and $74,000 of itemized deductions. Together that is $874,000, over the line by $105,300, so the lesser number is $74,000. [b2] Two thirty-sevenths cuts [cut] $4,000, [b3] leaving [alw7] $70,000. [chk] At 37%, $70,000 saves $25,900, [eq2] which is [eq3] 35% of $74,000. [trap37] Watch the trap: [ti3] add deductions back before testing the 37% line. [ex] Even with taxable income of [t75] $750,200, [add] adding back $74,000 reaches [sum] $824,200. [ovr] That exceeds the start by [ov5] $55,500, [red] cutting [c3] $3,000. [aft] This cap comes [af2] last, after the SALT cap and 0.5% floor.
+So [s1] $60,000 of her gift fits this year, but she deducts $59,000. What happened to the other $1,000? [s0] Starting in 2026, [s0b] if you itemize, [ti1] the first half a percent of your {AGI|A G I} doesn't count. [s2] So take off half a percent of $200,000. That's [s2b] $1,000. [s3] And there's [s3b] $59,000. Most of the time, that $1,000 is just gone. [s4] But when you're over one of the limits, [s4b] it waits with the rest. So she carries [s4c] $21,000 to next year. [ni] And what if you don't itemize? Then [ti2] you can still deduct some cash. [n1] It's up to [n1b] $1,000 if you're single, [n2] and [n2b] $2,000 on a joint return. [n3] It has to be cash, and it can't go to [n3b] a donor-advised fund. [top] The second cut is only for [ti3] the 37% bracket. Here's a couple with a lot more income than Nora. [t1] Their taxable income is $800,000, [t2] and you add back their $74,000 of itemized deductions. [t3] On a joint return, the 37% bracket starts at [t3b] $768,700. [t4] So they're [t4b] $105,300 over. [t5] You take the smaller one, the deductions or the amount over the line, and that's [t5b] $74,000. [cut] Then they lose [ti4] two thirty-sevenths of it. [b1] So from $74,000, [b2] you take off [b2b] $4,000, [b3] and they deduct [b3b] $70,000. [k1] At 37%, that saves them [k2] $25,900. [k3] And it's the same as [k4] 35% of the whole $74,000. So at the top, a dollar of deductions saves [k6] 35 cents, and not 37.
 
 ## Public charity or private foundation (foundation)
 
 ```screen
-strip 3
-# Private foundations face __@ti1 tighter rules__
-buckets h=200
-- @pub ![hospital] Public charity
-  - @p1 Cash: __@p1b 60% of AGI__
-  - @p2 LTCG property: __@p2b* full value, 30%__
-- @fdn ![foundation-grant] Private nonoperating foundation
-  - @f1 Cash: __@f1b 30% of AGI__
-  - @f2 LTCG property: __@f2b=yellow* basis only, 20%__
---- @qas
-# One big exception: __@ti2 qualified appreciated stock__
-cards h=210
-- @stk ![shares] __@stk+0.2 Publicly traded stock__ ;; Held over 1 year: __@stk2* full value__ // (within 20% of AGI)
-- @lnd ![farmland] __@lnd+0.2 Land, private stock, art__ ;; No exception: __@lnd2=yellow* basis only__ // at a private foundation
-text @ten Guardrail: donor and family cannot give private foundations __@ten2* over 10%__ of the stock
---- @match
-strip done 3 @win Match the asset
-# Give __@ti3 stock to the foundation__, and __@ti4 land to the charity__
-[left 32]
-image scale 1:1 w=390
+strip done 2 @fm Limits, then cuts
+strip 3 @fm
+# What is __@ti5 a private foundation__?
+[left 42]
+image foundation-grant 1:1 w=500
 [right]
-table Each worth $30,000 | Smart | Reversed
-- @m1 Polar Inc. stock | $30,000 | $30,000
-- @m2 Land ($12k basis) | 30,000 | __@m2b=yellow 12,000__
-- @win (total) Before floor | ((@w60 $60,000)) | ((@w42=black $42,000))
-text @gap Right match saves __@g18* $18,000 of deduction__
+list plain
+- @o1 Most of its money is from __@o1b one family__
+- @o2 It __@o2b gives out money__, // and runs no school or hospital
+- @o3 So the rules are __@o3b=yellow* tighter__
+--- @tw
+# A family's own foundation has __@ti1=yellow lower limits__
+buckets h=200
+- @p1 ![hospital] Public charity
+  - @p2 Cash: up to __@p2b 60%__
+  - @p3 Stock or land: __@p3b* its value__, // up to 30%
+- @f1 ![family-foundation-board] Private foundation
+  - @f2 Cash: up to __@f2b 30%__
+  - @f3 Stock or land: __@f3b=yellow* what you paid__, // up to 20%
+--- @ex
+# One exception: __@ti2 stock that trades__
+[left 40]
+image shares 1:1 w=460
+[right]
+big @x1 Qualified appreciated stock
+list plain
+- @x2 It trades on __@x2b an exchange__
+- @x3 You had it for __@x3b more than a year__
+- @x4 You deduct __@x4b* what it's worth__, // up to 20% of AGI
+- @x5 Only for up to __@x5b 10% of the company__
+--- @match
+# So the __@ti3 stock__ goes there, and __@ti4 the land to a charity__
+table Each worth $30,000 | The right way | The other way
+- @w1 Polar Inc. stock | @w5 $30,000 | @w7 $30,000
+- @w2 Land that cost $12,000 | @w6 30,000 | @w8 __@w2b=yellow 12,000__
+- (total) @w3 What counts | ((@w3b $60,000)) | ((@w4=black $42,000))
 ```
 
-Now check who receives the gift. Family foundations are usually private nonoperating foundations, where [ti1] rules are tighter because the family keeps control. [pub] At a public charity, [p1] cash goes up to [p1b] 60% of AGI, [p2] and long-term property deducts at [p2b] full value up to 30%. [fdn] At a private foundation, [f1] cash drops to [f1b] 30% of AGI, [f2] and long-term property drops to a 20% ceiling and deducts [f2b] only at basis. [qas] One big exception drives planning: [ti2] qualified appreciated stock. [stk] Publicly traded stock held over a year still gets [stk2] full fair market value at a private foundation, within the 20% AGI cap. [ten] The guardrail: donor and family combined cannot give private foundations [ten2] more than 10% of the company's stock. [lnd] Land, closely held stock, and art get no exception and stay [lnd2] at basis. [match] That gives Nora a clean win on two $30,000 long-term assets: Polar stock with a $10,000 basis, and land with a $12,000 basis. [m1] Send [ti3] stock to her foundation for $30,000, inside her $40,000 20% cap, [m2] and [ti4] land to a public charity for $30,000. [win] Together that is [w60] $60,000. Swap them, and the land drops to [m2b] $12,000, cutting the total to [w42] $42,000. [gap] Matching assets saves [g18] $18,000 of deductions.
+Next, who gets it? [fm] Some families have their own [ti5] private foundation. [o1] Most of the money comes from [o1b] one family, and the family runs it. [o2] And usually, it doesn't run a school or a hospital. It just [o2b] gives out money. The exam calls that a private nonoperating foundation. [o3] So the rules are [o3b] tighter. [tw] Look at the two next to each other. [p1] With a public charity, [p2] your limit on cash is [p2b] 60%. [p3] And for stock or land that you've had for over a year, you deduct [p3b] what it's worth, up to 30%. [f1] With a private foundation, [ti1] it's all lower. [f2] Your limit on cash is [f2b] 30%. [f3] And for stock or land, you only deduct [f3b] what you paid, and the limit's 20%. [ex] But there's [ti2] one exception, and the exam likes it. [x1] It's called qualified appreciated stock. [x2] It has to trade on [x2b] an exchange, [x3] and you've had it for [x3b] more than a year. [x4] Then you deduct [x4b] what it's worth, even at a private foundation. The 20% limit is still there. [x5] And that only works for up to [x5b] 10% of the company, counting what your family gave. [match] So say that Nora wants to give to both. [w1] She's got Polar stock, [w2] and some land that cost her $12,000. They're worth $30,000 each. [ti3] The stock goes to the foundation, [w5] and she deducts all of it. [ti4] The land goes to a charity, [w6] and she deducts all of that, too. [w3] That's [w3b] $60,000. [w7] If she turns it around, [w8] the land only counts as [w2b] $12,000, and she's down to [w4] $42,000.
 
-## Bargain sales and basis allocation (bargain)
+## When money comes back (bargain)
 
 ```screen
-strip 4
-# Selling to charity __@ti1 at cost__ still triggers gain
-[left 38]
-image farmland 1:1 w=460
+strip done 3 @bg Stock goes there
+strip 4 @bg
+# She sells land to a charity, __@ti1 for less than it's worth__
+[left 42]
+image half-price-for-charity 1:1 w=500
 [right]
 table Nora's land, held 6 years | Amount
-- @b1 What she paid (basis) | $40,000
-- @b2 Fair market value | $100,000
-- @b3 Price the land trust pays | ((@p40 $40,000))
-text @noq Sold at cost, so zero gain? __@noa=yellow* No.__
+- @b1 What it's worth | __@b1b $100,000__
+- @b2 What the shelter pays her | __@b2b 40,000__
+- @b3 What she paid for it | __@b3b 40,000__
+text @b4 No gain? __@b4b=yellow* There is one__
 --- @split
-strip done 4 @gain $24,000 gain
-# Split the basis __@ti2 in the same ratio__ as the price
-stack max=100000 Land worth $100,000
-- @sp1 green 40000 __@v40 $40,000 (40%)__ ;; Sale part
-- @sp2 gray 60000 __@v60 $60,000 (60%)__ ;; Gift part
-stack max=100000 Her $40,000 basis splits the same way
-- @sb1 green 16000 __@v16 $16,000__ ;; 40% to sale
-- @sb2 gray 24000 __@v24 $24,000__ ;; 60% to gift
-eq @eq1 $40,000 price - $16,000 basis | @gain = ((@g24 **$24,000 gain**))
---- @debt
-# A charity taking over __@ti3 a mortgage__ is a bargain sale too
-[left 38]
+# Split her cost __@ti2 the same way as the land__
+stack max=100000 The land: $100,000
+- @s1 green 40000 __@s1b $40,000__ ;; Sold: 40%
+- @s2 gray 60000 __@s2b $60,000__ ;; Given: 60%
+stack max=40000 What she paid: $40,000
+- @s3 green 16000 __@s3b $16,000__ ;; 40%, for the sale
+- @s4 gray 24000 __@s4b $24,000__ ;; 60%, for the gift
+--- @two
+# She has a gain __@ti3 on the part that she sold__
+table The sale | Amount
+- @g1 The price | $40,000
+- @g2 The cost that goes with it | (16,000)
+- (total) @g3 Taxable gain | ((@g3b=black $24,000))
+--- @dd
+# And a deduction __@ti5 for the part that she gave__
+cap @g7 Her 30% limit is __@g7b $60,000__, so it fits
+table Her only gift this year | Amount
+- @g4 The part that she gave | __@g4b $60,000__
+- @g5 The first 0.5% of AGI | (1,000)
+- (total) @g6 She deducts | ((@g6b $59,000))
+--- @mort
+# A mortgage __@ti4 counts as money, too__
+[left 40]
 image pinned-loan 1:1 w=460
 [right]
-big @mrt Donate the $100,000 land // with a __@m40 $40,000 mortgage__
 list plain
-- @rel Debt assumed counts as // __@rel2* amount realized ($40,000)__
-- @res Exact same result: __@res2=yellow $24,000 gain__ // and a $60,000 gift
-- @lim Gift part still faces the __@lim2 30% AGI limit__ // and the 0.5% floor
+- @m1 She gives the land away, // with __@m1b a $40,000 mortgage__
+- @m2 The charity __@m2b takes over the loan__
+- @m4 She __@m4b doesn't owe it__ anymore
+- @m3 Same gain: __@m3b=yellow* $24,000__
 ```
 
-Finally, what if the charity gives something back? [b1] Nora bought land six years ago for $40,000. [b2] Today it is worth $100,000. She wants a public land trust to preserve it, yet she needs her original cost back, [b3] so she sells it to them for [p40] $40,000. [noq] Selling [ti1] at cost means zero taxable gain, right? [noa] No. [split] Selling property to a charity below fair market value is a bargain sale: part sale and part gift. [sp1] The land trust paid for [v40] $40,000 of the $100,000 value, or 40%. [sp2] Nora donated the other [v60] $60,000, or 60%. You cannot apply your entire basis against the sale price; you must split basis [ti2] in the exact same proportion. [sb1] Multiply her $40,000 basis by 40%, and [v16] $16,000 goes to the sale part. [sb2] The remaining [v24] $24,000 stays with the gift part. [eq1] Subtract $16,000 from $40,000, [gain] and Nora recognizes [g24] $24,000 of long-term capital gain, even though she only recovered her original cost, while deducting the $60,000 gift part. [debt] Watch [ti3] the mortgage trap too. [mrt] If Nora takes zero cash and simply donates the $100,000 land while the charity assumes her [m40] $40,000 mortgage, [rel] debt relief counts as [rel2] amount realized. [res] That creates a bargain sale with the exact same [res2] $24,000 gain and $60,000 gift, [lim] still facing the [lim2] 30% AGI limit and the 0.5% floor.
+And the last one. What if something comes back to you? [bg] Nora has some land, and an animal shelter wants it. [b1] It's worth [b1b] $100,000. [b2] She sells it to them for only [b2b] $40,000, so it's [ti1] part sale and part gift. That's called a bargain sale. [b3] And she paid [b3b] $40,000 for it, years ago. So she just gets her money back, and there's no gain, right? [b4] No, [b4b] there is one. [split] You have to [ti2] split her cost the same way as the land. [s1] She sold [s1b] 40% of it, [s2] and she gave away [s2b] the other 60%. [s3] So 40% of her cost goes with the sale, and that's [s3b] $16,000. [s4] The other [s4b] $24,000 goes with the gift. [two] So she's got two things on her return. The first one is a gain, [ti3] on the part that she sold. [g1] She got $40,000, [g2] and the cost that goes with it is $16,000, [g3] so she has a taxable gain of [g3b] $24,000. [dd] The second one is a deduction, [ti5] for the part that she gave. [g4] That's [g4b] $60,000. Say that it's her only gift this year. [g7] Her 30% limit is [g7b] $60,000, too, so it just fits. [g5] Take off the first half a percent, [g6] and she deducts [g6b] $59,000. [mort] Now here's the trap. [ti4] A mortgage counts as money, too. [m1] Say that she gives the land away for nothing, but it has [m1b] a $40,000 mortgage on it, [m2] and the charity [m2b] takes over the loan. Nobody handed her a check. [m4] But she [m4b] doesn't owe that $40,000 anymore, so it's the same as getting paid. [m3] She has the same [m3b] $24,000 gain.
 
-## The whole picture on one screen (recap)
+## Four questions for every gift (recap)
 
 ```screen
 strip off
-# Charitable deductions, __@ti1 rule by rule__
+# Before you price a gift, __@ti1 ask these__
 recap
-- @r1 :gem: Appreciated LTCG | @r1b Deduct __@z1* fair market value__ (public)
-- @r2 :clock: Short-term / unrelated | @r2b Limited to __@z2=yellow* basis__ (sell losers)
-- @r3 :percent: AGI ceilings | @r3b __@z3* 60% cash__, 50%, 30% LTCG, 20% fdn.
-- @r4 :scissors: OBBBA trims (2026+) | @r4b __@z4* 0.5% AGI floor__ and __@z4b 2/37 cap__
-- @r5 :landmark: Private foundation | @r5b __@z5=yellow* Basis only__, except public stock
-- @r6 :split: Bargain sale / debt | @r6b Basis × __@z6* price divided by value__
+- @r1 :gift: What did you give? | @r1b Its value, or __@r1c* only what you paid__
+- @r2 :percent: How much fits? | @r2b 60%, 50%, 30%, or 20%. // __@r2c* The rest waits five years__
+- @r3 :scissors: What gets cut? | @r3b __@r3c* The first 0.5% of AGI__
+- @r4 :landmark: Who gets it? | @r4b To a foundation, __@r4c* stock that trades__
+- @r5 :arrow-left-right: What came back? | @r5b __@r5c* Split your cost__
 ```
 
-Here are all six takeaways [ti1] on one screen. [r1] For long-term capital gain property given to a public charity, [r1b] deduct [z1] fair market value and skip tax on the gain. [r2] Short-term property and unrelated-use art [r2b] stop at [z2] basis, and sell losers first. [r3] Remember the four AGI ceilings: [r3b] [z3] 60% cash, 50% ordinary, 30% long-term property, and 20% for a private foundation, with a five-year carryforward. [r4] Starting in 2026 under {OBBBA|O B B B A}, apply [r4b] the [z4] 0.5% AGI floor and the [z4b] {2/37|two thirty-sevenths} cap after adding deductions back. [r5] Private nonoperating foundations limit property to [r5b] [z5] basis unless it is qualified publicly traded stock. [r6] And in any bargain sale or mortgaged gift, [r6b] allocate basis using [z6] price divided by fair market value.
+So for every gift, [ti1] ask these. [r1] What did you give? [r1b] You deduct its value, [r1c] or only what you paid. [r2] How much fits? [r2b] The limit is 60, 50, 30, or 20%, [r2c] and the rest waits for up to five years. [r3] What gets cut? [r3b] [r3c] The first half a percent of {AGI|A G I}, and a little more at the very top. [r4] Who gets it? [r4b] If it's a family's foundation, [r4c] give it stock that trades. [r5] And what came back? [r5b] If you got money, or a mortgage went away, [r5c] split your cost.
 
 ## Where to go next (outro)
 
-[links] Check what you give, who gets it, and what comes back before pricing a charitable deduction. [next] Next up, we move to pass-through losses, starting with how much an owner is actually at risk to lose. [date] Ready when you are.
+[links] So that's what a gift does to your tax. [next] Next, say you own part of a business. You put in some money, it borrowed more, and now there's a big loss. How much of that could you really lose? That's the next limit on your deductions, and we'll see it in the next video. [date] Give it a day, then look again.

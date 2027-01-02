@@ -952,7 +952,37 @@ table | Amount
 
 ## Presentation and Disclosure {/* #presentation-and-disclosure */}
 
-The auditor also checks that the notes and the balance sheet tell users what they need to know: receivables that have been **pledged, factored, or sold** (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the entity's revenue recognition policies, and the disaggregation of revenue and contract balances required by ASC 606.
+<Picture name="notes-check" />
+
+Every amount on the balance sheet can be right while the statements still mislead a reader, because much of what matters about an account is only in the notes. The auditor therefore also checks that the notes and the balance sheet tell users what they need to know: receivables that have been **pledged, factored, or sold** (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the entity's revenue recognition policies, and the disaggregation of revenue and contract balances required by ASC 606.
+
+A note carries assertions, as a balance does: what it describes happened and belongs to the entity, nothing is missing, its facts and figures are right, and a reader can follow it (see [Assertions About Disclosures](../audit-planning-and-risk-assessment/financial-statement-assertions.md#assertions-about-disclosures)). The direction of the test matters here too. Starting from a note and looking up what it says can show that the note is wrong, but never that another one is missing. To find a missing note, the auditor starts from what really happened, as the other papers of the audit show it, and looks for it in the notes:
+
+| Found in | What it may reveal | What the statements should show |
+|---|---|---|
+| A factoring agreement | Receivables sold without recourse | The receivables removed, since they belong to the factor |
+| A loan agreement or the bank's reply | Receivables pledged as collateral | The receivables still on the balance sheet, and the pledge in a note |
+| Records of who owns a customer | A customer owned by an officer's family | A related party receivable, set apart from trade receivables |
+| The aged trial balance | One customer that owes much of the total | A concentration of credit risk, even if that customer always pays on time |
+
+Two pairs in the table are easy to confuse. A receivable **sold** without recourse is no longer the entity's asset, while one that is only **pledged** still is. And a large customer is a concentration, not a related party, unless it is also under common ownership or control or otherwise meets the definition. A disclosure checklist, which lists the notes that GAAP calls for, helps the auditor see what to expect, but it cannot say what happened at this client.
+
+```drawing
+id: FIG-AUD-01732
+# To find a missing note, start from the other papers
+text: Two directions between the notes and the other papers of the audit. Starting from the notes, the auditor asks whether what they say is right, which tests accuracy and never shows what is missing. Starting from the contracts, minutes, and replies, the auditor asks whether what happened is in the notes, which tests completeness.
+svg h=330
+<picture name="notes" x="170" y="200" width="200" height="200" /><text x="170" y="262" text-anchor="middle">The notes</text><text x="170" y="312" text-anchor="middle" class="ax">What the client wrote</text>
+<arrow x="400" y="28" width="880" class="gray" text="Is this right? ;; Never shows what is missing" />
+<arrow x="400" y="144" width="880" way="back" class="green" text="Is this in the notes? ;; Completeness" />
+<picture name="filing-cabinet" x="1500" y="200" width="200" height="200" /><text x="1500" y="262" text-anchor="middle">The other papers</text><text x="1500" y="312" text-anchor="middle" class="ax">What happened</text>
+[phone]
+table | Start from the notes | Start from the papers
+- It asks | Is this right? | Is this in the notes?
+- It tests | Accuracy | __Completeness__
+```
+
+If management will not add a material disclosure that GAAP requires, the statements depart from GAAP, and the auditor modifies the opinion: qualified when the effect is material but not pervasive, and adverse when it is pervasive. The basis section of the report describes what was left out and, when that is practicable, gives the missing information. An emphasis-of-matter paragraph cannot take the place of the note, because it may only point to something that the statements already present or disclose properly (see [When the Statements Are Misstated](../completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions.md#when-the-statements-are-misstated)).
 
 <MultipleChoice id="MCQ-AUD-00692">
 

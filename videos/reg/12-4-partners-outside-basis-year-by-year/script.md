@@ -189,12 +189,13 @@ list plain
 - @e4 It can wait __@e4m* for years__
 --- @br
 # In 2028, __@ti2 there is room__
-bridge h=440 $
+bridge h=430 $
 - @g1 (start) Start of 2028 | 0
 - @g2 green Share of income | ((@g2m +35000))
 - @g3 Loan paid down | ((@g3m=black -5000))
 - @g4 The old loss | ((@g4m -20000))
 - @g5 (total) End of 2028 | ((@g5m* 10000))
+text @g6 Room for the old loss: __@g6+0.4 $30,000__
 --- @tx
 # What does that do to __@ti3 her taxes__?
 stack max=35000 Her share of the income is __@t1 $35,000__
@@ -202,7 +203,7 @@ stack max=35000 Her share of the income is __@t1 $35,000__
 - @t2 (hatch) 20000 $20,000 ;; The loss from 2027
 ```
 
-Now, what happens to [ti1] the $20,000? It waits until she has basis again. [e0] Any of these can let it in: [e1] a share of [e1m] new income, [e2] more money that she puts in, [e3] or a bigger [e3m] share of the debt. [e4] And it can wait [e4m] for years. There's no deadline. [br] In 2028, [ti2] there's room. [g1] She starts with nothing. [g2] The sun comes back, and her share of the income is [g2m] $35,000. [g3] The park pays back some of the loan, so her share of the debt drops by [g3m] $5,000. That comes off, just like cash. [g4] So there's $30,000, and the old loss fits. All [g4m] $20,000 of it goes in. [g5] And she ends the year with [g5m] $10,000. [tx] What does that do to [ti3] her taxes? [t1] She has $35,000 of income, [t2] less the $20,000 that waited. [t3] So she's taxed on only [t3m] $15,000.
+Now, what happens to [ti1] the $20,000? It waits until she has basis again. [e0] Any of these can let it in: [e1] a share of [e1m] new income, [e2] more money that she puts in, [e3] or a bigger [e3m] share of the debt. [e4] And it can wait [e4m] for years. There's no deadline. [br] In 2028, [ti2] there's room. [g1] She starts with nothing. [g2] The sun comes back, and her share of the income is [g2m] $35,000. [g3] The park pays back some of the loan, so her share of the debt drops by [g3m] $5,000. That comes off, just like cash. [g6] So there's $30,000 of room, [g4] and the old loss fits. All [g4m] $20,000 of it goes in. [g5] And she ends the year with [g5m] $10,000. [tx] What does that do to [ti3] her taxes? [t1] She has $35,000 of income, [t2] less the $20,000 that waited. [t3] So she's taxed on only [t3m] $15,000.
 
 ## What comes after basis (gates)
 
@@ -218,7 +219,7 @@ list plain
 - @k3 The __@k3m excess business loss__ limit
 - @k4 Judy __@k4m clears all three__: she __@k5 works there__, // and its loans are __@k6 recourse__
 --- @sell
-# Can she still use __@ti2 the loss that waits__?
+# Can she still use __@ti2 the $20,000 that waits__?
 fork
 - @f1 Does she still have her share of the park? | @f1n No > The loss is gone for good
 - @f2 Does she have basis again? | @f2n No > It keeps waiting
@@ -249,10 +250,11 @@ stack max=23000 Money out: __@p4 $23,000__
 - @p3 dark 13000 __@p3m $13,000__ ;; Cash
 text @p5! $15,000 is __@p5m not taxed__, and the __@p6+0.3* $8,000 past zero is a gain__
 --- @mis
-# If you got __@ti3 something else__
-table You got | What went wrong
-- @u1 __@u1m=yellow No gain__ | It leaves out __@u1b the debt__
-- @u2 __@u2m=yellow $13,000__ | It leaves out __@u2b this year's income__
+# Two ways to __@ti3 get the gain wrong__
+table The mistake | Her gain
+- @u0 None | $8,000
+- @u1 Forget __@u1b the debt__ | @u1m __@u1m+0.1=yellow $0__
+- @u2 Forget __@u2b this year's income__ | @u2m __@u2m+0.1=yellow $13,000__
 --- @prop
 # Only __@ti4 cash__ can do that
 [left 38]
@@ -264,7 +266,7 @@ list plain
 - @v3 Her basis in the van __@v3m stops at // what she has left__
 ```
 
-In 2029, the park does fine, and [ti1] it pays off the loan. [h1] Judy starts with [h1m] $10,000, [h2] and her share of the income is [h2m] $5,000. [h3] So she has $15,000. [h4] The loan is gone, and her half was [h4m] $10,000. That counts as cash to her. [h5] And she takes out another [h5m] $13,000 of real cash. [past] So [ti2] more comes out than she has. [p1] She has $15,000. [p2] The debt takes [p2m] $10,000 of it, [p3] and the cash is [p3m] $13,000 more. [p4] That's $23,000. [p5] The first $15,000 [p5m] isn't taxed. [p6] The $8,000 past zero is a gain, and her basis stops there, at zero. [mis] What if you got [ti3] something else? [u1] If you got [u1m] no gain, you looked at the $13,000 of cash, [u1b] and forgot the debt. [u2] If you got [u2m] $13,000, you forgot to add [u2b] this year's income first. [prop] And [ti4] only cash can do that, or debt that counts as cash. [v1] What if she takes an old van out of the park, and no cash? [v2] There's generally [v2m] no gain. [v3] Her basis in the van just [v3m] can't be more than what she has left in the partnership.
+In 2029, the park does fine, and [ti1] it pays off the loan. [h1] Judy starts with [h1m] $10,000, [h2] and her share of the income is [h2m] $5,000. [h3] So she has $15,000. [h4] The loan is gone, and her half was [h4m] $10,000. That counts as cash to her. [h5] And she takes out another [h5m] $13,000 of real cash. [past] So [ti2] more comes out than she has. [p1] She has $15,000. [p2] The debt takes [p2m] $10,000 of it, [p3] and the cash is [p3m] $13,000 more. [p4] That's $23,000. [p5] The first $15,000 [p5m] isn't taxed. [p6] The $8,000 past zero is a gain, and her basis stops there, at zero. [mis] There are two easy ways [ti3] to get that wrong. [u0] [u1] Look only at the $13,000 of cash, and forget [u1b] the debt, and it looks as if there's [u1m] no gain at all. [u2] Or forget to add [u2b] this year's income first, and the gain is [u2m] $13,000, which is too much. [prop] And [ti4] only cash can do that, or debt that counts as cash. [v1] What if she takes an old van out of the park, and no cash? [v2] There's generally [v2m] no gain. [v3] Her basis in the van just [v3m] can't be more than what she has left in the partnership.
 
 ## Four years in one picture (all)
 
@@ -294,16 +296,16 @@ svg h=600
 --- @tab
 # The same four years, __@ti2 in numbers__
 table tight Judy's basis | 2026 | 2027 | 2028 | 2029
-- @z1 Beginning | $0 | $50,000 | $0 | $10,000
-- @z2 Add | 62,000 | 5,000 | 35,000 | 5,000
+- @z1 Beginning | $0 | __@z1b $50,000__ | $0 | $10,000
+- @z2 Add | __@z2b 62,000__ | 5,000 | 35,000 | 5,000
 - @z3 Cash, and less debt | (10,000) | (15,000) | (5,000) | @z3b ((@z3b+0.5=black (23,000)))
-- @z4 Not deductible | (2,000) | 0 | 0 | 0
-- @z5 Loss that fits | 0 | (40,000) | (20,000) | 0
+- @z4 Not deductible | __@z4b (2,000)__ | 0 | 0 | 0
+- @z5 Loss that fits | 0 | __@z5b* (40,000)__ | __@z5c* (20,000)__ | 0
 - @z7 Taxed as a gain | 0 | 0 | 0 | ((@z7+0.6 8,000))
 - (total) @z6 Ending | $50,000 | $0 | $10,000 | $0
 ```
 
-Here are all four years in one picture: up, down, [ti1] and never below zero. Each bar is a new balance. [y1] 2026 goes up as she puts in money, earns some, and takes on debt. It comes down a little, [y1b] and ends at [y1bm] $50,000. [y2] In 2027, there's a bit more debt, then the cash, and then the loss. [y2b] It stops at [y2bm] zero, [y2c] and $20,000 has to wait. [y3] In 2028, the income brings it up, the loan takes some back, and the old loss takes more, [y3b] down to $10,000. [y4] In 2029, there's a little more income, and then the debt and the cash go right past zero. [y4b] It stops there, [y4c] and $8,000 is a gain. [tab] And here it is [ti2] in numbers. [z1] Each year begins where the last one ended. [z2] Add first. [z3] Then the money that comes out. [z4] Then the costs that nobody can deduct, [z5] and then the loss that fits. [z3b] In 2029, too much comes out, [z7] so the extra is taxed as a gain, [z6] and she ends at zero.
+Here are all four years in one picture: up, down, [ti1] and never below zero. Each bar is a new balance. [y1] 2026 goes up as she puts in money, earns some, and takes on debt. It comes down a little, [y1b] and ends at [y1bm] $50,000. [y2] In 2027, there's a bit more debt, then the cash, and then the loss. [y2b] It stops at [y2bm] zero, [y2c] and $20,000 has to wait. [y3] In 2028, the income brings it up, the loan takes some back, and the old loss takes more, [y3b] down to $10,000. [y4] In 2029, there's a little more income, and then the debt and the cash go right past zero. [y4b] It stops there, [y4c] and $8,000 is a gain. [tab] And here it is [ti2] in numbers. [z1] Each year begins where the last one ended, so 2027 starts with [z1b] $50,000. [z2] Then add what comes in. Most of that was in 2026, [z2b] $62,000. [z3] Then take off the money that comes out, and any debt that's gone. [z4] Then the costs that nobody can deduct, which is just the [z4b] $2,000. [z5] And last, the loss that fits: [z5b] $40,000 in 2027, [z5c] and the other $20,000 in 2028. [z3b] In 2029, $23,000 comes out, and that's too much. [z7] So $8,000 is taxed as a gain, [z6] and she ends at zero.
 
 ## The whole thing on one screen (recap)
 

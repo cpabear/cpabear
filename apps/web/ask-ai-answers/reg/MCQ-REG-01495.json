@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01495",
+  "hash": "0be6ec343afa",
+  "answers": [
+    {
+      "id": "MCQ-REG-01495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a new factory floor used directly to assemble machinery. Qualified production property is the part of a building where goods are made, and the other three buildings are used for something else.\n\n**A new restaurant kitchen and dining hall selling freshly baked bread directly to retail customers.** The bakers do make a product. But the law leaves out food and beverages prepared in the same building as the retail establishment that sells them, which takes out restaurants and retail bakeries.\n\n**A new factory floor used directly to assemble machinery.** This is the answer. Assembling machinery is manufacturing, and the floor is an integral part of it. The dates fit as well. Construction begins in 2026, after January 19, 2025 and before 2029, and the floor is placed in service in 2028, before 2031.\n\n**A new corporate headquarters housing the company's executive offices, accounting team, and legal staff.** Offices and administrative space never qualify, even for a manufacturer. The headquarters stays 39-year property with no special allowance.\n\n**A new retail grocery store that cuts meat and prepares deli meals for walk-in shoppers.** This fails for the same reason as the restaurant. The food is prepared in the store that sells it.\n\nAll four buildings meet the date tests, so the dates cannot separate them. What decides it is what people do in each space. The allowance is also elective: Grizzly has to choose it, or the floor is depreciated over 39 years.",
+      "followups": [
+        "What if the factory also had an office wing?",
+        "What happens if Grizzly stops manufacturing there after five years?",
+        "How does this differ from regular bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "MCQ-REG-01495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the elective 100% special depreciation allowance for **qualified production property**.\n\nA nonresidential building is normally depreciated over 39 years and gets no bonus depreciation. Congress made an exception for the space where goods are made, so that a business can deduct its whole cost in the year it is placed in service.\n\nThe building, or the part of it, has to pass each of these tests:\n\n| Test | Requirement |\n|---|---|\n| Use | An integral part of manufacturing, production, or refining of goods, by the owner |\n| Place | In the United States |\n| New | Original use generally begins with the taxpayer |\n| Construction begins | After January 19, 2025 and before 2029 |\n| Placed in service | Before 2031 |\n\nSome space is left out by name: offices, administrative services, lodging, parking, sales, research, software development, and engineering. So is food or drink prepared in the same building as the retail store or restaurant that sells it.\n\nThe test works on a **portion** of a building. A plant with an office wing can qualify for the plant floor, while the wing stays 39-year property.\n\nGrizzly's four buildings have the same dates, so use decides. The headquarters is office space. The restaurant and the grocery store sell the food that they prepare on the spot. Only the factory floor is used to manufacture goods. See [Qualified Production Property](/textbooks/reg/property-transactions/cost-recovery-depreciation-and-amortization#qualified-production-property).",
+      "followups": [
+        "Can a landlord claim this on a factory that it rents out?",
+        "Can an existing building ever qualify?",
+        "How is the allowance recaptured on a later sale?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01495.mcq-explain-choices": 1,
+    "MCQ-REG-01495.mcq-concept": 1
+  }
+}

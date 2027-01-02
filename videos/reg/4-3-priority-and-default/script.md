@@ -22,7 +22,7 @@ list plain
 # Sears had __@ti2 two lines of lenders__
 logo sears
 [left 38]
-image shops 1:1 w=500
+image closed-store 1:1 w=500
 [right]
 list plain
 - @s1 Bankrupt in __@s1+0.4 October 2018__
@@ -32,14 +32,14 @@ list plain
 # What was left __@ti3 for the second line__?
 stack @wo max=2.15 The collateral: __@wo2 about $2.15 billion__
 - @c1 gray 1.96 __@c1+0.6 $1.96 billion__ ;; The claims ahead
-- @c2 green 0.19 __@c2+0.5* $0.19 billion__ ;; The second line
+- @c2 green 0.19 __@c2b* $190 million__ ;; The second line
 text @alr It had __@alr+0.4=yellow already gotten more__ than that, so it got no more
 small In re Sears Holdings Corp., federal appeals court in New York, 2022
 ```
 
-Two lenders have a claim on [one] the same machine. [cl] Both of them did the paperwork. [ne] But when it's sold, there won't be enough money for both. [wh] So who gets paid first? It's a big question. [sr] Take Sears. When it went bankrupt, it had [ti2] two lines of lenders. [s1] That was in October 2018. [s2] It owed the two of them about $2.7 billion, [s3] and for both, the collateral was mostly the goods in its stores. [wo] A judge put the value of it at [wo2] about $2.15 billion. [c1] The claims ahead took $1.96 billion of that. [c2] So for [ti3] the second line, it was worth only about $190 million. [alr] And it had already gotten more than that, so it got no more. That's what it means to come second. [title] In this video, [first change] we'll put two lenders in order, and then change the facts. We'll see [seller] how a seller can jump ahead of both, [buyer] and who can buy the goods free of every claim. Then the borrower stops paying. We'll look at [take] how the machine is taken, [money] who gets the money, [keep] and what else can happen to it.
+Two lenders have a claim on [one] the same machine. [cl] Both of them did the paperwork. [ne] But when it's sold, there won't be enough money for both. [wh] So who gets paid first? It's a big question. [sr] Take Sears. When it went bankrupt, it had [ti2] two lines of lenders. [s1] That was in October 2018. [s2] It owed the two of them about $2.7 billion, [s3] and for both, the collateral was mostly the goods in its stores. [wo] A judge put the value of it at [wo2] about $2.15 billion. [c1] The claims ahead took $1.96 billion of that. [c2] So for the second line, it was worth only about [c2b] $190 million. [alr] And it had already gotten more than that, so it got no more. That's what it means to be [ti3] second in line. [title] In this video, [first change] we'll put two lenders in order, and then change the facts. We'll see [seller] how a seller can jump ahead of both, [buyer] who can buy the goods free of every claim, [more] and who else may come first. Then the borrower stops paying. We'll look at [take] how the machine is taken, [money] who gets the money, [keep] and what else can happen to it.
 
-## Kodiak or the bank? (first)
+## Kodiak Corp. or the bank? (first)
 
 ```screen
 # Panda Industries __@ti1 owes two lenders__
@@ -100,7 +100,7 @@ That was the case where [ti1] both of them perfected. The exam likes to change t
 ```screen
 # Panda Industries buys __@ti1 a second machine__
 [left 40]
-image delivery-truck 1:1 w=500
+image factory-machine 1:1 w=500
 [right]
 list plain
 - @n1 The seller __@n1+0.4 gives it credit__
@@ -123,9 +123,19 @@ buckets h=210
 - @v1 ![packages] Lamps to sell
   - @v2 Be perfected __@v2+0.3* when they arrive__
   - @v3 And tell the earlier lender // __@v3+0.8* before that__
+--- @fx1
+# What if it is __@fx2 attached to the building__?
+[left 38]
+image factory 1:1 w=480
+[right]
+big @fx3 A furnace is __@fx3+0.4* a fixture__
+list plain
+- @fx4 File with __@fx4+0.6* the real estate records__
+- @fx5 Also within __@fx5+0.5 20 days__
+- @fx6 Then the seller comes // __@fx6+0.8 ahead of the mortgage__
 ```
 
-There's one kind of lender who can jump ahead of an earlier one. In May, Panda orders [ti1] a second machine. [n1] The seller gives it credit, [n2] and keeps a claim on that machine. That's a [n2b] purchase-money security interest. [n3] But the bank's agreement covers every machine that Panda ever gets, [n4] and the bank filed months ago. So does the bank come first here, too? [tw] It doesn't, if the seller is quick. It has [ti2] 20 days. [x1] The machine arrives on June 3. [x4] Count 20 days, [x3] and the last day is June 23. [x2] The seller files on June 18, [x5] so on this one machine, it's ahead of the bank. Without its credit, there'd be no machine. [iv] But if the goods are there [ti3] to be sold, the rule is stricter. [e1] For a machine that Panda uses, [e2] the seller has 20 days. [v1] Say that Panda's store also sells lamps, and buys them on credit. [v2] Then the lamp maker has to be perfected already when the lamps arrive. [v3] And before that, it has to give notice to the bank.
+There's one kind of lender who can jump ahead of an earlier one. In May, Panda orders [ti1] a second machine. [n1] The seller gives it credit, [n2] and keeps a claim on that machine. That's a [n2b] purchase-money security interest. [n3] But the bank's agreement covers every machine that Panda ever gets, [n4] and the bank filed months ago. So does the bank come first here, too? [tw] It doesn't, if the seller is quick. It has [ti2] 20 days. [x1] The machine arrives on June 3. [x4] Count 20 days, [x3] and the last day is June 23. [x2] The seller files on June 18, [x5] so on this one machine, it's ahead of the bank. Without its credit, there'd be no machine. [iv] But if the goods are there [ti3] to be sold, the rule is stricter. [e1] For a machine that Panda uses, [e2] the seller has 20 days. [v1] Say that Panda's store also sells lamps, and buys them on credit. [v2] Then the lamp maker has to be perfected already when the lamps arrive. [v3] And before that, it has to give notice to the bank. [fx1] One more kind. What if the thing is [fx2] attached to the building? Panda buys a big furnace on credit, and it's built into the factory. [fx3] That's called a fixture. [fx4] The seller files with the county's real estate records this time, [fx5] and it has 20 days again. [fx6] Then, on the furnace, it comes ahead of a bank that already had a mortgage on the building.
 
 ## Who can buy the goods free (buyer)
 
@@ -154,12 +164,13 @@ image couch-neighbor 3:2 w=660 | @l2 Molly | @no Noah
 [right]
 list plain
 - @u1 She bought it on credit
-- @u2 The couch store has // a claim, __@u2+0.6=yellow and did not file__
+- @u2 The couch store __@u2+0.5 has a claim__
+- @u4 Perfected __@u4b* automatically__: // the store did not file
 --- @ans
 # Can the store take the couch __@u3b from Noah__?
 fork
 - @a1 Did he buy it for his own home? | No > The store can take it
-- @a2 Was the claim news to him? | No > The store can take it
+- @a2 Was he unaware of the claim? | No > The store can take it
 - @a5 Was nothing filed? | @a4 No > The store can take it
 - @a3 (end) The couch is Noah's, __@a3b* free of the claim__
 --- @fi
@@ -172,19 +183,52 @@ list plain
 - @fi4 A filing keeps the claim // __@fi4+0.7* good against the neighbor__
 ```
 
-What about the people who buy Panda's chairs? [li] Molly walks [ti1] into its store, and buys one. [c1] The bank has a claim on everything that Panda sells, too. [c2] It's even perfected. Does Molly have to worry about that? [c3] No. The chair is hers, free of the bank's claim. [why] When you go shopping, you [why2] don't ask who lent the store its money. [oc] So the law protects a buyer in the ordinary course of business. [oc2] If a store sells that kind of thing, [oc3] its customers take it free. [cou] Now, with a new chair at home, [l2] Molly sells her old couch [ti2] to her neighbor, [no] Noah. [u1] She had bought it on credit, and still owes the store. [u2] So the store has a claim on it, and because it's consumer goods, that was perfected without any filing. [ans] If she stops paying, can the store take the couch [u3b] from Noah? This time, he didn't buy from a store. [a1] But he bought it for his own home, [a2] and he didn't know about the claim. [a5] And the store never filed. [a3] So he's [a3b] free of it, too. [a4] If the store had filed, it could still take the couch. [fi] So why would a seller file, [fi2] when its claim is perfected automatically? [fi3] Because the buyer might sell the thing. [fi4] A filing keeps the claim good, even against the neighbor.
+What about the people who buy Panda's chairs? [li] Molly walks [ti1] into its store, and buys one. [c1] The bank has a claim on everything that Panda sells, too. [c2] It's even perfected. Does Molly have to worry about that? [c3] No. The chair is hers, free of the bank's claim. [why] When you go shopping, you [why2] don't ask who lent the store its money. [oc] So the law protects a buyer in the ordinary course of business. [oc2] If a store sells that kind of thing, [oc3] its customers take it free. [cou] Now, with a new chair at home, [l2] Molly sells her old couch [ti2] to her neighbor, [no] Noah. [u1] She had bought it on credit, and still owes the store. [u2] So the store has a claim on it. [u4] And because it's consumer goods, that claim was perfected [u4b] automatically, without any filing. [ans] If she stops paying, can the store take the couch [u3b] from Noah? This time, he didn't buy from a store, so he needs three things. [a1] First, he bought it for his own home. [a2] Second, he didn't know about the claim. [a5] And third, the store never filed. [a3] So he's [a3b] free of it, too. [a4] If the store had filed, it could still take the couch. [fi] So why would a seller file, [fi2] when its claim is perfected automatically? [fi3] Because the buyer might sell the thing. [fi4] A filing keeps the claim good, even against the neighbor.
+
+## Two more who want the property (more)
+
+```screen
+# A repair shop __@ti1* usually comes first__
+[left 40]
+image truck-repair 1:1 w=500
+[right]
+list plain
+- @r1 The bank has a claim // on __@r1+0.8 Panda Industries' truck__, too
+- @r2 A shop fixes the truck, // and __@r2+1.1=yellow is not paid__
+- @r3 It is first // while it __@r3+0.8* keeps the truck__
+- @r4 Even if the bank __@r4+0.5 has filed__
+--- @j0
+# Somebody __@ti2 wins a lawsuit__ against the company
+[left 38]
+image judge 1:1 w=480
+[right]
+big @j1 The winner gets // __@j1+0.4* a judicial lien__
+list plain
+- @j2 Perfected before that? // __@j2+1* The bank__ is first
+- @j3 Not perfected yet? // __@j3+1=yellow* The winner__ is first
+--- @tr
+# A bankruptcy trustee __@ti3 gets the same place__
+[left 48]
+image scale 1:1 w=440
+[right]
+list plain
+- @tr1 Like the winner of a lawsuit, // __@tr1+1 on the day of the bankruptcy__
+- @tr2 So a lender that is not perfected // __@tr2+1.2=yellow* loses to the trustee__
+```
+
+Two more people may want the property. The first is [ti1] a repair shop. [r1] Say that the bank has a claim on Panda's truck, too. [r2] The truck breaks down, and a shop fixes it, but Panda doesn't pay the bill. [r3] As long as the shop keeps the truck, it usually comes first, [r4] even ahead of a bank that has filed. [j0] The second is somebody who [ti2] wins a lawsuit against Panda. [j1] The court can give the winner a judicial lien, which is a claim on Panda's property. [j2] If the bank was perfected before that, the bank is first. [j3] If it wasn't, the winner of the lawsuit is. [tr] And when a company goes bankrupt, [ti3] the trustee gets the same place. [tr1] The law treats the trustee like somebody who won a lawsuit on the day of the bankruptcy. [tr2] So a lender that isn't perfected by then loses to the trustee.
 
 ## Taking the machine (take)
 
 ```screen
 # Panda Industries __@ti1=yellow stops paying__
 [left 38]
-image truck 1:1 w=490
+image bamboo-saw 1:1 w=500
 [right]
 list
 - (v@p1) @p1 The bank can __@p1+0.4 take the machine__
 - (v@p2) @p2 Without __@p2+0.4 going to court__
-- (x@p3) @p3 But not if it means // __@p3+0.6=yellow* a breach of the peace__
+- (x@p3) @p3 But not if it means // __@p3+0.6=yellow* a breach of the peace__ ;; So no force, and __@p4 no threats__
 --- @fo
 # A tow truck comes __@ti2 at 4:30 in the morning__
 logo ford
@@ -213,7 +257,7 @@ buckets h=210
   - @y4 The bank __@y4+0.2* has to go to court__
 ```
 
-In the fall, Panda [ti1] stops paying. [p1] The bank is first in line, so it can take the machine. [p2] It doesn't even have to go to court, [p3] as long as there's no breach of the peace. That means no force, and no threats. What does it look like? [fo] Here's a real one. A tow truck came for a car [ti2] at 4:30 in the morning. [f1] The lender was Ford's credit company, and the payments were late. [f2] The car's owner heard the noise, came out, and called to the men. [f3] They were polite. They handed over the things that she had in the car, and drove away with it. [qu] So was that [ti3] a breach of the peace? [qa] The court said no, two judges to one. [qb] As the court saw it, nobody had made a threat, and she hadn't objected. [say] So what should the bank do if somebody at Panda [ti4] does object? [y1] If the manager opens the gate, the crew can take the machine. [y2] But if the manager says, "Go away," [y3] they have to stop, [y4] and the bank has to go to court.
+In the fall, Panda [ti1] stops paying. [p1] The bank is first in line, so it can take the machine. [p2] It doesn't even have to go to court, [p3] as long as there's no breach of the peace. That means no force, and [p4] no threats. What does that look like? [fo] Here's a real one. A tow truck came for a car [ti2] at 4:30 in the morning. [f1] The lender was Ford's credit company, and the payments were late. [f2] The car's owner heard the noise, came out, and called to the men. [f3] They were polite. They handed over the things that she had in the car, and drove away with it. [qu] So was that [ti3] a breach of the peace? [qa] The court said no, two judges to one. [qb] As the court saw it, nobody had made a threat, and she hadn't objected. [say] So what should the bank do if somebody at Panda [ti4] does object? [y1] If the manager opens the gate, the crew can take the machine. [y2] But if the manager says, "Go away," [y3] they have to stop, [y4] and the bank has to go to court.
 
 ## Where the money goes (money)
 
@@ -264,7 +308,7 @@ Now the bank has the machine, and it wants [ti1] to sell it. [m1] First, it tell
 ## Two ways to skip the sale (keep)
 
 ```screen
-# Panda Industries wants __@ti1 its machine back__
+# Panda Industries can still __@ti1* redeem__ its machine
 [left 40]
 image bamboo-saw 1:1 w=500
 [right]
@@ -282,6 +326,8 @@ buckets h=210
 - @k4 ![calendar] As part of the payment
   - @k5 It still owes the rest
   - @k6 Only if Panda Industries __@k6+0.3* agrees__
+[full]
+text @sf This is called __@sf2* strict foreclosure__
 --- @lc
 # What if it is __@ti3 Molly's couch__?
 stack @lc max=100 The price: $1,000
@@ -290,7 +336,7 @@ stack @lc max=100 The price: $1,000
 text @l3 She has paid __@l3+0.3 60% or more__, so the store has to // __@l4* sell it within 90 days__ after taking it
 ```
 
-There are two ways to end this without a sale. The first is that Panda gets [ti1] its machine back. [r1] It had missed only $2,000 of payments. [r2] But that's not enough now. It has to pay off the whole loan, and the bank's costs. [r3] Say that the costs are $1,500 so far. That's [r3b] $31,500. [r4] And it has to do that before the machine is sold. [kp] The second way is that the bank [ti2] keeps the machine. [k1] It can offer to take it as full payment, [k2] so the debt is gone. [k3] Then Panda has 20 days to object. If it does, the bank has to sell. [k4] Or the bank can take it as part of the payment, [k5] and Panda still owes the rest. [k6] That works only if Panda agrees to it. [lc] And what if it's [ti3] Molly's couch, before she sold it? It cost $1,000, [l1] and she has paid $650, [l2] so she still owes $350. [l3] With consumer goods, once 60% has been paid, the store can't just keep it. [l4] It has to sell it within 90 days, because some of that money might be hers.
+There are two ways to end this without a sale. The first is that Panda [ti1] redeems its machine, which means that it gets it back. [r1] It had missed only $2,000 of payments. [r2] But that's not enough now. It has to pay off the whole loan, and the bank's costs. [r3] Say that the costs are $1,500 so far. That's [r3b] $31,500. [r4] And it has to do that before the machine is sold. [kp] The second way is that the bank [ti2] keeps the machine. [sf] That's called [sf2] strict foreclosure. [k1] It can offer to take it as full payment, [k2] so the debt is gone. [k3] Then Panda has 20 days to object. If it does, the bank has to sell. [k4] Or the bank can take it as part of the payment, [k5] and Panda still owes the rest. [k6] That works only if Panda agrees to it. [lc] And what if it's [ti3] Molly's couch, before she sold it? It cost $1,000, [l1] and she has paid $650, [l2] so she still owes $350. [l3] With consumer goods, once 60% has been paid, the store can't just keep it. [l4] It has to sell it within 90 days, because some of that money might be hers.
 
 ## The whole thing on one screen (recap)
 

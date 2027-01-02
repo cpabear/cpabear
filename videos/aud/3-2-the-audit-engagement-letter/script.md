@@ -5,7 +5,7 @@ subtitle: What you promised, and what you didn't
 bear: journal
 voice: Gillian
 spoken: shine
-links: Engagement Terms: the chapter, a sample letter, practice questions, and simulations
+links: Engagement Acceptance and Terms: the chapter, a sample letter, practice questions, and simulations
 ---
 
 ## What the letter is for (hook)
@@ -67,7 +67,7 @@ list numbers
 - @s6 __@s6+0.4 The report__ that we expect to write
 ```
 
-Our own client is Bear Co. [me] It makes and sells outdoor gear, and it isn't a public company. [t1] On September 15, we send the letter. [t2] A week later, the chief executive [ti1] signs it. [t3] The work begins in November. [t4] We watch the inventory count on December 31, [t5] and our report is due by March 6. So the letter comes before all of the work. [who] Who's [ti2] on the other side? [c1] You can agree on the terms with management, the people who [c1b] run the company. [c2] Or with those charged with governance, such as the board or [c2b] its audit committee. [wr] Either way, it's in writing. [six] And six things [ti3] have to be in it. [s1] The objective and the scope. [s2] Our part. [s3] Management's part. [s4] The limits of any audit. [s5] The framework that the statements follow. [s6] And the report that we expect to write.
+Our own client is Bear Co. [me] It makes and sells outdoor gear, and it isn't a public company. [t1] On September 15, we send the letter. [t2] A week later, the chief executive [ti1] signs it. [t3] The work begins in November. [t4] We watch the inventory count on December 31, [t5] and our report is due by March 6. So the letter comes before all of the work. [who] Who's [ti2] on the other side? [c1] You can agree on the terms with management, the people who [c1b] run the company. [c2] Or with those charged with governance, such as the board or [c2b] its audit committee. [wr] Either way, it's in writing. [six] And six things [ti3] have to be in it. [s1] The objective and the scope. [s2] Our part. [s3] Management's part. [s4] The limits of any audit, because no audit can find everything. [s5] The framework, which means the accounting rules that the statements follow. [s6] And the report that we expect to write.
 
 ## What we promise (aim)
 
@@ -199,6 +199,7 @@ table Bear Co. | What we do
 - @v2 Year 2: __@v2x nothing changes__ | __@v2b* A reminder__, spoken or written
 - @v3 Year 3: __@v3x a new CEO__ | __@v3b A new letter__
 - @v4 Year 4: twice __@v4x the size__ | __@v4b A new letter__
+- @v6 Year 5: __@v6x a new law__ | __@v6b* A new letter__
 small @v5 In Year 2, write down that we gave the reminder
 --- @mis
 # "Why don't you __@ti2=yellow run our count__ for us?"
@@ -214,10 +215,17 @@ table | Private company | Public company
 - @z1 Rules | AICPA (American // Institute of CPAs) | PCAOB (Public Company // Accounting Oversight Board)
 - @z2 Terms with | Management, or the board | The __@z2b audit committee__
 - @z3 A letter | When something changes | __@z3b* Every year__
-small @z4 If management signs for a public company, the audit committee still acknowledges the terms
+--- @who4
+# What if a public company's __@ti4 CFO signs__?
+[left 38]
+image signs-report 1:1 w=480
+[right]
+list plain
+- @z4 That is __@z4b fine__
+- @z5 But the audit committee // has to __@z5b* agree to the terms__ too
 ```
 
-Do you need a new letter every year? For a private company, [ti1] no. But every year, you do have to ask if the terms still fit. [v1] In Year 1, Bear is new, so it gets [v1b] a letter. [v2] In Year 2, [v2x] nothing changes. You only [v2b] remind management of the terms, out loud or in writing, [v5] and you write down that you did. [v3] In Year 3, there's [v3x] a new chief executive, so you send [v3b] a new letter. [v4] In Year 4, Bear buys a rival and [v4x] doubles in size. That's [v4b] another one. [mis] Or the new chief asks why we don't [ti2] run the inventory count for them. That shows that [n1] they [n1b] misunderstand what an audit is, [n2] and that calls for [n2b] a new letter, too. [pub] For a public company, it's [ti3] every year. [z1] The PCAOB's rules apply there. [z2] You agree on the terms with [z2b] the audit committee, [z3] and it gets a letter [z3b] each year. [z4] If management signs instead, you still make sure the audit committee acknowledges and agrees to the terms.
+Do you need a new letter every year? For a private company, [ti1] no. But every year, you do have to ask if the terms still fit. [v1] In Year 1, Bear is new, so it gets [v1b] a letter. [v2] In Year 2, [v2x] nothing changes. You only [v2b] remind management of the terms, out loud or in writing, [v5] and you write down that you did. [v3] In Year 3, there's [v3x] a new chief executive, so you send [v3b] a new letter. [v4] In Year 4, Bear buys a rival and [v4x] doubles in size. That's [v4b] another one. [v6] And in Year 5, [v6x] a new law changes what our report has to say, so there's [v6b] one more. [mis] Or say that the new chief asks why we don't [ti2] run the inventory count for them. That shows that [n1] they [n1b] misunderstand what an audit is, [n2] and that calls for [n2b] a new letter, too. [pub] For a public company, it's [ti3] every year. [z1] There, the rules come from the PCAOB, the board that oversees the auditors of public companies. [z2] You agree on the terms with [z2b] the audit committee, [z3] and it gets a letter [z3b] each year. [who4] But what if the company wants its [ti4] chief financial officer to sign? [z4] That's [z4b] fine. [z5] But you still make sure that the audit committee has read the terms, and [z5b] agrees to them.
 
 ## "Can we switch to a review?" (lower)
 
@@ -275,7 +283,7 @@ image magnifier 1:1 w=460
 [right]
 big @u1 __@u1b* Agreed-upon procedures__
 list plain
-- @u0 Bear Co.'s bank picks the tests: // __@u0b receivables and inventory__
+- @u0 Bear Co. and its bank choose the tests: // __@u0b receivables and inventory__
 - @u2 The report lists __@u2b each test, // and what it found__
 - @u3 No mention of the audit, // and __@u3b=yellow no opinion__
 --- @nope
@@ -287,7 +295,7 @@ svg h=300
 <g data-at="b3"><icon name="landmark" x="1350" y="66" size="50" /><text class="sm" x="1350" y="214" text-anchor="middle" hl="b3b">Do we have to<tspan x="1350" dy="42">report it to others?</tspan></text></g>
 ```
 
-Say that you agree. [l1] You put the new terms [l1b] in writing. [l2] And the review report [ti1] says [l2b] nothing about the audit. [l3] It doesn't mention the tests that you did, and [l3b] it doesn't mention a limit on your work. [aup] There's one report that [ti2] does list the tests. [u1] It's for [u1b] agreed-upon procedures. [u0] Say that Bear's bank doesn't want an audit anymore. It only wants us to run a few tests on [u0b] receivables and on inventory. [u2] The report lists [u2b] each test and what it found, even a test that you had already done during the audit. [u3] But it doesn't mention the audit, and it gives [u3b] no opinion. [nope] And if you say no, and the client [ti3] won't let you finish the audit? [b1] You [b1b] withdraw, if the law allows it. [b2] You tell [b2b] the board or its audit committee what happened. [b3] And you ask if you [b3b] have to report it to anybody else.
+Say that you agree. [l1] You put the new terms [l1b] in writing. [l2] And the review report [ti1] says [l2b] nothing about the audit. [l3] It doesn't mention the tests that you did, and [l3b] it doesn't mention a limit on your work. [aup] There's one report that [ti2] does list the tests. [u1] It's for [u1b] agreed-upon procedures. [u0] Say that Bear's bank doesn't need an audit anymore. Bear and the bank only want us to run a few tests that they choose, on [u0b] receivables and on inventory. [u2] The report lists [u2b] each test and what it found, even a test that you had already done during the audit. [u3] But it doesn't mention the audit, and it gives [u3b] no opinion. [nope] And if you say no, and the client [ti3] won't let you finish the audit? [b1] You [b1b] withdraw, if the law allows it. [b2] You tell [b2b] the board or its audit committee what happened. [b3] And you ask if you [b3b] have to report it to anybody else.
 
 ## Recap (recap)
 
@@ -306,4 +314,4 @@ Let's put the letter [ti1] in six lines. [i1] You agree on it in writing, [i1b] 
 
 ## Send-off (outro)
 
-[links] So the next time somebody says "we paid you to catch that", you'll know which page to open. [next] Next time, somebody on our team has drafted one of these letters, and we have to find what's wrong with it. [date] Have a pencil ready.
+[links] So the next time somebody says "we paid you to catch that", you'll know which page to open. [next] Next time, somebody on our team has drafted one of these letters, and we have to find what's wrong with it. [date] Bring a pen.

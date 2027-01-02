@@ -1,324 +1,269 @@
 ---
 number: 6.20
 title: A SOC report // with holes in it
-subtitle: Gaps, deviations, customer controls, and carved-out providers
+subtitle: How much does each hole matter, and how do you fill it?
 bear: laptop
 voice: Brendon
 spoken: shine
-strip: Gap | Deviations | CUECs | Subservice
 links: SOC Reports: the chapter, practice questions, and a simulation
 ---
 
-## Clean on page one, holes inside (hook)
+## The opinion is clean (hook)
 
 ```screen
-# An unmodified SOC 1 report is __@ti1 not the finish line__
+# Someone else does __@h0 our client's payroll__
+cards h=230
+- @a1 ![shop] Panda Retail Corp. ;; __@a1+0.3 Our client__
+- @a2 ![pay-stubs] Polar Payroll Co. ;; __@a2+0.4 Pays the workers__
+- @a3 ![report] A SOC 1 report ;; __@a3+0.4* On Polar's controls__
+--- @o0
+# The opinion is clean. __@o00=yellow Are we done__?
 [left 38]
-image report 1:1 w=490
+image broken-bridge 1:1 w=500
 [right]
-big @so System and Organization Controls
-list plain
-- @s1 A __@s1b SOC 1 Type 2__ report // tests a provider's controls over time
-- @s2 Even with a clean opinion, // __@s2b=yellow* four holes__ can block reliance
---- @four
-# Four holes to look for in __@ti2 every SOC 1 report__
-cards h=210
-- @f1 ![soc-report-gap-bridge] __@f1b* Gap period__ ;; Report ends before // your client's year-end
-- @f2 ![torn-report] __@f2b* Deviations__ ;; Failed tests inside // a clean opinion
-- @f3 ![keys] __@f3b* CUECs__ ;; Controls left to // your client
-- @f4 ![soc-trust-boundary] __@f4b* Subservice__ ;; A provider's // own provider
-small @f3 CUECs: complementary user entity controls
---- @who
-# Meet __@ti3 Panda Retail Corp.__ in Year 2
-[left 38]
-image pay-stubs 1:1 w=480
-[right]
-big Year-end: December 31, Year 2
-list plain
-- @w1 Outsources __@w1b $18 million__ of payroll // to Polar Payroll Co.
-- @w2 Polar Payroll Co. hosts its servers // at __@w2b Kodiak Data Corp.__
-- @w3 Private company: __@w3b AICPA__ rules (GAAS)
+text It has four holes:
+list numbers
+- @o1 It __@o1+0.3=yellow stops too soon__
+- @o2 One control __@o2+0.4=yellow failed__
+- @o3 Our client __@o3+0.3=yellow didn't do its part__
+- @o4 Another company is __@o4+0.6=yellow* left out__
 ```
 
-Getting an unmodified [s1] [s1b] SOC 1 Type 2 report from a client's payroll provider feels like [ti1] the finish line. [so] SOC stands for System and Organization Controls, and a Type 2 report tests whether controls worked over a period. [s2] Yet even a clean opinion can hide [s2b] four holes that block you from relying on it as planned. [four] Look for all four in [ti2] every SOC 1 report: [f1] a [f1b] gap period after the report ends, [f2] test [f2b] deviations inside a clean opinion, [f3] [f3b] complementary user entity controls, or {CUECs|C U E C's}, left to the customer, [f4] and a carved-out [f4b] subservice organization, meaning a provider's provider. [who] We will diagnose all four at [ti3] Panda Retail Corp. in Year 2. [w1] It outsources [w1b] $18 million of payroll to Polar Payroll Co., [w2] which hosts its servers at [w2b] Kodiak Data Corp. [w3] Because Panda Retail Corp. is private, we follow [w3b] AICPA auditing standards, or GAAS. [title] In this video, we'll check [setup] who wrote the report, then work through [gap] the gap period and bridge letters, [dev] deviations inside a clean opinion, [cuec] controls left to the customer, [sub] subservice organizations, [report] and what happens to our opinion.
+Somebody else does [h0] our client's payroll, and all that we get from them is a SOC 1 report. [a1] Our client is Panda Retail, which has a chain of shops. [a2] Every month, Polar Payroll works out the pay, and sends it to the workers. [a3] And the SOC 1 report tells us about Polar's controls. A CPA has tested them. You turn to the opinion, [o0] and it's clean. So [o00] are we done? No. This one has four holes in it. [o1] It stops too soon. [o2] One of the controls failed. [o3] Our client didn't do its part. [o4] And another company is left out. [title] In this video, we'll take the holes one at a time, and work out how much each one matters. First, can we [trust] trust it at all? Then we'll see what to do when a report [gap] stops in June, and when [fail] a control fails. We'll look at what happens when [line] two of the holes line up. We'll find out if we need [other] the company behind the company. And at the end, we'll see [ours] what it does to our own opinion.
 
-## First check before reading the holes (setup)
+## Can we trust it at all? (trust)
 
 ```screen
-# Check __@ti1 the service auditor__ before relying on anything
+# Is this __@ti1 the right report__?
+doc SOC 1 report, type 2 ;; Polar Payroll Co.
+- @b1 About | __@b1+0.3 Controls that affect the financial statements__
+- @b2 Tests | __@b2+0.3 Whether the controls worked__
+- @b3 Covers | __@b3+0.4 Monthly payroll__
+text @b4 Does it cover __@b4+1.0* what our client uses__?
+--- @wh
+# Who wrote it, and __@wh0 are they any good__?
 [left 38]
 image audit 1:1 w=480
 [right]
-list numbers
-- @c1 __@c1b* Competence__ ;; Qualified to examine payroll controls
-- @c2 __@c2b* Independence__ ;; Independent of __@c2c* Polar Payroll Co.__
-- @c3 __@c3b* Standards__ ;; Issued under proper attestation rules
---- @trap0
-# Independent of __@ti2 which company__?
-buckets h=210
-- @t1 ![pay-stubs] Polar Payroll Co.
-  - @t1a The __@t1b* service organization__
-  - @t1c Independence here __@t1d* is required__
-- @t2 ![office] Panda Retail Corp.
-  - @t2a The user entity
-  - @t2b Service auditor needs // __@t2c=yellow no tie__ to Panda Retail Corp.
---- @wp
-# Evaluate __@ti3 the report itself__
-[left 38]
-image report 1:1 w=460
-[right]
-list
-- (v@w1) @w1 Same SOC 1 report goes to // __@w1b all customers__ and their auditors
-- (x@w2) @w2 User auditor does __@w2b=yellow* not__ need // the service auditor's working papers
+list ticks
+- (v@c1) @c1 They __@c1+0.3 know this kind of work__
+- (v@c2) @c2 They followed __@c2+0.5 good standards__
+- (v@c3) @c3 They're __@c3+0.3 independent__
+--- @ind
+# Independent of __@ind0 which company__?
+cards h=240
+- (v@d1) @d1 ![pay-stubs] __@d1+0.4* Polar Payroll Co.__ ;; They tested its controls
+- (x@d2) @d2 ![shop] Panda Retail Corp. ;; They never worked for it
+text @d3 We don't need __@d3+0.7 their working papers__: // the report __@d4* stands on its own__
 ```
 
-Before chasing any hole, confirm you can trust [ti1] the service auditor who wrote the report. [c1] Check the firm's [c1b] competence, [c2] its [c2b] independence from [c2c] Polar Payroll Co., [c3] and the adequacy of the [c3b] standards behind the report. [trap0] Watch a classic exam trap: independent of [ti2] which company? [t1] The service auditor examines [t1a] [t1b] the service organization, Polar Payroll Co., so independence from Polar Payroll Co. [t1c] [t1d] is required. [t2] It does not audit [t2a] Panda Retail Corp., [t2b] and needs [t2c] no relationship with Panda at all. [wp] Remember one more detail: [w1] the same SOC 1 report goes to [w1b] all of Polar's customers and their auditors. [w2] You evaluate [ti3] the report itself and do [w2b] not need access to the service auditor's working papers.
+Before we look at any holes, is this even [ti1] the right report? [b1] It's a SOC 1, so it's about controls that affect our client's financial statements. [b2] It's a type 2, so somebody tested whether the controls worked. [b3] And it covers monthly payroll, which is what our client uses. [b4] Always check that last one, because a company may sell other things that the report doesn't cover. [wh] Next, who wrote it, and [wh0] are they any good? We ask around about the CPA firm. The exam calls it the service auditor. [c1] Does it know this kind of work? [c2] Did it follow good standards? [c3] And is it independent? [ind] But independent of [ind0] which company? [d1] It's Polar, because that's whose controls they tested. [d2] They don't have to be independent of Panda Retail. They've never worked for it. [d3] And we don't need to see their working papers. The same report goes to all of Polar's customers, [d4] and it's written to stand on its own.
 
-## Hole 1: the gap period and bridge letters (gap)
+## Hole one: it stops in June (gap)
 
 ```screen
-strip 1
-strip done 1 @g0 6-month gap
-# Half of Year 2 sits in __@ti1=yellow the gap period__
-[left 40]
-image soc-report-gap-bridge 1:1 w=500
+# Our year goes on for __@ti1=yellow six more months__
+timeline -6..12 pad=0
+- year gray -6..0 Year 1
+- year gray 0..12 Year 2
+- @e1 -6 w=340 July 1 ;; It starts
+- @e2 6 w=340 June 30 ;; It stops
+- @e3 11.8 w=340 December 31 ;; Our year ends
+- @e4 span green -6..6 Polar Payroll's report
+- @e5 span gray 6..12 __@e5+0.3=yellow* Nobody tested this__
+--- @am
+# How much money is __@am0 in those six months__?
+eq @f1 $18 million ÷ 12 | @f1b = $1.5 million a month
+eq @f2 6 months × $1.5 million | @f2b = ((@f2b+0.4 $9 million))
+text @f3 To us, __@f3+0.5=yellow $600,000__ is material
+--- @le
+# Polar Payroll sends __@le0 a letter__
+[left 38]
+image letter 1:1 w=470
 [right]
-big @g0 Panda Retail Corp., Year 2
+text @g1 "Nothing big has changed since June"
 list plain
-- @g1 SOC 1 Type 2 covers July 1, Year 1 // through __@g1b June 30, Year 2__
-- @g2 Leaves a __@g2b=yellow* 6-month gap__ // (July through December)
-- @g3 __@g3b $9 million__ covered; // __@g3c=yellow $9 million__ untested
---- @tl
-# Timeline of __@ti2 the 6-month gap__
-timeline 0..18 pad=0
-- @t0 year gray 0..6 Year 1
-- @t1 year gray 6..18 Year 2
-- @t2 0 w=260 July 1 ;; Report starts
-- @t3 6 w=260 Jan 1 ;; Year 2 starts
-- @t4 12 w=290 __@t4b June 30__ ;; Report ends
-- @t5 18 w=260 Dec 31 ;; Year-end
-- @t6 span green 0..12 SOC 1 Type 2 report
-- @t7 span gray row=2 12..18 __@t7b=yellow* 6-month gap ($9M)__
---- @stk
-# Half of Year 2 payroll sits __@ti6=yellow untested__
-stack max=18 Panda Retail Corp., Year 2 payroll ($18 million)
-- @k1 green 9 $9 million ;; Jan to Jun: covered
-- @k2 gray 9 __@k2b=yellow* $9 million__ ;; Jul to Dec: gap period
-text @k3 A 6-month gap leaves __@k3b=yellow* 50%__ of payroll outside the report
---- @br
-# A bridge letter is __@ti3=yellow inquiry evidence only__
-doc Bridge letter ;; Polar Payroll Co., July 1 to December 31, Year 2
-- @b1 Changes to controls | None reported
-- @b2 Known deficiencies | None reported
-- @b3 Signed by | __@b3b=yellow* Polar Payroll Co.'s management__
-- @b4 Examined by a CPA? | __@b4b=yellow* No: carries no opinion__
---- @len
-# A bridge letter alone is __@ti4=yellow NOT enough__ for a long gap
-table Gap situation | What our audit team needs
-- @l1 __@l1b Short gap__ (1 to 3 months) // and modest reliance | Bridge letter plus client monitoring // of provider reports
-- @l2 __@l2b=yellow* Long gap__ (6 months) // or heavy reliance | Bridge letter is __@l2c=yellow* not enough__: // test client controls or do substantive work
-text @l3 Four factors: __@l3b gap length, risk, planned reliance,__ // and __@l3c user controls__
---- @act1
-# How we close the __@ti5 6-month gap__
-[left 38]
-image compensating-control-bridge 1:1 w=480
-[right]
-list numbers
-- @a1 Read the __@a1b bridge letter__ // for any reported system changes
-- @a2 Test Panda Retail Corp.'s // __@a2b* monthly payroll reconciliations__ // for July through December
-- @a3 Or obtain the __@a3b next SOC 1 report__ // or expand substantive payroll tests
+- @g2 Who signed it? __@g2+0.9 Polar's own managers__
+- @g3 Who tested it? __@g3+0.8=yellow* Nobody__
+--- @en
+# Is a letter __@en0 enough__?
+buckets h=200
+- @i1 ![calendar] It may be
+  - @i2 The gap is __@i2+0.5 a month or two__
+  - @i3 Our client __@i3+0.3 checks the pay__
+- @i4 ![longday] It isn't
+  - @i5 The gap is __@i5+0.5=yellow six months__
+  - @i6 We rely on those controls __@i6+1.0=yellow* a lot__
+--- @nx
+# Can we wait for __@nx0 the next report__?
+timeline 0..12 pad=0
+- year gray 0..12 Year 3
+- @j1 2 w=420 End of February ;; Our report is due
+- @j2 8 w=420 August ;; The next one comes out
+text @j3 It comes __@j3+0.5=yellow too late__, so we need // __@j4* our client's own checks__
 ```
 
-Now open Hole 1: [g0] the gap period. [g1] Polar Payroll Co.'s SOC 1 Type 2 report covers July 1, Year 1 through [g1b] June 30, Year 2. [g2] That leaves [ti1] [g2b] a six-month gap from July through December, Year 2. [g3] Half of Panda's payroll, [g3b] $9 million, sits inside the report, and [g3c] $9 million does not. [tl] Look at [ti2] the timeline. [t0] [t2] The report starts July 1 of Year 1, [t1] [t3] overlaps the first half of Year 2, [t4] and stops on [t4b] June 30. [t6] The green bar is tested. [t7] [t7b] The last six months through [t5] December 31 are not. [stk] Put the dollars on a bar: [k1] $9 million is covered, [k2] and [k2b] $9 million sits [ti6] untested, [k3] leaving [k3b] 50% of Year 2 payroll outside the report. [br] Polar Payroll Co. sends a bridge letter, also called a gap letter. [b1] It states there were no significant changes [b2] and no known deficiencies since June 30. [b3] Look at who signed it: [b3b] Polar Payroll Co.'s own management. [b4] Did any CPA examine it? [b4b] No. It carries no opinion and does not extend the service auditor's opinion. We treat it as [ti3] inquiry evidence only. [len] So [l3] four factors set our extra work: [l3b] gap length, risk, planned reliance, and [l3c] user controls. [l1] For a [l1b] short gap of one to three months with modest reliance, a bridge letter plus user monitoring may be enough. [l2] For a [l2b] six-month gap or heavy reliance, a bridge letter alone is [ti4] [l2c] never enough. [act1] To close [ti5] this six-month gap, [a1] we read the [a1b] bridge letter, [a2] test Panda's own [a2b] monthly payroll register reconciliations for July through December, [a3] or obtain the [a3b] next SOC 1 report if issued in time, or run more substantive payroll testing.
+Here's hole one. The report stops, and our year goes on for [ti1] six more months. [e1] It starts on July 1 of last year, [e2] and it stops on June 30. [e3] Our client's year ends on December 31. [e4] So this part is tested, [e5] and nobody has tested the rest. [am] How much money is [am0] in there? [f1] Panda pays its workers $18 million a year, [f1b] or $1.5 million a month. [f2] Six months of that [f2b] is $9 million. [f3] And to us, $600,000 is material. So this is a big hole. [le] Polar knows about the gap, so it sends us [le0] a letter. People call it a bridge letter, or a gap letter. [g1] It says that nothing big has changed since June. [g2] But who signed it? Polar's own managers did. [g3] And who tested it? Nobody. So to us, it's only somebody telling us that all is well. [en] Is that ever [en0] enough? [i1] It may be, [i2] if the gap is only a month or two, [i3] and our client checks the payroll itself, every month. [i4] But it isn't enough here. [i5] Six months is a long time, [i6] and we rely on those controls a lot. [nx] So could we wait for [nx0] the next report? [j1] Our own report is due at the end of February. [j2] Polar's next one comes out in August. [j3] That's too late. [j4] So let's see if our client has checks of its own. Keep that in mind, because we'll need it soon.
 
-## Hole 2: deviations inside a clean opinion (dev)
+## Hole two: a control that failed (fail)
 
 ```screen
-strip 2
-strip done 2 @d1 3 of 40 failed
-# A clean opinion can still hold __@ti1=yellow failed tests__
-doc SOC 1 Type 2 report ;; Section 4: Pay-rate change approvals
-- @d1 Service auditor's opinion | __@d1b Unmodified__
-- @d2 Rate changes sampled | 40
-- @d3 Lacked second approval | __@d3b=yellow* 3 deviations__
-- @d4 When they happened | __@d4b=yellow* All 3 in May__ (reviewer on leave)
---- @nar
-# Why the opinion stays clean while __@ti2 we pull back__
-table | Service auditor | Us (user auditor)
-- @n1 Question | Was the __@n1b control objective__ achieved? | Can we rely on __@n1c* this specific control__?
-- @n2 Answer | __@n2b Yes__, overall | __@n2c=yellow* Not for May__
-text @n3 Always evaluate the __@n3b* nature and cause__ of every deviation
---- @dtp
-# Three exam traps on __@ti3 SOC deviations__
-list
-- (x@x1) @x1 Rely anyway because the // opinion is __@x1b=yellow unmodified__
-- (x@x2) @x2 Ask the service auditor // to __@x2b=yellow modify its opinion__
-- (x@x3) @x3 Treat 3 deviations as // __@x3b=yellow* automatic dollar misstatements__
---- @act2
-# What our audit team does __@ti5 instead__
+# Who can change __@ti1 where the money goes__?
 [left 38]
-image checklist 1:1 w=470
+image bank 1:1 w=450
 [right]
-list
-- (v@x4) @x4 __@x4b* Reduce planned reliance__ // on that provider control
-- (v@x5) @x5 Test __@x5b* Panda Retail Corp.'s own__ // pay-rate review control
-- (v@x6) @x6 Or run __@x6b* substantive tests__ // on May pay rates
---- @frd
-# One more required question for __@ti4 client management__
-[left 38]
-image explains-books 1:1 w=490
-[right]
-big Ask Panda Retail Corp.'s management
+text @k1 Polar needs __@k1+0.5 a second person's yes__ // to change a worker's bank account
 list plain
-- @q1 Did Polar Payroll Co. report // any __@q1b=yellow fraud__?
-- @q2 Any __@q2b=yellow noncompliance__ // with laws or regulations?
-- @q3 Any __@q3b=yellow* uncorrected misstatements__ // affecting our client?
+- @k2 The CPA tested __@k2+0.5 25__ changes
+- @k3 __@k3+0.2=yellow 2__ had nobody's yes: // the report calls them __@k4 deviations__
+- @k5 The opinion is __@k5+0.4* still clean__
+- @k6 But it may matter __@k6+0.6* to us__
+--- @wy
+# The number is small, so ask __@wy0* why__
+buckets h=190
+- @l1 ![form] A slip
+  - @l2 One form, signed a day late
+  - @l3 It probably won't __@l3+0.8 happen again__
+- @l4 ![servers] Something broke
+  - @l5 An update turned the check off
+  - @l6 From February 1 to March 5, // it stopped __@l6+1.8=yellow nothing__
+  - @l7 So it's __@l7+0.9=yellow* every change__ // in those weeks
+--- @cl
+# So what does it mean __@cl0 for our client__?
+table Panda Retail Corp., February 1 to March 5 |
+- @m1 Bank accounts that changed | @m1b 14
+- @m2 The worker really asked for it | @m2b 14
+text @m3 The control failed, and __@m3+0.8 no money went wrong__
+text @m4 A deviation is __@m4+0.5* a reason to look__, and not an amount
 ```
 
-Now turn to Hole 2: [d1] the opinion is [d1b] unmodified, yet section 4 holds [ti1] failed tests. [d2] Polar Payroll Co.'s service auditor tested 40 pay-rate changes [d3] and found [d3b] 3 deviations lacking required second approval. [d4] Worse, [d4b] all 3 happened in May while the reviewer was on leave. [nar] How can the report stay clean while [ti2] we pull back? [n1] The service auditor asks whether the broad [n1b] control objective was achieved across Polar's system, and says [n2] [n2b] yes overall. We ask a narrower question: can we rely on [n1c] this specific control for Panda's payroll accuracy? [n2c] Not for May. [n3] That is why we read past the opinion and evaluate the [n3b] nature and cause of every deviation: a month-long gap is far worse than an isolated slip. [dtp] Avoid [ti3] three exam traps. [x1] Never rely blindly just because the opinion is [x1b] unmodified. [x2] Never ask the service auditor to [x2b] modify its opinion; respond in our own audit. [x3] And never call deviations [x3b] automatic dollar misstatements; they are control failures that raise risk. [act2] Here is what our team does [ti5] instead: [x4] [x4b] reduce planned reliance on that provider control, [x5] test [x5b] Panda's own pay-rate review control, [x6] or run [x6b] substantive tests on May pay rates. [frd] Also ask [ti4] Panda Retail Corp.'s management whether Polar Payroll Co. reported [q1] any [q1b] fraud, [q2] [q2b] noncompliance with laws, [q3] or [q3b] uncorrected misstatements affecting Panda's financial statements.
+Hole two is in the back of the report, where the tests are. It's about who can change [ti1] where the money goes. [k1] When a worker gets a new bank account, Polar needs a second person to say yes. [k2] The CPA tested 25 of those changes, [k3] and two had nobody's yes. The report calls those [k4] deviations. [k5] The opinion is still clean, because overall, Polar's controls met their goals. [k6] But we need to know about this one. Two doesn't sound like much. [wy] So ask [wy0] why it happened. [l1] It could be a slip. [l2] Say that somebody signed one form a day late. [l3] That probably won't happen again. [l4] Or something broke. And that's what it was. [l5] An update to the program turned the check off. [l6] So from February 1 to March 5, it stopped nothing. [l7] So it wasn't two changes. It was every change in those weeks. [cl] So what does that mean [cl0] for our client? We ask Polar for a list. [m1] In those weeks, it changed the bank accounts [m1b] of 14 workers at Panda. [m2] We ask each worker, and look at the form that they signed. [m2b] All 14 really asked for it. [m3] So the control failed, and no money went wrong. [m4] That's why a deviation isn't an amount. It's a reason to look.
 
-## Hole 3: controls left to the customer (cuec)
+## Two holes line up (line)
 
 ```screen
-strip 3
-strip done 3 @u1 CUECs
-# Control objectives rest on __@ti1 both companies__
+# Polar's report has __@ti1 a list for customers__
+table Polar expects each customer to | Does our client?
+- @n1 Approve each worker's hours | @n1b __@n1b Yes__
+- @n2 Tell Polar when somebody leaves | @n2b __@n2b Yes__
+- @n3 Read the payroll report every month | @n3b __@n3b=yellow* Until September__
+text @n4 Complementary user entity controls (CUECs): // __@n5+0.6* we have to test them__
+--- @qu
+# The manager's desk is empty, and __@qu0=yellow nobody reads the report__
 [left 38]
-image team 16:9 w=520
+image no-review 1:1 w=470
 [right]
-big @u1 Complementary user entity // controls (CUECs)
 list plain
-- @u2 Controls Polar Payroll Co. assumes // __@u2b* every customer performs__
-- @u3 Listed in Polar Payroll Co.'s // __@u3b system description__
-- @u4 Service auditor __@u4b=yellow* never tests them__
---- @lis
-# Panda Retail Corp. skipped __@ti2=yellow one CUEC__
-table CUEC listed in the SOC 1 report | At Panda Retail Corp.
-- @c1 Approve hires and pay rates before sending | __@c1y Yes__
-- @c2 Reconcile each payroll register before funding | __@c2y Yes__
-- @c3 Remove portal logins within 24 hours of exit | __@c3n=yellow* Stopped in March__
---- @eff
-# What happens when a __@ti3=yellow CUEC is missing__?
+- @q1 The payroll manager __@q1+0.6 quit in September__
+- @q2 We were going to use her check // __@q2+1.6=yellow* to fill the gap__
+--- @st
+# Now put the two __@st0 on one line__
+timeline 0..12 pad=0
+- year gray 0..12 Year 2
+- @r1 span green 0..6 __@r1+0.3 Polar Payroll's report__
+- @r2 span green 6..9 __@r2+0.3 Her check__
+- @r3 span gray 9..12 __@r3+0.3=yellow Nothing__
+eq @r4 3 months × $1.5 million | @r4b = ((@r4b+0.4 $4.5 million))
+text @r5 Each hole had something behind it, // until __@r5+1.7=yellow* the two lined up__
+--- @fi
+# So we test __@fi0 the payroll itself__
+svg h=400
+<trail y="250" stops="s1 200, s2 720, s3 1240" />
+<g data-at="s1"><picture name="contract" x="200" y="198" width="200" height="190" /><text x="200" y="342" text-anchor="middle" hl="s1+0.5">Their pay rates</text></g>
+<g data-at="s2"><picture name="longday" x="720" y="198" width="200" height="190" /><text x="720" y="342" text-anchor="middle" hl="s2+0.3">Their hours</text></g>
+<g data-at="s3"><picture name="bank" x="1240" y="198" width="210" height="190" /><text x="1240" y="342" text-anchor="middle" hl="s3+0.5*">What the bank paid</text></g>
+--- @te
+# Her check stopping is __@te0=yellow a deficiency__
 [left 38]
-image keys 1:1 w=470
+image client-visit 1:1 w=500
 [right]
-list
-- (v@e1) @e1 Polar Payroll Co.'s SOC 1 // stays __@e1b unmodified__
-- (x@e2) @e2 Control objective is __@e2b=yellow* not achieved__ // for Panda Retail Corp.
-- (!) @e3 We __@e3b=yellow* cannot rely__ on related controls // as planned
---- @own
-# Who owns CUECs, and __@ti4 who tests them__?
-buckets h=210
-- @o1 ![boss] Panda Retail Corp.
-  - @o1a Designs and operates // __@o1b* every CUEC__
-  - @o1c Monitors the provider's output
-- @o2 ![audit] User auditor (us)
-  - @o2a Must __@o2b* test CUECs__ to rely // on related controls
-  - @o2c If missing: test portal logs // and __@o2d* expand substantive work__
+text @t1 We tell Panda Retail Corp. // __@t1+0.9 about it, too__
+text @t2 If it's serious, we do it __@t2+0.6* in writing__
 ```
 
-Hole 3 sits at our own client. [u1] Service organizations design their controls assuming [u2] [u2b] every customer performs complementary user entity controls, or {CUECs|C U E C's}, so [ti1] control objectives rest on both sides. [u3] Polar Payroll Co.'s management lists these {CUECs|C U E C's} in its [u3b] system description, [u4] and the service auditor [u4b] never tests them. [lis] Look at the three {CUECs|C U E C's} listed in Polar's report. [c1] Approve hires and pay rates before sending: Panda says [c1y] yes. [c2] Reconcile each register before funding: [c2y] yes. [c3] Remove portal logins within 24 hours when staff leave: Panda [ti2] [c3n] stopped doing that in March, leaving three former clerks with active logins. [eff] What happens when a [ti3] {CUEC|C U E C} is missing? [e1] Polar's SOC 1 report stays [e1b] unmodified, because it covers Polar's controls for all customers. [e2] Yet the related control objective is [e2b] not achieved for Panda Retail Corp., [e3] so we [e3b] cannot rely on related controls as planned. [own] Keep responsibilities clear on who owns {CUECs|C U E C's} and [ti4] who tests them: [o1] [o1a] Panda's management designs and operates [o1b] every {CUEC|C U E C} [o1c] and monitors the provider; [o2] [o2a] we must [o2b] test {CUECs|C U E C's} whenever we plan to rely on related provider controls. [o2c] When one fails, we inspect portal logs and [o2d] expand substantive payroll work.
+Hole three is at our own client. Polar's report has [ti1] a list for customers. It says what Polar expects each one to do. [n1] Approve each worker's hours. [n1b] Panda does that. [n2] Tell Polar when somebody leaves. [n2b] It does that, too. [n3] And read the payroll report every month, before the money goes out. [n3b] Panda did, until September. [n4] These are called complementary user entity controls, and nobody has tested them for us. [n5] We have to do that. [qu] And here's the hole. The payroll manager's desk is empty, and [qu0] nobody reads the report. [q1] She quit at the end of September, and nobody took over. [q2] And remember that gap? We were going to use her check to fill it. [st] So let's put the two [st0] on one line. [r1] Polar's report covers January to June. [r2] Her check covers July to September, and we tested it, and it worked. [r3] But for the last three months, there's nothing. No controls that we can rely on. [r4] And that's three months at $1.5 million, [r4b] or $4.5 million. [r5] Each hole had something behind it, until the two of them lined up. [fi] So for those months, we test [fi0] the payroll itself. [s1] We pick some workers, and look up their pay rates. [s2] We look up their hours, and work out the pay. [s3] And we compare that with what the bank paid. [te] We also have something to tell Panda. When a check like hers just stops, that's [te0] a deficiency in its own controls. [t1] So we tell them about it, too. [t2] And if it's serious, we have to do that in writing.
 
-## Hole 4: a provider's provider (sub)
+## Hole four: the company behind it (other)
 
 ```screen
-strip 4
-strip done 4 @sb0 Carve-out
-# Polar Payroll Co. uses __@ti1 a subservice organization__
+# Whose __@ti1 computers__ are they?
+cards h=230
+- @u1 ![pay-stubs] Polar Payroll Co. ;; Works out the pay
+- @u2 ![data-center] Kodiak Data Corp. ;; __@u2+0.6* Runs the computers__
+--- @ca
+# Polar Payroll's report __@ca0=yellow leaves Kodiak out__
 [left 38]
-image soc-trust-boundary 1:1 w=490
+image tax-tables-left-out 1:1 w=470
 [right]
-big @sb0 Kodiak Data Corp.
 list plain
-- @sb1 Hosts Polar Payroll Co.'s // __@sb1b payroll servers and data__
-- @sb2 Polar Payroll Co.'s management must // __@sb2b* identify it__ in the description
-- @sb3 SOC 1 report uses __@sb3b inclusive__ // or __@sb3c* carve-out__ method
---- @inc
-# Inclusive method: __@ti2 one report covers both__
-svg h=340 w=1480
-<g data-at="in1"><rect x="0" y="20" width="980" height="230" rx="12" fill="var(--tint)" /><text x="245" y="112" text-anchor="middle" font-weight="500">Polar Payroll Co.</text><text x="245" y="164" text-anchor="middle" class="ax sm">Service organization</text><text x="735" y="112" text-anchor="middle" font-weight="500">Kodiak Data Corp.</text><text x="735" y="164" text-anchor="middle" class="ax sm" hl="in2*">Controls included</text></g>
-<text data-at="in3" x="0" y="314" class="ax">Both sets of controls are described and tested by Polar Payroll Co.'s service auditor</text>
---- @crv
-# Carve-out method: __@ti4=yellow controls are left out__
-svg h=340 w=1480
-<g data-at="co1"><rect x="0" y="20" width="460" height="230" rx="12" fill="var(--tint)" /><text x="230" y="112" text-anchor="middle" font-weight="500">Polar Payroll Co.</text><text x="230" y="164" text-anchor="middle" class="ax sm">Controls tested</text></g>
-<g data-at="co2"><rect x="520" y="20" width="460" height="230" rx="12" fill="var(--track)" /><text x="750" y="112" text-anchor="middle" font-weight="500">Kodiak Data Corp.</text><text x="750" y="164" text-anchor="middle" class="ax sm" hl="co2b=yellow*">Controls excluded</text></g>
-<text data-at="co3" x="0" y="314" hl="co4*">Description still lists CSOCs: controls assumed at Kodiak Data Corp.</text>
---- @get
-# Under carve-out, where do we get __@ti3 evidence__?
+- @w1 It says __@w1+0.5 what Kodiak does__
+- @w2 It lists the controls that // Kodiak __@w2+0.9 should have__
+- @w3 __@w3+0.3=yellow* Nobody tested them__ for this report
+--- @do
+# Do we care? __@do0 It depends what they can do__
+table Kodiak's workers can... | Do we care?
+- @x1 Keep the room cool | __@x1b Not much__
+- @x2 Get into the payroll files | __@x2b=yellow* Yes__
+--- @so
+# So we get __@so0 Kodiak's own report__
 [left 38]
-image data-center 1:1 w=480
+image report 1:1 w=450
 [right]
-list
-- (x@g1) @g1 Not from Polar Payroll Co.'s // report or __@g1b=yellow inquiry alone__
-- (x@g2) @g2 Not from testing // Panda Retail Corp.'s __@g2b=yellow CUECs__
-- (v@g3) @g3 Obtain __@g3b* Kodiak Data Corp.'s // own SOC 1 report__ or test there
-small @g3 CSOCs: complementary subservice organization controls
-```
-
-Hole 4 goes one layer deeper: [sb0] a provider's provider. [sb1] Polar Payroll Co. hosts its [sb1b] payroll servers and data at Kodiak Data Corp., making Kodiak [ti1] a subservice organization. [sb2] Polar Payroll Co.'s management, not its service auditor, is responsible for [sb2b] identifying Kodiak in the system description. [sb3] A SOC 1 report handles a subservice organization using either the [sb3b] inclusive or [sb3c] carve-out method. [inc] Under the inclusive method, [ti2] one report covers both companies: [in1] Kodiak Data Corp.'s relevant controls are [in2] included inside the green boundary, [in3] described and tested by Polar's service auditor. [crv] Under the carve-out method, [co1] Polar describes Kodiak's services, [co2] yet Kodiak's controls are [ti4] [co2b] excluded from the description and tests. [co3] Instead, Polar's description lists [co4] complementary subservice organization controls, or {CSOCs|C S O C's}, that Polar assumes Kodiak performs. [get] Polar uses carve-out, and Kodiak's access controls matter to our audit. Where do we get [ti3] evidence? [g1] Not from Polar's report or [g1b] asking Polar's management alone. [g2] Not from testing Panda's [g2b] {CUECs|C U E C's}, which cover Panda, not the data center. [g3] We obtain [g3b] Kodiak Data Corp.'s own SOC 1 Type 2 report, or perform other procedures on those controls.
-
-## Effect on our auditor's report (report)
-
-```screen
-strip off
-# Clean opinion: __@ti1=yellow never name__ the service auditor
-[left 38]
-image letter 1:1 w=480
-[right]
-list
-- (v@r1) @r1 Enough evidence from other tests? // Issue __@r1b* an unmodified opinion__
-- (x@r2) @r2 __@r2b=yellow* No reference__ to the service auditor // in an unmodified report
-- (!) @r3 Never divide responsibility // (unlike a __@r3b group audit__)
---- @exc
-# Only two times you __@ti5 mention__ the service auditor
-cards h=220
-- @e1 ![gavel] __@e1b* Required by law__ ;; Law or regulation // mandates a reference
-- @e2 ![torn-report] __@e2b* Modified opinion__ ;; Helps explain why; // state responsibility stays ours
---- @lim
-# What if a hole __@ti2=yellow cannot be closed__?
-[left 38]
-image scope-limitation-locked-door 1:1 w=480
-[right]
-big @l0 Scope limitation
-table Possible effect on statements | Nonissuer (AICPA GAAS)
-- @l1 Material, not pervasive | __@l1b* Qualified opinion__
-- @l2 Material and pervasive | __@l2b* Disclaimer__ (or withdraw)
---- @iss
-# Watch the extra rule for __@ti3 public companies__
-fork
-- @p1 Can we get evidence // without the SOC 1? | @p1y Yes > __@p1b Unmodified__ (no reference)
-- @p2 Is it an issuer's // integrated audit (PCAOB)? ;; Scope limitation on __@p2b=yellow ICFR__ | @p2n No > Qualified or disclaimer (GAAS)
-- (end) @p3 __@p3b* Disclaimer on ICFR__ (or withdraw)
---- @icfr
-# PCAOB allows __@ti4=yellow no qualified__ ICFR opinion
-[left 38]
-image pcaob-board 1:1 w=470
-[right]
-big @ic0 Internal control over financial reporting (ICFR)
 list plain
-- @ic1 Scope limit on significant // outsourced controls blocks __@ic1b an ICFR opinion__
-- @ic2 Under PCAOB rules: // __@ic2b* disclaim on ICFR__ or withdraw
-- @ic3 Qualified opinion on ICFR // is __@ic3b=yellow* never permitted__
+- @y1 It's a type 2, and covers __@y1+1.0 all of Year 2__
+- @y2 Its workers' access was tested, // __@y2+1.0* and it worked__
 ```
 
-Now bring all four holes to our auditor's report. [r1] Suppose we close every hole using Panda Retail Corp.'s own controls and substantive payroll tests. We express [r1b] an unmodified opinion. [r2] Do we mention Polar Payroll Co.'s service auditor? [ti1] [r2b] No reference in an unmodified report. [r3] A user auditor never divides responsibility with a service auditor; do not confuse this with a referred-to auditor in a [r3b] group audit. [exc] There are only two times you [ti5] mention the service auditor: [e1] when [e1b] law or regulation requires it, [e2] or to explain [e2b] a modified opinion, while stating our responsibility is not diminished. [lim] What if a major hole [ti2] cannot be closed and no client records can test payroll substantively? [l0] That is a scope limitation. [l1] Under AICPA GAAS for Panda Retail Corp., material but not pervasive means a [l1b] qualified opinion. [l2] Material and pervasive means a [l2b] disclaimer of opinion, or withdrawing where practicable. [iss] Now trace [ti3] public companies under PCAOB standards. [p1] If other evidence works, [p1y] [p1b] unmodified with no reference. [p2] If a scope limitation hits an issuer's integrated audit of [p2b] ICFR, [p2n] private companies stay under GAAS, [p3] while an issuer's auditor issues a [p3b] disclaimer on ICFR or withdraws. [icfr] Remember that sharp PCAOB rule on [ic0] internal control over financial reporting, or ICFR: [ic1] when a scope limitation blocks [ic1b] an ICFR opinion on significant outsourced controls, [ic2] [ic2b] disclaim on ICFR or withdraw. [ic3] A qualified ICFR opinion is [ti4] [ic3b] never permitted.
+And hole four. Polar works out the pay, but whose [ti1] computers are those? [u1] They aren't Polar's. [u2] They belong to Kodiak Data, which runs them. Kodiak is what's called a subservice organization. [ca] And Polar's report [ca0] leaves it out. That's allowed, and it's the carve-out method. [w1] The report says what Kodiak does, [w2] and lists the controls that Kodiak should have. [w3] But nobody tested them for this report. [do] Do we care? [do0] It depends what they can do. [x1] If Kodiak's workers only keep the room cool, [x1b] then not much. [x2] But these workers can get into the payroll files. [x2b] So yes, we care a lot. [so] We ask for [so0] Kodiak's own report. [y1] It's a type 2, and it covers all of Year 2. [y2] It says that the CPA tested who can get in, and the controls worked. So that hole is closed.
 
-## All four holes on one screen (recap)
+## What it does to our opinion (ours)
 
 ```screen
-strip off
-# Recap: __@ti1 four holes in a SOC 1 report__
+# Did we __@ti1 fill them all__?
+table The hole | What filled it
+- @z1 It stops in June | Her check, and __@z1b our tests from October on__
+- @z2 A control failed | We __@z2b looked at all 14 changes__
+- @z3 Nobody read the report | The __@z3b same tests__, from October on
+- @z4 Kodiak was left out | __@z4b* Its own report__
+--- @cn
+# Then our opinion is clean, and __@cn0 says nothing of this__
+[left 50]
+doc Our report ;; Panda Retail Corp., Year 2
+- @aa1 Opinion | __@aa1+0.3 Unmodified__
+- @aa2 The other CPA firm | __@aa2+0.5* Not named__
+[right]
+text @aa3 It's __@aa3+0.3* our opinion__, and we // did the work to get there
+--- @np
+# What if there were __@np0=yellow no report at all__?
+cards h=230
+- @p1 ![audit] We __@p1+1.2 test the controls__ // at Polar Payroll
+- @p2 ![consultant] Another CPA // __@p2+0.8 does it for us__
+- @p3 ![calculator-tape] We do more tests // of __@p3+1.0* the payroll itself__
+--- @wi
+# What if __@wi0=yellow nothing works__?
+text @bb0 The time cards are gone, and we can't test // the last __@bb0+2.4=yellow $4.5 million__: __@bb3 our scope is limited__
+table How far could it reach? | Our opinion
+- @bb1 Material, but only to part of the statements | @bb1b __@bb1b Qualified__
+- @bb2 Material, and all through them | @bb2b __@bb2b* A disclaimer__, or we withdraw
+```
+
+So let's go back over them. Did we [ti1] fill them all? [z1] The report stops in June. We have the manager's check until September, [z1b] and our own tests from October on. [z2] A control failed, [z2b] and we looked at all 14 changes. [z3] Then nobody read the payroll report, [z3b] and the same tests cover that. [z4] And for Kodiak, [z4b] we have its own report. [cn] So our opinion is clean, and it [cn0] says nothing of this. [aa1] It's unmodified. [aa2] We don't name the CPA who wrote Polar's report, because it might look as if we were sharing the blame. [aa3] It's our opinion, and we did the work to get there. [np] And what if Polar had [np0] no report at all? We'd still have three ways to get evidence. [p1] We could go to Polar, and test its controls ourselves. [p2] We could ask another CPA to do it for us. [p3] Or we could do more tests of the payroll itself, at our client. [wi] But what if [wi0] nothing works? [bb0] Say that the time cards are gone, and there's no way to test that last $4.5 million. [bb3] Then our scope is limited. [bb1] If that could be material, but only to part of the statements, [bb1b] our opinion is qualified. [bb2] If it could reach all through them, [bb2b] we disclaim an opinion, or withdraw from the audit.
+
+## Recap (recap)
+
+```screen
+# For every hole, __@ti1 ask how much is behind it__
 recap
-- @z1 :calendar-clock: Gap period | Bridge letter is __@z1b* inquiry only__; test long gaps
-- @z2 :triangle-alert: Deviations | __@z2b* Read past__ a clean opinion; evaluate cause
-- @z3 :user-check: CUECs | Client runs them; we __@z3b* test them__ to rely
-- @z4 :layers: Subservice | Carve-out lists __@z4b* CSOCs__; get its SOC 1
-- @z5 :file-x: Our report | __@z5b* No reference__ when clean; scope limit __@z5c* modifies__
+- @v01 :files: First | The right report, from __@v1b* somebody good__
+- @v02 :calendar-x: It stops early | How long, and __@v2b* how much money__?
+- @v03 :circle-alert: A control failed | __@v3b* Why__, and for how long?
+- @v04 :user-check: The client's part | __@v4b* Test it__, and see if it covers the gap
+- @v05 :server: The company behind it | __@v5b* What can they do__ to the numbers?
+- @v06 :signature: Our opinion | Clean, if __@v6b* every hole is filled__
 ```
 
-Let's review [ti1] all four holes on one screen. [z1] For a gap period, remember a bridge letter is signed by provider management and is [z1b] inquiry only; a long gap demands extra testing. [z2] For deviations, [z2b] read past an unmodified opinion, evaluate their cause, and cut reliance where a control failed. [z3] For {CUECs|C U E C's}, the client runs them and we must [z3b] test them before relying on related provider controls. [z4] For a subservice organization, the carve-out method excludes its controls and lists [z4b] {CSOCs|C S O C's}, so obtain its own SOC 1 report or other evidence. [z5] And in our report, make [z5b] no reference to the service auditor in a clean opinion; only an unclosed hole [z5c] modifies the opinion as a scope limitation.
+So for every hole, [ti1] ask how much is behind it. [v01] First, get the right report, from [v1b] somebody good. [v02] If it stops early, ask how long, and [v2b] how much money. [v03] If a control failed, ask [v3b] why, and for how long. [v04] The client has a part, too. [v4b] Test it, and see if it covers the gap. [v05] If there's a company behind the company, ask [v5b] what it can do to the numbers. [v06] And our own opinion is clean, if [v6b] every hole is filled.
 
-## Where to go next (outro)
+## Send-off (outro)
 
-[links] A clean cover page never replaces reading what a SOC 1 report leaves out. [next] In the next video, we start the audit evidence unit and ask a question every audit turns on: which evidence would you trust?
+[links] A clean opinion on the first page is where your reading starts. [next] In the next video, we leave controls behind, and turn to evidence. We'll take six pieces of it, all for the same number, and ask which ones you'd trust. [date] You've finished all of internal control, so take a real break.

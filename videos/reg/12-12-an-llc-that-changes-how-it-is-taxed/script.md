@@ -1,339 +1,320 @@
 ---
 number: 12.12
 title: An LLC that changes // how it is taxed
-subtitle: A second member, an election, and what is treated as sold
+subtitle: A new owner, an election, and who pays tax on the change
 bear: biplane
 voice: Wren
 spoken: shine
 links: Limited Liability Company: the chapter, its practice questions, and a simulation
 ---
 
-## One LLC, a different tax return (hook)
+## A new set of tax rules (hook)
 
 ```screen
-# An LLC can __@ti1 change how it is taxed__
+# An LLC can change __@a0 how it is taxed__
 [left 38]
 image llc-tax-hat-swap 1:1 w=500
 [right]
-big @h1 Same state-law LLC, // __@h1b new federal tax rules__
 list plain
-- @h2 Sometimes the change is __@h2b* automatic__
-- @h3 Sometimes the LLC __@h3b* files an election__
-- @h4 Tax law treats each change // as __@h4b* deemed transactions__
---- @who
-# Those __@ti2 deemed transactions__ decide the tax
-buckets h=220
-- @w1 ![section-351-control] __@w1b* Tax free__
-  - @w2 Adding a member with cash
-  - @w3 Moving __@w3b into__ corporate status
-- @w4 ![bills] __@w4b=yellow* Taxable__
-  - @w5 Buying part of an owner's interest
-  - @w6 Moving __@w6b=yellow out of__ corporate status
---- @why
-# Why one wrong step __@ti3=yellow costs so much__
+- @a1 The name __@a1b stays the same__
+- @a2 The business __@a2b stays the same__
+- @a3 Only __@a3b* the tax rules__ are new
+--- @dm
+# The law treats it __@d0 as if something happened__
 [left 38]
-image safe 1:1 w=480
+image handover 1:1 w=480
 [right]
-big @y1 No cash has to move
+big @d1 These are called // __@d1b deemed transactions__
 list plain
-- @y2 Leaving corporate status looks // like __@y2b=yellow* selling every asset__
-- @y3 An election can lock the LLC // in for __@y3b* 60 months__
+- @d2 Maybe an owner __@d2b sold something__
+- @d3 Maybe the company __@d3b closed__
+- @d4 They decide __@d4b* whether anybody is taxed__
 ```
 
-An LLC can [ti1] change how it's taxed federally without changing under state law. [h1] It keeps the same name and liability shield while putting on [h1b] new federal tax rules. [h2] Sometimes the change is [h2b] automatic when the member count changes. [h3] Other times, the LLC [h3b] files an election. [h4] Either way, regulations treat the change as [h4b] deemed transactions on the effective date. [who] Those [ti2] deemed transactions decide who owes tax. [w1] Some changes are generally [w1b] tax free, [w2] like a new member putting cash in, [w3] or moving [w3b] into corporate status. [w4] Others are [w4b] taxable, [w5] like buying part of a sole owner's interest, [w6] or moving [w6b] out of corporate status. [why] One wrong step [ti3] costs a lot. [y1] No cash has to move. [y2] Leaving corporate status looks like [y2b] selling every asset at fair value, [y3] and an election can lock the LLC in for [y3b] 60 months. [title] In this video, we'll follow one bakery as [member] a second member joins, compare [twoways] cash to the business versus the owner, and see [drop] what happens when the count drops to one. Then we'll watch it [into] elect corporate status, see [out] the double tax on leaving, track [wait] the 60-month rule, and spot [breaks] a broken S election.
+An LLC, a limited liability company, can change [a0] how it's taxed. [a1] It keeps [a1b] the same name, [a2] and [a2b] the same business. [a3] Only [a3b] the tax rules are new. So why would anybody owe tax on that? [dm] Because the law treats a change [d0] as if something happened that day, even though nothing did. [d1] These are called [d1b] deemed transactions. Deemed just means treated as if. [d2] The law might act as if an owner [d2b] sold something, [d3] or as if the whole company [d3b] closed. [d4] And that decides [d4b] whether anybody is taxed. [title] In this video, we'll follow one shop. We'll begin with [alone] its only owner, and a gain that nobody has paid tax on. Then a second owner comes in, and the money goes [join] into the LLC, [buy] or to the owner. We'll see what happens when [one] one owner is left, and when the LLC [into] becomes a corporation. We'll find out [wait] when it can change again, and what it costs [out] to leave. And last, we'll see [ends] an S election end.
 
-## A second member joins (member)
-
-```screen
-# Nora opens Kodiak Bakery LLC, __@ti1 with one member__
-[left 38]
-image shopkeeper 1:1 w=500 | @no Nora
-[right]
-big @m1 Sole member, __@m1b no election__
-list plain
-- @m2 Default: __@m2b* disregarded entity__
-- @m3 Reported on Nora's __@m3b Schedule C__
-- @m4 Assets worth __@m4b $240,000__, // basis __@m4c $90,000__
---- @ow
-# On April 1, 2026, __@ti2 Owen joins__
-[left 44]
-image partners 4:3 w=620 | @ow1 Owen | @ow2 Nora
-[right]
-big @j1 Owen gets __@j1b 25%__
-list plain
-- @j2 Now there are __@j2b two members__
-- @j3 Default switches to __@j3b* a partnership__
-- @j4 __@j4b* No Form 8832__ is needed
---- @split
-# 2026 splits __@ti3 on the change date__
-timeline pad=0 0..12
-- @s0 year gray 0..12 2026
-- @s1 span gray 0..3 On Nora's Schedule C
-- @s2 3 ^ w=320 __@s2b April 1__ ;; Owen joins
-- @s3 span green 3..12 On Form 1065 with K-1s
-text @s4 The change takes effect __@s4b* on April 1__, not for all of 2026
---- @ret
-# Two returns cover __@ti4 one calendar year__
-[left 38]
-image tax-return 1:1 w=480
-[right]
-table Kodiak Bakery LLC in 2026 | Where it is reported
-- @r1 Jan 1 to Mar 31 | __@r1b Nora's Schedule C__
-- @r2 Apr 1 to Dec 31 | __@r2b* Form 1065__ and K-1s
-text @r3 Owning 75% does __@r3b=yellow not__ keep Schedule C
-```
-
-[no] Meet Nora. She opens Kodiak Bakery LLC [ti1] with one member. [m1] She filed [m1b] no election. [m2] By default, it's [m2b] a disregarded entity, [m3] reported on her [m3b] Schedule C. [m4] Its bakery assets are worth [m4b] $240,000, with a basis of [m4c] $90,000. [ow] On April 1, 2026, [ow1] [ti2] Owen joins [ow2] Nora. [j1] Owen takes [j1b] 25%, leaving Nora with 75%. [j2] With [j2b] two members, [j3] the default switches automatically to [j3b] a partnership that day. [j4] [j4b] No Form 8832 is needed. [split] [s0] That [ti3] splits 2026 right on the change date. [s1] Results through March 31 stay on Nora's Schedule C. [s2] On [s2b] April 1, the partnership begins, [s3] so April through December goes on Form 1065 with K-1s. [s4] The switch hits [s4b] on April 1, never for the whole year. [ret] So [ti4] two returns cover one calendar year: [r1] [r1b] Schedule C for three months, [r2] and [r2b] Form 1065 for nine. [r3] Holding 75% does [r3b] not keep an LLC disregarded once a second member joins.
-
-## Cash to the LLC or to the owner (twoways)
+## One owner, and a gain not taxed yet (alone)
 
 ```screen
-# Who gets __@ti1 Owen's cash__?
-buckets h=210
-- @a1 ![bakery] __@a1b* Paid to the LLC__
-  - @a2 Owen puts in __@a2b $80,000__
-  - @a3 Both contribute to a new partnership
-  - @a4 Generally __@a4b* no gain or loss__
-- @b1 ![handover] __@b1b=yellow* Paid to Nora__
-  - @b2 Owen pays Nora __@b2b $60,000__
-  - @b3 Nora sells 25% of each asset
-  - @b4 __@b4b=yellow* A taxable sale__ for Nora
---- @patha
-# Path A: Owen contributes __@ti2 $80,000 to the LLC__
-stack @p1 max=320000 Value of Kodiak Bakery LLC: $320,000
-- @p1 gray 240000 __@p1b $240,000__ ;; Nora's 75%: bakery assets
-- @p2 green 80000 __@p2b $80,000__ ;; Owen's 25%: new cash
-list plain
-- @p3 Nora recognizes __@p3b* zero gain__ on the switch
-- @p4 Inside basis: $90,000 + $80,000 = __@p4b $170,000__
---- @pathb
-# Path B: Owen buys __@ti3 25% from Nora__
-[left 38]
-image offer 1:1 w=480
-[right]
-table Nora's deemed sale of 25% of each asset | Amount
-- @q1 Cash Owen pays Nora | __@q1b $60,000__
-- @q2 25% of her $90,000 basis | __@q2b (22,500)__
-- (total) @q3 Nora's taxable gain | ((@q3b $37,500))
-text @q4 Then both contribute their shares // __@q4b tax free__
---- @cmp
-# Same 25% stake, __@ti4 very different numbers__
-columns h=370 $
-- (legend) green Nora's recognized gain
-- (legend) gray Partnership inside basis
-- @c1 Cash to // the LLC | ((@c1a=black 0)) | ((@c1b=black 170000))
-- @c2 Cash to // Nora | ((@c2a 37500)) | ((@c2b=black 127500))
-text @c3 In Path B, inside basis is Nora's $67,500 // plus Owen's __@c3b $60,000 cost__
-```
-
-Next, ask who gets [ti1] Owen's cash. [a1] In Path A, cash goes [a1b] to the LLC. [a2] Owen puts in [a2b] $80,000. [a3] Both are treated as contributing to a new partnership, [a4] with [a4b] no gain or loss. [b1] In Path B, cash goes [b1b] straight to Nora. [b2] Owen pays her [b2b] $60,000. [b3] Nora is treated as selling 25% of each asset first, [b4] which is [b4b] a taxable sale. [patha] Check Path A: Owen contributes [ti2] $80,000 to the LLC. [p1] The bakery was worth [p1b] $240,000. [p2] Owen's [p2b] $80,000 brings the total to $320,000, making Owen's stake 25%. [p3] Nora recognizes [p3b] zero gain. [p4] Her $90,000 basis plus Owen's cash gives an inside basis of [p4b] $170,000. [pathb] Now Path B: Owen buys [ti3] 25% from Nora. [q1] One quarter of $240,000 is [q1b] $60,000. [q2] One quarter of her $90,000 basis is [q2b] $22,500. [q3] So Nora has a [q3b] $37,500 taxable gain. [q4] Then both contribute their shares to the partnership [q4b] tax free. [cmp] Same 25% stake, [ti4] very different numbers. [c1] Cash to the LLC gives Nora [c1a] zero gain and [c1b] $170,000 of inside basis. [c2] Cash to Nora gives [c2a] $37,500 of gain and [c2b] $127,500 of inside basis, [c3] made of Nora's remaining $67,500 plus Owen's [c3b] $60,000 cost.
-
-## Dropping back to one member (drop)
-
-```screen
-# What if Owen __@ti1 leaves later__?
-[left 38]
-image signpost 1:1 w=480
-[right]
-big @d1 Only Nora is left // as __@d1b the sole member__
-list plain
-- @d2 Default partnership LLC: // becomes __@d2b* disregarded__ automatically
-- @d3 Elected corporate LLC: // stays __@d3b=yellow* a corporation__
---- @chk
-# Ask __@ti2 one question__ when the count drops
-fork
-- @f1 Did the LLC __@f1b elect__ // corporate status before? | @f1n No > Default follows count: // becomes disregarded
-- @f2 (end) Keeps corporate status // __@f2b* even with one member__
-text @f3 Elected classification __@f3b* never reverts__ by itself
---- @ex
-# Compare three LLCs that drop __@ti3 to one member__
-table On June 1, two members sell out to the third | After June 1
-- @e1 Default partnership, no election | __@e1b Disregarded__: owner's return
-- @e2 Elected C corporation on Form 8832 | __@e2b* Still a C corp__: Form 1120
-- @e3 Elected S corporation on Form 2553 | __@e3b* Still an S corp__: Form 1120-S
-```
-
-Now turn the count rule around. What if Owen [ti1] leaves later, and [d1] Nora is [d1b] the sole member again? [d2] If the LLC kept its default partnership status, dropping to one member makes it [d2b] disregarded automatically, with no form needed. [d3] If it elected corporate status, it stays [d3b] a corporation. [chk] Ask [ti2] one question when the member count drops. [f1] Did the LLC [f1b] elect corporate status earlier? [f1n] If no, default rules follow the count, so it turns disregarded. [f2] If yes, it keeps corporate status [f2b] even with one member. [f3] Elected status [f3b] never reverts by itself. [ex] Compare three cases dropping [ti3] to one member on June 1. [e1] A default partnership turns [e1b] disregarded. [e2] An elected C corporation is [e2b] still a C corporation on Form 1120. [e3] An elected S corporation is [e3b] still an S corporation on Form 1120-S.
-
-## Electing into corporate status (into)
-
-```screen
-# Two forms elect __@ti1 corporate status__
-buckets h=210
-- @e1 ![form] __@e1b Form 8832__
-  - @e2 Taxed as a __@e2b* C corporation__
-  - @e3 Files __@e3b Form 1120__
-- @e4 ![stamp] __@e4b Form 2553__
-  - @e5 Taxed as an __@e5b* S corporation__
-  - @e6 Also elects corporate status: // __@e6b* no Form 8832__ needed
---- @p2c
-# Partnership to corporation: __@ti2 two deemed steps__
-svg h=390
-<trail y="185" stops="t1 190, t2 790, t3 1390" />
-<g data-at="t1"><icon name="building-2" x="190" y="55" size="82" /><text x="190" y="255" text-anchor="middle" font-weight="500" hl="t1b">1. Contribute</text><text class="ax" x="190" y="303" text-anchor="middle">Assets and debts</text><text class="ax" x="190" y="348" text-anchor="middle">for stock</text></g>
-<g data-at="t2"><icon name="users" x="790" y="55" size="82" /><text x="790" y="255" text-anchor="middle" font-weight="500" hl="t2b">2. Liquidate</text><text class="ax" x="790" y="303" text-anchor="middle">Distribute stock</text><text class="ax" x="790" y="348" text-anchor="middle">to the members</text></g>
-<g data-at="t3"><icon name="shield-check" x="1390" y="55" size="82" /><text x="1390" y="255" text-anchor="middle" font-weight="500" hl="t3b*">Result: tax free</text><text class="ax" x="1390" y="303" text-anchor="middle">Section 351 and</text><text class="ax" x="1390" y="348" text-anchor="middle">partnership rules</text></g>
---- @d2c
-# Disregarded to corporation: __@ti3 one deemed step__
+# Panda Chairs LLC __@m0 has one owner__
 [left 42]
-image section-351-control 3:2 w=580
+image chair-shop 1:1 w=540
 [right]
-big @u1 Single owner contributes // all LLC assets __@u1b for stock__
+big @m1 Kate is __@m1b the only one__
 list plain
-- @u2 Owner holds __@u2b 100% control__
-- @u3 Generally __@u3b* tax free under Section 351__
---- @same
-# Form 2553 uses __@ti4 the same tax-free path__
-[left 38]
-image bakery 1:1 w=480
-[right]
-big @s1 Partnership LLC elects S status
-list plain
-- @s2 Form 2553 also elects // __@s2b corporate classification__
-- @s3 Follows __@s3b* the same tax-free steps__
-- @s4 Both Nora and Owen __@s4b owe no tax__
+- @m2 An LLC's owner is called __@m2b a member__
+- @m3 With one member, it is __@m3b* disregarded__
+- @m4 It goes on __@m4b her own tax return__
+--- @gn
+# The shop has gone __@g0 up in value__
+stack max=300000 What the shop's assets are worth: $300,000
+- @g1 gray 120000 __@g1b $120,000__ ;; Their tax basis
+- @g2 green 180000 __@g2b $180,000__ ;; Gain that nobody has paid tax on
+text @g3 So each time it changes, // does somebody pay on __@g3b* that gain__?
 ```
 
-Now suppose Kodiak Bakery chooses to elect [ti1] corporate status. Two forms do the job. [e1] [e1b] Form 8832 makes the business [e2] [e2b] a C corporation [e3] filing [e3b] Form 1120. [e4] [e4b] Form 2553 makes an eligible business [e5] [e5b] an S corporation, [e6] and because it also elects corporate classification, [e6b] no Form 8832 is needed. [p2c] When a partnership elects corporate status, regulations treat it as [ti2] two deemed steps. [t1] [t1b] First, the partnership contributes all assets and liabilities to a new corporation for stock. [t2] [t2b] Second, it distributes that stock to its members in liquidation. [t3] Because the members control the corporation, the switch is generally [t3b] tax free under Section 351 and partnership rules. [d2c] From a disregarded LLC to a corporation is [ti3] one deemed step. [u1] The single owner contributes all LLC assets and liabilities [u1b] for stock. [u2] With [u2b] 100% control, [u3] it's generally [u3b] tax free under Section 351. [same] And [s1] when a partnership LLC files Form 2553 for S status, [s2] Form 2553 elects [s2b] corporate classification too, [s3] so it uses [ti4] [s3b] the same tax-free path, [s4] and Nora and Owen [s4b] owe no tax.
+Panda Chairs LLC [m0] has one owner. Her name is Kate, [m1] and she's [m1b] the only one. [m2] The tax rules call an LLC's owner [m2b] a member. [m3] With one member, and no election, the LLC is [m3b] disregarded. [m4] That means that the income tax looks right through it, and it all goes on [m4b] her own tax return. [gn] The shop has done well, and it's gone [g0] up in value. Its assets are worth $300,000. [g1] Their tax basis is [g1b] $120,000. [g2] So there's [g2b] $180,000 of gain in there that nobody has paid tax on, because nobody has sold anything. [g3] Keep an eye on [g3b] that gain. Each time the LLC changes, we'll ask whether somebody has to pay on it now.
 
-## Leaving corporate status triggers double tax (out)
+## The new owner's money goes into the LLC (join)
 
 ```screen
-# Moving __@ti1=yellow out of a corporation__ is costly
+# In 2026, __@j0 Dan comes in__
 [left 38]
-image bills 1:1 w=480
+image section-351-control 1:1 w=500
 [right]
-big @o1 Kodiak Bakery LLC, // taxed as a C corporation
-list plain
-- @o2 Assets fair market value: __@o2b $500,000__
-- @o3 Corporate adjusted basis: __@o3b $200,000__
-- @o4 On January 1, 2031, it elects // __@o4b=yellow* partnership status__
---- @c2p
-# Deemed step: __@ti2=yellow complete liquidation__
-svg h=390
-<trail y="185" stops="l1 190, l2 790, l3 1390" />
-<g data-at="l1"><icon name="receipt" x="190" y="55" size="82" /><text x="190" y="255" text-anchor="middle" font-weight="500" hl="l1b=yellow">1. Liquidate</text><text class="ax" x="190" y="303" text-anchor="middle">Assets distributed</text><text class="ax" x="190" y="348" text-anchor="middle">at fair value</text></g>
-<g data-at="l2"><icon name="coins" x="790" y="55" size="82" /><text x="790" y="255" text-anchor="middle" font-weight="500" hl="l2b=yellow*">2. Double tax</text><text class="ax" x="790" y="303" text-anchor="middle">Tax on corporation</text><text class="ax" x="790" y="348" text-anchor="middle">and on members</text></g>
-<g data-at="l3"><icon name="handshake" x="1390" y="55" size="82" /><text x="1390" y="255" text-anchor="middle" font-weight="500" hl="l3b">3. New partnership</text><text class="ax" x="1390" y="303" text-anchor="middle">Members contribute</text><text class="ax" x="1390" y="348" text-anchor="middle">assets tax free</text></g>
---- @tax1
-# Tax 1: the corporation pays __@ti3 on $300,000__
-bridge h=420 $
-- @b1 (start) Fair market value | ((@b1b=black 500000))
-- @b2 Adjusted basis | ((@b2b=black -200000))
-- @b3 (total) Corporate gain | ((@b3b 300000))
-eq @b4 $300,000 × 21% | @b5 = ((@b5b* $63,000))
-text @b6 Reported on its __@b6b* final Form 1120__
---- @tax2
-# Tax 2: the members pay __@ti4 on their gain__
-table Nora and Owen combined | Amount
-- @m1 Net value after $63,000 tax | __@m1b $437,000__
-- @m2 Combined stock basis | __@m2b (137,000)__
-- (total) @m3 Members' taxable gain | ((@m3b* $300,000))
---- @c2d
-# Corporation to disregarded works __@ti5 the same way__
+big @j1 He puts __@j1b $75,000__ // into the LLC
+eq @j2 $300,000 | @j3 + $75,000 | @j4 = $375,000
+eq @j5 $75,000 ÷ $375,000 | @j6 = ((@j6+0.3=black 20%))
+--- @pt
+# With two members, it __@p0 becomes a partnership__
+timeline pad=0 0..12
+- year gray 0..12 2026
+- @p1 7 ^ w=320 __@p1b August 1__ ;; Dan comes in
+- @p2 span gray 0..7 On Kate's own return
+- @p3 span green 7..12 On Form 1065
+text @p4 It changes __@p4b by itself__, and no form is needed
+--- @as
+# The law treats it as if __@s0 both put something in__
+buckets h=210
+- @s1 ![shop] __@s1+0.3 Kate__
+  - @s2 Puts in all of the shop's assets
+  - @s3 Her outside basis: __@s3b $120,000__
+- @s4 ![cash] __@s4+0.3 Dan__
+  - @s5 Puts in the cash
+  - @s6 His outside basis: __@s6b $75,000__
+--- @nt
+# So is __@n0 that gain__ taxed now?
 [left 38]
-image safe 1:1 w=480
+image chair-factory 1:1 w=480
 [right]
-big @u1 Single-member corporate LLC // elects __@u1b disregarded status__
+big @n1 No. Putting property // into a partnership // is generally __@n1b* not taxed__
 list plain
-- @u2 Treated as __@u2b=yellow* complete liquidation__ // to the sole member
-- @u3 Taxable at both levels when // the member is __@u3b=yellow an individual__
+- @n2 The assets keep __@n2b the same basis__
+- @n3 So the $180,000 __@n3b is still there__
 ```
 
-Moving into corporate status is easy. [ti1] Moving out of a corporation is expensive. [o1] Suppose Kodiak Bakery LLC has been a C corporation for five years. [o2] Its assets are worth [o2b] $500,000, [o3] with a basis of [o3b] $200,000. [o4] On January 1, 2031, it elects [o4b] partnership status on Form 8832. [c2p] Watch the deemed steps. [l1] [l1b] First, the corporation distributes every asset and liability in [ti2] complete liquidation. [l2] That triggers [l2b] double tax at both the corporate and member levels. [l3] Then Nora and Owen contribute those assets to [l3b] a new partnership, tax free. [tax1] First, the corporate tax: [b1] [b1b] $500,000 fair value minus [b2] [b2b] $200,000 basis leaves [b3] [ti3] [b3b] $300,000 of gain. [b4] At 21%, [b5] that's [b5b] $63,000 of tax [b6] on its [b6b] final Form 1120. [tax2] Second, the members' tax. [m1] After that $63,000 tax, Nora and Owen receive [m1b] $437,000 of net value. [m2] Minus their [m2b] $137,000 combined stock basis, [m3] they recognize [ti4] [m3b] $300,000 of gain, too. [c2d] Moving from corporation to disregarded works [ti5] the same way. [u1] When a single-member corporate LLC elects [u1b] disregarded status, [u2] it's treated as a [u2b] complete liquidation to its sole owner, [u3] taxable at both levels if the owner is [u3b] an individual.
+In 2026, [j0] Dan comes in. [j1] He puts [j1b] $75,000 of cash into the LLC. [j2] The shop was worth $300,000, [j3] and his cash makes it [j4] $375,000. [j5] He put in $75,000 of that, [j6] so he owns 20%. [pt] Now there are two members. So the LLC [p0] becomes a partnership, [p1] on the day that he comes in, [p1b] August 1. [p2] The first seven months stay on Kate's own return. [p3] The last five go on Form 1065, which is a partnership's return. [p4] All of that happens [p4b] by itself. They don't need to file an election. [as] And what does the law treat them as doing? It's as if [s0] they both put something into a new partnership. [s1] Kate [s2] puts in all of the shop's assets. [s3] So her outside basis, which is her basis in the partnership itself, is [s3b] $120,000. [s4] Dan [s5] puts in the cash, [s6] and his outside basis is [s6b] $75,000. [nt] So is [n0] that gain taxed now? [n1] No. When you put property into a partnership, there's generally [n1b] no tax. [n2] The assets just keep [n2b] the same basis, [n3] so the $180,000 [n3b] is still there, waiting.
 
-## The 60-month lock-in rule (wait)
+## The new owner's money goes to Kate (buy)
 
 ```screen
-# One change starts __@ti1* a 60-month wait__
+# What if Dan __@b0 pays Kate instead__?
+[left 38]
+image handover 1:1 w=480
+[right]
+big @b1 He buys 20% of the LLC // __@b1b from her__
+eq @b2 $300,000 × 20% | @b3 = ((@b3+0.3=black $60,000))
+list plain
+- @b4 It is as if she sold him // __@b4b* 20% of each asset__
+--- @kg
+# Now Kate __@k0=yellow has a taxable gain__
+table Kate sells 20% of each asset | Amount
+- @k1 What Dan pays her | ((@k1b=black $60,000))
+- @k2 Basis: 20% of $120,000 | ((@k2b=black (24,000)))
+- (total) @k3 Kate's gain | ((@k3b $36,000))
+text @k4 The kind of gain __@k4b depends on each asset__
+--- @cp
+# The same 20%, and __@c0 a different tax__
+buckets h=210
+- @c1 ![shop] __@c1+0.3 The money goes to the LLC__
+  - @c1a Kate's gain: __@c1a* $0__
+- @c2 ![shopkeeper] __@c2+0.3 The money goes to Kate__
+  - @c2a Kate's gain: __@c2a=yellow* $36,000__
+text @c4 So ask __@c4b* who gets the money__
+--- @ob
+# Their __@ob0 outside basis__ is different, too
+table | Money to the LLC | Money to Kate
+- @ob1 Kate's outside basis | $120,000 | @ob2 ((@ob2+0.3=black $96,000))
+- @ob3 Dan's outside basis | 75,000 | @ob4 ((@ob4+0.3=black 60,000))
+text @ob5 She kept __@ob5b 80%__ of her $120,000
+```
+
+But what if Dan [b0] pays Kate instead? [b1] He buys 20% of the LLC [b1b] from her. [b2] The shop is worth $300,000, so 20% of it [b3] is $60,000. [b4] Now the law acts as if Kate sold him [b4b] 20% of each asset in the shop. Then they both put their shares into a partnership. [kg] And a sale is taxed, so [k0] Kate has a gain. [k1] She gets [k1b] $60,000. [k2] Her basis in what she sold is 20% of $120,000, or [k2b] $24,000. [k3] So her gain is [k3b] $36,000. [k4] What kind of gain it is [k4b] depends on each asset, as in any sale of a business. [cp] You can see that it's the same 20%, [c0] and a different tax. [c1] When the money goes to the LLC, [c1a] Kate has no gain. [c2] When it goes to her, [c2a] she has $36,000. [c4] So when a new owner comes in, first ask [c4b] who gets the money. [ob] And their [ob0] outside basis is different, too. [ob1] With no sale, Kate's is $120,000. [ob2] After a sale, it's $96,000, [ob5] because she kept [ob5b] only 80% of the shop. [ob3] Dan's is whatever he paid. That's $75,000 one way, [ob4] and $60,000 the other.
+
+## When one owner is left (one)
+
+```screen
+# What if Dan __@o0 leaves again__?
+[left 38]
+image member-moves-out 1:1 w=500
+[right]
+list plain
+- @o1 Say that Kate __@o1b buys him out__
+- @o2 He sold his interest, so // __@o2b he may have a gain or a loss__
+- @o3 And now __@o3b* one member is left__
+--- @fk
+# One member is left. __@f0 What is the LLC now__?
+fork
+- @f1 Has it ever chosen __@f1b to be a corporation__? | @f2 No > It is __@f2b disregarded__ again
+- @f3 (end) Then it __@f3b* stays a corporation__
+small @f4 The number of members changes only an LLC that has made no election
+```
+
+Now, what if Dan [o0] leaves again? [o1] Say that Kate [o1b] buys him out. [o2] He's sold his interest in a partnership, so [o2b] he may have a gain or a loss on it. [o3] And now [o3b] one member is left. [fk] So [f0] what is the LLC now? It takes just one question. [f1] Has it ever chosen [f1b] to be a corporation? [f2] If it hasn't, [f2b] it's disregarded again, from that day, and back on Kate's own return. [f3] But if it has, it [f3b] stays a corporation, even with one member. [f4] The number of members only matters for an LLC that hasn't made an election.
+
+## Becoming a corporation (into)
+
+```screen
+# Say that Dan stays, and the LLC __@i0 makes an election__
+buckets h=210
+- @i1 ![form] __@i1+0.3 Form 8832__
+  - @i2 It becomes __@i2b a C corporation__
+  - @i3 It pays __@i3b its own tax__
+- @i4 ![stamp] __@i4+0.3 Form 2553__
+  - @i5 It becomes __@i5b an S corporation__
+  - @i6 The tax is __@i6b mostly the owners'__
+--- @tw
+# The partnership is treated as if it did __@t0 two things__
+[left 38]
+image shares 1:1 w=480
+[right]
+list numbers
+- @t1 It puts all of its assets and debts // into a new corporation, __@t1b for stock__
+- @t2 It gives that stock // __@t2b to Kate and Dan__, and ends
+--- @fr
+# And __@r0 that $180,000 gain__? Still not taxed
+[left 38]
+image open-gate 1:1 w=480
+[right]
+big @r1 The owners __@r1b control__ the corporation
+list plain
+- @r2 So __@r2b* there is usually no tax__, // under Section 351
+- @r3 One danger: __@r3b=yellow debts above the basis__ // of the assets
+--- @bs
+# The basis __@h0 comes along__
+table After the change | Basis
+- @h1 Kate's stock | ((@h1b=black $120,000))
+- @h2 Dan's stock | ((@h2b=black 75,000))
+- (total) @h3 Together | ((@h3b $195,000))
+--- @sl
+# What if __@sl0 Kate were alone__?
+[left 38]
+image shopkeeper 1:1 w=480
+[right]
+list plain
+- @sl1 There is __@sl1b no partnership__ to close
+- @sl2 She puts the assets in herself, for stock
+- @sl3 That is usually __@sl3b* not taxed__, either
+```
+
+Let's say that Dan stays. And now the LLC [i0] makes an election, to be taxed as a corporation. There are two forms for that. [i1] Form 8832 [i2] makes it [i2b] a C corporation, [i3] which pays [i3b] its own tax. [i4] Form 2553 [i5] makes it [i5b] an S corporation, [i6] where the tax is [i6b] mostly the owners'. That one form is enough. It makes the LLC a corporation, too. [tw] What does the law act as if they did? The partnership is treated as if it did [t0] two things. [t1] First, it puts all of its assets and its debts into a new corporation, [t1b] and gets stock. [t2] Then it hands that stock [t2b] to Kate and Dan, and the partnership ends. [fr] So what about [r0] that gain of $180,000? It's still not taxed. [r1] The owners [r1b] control the new corporation, [r2] so [r2b] there's usually no tax. That's the rule in Section 351. [r3] There's one danger. If the debts are [r3b] more than the basis of the assets, that part is a gain. [bs] And the basis [h0] comes along. [h1] Kate's basis in her stock is [h1b] the same $120,000. [h2] Dan's is [h2b] $75,000. [h3] Together, that's [h3b] $195,000. We'll need that number later. [sl] And what if [sl0] Kate had been alone? [sl1] Then there's [sl1b] no partnership to close. [sl2] She's treated as putting the assets in herself, for all of the stock. [sl3] That's usually [sl3b] not taxed, either.
+
+## When can it change again? (wait)
+
+```screen
+# Can it __@wa0 go back__ whenever it likes?
+[left 38]
+image padlock 1:1 w=480
+[right]
+list plain
+- @wa1 Panda Chairs LLC files __@wa1b Form 8832__
+- @wa2 It is __@wa2b a C corporation__ now
+- @wa3 And it has to __@wa3b=yellow* stay one for a while__
+--- @wb
+# The election starts __@w0 a 60-month wait__
+timeline pad=0 2027..2034
+- @w1 2028 w=400 __@w1b January 1, 2028__ ;; The election takes effect
+- @w2 2030 w=300 __@w2b=yellow 2030__ ;; They change their minds
+- @w3 span gray 2028..2033 60 months
+- @w4 2033 w=400 __@w4b* January 1, 2033__ ;; The soonest new election
+--- @ex
+# Three things __@e0 to know about the wait__
 [left 38]
 image hourglass 1:1 w=480
 [right]
-big @w1 No new election // for __@w1b* 60 months__
 list plain
-- @w2 Triggered by any __@w2b voluntary change__ // in classification
-- @w3 Only __@w3b IRS consent__ can waive the wait
---- @tl
-# Kodiak Bakery LLC's __@ti1b 60-month timeline__
-timeline pad=0 2023.5..2032.5
-- @t0 2024 w=260 2024 ;; Formed as // partnership
-- @t1 2026 w=320 __@t1b Jan 1, 2026__ ;; Elects C corp
-- @t2 span gray 2026..2031 __@t2b* Locked in for 60 months__
-- @t3 2031 w=320 __@t3b Jan 1, 2031__ ;; Earliest // new election
-text @t4 Count from __@t4b* the effective date__, not when members change their minds
---- @init
-# One big exception: __@ti2 formed with an election__
-[left 38]
-image calendar 1:1 w=480
-[right]
-big @i1 Election effective on // __@i1b the day the LLC is formed__
-list plain
-- @i2 That is an initial choice, // __@i2b* not a change__
-- @i3 Does __@i3b* not start the 60 months__
-- @i4 Can still change // __@i4b before five years are up__
---- @trap
-# Watch the __@ti3=yellow exam date trap__
-table C corp elected effective Jan 1, 2026 | Date
-- @p1 Members decide in 2028 to switch back | Wait until __@p1b* Jan 1, 2031__
-- @p2 Wrong: counting 5 years from 2028 | __@p2b=yellow Jan 1, 2033__
-- @p3 Wrong: switching right away in 2029 | __@p3b=yellow Blocked__
+- @e1 An election from __@e1b the LLC's first day__ // does not start it
+- @e2 Neither does __@e2b a new number of members__
+- @e3 The IRS can let it change sooner, // if __@e3b more than half has new owners__
 ```
 
-There's also a timing rule. Once a business changes classification by election, it starts [ti1] a 60-month wait. [w1] It generally can't elect again for [w1b] 60 months. [w2] Any [w2b] voluntary change triggers the clock, [w3] and only [w3b] IRS consent can waive it. [tl] Trace Kodiak Bakery's [ti1b] 60-month timeline. [t0] Formed in 2024 as a default partnership, [t1] it elects C corporation status effective [t1b] January 1, 2026. [t2] It's now [t2b] locked in for 60 months. [t3] The earliest new election date is [t3b] January 1, 2031. [t4] Count from [t4b] the effective date of the earlier election, not when owners change their minds. [init] Catch the exception: [ti2] formed with an election. [i1] An election effective on [i1b] the day the LLC is formed [i2] is an initial choice, [i2b] not a change. [i3] So it does [i3b] not start the 60 months, [i4] and the business can still switch [i4b] before five years are up. [trap] Watch the [ti3] date trap. [p1] If members decide in 2028 to leave their 2026 C election, they wait until [p1b] January 1, 2031. [p2] Don't count five years from 2028 to [p2b] 2033, [p3] and don't switch in 2029, which is [p3b] blocked.
+So say that Panda Chairs [wa1] files [wa1b] Form 8832, [wa2] and it's [wa2b] a C corporation now. Can it [wa0] go back whenever it likes? [wa3] No. It has to [wa3b] stay one for a while. [wb] An election to change starts [w0] a 60-month wait. [w1] Theirs takes effect on [w1b] January 1, 2028. [w2] In [w2b] 2030, they change their minds. [w3] But you count the 60 months from the day the election took effect, not from the day they changed their minds. [w4] So the soonest that a new election can start is [w4b] January 1, 2033. [ex] There are three things [e0] to know about the wait. [e1] An election that takes effect on [e1b] the LLC's very first day doesn't start it, because nothing has changed. [e2] Neither does [e2b] a new number of members, because that isn't an election. [e3] And the IRS can let the LLC change sooner, if [e3b] more than half of it has new owners.
 
-## When an LLC's S election breaks (breaks)
+## Leaving the corporation (out)
 
 ```screen
-# Ineligible members __@ti1=yellow block an LLC's S election__
+# In 2033, it goes back to __@x0 being a partnership__
 [left 38]
-image contract 1:1 w=480
+image closed-office 1:1 w=480
 [right]
-big @k1 Every member must be // __@k1b an eligible owner__
+big @x1 The law acts as if the corporation // __@x1b=yellow closed down__
 list plain
-- @k2 No __@k2b=yellow corporation__ or __@k2c=yellow partnership__
-- @k3 No __@k3b=yellow LLC taxed as one__
-- @k4 No __@k4b=yellow nonresident alien__
---- @cls
-# A __@ti1b=yellow second class of stock__ blocks S status too
+- @x2 It hands over __@x2b everything that it owns__
+- @x3 Kate and Dan put it all // __@x3b into a new partnership__
+- @x4 The first step __@x4b=yellow* is taxed twice__
+--- @t1
+# First, __@y0 the corporation__ is taxed
+table Panda Chairs LLC, in 2033 | Amount
+- @y1 What its assets are worth | ((@y1b=black $700,000))
+- @y2 Their basis | ((@y2b=black (200,000)))
+- (total) @y3 The corporation's gain | ((@y3b $500,000))
+eq @y4 $500,000 | @y5 × 21% | @y6 = ((@y6+0.3 $105,000)) of tax
+--- @t2
+# Then __@z0 Kate and Dan__ are taxed
+bridge h=400 $
+- @z1 (start) The assets | ((@z1b=black 700000))
+- @z2 The // corporation's tax | ((@z2b=black -105000))
+- @z3 Basis of // their stock | ((@z3b=black -195000))
+- @z4 (total) Their gain | ((@z4b 400000))
+--- @cs
+# And __@q0=yellow no money came in__
+[left 38]
+image bills 1:1 w=480
+[right]
+list plain
+- @q1 Nobody __@q1b bought anything__
+- @q2 The tax is __@q2b=yellow due anyway__
+- @q3 The assets start over, // with a basis of __@q3b $700,000__
+--- @sg
+# What if the corporation has __@v0 one member__?
 buckets h=210
-- @s1 ![torn-contract] __@s1b=yellow* Breaks S eligibility__
-  - @s2 __@s2b=yellow Preferred returns__ on profit
-  - @s3 __@s3b=yellow Special allocations__ in the agreement
-- @s4 ![signing] __@s4b* Allowed__
-  - @s5 Different __@s5b* voting rights__ alone
-  - @s6 Same rights to cash and liquidation
---- @lose
-# What if an LLC __@ti2=yellow loses S status later__?
-table On Sept 1, 2027, an S-corp LLC admits a partnership | Result
-- @v1 Does S status end right away? | __@v1b* Yes, on Sept 1, 2027__
-- @v2 Does it revert to a default partnership? | __@v2b=yellow* No__
-- @v3 How is it taxed from Sept 1 on? | __@v3b=yellow* As a C corporation__
---- @why2
-# Why it stays __@ti3=yellow a corporation__
-svg h=380
-<trail y="180" stops="x1 190, x2 790, x3 1390" />
-<g data-at="x1"><icon name="file-pen-line" x="190" y="50" size="82" /><text x="190" y="250" text-anchor="middle" font-weight="500" hl="x1b">Form 2553</text><text class="ax" x="190" y="298" text-anchor="middle">Elects corp and</text><text class="ax" x="190" y="343" text-anchor="middle">S status together</text></g>
-<g data-at="x2"><icon name="user-plus" x="790" y="50" size="82" /><text x="790" y="250" text-anchor="middle" font-weight="500" hl="x2b=yellow">Ineligible owner</text><text class="ax" x="790" y="298" text-anchor="middle">Ends S status</text><text class="ax" x="790" y="343" text-anchor="middle">on that date</text></g>
-<g data-at="x3"><icon name="building-2" x="1390" y="50" size="82" /><text x="1390" y="250" text-anchor="middle" font-weight="500" hl="x3b=yellow*">C corporation</text><text class="ax" x="1390" y="298" text-anchor="middle">Corp election</text><text class="ax" x="1390" y="343" text-anchor="middle">stays in effect</text></g>
+- @v1 ![brown-portrait] __@v1+0.3 A person__
+  - @v2 It is treated as closing down, too
+  - @v3 __@v3b=yellow Taxed twice__
+- @v4 ![office] __@v4+0.3 A corporation__
+  - @v5 It is closing its own subsidiary
+  - @v6 __@v6b Generally no tax__
 ```
 
-One last trap hits S elections. First, ineligible members [ti1] block an LLC's S election upfront. [k1] Every owner must be [k1b] eligible: [k2] no [k2b] corporation or [k2c] partnership, [k3] no [k3b] LLC taxed as one, [k4] and no [k4b] nonresident alien. [cls] Second, check the operating agreement for a [ti1b] second class of stock. [s1] What [s1b] breaks S eligibility? [s2] [s2b] Preferred returns [s3] or [s3b] special allocations that split profits unevenly. [s4] What's [s4b] allowed? [s5] Different [s5b] voting rights alone, [s6] as long as rights to cash and liquidation match. [lose] Now suppose an S-corp LLC admits a partnership on September 1, 2027, and [ti2] loses S status later. [v1] S status ends [v1b] on September 1, 2027. [v2] Does it revert to a partnership? [v2b] No! [v3] From September 1 on, it's taxed [v3b] as a C corporation. [why2] Here's why it [ti3] stays a corporation. [x1] [x1b] Form 2553 elected corporate and S status together. [x2] An [x2b] ineligible owner ends only the S election on that day. [x3] The corporate election stays alive, leaving a [x3b] C corporation.
+In 2033, the wait is over, and it goes back to [x0] being a partnership. This is the expensive one. [x1] The law acts as if the corporation [x1b] closed down. [x2] It hands [x2b] everything that it owns to Kate and Dan. [x3] And they put it all [x3b] into a new partnership. That second step isn't taxed. [x4] But the first one [x4b] is taxed twice. [t1] First, [y0] the corporation is taxed, as if it sold everything. [y1] The shop has grown, and its assets are worth [y1b] $700,000. [y2] Their basis is [y2b] $200,000. [y3] So the gain is [y3b] $500,000. [y4] Take that gain, [y5] times 21%, [y6] and the tax is $105,000. [t2] Then [z0] Kate and Dan are taxed on what they get. [z1] They get assets worth [z1b] $700,000, [z2] less the [z2b] $105,000 of tax. [z3] Then you take away the basis of their stock, which is still [z3b] $195,000. [z4] And that leaves [z4b] $400,000 of gain between them. [cs] So most of the same growth is taxed twice, and [q0] no money came in. [q1] Nobody [q1b] bought anything. [q2] But the tax is [q2b] due anyway. [q3] The one good thing is that the assets start over, with a basis of [q3b] $700,000. [sg] What if the corporation has just [v0] one member? [v1] If that's a person, [v2] it's treated the same way, [v3] and it's [v3b] taxed twice. [v4] But if the one member is another corporation, [v5] it's closing its own subsidiary. [v6] And there's [v6b] generally no tax on that.
 
-## All of it on one screen (recap)
+## When an S election ends (ends)
 
 ```screen
-# How each LLC change is taxed
-recap
-- @r1 :user-plus: Member count changes | Default switches __@r1b* automatically__ that day
-- @r2 :hand-coins: Cash to LLC vs. owner | LLC is __@r2b* tax free__; owner is __@r2c=yellow* a sale__
-- @r3 :lock: Elected corp drops to one | Stays __@r3b* a corporation__, never disregarded
-- @r4 :arrow-right: Into corporate status | Generally __@r4b* tax free__ under Section 351
-- @r5 :flame: Out of corporate status | __@r5b=yellow* Taxable liquidation__ at both levels
-- @r6 :calendar-clock: Lock-in and broken S | __@r6b* 60-month wait__; broken S turns __@r6c=yellow* C corp__
+# What if it had chosen to be __@u0 an S corporation__?
+[left 38]
+image company-handover-deal 1:1 w=480
+[right]
+list plain
+- @u1 It files __@u1b Form 2553__ in place of Form 8832
+- @u2 Then Dan sells his share // __@u2b=yellow to a corporation__
+- @u3 A corporation __@u3b=yellow cannot own__ // part of an S corporation
+--- @en
+# It loses S, but it is __@l0 still a corporation__
+timeline pad=0 2027.5..2032
+- @l1 2028 w=400 __@l1b January 1, 2028__ ;; Form 2553 takes effect
+- @l2 span green 2028..2030.33 S corporation
+- @l3 2030.33 w=420 __@l3b=yellow May 1, 2030__ ;; The new owner comes in
+- @l4 span gray 2030.33..2032 __@l4b* C corporation__
+text @l5 It does __@l5b=yellow not__ go back to being a partnership
 ```
 
-Here's the whole map. [r1] Default classification switches [r1b] automatically when the member count changes. [r2] Paying cash to the LLC is [r2b] tax free; paying the original owner is [r2c] a taxable asset sale. [r3] An elected corporation dropping to one member stays [r3b] a corporation. [r4] Electing into corporate status is generally [r4b] tax free under Section 351. [r5] Leaving corporate status is a [r5b] taxable liquidation at both levels. [r6] Remember the [r6b] 60-month wait after a change, and that a broken S election turns the LLC into a [r6c] C corporation.
+One last change, and it catches people. What if the LLC had chosen to be [u0] an S corporation? [u1] It files [u1b] Form 2553 in place of Form 8832. [u2] And later, Dan sells his share [u2b] to a corporation. [u3] The trouble is that a corporation [u3b] can't own part of an S corporation. So what is the LLC now? [en] It loses the S, but it's [l0] still a corporation. Remember, that form did two things. [l1] From [l1b] January 1, 2028, it made the LLC a corporation, [l2] and an S corporation. [l3] When the new owner comes in, on [l3b] May 1, 2030, only the second one ends. [l4] So from that day, it's [l4b] a C corporation. [l5] It does [l5b] not go back to being a partnership.
+
+## Every change on one screen (recap)
+
+```screen
+# The LLC changes. __@re0 Is anybody taxed__?
+recap
+- @re1 :hand-coins: Money to the LLC | @re1b __@re1b+0.2* No__, both just put something in
+- @re2 :user: Money to the owner | @re2b __@re2b+0.2=yellow* Yes__, she sold part of each asset
+- @re3 :building-2: Into a corporation | @re3b __@re3b+0.2* Usually no__, and then a 60-month wait
+- @re4 :door-open: Out of a corporation | @re4b __@re4b+0.2=yellow* Yes, twice__, as if it closed
+- @re5 :file-x: The S election ends | @re5b It stays __@re5c* a C corporation__
+```
+
+Here are all of the changes on one screen. For each one, ask [re0] if anybody is taxed. [re1] When a new owner's money goes into the LLC, [re1b] no. They both just put something in. [re2] When it goes to the owner, [re2b] yes, because she sold part of each asset. [re3] When the LLC becomes a corporation, [re3b] usually no. But then it has to wait 60 months. [re4] When it leaves the corporation, [re4b] yes, and twice, as if it had closed. [re5] And when an S election ends, [re5b] the LLC stays [re5c] a C corporation.
 
 ## Where to go next (outro)
 
-[links] Whenever a question changes an LLC's members or files an election, trace the deemed transactions first, and the tax answer drops right out. [next] In the next video, we dive straight into S corporations: who can own the stock, what trusts qualify, and how to file Form 2553 on time.
+[links] So whenever an LLC changes, ask what the law treats it as doing. That tells you who pays. [next] In the next video, we'll turn to S corporations, and see who can be one, and how to elect.

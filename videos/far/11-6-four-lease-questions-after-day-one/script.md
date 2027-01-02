@@ -78,7 +78,7 @@ chart h=560 x=0..4 y=0..80000:20000 $ xt="0 Year 1, 1 Year 2, 2 Year 3, 3 Year 4
 - @s4 ring 4,6000
 ```
 
-Start with the conveyor. [a2] On day one, the liability was [a2b] $58,213, [a3] and the rate is [a3b] 6%. [a4] Rent of $20,000 is due every [a4b] January 1. So what does Bear owe [a1] at the end of Year 1? [b0] Look at the dates. [b2] The first payment [b2a] went out on day one, and it's not in that $58,213. Since then, there's been [b2b] a year of interest, and no payment. [b3] The balance sheet is dated December 31. [b4] The next $20,000 is due [b4b] the next morning, [b1] one day too late to count. [t0] So in Year 1, the liability [t1] only went up. [t2] Start with $58,213, [t3] and add [t3b] interest at 6%, which is $3,493. [t4] Bear owes $61,706. [j0] There's one entry, [j1] with no cash in it. [j2] Debit interest expense, because Bear has owed the money for a year. [j3] Credit the liability, because the interest hasn't been paid. [j4] If you got $41,706, you took off [j5] a payment that hasn't happened yet. [x0] That's not all that the conveyor costs, because a finance lease has [x1] two costs. [x2] There's the interest, [x3] and there's amortization. Bear's going to own the conveyor, so that's spread over [x3b] 10 years, at $7,821 each. [x4] Together, that's $11,314. [s0] And here's the liability for the whole lease. [s2] The liability climbs through each year, and [s1] drops every January 1. [s3] At the end, only [s4] $6,000 is left, and that's the price to buy the conveyor.
+Start with the conveyor. [a2] On day one, the liability was [a2b] $58,213, [a3] and the rate is [a3b] 6%. [a4] Rent of $20,000 is due every [a4b] January 1. So what does Bear owe [a1] at the end of Year 1? [b0] Look at the dates. [b2] The first payment [b2a] went out on day one, so the liability doesn't include it. Since then, there's been [b2b] a year of interest, and no payment. [b3] The balance sheet is dated December 31. [b4] The next $20,000 is due [b4b] the next morning, [b1] one day too late to count. [t0] So in Year 1, the liability [t1] only went up. [t2] Start with $58,213, [t3] and add [t3b] interest at 6%, which is $3,493. [t4] Bear owes $61,706. [j0] There's one entry, [j1] with no cash in it. [j2] Debit interest expense, because Bear has owed the money for a year. [j3] Credit the liability, because the interest hasn't been paid. [j4] If you got $41,706, you took off [j5] a payment that hasn't happened yet. [x0] That's not all that the conveyor costs, because a finance lease has [x1] two costs. [x2] There's the interest, [x3] and there's amortization. Bear's going to own the conveyor, so that's spread over [x3b] 10 years, at $7,821 each. [x4] Together, that's $11,314. [s0] And here's the liability for the whole lease. [s2] The liability climbs through each year, and [s1] drops every January 1. [s3] At the end, only [s4] $6,000 is left, and that's the price to buy the conveyor.
 
 ## The forklifts: how much is current? (current)
 
@@ -105,7 +105,7 @@ stack max=60143 What it owes at December 31, Year 1: $60,143
 - @s3 gray 41252 $41,252 ;; __@s3b Noncurrent__
 strip done 2 @s2 $18,891
 --- @w0
-# Two wrong answers __@w1=yellow come close__
+# Two mistakes __@w1=yellow come close__
 table If you got | You used | The mistake
 - @w2 $22,500 | The whole payment | __@w2b=yellow* $3,609 is not owed yet__
 - @w3 $17,822 | The row for Year 1 | __@w3b=yellow* That part is already paid__
@@ -115,13 +115,14 @@ logo microsoft
 [left 38]
 image servers 1:1 w=500
 [right]
-columns h=300 $
+columns h=300 max=9 $
+- (legend) @m0a gray In billions, at June 30, 2026
 - @m2 Payments due // in a year | ((@m2+0.6 7.1))
 - @m3 Current // liability | ((@m3+0.6 4.3))
-small @m2 In billions, for finance leases. Rounded, // from Microsoft's Form 10-K for fiscal 2026
+small @m0a Finance leases only. Rounded, // from Microsoft's Form 10-K for fiscal 2026
 ```
 
-Next, the forklifts. [a2] Without the repairs, the rent is $22,500 [a2b] at the end of each year. [a3] On day one, Bear owed [a3b] $77,965. Add a year of interest, take off the first payment, [a4] and now it owes [a4b] $60,143. [a1] How much of that is current? [t0] To find out, look at [t1] next year. [t2] In Year 1, $17,822 came off the debt. [t3] In Year 2, the interest is lower, [t4] $3,609, because Bear owes less. [t7] Every payment covers [t8] the interest first, [t5] so $18,891 comes off. [t6] That leaves $41,252. [s0] So the current portion is [s1] the principal in the Year 2 payment. [s2] $18,891 is [s2b] current, [s3] and the other $41,252 is [s3b] noncurrent. [w0] Two wrong answers [w1] come close. [w2] $22,500 is the whole payment. But [w2b] $3,609 of it is interest for a year that hasn't started, so Bear doesn't owe it yet. [w3] And $17,822 is from the wrong row. [w3b] That part was paid in Year 1. [m0] Microsoft leases data centers, so it shows this at a much larger scale. At the end of June 2026, its finance leases called for [m2] $7.1 billion of payments in the next year. [m3] But only $4.3 billion of the liability was current. That's [m1] the same kind of gap, and most of it is interest.
+Next, the forklifts. [a2] Without the repairs, the rent is $22,500 [a2b] at the end of each year. [a3] On day one, Bear owed [a3b] $77,965. Add a year of interest, take off the first payment, [a4] and now it owes [a4b] $60,143. [a1] How much of that is current? [t0] To find out, look at [t1] next year. [t2] In Year 1, $17,822 came off the debt. [t3] In Year 2, the interest is lower, [t4] $3,609, because Bear owes less. [t7] Every payment covers [t8] the interest first, [t5] so $18,891 comes off. [t6] That leaves $41,252. [s0] So the current portion is [s1] the principal in the Year 2 payment. [s2] $18,891 is [s2b] current, [s3] and the other $41,252 is [s3b] noncurrent. [w0] Two mistakes [w1] come close. [w2] $22,500 is the whole payment. But [w2b] $3,609 of it is interest for a year that hasn't started, so Bear doesn't owe it yet. [w3] And $17,822 is from the wrong row. [w3b] That part was paid in Year 1. [m0] Microsoft leases data centers, so it shows this at a much larger scale. [m0a] At the end of June 2026, its finance leases called for [m2] $7.1 billion of payments in the next year. [m3] But only $4.3 billion of the liability was current. That's [m1] the same kind of gap, and most of it is interest.
 
 ## The office: six months free (free)
 
@@ -179,7 +180,7 @@ bridge h=410 $
 small @x2 In billions. Rounded, from WeWork's Form 10-K for 2021
 ```
 
-Now the office. [a2] It's an operating lease for [a2b] three years, [a3] at $6,000 [a3b] a month. [a4] But the first six months are [a4b] free, so Bear pays nothing [a1] until July. What does Year 1 cost? [b0] [b2] Take the six free months out of the 36, [b3] and there are 30 payments. [b4] That's $180,000. Then [b1] spread it over all three years, the free months, too. [b5] [b6] The cost is $60,000 a year. [c0] The cost is flat, [c1] and the cash isn't. [c2] In Year 1, Bear pays $36,000, and records $60,000. [c3] In Year 2, [c4] and again in Year 3, it pays $72,000, and still records $60,000. [d0] So after Year 1, the cost is [d1] $24,000 ahead of the cash. That's accrued rent, and it comes off the asset. [d2] If the liability is $135,377, [d3] take away the $24,000, [d4] and the asset is $111,377. [w0] Free rent is common in real leases. [w2] WeWork rented offices, and rented out desks in them. [w3] It said that most of its leases had [w4] free rent periods, [w1] and that shows in its numbers. [x0] [x2] For 2019, it owed $1.87 billion of rent. [x3] Spreading free and rising rent evenly added $0.92 billion. [x4] A part of what landlords paid took off $0.24 billion. [x5] So the cost was $2.55 billion, [x1] well above the rent. So what do you do when the landlord pays you? That's next.
+Now the office. [a2] It's an operating lease for [a2b] three years, [a3] at $6,000 [a3b] a month. [a4] But the first six months are [a4b] free, so Bear pays nothing [a1] until July. What does Year 1 cost? [b0] [b2] Take the six free months out of the 36, [b3] and there are 30 payments. [b4] That's $180,000. Then [b1] spread it over all three years, the free months, too. [b5] [b6] The cost is $60,000 a year. [c0] The cost is flat, [c1] and the cash isn't. [c2] In Year 1, Bear pays $36,000, and records $60,000. [c3] In Year 2, it pays $72,000, and still records $60,000. [c4] And Year 3 is the same. [d0] So after Year 1, the cost is [d1] $24,000 ahead of the cash. That's accrued rent, and it comes off the asset. [d2] If the liability is $135,377, [d3] take away the $24,000, [d4] and the asset is $111,377. [w0] Free rent is common in real leases. [w2] WeWork rented offices, and rented out desks in them. [w3] It said that most of its leases had [w4] free rent periods, [w1] and that shows in its numbers. [x0] [x2] For 2019, it owed $1.87 billion of rent. [x3] Spreading free and rising rent evenly added $0.92 billion. [x4] A part of what landlords paid took off $0.24 billion. [x5] So the cost was $2.55 billion, [x1] well above the rent. So what do you do when the landlord pays you? That's next.
 
 ## When the landlord pays for the walls (allowance)
 
@@ -207,9 +208,10 @@ journal January 1, Year 1
 - @j2 Dr __@j2+0.3 Cash__ | 18,000
 - @j3 Cr __@j3+0.3 Right-of-use asset__ | 18,000
 eq @j4 ($180,000 - $18,000) ÷ 3 years = | @j5 ((@j5+0.4* $54,000))
+text @j6 Without the $18,000, it was __@j6b $60,000__
 ```
 
-[a2] Say that Bear builds new walls in that office, for [a2b] $45,000, [a3] and it [a3b] owns them. [a4] On day one, the landlord gives it [a4b] $18,000 to pay for [a1] part of the cost. The exam calls that a tenant improvement allowance. [b0] It's tempting to put the walls on the books at $27,000, but these are [b1] two assets, with two amounts. [b2] The walls belong to Bear, [b3] so they go on the books at the full $45,000, [b4] and not at $27,000. [b5] The $18,000 belongs to the lease. [b6] It makes the right-of-use asset lower, [b7] so the lease costs less every year. [j0] In other words, it's [j1] a lease incentive. [j2] Debit cash, for what the landlord paid, [j3] and credit the right-of-use asset. [j4] Then the cost of the office is $180,000, less $18,000, over three years. [j5] That's $54,000 a year, in place of $60,000.
+[a2] Say that Bear builds new walls in that office, for [a2b] $45,000, [a3] and it [a3b] owns them. [a4] On day one, the landlord gives it [a4b] $18,000 to pay for [a1] part of the cost. The exam calls that a tenant improvement allowance. [b0] It's tempting to put the walls on the books at $27,000, but these are [b1] two assets, with two amounts. [b2] The walls belong to Bear, [b3] so they go on the books at the full $45,000, [b4] and not at $27,000. [b5] The $18,000 belongs to the lease. [b6] It makes the right-of-use asset lower, [b7] so the lease costs less every year. [j0] In other words, it's [j1] a lease incentive. [j2] Debit cash, for what the landlord paid, [j3] and credit the right-of-use asset. [j4] Then the cost of the office is $180,000, less $18,000, over three years. [j5] That's $54,000 a year. [j6] Without the allowance, it was [j6b] $60,000.
 
 ## The shelves: whose life counts? (shelves)
 
@@ -270,8 +272,8 @@ text @a7 The owner can simply __@a7b let Bear Co. stay__
 --- @b0
 # Then the shelves get __@b1* their whole life__
 columns h=430 $
-- @b2 A separate // landlord | 16000
-- @b3 Common // control | ((@b3+0.6* 9600))
+- @b2 A separate // landlord: 6 years | 16000
+- @b3 Common // control: 10 years | ((@b3+0.6* 9600))
 text @b4 As long as Bear Co. __@b5 keeps using the warehouse__. // If it leaves, the rest is __@b6=yellow* a transfer, not a loss__
 ```
 
@@ -315,4 +317,4 @@ Here's the whole thing. After day one, [z0] check the date first. [r1] Interest 
 
 ## Where to go next (outro)
 
-[links] So when a question gives you a date, draw a short line, and mark what's happened by then. [next] In the next video, we'll work through a simulation about a lease where the rent changes, and then the plan does, too. [date] That one's next.
+[links] So when a question gives you a date, draw a short line, and mark what's happened by then. [next] In the next video, we'll follow one lease for three years. The rent follows an index, and then the company changes its plans. [date] That one's next.

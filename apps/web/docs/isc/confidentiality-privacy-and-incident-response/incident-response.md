@@ -178,7 +178,7 @@ Insurance and incident response are tied together in several ways:
 - **Prompt notice.** Policies require the insured to notify the insurer quickly; late notice can jeopardize coverage, so the response plan should include it.
 - **Limits.** Policies have overall limits and smaller sub-limits for particular costs, which may be far less than an actual incident costs.
 
-**Example:** **Polar Inc.** carries a cyber policy with a \$5 million limit. After ransomware encrypts its accounting systems, the insurer pays for the forensic investigation (\$250,000), business interruption losses (\$800,000), and notification costs (\$150,000). It denies the data recovery claim, however, because Polar Inc. had not kept the offline backups the policy required. Insurance supplements a security program; it does not replace one.
+**Example:** **Polar Inc.** carries a cyber policy with a \$5 million limit. After ransomware encrypts its accounting systems, the insurer pays for the forensic investigation (\$250,000), business interruption losses (\$800,000), and notification costs (\$150,000). It denies the \$400,000 data recovery claim, however, because Polar Inc. had not kept the offline backups the policy required. So of a \$1,600,000 claim, well inside the limit, the insurer pays \$1,200,000 and Polar Inc. pays the rest itself. Insurance supplements a security program; it does not replace one.
 
 <MultipleChoice id="MCQ-ISC-00575">
 
@@ -331,6 +331,14 @@ An incident response plan should be approved by senior management, tested, and u
 | **Executive management** | Receives briefings and makes major decisions, such as shutting down a business system |
 | **Human resources** | Joins when an insider is involved or discipline may follow |
 | **Outside specialists** | Forensic firms, outside counsel, and notification services, often arranged in advance |
+
+A plan has to put a name beside each decision, and a second name for when the first person cannot be reached. The hardest one is often to cut off a system that the business depends on, because it stops the attack and the business together, and it may have to be made before anyone knows how the attacker got in.
+
+<RealExample logos="unitedhealth-group" title="Cut off before anyone knew the way in">
+
+On the morning of February 21, 2024, ransomware locked the systems of Change Healthcare, which handles pharmacy and medical claims across the United States. By the [account that its parent company, UnitedHealth Group, gave the Senate](https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf) that May, with the investigation still going on, criminals had come in nine days earlier with stolen credentials, through a remote access portal that had no multi-factor authentication. On the 21st the company did not yet know the way in. It cut the connection to Change's data centers immediately, to stop the infection from spreading, and said that doing so was "extremely disruptive." Who may make a decision like that is a question to settle before the morning when it is needed.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-ISC-00580">
 
@@ -905,6 +913,39 @@ Polar Inc.'s incident response plan requires every SIEM alert that meets its inc
 The direction of a test decides what it can find. To show that every qualifying event was recorded, the CPA starts from the source population, here the SIEM alerts that met the plan's incident criteria, and traces each to the log. Tracing from the log back to the alerts tests the opposite assertion, that each recorded incident is real. For any alert with no ticket, the CPA asks why, and whether the incident still received the response the plan requires.
 
 </MultipleChoice>
+
+### One Incident, Checked Against the Plan {/* #one-incident-checked-against-the-plan */}
+
+Three habits keep a test like this from going wrong. Settle the severity level first, because it sets the hours for everything else. For each time limit, find out what starts the clock, which is often the declaration of the incident rather than the first alert. And when the plan says hours, count hours from the timestamps, not days from the calendar.
+
+**Example:** **Kodiak Bikes** sells bikes on its website. Its plan rates an incident **critical** when customers' data has been copied out, and **high** when an attacker is inside but nothing has been taken. The hours run from the minute the incident is declared. The team has 3 hours to cut the attacker off from a critical incident, and 10 from a high one; the chief information officer must hear within 1 hour or 4; and the insurer must hear within 48 hours at either level.
+
+On May 6, an attacker copies a file with the details of 6,000 customers at 8:50 a.m. An alert goes off at 9:00, and at 9:30 the team leader declares a high incident. The security manager's summary for the board later says that the server was cut off in 7.5 hours against a limit of 10, that the insurer was told in two days, and that the team met afterward on time. The CPA puts the plan beside the records instead:
+
+| The Plan Requires | The Records Show | Result |
+|---|---|---|
+| A level that fits the plan's criteria | Rated high at 9:30, though the log already showed the copied file | Not met: it was critical |
+| The chief information officer told within 1 hour | Told at 10:15, 45 minutes after the declaration | Met |
+| The attacker cut off within 3 hours | Server disconnected at 5:00 p.m., after 7.5 hours | Not met: 4.5 hours late |
+| Another channel if email is not safe | Attacker seen in the company's email at 10:40, and the team moved to phones at 2:00 p.m. | Not met for 3 hours and 20 minutes |
+| Evidence kept, memory first | Network cable pulled with the power on, memory copied, disk imaged and hashed, no gap in the custody form | Met |
+| The insurer told within 48 hours | Told on May 8 at 3:30 p.m., after 54 hours | Not met: 6 hours late |
+| A review within 21 days of closing, with its lessons put into the plan | Closed on May 20 and reviewed on June 5, after 16 days; the plan was last changed in January | Review met, update not |
+
+```drawing
+id: FIG-ISC-00812
+# The server was cut off 4.5 hours late
+text: Kodiak Bikes' server on May 6. The incident was declared at 9:30 a.m. A critical incident allows 3 hours, until 12:30 p.m. The server was cut off at 5:00 p.m., 4.5 hours late. The summary measured it against the 10 hours of a high incident, which would have run until 7:30 p.m.
+slide: isc/10.9/hours/3
+timeline 9..20 pad=150
+- 9.5 9:30 a.m. ;; Declared
+- 12.5 ^ 12:30 p.m. ;; __The limit__: 3 hours
+- 17 5:00 p.m. ;; Cut off
+- 19.5 ^ 7:30 p.m. ;; 10 hours, // the wrong limit
+- span green 12.5..17 4.5 hours late
+```
+
+The plan was clear about the level, the server, the insurer, and the update, and the team did not follow it, so those are **operating deviations**. The email is different. The plan said to leave it when it was not safe, and the team was slow to, which is a deviation too. But the plan never said who decides, and everybody waited for somebody else. That gap is a **design deficiency**: the next team could follow the plan to the letter and lose the same hours. The two call for different fixes. For a deviation, the company finds out why and practices. For the gap, it writes in a name, and a second name.
 
 ### When No Incident Occurred {/* #when-no-incident-occurred */}
 

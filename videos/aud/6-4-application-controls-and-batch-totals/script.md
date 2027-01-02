@@ -88,14 +88,15 @@ text @n4 The digits __@n4+0.3=yellow do not fit__, so the program says no
 svg h=530
 <picture name="smallcar" x="170" y="300" width="330" height="290" />
 <g data-at="vin"><text x="400" y="130">Vehicle identification number</text><text x="400" y="190">(VIN)</text></g>
-<text x="400" y="270" data-at="nin" hl="nin+0.7*">The ninth character is a check digit</text>
+<text x="400" y="250" data-at="nin" hl="nin+0.7*">The ninth character is a check digit</text>
+<text x="400" y="310" data-at="vwr">It shows when one is typed wrong</text>
 <rect x="0" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="90" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="180" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="270" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="360" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="450" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="540" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="630" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="720" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="810" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="900" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="990" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="1080" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="1170" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="1260" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="1350" y="350" width="76" height="104" rx="8" fill="var(--track)" /><rect x="1440" y="350" width="76" height="104" rx="8" fill="var(--track)" />
 <rect data-at="nin" data-hide="1" data-fx="fade" x="720" y="350" width="76" height="104" rx="8" fill="var(--green)" />
 <text class="ax" x="38" y="504" text-anchor="middle">1</text><text class="ax" x="758" y="504" text-anchor="middle">9</text><text class="ax" x="1478" y="504" text-anchor="middle">17</text>
 small 49 CFR 565.15
 ```
 
-Here's the company that we'll use. Panda Records [sel] sells vinyl records, and it [pr1] bills hundreds of music shops. [bil] A clerk types each invoice into the billing program. [frm] And the program checks each box on the form. Say that the clerk types [v1] customer 999. There's no such customer, so [v2] a validity check stops it. It only takes a number that's [v3] on the list. [l1] The amount is $91,000. [l2] A limit check, or a range check, asks if that's [l3] a reasonable amount for a box of records. [k1] And there's no due date. [k2] A completeness check won't go on while [k3] anything's missing. [hard] Now a harder one. Two digits [trd] trade places. [sw] Customer 264 bought the records, and the clerk types [sw2] 246. Does the validity check catch it? [nov] No, because 246 is a real customer. So the wrong shop [bill] gets the bill. What catches that is [cd] a check digit. It's an extra digit at the end of the number, and it's worked out from the others. Here's a simple way. [m1] Multiply the digits by 1, 2, and 3, [m2] and add them up. That's 26. [m3] It ends in 6, so 6 is the extra digit. [n1] Swap two of them, and you get 28, so the extra digit should be [n2] 8. But the clerk typed [n3] the 6 from the invoice. [n4] It doesn't fit, so the program says no. [vin] Every new car in the United States has one of these. [nin] It's the ninth character of the {VIN|vin}, the vehicle identification number.
+Here's the company that we'll use. Panda Records [sel] sells vinyl records, and it [pr1] bills hundreds of music shops. [bil] A clerk types each invoice into the billing program. [frm] And the program checks each box on the form. Say that the clerk types [v1] customer 999. There's no such customer, so [v2] a validity check stops it. It only takes a number that's [v3] on the list. [l1] The amount is $91,000. [l2] A limit check, or a range check, asks if that's [l3] a reasonable amount for a box of records. [k1] And there's no due date. [k2] A completeness check won't go on while [k3] anything's missing. [hard] Now a harder one. Two digits [trd] trade places. [sw] Customer 264 bought the records, and the clerk types [sw2] 246. Does the validity check catch it? [nov] No, because 246 is a real customer. So the wrong shop [bill] gets the bill. What catches that is [cd] a check digit. It's an extra digit at the end of the number, and it's worked out from the others. Here's a simple way. [m1] Multiply the digits by 1, 2, and 3, [m2] and add them up. That's 26. [m3] It ends in 6, so 6 is the extra digit. [n1] Swap two of them, and you get 28, so the extra digit should be [n2] 8. But the clerk typed [n3] the 6 from the invoice. [n4] It doesn't fit, so the program says no. [vin] Every new car in the United States has one of these. [nin] It's the ninth character of the {VIN|vin}, the vehicle identification number. So a computer can usually tell [vwr] when one character is typed wrong.
 
 ## Add it up before you type (paper)
 
@@ -149,13 +150,14 @@ Panda's customer numbers don't have a check digit. So it needs another way, and 
 
 ```screen
 # One: an invoice __@lost+0.5=yellow gets lost__
-[left 38]
-image lost-invoice 1:1 w=500
+[left 32]
+image lost-invoice 1:1 w=420
+text @lost Invoice 4103
 [right]
-table | On paper | Typed
-- @a1 Record count | 5 | ((@a1+0.6 4))
-- @a2 Dollar total | $4,000 | ((@a2+0.6 $3,520))
-- @a3 Hash total | 1,320 | ((@a3+0.7 1,178))
+table | Paper | Typed | Off by
+- @a1 Record count | 5 | ((@a1+0.6 4)) | 1
+- @a2 Dollar total | $4,000 | $3,520 | ((@a2+0.8 $480))
+- @a3 Hash total | 1,320 | 1,178 | ((@a3b 142))
 text @all __@all+0.3* All three__ see it
 --- @bad
 # Two: __@bad+1.9=yellow $910 becomes $190__
@@ -182,7 +184,7 @@ text @only Only __@only+0.2* the dollar total__ sees it
 # Now __@trap+0.2=yellow be careful__
 eq $4,000 - $3,280 = ((@sh $720))
 cards h=230
-- @look ![invoice] Invoice 4105 is // __@look+0.9 for $720__, too ;; So it looks like a lost one
+- @look ![invoice] Invoice 4105 is // __@look+0.9 for $720__, too ;; __@lk2=yellow So it looks like a lost one__
 - @nol ![calculator-tape] But the count is 5 ;; __@nol+1* Nothing is lost__
 - @wam ![typing] So look for // __@wam+0.6* a wrong amount__ ;; $910, typed as $190
 --- @swap
@@ -214,20 +216,20 @@ table | A lost invoice | A wrong amount | A wrong customer
 - Hash total | @g1 Yes | No | @g3 __@g3+0.4* Yes__
 ```
 
-Now let's break it, three times. [lost] First, invoice 4103 falls behind the desk, and nobody types it. [a1] The count is 4. [a2] The dollars are $480 short. [a3] And the hash total is off, because customer 142 isn't in it. [all] So all three of them see a lost invoice. [bad] Second mistake. They're all typed in, but on one of them, $910 becomes $190. [b1] The count is still 5. [b3] The hash total is still 1,320, because nobody touched a customer number. [b2] Only the dollar total is wrong. [only] It's the only one that sees it. [trap] Now be careful. It's short by [sh] $720, and that's exactly [look] what invoice 4105 is for. You might go looking for a lost invoice. But the count already told you that [nol] nothing's lost. [wam] So look for a wrong amount. [swap] Third mistake. Customer 264 becomes 246. [c1] The count is right. [c2] The dollars are right, to the penny. [c3] But the hash total is 1,302. [c4] So the total that means nothing is the only one that noticed. [which] When you get one of these on the exam, ask what changed. [g1] If a whole invoice is missing, any of them will show it. [g2] If it's an amount, you need the dollar total. [g3] And if it's an ID number, you need the hash total.
+Now let's break it, three times. [lost] First, invoice 4103 falls behind the desk, and nobody types it. [a1] The count is 4. [a2] The dollars are $480 short. [a3] And the hash total is off by [a3b] 142, because customer 142 isn't in it. [all] So all three of them see a lost invoice. [bad] Second mistake. They're all typed in, but on one of them, $910 becomes $190. [b1] The count is still 5. [b3] The hash total is still 1,320, because nobody touched a customer number. [b2] Only the dollar total is wrong. [only] It's the only one that sees it. [trap] Now be careful. It's short by [sh] $720, and that's exactly [look] what invoice 4105 is for. So you [lk2] might go looking for a lost invoice. But the count already told you that [nol] nothing's lost. [wam] So look for a wrong amount. [swap] Third mistake. Customer 264 becomes 246. [c1] The count is right. [c2] The dollars are right, to the penny. [c3] But the hash total is 1,302. [c4] So the total that means nothing is the only one that noticed. [which] When you get one of these on the exam, ask what changed. [g1] If a whole invoice is missing, any of them will show it. [g2] If it's an amount, you need the dollar total. [g3] And if it's an ID number, you need the hash total.
 
 ## Can you fool a hash total? (trick)
 
 ```screen
 # Two mistakes can __@f3+0.4=yellow cancel out__
-[left 58]
-table Customer number | On paper | Typed
-- @f1 First shop | 218 | __@f1+1.8=yellow* 228__
-- @f2 Second shop | 305 | __@f2+1.2=yellow* 295__
-- @f3 (total) Both together | 523 | ((@f3+1 523))
+[left 62]
+table Customer | Paper | Typed | Off by
+- @f1 First shop | 218 | __@f1+1.8=yellow* 228__ | __@f1b 10__
+- @f2 Second shop | 305 | __@f2+1.2=yellow* 295__ | __@f2b -10__
+- @f3 (total) Both | 523 | ((@f3+1 523)) | 0
 [right]
-note @rare It is rare ;; They have to __@rare+1.3 match exactly__
-note @prv But it can happen ;; So a hash total __@prv+1.2=yellow* does not prove__ // that there are no errors
+note @rare It is rare ;; They must __@rare+1.3 match exactly__
+note @prv But it can happen ;; So a hash total __@prv2=yellow* does not prove__ // that there are no errors
 --- @dd
 # __@dd+1.4 Direct deposits__ carry all three
 [left 30]
@@ -241,7 +243,7 @@ text @pay If you are paid this way, __@pay+0.9 your pay has been through it__
 small Nacha, ACH file details
 ```
 
-Can all three match when the batch is still wrong? Yes. [f1] Say that customer 218 was typed as 228. That's 10 too many. [f2] And 305 was typed as 295, which is 10 too few. [f3] The two mistakes cancel out, and the total doesn't move. [rare] That's rare, because they have to match exactly. [prv] But it means that a hash total doesn't prove that there are no errors. And this isn't only an exam idea. [dd] In the United States, each batch of direct deposits ends with [e1] a count, [e2] the dollars, [e3] and an "entry hash," which is all the banks' routing numbers added up. If that's how [pay] you get paid, your pay has been through it.
+Can all three match when the batch is still wrong? Yes. [f1] Say that customer 218 was typed as 228. That's [f1b] 10 too many. [f2] And 305 was typed as 295, which is [f2b] 10 too few. [f3] The two mistakes cancel out, and the total doesn't move. [rare] That's rare, because they have to match exactly. [prv] But it can happen, so a hash total [prv2] doesn't prove that there are no errors. [dd] And this isn't only an exam idea. In the United States, each batch of direct deposits ends with [e1] a count, [e2] the dollars, [e3] and an "entry hash," which is all the banks' routing numbers added up. If that's how [pay] you get paid, your pay has been through it.
 
 ## After it is typed in (inside)
 
@@ -290,6 +292,7 @@ buckets h=210
 - @man ![audit] A person
   - @tired __@tired+0.2=yellow Gets tired__, and makes mistakes
   - @judg Can __@judg+0.6* judge something unusual__
+  - @cntr Like __@cntr+0.5 a new kind of contract__
 --- @once
 # An automated control can be __@once+1.4 tested once__
 timeline 0..12
@@ -308,14 +311,14 @@ list plain
 - @ipe So the auditor tests that the list is // __@ipe+1.2* complete and accurate__, too
 ```
 
-So why not let the computer do all of it? Because [each1] each one is good at something else. [auto] A program does things [same] the same way, every time, [vol] and 200,000 invoices are no problem. But [prog] it only knows what it was told to look for. [man] A person [tired] gets tired, and makes more mistakes as the pile grows. But a person can [judg] judge something unusual, like a contract that nobody's seen before. That changes the auditor's work, too. [once] Because an automated control does the same thing each time, the auditor can [t1x] test it once, and rely on it for [yr] the whole year. But only if [gitc] the general {IT|I T} controls show that [nob] nobody changed the program, or got around the control. [ifn] If those are weak, once is not enough. [rep] And a manual control often needs the computer, anyway. Say that [age] a manager reads a list of late customers every month. [lft] If the list leaves some out, the manager can't see that. [ipe] So the auditor tests that the list is complete and accurate, too.
+So why not let the computer do all of it? Because [each1] each one is good at something else. [auto] A program does things [same] the same way, every time, [vol] and 200,000 invoices are no problem. But [prog] it only knows what it was told to look for. [man] A person [tired] gets tired, and makes more mistakes as the pile grows. But a person can [judg] judge something unusual, [cntr] like a contract that nobody's seen before. [once] That changes the auditor's work, too. Because an automated control does the same thing each time, the auditor can [t1x] test it once, and rely on it for [yr] the whole year. But only if [gitc] the general {IT|I T} controls show that [nob] nobody changed the program, or got around the control. [ifn] If those are weak, once is not enough. [rep] And a manual control often needs the computer, anyway. Say that [age] a manager reads a list of late customers every month. [lft] If the list leaves some out, the manager can't see that. [ipe] So the auditor tests that the list is complete and accurate, too.
 
 ## The auditor's own file (file)
 
 ```screen
 # Is the file __@fsm the same as the system__?
 [left 62]
-table The year's sales | System | File
+table All sales | System | File
 - @u1 Invoices | 8,140 | __@u1+0.7 8,140__
 - @u2 Dollar total | $3,104,250 | __@u2+0.6 $3,104,250__
 - @u3 Hash total | 2,214,806 | ((@u3+1 2,214,752))

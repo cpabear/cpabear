@@ -20,7 +20,9 @@ In 2025, before the 2027 blueprint, about 63% of the REG exams taken were passed
 
 The REG exam is **4 hours** long and contains **72 multiple-choice questions (MCQs)** and **8 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 36 MCQs each, then three of simulations (2, 3, and 3 TBSs). REG is one of three Core sections, alongside AUD (Auditing and Attestation) and FAR (Financial Accounting and Reporting); every candidate passes all three, plus one Discipline section.
 
-Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule.
+You work through the testlets in order. Once you submit one, you cannot go back to it, so check your answers before you move on. After the third testlet, you can take a 15-minute break that stops the clock. Any other break between testlets comes out of your four hours ([AICPA exam FAQ](https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam)). The passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
+
+Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes July 12, 2027. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule. For example, a REG exam taken July 12 to September 30, 2027, has a target score release date of October 19, 2027. Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
 
@@ -207,5 +209,6 @@ REG rewards a structured plan because its two halves, law and tax, use different
    - Civil fraud penalty: **75%** of the underpayment
 5. **Connect the topics.** Entity formation connects to basis, and basis connects to gain, loss, and depreciation. A client's choice of entity affects everything from self-employment tax to how losses can be used.
 6. **Focus on why.** Tax law changes, but the exam rewards understanding why a rule exists. When you know the purpose, the details are easier to remember.
+7. **Practice with a clock.** At 90 seconds a question and 18 minutes a simulation, the pace of this site's practice clock, the 72 questions take 108 minutes and the 8 simulations take 144. That is 252 minutes, and you have 240. At 75 seconds a question, the questions take 90 minutes, which leaves you 6 to spare.
 
 Ready to begin? Select a topic area from the sidebar.

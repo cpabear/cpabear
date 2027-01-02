@@ -1,251 +1,322 @@
 ---
 number: 10.10
 title: Walk through // a privacy process
-subtitle: From privacy notice to vendor erasure, one record at a time
+subtitle: One gym member's details, from the day she signs up
 bear: textbook
 voice: Wren
 spoken: shine
-strip: Collect & consent | Use & keep | Access & share | Check & fix
-links: Confidentiality and Privacy: the chapter, practice questions, and a simulation
+strip: Sign up | Use and keep | See and share | Check and fix
+links: Confidentiality and Privacy: the chapter, its practice questions, and a simulation
 ---
 
-## What a privacy walkthrough checks (hook)
+## Nora said no (hook)
 
 ```screen
-# __@ti1 Encryption__ does not make a company private
-[left 38]
-image two-key-encryption 4:3 w=480
+# A privacy __@ti0* walkthrough__
+[left 40]
+image follow-one-case 1:1 w=500
 [right]
-big Confidentiality vs. privacy
+big @a1 Follow __@a1b one person's details__ // through a company
 list plain
-- @conf __@c1* Confidentiality (C1)__: // who is allowed to see sensitive data
-- @priv __@p1* AICPA Privacy (P1 to P8)__: // how personal data is __@p2 collected, used, and shared__
-- @law Guided by __@pn privacy notices__, // __@gdpr GDPR__, and __@hipaa HIPAA__
---- @bear
-# Bear Co. __@ti2 kept emails safe__, and still failed
-[left 38]
-image policy-office 1:1 w=460
+- @a2 At each step, is it doing __@a2b what it promised__?
+--- @pf
+# __@ti1 Polar Fitness__ has a new member
+[left 42]
+image gym-training 1:1 w=500
 [right]
-big @bco Bear Co.'s checkout page
 list plain
-- @said Notice promised: __@ord "order confirmations only"__
-- @enc Database stayed __@enc2 encrypted__, // open only to __@enc3 authorized staff__
-- @mkt Marketing sent __@prom=yellow* partner promotions__ anyway
-- @ver __@ver2=yellow* Privacy failure__, not confidentiality
+- @n1 Nora signs up __@n1b in February__
+- @n2 May we send you offers? __@n2b* No__
+- @n3 In March, she gets __@n3b=yellow* a text about a sale__
+--- @wh
+# Did somebody __@ti2 break in__?
+[left 40]
+image padlock 1:1 w=460
+[right]
+list plain
+- @w1 No. Her details are __@w1b locked away__
+- @w2 The gym just used them // for something that __@w2b=yellow* she said no to__
+big @w3 Locked up isn't the same as __@w3b* private__
 ```
 
-A privacy walkthrough checks whether an organization actually keeps the promises it makes to the people its data describes. [conf] [ti1] Encryption and access controls answer [c1] confidentiality, the C1 criteria: who is allowed to see sensitive business or personal information. [priv] [p1] Privacy, the AICPA Trust Services Criteria P1 through P8, governs how personal information about customers, employees, or patients is [p2] collected, used, kept, shared, and destroyed, [law] under the company's [pn] privacy notice and laws like [gdpr] GDPR and [hipaa] HIPAA. [bear] Look how easy it is to confuse the two. [bco] On Bear Co.'s checkout page, [said] the privacy notice tells customers their email addresses will be used for [ord] order confirmations only. [enc] Bear Co. [ti2] kept those emails safe in an [enc2] encrypted database open only to [enc3] authorized staff. [mkt] Later, Bear's marketing team pulls those emails to send [prom] partner promotions. Nobody broke in, and no data leaked. [ver] Yet Bear still failed: it committed a [ver2] privacy failure, because it used personal data for an unstated purpose without consent. Reading a clean policy online would never catch that. [title] In this video, we'll map [map] all eight privacy criteria, then walk one customer record through Bear Co., checking [consent] consent logs and opt-outs, [lifecycle] retention and legal holds, [access] erasure tickets, [vendors] third-party contracts, [quality] quality and monitoring, and [findings] how to classify every gap you find.
+Companies make promises about the details that people give them. [ti0] A privacy walkthrough checks those promises. [a1] You take [a1b] one person's details, and you follow them through the company. [a2] And at each step you ask, is it doing [a2b] what it promised? So here's [pf] a gym, called [ti1] Polar Fitness, and a new member. [n1] Nora signs up [n1b] in February. The form asks if the gym may send her offers, [n2] and she says [n2b] no. [n3] In March, she gets [n3b] a text about a sale. [wh] Did somebody [ti2] break in? [w1] No. Her details are [w1b] locked away, just as they should be. [w2] The gym just used them for something that [w2b] she said no to. [w3] So locking up somebody's details isn't the same as [w3b] respecting their privacy. [title] In this video, we'll see [method] how a walkthrough works. Then we'll follow Nora's details, from [join text] the form and the text message, through [keep ask share] keeping them, showing them to her, and sharing them. And at the end, we'll [watch areas sort] sort out what went wrong.
 
-## The eight privacy criteria (map)
+## Read, pick, follow, compare (method)
 
 ```screen
-# __@ti1 Eight groups__ follow a record across its life
-table AICPA privacy group | What the company must do
-- @g1 __@g1a P1 Notice & P2 Consent__ | Tell people the rules; __@g1b get choices first__
-- @g2 __@g2a P3 Collection & P4 Use__ | Collect only what is needed; __@g2b dispose on schedule__
-- @g3 __@g3a P5 Access & P6 Disclosure__ | Let people see or fix data; __@g3b guard sharing & breaches__
-- @g4 __@g4a P7 Quality & P8 Monitoring__ | Keep records accurate; __@g4b audit & handle complaints__
---- @how
-# How an auditor runs __@ti2 a privacy walkthrough__
-cards h=200
-- @s1 ![law-books] __@s1a Read the policy__ ;; Notice, schedule, // and contracts
-- @s2 ![audit] __@s2a Trace one record__ ;; Through real staff // and live systems
-- @s3 ![checklist] __@s3a Compare evidence__ ;; Observed steps // against the rule
-text @lim Checks __@lim2* design and implementation__, // not __@lim3=yellow operating effectiveness all year__
+# Four steps, __@ti1 and one case__
+cards h=230
+- @m1 ![plan-booklet-readers] 1. Read ;; __@m1b The written policy__
+- @m2 ![customer-cards] 2. Pick ;; __@m2b One real member__
+- @m3 ![follow-one-case] 3. Follow ;; __@m3b Watch, ask__, // and look at records
+- @m4 ![policy-and-practice-side-by-side] 4. Compare ;; What they do, // and __@m4b* what it says__
+--- @pc
+# What to compare it with: __@ti2 eight criteria__
+[left 42]
+image notes 1:1 w=460
+[right]
+big @pc1 The AICPA's __@pc2* privacy criteria__
+list plain
+- @pc3 They go from __@pc3b P1 to P8__
+- @pc4 In order, from __@pc4b collecting to checking__
+- @pc5 We'll __@pc5b meet them one by one__
 ```
 
-Before inspecting a single screen, see the whole map. [ti1] The AICPA Privacy Criteria form eight groups, P1 through P8, following a customer record across its whole life. [g1] First, [g1a] P1 is notice and P2 is choice and consent: state your practices up front and [g1b] get choices before optional uses. [g2] Next, [g2a] P3 is collection and P4 is use, retention, and disposal: collect only what you stated, use it that way, and [g2b] dispose of it on schedule. [g3] Then, [g3a] P5 is access and P6 is disclosure and notification: let people inspect and correct data, and [g3b] guard third-party sharing and breach notices. [g4] Finally, [g4a] P7 is quality and P8 is monitoring and enforcement: keep personal records accurate, [g4b] audit compliance, and answer complaints. [how] How do you run [ti2] a privacy walkthrough? [s1] First, [s1a] read the written policy, notice, retention schedule, and vendor contracts. [s2] Second, [s2a] pick one real customer record and trace it through live systems and staff. [s3] Third, [s3a] compare the observed evidence against the written rule. [lim] Remember one exam limit: a walkthrough confirms [lim2] design and implementation, [lim3] not operating effectiveness all year.
+So how does it work? [ti1] There are four steps. [m1] You read [m1b] the written policy. [m2] You pick [m2b] one real member. [m3] You follow that member's details through the company. You [m3b] watch people do the work, you ask them about it, and you look at the records. [m4] And you compare what they do with [m4b] what the policy says. [pc] You also need to know what a good process looks like. [pc1] For that, there's a list from the AICPA, the accountants' own institute, called [pc2] the privacy criteria. There are [ti2] eight, [pc3] and they go [pc3b] from P1 to P8. [pc4] You don't have to learn them as a list, because they come in order, from [pc4b] collecting somebody's details to checking on yourself. So let's [pc5] just follow Nora, and we'll [pc5b] meet them one by one.
 
-## Notice, choice, and opt-outs (consent)
+## The sign-up form (join)
 
 ```screen
 strip 1
-# __@ti1 P1 and P2__: prove the choice was recorded
-[left 38]
+# P1, __@ti1* notice__: tell people first
+[left 40]
 image form 1:1 w=460
 [right]
-big Bear Co.'s sign-up screen
 list plain
-- @p1 __@p1a* P1 Notice__: linked right beside // the submit button
-- @p2 __@p2a* P2 Choice and consent__: // unchecked box for marketing
-- @ask Walkthrough check: // __@ask2 where is the proof__ Maya agreed?
---- @log
-# Check __@ti2 the consent log__, not the policy
-code Bear Co. consent_log (customer Maya)
-- @l1 user_id: 40812  | notice_ver: v3.2
-- @l2 (hl@l2b) order_updates: true  | marketing_opt_in: false
-- @l3 (hl@l3b) recorded_at: Year 2-01-14 09:12 UTC
-- @l4 (hl@l4b) opt_out_sync: FAILED (marketing_app)
-note @sync Opt-out propagation ;; __@sync2* Trace the flag__ into every downstream marketing tool
---- @prop
-strip done 1 @brk Opt-out missed
-# When __@ti3 an opt-out__ stops at the first database
-[left 38]
-image siem-log-radar 1:1 w=460
+- @j1 What we collect, __@j1b and why__
+- @j2 It is on the form, __@j2b above the button__
+--- @c0
+strip 1
+# P2, __@ti2* choice and consent__: then ask
+[left 40]
+image form 1:1 w=460
 [right]
-big @brk What Bear Co.'s walkthrough found
+big @c1 May we send you offers? // The box __@c1b starts empty__
 list plain
-- @f1 Portal saved __@f1a marketing_opt_in: false__
-- @f2 Nightly sync to email vendor // __@f2a=yellow* skipped unchecked updates__
-- @f3 Maya still got __@f3a=yellow partner promos__ // in February
-- @f4 Result: __@f4a* P2 and P4 gap__ // even with a clean notice
+- @c2 A record of her answer: // __@c2b* "no", with the date and the time__
+--- @d0
+strip 1
+# P3, __@ti3* collection__: take only what you need
+table The form asks for | Why?
+- @d1 __@d1+0.2 Her bank card__ | @d1b To __@d1c take the payment__
+- @d2 __@d2+0.2 Her date of birth__ | @d2b Members have to be __@d2c 18__
+- @d3 __@d3+0.2 Her employer__ | @d3b __@d3c=yellow* Nobody knows__
+strip done 1 @d4 One question too many
+text @d4 That question __@d4b shouldn't be there__
 ```
 
-Let's start the walkthrough at Bear Co. with one customer, Maya. [ti1] [p1] Under [p1a] P1, Bear's sign-up screen links clearly to its privacy notice right beside the submit button. [p2] Under [p2a] P2, choice and consent, the marketing box starts unchecked so Maya chooses freely. [ask] Now ask the auditor's question: [ask2] where is the proof that Maya's choice was captured and obeyed? [log] You open [ti2] the consent log. [l1] Line one logs her user ID and notice version 3.2, proving which promise applied when she signed up. [l2] Line two shows order updates true, and [l2b] marketing opt-in false. [l3] Line three records the [l3b] exact timestamp. [l4] Then line four jumps out: [l4b] opt-out sync to the marketing app failed. [sync] That is why [sync2] opt-out propagation is a classic walkthrough test. You never stop at the portal screen. [prop] [brk] Tracing Maya downstream shows where the promise broke. [f1] The portal saved [f1a] false, [f2] but the nightly export to the email vendor [f2a] skipped records where the box was unchecked or turned off later. [f3] So Maya still received [f3a] partner promotions in February because [ti3] her opt-out stopped at the first database. [f4] P1 passed, yet Bear failed [f4a] P2 and P4.
+Nora opens the form. The first criterion is [ti1] notice. [j1] The gym has to tell her what it collects, [j1b] and why, before she hands it over. [j2] We look at the form, and the notice is right there, [j2b] above the button. Good. [c0] The second is [ti2] choice and consent. [c1] The form asks about offers, and the box [c1b] starts empty, so it's really her choice. She leaves it empty. [c2] And we don't take the gym's word for it. We ask for the record, and there it is: [c2b] no, with the date and the time. [d0] The third is [ti3] collection, and that means you take only what you need. So go down the form, and ask why each time. [d1] Her bank card? [d1b] That's to [d1c] take the payment. [d2] Her date of birth? [d2b] Members have to be [d2c] 18. [d3] Her employer? [d3b] We ask around, and [d3c] nobody knows. It was on the old form. [d4] So that question [d4b] shouldn't be there, and that's our first finding.
 
-## Collect, retain, hold, and dispose (lifecycle)
+## Where the no got lost (text)
 
 ```screen
 strip 2
-# __@ti1 P3 and P4__: take less, and delete on time
-[left 38]
-image locked-files 1:1 w=460
+# Her "no" never __@ti1=yellow reached the sender__
+svg h=510
+<g data-at="t1" data-fx="fade"><picture name="customer-cards" x="200" y="200" width="220" height="220" /><text x="200" y="390" text-anchor="middle" font-weight="500">The member list</text><text x="200" y="440" text-anchor="middle" hl="t1b">Offers: no</text></g>
+<g data-at="t2" data-fx="fade"><picture name="broken-bridge" x="790" y="200" width="220" height="220" /><text x="790" y="390" text-anchor="middle" font-weight="500">A copy every night</text></g><g data-at="t2a" data-fx="fade"><text x="790" y="440" text-anchor="middle">Names and phone numbers</text></g><g data-at="t2b" data-fx="fade"><text x="790" y="490" text-anchor="middle" hl="t2b=yellow*">No column for "no"</text></g>
+<g data-at="t3" data-fx="fade"><picture name="phone-return" x="1380" y="200" width="220" height="220" /><text x="1380" y="390" text-anchor="middle" font-weight="500">The texting company</text><text x="1380" y="440" text-anchor="middle" hl="t3b">Sends to everybody</text></g>
+<trail y="320" stops="t1 200, t2 790, t3 1380" />
+--- @u0
+strip 2
+# So follow a choice __@ti2 to the last system__
+[left 40]
+image broken-bridge 1:1 w=500
 [right]
 list plain
-- @p3 __@p3a* P3 Collection__: match form fields // to stated purposes
-- @p4 __@p4a* P4 Use and retention__: keep data // only as long as scheduled
-- @sched Bear Co.'s rule: delete files // __@d90 90 days__ after account closure
---- @hold
-# __@ti2 A legal hold__ pauses deletion without a deviation
-timeline 0..12 pad=0
-- @t0 year gray 0..12 Bear Co.
-- @t0 2.8 w=220 __@t0a Day 0__ ;; Account closes
-- @t1 5.6 w=290 __@t1a Day 45__ ;; Legal hold logged
-- @t2 8.4 w=240 __@t2a=yellow Day 90__ ;; Skips held file
-- @t3 11.2 w=220 __@t3a Day 150__ ;; Released; purged
-buckets
-- @hl1 __@hl1a* Hold scope__ ;; Only records relevant to the dispute, // __@hl1b never unrelated clients__
-- @hl2 __@hl2a* SOC 2 & GDPR__ ;; Approved hold is __@ok not a C1.2 or P4 deviation__; // deleting it causes __@spol=yellow spoliation__
---- @disp
-strip done 2 @ok2 Verified disposal
-# __@ti3 Disposal evidence__ reaches every copy and key
-[left 38]
-image privacy-shredder-vault 1:1 w=460
-[right]
-big @ok2 What you inspect at disposal
-list
-- (v@ev1) @ev1 Automated __@ev1a purge job logs__ // for expired records
-- (v@ev2) @ev2 __@ev2a* Crypto-shredding__: destroy // __@ev2b every copy__ of the cloud key
-- (x@ev3) @ev3 Backup HSM still holds the key: // __@ev3a=yellow* data is still readable__
+- @u1 The first screen __@u1b looks fine__
+- @u2 The promise broke __@u2b=yellow* two systems later__
+- @u3 And it broke for __@u3b everybody who said no__
 ```
 
-Next come [ti1] P3 and P4. [p3] For [p3a] P3, collection, compare every field on Bear's sign-up form against its notice: collecting a birth date never needed for orders breaks P3. [p4] For [p4a] P4, use, retention, and disposal, personal data must be used only as stated and deleted when retention ends. [sched] Bear deletes closed client files after [d90] 90 days. [hold] One rule overrides that schedule: [ti2] a legal hold. [t0] Suppose a client closes on [t0a] Day 0 [t1] and threatens to sue on [t1a] Day 45; general counsel enters a legal hold in the register. [t2] On [t2a] Day 90, the nightly deletion job skips that client's files while deleting every other expired account. [t3] On [t3a] Day 150, the dispute ends, counsel releases the hold, and deletion resumes. [hl1] Remember two rules: [hl1a] a hold covers only records relevant to the lawsuit, [hl1b] never unrelated clients. [hl2] And under [hl2a] SOC 2 and GDPR, an approved hold is [ok] not a C1.2 or P4 deviation, whereas destroying held files causes [spol] spoliation of evidence. Even GDPR's erasure right exempts data needed for legal claims. [disp] For expired files, check [ti3] disposal evidence: [ev1] inspect [ev1a] purge job logs, [ok2] and in the cloud verify [ev2] [ev2a] crypto-shredding destroyed [ev2b] every copy of the encryption key. [ev3] If a backup {HSM|H S M} still holds that key, [ev3a] the data stays readable.
+Then she's a member, and the gym starts to use her details. So why did she get that text? [t1] We look at the member list. It says [t1b] no to offers. So far, so good. [t2] Every night, the computer makes a copy of that list for the company that sends the texts. And we open the copy. It has [t2a] the names and the phone numbers, and [t2b] the column with her answer is left out. [t3] So the texting company never heard about Nora's answer, and it [t3b] sends to everybody. Her no [ti1] got lost on the way. [u0] So whenever somebody makes a choice, follow it [ti2] to the last system that uses it. [u1] If we'd stopped at the first screen, it [u1b] looks fine. [u2] The promise broke [u2b] two systems later. [u3] And it didn't break only for Nora. It broke for [u3b] everybody who said no.
 
-## Walking through an erasure request (access)
+## Keeping it, and letting it go (keep)
+
+```screen
+strip 2
+# P4: __@ti1* use, retention, and disposal__
+[left 40]
+image retention-shelf-cleanout 1:1 w=500
+[right]
+list plain
+- @k1 Use it only __@k1b for what you said__
+- @k2 Keep it only __@k2b as long as you need it__
+- @k3 Then __@k3b get rid of it safely__
+--- @e0
+strip 2
+# A member who left __@ti2 14 months ago__
+table Where we look | The rule: 12 months
+- @e1 __@e1+0.2 The member list__ | @e1b __@e1c* Gone__, and the log shows when
+- @e2 __@e2+0.2 A trainer's own folder__ | @e2b __@e2c=yellow* Still there__
+strip done 2 @e3 A copy left behind
+text @e3 So ask __@e3b where the copies are__
+--- @l0
+# And one that is there __@ti3 on purpose__
+[left 40]
+image gavel 1:1 w=480
+[right]
+list plain
+- @l1 Another member left, and is __@l1b suing the gym__
+- @l2 The lawyers said, in writing: __@l2b* keep everything__
+- @l3 A __@l3c legal hold__ goes before the 12 months: // __@l3b* not a finding__
+```
+
+The text message breaks the fourth criterion too. It has a long name: [ti1] use, retention, and disposal. [k1] Use the details only [k1b] for what you said. [k2] Keep them only [k2b] as long as you need them. [k3] And then [k3b] get rid of them safely. Nora's still a member, so for this part we need somebody who left. [e0] The gym's rule is 12 months, and this one left [ti2] 14 months ago. [e1] On the member list, [e1b] the record's [e1c] gone, and there's a log that shows when. [e2] But a trainer kept the exercise plans in a folder, [e2b] and the name and the phone number are [e2c] still there. [e3] So don't ask only if it's been deleted. Ask [e3b] where the copies are. [l0] And then there's a record that's still there [ti3] on purpose. [l1] This member left too, and is [l1b] suing the gym. [l2] The lawyers said in writing to [l2b] keep everything. [l3] That's [l3c] a legal hold. It goes before the 12 months, so this one's [l3b] not a finding.
+
+## Nora wants to see it (ask)
 
 ```screen
 strip 3
-# __@ti1 P5 Access__: five checks on one request
-[left 38]
-image zero-trust-keycard 1:1 w=460
+# P5, __@ti1* access__: let people see it, and fix it
+[left 42]
+image show-me-my-data 1:1 w=500
 [right]
+list plain
+- @v1 What have you got __@v1b about me__?
+- @v2 And please __@v2b correct my phone number__
+--- @s0
+strip 3
+# Follow __@ti2 her request__, from April 4
 list numbers
-- @a1 __@a1a Log on arrival__ ;; Starts the __@m1 one-month clock__
-- @a2 __@a2a* Verify identity__ ;; Stop impostors causing a breach
-- @a3 __@a3a Search all systems__ ;; Customer DB and email tool
-- @a4 __@a4a* Notify recipients__ ;; Tell outside vendors too
-- @a5 __@a5a Reply and close__ ;; Within one month under GDPR
---- @tick
-# Trace __@ti2 Maya's erasure ticket__ step by step
-[left 58]
-doc Bear Co. Ticket #1048 ;; GDPR erasure
-- @k1 Mar 3 | Request received & logged
-- @k2 Mar 4 | Verified via account code
-- @k3 Mar 15 | Deleted from DB & email tool
-- @k4 (hl@k4b) Mar 18 | __@k4c* Catalog vendor notified__
-- @k5 Mar 24 | Reply sent (__@d21 21 days__)
+- @s1 __@s1+0.2 Is it written down?__ ;; @s1b The day it came: __@s1c April 4__
+- @s2 __@s2+0.2 Is it really her?__ ;; @s2b __@s2c* A code__ to the phone on file
+- @s3 __@s3+0.2 Did they look everywhere?__ ;; @s3b In __@s3c every system__, and at the texting company
+- @s4 __@s4+0.2 Did they answer in time?__ ;; @s4b April 23: __@s4c* 19 days__
+--- @g0
+strip 3
+# How long do they __@ti3 have__?
+[left 40]
+image calendar 1:1 w=460
 [right]
-note @trap Classic exam miss ;; Deleting internally in 18 days // yet __@tr2=yellow* skipping the newsletter vendor__ // fails GDPR and P5
+big @g1 Under GDPR, Europe's privacy law: // __@g1b* one month__
+list plain
+- @g2 A hard one: __@g2b up to two more months__
+- @g3 If they tell her so __@g3b* within the first month__
+text @g4 The gym took __@g4b 19 days__
 ```
 
-Now Maya asks Bear Co. to erase her personal data. [ti1] P5 covers access and correction, and under GDPR, erasure. A walkthrough traces one ticket through five checks. [a1] [a1a] Log arrival the same day to start [m1] the one-month deadline; complex requests allow two extra months only if Maya is told within month one. [a2] [a2a] Verify identity whenever there is reasonable doubt, because emailing Maya's file to an impostor is a breach itself. [a3] [a3a] Search every internal system, never just one database. [a4] [a4a] Notify every third-party recipient that received her data to erase or correct it too, unless impossible or disproportionate. [a5] [a5a] Reply and close on time. [tick] Inspect [ti2] Maya's actual ticket file. [k1] Logged March 3. [k2] Verified March 4 using an account code. [k3] Deleted March 15 from both the customer database and email tool. [k4] On March 18, [k4b] [k4c] Bear notified its catalog vendor and saved confirmation. [k5] Reply sent March 24, [d21] 21 days total. [trap] Watch the exam trap: erasing internally in 18 days [tr2] while skipping a newsletter vendor holding her email fails GDPR and P5.
+In April, Nora writes to the gym. [v1] What have you got [v1b] about me? [v2] And please [v2b] correct my phone number. The fifth criterion is [ti1] access. People can see their own details, and have them corrected. [s0] So we follow [ti2] her request. [s1] Is it written down? [s1b] Yes, on the day that it came, [s1c] April 4. [s2] Did they make sure that it's really her? [s2b] They sent [s2c] a code to her phone. That matters, because if you send her details to a stranger, you've just had a breach of your own. [s3] Did they look everywhere? [s3b] They went through [s3c] every system, and they told the texting company about the new number. [s4] And did they answer in time? [s4b] They wrote back on April 23. That's [s4c] 19 days. [g0] How long do they [ti3] have? It depends on the law. [g1] Under GDPR, Europe's privacy law, it's [g1b] one month. [g2] If the request's a hard one, they can take [g2b] up to two more months, [g3] as long as they tell her so [g3b] within the first. [g4] The gym took [g4b] 19 days, so it did well on this one.
 
-## Third-party contracts and breach notices (vendors)
+## Who else has it? (share)
 
 ```screen
-# __@ti1 P6 Disclosure__: guard every vendor handoff
-[left 38]
-image contract 1:1 w=460
+strip 3
+# P6, __@ti1* disclosure and notification__
+[left 42]
+image handshake 1:1 w=500
 [right]
-big Data Processing Agreement (DPA)
 list plain
-- @d1 Share only for __@d1a* permitted purposes__ // stated in the notice
-- @d2 Signed __@d2a DPA__ sets confidentiality, // __@d2b sub-vendor limits__, and disposal
-- @d3 Walkthrough check: match __@d3a the vendor list__ // to active, signed DPAs
---- @p6trap
-strip done 3 @p6r P6 covers breaches
-# Separate __@ti2 P1 notice__ from __@ti3 P6 breaches__
-buckets h=185
-- @b1 ![law-books] __@b1a P1 Notice__
-  - Privacy policy posted up front
-  - States how data is used
-  - @b1b Bear Co.'s notice was __@b1c clear__
-- @b2 ![report] __@b2a* P6 Disclosure & notification__
-  - Third-party sharing rules
-  - __@b2b* Breach notices__ to affected people
-  - @b2c Regulator told; __@b2d=yellow* 8,000 customers missed__
+- @h1 Share it only __@h1b as you said you would__
+- @h2 And only with a company // that has __@h2b* signed a contract__
+- @h3 The contract says __@h3b what it may do__, // and that it will __@h3c tell you about a breach__
+--- @i0
+strip 3
+# Compare __@ti2 two lists__
+[left 40]
+image missing-names-in-list 1:1 w=480
+[right]
+list plain
+- @i4 Companies that get members' details: __@i4b 6__
+- @i1 Signed a contract: __@i1b 5__
+- @i2 Didn't sign: __@i2b=yellow* 1__
+big @i3 Start from __@i3b* who gets paid__
+text @i5 The folder of contracts __@i5b can't show what's missing__
+--- @x0
+strip 3
+# Don't mix up __@ti3 P1 and P6__
+cards h=230
+- @x1 ![form] P1, notice ;; __@x1b* Before__: // here's what we'll do with it
+- @x2 ![letter] P6, notification ;; __@x2b* After a breach__: // something has happened to it
+strip done 3 @x3 One contract missing
 ```
 
-Whenever personal data leaves Bear Co. for a vendor, check [ti1] P6, disclosure and notification. First, third-party sharing. [d1] Share data only for [d1a] permitted purposes stated in the notice. [d2] Inspect the signed [d2a] {DPA|D P A}, or data processing agreement, locking in confidentiality, purpose limits, [d2b] sub-vendor restrictions, secure disposal, and breach reporting. [d3] Match [d3a] the full accounts payable vendor list against active signed {DPAs|D P A's} so no shadow vendor hides off the list. [p6trap] Second is breach notification, creating a famous exam trap between [ti2] P1 notice and [ti3] P6 breaches. [b1] [b1a] P1 is the privacy notice posted before collection. [b1b] Suppose Bear's notice is [b1c] clear and complete, [b2] [b2a] then an intrusion exposes 8,000 customer records. [b2c] Bear notifies its regulator on time, [b2d] yet never tells the 8,000 customers despite promising notice within 30 days. [p6r] That is a [b2b] P6 failure, not P1. P1 is the policy up front; P6 is telling people after a breach.
+Who else has her details? The sixth criterion is [ti1] disclosure and notification. [h1] You share people's details only [h1b] the way that you said you would, [h2] and only with a company that's [h2b] signed a contract. [h3] The contract says [h3b] what it may do with them, how it keeps them safe, and that it'll [h3c] tell you if there's a breach. [i0] To test that, compare [ti2] two lists. The gym pays [i4] [i4b] six companies that get members' details. [i1] [i1b] Five of them have signed. [i2] And [i2b] one hasn't. [i3] Notice where we started: with [i3b] who gets paid. [i5] If you start with the folder of contracts, you'll [i5b] never see the one that's missing. [x0] The other half of P6 is notification, and it's easy to [ti3] mix up with P1. [x1] P1 comes [x1b] before: here's what we'll do with your details. [x2] P6 comes [x2b] after a breach: something's happened to them, and we're telling you. [x3] So when a company's notice is perfect, and it never tells people about a breach, that's P6.
 
-## Quality, monitoring, and five areas (quality)
+## Is it right, and is anybody checking? (watch)
 
 ```screen
 strip 4
-# __@ti1 P7 and P8__: keep data accurate and enforced
-[left 38]
-image exhibits 1:1 w=460
+# P7, __@ti1* quality__: is it still right?
+[left 40]
+image flip-phone 1:1 w=460
 [right]
 list plain
-- @p7 __@p7a* P7 Quality__: personal data stays // accurate, complete, and relevant
-- @p7b Check edit checks and whether // __@p7c corrections update every copy__
-- @p8 __@p8a* P8 Monitoring and enforcement__: // compliance audits and complaint logs
-- @p8b Trace one complaint from intake // to __@p8c documented resolution__
---- @areas
-# __@ti2 Five company areas__ every walkthrough touches
-table Area | Walkthrough evidence to inspect
-- @ar1 __@ar1a IT risk management__ | Risk assessments include privacy risks
-- @ar2 __@ar2a Human resources__ | Hiring NDAs; __@ar2b access cut in 24 hours__
-- @ar3 __@ar3a Training__ | Privacy course for __@ar3b everyone with access__
-- @ar4 __@ar4a Incident response__ | Breach notice workflows meet deadlines
-- @ar5 __@ar5a Vendor management__ | Signed DPAs for every data vendor
+- @q1 Nora's new number is __@q1b on the member list__
+- @q2 Is it in __@q2b billing__ too? // And at the __@q2c texting company__?
+- @q3 Yes, __@q3b* in all three__
+--- @z0
+strip 4
+# P8, __@ti2* monitoring and enforcement__
+timeline 5..17 pad=200
+- @z1 8 __@z1b March 8__ ;; Nora complains // about the text
+- @z2 9 ^ __@z2b March 9__ ;; The gym says sorry, and takes // her off the list by hand
+- @z3 15 __@z3b=yellow* After that__ ;; Nobody asks // how it happened
+--- @z4
+strip 4
+# One complaint, and __@ti3=yellow a wasted warning__
+[left 40]
+image megaphone 1:1 w=460
+[right]
+list plain
+- @z4+0.4 Everybody else who said no gets __@z4b=yellow* another text__
+- @z5 A complaint is __@z5b* a cheap warning__
+strip done 4 @z4 Nobody asked why
 ```
 
-Two criteria finish the map: [ti1] P7 and P8. [p7] [p7a] P7 is quality: personal information must stay accurate, complete, and relevant. [p7b] Test input edit checks and verify whether an address fix [p7c] updates billing, shipping, and support with no stale copies left behind. [p8] [p8a] P8 is monitoring and enforcement: audit policy compliance and run a real channel for privacy inquiries and complaints. [p8b] Pull the privacy complaint log and trace one customer issue from intake to [p8c] documented resolution. [areas] Privacy is never just an IT job: your walkthrough touches [ti2] five areas across Bear Co. [ar1] [ar1a] IT risk management includes confidentiality and privacy risks in its risk assessment. [ar2] [ar2a] Human resources collects confidentiality agreements, or {NDAs|N D A's}, at hiring and triggers [ar2b] access removal within 24 hours of termination. [ar3] [ar3a] Training assigns privacy courses on schedule to [ar3b] everyone with access. [ar4] [ar4a] Incident response tracks legal breach deadlines. [ar5] And [ar5a] vendor management maintains signed {DPAs|D P A's} for every vendor handling personal data.
+Two more. The seventh is [ti1] quality, and it asks if the details are still right. [q1] Nora's new number is [q1b] on the member list. [q2] Is it in [q2b] billing too, and at [q2c] the texting company? We look, and it's [q3] right [q3b] in all three. [z0] And the eighth is [ti2] monitoring and enforcement. That's the company checking on itself, and listening to complaints. [z1] Nora did complain, [z1b] on March 8. [z2] The next day, the gym said [z2b] sorry, and somebody took her off the list by hand. That's kind. [z3] But then [z3b] nobody asked how it had happened. [z4] So next month, everybody else who said no [z4b] gets another text. [z5] A complaint's [z5b] the cheapest warning that a company ever gets, and this one was [ti3] wasted.
 
-## Design deficiency or operating deviation? (findings)
+## It's not only the computers (areas)
 
 ```screen
-# __@ti1 Two walkthrough gaps__, two classifications
-cards h=210
-- @c1 ![no-review] __@c1a* Design deficiency__ ;; Training rule skips // __@c1b=yellow 35 finance & IT staff__ ;; Worked as built, // __@c1c built wrong__
-- @c2 ![checklist] __@c2a* Operating deviation__ ;; Policy says __@c2b 24 hours__ at exit; // __@c2c=yellow 2 leavers kept access 15 days__ ;; Policy sound, // __@c2d not followed__
---- @fork
-strip done 4 @cls Classified
-# Classify __@ti2 any privacy walkthrough gap__
+strip off
+# Look in __@ti1 five parts__ of the company
+table Where | What to look for
+- @y1 __@y1+0.2 Risk management__ | @y1b Is privacy __@y1c on the list of risks__?
+- @y2 __@y2+0.2 Human resources__ | @y2b People who leave __@y2c lose their access__
+- @y3 __@y3+0.2 Training__ | @y3b It reaches __@y3c everybody who sees the data__
+- @y4 __@y4+0.2 Incident response__ | @y4b Somebody knows __@y4c the deadlines__
+- @y5 __@y5+0.2 Vendors__ | @y5b A contract __@y5c for each one__
+```
+
+You'll notice that we hardly talked about computers. So [ti1] look in five places. [y1] Does the company's risk management [y1b] have privacy [y1c] on its list of risks? [y2] In human resources, do people sign that they'll keep things confidential, [y2b] and do they [y2c] lose their access when they leave? [y3] Does the training [y3b] reach [y3c] everybody who sees the data, and not only the front desk? [y4] In incident response, [y4b] does somebody know [y4c] the deadlines for telling people? [y5] And the vendors: [y5b] is there a contract [y5c] for each one?
+
+## Sort what you found (sort)
+
+```screen
+# Two questions __@ti1 sort every finding__
 fork
-- @q1 Does the control, as built, // __@q1a meet the policy and criterion__? | @q1b No > __@q1c=yellow* Design deficiency__ ;; Fix the rule or system first
-- @q2 Did staff and systems __@q2a follow it__ // in the instance walked through? | @q2b No > __@q2c=yellow* Operating deviation__ ;; Investigate cause and sample
-- @done (end) __@cls* Confirmed__ (Type 2 SOC 2 __@t2s still samples the period__)
+- @o1 If they follow the process, // does it __@o1b keep the promise__? | @o2 No > __@o2b* Design deficiency__
+- @o3 And did they __@o3b follow it__? | @o4 No > __@o4b* Operating deviation__
+- @o5 (end) __@o5b Nothing to report__
+--- @f0
+# So where do __@ti2 Nora's__ go?
+buckets h=170
+- @f1 ![broken-bridge] Design deficiency
+  - @f2 The nightly copy __@f2b leaves out the "no"__
+  - @f3 It ran perfectly, and it was __@f3b* built wrong__
+- @f4 ![contract] Operating deviation
+  - @f5 The policy says __@f5b a contract, every time__
+  - @f6 Once, somebody __@f6b* didn't do it__
+--- @b0
+# What __@ti3 one case__ can't tell you
+[left 40]
+image follow-one-case 1:1 w=500
+[right]
+list plain
+- @b1 One case shows that the process __@b1b exists__, // and __@b1c makes sense__
+- @b2 It doesn't show that it worked __@b2b=yellow* all year__
+- @b3 For that, you __@b3b* test many__
 ```
 
-Finally, classify what you find. [ti1] Compare two classic walkthrough gaps from the exam. [c1] First, company policy requires annual privacy training for every employee with access to customer personal data. Yet the training system assigns the course by department, reaching 140 service reps [c1b] while skipping 35 finance and IT employees who also have access. Everyone assigned completed it. Because the procedure ran exactly as built but [c1c] could never satisfy the policy, that is a [c1a] design deficiency. [c2] Second, policy requires removing access within [c2b] 24 hours of exit, and a sound revocation process exists, [c2c] yet two departed employees kept access for 15 days. The design is fine, just [c2d] not followed: an [c2a] operating deviation. [fork] Put [ti2] every walkthrough gap through two gates. [q1] First, as built, can the control [q1a] meet the policy and criterion? [q1b] No means [q1c] design deficiency. [q2] Second, did staff and systems [q2a] follow it? [q2b] No means [q2c] operating deviation. [done] Two yeses confirm [cls] design and implementation, while Type 2 SOC 2 testing [t2s] still samples across the whole period.
+Now we sort what we found, and [ti1] two questions will do it. [o1] If everybody follows the process, does it [o1b] keep the promise? [o2] If not, it's [o2b] a design deficiency. It was built wrong. [o3] If the process is fine, did they [o3b] follow it? [o4] If not, it's [o4b] an operating deviation. [o5] And if it's yes both times, there's [o5b] nothing to report. [f0] So take [ti2] Nora's text. [f1] [f2] The nightly copy [f2b] leaves out the no. [f3] It ran perfectly every night, and it was [f3b] built wrong. That's design. [f4] Now the missing contract. [f5] The policy says [f5b] a contract every time. [f6] It's a good rule, and once, somebody [f6b] didn't follow it. That's operating. [b0] And remember what [ti3] one case can't tell you. [b1] It shows that the process [b1b] exists, and that it [b1c] makes sense. [b2] It doesn't show that it worked [b2b] all year. [b3] For that, you [b3b] test many of them.
 
-## The privacy walkthrough on one screen (recap)
+## The life of somebody's details (recap)
 
 ```screen
-# Walking through P1 to P8, in order
+# From __@ti0 P1 to P8__, in order
+[left 66]
 recap
-- @r1 :eye: P1 & P2 | Notice up front; trace __@z1* consent logs & opt-outs__
-- @r2 :trash-2: P3 & P4 | Minimize data; enforce __@z2* legal holds__ & disposal
-- @r3 :user-check: P5 Access | Log, __@z3* verify identity__, erase systems & vendors
-- @r4 :share-2: P6 Disclosure | Check __@z4* signed DPAs__ & timely __@z5* breach notices__
-- @r5 :activity: P7 & P8 | Keep data accurate; resolve __@z6* privacy complaints__
-- @r6 :clipboard-check: Verdict | Built wrong: __@z7* design deficiency__; skipped: __@z8 operating deviation__
+- @r1 :file-pen: Sign up | Tell, ask, and __@r1b* take only what you need__
+- @r2 :archive: Use and keep | As you said, and __@r2b* no longer than that__
+- @r3 :users: See and share | Show it to them, __@r3b* and sign a contract__
+- @r4 :search-check: Check and fix | Keep it right, and __@r4b* ask why__
+[right]
+image policy-and-practice-side-by-side 1:1 w=400
 ```
 
-Here is the privacy walkthrough on one screen. [r1] For P1 and P2, read the notice, then verify [z1] consent logs and downstream opt-out propagation. [r2] For P3 and P4, check collection minimization, retention schedules, approved [z2] legal holds, and secure disposal of every copy and key. [r3] For P5, log arrival, [z3] verify identity, clear every internal system and outside vendor, and reply within one month. [r4] For P6, match vendors to [z4] signed {DPAs|D P A's} and test [z5] breach notices without mixing P6 up with P1. [r5] For P7 and P8, verify accuracy and trace [z6] privacy complaints across all five company areas. [r6] And classify gaps cleanly: built wrong is a [z7] design deficiency; a sound rule skipped is an [z8] operating deviation.
+So here's the whole life of somebody's details, [ti0] from P1 to P8. [r1] When they sign up, you tell them, you ask them, and you [r1b] take only what you need. [r2] You use it the way that you said, and [r2b] you don't keep it longer than that. [r3] You show it to them when they ask, and nobody else gets it [r3b] without a contract. [r4] And you keep it right, you listen, and when something goes wrong, [r4b] you ask why.
 
 ## Where to go next (outro)
 
-[links] Encryption locks the vault, and a privacy walkthrough proves the company kept its word on every record inside it. [next] Next, we move into SOC engagements, starting with how to match each reader to the right SOC report. [date] See you in the next one.
+[links] So the next time a company asks you for something on a form, ask it why. [next] In the next video, we go to the reports that a service company gives its customers about its controls. Four people ask the same company for one on the same morning, and each of them needs a different report.

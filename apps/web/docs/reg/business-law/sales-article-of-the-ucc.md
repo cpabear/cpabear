@@ -15,6 +15,10 @@ When a contract mixes goods and services, courts apply the **predominant purpose
 
 > **Example:** Panda Industries hires a contractor to supply and install a custom HVAC system. If the unit is the main thing Panda is paying for and installation is incidental, the UCC applies. If the job is mostly skilled labor with a modest amount of equipment, common law applies.
 
+<Picture name="bowling" />
+
+The test comes from a bowling alley. In February 1968, a fire gutted the Tamarack Bowl in Missouri Valley, Iowa, and its owners ordered used lanes, pin machines, and other equipment for \$55,000, delivered and installed. When the deal ended up in court, somebody had to decide whether that was a sale or a construction job. In 1974, a [federal appeals court](https://static.case.law/f2d/499/html/0951-01.html) asked which part was the contract's "predominant factor" and which part was only incidental. An artist who is hired to paint a picture sells a service, although the customer gets a canvas. A store that installs a water heater sells goods, although somebody has to connect it. The owners of the bowling alley were replacing equipment that had burned, so the court treated the whole deal, installation included, as a sale of goods under Article 2.
+
 The **2022 amendments** to the UCC, now adopted by most states, soften the all-or-nothing result for these **hybrid transactions**. If the goods predominate, Article 2 still governs the whole contract. If the services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal. In the HVAC example, the UCC warranties would cover the unit itself even if the installation work predominates.
 
 <MultipleChoice id="MCQ-REG-00225">
@@ -51,6 +55,19 @@ Bear Co., a dealer in office furniture, is a merchant when it sells desks. When 
 
 Every party to a sales contract, merchant or not, must act in **good faith**, which the current UCC defines as honesty in fact and the observance of reasonable commercial standards of fair dealing. (Older versions applied the fair-dealing part only to merchants, and a few states still do.)
 
+### The Same Deal Under Each Set of Rules {/* #the-same-deal-under-each-set-of-rules */}
+
+Which law governs matters because the same facts can have opposite results. Say that Bear Co. opens a store and makes two contracts for \$20,000 each. Grizzly Inc. will paint the store, which is a service, so common law governs. Kodiak Inc., a merchant, will sell it 1,000 storage bins at \$20 each, which are goods, so Article 2 does. The rest of this chapter explains the right-hand column, and [Contracts](/textbooks/reg/business-law/contracts) explains the other one.
+
+| What happens | The painting (common law) | The bins (Article 2) |
+|---|---|---|
+| Each company signs a quote that it will hold open, and then wants to take it back | It can, unless Bear paid for an option | It cannot for the time stated, up to 3 months: a firm offer |
+| Bear accepts and adds "please come before 8 a.m." | A counteroffer, so there is no contract yet | A contract; between merchants, the new term usually comes in |
+| Bear agrees to pay \$24,000 and gets nothing more for it | It owes \$20,000 | It owes \$24,000, if the change was made in good faith and is in writing |
+| The deal was made on the phone | Binding if the work can be done within a year | Not enforceable at \$500 or more, unless a SWAP exception applies |
+| The result is \$1,000 short of perfect | Bear pays \$19,000, because the job was substantially performed | Bear can reject all the bins, keep them all, or keep the good ones, subject to the right to cure |
+| Nobody sues for years | Each state sets its own limit | 4 years from the breach |
+
 ---
 
 ## Forming the Contract {/* #forming-the-contract */}
@@ -84,7 +101,7 @@ A contract for the sale of goods does not fail for indefiniteness if the parties
 
 ### Merchant's Firm Offer {/* #merchants-firm-offer */}
 
-At common law, an offer can be revoked at any time before acceptance unless the offeree paid to keep it open. Under the UCC, an offer is **irrevocable without consideration** if it is made by a **merchant**, in a **signed writing**, that **assures** the offer will be held open. It stays open for the time stated, or a reasonable time if none is stated, but never more than **3 months**.
+At common law, an offer can be revoked at any time before acceptance unless the offeree paid to keep it open. Under the UCC, an offer is **irrevocable without consideration** if it is made by a **merchant**, in a **signed writing**, that **assures** the offer will be held open. It stays open for the time stated, or a reasonable time if none is stated, but never more than **3 months**. Only the party that makes the offer has to be a merchant, so a consumer can hold a store to its firm offer too.
 
 > **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
 
@@ -136,7 +153,7 @@ timeline 2..9 pad=60
 
 <Picture name="invoice" />
 
-The UCC rejects the common law mirror image rule. Under **UCC Article 2**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
+The UCC rejects the common law mirror image rule. Under **UCC Article 2**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. ("We accept, but only if you agree to our terms" is a counteroffer, and there is no contract unless the offeror agrees.) What happens to the additional terms depends on who the parties are:
 
 - **Between merchants**, additional terms automatically become part of the contract **unless** (1) the offer expressly limits acceptance to its terms, (2) the new terms **materially alter** the contract, or (3) the offeror objects within a reasonable time.
 - **If either party is not a merchant**, additional terms are only **proposals** and become part of the contract only if the offeror agrees.
@@ -159,6 +176,8 @@ fork
 <Picture name="software-box" />
 
 Giving up a warranty is not a minor change. In 1986 and 1987, a company called Step-Saver bought 142 copies of a program to resell. Its purchase orders and the seller's invoices said nothing about warranties, but a license printed on each package gave up nearly all of them. The program caused trouble, and in 1991 a [federal appeals court](https://static.case.law/f2d/939/html/0091-01.html) held that the license was not part of the contract between the two merchants, because it would have materially altered the deal.
+
+When the buyer is a consumer, a new term needs the buyer's express agreement. Gateway once put four pages of terms in the box with each computer that it sold. They said that a buyer who kept the computer for more than five days had agreed to all of them, including to settle disputes by arbitration rather than in court. In 2000, a [federal court in Kansas](https://static.case.law/f-supp-2d/104/html/1332-01.html) treated the contract as made at the sale, and the terms, which came to the buyer only afterwards, as additional ones. Since the buyer was not a merchant, they "did not become part of the parties' agreement unless plaintiff expressly agreed to them," and keeping the computer was not enough. Not every court agrees. In 1997, a [federal appeals court in Chicago](https://static.case.law/f3d/105/html/1147-01.html) had held other Gateway customers to much the same terms, on the view that there was no contract until they had kept the computer past the time for sending it back. For the exam, use the rule above: ask whether both parties are merchants.
 
 <MultipleChoice id="MCQ-REG-00228">
 
@@ -230,6 +249,23 @@ A good-faith agreement to **modify** a contract for the sale of goods needs **no
 
 > **Example:** Grizzly Inc. agrees to buy 1,000 widgets from Panda Industries at \$10 each. A shortage of raw materials raises Panda's costs, and the parties agree to raise the price to \$12. The modification is enforceable without new consideration because it was made in good faith. (If the modified contract is for \$500 or more, it must also satisfy the Statute of Frauds.)
 
+Compare a service. If Grizzly had agreed to paint Panda's warehouse for \$20,000 and, halfway through, Panda had promised it \$24,000 for the same work, Panda would owe \$20,000. Grizzly already had to paint the warehouse, so it gave nothing for the extra \$4,000, and putting the promise in writing would not change that. If it had agreed to paint the loading dock as well, that would be new consideration, and the higher price would count.
+
+```drawing
+id: FIG-REG-01394
+# The same raise, with two results
+text: Bars to compare. Both prices go from $20,000 to $24,000, and the customer gets nothing more for it. A painting job under common law: $20,000 is owed, and the extra $4,000 is not. Storage bins under Article 2: all $24,000 is owed.
+stack max=24000 A painting job, under common law
+- gray 20000 $20,000 ;; Owed
+- (hatch) 4000 $4,000 ;; Not owed
+stack max=24000 Storage bins, under Article 2
+- green 24000 __$24,000__ ;; Owed, if the raise was in good faith
+```
+
+<Picture name="radar" />
+
+What takes the place of consideration is **good faith**. A seller whose own costs have jumped has an honest commercial reason to ask for more. A seller that uses the buyer's need as a threat does not, and the buyer can undo that change. In 1966, Loral was making radar sets for the Navy when its supplier of gear parts stopped deliveries until Loral agreed to higher prices. Loral asked its other approved suppliers, and none of them could deliver in time, so it agreed. In 1971, [New York's highest court](https://static.case.law/ny-2d/29/html/0124-01.html) held that it had done so under economic duress and could recover the increases. The court relied on duress rather than on Article 2's good faith rule, but the two lead to the same place: a price that is raised by a threat does not stand.
+
 ### Auctions {/* #auctions */}
 
 An auction is **with reserve** unless announced otherwise, meaning the auctioneer may withdraw the goods at any time before the hammer falls. In an auction **without reserve**, the goods cannot be withdrawn once bidding starts. Each bid is an offer, the fall of the hammer is the acceptance, and a bidder may retract a bid before the hammer falls.
@@ -259,14 +295,14 @@ An auction is with reserve unless it is announced otherwise. In an auction with 
 
 <Picture name="letter" />
 
-A contract for the sale of goods for **\$500 or more** is enforceable only if there is a **writing** sufficient to show that a contract was made, **signed** by the party against whom enforcement is sought. The writing must state the **quantity**, and the contract is enforceable only up to that quantity. Other terms may be missing.
+A contract for the sale of goods for **\$500 or more** is enforceable only if there is a **writing** sufficient to show that a contract was made, **signed** by the party against whom enforcement is sought. The writing must state the **quantity**, and the contract is enforceable only up to that quantity. Other terms, even the price, may be missing.
 
 Four exceptions, remembered as **SWAP**, make an oral contract enforceable:
 
 | Exception | Rule |
 |---|---|
 | **S**pecially manufactured goods | Goods made for the buyer that are not suitable for sale to others, once the seller has substantially begun making them or committed to buy them |
-| **W**ritten confirmation between merchants | A confirmation sent within a reasonable time that is sufficient against the sender binds a merchant recipient who has reason to know its contents, unless the recipient objects in writing within **10 days** |
+| **W**ritten confirmation between merchants | A confirmation sent within a reasonable time that is sufficient against the sender binds a merchant recipient who has reason to know its contents, unless the recipient objects in writing within **10 days** after receiving it |
 | **A**dmission | The party against whom enforcement is sought admits in court (in pleadings or testimony) that a contract was made, up to the quantity admitted |
 | **P**erformance | Goods that have been **received and accepted**, or for which **payment** has been made and accepted, but only for that quantity |
 
@@ -433,6 +469,12 @@ Unless the parties agree otherwise, the seller's basic duty is to make the goods
 | **FAS (free alongside ship)** | A shipment contract: the seller delivers the goods alongside the named vessel |
 | **CIF (cost, insurance, and freight)** | A shipment contract, even though the seller pays the freight and insurance to the destination |
 
+<RealExample logos="amazon" title="Whose loss is a box that never comes?">
+
+Orders from an online store come under these contracts too. As of August 2026, [Amazon's conditions of use](https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM) say that all purchases of physical items are made under a shipment contract, and that "the risk of loss and title for such items pass to you upon our delivery to the carrier." That is what the terms say, not what Amazon does for a customer whose box gets lost.
+
+</RealExample>
+
 ### Identification {/* #identification */}
 
 **Identification** occurs when specific goods are designated as the goods the contract covers. It gives the buyer an **insurable interest** in them. Existing goods are identified when the contract is made, unless the parties agree otherwise. Future goods are identified when the seller ships, marks, or otherwise designates them, and crops and unborn animals when they are planted or conceived.
@@ -528,6 +570,12 @@ timeline 0..10
 - span row=2 gray 0..8.8 Merchant: the seller has the risk
 - span row=1 green 2..8.8 Not a merchant: the customer has the risk
 ```
+
+<RealExample logos="volkswagen" title="Who needs the insurance on a ship full of cars?">
+
+Whoever has the risk of loss is the one who needs insurance. In February 2022, the *Felicity Ace* caught fire in the Atlantic on its way from Germany to Rhode Island with new Porsches, Bentleys, Lamborghinis, and Volkswagens on board. All 22 members of the crew were rescued, and [on March 1 the ship sank](https://www.npr.org/2022/03/01/1083790442/porsche-volkswagen-cargo-ship-sinks). Volkswagen said that insurance covered the loss of its vehicles. What its contracts said about the risk is not public, so the report does not show who would have borne the loss without it.
+
+</RealExample>
 
 <Picture name="burned-truck" />
 
@@ -723,6 +771,12 @@ In every sale, the seller warrants that it has good title, that the transfer is 
 Every sale by a **merchant** who deals in goods of the kind includes a warranty that the goods are **merchantable**. Merchantable goods are fit for the **ordinary purposes** for which such goods are used, are of **fair average quality** for goods of that description, would **pass without objection in the trade**, are adequately **packaged and labeled**, and conform to any statements on the label.
 
 > **Example:** Panda Industries, a pump manufacturer, sells a pump that fails in normal use within weeks of delivery. Panda has breached the implied warranty of merchantability.
+
+<RealExample logos="samsung" title="A phone that could not be charged safely">
+
+On October 13, 2016, Samsung and the federal Consumer Product Safety Commission [recalled every Galaxy Note7 in the United States](https://www.cpsc.gov/Recalls/2016/samsung-expands-recall-of-galaxy-note7-smartphones-based-on-additional-incidents-with), about 1.9 million phones, because the battery could overheat and catch fire. Samsung had received 96 reports of batteries overheating in the United States, with 13 reports of burns and 47 of property damage. This was a safety recall and not a court's ruling on a warranty, but it is a good picture of what merchantable means. The ordinary purpose of a phone is to be carried in a pocket and charged beside the bed, and no buyer should have to ask for a promise that it will not burn.
+
+</RealExample>
 
 ### Implied Warranty of Fitness for a Particular Purpose {/* #implied-warranty-of-fitness-for-a-particular-purpose */}
 

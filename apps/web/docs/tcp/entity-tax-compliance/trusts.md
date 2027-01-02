@@ -102,7 +102,7 @@ A **grantor trust** is one in which the grantor keeps enough control or benefit 
 |---|---|
 | A **reversionary interest** worth more than 5% of the trust | §673 |
 | Power to control **beneficial enjoyment** (decide who gets income or corpus) | §674 |
-| Certain **administrative powers**, such as the power to deal with trust assets for less than adequate consideration or to borrow without adequate interest or security | §675 |
+| Certain **administrative powers**, such as the power to deal with trust assets for less than adequate consideration, to borrow without adequate interest or security, or to swap trust assets for other property of equal value (when held in a nonfiduciary capacity) | §675 |
 | Power to **revoke** the trust | §676 |
 | Income that is or may be paid to, or accumulated for, the **grantor or the grantor's spouse** | §677 |
 
@@ -115,6 +115,18 @@ cards h=220
 - ![family] Simple trust ;; The beneficiaries pay // on what they receive
 - ![locked-fund] Complex trust ;; The trust pays // on what it keeps
 ```
+
+Any one of these powers is enough, and the word "irrevocable" in the trust's name does not settle the question: it rules out only the power to revoke. And because the Code ignores the trust, a payment to a beneficiary has no effect on anyone's income. The trust has no distribution deduction, and the payment is treated as the grantor's own transfer.
+
+> **Example:** Nora sets up the Pine Family Trust for her adult children, Tessa and Leo, and keeps the power to revoke it. In 2026, it earns \$24,000 of taxable interest and \$12,000 of qualified dividends, and has a \$10,000 long-term capital gain that is allocated to corpus. The trustee pays \$20,000 to Tessa.
+>
+> | | Cash received | Gross income |
+> |---|---:|---:|
+> | Nora | \$0 | \$46,000 |
+> | Tessa | 20,000 | 0 |
+> | The trust | | 0 |
+>
+> Nora reports the interest as interest, the dividends as qualified dividends, and the gain as a long-term gain, although all of the cash went to somebody else.
 
 <MultipleChoice id="MCQ-TCP-00443">
 
@@ -142,6 +154,26 @@ A **revocable trust** (often called a living trust) is the most common grantor t
 | **During the grantor's life** | A grantor trust: all income is taxed to the grantor |
 | **At the grantor's death** | Becomes **irrevocable** and a separate taxpayer (simple or complex under its terms); because the assets are included in the grantor's estate, they get a basis equal to FMV at death |
 | **Planning effect** | Avoids probate, but does **not** remove the assets from the gross estate |
+
+The year of the grantor's death is split in two. Income earned through the date of death goes on the grantor's final Form 1040, and income earned after it goes on the trust's own Form 1041.
+
+> **Example:** Nora's trust earns \$3,000 of interest and dividends a month, and she dies on March 31, 2027. Her final return includes \$3,000 × 3 = **\$9,000**. The trust earns \$3,000 × 9 = \$27,000 in the rest of the year. If the trustee may accumulate income and pays nothing out, the trust is complex, and its taxable income is \$27,000 - \$100 = **\$26,900**.
+
+Staying in the gross estate has an upside: the basis of the property starts over at its value on the date of death. A lifetime gift to a trust in which the grantor keeps nothing removes the property from the estate but leaves it with the old basis.
+
+> **Example:** The trust also holds stock that cost Nora \$60,000 and is worth \$150,000 when she dies. Ten months later, the trustee sells it for \$165,000. The gain is \$165,000 - \$150,000 = **\$15,000**, and it is long-term, because property acquired from a decedent is treated as held for more than one year. If Nora had given the stock away for good while she was alive, its basis would have stayed at \$60,000, and the gain would have been **\$105,000**.
+
+```drawing
+id: FIG-TCP-01171
+# The $90,000 gain of Nora's lifetime is never taxed
+text: Two sales of the same stock for $165,000. From the revocable trust, the basis is $150,000, its value at Nora's death, and the gain is $15,000. After a lifetime gift, the basis is still the $60,000 that she paid, and the gain is $105,000.
+stack max=165000 Kept in her revocable trust
+- gray 150000 $150,000 ;; Basis
+- green 15000 $15,000 ;; Gain
+stack max=165000 Given away for good in her lifetime
+- gray 60000 $60,000 ;; Basis
+- dark 105000 $105,000 ;; Gain
+```
 
 <MultipleChoice id="MCQ-TCP-00444">
 
@@ -860,6 +892,24 @@ A trust ends when its purpose is complete, typically when the income beneficiary
 Tax benefits the trust can no longer use pass to the beneficiaries who receive its property, in proportion to their shares (§642(h)). An unused **capital loss carryover** or **net operating loss carryover** passes to them, keeps its character, and can be used on their returns for the year the trust ends and later years. If the trust's deductions in its final year exceed its gross income, the **excess deductions** pass to them too, but only for their tax year in which the trust ends, and each deduction keeps its character: trustee fees of a kind incurred only because property is held in trust are deducted in arriving at adjusted gross income. Neither the trust's exemption nor its charitable deduction counts toward the excess.
 
 > **Example:** The Cub Family Trust terminates in 2026, when its income beneficiary dies, and distributes all of its property to Pat, the remainderman. It has a \$12,000 long-term capital loss carryover from earlier years that it never used. Pat reports the \$12,000 as a long-term capital loss carryover on her own 2026 return, where it offsets her capital gains and up to \$3,000 of ordinary income, with the rest carried forward.
+
+When the trust has gains in its last year, they go out with everything else. Compare that with an ordinary year, when a gain allocated to corpus stays in the trust and the trust pays the tax on it.
+
+> **Example:** The Pine Family Trust ends in 2031, when Leo turns 30, and the trustee distributes all \$500,000 of its property equally to Tessa and Leo. In that year, the trust has \$20,000 of taxable interest and a \$60,000 long-term capital gain. Its DNI is \$80,000, not \$20,000, because the gain is distributed too.
+>
+> | Each child's half | Amount | Taxable? |
+> |---|---:|---|
+> | Taxable interest | \$10,000 | Yes |
+> | Long-term capital gain | 30,000 | Yes |
+> | The rest of the property | 210,000 | No |
+> | **Total received** | **\$250,000** | **\$40,000 is taxable** |
+>
+> Suppose instead that the last year goes badly: the trust has a \$24,000 long-term capital loss carryover, \$10,000 of gross income, and \$22,000 of trustee fees.
+>
+> 1. **Excess deductions:** \$22,000 - \$10,000 = **\$12,000**, without the trust's \$100 exemption
+> 2. **Each child's share:** \$12,000 of the capital loss and \$6,000 of the excess deductions
+> 3. **The capital loss** can wait. If Tessa never has a capital gain, she deducts \$3,000 a year from 2031 through 2034.
+> 4. **The excess deductions** cannot. Whatever part of her \$6,000 Tessa cannot use in 2031 is lost.
 
 ```drawing
 id: FIG-TCP-00094

@@ -7,7 +7,7 @@ description: "U.S. GAAP revenue recognition: the five-step model, variable consi
 
 <Picture name="shopkeeper" />
 
-Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. The GAAP revenue recognition standard (**ASC 606**) replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter takes the five steps in order, then covers contract assets and liabilities, contract costs, and the special arrangements that appear most often on the exam. Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-financial-statements.md).
+Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. The GAAP revenue recognition standard (**ASC 606**) replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter follows one small contract through all five steps, takes the steps in order, and then covers contract assets and liabilities. The costs of a contract, and the special arrangements that appear most often on the exam, are in [Contract Costs and Special Arrangements](./revenue-contract-costs-and-special-arrangements.md). Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-financial-statements.md).
 
 ```mermaid
 %% FIG-FAR-00214
@@ -17,6 +17,73 @@ graph TD
     S3 --> S4[Step 4: Allocate Transaction Price]
     S4 --> S5[Step 5: Recognize Revenue]
 ```
+
+---
+
+## One Contract Through All Five Steps {/* #one-contract-through-all-five-steps */}
+
+<Picture name="phone-sale" />
+
+On October 1, Year 1, Polar Co. gives Nora a "free" phone when she signs up for two years of wireless service at \$75 a month, paid at the end of each month. Polar sells the same phone alone for \$800, and the same service alone for \$50 a month. Here is the whole contract, one step at a time:
+
+1. **Is there a contract?** Yes. Both sides approved it, the rights and the payment terms are clear, it has commercial substance, and Nora's credit is good, so collection is probable.
+2. **What did Polar promise?** Two things: a phone that works on any network, and service that works with any phone. The phone's standard one-year warranty only promises that the phone works, so it is a cost to accrue and not a third promise.
+3. **What is the price?** \$75 × 24 = **\$1,800**, for everything. The word "free" changes nothing. Sales tax that Polar collects for the state is left out, and the interest in two years of payments is assumed to be too small to matter.
+4. **How much is for each promise?** Alone, the phone and the service would cost \$800 + \$1,200 = \$2,000. Nora pays 90% of that, so each promise gets 90% of its own price: \$720 for the phone and \$1,080 for the service.
+5. **When is it revenue?** When Nora gets control. She gets the phone at once, so \$720 is revenue on October 1. She uses the service as Polar provides it, so \$1,080 is revenue over 24 months, at \$45 a month.
+
+```drawing
+id: FIG-FAR-01713
+# The "free" phone gets $720 of the price
+text: Two bars. Sold alone, the phone is $800 and two years of service are $1,200, $2,000 in all. In Nora's $1,800 contract, the phone gets $720 and the service gets $1,080, 90% of each, so they share the $200 discount.
+slide: far/10.1/fourth/2
+stack max=2000 Sold alone: $2,000
+- gray 800 $800 ;; Phone
+- gray 1200 $1,200 ;; Service
+stack max=2000 Nora's contract: $1,800
+- green 720 $720 ;; Phone
+- gray 1080 $1,080 ;; Service
+- (hatch) 200 $200 ;; Discount
+```
+
+Polar has earned \$720 on the first day, but it gets paid only if it goes on to provide the service, so the debit is to a **contract asset** and not to a receivable. Each monthly payment then does two jobs: it pays for the month's service, and it brings the contract asset down by \$30.
+
+```journal
+October 1, Year 1
+Dr. Contract asset[a] 720
+    Cr. Equipment revenue[r] 720
+```
+
+```journal
+Every month
+Dr. Cash[a] 75
+    Cr. Service revenue[r] 45
+    Cr. Contract asset[a] 30
+```
+
+```drawing
+id: FIG-FAR-01674
+# Revenue starts ahead of the cash
+text: A chart of 24 months. Revenue jumps to $720 on the first day and then climbs by $45 a month. Cash climbs by $75 a month from zero. Both end at $1,800, and the gap between them is the contract asset.
+slide: far/10.1/fifth/2
+chart h=480 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24" right=300
+- area gray 0,720 24,1800 24,1800 0,0 at=1.5,560 ;; The gap
+- line green 0,0 0,720 24,1800 at=3,1560 ;; Revenue
+- line dark 0,0 24,1800 at=16,560 ;; Cash
+[phone]
+chart h=520 x=0..24 y=0..1800:600 $ xt="2 Day one, 21 Month 24" right=30
+- area gray 0,720 24,1800 24,1800 0,0 at=0.8,620 ;; The gap
+- line green 0,0 0,720 24,1800 at=3,1480 ;; Revenue
+- line dark 0,0 24,1800 at=13,420 ;; Cash
+```
+
+At December 31, Year 1, Polar has recognized \$855 of revenue (\$720 + \$45 × 3), and Nora has paid \$225, so the contract asset is \$630. Had she paid the whole \$1,800 on the first day, Year 1's revenue would still be \$855. Only the balance sheet would change: in place of the contract asset, it would show a **contract liability** of \$945 for the 21 months of service that Polar still owes.
+
+<RealExample logos="verizon" title="One phone contract, two kinds of revenue">
+
+Verizon's [income statement for 2025](https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/R3.htm) has a line for each kind: about \$112.7 billion of service and other revenue, and \$25.5 billion of equipment revenue, such as phones. When a phone comes with a fixed-term plan, the customer signs one contract, and Verizon [divides its price](https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/R31.htm) between the two. The phone's part is revenue when the customer gets the phone, and the service's part is revenue as the months go by.
+
+</RealExample>
 
 ---
 
@@ -53,6 +120,21 @@ An agreement is a contract under the revenue recognition model only when all fiv
 
 Two or more contracts entered into at or near the same time with the same customer are **combined** if any of the following applies: they were negotiated as a package with a single commercial objective, the price in one depends on the price or performance of the other, or the goods or services promised in them are a single performance obligation.
 
+Kodiak Corp. sells a hotel an industrial dryer for \$2,000 on Monday and two years of maintenance for \$18,000 on Thursday. On their own, the dryer sells for \$15,000 and the maintenance for \$5,000. The dryer is cheap only because the maintenance is not, so the price in one contract depends on the other, and Kodiak accounts for the two as one \$20,000 contract. Kept apart, they would show \$13,000 too little revenue when the dryer is delivered, and \$13,000 too much over the two years of maintenance.
+
+```drawing
+id: FIG-FAR-01675
+# Kept apart, both prices are wrong
+text: Two bars of $20,000. The two papers say $2,000 for the dryer and $18,000 for the maintenance. On their own, the dryer sells for $15,000 and the maintenance for $5,000.
+slide: far/10.2/combine/2
+stack max=20000 What the two papers say
+- green 2000 $2,000 ;; Dryer
+- gray 18000 $18,000 ;; Maintenance
+stack max=20000 What they sell for on their own
+- green 15000 $15,000 ;; Dryer
+- gray 5000 $5,000 ;; Maintenance
+```
+
 ### Contract Modifications {/* #contract-modifications */}
 
 <Picture name="signing" />
@@ -60,7 +142,7 @@ Two or more contracts entered into at or near the same time with the same custom
 A modification is treated as a **separate contract** when both conditions are met:
 
 1. The scope increases because of **distinct** goods or services, **and**
-2. The price increases by the **standalone selling price** of those goods or services
+2. The price increases by the **standalone selling price** of those goods or services, adjusted where it applies for the circumstances of the contract (such as selling costs that the entity avoids because it already has the customer)
 
 If the modification is not a separate contract, it is accounted for in one of two ways. If the remaining goods or services are distinct from those already transferred, the entity accounts for it **prospectively**, as if it had terminated the old contract and created a new one. If they are not distinct, the entity records a **cumulative catch-up adjustment** to revenue on the existing contract. Under the prospective method, the consideration not yet recognized under the original contract and the consideration added by the modification are pooled and allocated to the goods or services still to be delivered; revenue already recognized is not adjusted.
 
@@ -79,6 +161,50 @@ fork
 - Is what is left distinct from what was delivered? | Yes > Prospective ;; What is left is pooled
 - (end) Cumulative catch-up
 ```
+
+Kodiak Corp. agrees to sell a hotel 100 coffee makers for \$100 each. After Kodiak has delivered 60 of them, the hotel orders 20 more. By then, Kodiak sells the same coffee maker to anybody for \$95, so the price of the new ones decides the accounting:
+
+| The hotel pays | Accounting | Revenue for each one still to come |
+|---|---|---|
+| \$95 each | Separate contract | \$100 for the 40 old ones, \$95 for the 20 new ones |
+| \$70 each | Prospective | (40 × \$100 + 20 × \$70) ÷ 60 = **\$90** for all 60 |
+
+Either way, the first 60 stay at \$100 each. Under the prospective method, it does not matter which coffee maker goes out next: recording the 40 at \$100 first, and then the 20 at \$70, would put revenue in the wrong year.
+
+The bills still follow the order. Say that by year-end, Kodiak has shipped the 40 old ones and billed them at \$100, for \$4,000. Its revenue is 40 × \$90 = \$3,600, and the other \$400 is a contract liability. The last 20 go out next year: Kodiak bills them at \$70, for \$1,400, and the \$400 brings their revenue to \$1,800, which is \$90 each again.
+
+```journal
+By year-end
+Dr. Accounts receivable[a] 4,000
+    Cr. Sales revenue[r] 3,600
+    Cr. Contract liability[l] 400
+```
+
+```journal
+Next year
+Dr. Accounts receivable[a] 1,400
+Dr. Contract liability[l] 400
+    Cr. Sales revenue[r] 1,800
+```
+
+A change does not have to add anything. Say that the hotel orders no more coffee makers and only gets a lower price, \$95, for the 40 still to come. Nothing distinct is added, so this cannot be a separate contract. What is left is distinct from what was delivered, so the change is prospective: the 40 bring in \$95 each, and the first 60 stay at \$100.
+
+<Picture name="hotel-kitchen" />
+
+A half-finished job is different. Kodiak is also building the hotel a custom kitchen for \$100,000, a single performance obligation. The work is 50% complete, and Kodiak has recognized \$50,000, when the hotel asks for a bigger kitchen and agrees to a price of \$120,000. Next to the bigger job, the same work is only 45% complete. What is left is not distinct from what is already built, so Kodiak cannot start over. Revenue to date becomes \$120,000 × 45% = \$54,000, and the \$4,000 difference is revenue on the day of the change:
+
+```journal
+Dr. Contract asset[a] 4,000
+    Cr. Revenue[r] 4,000
+```
+
+A catch-up can also go the other way. Had the price gone up only to \$105,000, revenue to date would be \$47,250, and Kodiak would take back \$2,750.
+
+<RealExample logos="lockheed-martin" title="A changed order joins the job under way">
+
+Lockheed Martin's contracts with the U.S. government change often while the work is under way. In its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/R30.htm), the company says that such changes are generally not distinct from the work already promised. So they are "accounted for as if they were part of the existing contract and recognized as a cumulative adjustment to revenue."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00508">
 
@@ -121,6 +247,30 @@ A good or service is **distinct** if both conditions are met:
 2. **Distinct within the context of the contract:** it is separately identifiable from other promises in the contract (it is not, for example, an input to a combined item the customer contracted for)
 
 Bear Co. sells a software license and provides 2 years of post-contract customer support (PCS). The software functions without the PCS. These are **two** performance obligations because the license is distinct from the PCS.
+
+<RealExample logos="microsoft" title="The same company, one promise or two">
+
+Microsoft sells licenses for software that runs on a customer's own computers, along with rights to updates and support. In its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R29.htm), it treats those licenses as distinct performance obligations, with their revenue upfront. It also sells Office 365, where the desktop apps and the cloud services depend on each other. Those are "accounted for together as one performance obligation," with revenue over the period of service.
+
+</RealExample>
+
+<Picture name="slanted-washer" />
+
+Count the promises by what the work does, and not by the lines on the invoice. Kodiak Corp. sells a hotel a washing machine, its installation, and two years of maintenance for one price. If the installation is routine, other companies could do it and it does not change the machine, so there are **three** performance obligations. But if the laundry room has a sloping ceiling and Kodiak has to rebuild the machine to fit, the installation changes the machine itself. The hotel is buying one thing, a machine that fits, so the machine and the installation are one obligation, and there are **two** in all. The maintenance counts once either way: 24 months of the same service, provided in the same way, are a series.
+
+```drawing
+id: FIG-FAR-01676
+# The same invoice, but a different count
+text: Two bars of three promises. With routine installation, the machine, the installation, and the maintenance are three obligations. When the machine is rebuilt to fit, the machine and the installation are one obligation and the maintenance is the other, two in all.
+slide: far/10.2/bundle/6
+stack max=3 Routine installation: three obligations
+- gray 1 Machine
+- gray 1 Installation
+- gray 1 Maintenance
+stack max=3 Rebuilt to fit: two obligations
+- green 2 Machine and installation
+- gray 1 Maintenance
+```
 
 Shipping and handling deserves a note. Shipping performed **before** the customer obtains control is a fulfillment cost, not a performance obligation. Shipping performed **after** control transfers is a separate performance obligation, unless the entity makes a policy election to account for it as a fulfillment activity. When that election is made, the entity recognizes the full transaction price when control of the goods transfers and **accrues the estimated shipping and handling cost** at that same time so the cost is matched with the revenue.
 
@@ -216,6 +366,44 @@ stack max=220500 Paid before delivery: revenue of $220,500
 - green 20500 $20,500 ;; Interest expense
 ```
 
+The rate is the one that the two parties would use in a **separate loan** on the day the contract starts. It reflects the credit of whoever borrows: the customer when it pays late, and the seller when the customer pays early. Once it is set, it does not change, even if market rates move.
+
+**Paid late.** On January 1, Year 1, Kodiak Roasters Inc. delivers a coffee roaster with a cash price of \$200,000. The customer will pay \$233,280 on December 31, Year 2, which is 8% a year. Revenue is the cash price, all in Year 1, and the note then earns interest, which is reported apart from revenue:
+
+| | Note, start of year | Interest income at 8% | Note, end of year |
+|---|---:|---:|---:|
+| Year 1 | \$200,000 | \$16,000 | \$216,000 |
+| Year 2 | 216,000 | 17,280 | **\$233,280** |
+
+```journal
+January 1, Year 1
+Dr. Notes receivable[a] 200,000
+    Cr. Sales revenue[r] 200,000
+```
+
+```journal
+December 31, Year 1
+Dr. Notes receivable[a] 16,000
+    Cr. Interest income[r] 16,000
+```
+
+Recording a sale of \$233,280 would overstate revenue by \$33,280. If you know only the later payment, work back with the present value factor for 8% and two years: \$233,280 × 0.857339 = \$200,000.
+
+**Paid early.** On the same day, a hotel that is still being built pays Kodiak \$150,000 for coffee machines that it will get on December 31, Year 2. Kodiak would pay 6% to borrow. The cash is a contract liability, and it grows until delivery:
+
+| | Liability, start of year | Interest expense at 6% | Liability, end of year |
+|---|---:|---:|---:|
+| Year 1 | \$150,000 | \$9,000 | \$159,000 |
+| Year 2 | 159,000 | 9,540 | **\$168,540** |
+
+```journal
+December 31, Year 1
+Dr. Interest expense[x] 9,000
+    Cr. Contract liability[l] 9,000
+```
+
+At delivery, the whole \$168,540 is revenue, \$18,540 more than the cash. Do not discount the \$150,000: cash that came in today is already worth what it says.
+
 Not every gap between payment and delivery requires a financing adjustment. Under U.S. GAAP, a contract does **not** have a significant financing component (or no adjustment is needed) in four situations:
 
 - **One-year practical expedient:** At contract inception, the entity expects the period between customer payment and transfer of the promised good or service to be **one year or less**.
@@ -272,6 +460,12 @@ Noncash consideration, such as goods, services, or shares received from the cust
 
 Specific GAAP guidance (eligible for testing January 1, 2027) addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this noncash consideration guidance, and not the derivatives or equity securities rules, until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under those other rules. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under the equity securities rules.
 
+So a change in the share price can reach the income statement, but not as revenue. Say that Kodiak Roasters Inc. runs a cafe chain's coffee bars for a year that starts on April 1, Year 1. On that day, the chain pays with 4,000 of its own shares, worth \$25 each, which are Kodiak's to keep. By December 31, they are worth \$32:
+
+- **Price:** 4,000 × \$25 = \$100,000, and it stays there.
+- **Year 1 revenue:** nine of the 12 months are done, so \$100,000 × 9/12 = **\$75,000**. The other \$25,000 is a contract liability.
+- **The shares:** they gained 4,000 × \$7 = \$28,000, a **gain on an investment**.
+
 <MultipleChoice id="MCQ-FAR-00512">
 
 On April 1, Year 1, Polar Co. agreed to provide a customer with one year of consulting services, performed evenly, in exchange for 2,000 shares of the customer's stock. The shares were worth \$15 each at contract inception and \$18 each at December 31, Year 1. Polar's standalone selling price for the services is \$28,000. What amount of revenue should Polar recognize for Year 1?
@@ -314,6 +508,27 @@ Polar Co. pays a retailer \$50,000 for shelf space. This is consideration payabl
 Dr. Revenue (contra)[cr]       50,000
     Cr. Cash[a]                        50,000
 ```
+
+<RealExample logos="procter-gamble" title="Paying the stores that sell the detergent">
+
+Procter & Gamble, which makes Tide and Pampers, sells to stores and also gives them money back, such as allowances on the price and funds to promote its products. That money comes off its own sales: in its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/R29.htm), its sales are "recorded net of trade promotion spending." On June 30, 2026, it [still owed](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/R49.htm) \$4.1 billion for marketing and promotion, an amount that covers more than its payments to stores.
+
+</RealExample>
+
+One payment can have two parts. In Year 1, Kodiak Roasters Inc. sells \$800,000 of coffee to a supermarket chain, which has paid for it. Kodiak pays the chain \$45,000 for a good place on the shelf, and \$35,000 for ads in the chain's magazine. Other magazines would charge \$25,000 for the same ads.
+
+- **The shelf** gives Kodiak nothing distinct, so all \$45,000 comes off revenue.
+- **The ads** are a distinct service worth \$25,000, which is advertising expense.
+- **The extra \$10,000** buys nothing, so it comes off revenue, too.
+- **Revenue** is \$800,000 - \$45,000 - \$10,000 = **\$745,000**.
+
+```journal
+Dr. Revenue (contra)[cr]       55,000
+Dr. Advertising expense[x]     25,000
+    Cr. Cash[a]                        80,000
+```
+
+**When does revenue go down?** At the later of two dates: when the company recognizes the revenue from the sale, and when it pays or promises to pay. A promise made in January to pay for December's sales reduces revenue in January, unless the company already meant to make the payment in December, in which case it was variable consideration from the start.
 
 Some companies pay customers in equity, for example warrants that vest as the customer buys more. This **share-based consideration payable to a customer** is measured under the stock compensation rules and also reduces the transaction price. Clarified GAAP guidance (eligible for testing January 1, 2027) highlights three points for these awards: vesting conditions based on the customer's purchases (including purchases by the customer's own customers) are **performance conditions**; the entity must **estimate forfeitures** rather than recognize them as they occur; and the variable consideration constraint does not apply. Awards to employees and other nonemployees are unaffected.
 
@@ -382,6 +597,12 @@ stack max=500000 Price $500,000, revenue $400,000
 - (hatch) 100000 $100,000 ;; Price concession
 ```
 
+<RealExample logos="hca-healthcare" title="A discount that nobody wrote down">
+
+HCA Healthcare treats patients who have no insurance, and it knows from past collections that many of them will not pay the whole bill. In its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/R28.htm), it calls the part it does not expect to collect an implicit price concession, and takes it off revenue when it treats the patient. These estimates came to about \$7.7 billion at December 31, 2025. They are not credit loss expense, because HCA did not expect to collect that money in the first place.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00514">
 
 In December, Year 1, Grizzly Inc. delivered 1,000 units to a new customer at a contract price of \$300 per unit. Based on its customary practice, it expects to accept \$240,000 in full payment, which the customer is able and intends to pay. The units cost \$180,000, and the customer had paid \$150,000 by December 31, Year 1. What amount of revenue should Grizzly recognize for Year 1?
@@ -438,6 +659,12 @@ Dr. Credit loss expense[x] 30,000
 
 The transaction price is allocated to each performance obligation based on **relative standalone selling prices (SSP)**.
 
+<RealExample logos="apple" title="Part of every iPhone's price waits">
+
+A customer sees one box and one price, but Apple counts two promises in an iPhone, as its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R10.htm) explains. One is the phone with the software on it. The other is the services that come with it, such as iCloud, Siri, and Maps. Apple splits the price between them by standalone selling price. The phone's part is revenue at the sale, and the services' part becomes revenue evenly over the time that Apple expects to provide them.
+
+</RealExample>
+
 ### Determining Standalone Selling Price {/* #determining-standalone-selling-price */}
 
 The best evidence of SSP is the **observable price** when the entity sells the good or service separately. If that price is not directly observable, SSP is estimated using one of these methods:
@@ -447,6 +674,12 @@ The best evidence of SSP is the **observable price** when the entity sells the g
 | Adjusted market assessment | Estimate the price customers in the market would pay |
 | Expected cost plus margin | Forecast costs and add an appropriate margin |
 | Residual approach | Total transaction price minus the observable SSPs of the other goods or services; allowed only if SSP is highly variable or uncertain |
+
+<RealExample logos="oracle" title="The license gets what the support leaves">
+
+Oracle sells software licenses together with support. It knows what the support sells for on its own, but it sells the same license "for a broad range of amounts," as its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R12.htm) says. So the support gets its standalone selling price first, and the license gets the rest.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00516">
 
@@ -872,6 +1105,14 @@ A performance obligation is satisfied over time if **any one** of the following 
 2. The entity's performance creates or enhances an asset the customer controls (for example, a building on the customer's land)
 3. The entity's performance does not create an asset with an alternative use to the entity, **and** the entity has an enforceable right to payment for performance completed to date
 
+There is a quick check for the first one. If another company took over halfway, would it have to do the finished work again? If not, the customer has already received the benefit of that work, and it is revenue over time. A cleaning company that takes over in June does not have to clean May's floors again.
+
+<RealExample logos="fedex" title="Revenue from a package that is halfway there">
+
+FedEx records revenue while a package is on its way, and not on the day it arrives. As its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R35.htm) puts it, customers "receive the benefit of our services as the goods are transported from one location to another." If another carrier took over halfway, it would not have to drive the first half again. But FedEx cannot bill for part of a trip, so for the packages on the road on May 31, 2026, its notes show a contract asset of \$760 million.
+
+</RealExample>
+
 Revenue is then recognized by measuring **progress** toward completion. **Output methods** measure value transferred, such as units delivered, milestones reached, or surveys of work performed. **Input methods** measure the entity's efforts, most often costs incurred to date relative to total expected costs (the cost-to-cost method):
 
 $$
@@ -1119,6 +1360,14 @@ Dr. Provision for loss on contract[l]  80,000
 ```
 
 Year 3 reports **\$0** gross profit or loss because the entire contract loss was recognized in Year 2. (Some companies charge the Year 2 accrual directly to Construction expense or Contract costs rather than a separate Loss on long-term contract line; both produce the same operating income and balance sheet provision.)
+
+The estimate can get worse more than once. Each time, the rest of the loss is recognized in the year it becomes evident, and not as the work goes on.
+
+<RealExample logos="boeing" title="Air Force One at a fixed price">
+
+Boeing agreed to turn two 747s into the new Air Force One, which it calls the VC-25B, under a fixed-price contract. The work has cost more than planned, so in a program of about \$4 billion, [Boeing added](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R105.htm) \$379 million to its expected loss in 2024 and another \$60 million in 2025. Its [accounting policy](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R39.htm) is the rule above: when a contract is expected to lose money, "a provision for the entire reach-forward loss on the long-term contract is recognized."
+
+</RealExample>
 
 ### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
@@ -1792,8 +2041,6 @@ Grizzly Inc.'s customers hold back 10% of each construction bill. At December 31
 Retainage has no rule of its own, so the usual question decides: is anything other than time still in the way? When the contractor must finish or repair the work, or when an inspection or another contractor's work must come first, the right is conditional, and the retainage is included in that contract's net contract asset or contract liability. Once only a waiting period remains, the right is unconditional, and the retainage is a receivable.
 
 </MultipleChoice>
-
----
 
 ---
 

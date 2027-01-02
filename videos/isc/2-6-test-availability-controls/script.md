@@ -1,223 +1,357 @@
 ---
 number: 2.6
 title: Test the availability controls
-subtitle: A1.1 through A1.3 in a SOC 2 engagement, from capacity to proven restores
+subtitle: How an auditor checks that a system will stay up
 bear: flag
 voice: Brendon
 spoken: shine
-strip: A1.1-A1.3 | Capacity & BIA | Sites & power | Proven restores
-links: Availability: the chapter, practice questions, and a simulation
+links: Availability: the chapter, its practice questions, and a simulation
 ---
 
-## Proving a system stays up (hook)
+## A promise you can't check yourself (hook)
 
 ```screen
-# A written recovery plan is __@ti1=yellow not audit evidence__
+# Will the system __@up* stay up__?
 [left 38]
-image disaster-hot-site 1:1 w=460
+image promise-to-customers 1:1 w=480
 [right]
-big Availability in SOC 2
+big Panda Industries
+text @bil It runs __@bil2 the billing system__ // for other companies
+text @prm It promises that the system __@prm2 will be there__
+--- @see
+# The customers __@see2=yellow can't look for themselves__
+[left 38]
+image it-auditor-at-rack 1:1 w=480
+[right]
+big @aud A service auditor looks for them
 list plain
-- @av Systems stay __@av1* available for operation and use__
-- @add Adds __@add1* A1.1 through A1.3__ // on top of Common Criteria
-- @gap Untested binders give __@gap1=yellow false comfort__ // until numbers and restores are tested
---- @three
-# Three __@ti2 SOC 2__ availability questions
-cards h=200
-- @c1 ![siem-log-radar] __@c1a* A1.1 Capacity__ ;; Monitor demand and // add room in time
-- @c2 ![data-center] __@c2a* A1.2 Infrastructure__ ;; Power, backups, and // alternate sites
-- @c3 ![checklist] __@c3a* A1.3 Recovery tests__ ;; Prove backups restore // complete and on time
+- @soc The report is called __@soc2 a SOC 2 report__
+- @ava This part of it is __@ava2 availability__
+--- @cr
+# Availability comes down to __@cr2 three things__
+cards h=230
+- @a1 ![tank-almost-full] __@a1b Room__ ;; Is there enough, // and is more on the way?
+- @a2 ![server-room-cooling] __@a2b Protection__ ;; Power, copies, and // a second place to run
+- @a3 ![restore-test] __@a3b Proof__ ;; Has anybody tried // the recovery?
+text @std In the standards: __@s11 A1.1__, __@s12 A1.2__, and __@s13* A1.3__
 ```
 
-A company can hand you a thick disaster recovery binder and still lose a day of orders when a server crashes. [ti1] A written plan is not audit evidence. [av] In a SOC 2 engagement covering availability, the service auditor tests whether systems stay [av1] available for operation and use to meet service commitments. [add] That adds three criteria, [add1] {A1.1|A one point one} through {A1.3|A one point three}, on top of the Common Criteria. [gap] Untested binders only give [gap1] false comfort. [three] Follow a service auditor examining Panda Industries, a cloud billing and hosting provider, across three [ti2] SOC 2 availability questions. [c1] Under [c1a] {A1.1|A one point one}, does Panda monitor capacity and add room before systems fill up? [c2] Under [c2a] {A1.2|A one point two}, are power protections, backups, and alternate sites in place? [c3] And under [c3a] {A1.3|A one point three}, does Panda test recovery and prove backups actually restore? [title] In this video, we'll audit Panda Industries end to end: [cap] capacity math under A1.1, [bia] the business impact analysis, [sites] alternate sites and power under A1.2, [restore] concrete restore evidence under A1.3, and [findings] classifying every SOC 2 finding.
+How do you know that a system will [up] stay up? Panda Industries runs [bil] [bil2] the billing system for a lot of other companies. And it promises them that the system [prm] [prm2] will be there when they need it. But those customers [see] [see2] can't walk in and look for themselves. So [aud] a service auditor looks for them, and writes [soc] [soc2] a SOC 2 report. The part that we want today is called [ava] [ava2] availability. [cr] It comes down to [cr2] three things. [a1] First, [a1b] room. Does the system have enough of it, and is more on the way? [a2] Second, [a2b] protection. That's the power, the copies, and a second place to run. [a3] And third, [a3b] proof. Has anybody tried the recovery? [std] In the standards, those three are [s11] {A1.1|A one point one}, [s12] {A1.2|A one point two}, and [s13] {A1.3|A one point three}. [title] In this video, you're the auditor. We'll test Panda's controls one at a time, and for each one that fails, we'll say what kind of failure it is.
 
-## Testing capacity monitoring under A1.1 (cap)
+## Two questions for every control (two)
 
 ```screen
-strip 1
-# __@ti1 A1.1__ asks whether warning beats lead time
+# Say that you promise __@hr a check every hour__
 [left 38]
-image alarm-watch 1:1 w=460
+image night-watch 1:1 w=500
 [right]
-big Panda Industries (99.9% SLA)
+big @g1 The plan: the guard walks by once a night
+text @g2 The guard never misses, // and __@g2b=yellow it still isn't enough__
+big @g3 The plan: the guard walks by every hour
+text @g4 On Tuesday, __@g4b=yellow the guard fell asleep__
+--- @q0
+# So ask __@q00 two questions, in this order__
+table The question | If the answer is no
+- @q1 Would it be enough, __@q1b if it ran as planned__? | @q1c __@q1c* A design deficiency__
+- @q2 Did it run, __@q2b every time__? | @q2c __@q2c* An operating deviation__
+text @ty A Type 1 report only asks the first. __@ty2 A Type 2 report__ asks both
+```
+
+Before we test anything, think of a night guard. You've promised somebody that the building gets [hr] a check every hour. [g1] Now say that the plan is for the guard to walk by once a night. The guard never misses a night, [g2] and [g2b] it still isn't enough. The plan is wrong. [g3] Or say that the plan is right, and the guard walks by every hour. [g4] But on Tuesday, [g4b] the guard fell asleep. That's a good plan that didn't run. [q0] So for every control, you ask [q00] two questions, in this order. [q1] First, would it be enough, [q1b] if it ran as planned? If not, that's [q1c] a design deficiency. [q2] Second, did it run, [q2b] every time? If not, that's [q2c] an operating deviation. [ty] A Type 1 report only asks the first question, for one date. [ty2] A Type 2 report asks both, and it covers a period, such as a year.
+
+## Is there enough room? (cap)
+
+```screen
+# Panda Industries __@ti1 watches its servers__
+[left 38]
+image tank-almost-full 1:1 w=460
+[right]
 list plain
-- @a1 Alert fires at __@a1a 75% capacity__
-- @a2 Peak usage grows __@a2a 5 points a day__
-- @a3 Adding capacity takes __@a3a 7 days__
-- @a4 Every alert fired on time: __@a4a=yellow sound design?__
---- @math
-# __@ti2 Five days of warning__ misses a seven-day build
-stack max=100 Panda Industries' processing capacity
-- @u1 gray 75 75% ;; Already used at alert
-- @u2 green 25 __@u2a 25% headroom__ ;; 5 days at 5 points/day
-eq @eq1 __@eq1a 25 points__ ÷ __@eq1b 5 / day__ | @eq2 = ((@eq2a 5 days)) warning | @eq3 vs. __@eq3a=yellow* 7 days__ to add
-note @fix Design deficiency for A1.1 ;; @fix2 Lowering alert to 60% gives 40 ÷ 5 = __@fix3* 8 days__
---- @opcap
-strip done 1 @o3 Warning > lead time
-# Once design fits, test __@ti3 alert follow-up__
-[left 38]
-image exhibits 1:1 w=460
-[right]
-table tight A1.1 capacity finding | Classification
-- @o1 No capacity monitoring | __@o1a=yellow* Design deficiency__
-- @o2 5-day alert, 7-day build | __@o2a=yellow* Design deficiency__
-- @o3 8-day alert; __@o3a 2 of 25__ late | __@o3b* Operating deviation__
+- @c1 The alert comes when they are __@c1b 75% full__
+- @c2 In busy weeks, they fill by __@c2b 5 points a day__
+- @c3 New servers take __@c3b 7 days__
+text @c4 The alert __@c4b came on time, every time__
+--- @al
+# The alert leaves __@ti2=yellow five days__, and it takes seven
+svg h=450
+<path d="M0 70H1560" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 10" fill="none" /><text x="0" y="46" class="ax">Full: 100%</text>
+<g data-at="al" data-fx="fade"><rect x="32.9333" y="140" width="107.467" height="210" fill="var(--ahead)" /></g>
+<text x="86.6667" y="124" text-anchor="middle" font-weight="500" data-at="al">75%</text>
+<text x="86.6667" y="390" text-anchor="middle" class="ax">Day 0</text>
+<g data-at="gr" data-fx="fade"><rect x="206.267" y="126" width="107.467" height="224" fill="var(--ahead)" /></g>
+<text x="260" y="390" text-anchor="middle" class="ax">Day 1</text>
+<g data-at="gr+0.3" data-fx="fade"><rect x="379.6" y="112" width="107.467" height="238" fill="var(--ahead)" /></g>
+<text x="433.333" y="390" text-anchor="middle" class="ax">Day 2</text>
+<g data-at="gr+0.6" data-fx="fade"><rect x="552.933" y="98" width="107.467" height="252" fill="var(--ahead)" /></g>
+<text x="606.667" y="390" text-anchor="middle" class="ax">Day 3</text>
+<g data-at="gr+0.9" data-fx="fade"><rect x="726.267" y="84" width="107.467" height="266" fill="var(--ahead)" /></g>
+<text x="780" y="390" text-anchor="middle" class="ax">Day 4</text>
+<g data-at="d5" data-fx="fade"><rect x="899.6" y="70" width="107.467" height="280" fill="var(--text)" /></g>
+<text x="953.333" y="390" text-anchor="middle" class="ax">Day 5</text>
+<g data-at="d7" data-fx="fade"><rect x="1072.93" y="70" width="107.467" height="280" fill="var(--text)" /></g>
+<text x="1126.67" y="390" text-anchor="middle" class="ax">Day 6</text>
+<g data-at="d7" data-fx="fade"><rect x="1246.27" y="70" width="107.467" height="280" fill="var(--text)" /></g>
+<text x="1300" y="390" text-anchor="middle" class="ax">Day 7</text>
+<g data-at="d7" data-fx="fade"><rect x="1419.6" y="70" width="107.467" height="280" fill="var(--text)" /></g>
+<text x="1473.33" y="390" text-anchor="middle" class="ax">Day 8</text>
+<text x="1300" y="438" text-anchor="middle" font-weight="500" data-at="d7!" hl="d7+0.3=yellow">New servers</text>
+<text x="953.333" y="438" text-anchor="middle" font-weight="500" data-at="d5!" hl="d5+0.3=yellow">Full</text>
+<text x="86.6667" y="438" text-anchor="middle" font-weight="500" data-at="al">Alert</text>
+text @dd It came on time, and it came too late: __@dd2* a design deficiency__
+--- @low
+# Move the alert __@low2* to 60%__
+svg h=450
+<path d="M0 70H1560" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 10" fill="none" /><text x="0" y="46" class="ax">Full: 100%</text>
+<g data-at="n1" data-fx="fade"><rect x="32.9333" y="182" width="107.467" height="168" fill="var(--ahead)" /></g>
+<text x="86.6667" y="166" text-anchor="middle" font-weight="500" data-at="n1">60%</text>
+<text x="86.6667" y="390" text-anchor="middle" class="ax">Day 0</text>
+<g data-at="n1+0.2" data-fx="fade"><rect x="206.267" y="168" width="107.467" height="182" fill="var(--ahead)" /></g>
+<text x="260" y="390" text-anchor="middle" class="ax">Day 1</text>
+<g data-at="n1+0.4" data-fx="fade"><rect x="379.6" y="154" width="107.467" height="196" fill="var(--ahead)" /></g>
+<text x="433.333" y="390" text-anchor="middle" class="ax">Day 2</text>
+<g data-at="n1+0.6" data-fx="fade"><rect x="552.933" y="140" width="107.467" height="210" fill="var(--ahead)" /></g>
+<text x="606.667" y="390" text-anchor="middle" class="ax">Day 3</text>
+<g data-at="n1+0.8" data-fx="fade"><rect x="726.267" y="126" width="107.467" height="224" fill="var(--ahead)" /></g>
+<text x="780" y="390" text-anchor="middle" class="ax">Day 4</text>
+<g data-at="n1+1" data-fx="fade"><rect x="899.6" y="112" width="107.467" height="238" fill="var(--ahead)" /></g>
+<text x="953.333" y="390" text-anchor="middle" class="ax">Day 5</text>
+<g data-at="n1+1.2" data-fx="fade"><rect x="1072.93" y="98" width="107.467" height="252" fill="var(--ahead)" /></g>
+<text x="1126.67" y="390" text-anchor="middle" class="ax">Day 6</text>
+<g data-at="n3" data-fx="fade"><rect x="1246.27" y="84" width="107.467" height="266" fill="var(--ahead)" /></g>
+<text x="1300" y="390" text-anchor="middle" class="ax">Day 7</text>
+<g data-at="n2" data-fx="fade"><rect x="1419.6" y="70" width="107.467" height="280" fill="var(--text)" /></g>
+<text x="1473.33" y="390" text-anchor="middle" class="ax">Day 8</text>
+<text x="1300" y="438" text-anchor="middle" font-weight="500" data-at="n3!" hl="n3+0.3*">New servers</text>
+<text x="1473.33" y="438" text-anchor="middle" font-weight="500" data-at="n2!" hl="n2+0.3=yellow">Full</text>
+<text x="86.6667" y="438" text-anchor="middle" font-weight="500" data-at="n1">Alert</text>
+text @n2 __@n2a 40 points__ ÷ 5 a day = __@n2b 8 days__
 ```
 
-Start before anything fails, with [ti1] {A1.1|A one point one}: monitoring and managing processing capacity. [a1] Panda Industries promises 99.9% availability under its {SLA|S L A} and alerts operations at [a1a] 75% capacity. [a2] At peak, usage climbs [a2a] 5 percentage points a day, [a3] and adding capacity takes [a3a] 7 days. [a4] Every alert fired right on time. [a4a] Is the design suitable? [math] Check the timing. [u1] At the alert, 75% of capacity is already used, [u2] leaving [u2a] 25 points of headroom. [eq1] Divide [eq1a] 25 points by [eq1b] 5 points a day, [eq2] and the alert buys only [eq2a] [ti2] 5 days of warning. [eq3] Because adding servers takes [eq3a] 7 days, Panda runs out of room 2 days early even if engineers act instantly. Do not divide 75 or 100 by 5; only headroom above the threshold counts. [fix] That is a design deficiency for {A1.1|A one point one} despite zero operating misses. [fix2] Lowering the threshold to 60% gives 40 points of headroom, or [fix3] 8 days of warning, beating the 7-day build. [opcap] Once design leaves enough margin, including any response window before work starts, test [ti3] alert follow-up. [o1] No monitoring is a [o1a] design deficiency. [o2] Warning too late is a [o2a] design deficiency. [o3] Letting [o3a] 2 of 25 alerts sit unanswered for 4 days on an 8-day design is an [o3b] operating deviation, even if capacity never hit 100%.
+Let's start with room. Panda [ti1] watches how full its servers are. [c1] When they're [c1b] 75% full, somebody gets an alert. [c2] In the busy weeks, they fill up by [c2b] 5 points a day. [c3] And it takes [c3b] 7 days to add new servers. [c4] You look at the year, and the alert [c4b] came on time, every time. So is it a good control? Draw it. [al] On the day of the alert, it's at 75. [gr] Then it goes up 5 points a day, [d5] and on day 5, it's full. But [d7] the new servers don't come until day 7. So it gives [ti2] five days of warning for a job that takes seven. [dd] Nobody made a mistake, and the servers still fill up. That's [dd2] a design deficiency. [low] The fix is to [low2] move the alert to 60%. [n1] Now when somebody gets the alert, there are [n2] [n2a] 40 points left. At 5 points a day, that's [n2b] 8 days of warning. [n3] The servers come on day 7, just before it's full.
 
-## Checking the business impact analysis (bia)
+## Does anybody answer the alert? (late)
 
 ```screen
-strip 2
-# Every recovery target starts in __@ti1 the BIA__
-svg h=460
-<g data-at="b1" data-fx="fade"><icon name="list-checks" x="150" y="24" size="72" /><text x="150" y="212" text-anchor="middle" font-weight="500">1. Functions</text><text x="150" y="256" text-anchor="middle" class="ax sm">Critical work</text><text x="150" y="292" text-anchor="middle" class="ax sm">and systems</text></g>
-<g data-at="b2" data-fx="fade"><icon name="trending-up" x="470" y="24" size="72" class="green" /><text x="470" y="212" text-anchor="middle" font-weight="500">2. Impact</text><text x="470" y="256" text-anchor="middle" class="ax sm">Damage growth</text><text x="470" y="292" text-anchor="middle" class="ax sm">over time</text></g>
-<g data-at="b3" data-fx="fade"><icon name="clock" x="790" y="24" size="72" class="green" /><text x="790" y="212" text-anchor="middle" font-weight="500">3. Objectives</text><text x="790" y="256" text-anchor="middle" class="ax sm">Set RTO,</text><text x="790" y="292" text-anchor="middle" class="ax sm">RPO, and MTD</text></g>
-<g data-at="b4" data-fx="fade"><icon name="server" x="1110" y="24" size="72" /><text x="1110" y="212" text-anchor="middle" font-weight="500">4. Resources</text><text x="1110" y="256" text-anchor="middle" class="ax sm">Sites, people,</text><text x="1110" y="292" text-anchor="middle" class="ax sm">and backups</text></g>
-<g data-at="b5" data-fx="fade"><icon name="arrow-up-narrow-wide" x="1430" y="24" size="72" /><text x="1430" y="212" text-anchor="middle" font-weight="500">5. Prioritize</text><text x="1430" y="256" text-anchor="middle" class="ax sm">Restore vital</text><text x="1430" y="292" text-anchor="middle" class="ax sm">work first</text></g>
-<trail y="142" stops="b1 150, b2 470, b3 790, b4 1110, b5 1430" />
-note @ord Order matters ;; @ord2 Measure __@ord3* impact over time__ before setting targets or picking tools
---- @impact
-# Why __@ti2 disruption impact__ drives the targets
+# With the new alert, there is __@ti1=yellow one day to spare__
 [left 38]
-image hourglass 1:1 w=460
+image bell 1:1 w=420
 [right]
-big Business impact analysis (BIA)
 list plain
-- @im1 Weigh financial, legal, operational, // and __@im1a reputational harm__ hour by hour
-- @im2 __@im2a* RTO__: longest downtime // __@im2b* RPO__: largest data loss
-- @im3 __@im3a* MTD__: outer limit where harm // turns __@im3b* severe or irreversible__
---- @table
-strip done 2 @ok2 RTO <= MTD
-# Spot the __@ti3=yellow broken row__ in Panda Industries' BIA
-table tight System | RTO | RPO | MTD
-- @t1 Payroll | 24 hr | 4 hr | 72 hr
-- @t2 Accounts payable | 8 hr | 15 min | 48 hr
-- @t3 __@t3a=yellow* General ledger__ | __@t3b=yellow 48 hr__ | 1 hr | __@t3c=yellow 24 hr__
-- @t4 Fixed assets | 72 hr | __@t4a 168 hr__ | 240 hr
-note @ok Two BIA checks ;; __@ok1* RTO cannot exceed MTD__ (fix GL); __@ok2 RPO > RTO is fine__
+- @s0 8 days of warning
+- @s1 7 days to add servers
+- @s2 So somebody has to answer __@s2b within 1 day__
+--- @t0
+# Take the whole list, and __@t00 pick from it__
+table One year of alerts | How many
+- @t1 All the alerts, __@t1b from the system itself__ | __@t1c 60__
+- @t2 The ones that you test | __@t2b 25__
+- @t3 Answered within a day | __@t3b 23__
+- @t4 Nobody answered for 4 days | __@t4b=yellow* 2__
+text @t5 The servers never filled up, and __@t5b=yellow it is still a deviation__
 ```
 
-Recovery controls need a yardstick, and that comes from [ti1] the business impact analysis, or {BIA|B I A}. It moves in five steps. [b1] Identify critical functions and their systems. [b2] Assess how disruption impact grows over time. [b3] Set recovery targets: {RTO|R T O}, {RPO|R P O}, and {MTD|M T D}. [b4] Identify sites, backups, and staff needed to meet them. [b5] Prioritize recovery so vital work returns first. [ord] The exam tests that order: [ord2] measure [ord3] how impact grows over time before setting objectives or picking backup types and site vendors. [impact] [im1] That [ti2] impact check tracks financial, legal, operational, and [im1a] reputational harm hour by hour. [im2] It sets [im2a] {RTO|R T O}, longest acceptable downtime, and [im2b] {RPO|R P O}, largest acceptable data loss in time. [im3] Beyond them sits [im3a] {MTD|M T D}, where damage becomes [im3b] severe or irreversible. [table] Now audit Panda Industries' {BIA|B I A} for [ti3] the broken row. [t1] Payroll fits 24 hours inside 72: fine. [t2] Accounts payable fits 8 hours inside 48 with a 15-minute {RPO|R P O}: fine. [t3] Look at [t3a] the general ledger: its {RTO|R T O} is [t3b] 48 hours, longer than its [t3c] 24-hour {MTD|M T D}, so recovery would finish a full day after severe harm already hit. [t4] Fixed assets has a [t4a] 168-hour {RPO|R P O} above its 72-hour {RTO|R T O}. [ok] Keep both rules straight: [ok1] {RTO|R T O} can never exceed {MTD|M T D}, [ok2] while {RPO|R P O} can exceed {RTO|R T O} because data loss and downtime are separate clocks.
+Say that Panda had that better alert all year. It only leaves [ti1] one day to spare. [s0] There are 8 days of warning, [s1] and the servers take 7, [s2] so somebody has to answer [s2b] within 1 day. So now you ask the second question. Did they? [t0] Here's how you'd [t00] test it. [t1] Get the list of all the alerts in the year, and get it [t1b] from the system itself, so that nobody can leave one out. There were [t1c] 60. [t2] You pick [t2b] 25 of them, and for each one, you compare the time of the alert with the time that somebody answered. [t3] In [t3b] 23 cases, it was within a day. [t4] But two times, nobody answered for 4 days. [t4b] That's an operating deviation. [t5] And it doesn't matter that the servers never filled up that week. [t5b] Panda got lucky, and luck isn't a control.
 
-## Sites and protections under A1.2 (sites)
+## Are the limits right? (bia)
 
 ```screen
-strip 3
-# __@ti1 Alternate sites__ trade cost for speed
-table tight Site type | What is ready | Time | Cost
-- @s1 __@s1a* Hot site__ | Current systems & data | __@s1b* Min to hours__ | Highest
-- @s2 __@s2a* Cloud recovery__ | Replicated, on demand | __@s2b* Min to hours__ | Storage first
-- @s3 __@s3a Warm site__ | Hardware; load data | __@s3b Hours to days__ | Moderate
-- @s4 __@s4a Cold site__ | Space, power, cooling | __@s4b=yellow Days to weeks__ | Lowest
---- @mismatch
-# A warm site on an __@ti2=yellow 8-hour RTO__ fails A1.2
+# Where did the __@ti1 recovery limits__ come from?
+list numbers
+- @b1 What does the company do, and with __@b1b which systems__?
+- @b2 How does the harm grow, __@b2b* hour by hour__?
+- @b3 So how soon must __@b3b each system be back__?
+- @b4 What would __@b4b that take__?
+- @b5 Which one __@b5b comes first__?
+text @bk Tools first, and limits afterward? __@bk2=yellow That is backward__
+--- @tb
+# One of these limits __@ti2=yellow can't be right__
+table System | Back within (RTO) | Severe harm after (MTD)
+- @m1 Payroll | __@m1b 24 hours__ | __@m1c 72 hours__
+- @m2 Billing | __@m2b 8 hours__ | __@m2c 72 hours__
+- @m3 General ledger | __@m3b=yellow 48 hours__ | __@m3c=yellow* 24 hours__
+text @m4 The recovery time has to be __@m4b shorter than the maximum__
+```
+
+The second part is protection. But first, how much protection does Panda need? That comes from [ti1] its recovery limits, and you check where those came from. They should come from a business impact analysis, and it's done in this order. [b1] What does the company do, and with [b1b] which systems? [b2] How does the harm grow, [b2b] hour by hour, when one's down? [b3] So how soon must [b3b] each system be back? [b4] What would [b4b] that take, in people, copies, and places to run? [b5] And which one [b5b] comes first? [bk] If somebody buys the tools first and sets the limits afterward, [bk2] that's backward. [tb] Then read the limits themselves. [m1] Payroll has to be back in [m1b] 24 hours, and the harm gets severe after [m1c] 72. That works. [m2] Billing is [m2b] 8, against [m2c] 72. That works, too. [m3] But look at the general ledger. The plan brings it back in [m3b] 48 hours, and the harm is severe after [m3c] 24. [ti2] So even if the plan goes perfectly, it's a day late. [m4] The recovery time always has to be [m4b] shorter than the maximum.
+
+## A second place to run (sites)
+
+```screen
+# The billing system has __@ti1 8 hours__
 [left 38]
-image cloud-shared-layers 4:3 w=480
+image twin-data-centers 4:3 w=540
 [right]
-doc Billing BIA & site ;; Panda Industries
-- @m1 Recovery time (RTO) | __@m1a 8 hours__
-- @m2 Max downtime (MTD) | 72 hours
-- @m3 (hl@m3a) Warm site restore | __@m3a=yellow* ~48 hours__
-note @m4 Beat RTO, not just MTD ;; Needs a __@m4a* hot site or cloud recovery__
---- @env
-strip done 3 @e3 Site, power, backups
-# __@ti3 A1.2__ also guards primary power and backups
-cards h=195
-- @e1 ![servers] __@e1a* Power pair__ ;; UPS bridges seconds; // generator runs hours
-- @e2 ![fire-station] __@e2a Heat & fire__ ;; Redundant cooling, // smoke, clean-agent gas
-- @e3 ![broken-pipe] __@e3a Water & backups__ ;; Leak sensors, raised // floors, offsite copies
+big @v1 The second site is a warm one
+list plain
+- @v2 The __@v2b servers are there__
+- @v3 The __@v3b=yellow data has to be loaded__
+- @v4 In the last exercise, it took __@v4b=yellow 48 hours__
+--- @sc
+# It beats the wrong limit __@ti2=yellow and misses the right one__
+timeline 0..80 pad=110
+- @h1 8 __@h1b 8 hours__ ;; RTO
+- @h3 72 __@h3b 72 hours__ ;; MTD
+- @h2 span green 0..48 The warm site: __@h2b=yellow 48 hours__
+text @h5 This is __@h5b* a design deficiency__
+--- @op
+# What __@op2 would be fast enough__?
+table A place to run | Ready in | What it costs
+- @o1 Hot site | __@o1b Minutes to hours__ | @o1c The most
+- @o2 Cloud recovery | __@o2b Minutes to hours__ | @o2c __@o2c* Mostly storage__, until you need it
+- @o3 Warm site | __@o3b=yellow Hours to days__ | @o3c Less
+- @o4 Cold site | __@o4b=yellow Days to weeks__ | @o4c The least
 ```
 
-Criterion {A1.2|A one point two} covers recovery sites, backups, and environmental protections. Start with [ti1] alternate processing sites. [s1] A [s1a] hot site holds current systems and live data, resuming in [s1b] minutes to hours at the highest cost. [s2] [s2a] Cloud-based recovery replicates virtual systems to a cloud provider and starts them on demand in [s2b] minutes to hours while paying mainly for storage until needed. [s3] A [s3a] warm site has hardware and links ready, but loading systems and data takes [s3b] hours to days. [s4] A [s4a] cold site supplies space, power, and cooling only, taking [s4b] days to weeks. [mismatch] Always test the site against the {BIA|B I A}. [m1] Panda's billing system has an [m1a] [ti2] 8-hour {RTO|R T O} [m2] and a 72-hour {MTD|M T D}. [m3] Its leased warm site takes [m3a] about 48 hours to load and restore. Finishing inside the 72-hour {MTD|M T D} does not save it: missing the 8-hour {RTO|R T O} is an {A1.2|A one point two} design deficiency. [m4] Panda needs a [m4a] hot site or cloud-based recovery, picking cloud for the lower ongoing cost. [env] Remember that [ti3] {A1.2|A one point two} also protects the primary facility. [e1] For power, a {UPS|U P S} and backup generator work as a [e1a] pair: batteries take over instantly to bridge the 30 seconds a generator needs to start, while the generator runs for hours or days if tested under load with fresh fuel. [e2] Add [e2a] redundant cooling, smoke detection, and clean-agent fire suppression. [e3] Finish with [e3a] water leak sensors, raised floors, and encrypted backups stored off site, ideally with an immutable copy against ransomware.
+So billing has to be back within [ti1] 8 hours. Where would it run? [v1] Panda pays for a warm site. [v2] The [v2b] servers are already there, [v3] but the [v3b] data has to be loaded first. You read the notes from the last exercise, [v4] and it took [v4b] 48 hours. [sc] Somebody at Panda tells you that's fine, because it's less than the maximum. [h3] And it's true that the maximum is [h3b] 72. [h1] But the limit for this system is [h1b] 8 hours, [h2] and [h2b] 48 [ti2] misses it by a long way. [h5] So that's [h5b] a design deficiency, however well the exercise went. [op] What [op2] would be fast enough? [o1] A hot site is ready in [o1b] minutes to hours, [o1c] and it costs the most. [o2] With cloud recovery, copies of your systems wait at a cloud provider, and they also start in [o2b] minutes to hours. [o2c] Until then, you mostly pay for storage. So that's probably Panda's answer. [o3] A warm site takes [o3b] hours to days, [o3c] for less, [o4] and a cold site is only a room with power, so it takes [o4b] days to weeks. [o4c] That's the cheapest one.
 
-## Proving a restore actually works (restore)
+## Power, and the copies (prot)
 
 ```screen
-strip 4
-# Four levels of __@ti1 recovery testing__ under A1.3
-svg h=470
-<g data-at="l1" data-fx="fade"><icon name="messages-square" x="180" y="20" size="74" /><text x="180" y="208" text-anchor="middle" font-weight="500">Tabletop</text><text x="180" y="252" text-anchor="middle" class="ax sm">Walk through</text><text x="180" y="288" text-anchor="middle" class="ax sm">in a meeting</text></g>
-<g data-at="l2" data-fx="fade"><icon name="clipboard-list" x="580" y="20" size="74" /><text x="580" y="208" text-anchor="middle" font-weight="500">Simulation</text><text x="580" y="252" text-anchor="middle" class="ax sm">Rehearse a</text><text x="580" y="288" text-anchor="middle" class="ax sm">staged event</text></g>
-<g data-at="l3" data-fx="fade"><icon name="copy" x="980" y="20" size="74" class="green" /><text x="980" y="208" text-anchor="middle" font-weight="500">Parallel test</text><text x="980" y="252" text-anchor="middle" class="ax sm">Run recovery site</text><text x="980" y="288" text-anchor="middle" class="ax sm">beside production</text></g>
-<g data-at="l4" data-fx="fade"><icon name="power" x="1380" y="20" size="74" /><text x="1380" y="208" text-anchor="middle" font-weight="500">Full interruption</text><text x="1380" y="252" text-anchor="middle" class="ax sm">Switch live</text><text x="1380" y="288" text-anchor="middle" class="ax sm">traffic over</text></g>
-<trail y="136" stops="l1 180, l2 580, l3 980, l4 1380" />
-<arrow x="40" y="370" width="1500" class="green" data-at="par" text="Parallel test proves current data works without halting production" />
---- @weak
-# Why "__@ti2=yellow backup succeeded__" misses A1.3
+# The power goes out __@ti1=yellow for six hours__
 [left 38]
-image plan 1:1 w=460
+image backup-generator-truck 1:1 w=520
+[right]
+big @w1 Batteries (__@ups UPS__) take over at once
+text @w2 They only last __@w2b=yellow 15 minutes__
+big @w3 A generator runs for hours
+text @w4 It needs __@w4b=yellow 30 seconds to start__
+text @w5 Ask when it __@w5b* last carried the servers__
+--- @en
+# Heat, fire, and water __@en2 work the same way__
+table Danger | The control | What you ask
+- @i1 Heat | @i1b __@i1b A second cooling unit__ | @i4 Has it ever __@i4b taken over__?
+- @i2 Fire | @i2b __@i2b Smoke alarms__, and gas that puts a fire out | @i4 When were they __@i5 last checked__?
+- @i3 Water | @i3b __@i3b Leak sensors__ and a raised floor | @i4 Has anybody __@i6* set one off__?
+--- @nc
+# The backup runs every night, __@nc2 or it should__
+svg h=200
+<rect x="6" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="84" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="162" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="240" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="318" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="396" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="474" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<g data-at="nf+0" data-hide="1" data-fx="pop"><rect x="474" y="6" width="66" height="76" rx="6" fill="var(--text)" /></g>
+<rect x="552" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="630" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="708" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="786" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="864" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="942" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1020" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1098" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1176" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1254" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1332" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1410" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<g data-at="nf+0.35" data-hide="1" data-fx="pop"><rect x="1410" y="6" width="66" height="76" rx="6" fill="var(--text)" /></g>
+<rect x="1488" y="6" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="6" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="84" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="162" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="240" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="318" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="396" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="474" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="552" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="630" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="708" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="786" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="864" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="942" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1020" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<g data-at="nf+0.7" data-hide="1" data-fx="pop"><rect x="1020" y="98" width="66" height="76" rx="6" fill="var(--text)" /></g>
+<rect x="1098" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1176" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1254" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1332" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1410" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+<rect x="1488" y="98" width="66" height="76" rx="6" fill="var(--building)" data-at="nt" />
+text @nx It __@nx2=yellow failed on 3 nights of 40__, and nobody ran it again
+text @nw The promise: lose no more than __@nw2 1 day__ of data
+--- @tu
+# One failed night puts __@tu2=yellow almost two days__ at risk
+timeline 0..4 pad=130
+- @u1 0.6 Monday night ;; The newest copy
+- @u2 1.9 Tuesday night ;; __@u2b=yellow It failed__
+- @u3 3.2 Wednesday night ;; The next copy
+- @u4 span green 0.6..3.2 __@u4b Bills with no copy__
+text @ny A good plan that did not run: __@ny2* an operating deviation__
+```
+
+Panda also has to protect the building where it runs today. Say that the power goes out [ti1] for six hours. [w1] Big batteries, called a [ups] {UPS|U P S}, take over at once, [w2] but they only last [w2b] 15 minutes. [w3] A generator runs for hours, [w4] but it needs [w4b] 30 seconds to start. So you need both of them. And don't just look at the generator. [w5] Ask when it [w5b] last carried the servers. [en] Heat, fire, and water [en2] work the same way. [i1] For heat, [i1b] there's a second cooling unit. [i2] For fire, [i2b] there are smoke alarms, and a gas that puts a fire out. [i3] For water, [i3b] there are leak sensors and a raised floor. [i4] And each time, you ask about the last test. Has the cooling ever [i4b] taken over? When were the alarms [i5] last checked? Has anybody [i6] set off a sensor? [nc] Now the copies. Panda makes a backup [nc2] every night, and it goes to another building. [nw] The promise is to lose no more than [nw2] 1 day of data, so a nightly backup is a good design. [nt] You pick 40 nights, and look at the log for each one. [nf] On three of them, the backup failed, [nx] [nx2] and nobody ran it again. [tu] Say that [u2] Tuesday's [u2b] failed. [u1] Then the newest copy is from Monday, [u3] until Wednesday's is done. [u4] So [u4b] almost two days of bills have no copy, [tu2] and Panda could lose them all. [ny] The plan was good, and it didn't run, so that's [ny2] an operating deviation.
+
+## Has anybody tried it? (proof)
+
+```screen
+# What proves that __@ti1 a copy works__?
+[left 38]
+image tabletop-exercise 1:1 w=500
 [right]
 list
-- (x@w1) @w1 Outdated DRP binder ;; Old __@w1a=yellow tape steps__ after a cloud move
-- (x@w2) @w2 Tabletop minutes ;; Checks roles, __@w2a=yellow starts no server__
-- (x@w3) @w3 "Backup completed" log ;; Untested copies can be __@w3a=yellow corrupt__
-- (v@w4) @w4 __@w4a* Actual restore record__ ;; Proves data returns intact and on time
---- @proof
-# __@ti3 Concrete evidence__ that a restore worked
+- (x@e1) @e1 The plan ;; It says what people __@e1b=yellow should do__
+- (x@e2) @e2 Notes from a meeting ;; __@e2b=yellow Nobody started a server__
+- (x@e3) @e3 "Backup completed" ;; It was written. __@e3b=yellow Can you read it?__
+- (v@e4) @e4 The record of a real restore ;; __@e4b* Somebody did it__
+--- @rr
+# Read __@rr2 the restore record__ line by line
+doc Payroll restore test, second quarter ;; Panda Industries
+- @r1 Where it ran | __@r1b A separate server__
+- @r2 How long it took | __@r2b 3 hours 15 minutes__
+- @r3 Rows in the live system | __@r3b 142,800__
+- @r4 Rows that came back | __@r4b=yellow 142,650__
+--- @ms
+# The test __@ms2=yellow found 150 rows missing__
 [left 38]
-image watched-count 1:1 w=460
+image why-did-it-fail 1:1 w=480
 [right]
-doc Quarterly restore test ;; Panda Industries
-- @p1 Environment | Isolated recovery server
-- @p2 Elapsed time | __@p2a* 3 h 15 min__ (4-hr RTO)
-- @p3 Tie-out | __@p3a* 142,800 rows__ & checksums
-- @p4 Sign-off | Issues fixed; __@p4a* director signed__
-```
-
-Now turn to [ti1] {A1.3|A one point three}: testing recovery procedures and proving backups restore completely. Tests climb four levels. [l1] A tabletop exercise talks through an outage in a meeting. [l2] A simulation rehearses a staged event without running live data at the recovery site. [l3] A parallel test brings up the recovery site with current data alongside production. [l4] A full interruption test switches real traffic over, which is most realistic yet risks a live outage. [par] When management wants proof the recovery site handles current data without stopping orders, pick a parallel test. [weak] Reject weak evidence under {A1.3|A one point three}. [w1] A written {DRP|D R P} binder fails if never updated after system changes, such as [w1a] tape restore steps left after a cloud move. [w2] Tabletop notes check who calls whom [w2a] without booting a server. [w3] Even a [ti2] "backup succeeded" email only shows a write finished; [w3a] an untested backup can be corrupt or unreadable. [w4] Only an [w4a] actual restore record proves restorability. [proof] Inspect four items of [ti3] concrete evidence in Panda's quarterly restore packet. [p1] Confirm it ran in an isolated recovery environment. [p2] Inspect system timestamps against the {RTO|R T O}: here [p2a] 3 hours 15 minutes against a 4-hour limit. [p3] Verify [p3a] 142,800 restored rows and checksums match production. [p4] Confirm issues were fixed and [p4a] the infrastructure director signed the test record.
-
-## Classifying findings for the report (findings)
-
-```screen
-# Sort each __@ti1 SOC 2__ availability finding
-table tight Panda Industries' finding | Criterion | Classification
-- @f1 Weekly backup for __@f1a 24-hr RPO__ | A1.2 | __@f1b=yellow* Design deficiency__
-- @f2 Backups in __@f2a primary building__ | A1.2 | __@f2b=yellow* Design deficiency__
-- @f3 __@f3a 3 of 40__ nightly jobs failed | A1.2 | __@f3b* Operating deviation__
-- @f4 __@f4a 1 of 4__ quarterly tests skipped | A1.3 | __@f4b* Operating deviation__
---- @small
-# Why __@ti2=yellow one missed quarter__ fails the control
-[left 38]
-image missed-date 1:1 w=460
-[right]
-big Small samples cannot absorb a miss
+big @ok Did the control fail?
 list plain
-- @sm1 Quarterly & monthly samples are tiny // (__@sm1a 2 of 4 quarters__ or __@sm1b 2 of 12 months__)
-- @sm2 One miss = control __@sm2a=yellow* did not operate__
-- @sm3 Extending __@sm3a=yellow cannot rescue__ a sample of 2; // look for another tested control in time
---- @rep
-strip done 4 @r4 Verify & report
-# Reporting an exception in __@ti3 Section IV__
-[left 38]
-image signs-report 1:1 w=460
-[right]
-doc Section IV test results ;; Facts only
-- @r1 __@r1a Number tested__ (all 4 quarters)
-- @r2 __@r2a Nature, timing, and cause__ from inquiry
-- @r3 Never call it __@r3a=yellow minor__ or claim it is __@r3b=yellow fixed__
-- @r4 Whether __@r4a* A1.3 was met__ sits only in opinion
+- @ok1 No. __@ok1b* It did its job__
+- @ok2 Did somebody __@ok2b find the cause__?
+- @ok3 Did they fix it, and __@ok3b run it again__?
+text @ok4 If they __@ok4b=yellow filed it and moved on__, it failed
 ```
 
-Finish by sorting [ti1] SOC 2 availability findings between design and operation. [f1] Weekly backups against a [f1a] 24-hour {RPO|R P O} can lose seven days even when every job runs: an {A1.2|A one point two} [f1b] design deficiency. [f2] Keeping backups only inside the [f2a] primary building fails a site disaster even when jobs succeed: another {A1.2|A one point two} [f2b] design deficiency. [f3] By contrast, when [f3a] 3 of 40 sampled nightly backups failed and went un-rerun, a sound control slipped: an {A1.2|A one point two} [f3b] operating deviation. [f4] Skipping [f4a] 1 of 4 required quarterly restore tests is an {A1.3|A one point three} [f4b] operating deviation. [small] Watch the sample trap on [ti2] quarterly and monthly controls. [sm1] Because they run seldom, samples are tiny, often [sm1a] 2 of 4 quarters or [sm1b] 2 of 12 months. [sm2] One miss means the control [sm2a] did not operate effectively, even with no outage. [sm3] Extending the sample works on a daily sample of 25, [sm3a] not a sample of 2. The criterion stays met only if another described, separately tested control covered the risk in time, like a full failover drill that same quarter. [rep] When writing the exception into [ti3] {Section IV|Section four}, stick strictly to facts. [r1] State [r1a] how many quarters were tested, [r2] plus the [r2a] nature, timing, and cause from inquiry. [r3] Never call it [r3a] minor or say it is [r3b] fixed. [r4] Management puts remediation in other information; whether [r4a] {A1.3|A one point three} was met appears only in the opinion.
+The last part is proof. What would [ti1] prove to you that a copy works? [e1] You ask, and Panda gives you its recovery plan. That says what people [e1b] should do. [e2] Then you get the notes from a meeting, where they talked through a bad day. That's useful, and [e2b] nobody started a server. [e3] Then there's an email that says "backup completed." So a copy was written. [e3b] Can anybody read it? [e4] What you want is the record of a real restore, where [e4b] somebody did it. [rr] Panda does one every quarter, so [rr2] read this one, for payroll, line by line. [r1] It ran on [r1b] a separate server, so it couldn't hurt the live one. [r2] It took [r2b] 3 hours and 15 minutes, and payroll has 24, so that's fine. [r3] The live system had [r3b] 142,800 rows at the time of that backup. [r4] And [r4b] 142,650 came back. [ms] So [ms2] 150 rows are missing. [ok] Did the control fail? [ok1] No. [ok1b] It did its job, because a restore test is there to find this. [ok2] What you need to know is what came next. Did somebody [ok2b] find the cause? [ok3] Did they fix it, and [ok3b] run it again until everything came back? If they did, and wrote it down, the control worked. [ok4] If they [ok4b] filed it and moved on, it didn't.
 
-## Availability controls on one screen (recap)
+## What goes in the report (report)
 
 ```screen
-# Availability controls in __@ti1 a SOC 2 engagement__
-recap
-- @r1 :gauge: A1.1 capacity | Warning period must __@r1a* beat build lead time__
-- @r2 :clipboard-list: BIA targets | Impact over time first; __@r2a* RTO cannot exceed MTD__
-- @r3 :building-2: A1.2 sites | Match site speed to __@r3a* RTO first, then cost__
-- @r4 :zap: A1.2 primary | Pair __@r4a* UPS & generator__; keep backups offsite
-- @r5 :database-backup: A1.3 restores | Inspect __@r5a* isolated restore, time, counts & checksums__
-- @r6 :scale: Findings | Weak schedule/site = __@r6a* design__; miss = __@r6b* operation__
+# Sort each one __@ti1 by your two questions__
+table What you found | Criterion | What it is
+- @f1 The alert gave 5 days, for a 7-day job | __@f1b A1.1__ | __@f1c Design__
+- @f2 2 of 25 alerts waited 4 days | __@f2b A1.1__ | __@f2c=black Operation__
+- @f3 The second site takes 48 hours, not 8 | __@f3b A1.2__ | __@f3c Design__
+- @f4 3 of 40 backups failed, with no second try | __@f4b A1.2__ | __@f4c=black Operation__
+--- @wr
+# Then __@ti2 write the facts__
+[left 38]
+image signs-report 1:1 w=480
+[right]
+list plain
+- @x1 How many you tested, and __@x1b how many failed__
+- @x2 What happened, __@x2b and why__
+- @x3 Not that it was __@x3b=yellow "minor"__
+text @x4 If Panda Industries fixed it in December, // it __@x4b=yellow still failed in March__
 ```
 
-Here is the availability testing checklist in [ti1] a SOC 2 engagement. [r1] Under {A1.1|A one point one}, check capacity math: headroom warning must [r1a] beat lead time to add capacity. [r2] In the {BIA|B I A}, assess impact over time before picking tools, and verify [r2a] {RTO|R T O} never exceeds {MTD|M T D}. [r3] Under {A1.2|A one point two}, match the alternate site to [r3a] {RTO|R T O} first, then lowest cost. [r4] Guard the primary site with a [r4a] {UPS|U P S} and tested generator, cooling, fire suppression, and encrypted offsite backups. [r5] Under {A1.3|A one point three}, inspect an [r5a] isolated restore with elapsed time, row counts, checksums, and sign-off. [r6] And sort cleanly: weak schedules or sites are [r6a] design deficiencies; failed backups or skipped tests are [r6b] operating deviations.
+Now sort what you found, [ti1] with your two questions. [f1] The first alert gave five days for a job that takes seven. That's [f1b] {A1.1|A one point one}, [f1c] and it's the design. [f2] Two of 25 alerts waited for 4 days. [f2b] The same criterion, [f2c] but it's the operation. [f3] The second site takes 48 hours, and it has 8. [f3b] {A1.2|A one point two}, [f3c] design. [f4] And three of 40 backups failed, with no second try. [f4b] {A1.2|A one point two} again, [f4c] and operation. [wr] In the report, you [ti2] write the facts. [x1] How many you tested, and [x1b] how many failed. [x2] What happened, [x2b] and why. [x3] You don't call it [x3b] minor, because the reader decides that. [x4] And if Panda fixed it in December, that's good, but it [x4b] still failed in March, so it stays in.
+
+## The whole test, once more (recap)
+
+```screen
+# Room, protection, __@ti1 and proof__
+recap
+- @k1 :gauge: A1.1, room | @k1b The warning is __@k1c* longer than the job__
+- @k2 :building-2: A1.2, protection | @k2b It meets __@k2c* the limit for that system__
+- @k3 :database-backup: A1.3, proof | @k3b Somebody __@k3c* brought the data back__
+- @k4 :scale: If it fails | @k4b __@k4c* The plan__ was wrong, or __@k4d* it didn't run__
+```
+
+So that's how you test availability: room, protection, [ti1] and proof. [k1] For room, [k1b] the warning has to be [k1c] longer than the job. [k2] For protection, [k2b] the second site and the copies have to meet [k2c] the limit for that system, and not some other number. [k3] For proof, [k3b] somebody has to have [k3c] brought the data back. [k4] And when something fails, [k4b] either [k4c] the plan was wrong, or it was right, and [k4d] it didn't run.
 
 ## Where to go next (outro)
 
-[links] Availability is proven by capacity math and real restore logs, never by a binder on a shelf. [next] Next, we shift from keeping systems up to changing them safely: the four tests every update should pass before production. [date] Look over the recap once more before you go.
+[links] When somebody tells you that a system is safe, ask when they last tried it. [next] In the next video, we'll leave the broken pipes behind and change a system on purpose. There are four kinds of test before a change goes live, and each one catches a different bug.

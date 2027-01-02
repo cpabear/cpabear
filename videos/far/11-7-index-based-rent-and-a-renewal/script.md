@@ -1,341 +1,319 @@
 ---
 number: 11.7
-title: Simulation: index-based rent // and a renewal
-subtitle: One warehouse, two years, and a change of plans
+title: Index-based rent // and a renewal
+subtitle: One lease, measured twice
 bear: globe
 voice: Gillian
 spoken: shine
-links: This simulation, more like it, and the chapter
+links: Lease Accounting: the chapter, its practice questions, and a simulation
 ---
 
-## When a lease changes after day one (hook)
+## Two things can change (hook)
 
 ```screen
-# What if __@ti1 the rent can change__?
+# Two things can change __@a0 during a lease__
 [left 38]
-image price-basket 1:1 w=500
+image price-basket 1:1 w=480
 [right]
-big @h1 A price index follows // what everyday things cost
 list plain
-- @h2 The index goes up, and __@h2+1 the rent goes up__
-- @h3 Nobody knows how far, __@h3+1.2=yellow on day one__
---- @fr
-# What if __@ti2 the plan changes__?
-[left 38]
-image blast-freezer 1:1 w=500
-[right]
-big @f1 Halden Cold Chain // installs $1,400,000 of freezers
+- @a1 The rent, when it __@a1b follows a price index__
+- @a2 The years, when you __@a2b may stay longer__
+big @a3 Do you measure the liability again?
 list plain
-- @f2 They __@f2+0.6=yellow can't be moved__ without a big cost
-- @f3 So now it __@f3+0.6* expects to renew__
---- @tw
-# The debt nearly __@ti3 doubles in a day__
-columns h=400 $
-- @w1 gray Before the new plan | ((@w1+0.8=black 850018))
-- @w2 green After it | ((@w2+0.5 1621863))
-text @w3 The lease itself __@w3+0.6=yellow hasn't changed__
+- @a4 For the index: __@a4b=yellow no__
+- @a5 For the years: __@a5b* yes__
+--- @be
+# The Bellagio has __@be0 both in one lease__
+logo mgm-resorts
+timeline pad=0 0..50
+- @b2 span green 0..30 30 years, from 2019
+- @b3 span gray 30..40 10 more?
+- @b4 span gray 40..50 And 10 more?
+text @b1 MGM Resorts runs it, but __@b1b rents the building__
+small MGM Resorts' Form 10-K for 2025
+--- @in
+# After ten years, the rent __@in0 follows an index__
+logo mgm-resorts
+list plain
+- @c1 The first ten years: up __@c1b 2% a year__
+- @c2 Then: "the __@c3=line greater of 2% and the CPI increase__"
+- @c5 But only __@c5b up to a cap__
+text @c4 CPI: the __@c4b* consumer price index__
+small MGM Resorts' Form 10-K for 2025
 ```
 
-This video is about two things that can happen after a lease begins: [ti1] the rent can change, and so can the plan. [h1] Some rents follow a price index, which measures what everyday things cost. [h2] When the index goes up, the rent goes up, too, [h3] and nobody knows how far on day one. [fr] And what if [ti2] the plan changes? [f1] Halden Cold Chain put $1,400,000 of freezers in a warehouse that it rents. [f2] They can't be moved without a big cost. [f3] So now it expects to renew its lease. [tw] On that day, its debt nearly [ti3] doubles, [w1] from about $850,000 [w2] to more than $1,600,000, [w3] and nobody has changed a word of the lease. [title] In this video, we'll work through a simulation about that warehouse. We'll see [view] what's on the screen, and put [plan] each fact on its date. We'll measure [dayone] the lease on day one, [cost] the cost of Year 2, and the liability [before after] before and after the new plan. Then we'll write [entry] the entry, and sort [small] three small leases. At the end, [ifs] we'll ask what if.
+Two things can change [a0] during a lease. [a1] One is the rent, when it [a1b] follows a price index. Prices go up, so your rent goes up. [a2] The other is the number of years, when you [a2b] may stay longer. [a3] So do you have to measure the lease liability again? [a4] If only the index moved, [a4b] no. [a5] If the years changed, [a5b] yes. [be] One famous building has [be0] both of these in its lease: the Bellagio, in Las Vegas. [b1] {MGM|M G M} Resorts runs the hotel, but it [b1b] rents the building. [b2] The lease began in 2019, for 30 years. [b3] Then {MGM|M G M} may stay for ten more, [b4] and then for another ten. [in] And look at how [in0] the rent goes up. [c1] For the first ten years, it's [c1b] 2% a year. [c2] After that, it goes up by [c3] 2%, or by the CPI if that's more, [c5] [c5b] up to a cap. [c4] The CPI is [c4b] the consumer price index, and it tracks what everyday things cost. [title] In this video, we'll follow a smaller lease for three years. We'll see [facts] what the contract says, and measure the liability on [dayone] day one. Then [index] the index goes up. We'll work out [before] what the company owes after two years. Then [plan] the plan changes, so we [again] measure again, see [why] why it's so much more, and look at [after] Year 3. At the end, there are [other] two more cases to know.
 
-## What is on the screen (view)
+## The contract (facts)
 
 ```screen
-# __@ti1 Halden Cold Chain__ rents a warehouse
+# Polar Bakery Inc. __@d0 rents its building__
 [left 38]
-image cold-warehouse 1:1 w=500
+image baking 1:1 w=500
 [right]
 list plain
-- @a1 5 years, from __@a1+0.8 January 1, Year 1__
-- @a2 Rent: $300,000 × __@a2+1.6 the index ÷ 120__
-- @a3 Paid __@a3+0.4* at the start__ of each year
-- @a4 May renew for __@a4+0.8 3 more years__
---- @shot
-# There are __@ti2 four exhibits__ and three parts
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@cells) box 2008,228,940,1400 ;; 2
-- @cells box 1314,1116,520,430 ;; 3
+- @d1 Four years, from January 1, Year 1
+- @d2 About __@d2b $80,000__ every December 31
+- @d3 Then it __@d3b* may stay for four more__
+- @d4 It can borrow at __@d4b 6%__
+text @d5 None of the five tests is met: __@d5b an operating lease__
+--- @re
+# The rent __@re0 follows the CPI__
+[left 38]
+image price-basket 1:1 w=480
 [right]
-list numbers
-- @exh Exhibits ;; Lease, memo, // factors, equipment
-- @open The lease ;; __@op2 Read it slowly__
-- @cells Part 1 ;; Five amounts for // the warehouse
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @parts
-# What do __@ti3 the other parts__ ask?
-buckets h=190
-- @p2 ![ledger] Part 2
-  - @p2b __@p2b+0.3 The entry__ for the new plan
-- @p3 ![forklift] Part 3
-  - @p3b Three __@p3b+0.4 small leases__
-  - @p3c The cost of the forklifts
+big @e1 The rent for a year is
+eq @e1 $80,000 | @e2 × the index on January 1 | @e3 ÷ 200
+text @e4 On day one, the index __@e4b is 200__
+text @e5 So the rent for Year 1 is __@e5b* $80,000__
+--- @ro
+# This is __@ro0 what will happen__
+timeline 0..8
+- @f4 span green 0..4 The lease
+- @f5 span gray 4..8 The four years it may add
+- @f1 0 w=300 Year 1 begins ;; Index: __@f1b 200__
+- @f2 1 ^ w=300 Year 2 begins ;; Index: __@f2b 205__
+- @f3 2 w=300 Year 3 begins ;; Index: __@f3b 210__
+text @f6 And on that last date, __@f6b* its plan changes__
 ```
 
-[ti1] Halden Cold Chain runs warehouses for frozen food, and it rents this one. [a1] The lease is for five years, from January 1, Year 1. [a2] The rent is $300,000, times the price index, divided by 120, which was the index on day one. [a3] Halden pays at the start of each year. [a4] And it may renew for three more years. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] four exhibits: the lease, a memo, a table of factors, and some equipment leases. [open] Start with the lease, [op2] and read it slowly. [cells] Part 1 asks for five amounts for the warehouse. [parts] What do [ti3] the other parts ask? [p2] Part 2 [p2b] is the entry for the new plan. [p3] Part 3 [p3b] is about three small leases, [p3c] and the cost of one of them.
-
-## Put each fact on its date (plan)
-
-```screen
-# Every fact __@ti1 has a date__
-timeline 0..8 pad=170 up=1
-- @s1 span gray 0..5 The first plan: 5 years
-- @s2 span green row=2 2..8 The new plan: 6 more years
-- @d0 0 Day one ;; Index 120.0
-- @d2 2 End of Year 2 ;; Index 127.2
-- @d8 8 End of Year 8
---- @rt
-# Which rate __@ti2 goes with which date__?
-table Date | The plan | Borrowing rate
-- @t1 Day one | __@t1+1 5 years__ | ((@t1b=black 6%))
-- @t2 End of Year 2 | __@t2+1 6 more years__ | ((@t2b 7%))
-text @t3 Never mix __@t3+0.8=yellow two dates__ in one amount
-```
-
-Before you calculate, remember that every fact [ti1] has a date. [d0] On day one, the index is 120, [s1] and Halden plans to stay for five years. [d2] At the end of Year 2, the index is 127.2, and the freezers are in. [s2] Now it plans on six more years, [d8] to the end of Year 8. [rt] Which rate [ti2] goes with which date? The memo gives two. [t1] On day one, for five years, Halden could borrow [t1b] at 6%. [t2] At the end of Year 2, for six years, it's [t2b] 7%. [t3] Don't mix facts from two dates in one amount. Most mistakes in this simulation come from that.
+Polar Bakery [d0] rents the building where it bakes. [d1] The lease is for four years, from January 1, Year 1. [d2] It pays [d2b] about $80,000 every December 31. [d3] And when the four years are over, it [d3b] may stay for four more. [d4] The rate inside the lease isn't known, so it uses the 6% [d4b] that it would pay to borrow. [d5] And none of the five tests is met, so this is [d5b] an operating lease. [re] Why only about $80,000? Because the rent [re0] follows the CPI. [e1] Each year, you take $80,000, [e2] times the index on January 1 of that year, [e3] divided by 200. [e4] And 200 is [e4b] what the index is on day one. [e5] So for Year 1, the rent is simply [e5b] $80,000. [ro] Here's [ro0] what will happen. [f4] Polar Bakery signs up for four years, [f5] with four more that it may add. [f1] The index starts at [f1b] 200. [f2] A year later, it's [f2b] 205. [f3] And when Year 3 begins, it's [f3b] 210. [f6] On that same date, [f6b] the bakery changes its plan.
 
 ## Day one (dayone)
 
 ```screen
-# Which rent do you use __@ti1 on day one__?
+# First, __@g0 how many years count?__
 [left 38]
-image pay-first 1:1 w=500
+image bakery 1:1 w=480
 [right]
-big @b1 $300,000 for every year
+table The years | Do they count?
+- @g1 The first four | __@g1b Yes__ ;; It has to pay for them
+- @g2 Four more | __@g2b=yellow Not now__ ;; It may still leave
+text @g3 They count only if it is __@g3b* reasonably certain to stay__
+--- @wh
+# Which index __@wh0 do you use?__
+[left 38]
+image telescope 1:1 w=500
+[right]
+big @h1 Use the index __@h1b* on day one: 200__
 list plain
-- @b2 Use the index __@b2+0.5* on day one__
-- @b3 Don't __@b3+0.3=yellow guess what it will be__
-- @b4 Leave out __@b4+0.4=yellow the renewal__
---- @as
-# The asset is __@ti2 five payments__
-timeline 0..5 pad=60
-- @q1 0 $300,000 ;; Today
-- @q1+0.3 1 $300,000
-- @q1+0.6 2 $300,000
-- @q1+0.9 3 $300,000
-- @q1+1.2 4 $300,000
-eq @q2 $300,000 × __@q2+1 4.465106__ = ((@q3 $1,339,532))
-small Annuity due, 5 periods at 6%
---- @li
-# Then the first payment __@ti3 goes out__
-table The liability on day one | Amount
-- @l1 Five payments | $1,339,532
-- @l2 Paid today | (300,000)
-- (total) @l3 Four are left | ((@l3+0.5 $1,039,532))
-eq @l4 $300,000 × __@l4b 3.465106__ = __@l5 $1,039,532__
-small Ordinary annuity, 4 periods at 6%
+- @h2 Do not guess __@h2b=yellow where prices will go__
+- @h3 So every year counts as $80,000
+--- @me
+# Then __@me0 measure the liability__
+eq @i1 $80,000 | @i2 × 3.465106 | @i3 = ((@i3+0.4 $277,208))
+small @i2 Four payments, one at the end of each year, at 6%
+journal January 1, Year 1
+- @i4 Dr __@i4+0.3 Right-of-use asset__ | 277,208
+- @i5 Cr __@i5+0.3 Lease liability__ | 277,208
 ```
 
-Part 1 begins on day one. Which rent do you use [ti1] on day one? [b1] Use $300,000 for every year. [b2] That's the rent with the index on day one. [b3] Don't guess what it will be later. [b4] And leave out the renewal, because Halden didn't expect to use it then. [as] So the right-of-use asset is [ti2] five payments. [q1] The first one is due today, so it's an annuity due. [q2] Multiply $300,000 by 4.465106, [q3] and the asset is $1,339,532. [li] Then the first payment [ti3] goes out. [l1] Take the five payments, [l2] less the $300,000 paid today, [l3] and the liability is $1,039,532. [l4] The factors give you the same answer. Four payments are left, and the next one is a year away, so use the ordinary annuity, [l4b] 3.465106. [l5] It's the same $1,039,532.
+On day one, Polar Bakery has to measure the liability. [g0] So how many years count? [g1] The first four do, [g1b] because it has to pay for them. [g2] The four more [g2b] don't count now. [g3] They would only count if the bakery were [g3b] reasonably certain to stay, and it isn't yet. [wh] Next, [wh0] which index do you use? [h1] You use the one you have [h1b] on day one, and that's 200. [h2] You may be sure that prices will go up, but [h2b] don't guess by how much. [h3] So for the liability, every year's rent is $80,000. [me] Now you can [me0] measure it. [i1] Take $80,000, [i2] times the 6% factor for four payments, 3.465106, [i3] and the liability is $277,208. [i4] Debit the right-of-use asset, because the bakery now has the use of the building. [i5] And credit the lease liability for the same amount.
 
-## The cost of Year 2 (cost)
-
-```screen
-# The rent for Year 2 __@ti1 went up__
-eq @c1 $300,000 × __@c1b 123.6__ ÷ 120.0 = ((@c2 $309,000))
-stack max=309000 Lease cost for Year 2: __@c5 $309,000__
-- @c3 gray 300000 __@c3+0.3 $300,000__ ;; The planned cost
-- @c4 (hatch) 9000 __@c4+0.3 $9,000__ ;; Extra
---- @dc
-# Use __@ti3 the December before__
-table Index on | Amount | Sets the rent for
-- @dc1 December 1, Year 1 | 123.6 | __@dc1b Year 2__
-- @dc2 December 1, Year 2 | 127.2 | __@dc2b=black Year 3__
-text @dc3 An answer of $318,000 __@dc3+1.4=yellow uses it too soon__
---- @no
-# Does the liability __@ti2=yellow go up, too__?
-buckets h=190
-- @o1 ![price-basket] Only the index moves
-  - @o2 Expense the extra
-  - @o2b __@o2b+0.3* Leave the liability alone__
-- @o3 ![keys] The plan to renew changes
-  - @o3b Measure the lease __@o3b+0.6 again__
-```
-
-Next is the lease cost for Year 2. The rent [ti1] went up. [c1] Take $300,000, times [c1b] 123.6, divided by 120, [c2] and Halden pays $309,000. [c3] It's an operating lease, so the planned cost is the same $300,000 every year. [c4] The other $9,000 is a variable payment, and it's an expense of Year 2. [c5] So the lease cost is the whole $309,000. [dc] Which index do you use? [ti3] The one from the December before. [dc1] December of Year 1 [dc1b] sets the rent for Year 2. [dc2] December of Year 2 [dc2b] sets the rent for Year 3. [dc3] If you got $318,000, you used the index a year too soon. [no] So does the liability [ti2] go up, too? No. [o1] If only the index moves, [o2] expense the extra, [o2b] and leave the liability alone. [o3] If the plan to renew changes, [o3b] then you measure the lease again. That hasn't happened yet.
-
-## The liability before the new plan (before)
+## The index goes up (index)
 
 ```screen
-# Three payments __@ti1 are left__
-timeline 0..5 pad=60
-- @e0 span gray 0..2 Years 1 and 2: paid
-- @e1 2 $300,000 ;; Due tomorrow
-- @e1+0.3 3 $300,000
-- @e1+0.6 4 $300,000
-eq @e2 $300,000 × __@e2+1.2 2.833393__ = ((@e3 $850,018))
-small Annuity due, 3 periods at 6%
---- @ro
-# You can also __@ti2 get there year by year__
-table | Year 1 | Year 2
-- @r1 After the payment | $1,039,532 | @r4 $801,904
-- @r2 Interest at 6% | 62,372 | @r5 48,114
-- (total) @r3 December 31 | __@r3+0.4=black $1,101,904__ | ((@r6 $850,018))
-text @r3b $309,000 paid January 1; __@r3c $300,000__ reduces liability
---- @tr
-# What are __@ti3=yellow the traps__ here?
+# In Year 2, __@j0 the rent is higher__
 [left 38]
-image covered-eyes 1:1 w=500
+image coins 1:1 w=460
 [right]
+big @j1 On January 1, Year 2, the index is __@j1b 205__
+eq @j2 $80,000 × 205 | @j3 ÷ 200 | @j4 = ((@j4+0.4 $82,000))
+--- @ex
+# The extra $2,000 is __@ex0 an expense of Year 2__
+stack max=82000 Rent for Year 2: $82,000
+- @k1 gray 80000 $80,000 ;; Already in the liability
+- @k2 green 2000 $2,000 ;; __@k2b Extra__
+text @k3 The exam calls the extra __@k3b* variable lease cost__
+text @k4 And the liability __@k4b does not change for it__
+--- @fa
+# It works the same way __@fa0 when prices fall__
+table Index | Rent for the year | Lease cost | The liability
+- @l1 205 | $82,000 | __@l1b $2,000 more__ | No change
+- @l2 195 | __@l2b $78,000__ | __@l2c $2,000 less__ | __@l2d* No change__
+```
+
+A year goes by, and now [j0] the rent is higher. [j1] On January 1, Year 2, the index is [j1b] 205. [j2] So take $80,000, times 205, [j3] divided by 200, [j4] and the rent for Year 2 is $82,000. [ex] What do you do with the extra? [k1] $80,000 of this rent is already in the liability, from day one. [k2] The other $2,000 [k2b] isn't, [ex0] so it's simply an expense of Year 2. [k3] The exam calls it [k3b] variable lease cost. [k4] And the liability [k4b] doesn't change for it. You don't measure anything again. [fa] And what if [fa0] prices fall? [l1] We just saw the rent go up, and that made the lease cost [l1b] $2,000 more. [l2] If the index were 195, the rent would be [l2b] $78,000. Then the lease cost is [l2c] $2,000 less, [l2d] and the liability still doesn't change.
+
+## What it owes after two years (before)
+
+```screen
+# Take the liability __@m0 through two years__
+table The year | Interest at 6% | Comes off | What is left
+- @m1 Day one | | | __@m1b $277,208__
+- @m2 Year 1 | __@m2b $16,633__ | __@m2c $63,367__ | __@m2d 213,841__
+- @m3 Year 2 | __@m3b 12,830__ | __@m3c 67,170__ | ((@m3d 146,671))
+text @m4 What comes off: __@m4b $80,000, less the interest__
+--- @mi
+# The mistake: __@mi0=yellow taking off the whole $82,000__
+table Year 2 | Right | Wrong
+- @n1 At the start | $213,841 | $213,841
+- @n2 Interest | 12,830 | 12,830
+- @n3 Payment | __@n3b (80,000)__ | __@n3c=yellow (82,000)__
+- @n4 (total) At the end | ((@n4b $146,671)) | @n4c $144,671
+text @n5 The extra $2,000 __@n5b was never in there__
+--- @ck
+# Check it: __@ck0 two payments are left__
+timeline 2..4
+- @o0 2 w=300 Today ;; The end of Year 2
+- @o1 3 w=300 Year 3 ends ;; __@o1+0.3 $80,000__
+- @o1b 4 w=300 Year 4 ends ;; __@o1b+0.3 $80,000__
+eq @o2 $80,000 × 1.833393 = | @o3 ((@o3+0.4 $146,671))
+small @o2 Two payments, one at the end of each year, at 6%
+```
+
+Soon the plan will change, so you need to know what the bakery owes just before that. [m0] Take the liability through the two years. [m1] On day one, it's [m1b] $277,208. [m2] In Year 1, the interest at 6% is [m2b] $16,633. [m4] The rest of the $80,000 [m4b] comes off the liability, [m2c] and that's $63,367. [m2d] $213,841 is left. [m3] In Year 2, the interest is [m3b] $12,830. [m3c] So $67,170 comes off, [m3d] and $146,671 is left. [mi] There's one mistake to watch for in Year 2. The bakery paid $82,000, and it's easy to [mi0] take all of that off. [n1] Start with what was left, [n2] and add the interest. [n3] The right payment here [n3b] is $80,000. [n4] [n4b] That gives you $146,671. [n3c] With $82,000, [n4c] you'd get $144,671. [n5] But the extra $2,000 [n5b] was never in the liability, so it can't come off it. [ck] You can check this in one step. [o0] At the end of Year 2, [ck0] two payments are left: [o1] one in a year, [o1b] and one in two years. [o2] Take $80,000 times the 6% factor for two payments, [o3] and it's $146,671 again.
+
+## The plan changes (plan)
+
+```screen
+# Then Polar Bakery Inc. __@p0 puts in new ovens__
+[left 38]
+image oven 1:1 w=500
+[right]
+big @p1 January 1, Year 3
 list plain
-- @x1 $318,000 is __@x1+1.2=yellow the new rent__, // and it's too early for it
-- @x2 7% is __@x2+0.6=yellow the new rate__, // and it's too early for that, too
+- @p2 The ovens cost __@p2b $300,000__
+- @p3 They will last ten years
+- @p4 They are built into the walls
+text @p5 It is now __@p5b* reasonably certain to stay__
+--- @si
+# So now __@si0 six years are left__
+timeline pad=0 0..8
+- @q1 span gray 0..2 Two are over
+- @q2 span green 2..4 Two to go
+- @q3 span green 4..8 The four it will add
+- @q4 2 w=300 Year 3 begins
+- @q5 8 w=300 Year 8 ends
+text @q6 And __@q6b* the liability is measured again__
+--- @do
+# It must be something __@do0 the company did__
+table What happened | Count the years again?
+- @s1 The ovens went in | __@s1b* Yes, the bakery did that__
+- @s2 Other rents in town went up | __@s2b=yellow No, the market did that__
+- @s3 The index went up | __@s3b=yellow No, and it is not about years__
 ```
 
-Now go to the last day of Year 2, just before the plan changes. Three payments [ti1] are left. [e0] Years 1 and 2 are paid, [e1] and the next payment is due tomorrow. So it's an annuity due again. [e2] Multiply $300,000 by 2.833393, [e3] and the liability is $850,018. [ro] You can also [ti2] get there year by year. [r1] Start with $1,039,532, [r2] and add a year of interest at 6%. [r3] That's $1,101,904. [r3b] On January 1, Halden pays $309,000, but only the [r3c] $300,000 base rent reduces the liability, and the $9,000 increase is expensed. [r4] That leaves $801,904. [r5] Add another year of interest, [r6] and it's $850,018. [tr] What are [ti3] the traps here? [x1] $318,000 is the new rent, and it's too early for that. [x2] 7% is the new rate, and it's too early for that, too.
+Now it's January 1, Year 3, and the bakery [p0] puts in new ovens. [p1] [p2] They cost [p2b] $300,000. [p3] They'll last ten years, [p4] and they're built into the walls. Would you leave after two years, and leave all that behind? [p5] No. So the bakery is now [p5b] reasonably certain to stay. [si] And that changes [si0] the years. [q1] Two of them are over. [q4] As Year 3 begins, [q2] two are left from the first four, [q3] and now the four more count, too. [q5] That's six years, to the end of Year 8. [q6] When the years change like this, [q6b] you measure the liability again. [do] But not everything lets you count the years again. It has to be something important that [do0] the company did itself. [s1] Putting in the ovens [s1b] is a good example. [s2] What if other rents in town go up, so this lease looks cheap? [s2b] That's the market, and on its own, it isn't enough. [s3] The same goes for [s3b] the index.
 
-## The liability after the new plan (after)
+## Measure it again (again)
 
 ```screen
-# Why is a renewal __@ti1 likely now__?
+# Now __@t0 bring everything up to date__
+table | On day one | On January 1, Year 3
+- @t1 Payments left | 4 | __@t1b 6__
+- @t2 The index | 200 | __@t2b 210__
+- @t3 The rent | $80,000 | __@t3b $84,000__
+- @t4 The rate | 6% | __@t4b 7%__
+text @t5 The index alone changed nothing, // but __@t5b* now it goes in, too__
+--- @ne
+# The new liability is __@ne0 $400,389__
+eq @u1 $80,000 × 210 | @u2 ÷ 200 | @u3 = ((@u3b $84,000))
+eq @u4 $84,000 | @u5 × 4.766540 | @u6 = ((@u6+0.4 $400,389))
+small @u5 Six payments, one at the end of each year, at 7%
+--- @tw
+# Two mistakes __@tw0=yellow leave something old in__
+table If you got | You used | What is old
+- @v1 $381,323 | $80,000 a year | __@v1b=yellow The index of day one__
+- @v2 $413,055 | 6% | __@v2b=yellow The rate of day one__
+```
+
+So measure it again, and this time, [t0] bring everything up to date. [t1] On day one, there were four payments to make. Now [t1b] there are six. [t2] The index was 200, and now [t2b] it's 210. [t3] That makes the rent [t3b] $84,000. [t4] And the rate? By now, the bakery would pay [t4b] 7% to borrow for six years. [t5] This is the part that people forget. The index alone changed nothing. But once you measure again for another reason, [t5b] the new index goes in, too. [ne] Here's the math. [u1] $80,000, times 210, [u2] divided by 200, [u3] [u3b] is the new rent, $84,000. [u4] Take that $84,000, [u5] times the 7% factor for six payments, 4.766540, [u6] and the new liability is [ne0] $400,389. [tw] Two mistakes [tw0] leave something old in there. [v1] If you got $381,323, you used $80,000 a year, [v1b] so you kept the index of day one. [v2] And if you got $413,055, you used 6%, [v2b] and that's the rate of day one.
+
+## Why it is so much more (why)
+
+```screen
+# Three things __@w0 moved the liability__
+bridge h=400 $
+- @w1 (start) Before | 146671
+- @w2 The new // index | +7334
+- @w3 Four more // years | ((@w3b +259050))
+- @w4 The new // rate | ((@w4b=black -12666))
+- @w5 (total) After | ((@w5+0.5 400389))
+--- @jo
+# The asset goes up __@jo0 by the same amount__
+eq @x1 $400,389 | @x2 - $146,671 | @x3 = ((@x3+0.4 $253,718))
+journal January 1, Year 3
+- @x4 Dr __@x4+0.3 Right-of-use asset__ | 253,718
+- @x5 Cr __@x5+0.3 Lease liability__ | 253,718
+text @x6 There is __@x6b* no gain and no loss__
+--- @ki
+# Ask the five questions again
+table Two of the five | Now | Met?
+- @y1 75% of its life | 6 of the 30 years left: __@y1b 20%__ | No
+- @y2 90% of its value | $400,389 of $1,500,000: __@y2b 27%__ | No
+text @y3 So it is __@y3b* still an operating lease__
+```
+
+[w1] Before, the liability was $146,671. So why is it so much more now? [w0] Three things moved it. [w2] The new index adds $7,334, on the two payments that were already in there. [w3] The four more years [w3b] add $259,050, and that's nearly all of it. [w4] The higher rate takes [w4b] $12,666 off, because the payments are worth a little less today. [w5] And that brings you to $400,389. [jo] Now the entry. [x1] Take the new liability, [x2] less the old one, [x3] and it's $253,718 more. [x4] Debit [jo0] the right-of-use asset for that, because the bakery now has the use of the building for longer. [x5] And credit the lease liability. [x6] There's [x6b] no gain and no loss. [ki] The years changed, so you also have to ask again which kind of lease this is. [y1] The building will last 30 more years, and six of those are only [y1b] 20%. [y2] It's worth $1,500,000, so $400,389 is [y2b] 27% of that. And none of the other three is met. [y3] So it's [y3b] still an operating lease.
+
+## Year 3 and after (after)
+
+```screen
+# In Year 3, __@z0 nothing is extra__
+columns h=400 $ stacked
+- (legend) gray In the liability
+- (legend) green Extra
+- @z1 Year 1 | 80000 | 0
+- @z2 Year 2 | 80000 | 2000
+- @z3 Year 3 | 84000 | 0
+text @z4 The $84,000 is __@z4b* in the liability now__
+--- @ye
+# At the end of Year 3, it owes __@ye0 $344,416__
+table Year 3 | Lease liability
+- @A1 At the start | $400,389
+- @A2 Interest, __@A2b at 7%__ | 28,027
+- @A3 Payment | (84,000)
+- @A4 (total) At the end | ((@A4+0.4 $344,416))
+--- @fo
+# From now on, __@fo0 count from 210__
+big @B1 Say the index is 215 as Year 4 begins
+eq @B2 $80,000 × 215 ÷ 200 = $86,000
+eq @B3 $86,000 | @B4 - $84,000 | @B5 = ((@B5+0.4 $2,000))
+text @B6 The extra is $2,000, __@B6b=yellow not $6,000__
+```
+
+So what does Year 3 look like? [z1] In Year 1, the lease cost was $80,000. [z2] In Year 2, there was the extra $2,000. [z3] In Year 3, the rent is $84,000, and [z0] nothing is extra, [z4] because all of it [z4b] is in the liability now. [ye] What does the bakery owe a year later? [A1] Start with $400,389. [A2] The interest is now [A2b] at 7%, so that's $28,027. [A3] Take off the payment of $84,000, [A4] and it owes [ye0] $344,416. [fo] And what if the index keeps going up? [B1] Say it's 215 as Year 4 begins. [B2] Then the rent is $86,000. [B3] The extra is that $86,000, [B4] less the $84,000 in the liability, [B5] and that's $2,000. [B6] It's [B6b] not $6,000. You [fo0] count from 210 now, because that's the index you used when you measured again.
+
+## Two more cases (other)
+
+```screen
+# A new rate __@C0 is not for every change__
+table What changed | Measure again? | A new rate?
+- @C1 The years | Yes | __@C1b Yes__
+- @C2 It now expects to buy | Yes | __@C2b Yes__
+- @C3 What it expects to owe // on a guarantee | Yes | __@C3b=yellow No, the old rate__
+- @C4 Only the index | __@C4b=yellow No__ |
+--- @va
+# A short lease may __@va0 not be so short__
 [left 38]
-image keys 1:1 w=480
+image one-van 1:1 w=500
 [right]
-big @y1 "Reasonably certain" to renew
+big @D1 The bakery rents a van for __@D1b 9 months__
 list plain
-- @y2 The freezers last __@y2+0.6 10 years__
-- @y3 The lease has only __@y3+0.8=yellow 3 years left__
-- @y4 So the company won't __@y4+0.4* leave them__
---- @mv
-# So __@ti2 three things__ change
-table tight | Before | After
-- @m1 Payments left | 3 | __@m1+0.5 6__
-- @m2 Each payment | $300,000 | __@m2b $318,000__
-- @m3 Rate | 6% | __@m3+0.8 7%__
-- @m4 Factor | 2.833393 | __@m4+1.2 5.100197__
-- (total) @m5 Liability | $850,018 | ((@m5+0.5 $1,621,863))
-small $300,000 × 127.2 ÷ 120.0 = $318,000
---- @br
-# How much did __@ti3 each change__ add?
-bridge h=420 $
-- @g1 (start) Before | 850018
-- @g2 3 more years | +713691
-- @g3 Higher index | +93823
-- @g4 Higher rate | -35669
-- @g5 (total) After | ((@g5+0.5 1621863))
+- @D2 It may keep it for __@D2b 6 more__
+- @D3 And it is reasonably certain to
+eq @D4 9 + 6 = 15 months
+text @D5 Over 12 months, so it __@D5b* goes on the balance sheet__
 ```
 
-Then the freezers go in. Why is a renewal [ti1] likely now? [y1] The test is whether Halden is reasonably certain to renew. [y2] The freezers last 10 years, [y3] and the lease has only three years left. [y4] So Halden won't leave them behind. The lease has a new term, and you measure it again, with today's facts. [mv] That means [ti2] three things change. [m1] There are six payments left, for Years 3 to 8. [m2] Each one uses the latest index, 127.2, [m2b] so it's $318,000. [m3] The rate is the new one, 7%. [m4] The factor for six payments in advance is 5.100197, [m5] and the liability is $1,621,863. [br] How much did [ti3] each change add? [g1] Start with $850,018. [g2] Three more years add the most, about $714,000. [g3] The higher index adds about $94,000, [g4] and the higher rate takes away about $36,000. [g5] If your answer is wrong, check which of the three you left out.
+Here are two more cases to know. First, when you measure again, a new rate [C0] isn't for every change. [C1] If the years change, [C1b] you need a new rate. [C2] It's the same when [C2b] you now expect to buy the thing you lease. [C3] But if what changes is the amount you expect to owe on a residual value guarantee, [C3b] you keep the old rate. [C4] And for the index alone, [C4b] you don't measure again at all. [va] Second, a short lease may [va0] not be so short. [D1] The bakery rents a van for [D1b] nine months. A lease of 12 months or less can stay off the balance sheet. [D2] But it may keep the van [D2b] for six more, [D3] and it's reasonably certain to do that. [D4] So count 15 months. [D5] That's over 12, and the van's lease [D5b] goes on the balance sheet.
 
-## The entry for the new plan (entry)
-
-```screen
-# Both sides __@ti1 go up together__
-eq @n1 __@n1c+0.5 $1,621,863__ - __@n1b+0.3 $850,018__ = ((@n2 $771,845))
-journal December 31, Year 2
-- @n3 Dr Right-of-use asset | 771,845
-- @n4 Cr Lease liability | 771,845
---- @ga
-# Is that __@ti2=yellow a loss__?
-[left 38]
-image scale 1:1 w=480
-[right]
-big @v1 No gain, and no loss
-list plain
-- @v2 It owes __@v2+0.3 more rent__
-- @v3 It gets __@v3+0.3 3 more years__
-- @v4 Year 2's cost __@v4+0.3* doesn't change__
---- @y3
-# What does __@ti3 Year 3 cost__?
-timeline 0..8 pad=60
-- @k1 year gray 0..2 $300,000 a year
-- @k2 year green 2..8 __@k2+0.7 $318,000__ a year, for 6 years
-- @k2+0.4 2 The new plan
-text @k3 Expense only __@k3+0.6 what the index adds__ above 127.2
-```
-
-Part 2 is the entry. Both sides [ti1] go up together. [n1] The liability has to go from [n1b] $850,018 to [n1c] $1,621,863, [n2] so it goes up by $771,845. [n3] Debit the right-of-use asset, [n4] and credit the lease liability. [ga] Is that [ti2] a loss? [v1] No, there's no gain and no loss. [v2] Halden owes more rent, [v3] but it gets the building for three more years. [v4] And the cost of Year 2 doesn't change. [y3] What does [ti3] Year 3 cost, then? [k1] The flat cost was $300,000 a year. [k2] From now on, it's $318,000 a year, for six years. [k3] A variable payment is now only what the index adds above 127.2.
-
-## Three small leases (small)
+## One lease, measured twice (recap)
 
 ```screen
-# Can a small lease __@ti1 stay off__ the balance sheet?
-stairs
-- @i1 Is it 12 months // or less? | @i1b No > Record it
-- @i2 Did the company // elect it? | @i2b No > Record it
-- @i3 (end) Expense // the rent
-text @i4 Count a renewal, if it's __@i4+1* reasonably certain__
---- @tl
-# The trailers look __@ti4=yellow like 9 months__
-[left 38]
-image cold-trailer 1:1 w=500
-[right]
-list plain
-- @tl1 A customer needs them longer
-- @tl2 So a renewal is __@tl2+0.7 reasonably certain__
-eq @tl3 9 months + 6 months = ((@tl3+0.9 15 months))
---- @th
-# So __@ti2 which ones__ stay off?
-cards h=230
-- @j1 ![forklift] Forklifts ;; 11 months, // and elected // __@j1b They stay off__
-- @j2 ![cold-trailer] Trailers ;; 15 months, // and elected // __@j2b=yellow Record them__
-- @j3 ![big-copier] Copiers ;; 12 months, // not elected // __@j3b=yellow Record them__
---- @fk
-# What did the forklifts cost __@ti3 in Year 1__?
-timeline 0..11 pad=0
-- @u1 year gray 0..1 Free
-- @u2 year green 1..11 __@u2+1 10 payments__ of $4,000
-- @u3 span gray 0..3 Year 1: 3 months
-eq @u4 $40,000 ÷ 11 × 3 = ((@u5 $10,909))
-text @u6 __@u6+0.8=yellow $8,000__ is only the cash paid in Year 1
-```
-
-Part 3 has three small leases. Can a small lease [ti1] stay off the balance sheet? [i1] It has to be 12 months or less, [i1b] with no purchase option that you expect to use. [i2] And the company has to elect it, for that kind of asset. [i2b] If it didn't, you record the lease. [i3] If both are true, you just expense the rent. [i4] But count a renewal, if it's reasonably certain. [tl] The trailers look [ti4] like nine months. [tl1] But Halden has a customer who needs them longer, [tl2] so it's reasonably certain to renew. [tl3] That's six more months, or 15 in all. [th] So [ti2] which ones stay off? [j1] The forklifts run for 11 months, and Halden made the election, [j1b] so they stay off. [j2] The trailers are over 12 months, [j2b] so record them. [j3] The copiers run for 12 months, but Halden didn't elect it for office equipment, [j3b] so record them, too. [fk] The last amount is what the forklifts cost [ti3] in Year 1. [u1] The first month is free, [u2] and then there are 10 payments of $4,000. That's $40,000 for 11 months. [u3] Year 1 has three of those months, [u4] so divide by 11, and multiply by 3. [u5] The cost is $10,909. [u6] $8,000 is only the cash paid in Year 1.
-
-## What if the facts were different? (ifs)
-
-```screen
-# What if there were __@ti1=yellow no freezers__?
-stack max=318000 Rent for Year 3: $318,000
-- @z1 gray 300000 $300,000 ;; The planned cost
-- @z2 (hatch) 18000 __@z2+0.4 $18,000__ ;; Extra
-text @z3 The liability __@z3+0.4* isn't measured again__
---- @cm
-# What if it __@ti2 paid a commission__?
-[left 38]
-image realtor 1:1 w=480
-[right]
-table Day one | Amount
-- @z4 Five payments, as before | $1,339,532
-- @z5 Commission to sign the lease | 12,000
-- (total) @z6 Right-of-use asset | ((@z6+0.8 $1,351,532))
---- @lg
-# What if it paid for __@ti3=yellow legal advice__?
-[left 38]
-image law-scale 1:1 w=480
-[right]
-big @z7 An expense, not the asset
-list plain
-- @z8 A commission: only __@z8+0.8 if you sign__
-- @z9 Advice: __@z9+0.6=yellow with or without__ a lease
---- @mo
-# What if the forklifts __@ti4=yellow stayed longer__?
-[left 38]
-image forklift 1:1 w=480
-[right]
-eq @o5 11 months + 6 months = ((@o5b=black 17 months))
-text @o6 Over 12, so __@o6+0.7=yellow record the lease__
-```
-
-Now, what if there were [ti1] no freezers? Then the plan to leave after Year 5 wouldn't change, and only the index would move. [z1] The planned cost would still be $300,000, [z2] and the other $18,000 would be an expense of Year 3. [z3] The liability isn't measured again. [cm] What if Halden [ti2] paid a commission of $12,000 to get the lease? [z4] The five payments would stay the same, [z5] and you'd add the $12,000 [z6] to the asset. It would be $1,351,532. [lg] And what if it paid for [ti3] legal advice before it signed? [z7] That's an expense. [z8] You pay a commission only if you sign, [z9] but you pay for advice with or without a lease. [mo] Last, what if the forklifts [ti4] stayed longer? If the extension were reasonably certain, [o5] it would be 11 months, plus six, [o5b] or 17. [o6] That's over 12, so Halden would record that lease, too.
-
-## Six habits for a lease that changes (recap)
-
-```screen
-# __@ti9 Six habits__ for a lease that changes
+# One lease, __@rr measured twice__
 recap
-- @y5 :calendar-days: Put each fact on its date | @y5b __@y5b+0.4* Don't mix two dates__
-- @y6 :shopping-basket: Day one | @y6b Use __@y6b+0.4* the index on that day__
-- @y7 :trending-up: Only the index moves | @y7b __@y7b+0.3* Expense the extra__
-- @y8 :refresh-cw: The term changes | @y8b New __@y8b+0.4* years, rent, and rate__
-- @y9 :clock: Is rent due tomorrow? | @y9b __@y9b+0.4* Annuity due__
-- @y10 :forklift: A short lease | @y10b __@y10b+0.2=yellow Count the renewal__
+- @r1 :calendar: Day one | @r1b The index you have, __@z1* never a guess__
+- @r2 :trending-up: Only the index moves | @r2b An expense, __@z2* and the same liability__
+- @r3 :minus: What comes off | @r3b The rent of day one, __@z3* less the interest__
+- @r4 :hourglass: The years change | @r4b Measure again, __@z4* if the company did it__
+- @r5 :refresh-cw: Measure again | @r5b New years, index, and rate, __@z5* all three__
+- @r6 :scale: The entry | @r6b Asset and liability, __@z6* no gain or loss__
 ```
 
-Here are [ti9] six habits for a lease that changes. [y5] Put each fact on its date, [y5b] and don't mix two dates. [y6] On day one, [y6b] use the index on that day. [y7] When only the index moves, [y7b] expense the extra. [y8] When the term changes, [y8b] use the new years, the new rent, and the new rate. [y9] If rent is due tomorrow, [y9b] it's an annuity due. [y10] And for a short lease, [y10b] count the renewal, and check the election.
+Let's put it all together. One lease, [rr] measured twice. [r1] On day one, [r1b] use the index that you have, [z1] and never guess. [r2] When only the index moves, [r2b] the extra is an expense, [z2] and the liability stays the same. [r3] What comes off the liability [r3b] is the rent you measured on day one, [z3] less the interest. [r4] When the years change, [r4b] measure again, [z4] as long as it's something the company did. [r5] And when you measure again, [r5b] bring the years, the index, and the rate up to date, [z5] all three. [r6] Then in the entry, [r6b] the asset and the liability change by the same amount, [z6] with no gain or loss.
 
-## Where to go next (outro)
+## Keep going (outro)
 
-[links] You measure a lease with what you know on that day, so when the plan changes, you measure it again. [next] In the next video, we'll begin with income taxes, and why the profit on the books isn't the profit on the tax return.
+[links] So when a question gives you a price index, ask one thing first: did the years change, too? If they didn't, leave the liability alone. [next] In the next video, one lease comes with extras: maintenance, a broker, and money from the landlord.

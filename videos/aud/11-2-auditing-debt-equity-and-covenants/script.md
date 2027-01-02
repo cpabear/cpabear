@@ -28,26 +28,33 @@ image food-tubs 1:1 w=400
 columns h=380 $ stacked max=790
 - (legend) green Current debt, in millions
 - (legend) gray Noncurrent
-- @c21 End of 2021 | 9 | 703
-- @c22 End of 2022 | 710 | 3
+- @c21 End of 2021: // __@c21t $712 in all__ | ((@c21b=black 9)) | 703
+- @c22 End of 2022: // __@c22t $713 in all__ | ((@c22b 710)) | 3
 small @tup Tupperware Brands, Form 10-K for 2022, // filed October 13, 2023
 --- @lim
 # The limit was __@ti3 about to get tighter__
 logo tupperware
 chart h=520 x=0..3 y=3..6:1 xt="0.5 End of 2022, 1.5 Next quarter, 2.5 After that"
-- @lim (hl@li2) line gray 0,5.25 1,5.25 1,4.25 2,4.25 2,3.75 3,3.75 at=1.55,5.55 to=0.95 ;; The most debt it could have, next to earnings
-- @in dot green 0.5,4.73 at=0.1,4.4 ;; 4.73
+- @lim (hl@li2) line gray 0,5.25 1,5.25 1,4.25 2,4.25 2,3.75 3,3.75 at=1.55,5.55 to=0.95 ;; The limit: 5.25 times its earnings
+- @in (ring@in2) dot green 0.5,4.73 at=0.1,4.4 ;; 4.73
 - @nxt hline dark 4.73 dash
+- @nx2! note 1.5,3.9 ;; 4.25
 --- @quote
 # So the bank debt __@ti4 became current__
+logo tupperware
+[left 34]
+image food-tubs 1:1 w=400
+[right]
 big "...__@q1=line classified as a current obligation__ // __@q2=line as of December 31, 2022__..."
-table At year-end | {tupperware} | The usual case
-- @usual The limit was | __@us1 Not broken yet__ | __@us2* Already broken__
-- @us3 The debt moved because | The company __@us4 expected // to break it__ | The lender __@us5* can // demand it now__
-small @quote Tupperware Brands, Form 10-K for 2022, filed October 13, 2023
+small @quote Tupperware Brands, Form 10-K for 2022, // filed October 13, 2023
+--- @usual
+# That is __@ti5=yellow not the usual case__
+table At year-end | {tupperware} | On the exam
+- @us0 The limit was | __@us1 Not broken yet__ | __@us2* Already broken__
+- @us3 The debt is current because | It __@us4 expected // to break it__ | The lender __@us5* can // demand it now__
 ```
 
-To audit a company's debt, you start with [what] [wh2] the loan agreement, because it decides [owe] what the company owes, [ow2] and when. And [ti1] one line in it can change the balance sheet. Look at [tup] Tupperware, which sells plastic food containers. [c21] At the end of 2021, it owed about $700 million, and only $9 million of that was current. [c22] A year later, it owed about the same, and [ti2] almost all of it was current. Why? [lim] Its contract had [li2] a limit on how much debt it could have, next to its earnings. [in] At the end of 2022, Tupperware was still inside the limit. [nxt] But the limit was [ti3] about to get tighter, and the company expected that it wouldn't make it. [quote] So its bank debt [ti4] became current. Its report says that it was, quote, [q1] "classified as a current obligation [q2] as of December 31, 2022." [usual] That isn't the usual case. Tupperware hadn't [us1] broken the limit yet. [us3] It only [us4] expected to. On the exam, the company has usually [us2] broken it by year-end, so the lender [us5] can ask for its money now. [title] In this video, we'll [contract] read a furniture maker's loan agreement, [interest banks] find a loan that nobody told us about, and see [ratio moves] what it does to the big one. Then we'll see [waiver refi] what can keep a loan noncurrent, and [equity] how you audit equity.
+To audit a company's debt, you start with [what] [wh2] the loan agreement, because it decides [owe] what the company owes, [ow2] and when. And [ti1] one line in it can change the balance sheet. Look at [tup] Tupperware, which sells plastic food containers. [c21] At the end of 2021, it owed [c21t] $712 million, and only [c21b] $9 million of that was current. [c22] A year later, it owed [c22t] about the same, but now [c22b] $710 million was current. That's [ti2] almost all of it. Why? [lim] Its contract had [li2] a limit. Its debt could be up to 5.25 times its earnings. [in] At the end of 2022, its debt was [in2] 4.73 times, so it was still inside. [nxt] But the limit was [ti3] about to get tighter. In the next quarter, it went down to [nx2] 4.25, and the company expected that it wouldn't make it. [quote] So its bank debt [ti4] became current. Its report says that it was, quote, [q1] "classified as a current obligation [q2] as of December 31, 2022." [usual] That [ti5] isn't the usual case. [us0] Tupperware hadn't [us1] broken the limit yet. [us3] It only [us4] expected to. On the exam, the company has usually [us2] broken it by year-end. So the debt is current because the lender [us5] can ask for its money now. [title] In this video, we'll [contract] read a furniture maker's loan agreement, [interest banks] find a loan that nobody told us about, and see [ratio moves] what it does to the big one. Then we'll see [waiver refi] what can keep a loan noncurrent, and [equity] how you audit equity.
 
 ## Read every line (contract)
 
@@ -88,7 +95,7 @@ list plain
 - @w3 Loans __@w3b paid back early__
 ```
 
-[pan] Panda Industries makes bamboo furniture, and we're its auditors. It has thousands of sales, but only two loans, and [ti0] they're big. [pn1] One is from its bank, [pn2] and one paid for equipment. [pn3] Each one has [pn4] an agreement. [agr] We read the big one, and [ti1] every line gives us something to do. [k1] This is what Panda borrowed. [d1] To check that, we [d1b] ask the bank. [k2] With the interest rate, [d2] we can [d2b] work out the expense. [k3] The due date tells us [d3] if the loan is [d3b] current. It's due in Year 5, so for now, it isn't. [k4] The warehouse is collateral, [d4] and that belongs [d4b] in the notes. [k5] And Panda has to keep [k6] its current ratio at 1.5, or better. That's a covenant, a promise to the bank, [d5] and we'll [d5b] test that one, too. [who] We also ask if somebody [ti2] approved the loan. The minutes of the board should show [w1] new loans, [w2] the ones that were [w2b] replaced, [w3] and the ones that were [w3b] paid back early.
+[pan] Panda Industries makes bamboo furniture, and we're its auditors. It has thousands of sales, but only two loans, and [ti0] they're big. [pn1] One is from its bank, [pn2] and one paid for equipment. [pn3] Each one has [pn4] an agreement. [agr] We read the big one, and [ti1] every line gives us something to do. [k1] This is what Panda borrowed. [d1] To check that, we [d1b] ask the bank. [k2] With the interest rate, [d2] we can [d2b] work out the expense. [k3] The due date tells us [d3] if the loan is [d3b] current. Any part that's due within a year would be. This one is all due in Year 5, so for now, it isn't. [k4] The warehouse is collateral, so the bank can take it if Panda doesn't pay, [d4] and that belongs [d4b] in the notes. [k5] And Panda has to keep [k6] its current ratio at 1.5, or better. That's a covenant, a promise to the bank, [d5] and we'll [d5b] test that one, too. [who] We also ask if somebody [ti2] approved the loan. The minutes of the board should show [w1] new loans, [w2] the ones that were [w2b] replaced, [w3] and the ones that were [w3b] paid back early.
 
 ## Too much interest (interest)
 
@@ -152,13 +159,13 @@ small @am Supplier finance, in Brazil, // under international standards
 # The bank __@ti5* knows what it lent__
 logo americanas
 stack max=27.6 Debt at the end of 2021, in Brazilian reais
-- @r12 gray 12 12.0 billion ;; As first reported
-- @r27 green 15.6 15.6 billion ;; Added in 2023
-note @ask The books can leave a loan out ;; So __@ask2 ask the bank__
+- @r12 gray 12 __@r12b 12.0 billion__ ;; As first reported
+- @r27 green 15.6 __@r27b 15.6 billion__ ;; Added in 2023
+text @r28 That makes __@r28b* 27.6 billion__
 small @adeb Americanas S.A., restated financial statements for 2021 and 2022, November 2023
 ```
 
-So we look for interest that went to some other bank. And we've written to [ti1] every bank that Panda used this year. [b1] The one that made the big loan, [b2] the one that lent it money for the equipment, [b3] and First Arctic Bank, where the books say that Panda owes [zero] nothing. [only] It only has [on2] its payroll account there. [letter] And here's what First Arctic [ti2] writes back. [reply] There's the payroll account. [loan] And there's a loan, for [lo2] $500,000, [rate] at [ra2] 5%, [mar] due in [ma2] March. Panda bought trucks with it, and [nev] [nev2] never recorded the trucks or the loan. [gave] But it [gave2] did record the interest, and that's what led us here. [am] This happens to [ti3] well-known companies, too. Americanas is a chain of stores in Brazil. [am5] In 2023, the company said that its books had been [am6] falsified for years. [am1] Banks had paid its suppliers, and it [am2] owed the banks, with interest. [am3] But it [am4] hadn't shown that as debt. [adeb] [r12] For 2021, it had first reported 12 billion reais of debt. [r27] When it corrected that, it added almost 16 billion more. [ask] The books can leave a loan out. But [ti5] the bank knows what it lent, so [ask2] ask the bank.
+So we look for interest that went to some other bank. And we've written to [ti1] every bank that Panda used this year. [b1] The one that made the big loan, [b2] the one that lent it money for the equipment, [b3] and First Arctic Bank, where the books say that Panda owes [zero] nothing. [only] It only has [on2] its payroll account there. [letter] And here's what First Arctic [ti2] writes back. [reply] There's the payroll account. [loan] And there's a loan, for [lo2] $500,000, [rate] at [ra2] 5%, [mar] due in [ma2] March. Panda bought trucks with it, and [nev] [nev2] never recorded the trucks or the loan. [gave] But it [gave2] did record the interest, and that's what led us here. [am] This happens to [ti3] well-known companies, too. Americanas is a chain of stores in Brazil. [am5] In 2023, the company said that its books had been [am6] falsified for years. [am1] Banks had paid its suppliers, and it [am2] owed the banks, with interest. [am3] But it [am4] hadn't shown that as debt. [adeb] [r12] For 2021, it had first reported [r12b] 12 billion reais of debt. [r27] When it corrected that, it added [r27b] 15.6 billion more. [r28] That made [r28b] 27.6 billion, more than twice as much. So the books can leave a loan out. But [ti5] the bank knows what it lent.
 
 ## Do the math again (ratio)
 
@@ -168,6 +175,7 @@ table At December 31, Year 1 | Its own numbers | Audited
 - @ca Current assets | $3,300,000 | @ca2 $3,300,000
 - @cl Current liabilities | 2,000,000 | @cl2 __@cl3 2,500,000__
 - (total) @r1 Current ratio | ((@r1b=black 1.65)) | @r2 ((@r2b 1.32))
+text @tl The truck loan adds __@tl2 $500,000__, due in March
 --- @line
 # The line is at __@ti2 1.5__
 svg h=360
@@ -178,7 +186,7 @@ svg h=360
 text @did Panda Industries broke the covenant, // and __@did2 it did not know__
 ```
 
-Now back to that promise. Panda has already tested it for us. [ca] At December 31, it has $3,300,000 of current assets, [cl] and $2,000,000 of current liabilities. [r1] That's [r1b] 1.65, so it passes. But we don't use the client's numbers for this. We use [ti1] audited numbers. [ca2] The current assets are fine. [cl2] But the truck loan is due in March, so it's [cl3] another $500,000 of current liabilities. [r2] Now the ratio is [r2b] 1.32. [line] And the line in the contract is at [ti2] [ln1] 1.5. [lp] Panda thought that it was above, [lf] and it was [lf2] below. [did] So Panda broke its promise to the bank, and [did2] didn't even know.
+Now back to that promise. Panda has already tested it for us. [ca] At December 31, it has $3,300,000 of current assets, [cl] and $2,000,000 of current liabilities. [r1] That's [r1b] 1.65, so it passes. But we don't use the client's numbers for this. We use [ti1] audited numbers. [ca2] The current assets are fine. [tl] But the truck loan is due in March, so that's [tl2] another $500,000 of current liabilities. [cl2] It makes [cl3] $2,500,000. [r2] Now the ratio is [r2b] 1.32. [line] And the line in the contract is at [ti2] [ln1] 1.5. [lp] Panda thought that it was above, [lf] and it was [lf2] below. [did] So Panda broke its promise to the bank, and [did2] didn't even know.
 
 ## The whole loan moves (moves)
 
@@ -211,7 +219,7 @@ list plain
 text @gg So look at __@gc2* going concern__, too
 ```
 
-Why does that matter so much? Once the covenant is broken, the bank can [ti1] ask for all of its money back. [ban] And if it can ask for it now, the loan is [th2] current. [n1] Panda [n1b] never missed a payment. [n2] And the loan isn't [n2b] due until Year 5. [nei] But [ne2] neither one matters now. [col] So look at the current liabilities, [ti2] three times. [c1] On Panda's own books, they were $2,000,000. [c2] With the truck loan, they're $2,500,000. [c3] And with the big loan, they're $4,900,000. [one] One small loan that Panda left out has [one2] moved one that's almost five times its size. [gc] And if the bank does ask for its money, [ti3] can Panda pay? [gd1] It was planning to pay in [gd2] Year 5, [gd3] and now the bank may want it [gd4] this year. [gg] So we have to think about [gc2] going concern, too.
+Why does that matter so much? Once the covenant is broken, the bank can [ti1] ask for all of its money back. [ban] And if it can ask for it now, the loan is [th2] current. [n1] Panda [n1b] never missed a payment. [n2] And the loan isn't [n2b] due until Year 5. [nei] But [ne2] neither one matters now. [col] So look at the current liabilities, [ti2] three times. [c1] On Panda's own books, they were $2,000,000. [c2] With the truck loan, they're $2,500,000. [c3] And with the big loan, they're $4,900,000. [one] One small loan that Panda left out has [one2] moved one that's almost five times its size. [gc] And if the bank does ask for its money, [ti3] can Panda pay? [gd1] It was planning to pay in [gd2] Year 5, [gd3] and now the bank may want it [gd4] this year. [gg] So we have to think about [gc2] going concern, too, which means whether Panda can stay in business.
 
 ## What can keep it noncurrent (waiver)
 
@@ -264,6 +272,7 @@ buckets h=190
 - @t2 ![contract] It signs an agreement
   - @t2a The lender __@t2b* can pay__
   - @t2c The lender __@t2d* cannot cancel__
+  - @t2g Its rules are __@t2h* not broken__
   - @t2e It lasts __@t2f* more than a year__
 --- @ex
 # It signs __@ti3 an $800,000 agreement__
@@ -273,7 +282,7 @@ stack max=1000000 Grizzly Inc.'s note, at December 31, Year 1
 note @own If it pays the note with its own cash first ;; And borrows later, __@own2=yellow* all of it stays current__
 ```
 
-Sometimes it works the other way, and a loan that's due soon [ti1] isn't current. Grizzly Inc. [griz] owes $1,000,000, [due1] and it's due on [due2] March 1. But it wants to replace it with a long-term loan. [int] It has to really [int2] mean to, [abl] and it has to [abl2] show that it can, before its statements are issued. [two] And [ti2] how does it show that? [t1] One way is to do it. [t1a] After year-end, it [t1b] borrows the long-term money, or sells shares. [t2] The other way is to sign an agreement. [t2a] The lender has to be [t2b] able to pay, [t2c] it [t2d] can't be free to cancel, [t2e] and the agreement has to last [t2f] more than a year from the balance sheet date. [ex] In January, Grizzly signs one, for up to [ti3] $800,000. [s8] So [s8b] $800,000 is noncurrent, [s2] and the other [s2b] $200,000 stays current. [own] But if it pays the note from its own cash first, and borrows later, [own2] all of it stays current.
+Sometimes it works the other way, and a loan that's due soon [ti1] isn't current. Grizzly Inc. [griz] owes $1,000,000, [due1] and it's due on [due2] March 1. But it wants to replace it with a long-term loan. [int] It has to really [int2] mean to, [abl] and it has to [abl2] show that it can, before its statements are issued. [two] And [ti2] how does it show that? [t1] One way is to do it. [t1a] After year-end, it [t1b] borrows the long-term money, or sells shares. [t2] The other way is to sign an agreement. [t2a] The lender has to be [t2b] able to pay, [t2c] it can't have the right [t2d] to cancel, [t2g] Grizzly can't have [t2h] broken the agreement's rules, [t2e] and the agreement has to last [t2f] more than a year from the balance sheet date. [ex] In January, Grizzly signs one, for up to [ti3] $800,000. [s8] So [s8b] $800,000 is noncurrent, because that's the most it can borrow, [s2] and the other [s2b] $200,000 stays current. [own] But if it pays the note from its own cash first, and borrows later, [own2] all of it stays current.
 
 ## The papers behind equity (equity)
 

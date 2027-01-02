@@ -37,7 +37,7 @@ list ticks
 note @why So why write it? ;; The Yellow Book __@why2* requires it, even then__
 ```
 
-When the money is public, [ti1] an audit often has to say more. The rules for that are [own] the government's [own2] own auditing standards. The printed edition has a yellow cover, [yb] so everybody calls it [yb2] the Yellow Book. [gag] On the exam, you'll also see [gag2] the initials of its full name. [mit] Take {MIT|M I T}, the university. It spends about [bil] $2 billion of federal money a year. For the year that ended in June 2025, its auditor, PwC, [op1] gave an opinion [op1b] on its financial statements, like any company gets. Then it signed [ti2] a second report. [op2] That one is about [op2b] {MIT|M I T}'s internal control, and [op2c] whether it followed the rules. [fnd] And that second report had [ti3] nothing bad to say. [nmw] No [nmw2] material weakness, [nnc] and no [nnc2] noncompliance that had to be reported. [why] So why write it at all? Because the Yellow Book [why2] requires it, even then. [title] In this video, we'll audit a city, and see [layers when] when you need the Yellow Book, [kinds us] what it asks of you, [finding views] how to write up a finding, [extra] what goes in that second report, and [outside] when you have to tell somebody outside.
+When the money is public, [ti1] an audit often has to say more. The rules for that are [own] the government's [own2] own auditing standards. The printed edition has a yellow cover, [yb] so everybody calls it [yb2] the Yellow Book. [gag] You'll also see [gag2] the initials of its full name. [mit] Take {MIT|M I T}, the university. It spends about [bil] $2 billion of federal money a year. For the year that ended in June 2025, its auditor, PwC, [op1] gave an opinion [op1b] on its financial statements, like any company gets. Then it signed [ti2] a second report. [op2] That one is about [op2b] {MIT|M I T}'s internal control, and [op2c] whether it followed the rules. [fnd] And that second report had [ti3] nothing bad to say. [nmw] No [nmw2] material weakness, [nnc] and no [nnc2] noncompliance that had to be reported. [why] So why write it at all? Because the Yellow Book [why2] requires it, even then. The public wants to know that somebody looked. [title] In this video, we'll audit a city, and see [layers when] when you need the Yellow Book, [kinds us] what it asks of you, [finding views] how to write up a finding, [extra] what goes in that second report, and [outside] when you have to tell somebody outside. [quick] Then we'll visit two more counties.
 
 ## On top of the audit you know (layers)
 
@@ -72,7 +72,7 @@ svg h=590
 <g data-at="l3"><text x="890" y="102" font-weight="500" hl="sa">A single audit</text><text x="890" y="150" class="ax" hl="mp">An opinion on each major program</text></g>
 ```
 
-Who writes it? Not the AICPA. It comes from [cg] [cg2] the Comptroller General, [gao] who runs the GAO, the Government [gao2] Accountability Office. [nai] So if a question says that [nai2] the AICPA or the PCAOB issued it, that choice is wrong. [ed] And it changes. The 2024 revision is the one to study now. [irs] The GAO does audits of its own, too. [irs2] Every year, it audits [ti2] the IRS, [col] which collected about [col2] $5.6 trillion in fiscal year 2026. [mor] And that audit [mor2] says more than whether the statements are right. [l0] Now, does it replace the standards that you've learned? No, it goes [ti1] on top of them. [l1] At the bottom is [gs] GAAS, with our opinion on the statements. [l2] For a financial audit, the Yellow Book takes in all of that, and adds more, like [cc] a report on controls and compliance. [l3] And if enough federal money was spent, there's a third layer, [sa] a single audit, with [mp] an opinion on each major program.
+Who writes it? It comes from [cg] [cg2] the Comptroller General, [gao] who runs the GAO, the Government [gao2] Accountability Office. [nai] So remember that it isn't [nai2] the AICPA's, or the PCAOB's. [ed] And it changes. The 2024 revision is the one to study now. [irs] The GAO does audits of its own, too. [irs2] Every year, it audits [ti2] the IRS, [col] which collected about [col2] $5.6 trillion in fiscal year 2026. [mor] And that audit [mor2] says more than whether the statements are right. [l0] Now, does it replace the standards that you've learned? No, it goes [ti1] on top of them. [l1] At the bottom is [gs] GAAS, with our opinion on the statements. [l2] For a financial audit, the Yellow Book takes in all of that, and adds more, like [cc] a report on controls and compliance. [l3] And if enough federal money was spent, there's a third layer, [sa] a single audit, with [mp] an opinion on each major program.
 
 ## Who needs one? (when)
 
@@ -151,7 +151,17 @@ list
 - @pwd Pass __@pwd+0.3 with deficiencies__
 - (x@fai) @fai __@fai+0.3=yellow Fail__
 text @pub __@pub2* The public__ can read the report
-small @qm The 2024 Yellow Book also requires a risk-based // __@qm2 system of quality management__, aligned with AICPA standards
+--- @qm
+# And __@ti6 we check ourselves__, too
+[left 38]
+image magnifier 1:1 w=460
+[right]
+big @qm2 A system of __@qm2+0.5* quality management__
+list plain
+- @qr What could __@qr2=yellow go wrong__ in our own audits?
+- @qs What do we do __@qs2 to stop it__?
+- @qe Did it work? We look __@qe2* every year__
+small @al The 2024 Yellow Book, in line with the AICPA's standards
 --- @ind
 # And we never __@ti4=yellow do management's job__
 [left 38]
@@ -164,7 +174,7 @@ list plain
 - @acc Who __@acc2 takes responsibility__ for the result
 ```
 
-Before it says a word about the city, the Yellow Book has rules for us. An auditor needs [ti1] 80 hours of training every two years, with at least 20 in each year. The exam calls it [cpe] [cpe2] {CPE|C P E}. [h2] Of the 80, [h2b] 24 have to be about government. [h1] The other [h1b] 56 can be anything that makes you better at the work. [ex] Some people can [ti5] be excused. [und] If you spend under 20 percent of your time on these audits, and [opr] you only perform procedures, your firm can excuse you from the 56, but [ex2] never from the 24. [ff] And if you spend under 40 hours a year on them, and [sup] you don't supervise anybody, it can excuse you from [all] all 80. [new] What if somebody [ti2] joins late? [may] She starts in May. [full] That leaves three full half years, out of four, [p6] so she needs three-quarters of 80, which is [p6b] 60 hours, [p18] with [p18b] 18 about government. [peer] Then [ti3] somebody checks our firm. [pr3] It needs a peer review at least [pr3b] every three years. [pas] It can end in a pass, [pwd] a pass with deficiencies, [fai] or a fail. [pub] And we have to let [pub2] the public read that report. [qm] The 2024 Yellow Book also requires a risk-based [qm2] system of quality management, aligned with the AICPA's quality management standards, where our firm assesses its own quality risks and evaluates the system each year. [ind] Independence is tighter, too. [ti4] We never do management's job. [oth] And before we do any other work for the city, called [oth2] a nonaudit service, [own] it has to put [own2] somebody in charge of it, [ske] with the [ske2] skill, knowledge, or experience, [acc] who [acc2] takes responsibility for the result.
+Before it says a word about the city, the Yellow Book has rules for us. An auditor needs [ti1] 80 hours of training every two years, with at least 20 in each year. It's called [cpe] [cpe2] {CPE|C P E}. [h2] Of the 80, [h2b] 24 have to be about government. [h1] The other [h1b] 56 can be anything that makes you better at the work. [ex] Some people can [ti5] be excused. [und] If you spend under 20 percent of your time on these audits, and [opr] you only perform procedures, your firm can excuse you from the 56, but [ex2] never from the 24. [ff] And if you spend under 40 hours a year on them, and [sup] you don't supervise anybody, it can excuse you from [all] all 80. [new] What if somebody [ti2] joins late? [may] She starts in May, a few months into our two years. [full] Count the full half years that are left. That's three, out of four, [p6] so she needs three-quarters of 80, which is [p6b] 60 hours, [p18] with [p18b] 18 about government. [peer] Then [ti3] somebody checks our firm. [pr3] It needs a peer review at least [pr3b] every three years. [pas] It can end in a pass, [pwd] a pass with deficiencies, [fai] or a fail. [pub] And we have to let [pub2] the public read that report. [qm] But we don't wait three years. [ti6] We check ourselves, too. The 2024 Yellow Book requires [qm2] a system of quality management. [qr] We ask what could [qr2] go wrong in our own audits, [qs] we decide how [qs2] to stop it, [qe] and [qe2] every year, we look at whether that worked. [al] If we already do this under the AICPA's standards, we don't need a second system. [ind] Independence is tighter, too. [ti4] We never do management's job. [oth] And before we do any other work for the city, called [oth2] a nonaudit service, [own] it has to put [own2] somebody in charge of it, [ske] with the [ske2] skill, knowledge, or experience, [acc] who [acc2] takes responsibility for the result.
 
 ## The missing signatures (finding)
 
@@ -181,14 +191,14 @@ list plain
 --- @fou
 # A finding has __@ti2 four parts__
 table The part | It asks | In Bear City
-- @e1 __@e1b* Criteria__ | What should be? | Two signatures
-- @e2 __@e2b* Condition__ | What is? | Seven payments have one
-- @e3 __@e3b* Cause__ | Why? | A signer left, and nobody took over
-- @e4 __@e4b* Effect__ | So what? | __@e4c=yellow $62,000__ with no second look
+- @e1 __@e1+0.3* Criteria__ | What should be? | Two signatures
+- @e2 __@e2+0.3* Condition__ | What is? | Seven payments have one
+- @e3 __@e3+0.3* Cause__ | Why? | A signer left, and nobody took over
+- @e4 __@e4+0.3* Effect__ | So what? | __@e4c=yellow $62,000__ with no second look
 text @rec Then, usually, __@rec2 what we recommend__
 ```
 
-Now we're at city hall. [pol] The city's policy says that every payment [pol2] over $5,000 needs [ti1] two signatures. [t50] We test [t50b] 50 of them. [t43] 43 are fine, [t7] and [t7b] seven have only one. That's a finding, [fou] and a finding has [ti2] four parts. [e1] The [e1b] criteria: what should be? Two signatures. [e2] The [e2b] condition: what is? Seven payments with one. [e3] The [e3b] cause: why did it happen? One of the two signers left in March, and nobody took over. [e4] And the [e4b] effect: so what? [e4c] $62,000 went out with no second look. [rec] After that, we usually add [rec2] what we recommend.
+Now we're at city hall. [pol] The city's policy says that every payment [pol2] over $5,000 needs [ti1] two signatures. [t50] We test [t50b] 50 of them. [t43] 43 are fine, [t7] and [t7b] seven have only one. That's a finding, [fou] and a finding has [ti2] four parts. [e1] The criteria: what should be? Two signatures. [e2] The condition: what is? Seven payments with one. [e3] The cause: why did it happen? One of the two signers left in March, and nobody took over. [e4] And the effect: so what? [e4c] $62,000 went out with no second look. [rec] After that, we usually add [rec2] what we recommend.
 
 ## The city answers (views)
 
@@ -280,7 +290,7 @@ big @stl No. We __@stl2* still have to report it__.
 text @clm "We already told them." __@clm2 We get proof__.
 ```
 
-[cnf] Usually, what we find at a client [ti4] stays there, and the client can expect us [cnf2] to keep quiet. [pmc] Public money [pmc2] changes that, in two cases. [bil] Here's the first. Say that somebody at Bear City bills a federal grant for [ti1] work that never happened, [mt] and it's likely to be material. [o1] We tell management, and it [o1b] does nothing. [o2] So we go to [o2b] the city council. [o3] And the city [o3b] still does nothing. [o4] Then we tell [o4b] the agency that gave the grant. [law] The second case is [ti2] when a law says so. [w1] If the city has to [w1b] report something to somebody, [w2] and it won't, [w2b] even after we've told the council, [w3] then [w3b] we report it ourselves. [frd] Can the city [ti3] fire us to stop that? [stl] No. We [stl2] still have to report it, even if we're off the job. [clm] And if management says, "We already told them," [clm2] we get proof.
+[cnf] Usually, what we find at a client [ti4] stays there, and the client can expect us [cnf2] to keep quiet. [pmc] Public money [pmc2] changes that, in two cases. [bil] Here's the first. Say that somebody at Bear City bills a federal grant for [ti1] work that never happened, [mt] and it's likely to be material. [o1] We tell management, and it [o1b] does nothing. [o2] So we go to [o2b] the city council. [o3] And the city [o3b] still does nothing. [o4] Then we tell [o4b] the agency that gave the grant. [law] The second case is [ti2] when a law says so. Maybe a state law says that a city has to report any theft to the state. [w1] So we ask, does the city have to [w1b] report this to somebody? [w2] If it does, has it? We tell the council first, so that it gets a chance. And if the city won't, [w2b] even after that, [w3] then [w3b] we report it ourselves. [frd] Can the city [ti3] fire us to stop that? [stl] No. We [stl2] still have to report it, even if we're off the job. [clm] And if management says, "We already told them," [clm2] we get proof.
 
 ## Two more counties (quick)
 
@@ -323,4 +333,4 @@ So here's what the Yellow Book puts on top of an audit. [r1] You need it when a 
 
 ## Where to go next (outro)
 
-[links] So when it's the public's money, the public gets to know more about it. [next] In the next video, we'll add that third layer. A foundation has eight federal programs, and you'll work out which of them to test.
+[links] So when it's the public's money, the public gets to know more about it. [next] In the next video, we'll add that third layer. A foundation has eight federal programs, and we'll work out which of them to test.

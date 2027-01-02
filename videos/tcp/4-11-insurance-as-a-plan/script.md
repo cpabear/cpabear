@@ -5,296 +5,249 @@ subtitle: Four policies that protect income, care, and wealth
 bear: hourglass
 voice: Gillian
 spoken: shine
-strip: Life insurance | Disability | Long-term care | Umbrella
-links: Personal Financial Planning: the chapter, practice questions, and a simulation
+links: Personal Financial Planning: the chapter, its practice questions, and a simulation
 ---
 
-## Four policies, one plan (hook)
+## Free of tax, or taxed in full? (hook)
 
 ```screen
-# Four policies protect __@ti1 four different risks__
-cards h=180
-- @c1 ![insurance] __@c1b Life policy__ ;; Income for // dependents
-- @c2 ![doctor] __@c2b Disability__ ;; Paycheck // protection
-- @c3 ![grandparent] __@c3b Long-term care__ ;; Nursing and // home care
-- @c4 ![tax-shelter] __@c4b Umbrella__ ;; Excess // lawsuits
---- @swing
-# Small setup choices create __@ti2 huge tax swings__
+# Is money from insurance __@ti1 taxed__?
+cards h=230
+- @a1 ![insurance] __@a1+0.2 You die too soon__ ;; Life insurance
+- @a2 ![hospital] __@a2+0.2 You can't work__ ;; Disability insurance
+- @a3 ![elder-bears] __@a3+0.2 You need daily help__ ;; Long-term care insurance
+- @a4 ![gavel] __@a4+0.2 You get sued__ ;; Umbrella policy
+--- @two
+# Ask the same __@ti2 two questions__ every time
 [left 38]
-image umbrella-bench 1:1 w=460
-[right]
-big @ex Two common planning traps
-list plain
-- @t1 Sell a $500,000 life policy to a __@t1c co-owner__: // ((@t440 $440,000)) __@t1b=yellow* taxed as income__
-- @t2 Pay group disability premiums pretax: // __@t2b=yellow* 100% of benefits__ become taxable
---- @ask
-# For every policy, check __@ti3 two sides__
-[left 38]
-image contract 1:1 w=460
+image shield 1:1 w=430
 [right]
 list numbers
-- @q1 How are the __@q1b* premiums__ treated today?
-- @q2 How are the __@q2b* benefits__ taxed later?
+- @b1 Can I __@b1b deduct what I pay__ for it?
+- @b2 Is the money __@b2b taxed when it comes__?
 ```
 
-Insurance planning on the CPA exam is not about actuarial math. It is about matching [ti1] four policies to four distinct risks, and spotting the tax rules that can flip a tax-free payout into ordinary income. [c1] [c1b] Life insurance replaces income for dependents if an earner dies. [c2] [c2b] Disability insurance protects your paycheck while you are alive and unable to work. [c3] [c3b] Long-term care covers nursing homes and home health care that Medicare skips. [c4] And a personal [c4b] umbrella policy shields your assets from a catastrophic lawsuit. [swing] Small setup choices create [ti2] huge tax swings. [ex] Two traps appear repeatedly on exam questions. [t1] If a corporation sells a $500,000 life policy to a [t1c] co-shareholder for $40,000, the survivor can owe ordinary tax on [t440] $440,000 of the [t1b] death benefit. [t2] And if an employee pays group disability premiums with pretax cafeteria dollars, [t2b] every dollar of disability benefits becomes taxable. [ask] For every policy, check [ti3] two sides: [q1] how the [q1b] premiums are treated today, [q2] and how the [q2b] benefits are taxed when a claim pays. [title] In this video, we'll cover [life] term and permanent life insurance, [mec] modified endowment contracts, [tfv] transfer-for-value, [disab] disability insurance, [ltc] long-term care deductions, [umbrella] personal umbrella layers, and [coord] coordinating all four.
+When something goes wrong, insurance pays you. But is that money [ti1] taxed? Sometimes it's free of tax, and sometimes it's taxed in full. We'll look at four kinds, for four different risks. [a1] You could die too soon, and leave a family behind. [a2] You could get hurt, and not be able to work. [a3] You could need somebody's help every day, for years. [a4] Or somebody could sue you for more than you have. [two] For each one, we'll ask the same [ti2] two questions. [b1] Can I [b1b] deduct what I pay for it? That's called the premium. [b2] And is the money [b2b] taxed when it comes? [title] In this video, we'll start with [life] life insurance, and see what happens if you [value] take money out of it, [fast] pay for it too fast, [sale] or sell it. Then we'll cover [work] disability, [care] long-term care, [umbrella] and umbrella policies.
 
-## Life insurance: term versus permanent (life)
-
-```screen
-strip 1
-# Life insurance comes in __@ti1 two basic forms__
-buckets h=210
-- @tm ![insurance] __@tm2* Term life__
-  - @t1 Covers a __@t1b set number of years__
-  - @t2 Lower premiums, __@t2b=yellow no cash value__
-- @wh ![safe] __@wh2* Whole or universal life__
-  - @w1 __@w1b Lifetime coverage__, higher premiums
-  - @w2 Builds __@w2b tax-deferred cash value__
---- @s101
-# Death benefits are __@ti2 income tax-free__
-[left 38]
-image family 1:1 w=460
-[right]
-big @sec Under __@sec2* Section 101__, // $0 income tax at death
-list plain
-- @c1 Cash value withdrawals: __@c1b* basis first__
-- @c2 Mina paid $40,000; cash value is $70,000
-- @c3 Withdraws $48,000: __@c40 $40,000__ free, // __@c8* $8,000__ ordinary income
-- @c4 Policy loans stay tax-free // __@c4b=yellow unless policy lapses__
---- @est
-# Income tax-free is not __@ti3=yellow estate-tax-free__
-[left 40]
-image gift-estate-vault 4:3 w=500
-[right]
-big @own Watch __@own2* incidents of ownership__
-list plain
-- @e1 Can change beneficiary or borrow? // __@e1b=yellow* Inside the gross estate__
-- @e2 Gift to an irrevocable trust: // must __@e2b* survive 3 years__
-```
-
-Start with life insurance, which replaces lost income for dependents after death. [ti1] It comes in two basic forms. [tm] [tm2] Term life [t1] covers a [t1b] fixed period, such as 20 years, [t2] at lower cost with [t2b] no savings balance. [wh] Permanent policies, like [wh2] whole or universal life, [w1] provide [w1b] lifetime coverage for higher premiums [w2] and build [w2b] tax-deferred cash value. [s101] Either way, [sec] under [sec2] Section 101, the death benefit is generally [ti2] income tax-free to the beneficiary. Tapping cash value while alive works in the reverse order of an annuity: [c1] [c1b] basis comes out first. [c2] Mina paid $40,000 of premiums into a regular whole life policy now worth $70,000. [c3] She withdraws $48,000: the first [c40] $40,000 is a tax-free return of basis, and only the last [c8] $8,000 is ordinary income. [c4] Policy loans are not taxable at all, [c4b] unless the policy lapses with a loan still unpaid. [est] Just never confuse income tax with estate tax: [ti3] income tax-free is not estate-tax-free. [own] If the insured dies holding any [own2] incidents of ownership, [e1] like the right to change the beneficiary or borrow, [e1b] the proceeds enter the gross estate. [e2] Moving an existing policy to an irrevocable life insurance trust keeps it out only if the insured [e2b] survives the transfer by three years.
-
-## Modified endowment contracts (mec)
+## Life insurance (life)
 
 ```screen
-# Fund a policy too fast: it becomes __@ti1=yellow a MEC__
-[left 38]
-image hourglass 1:1 w=460
-[right]
-big @def __@def2* Modified endowment contract__ (MEC)
-list plain
-- @m1 Fails the tax law's __@m1b* seven-pay test__
-- @m2 Paid up too fast, acting like // __@m2b an investment__
-- @m3 Once a MEC, it __@m3b=yellow stays one forever__
---- @flip
-# A MEC flips withdrawals to __@ti2=yellow earnings first__
-stack max=70000 Mina's policy: $70,000 cash value ($40,000 basis, $30,000 earnings)
-- @s1 green 30000 __@s30 $30,000__ ;; Earnings first in a MEC
-- @s2 gray 40000 $40,000 ;; Basis last
-table Mina, age 48, withdraws $48,000 | Regular policy | MEC
-- @r1 Ordinary income | ((@r8=black $8,000)) | ((@r30 $30,000))
-- @r2 Tax-free basis | $40,000 | $18,000
-- @r3 10% tax, under 59½ | $0 | ((@r3k $3,000))
---- @db
-# Even on a MEC, the __@ti3 death benefit__ stays free
-[left 38]
-image shield 1:1 w=460
-[right]
-list plain
-- @k1 Policy loans from a MEC are // __@k1b=yellow* taxed as withdrawals__ (earnings first)
-- @k2 The Section 101 death benefit // is __@k2b* still income tax-free__
-```
-
-Congress puts a speed limit on funding permanent life insurance so investors cannot park cash inside a policy and pull out tax-free profits. [def] Pay up a policy too fast, and it becomes a [def2] modified endowment contract, or [ti1] a {MEC|M E C}. [m1] Specifically, it fails the [m1b] seven-pay test, meaning early premiums exceed what would pay up the policy over seven level annual payments. [m2] Congress treats it more like [m2b] a tax-deferred investment than insurance, [m3] and once classified as a {MEC|M E C}, it [m3b] stays one permanently. [flip] Watch what happens to Mina, age 48, on the same $48,000 withdrawal. [s1] A {MEC|M E C} takes [ti2] earnings first, like an annuity: all [s30] $30,000 of earnings leave [s2] before her $40,000 basis. [r1] Instead of [r8] $8,000 of income, she reports [r30] $30,000. [r2] Only $18,000 is tax-free basis. [r3] Under age 59 and a half, the 10% additional tax hits that $30,000, adding [r3k] $3,000. [db] Two final {MEC|M E C} rules: [k1] policy loans are also [k1b] taxed earnings-first like withdrawals, [k2] yet if Mina keeps the policy until death, [ti3] the Section 101 death benefit remains [k2b] completely income tax-free.
-
-## The transfer-for-value trap (tfv)
-
-```screen
-# Selling a life policy can __@ti1=yellow break Section 101__
-[left 38]
-image pass-file 1:1 w=460
-[right]
-big @ex Grizzly Inc. sells Eli's $500,000 policy // to __@co=yellow* co-shareholder Mina__
-list plain
-- @p1 Mina pays Grizzly Inc.: __@p40 $40,000__ cash value
-- @p2 Mina pays later premiums: __@p20 $20,000__
-- @p3 Eli dies: Mina collects __@p500 $500,000__
---- @calc
-# Mina excludes only __@ti2 what she paid in__
-bridge h=350 $
-- @b1 (start) Death benefit | 500000
-- @b2 Price Mina paid | -40000
-- @b3 Later premiums | -20000
-- @b4 (total) Ordinary income | ((@b440 440,000))
-text @rule __@rule2* Transfer-for-value rule__: excludes purchase price + later premiums only
---- @safe
-strip done 1 @not Co-shareholder trap
-# Five transfers are exempt, and __@ti3=yellow one is not__
-buckets h=190
-- @ok ![contract] __@ok2* Exempt transfers__
-  - @e1 To __@e1b the insured__
-  - @e2 To a __@e2b partner or partnership__
-  - @e3 To insured's __@e3b corporation__
-  - @e4 Carryover basis (__@e4b a gift__)
-- @bad ![worried] __@not=yellow* NOT exempt__
-  - @n1 Sale to a __@n1b=yellow* co-shareholder__
-  - @n2 Fix: buy __@n2b new policies__, or // use a __@n2c partnership__
-```
-
-Section 101 has one big buy-sell trap: [ti1] selling an existing policy for value. [ex] Suppose Grizzly Inc. owns a $500,000 policy on its shareholder Eli and sells it to Eli's [co] co-shareholder, Mina, to fund a new cross-purchase agreement. [p1] Mina pays [p40] $40,000 for the policy [p2] and later pays [p20] $20,000 in premiums. [p3] Then Eli dies, and Mina collects [p500] $500,000. [calc] Under [rule] [rule2] the transfer-for-value rule, Mina excludes [ti2] only what she paid in. [b1] Start with $500,000, [b2] subtract her $40,000 purchase price [b3] and $20,000 of later premiums, [b4] and [b440] $440,000 is ordinary income. [safe] Know the [ti3] five exempt transfers cold. [ok] [ok2] Death benefits stay tax-free on a transfer [e1] to [e1b] the insured, [e2] to a [e2b] partner of the insured or a partnership in which the insured is a partner, [e3] to a [e3b] corporation where the insured is a shareholder or officer, [e4] or in a carryover-basis transfer like [e4b] a gift. [bad] Notice who is [not] left out: [n1] a [n1b] co-shareholder. [n2] Avoid the trap by buying [n2b] new policies or owning them through a [n2c] partnership.
-
-## Disability insurance: who pays decides (disab)
-
-```screen
-strip 2
-# Disability insurance protects __@ti1 your ability to earn__
-[left 38]
-image doctor 1:1 w=460
-[right]
-big @rep Replaces __@r50 50% to 70%__ of pay // after a waiting period
-list plain
-- @o1 __@o1b* Own-occupation__: cannot do // __@o1c your own job__ (costs more)
-- @o2 __@o2b* Any-occupation__: cannot do // __@o2c any suited job__
---- @who
-# __@ti2 Who paid the premiums__ decides the tax
-buckets h=210
-- @aft ![wallet] __@aft2* You paid after tax__
-  - @a1 Personal premiums are // __@a1b=yellow not deductible__
-  - @a2 Disability benefits are // __@a2b* 100% tax-free__
-- @pre ![office] __@pre2* Employer paid tax-free__
-  - @p1 Excluded from your wages
-  - @p2 Disability benefits are // __@p2b=yellow* 100% taxable__
---- @split
-# Watch the __@ti3=yellow cafeteria plan__ trap
-stack max=50000 Mina's $50,000 benefit: Grizzly Inc. pays 60%, Mina pays 40% after tax
-- @g1 dark 30000 __@g30 $30,000__ ;; Employer 60%: taxable
-- @g2 green 20000 __@g20* $20,000__ ;; Mina 40% after tax: free
-stack max=50000 Same split, but Mina pays her 40% pretax via cafeteria plan
-- @c1 dark 50000 __@c50 $50,000__ ;; __@c1b=yellow* Pretax salary counts as employer-paid__
---- @plan
-strip done 2 @pay2 Pay after tax
-# A small tax today buys __@ti4 tax-free benefits__
-[left 40]
-image client-visit 4:3 w=500
-[right]
-big @pay2 Choose __@pay3* after-tax premiums__
-list plain
-- @pl1 Skip the cafeteria plan // for disability coverage
-- @pl2 Or include employer premiums // in __@pl2b* taxable W-2 wages__
-- @pl3 Trade a small tax now for // __@pl3b* tax-free income__ if disabled
-```
-
-For working clients, being unable to earn is often a bigger financial risk than dying early. [ti1] Disability insurance replaces [rep] [r50] 50% to 70% of pay after a waiting period. [o1] An [o1b] own-occupation policy pays if you cannot do [o1c] your own job, like a surgeon who injures a hand, so it costs more. [o2] An [o2b] any-occupation policy pays only if you cannot do [o2c] any job suited to your education and experience. [who] On the exam, [ti2] who paid the premiums decides the tax. [aft] [aft2] Pay with after-tax dollars, [a1] and personal premiums are [a1b] not deductible because they insure lost earnings rather than medical care, [a2] so benefits arrive [a2b] 100% tax-free. [pre] [pre2] When an employer pays and excludes the premiums, [p1] you paid no tax going in, [p2] so benefits are [p2b] 100% taxable ordinary income. [split] When both pay, benefits split in proportion, with one trap: [ti3] the cafeteria plan. Grizzly pays 60% and Mina receives $50,000 of benefits. [g1] If Mina paid her 40% after tax, [g30] $30,000 is taxable [g2] and [g20] $20,000 is tax-free. [c1] If she paid her 40% with pretax cafeteria salary, [c1b] pretax salary counts as employer-paid, making all [c50] $50,000 taxable. [plan] The CPA planning move is clear: [pay2] [pay3] pay disability premiums after tax. [pl1] Keep them out of a cafeteria plan, [pl2] or add employer premiums to [pl2b] taxable W-2 wages, [pl3] trading a tiny tax today for [ti4] [pl3b] tax-free income when you need it most.
-
-## Qualified long-term care insurance (ltc)
-
-```screen
-strip 3
-# Long-term care fills the gap __@ti1 Medicare leaves__
-[left 38]
-image grandparent 1:1 w=460
-[right]
-big @cov Covers __@cov2* custodial care__
-list plain
-- @l1 Nursing home, assisted living, // and __@l1b home health care__
-- @l2 Health plans and Medicare // __@l2b=yellow skip long stays__
-- @l3 Benefits are __@l3b* tax-free__ up to // per-diem limit or actual cost
---- @otto
-# Premiums face __@ti2 two limits__ for most people
-table tight Otto, age 64, retired, AGI $80,000 | Amount
-- @o1 Qualified premiums paid | $6,000
-- @o2 Capped at __@o2b* age-based limit__ | ((@o48=black $4,800))
-- @o3 Other unreimbursed medical | 3,200
-- (total) @o4 Counted medical expenses | $8,000
-- @o5 Less __@o5b=yellow* 7.5% of AGI__ | (6,000)
-- (total) @o6 __@o6a=arrow Medical deduction__ | ((@o20 $2,000))
---- @se
-strip done 3 @se2 Age cap stays
-# Self-employed owners skip the __@ti3 7.5% floor__
-buckets h=200
-- @em ![retired] Retired or employee
-  - @em1 Itemized __@em1b medical expense__
-  - @em2 Must clear __@em2b=yellow* 7.5% of AGI__
-- @sf ![shopkeeper] Self-employed
-  - @sf1 Deducted __@sf1b* above the line__
-  - @sf2 Still capped at __@se2* age-based limit__
-```
-
-Next is qualified long-term care insurance. [cov] It covers [cov2] custodial care: [l1] nursing homes, assisted living, and [l1b] home health care [l2] that regular health insurance and Medicare [ti1] [l2b] generally do not cover. [l3] Benefits from a qualified contract are generally [l3b] tax-free up to an indexed daily per-diem limit or the actual cost of care. [otto] On premiums, most clients face [ti2] two limits. Otto, age 64, retired, has $80,000 AGI and itemizes. [o1] He pays $6,000 in qualified premiums. [o2] First, the [o2b] age-based limit caps counted premiums at [o48] $4,800; the extra $1,200 never enters medical expenses. [o3] Add $3,200 of other unreimbursed medical bills [o4] for $8,000 total. [o5] Second, subtract [o5b] 7.5% of AGI, or $6,000. [o6] [o6a] Otto's itemized medical deduction is [o20] $2,000. [se] Now switch Otto to self-employed. [em] Employees and retirees treat capped premiums as [em1] itemized [em1b] medical expenses [em2] stuck behind [em2b] the 7.5% floor. [sf] Self-employed owners deduct them [sf1] [sf1b] above the line as self-employed health insurance, skipping the [ti3] 7.5% floor, [sf2] while keeping the [se2] age-based cap.
-
-## Personal umbrella liability policies (umbrella)
-
-```screen
-strip 4
-# An umbrella stacks __@ti1 above home and auto__
-[left 38]
-image tax-shelter 1:1 w=460
-[right]
-big @cat Protects net worth from // __@cat2* catastrophic lawsuits__
-list plain
-- @u1 Adds coverage above homeowners // and auto __@u1b underlying policies__
-- @u2 Personal umbrella premiums are // __@u2b=yellow* not tax deductible__
---- @stack
-# How an umbrella covers __@ti2 two big lawsuits__
-columns h=350 $ stacked max=1600000
-- (legend) gray Underlying auto or home limit ($300,000)
-- (legend) green Personal umbrella layer
-- @s1 Auto crash ($1.4M) | ((@s300=black 300000)) | ((@s1100 1100000))
-- @s2 Home injury ($800k) | 300000 | ((@s500 500000))
-text @why Without the umbrella, __@why2=yellow* savings and future wages__ are exposed
---- @gap
-strip done 4 @req Match the base
-# Mind the __@ti3=yellow* required underlying limits__
-[left 38]
-image bank-umbrella 1:1 w=460
-[right]
-big @req Match base limits // to the umbrella's floor
-list plain
-- @g1 Umbrella kicks in only at its // __@g1b required floor__ (say $300,000)
-- @g2 Carry only $100,000 on auto? // __@g2b=yellow* You pay the $200,000 gap__
-```
-
-Fourth is a personal umbrella liability policy. [cat] It protects a client's wealth from [cat2] catastrophic personal lawsuits. [u1] It does not replace homeowners or auto coverage; it stacks [ti1] above those [u1b] underlying liability limits. [u2] And personal umbrella premiums are personal expenses that are [u2b] never tax deductible. [stack] Picture how it responds to [ti2] two big lawsuits. [s1] After a $1.4 million auto crash judgment, the underlying auto policy pays its [s300] $300,000 limit first, and the personal umbrella pays the remaining [s1100] $1,100,000. [s2] On an $800,000 home injury claim, homeowners liability covers $300,000 and the umbrella covers [s500] $500,000. [why] Without that extra layer, [why2] savings, investments, and future wages are exposed. [gap] Always verify [ti3] required underlying limits. [req] An umbrella insurer requires minimum liability limits on your base auto and homeowners policies, often $300,000. [g1] The umbrella kicks in only at that [g1b] required floor. [g2] Cut auto liability down to $100,000, and [g2b] you pay the $200,000 gap out of pocket.
-
-## Coordinating all four policies (coord)
-
-```screen
-# All four policies __@ti1 side by side__
-table Policy | Premiums | Benefits
-- @r1 Life | Not deductible | __@r1b* Tax-free__ (watch MEC & sale)
-- @r2 Disability | Not deductible | __@r2b* Tax-free__ if paid after tax
-- @r3 Long-term care | __@r3b* Medical__, age cap | __@r3c* Tax-free__ up to limit
-- @r4 Umbrella | __@r4b=yellow Not deductible__ | Covers excess lawsuits
---- @cpa
-# The CPA's checklist for __@ti2 every client review__
+# At 48, Mina can buy __@ti1 two kinds__ of life insurance
+buckets h=230
+- @c1 ![calendar] __@c1+0.2 Term life__
+  - @c2 It lasts __@c2b a number of years__
+  - @c3 It costs less, and __@c3b it saves nothing__
+- @c4 ![piggybank] __@c4+0.2 Whole life__
+  - @c5 It lasts __@c5b her whole life__
+  - @c6 It costs more, and __@c6b* it builds up a cash value__
+--- @death
+# When Mina dies, her family __@ti2 gets it all__
 [left 38]
 image insurance 1:1 w=460
 [right]
-list numbers
-- @k1 Life: check __@k1b owner__, beneficiary, // and buy-sell transfers
-- @k2 Disability: move employee share // to __@k2b* after-tax dollars__
-- @k3 Long-term care: apply __@k3b age cap__ // and self-employed rule
-- @k4 Umbrella: match __@k4b underlying // auto and home limits__
+big @d1 Her policy pays __@d1b $500,000__
+list plain
+- @d2 The premiums were __@d2b never deductible__
+- @d3 Her family pays __@d3b* no income tax__
+- @d4 If she could still change the policy, // it is in her estate __@d4b=yellow for the estate tax__
 ```
 
-Put all [ti1] four policies side by side so nothing blurs together. [r1] Life insurance premiums are not deductible, and death benefits are [r1b] tax-free unless a transfer-for-value breaks Section 101, while cash value flips only on a {MEC|M E C}. [r2] Disability premiums are not deductible, and benefits are [r2b] tax-free only when paid after tax. [r3] Qualified long-term care premiums are [r3b] age-capped medical expenses, and benefits are [r3c] tax-free up to the per-diem limit or actual cost. [r4] Personal umbrella premiums are [r4b] not deductible. [cpa] Use [ti2] four quick checks on every client review: [k1] verify life policy [k1b] owners, beneficiary forms, and buy-sell transfers; [k2] move disability coverage to [k2b] after-tax dollars; [k3] apply the long-term care [k3b] age cap and check self-employment; [k4] and confirm [k4b] underlying auto and home limits match the umbrella floor.
+Mina is 48, and she has a family. She wants life insurance, and it comes [ti1] in two kinds. [c1] Term life [c2] lasts for [c2b] a number of years, say 20. [c3] It costs less, and when it's over, [c3b] there's nothing left. [c4] Whole life [c5] lasts as long [c5b] as she does. [c6] It costs more, but part of what she pays [c6b] builds up inside the policy. That's the cash value. Mina picks whole life. [death] When she dies, [d1] the policy pays her family [d1b] $500,000. [d2] She could [d2b] never deduct the premiums. [d3] But her family pays [d3b] no income tax, so [ti2] they get all of it. [d4] The estate tax is a different question. If she could still change the policy, like who gets the money, it counts [d4b] in her estate.
 
-## The whole thing on one screen (recap)
+## Taking money out (value)
 
 ```screen
-# Insurance as a plan, in six rules
-recap
-- @r1 :shield-check: Life death benefit | @r1b __@z1* Section 101 tax-free__; check estate ownership
-- @r2 :hourglass: Cash value vs. MEC | @r2b Basis first; __@z2=yellow* earnings first + 10%__ if MEC
-- @r3 :handshake: Transfer for value | @r3b __@z3=yellow* Co-shareholder__ not exempt; cost only
-- @r4 :stethoscope: Disability benefits | @r4b __@z4* After-tax__ = free; pretax = taxable
-- @r5 :heart-pulse: Long-term care | @r5b __@z5* Age-capped__ medical; tax-free per-diem
-- @r6 :umbrella: Personal umbrella | @r6b Stacks over __@z6* underlying limits__; not deductible
+# Mina takes $48,000 __@ti1 out of her policy__
+stack max=70000 The cash value: $70,000
+- @e1 green 40000 __@e1b $40,000__ ;; The premiums she paid
+- @e2 gray 30000 __@e2b $30,000__ ;; Growth
+table She takes out $48,000 | Amount
+- @e3 Her own money comes first, no tax | __@e3b $40,000__
+- @e4 Then growth, as income | ((@e4b $8,000))
+text @e5 An annuity is the opposite: __@e5b growth comes first__
+--- @loan
+# Or she __@ti2 borrows it__
+[left 38]
+image banker 1:1 w=450
+[right]
+big @f1 A loan from the policy __@f1b isn't income__
+list plain
+- @f2 But what if the policy ends, // and she __@f2b=yellow still owes the money__?
+- @f3 Then the growth __@f3b=yellow can be taxed__
 ```
 
-Here is the plan on one screen. [r1] Life death benefits are [r1b] [z1] tax-free under Section 101, though keeping incidents of ownership pulls them into the gross estate. [r2] Regular cash value returns basis first, [r2b] while a {MEC|M E C} takes [z2] earnings first plus 10% before 59 and a half. [r3] Selling a policy to [r3b] a [z3] co-shareholder limits the exclusion to purchase price plus later premiums. [r4] Disability benefits are [r4b] tax-free only from [z4] after-tax premiums, never pretax cafeteria dollars. [r5] Long-term care premiums face an [r5b] [z5] age-based cap, with tax-free per-diem benefits. [r6] And personal umbrella premiums are never deductible, [r6b] stacking coverage above [z6] required underlying limits.
+What if she needs money while she's alive? She can take some [ti1] out of the policy. [e1] So far, she's paid [e1b] $40,000 of premiums, and the cash value is $70,000. [e2] So [e2b] $30,000 is growth. Now she takes out $48,000. [e3] With life insurance, [e3b] her own money comes out first, with no tax. [e4] Only the last [e4b] $8,000 is income. [e5] That's the opposite of an annuity, where [e5b] the growth comes first. [loan] Or she can [ti2] borrow the money. [f1] A loan from the policy [f1b] isn't income at all. [f2] She has to be careful, though. If the policy ends, and she [f2b] still owes the money, [f3] the growth [f3b] can be taxed then.
+
+## Paying too fast (fast)
+
+```screen
+# What if she __@ti1=yellow pays for it too fast__?
+[left 38]
+image piggybank 1:1 w=430
+[right]
+big @g1 The law tests __@g1b the first 7 years__
+list plain
+- @g2 How much would pay for the whole policy // __@g2b in 7 equal payments__?
+- @g3 If she pays in more than that, it becomes // __@g3b=yellow* a modified endowment contract (MEC)__
+- @g4 And it stays one __@g4b=yellow for good__
+--- @both
+# The same $48,000 is now __@ti2=yellow taxed much more__
+table Mina takes out $48,000 | Normal policy | Paid too fast
+- @h1 What comes out first | __@h1a Her own money__ | __@h1b=yellow The growth__
+- @h2 Income | __@h2a $8,000__ | ((@h2b=black $30,000))
+- @h3 Extra 10%, at age 48 | __@h3a None__ | ((@h3b=black $3,000))
+- @h4 A loan | __@h4a Not taxed__ | __@h4b=yellow Taxed the same way__
+- @h5 When she dies | __@h5a No income tax__ | __@h5b* No income tax__
+```
+
+That's a good deal, so some people would use life insurance just to save. They'd put in a lot of money [ti1] very fast, and take out the growth later. The law has a test for that. [g1] It looks at [g1b] the first 7 years. [g2] How much would it take to pay for the whole policy [g2b] in 7 equal payments? [g3] If she pays in more than that, the policy becomes [g3b] a modified endowment contract, or a {MEC|M E C}. [g4] And it stays one [g4b] for good. [both] Say that Mina's policy is one, and she takes out [ti2] the same $48,000. [h1] In a normal policy, [h1a] her own money comes out first. Now it's [h1b] the growth. [h2] So her income isn't [h2a] $8,000, but [h2b] all $30,000 of the growth. [h3] And there's an extra 10%, because [h3a] [h3b] she's under {59½|59 and a half}. That's $3,000. [h4] Even a loan, which usually [h4a] isn't taxed, is [h4b] taxed the same way here. [h5] One thing doesn't change. When she dies, [h5a] [h5b] her family still pays no income tax.
+
+## Selling a policy (sale)
+
+```screen
+# A company sells Mina __@ti1 a policy on somebody else__
+[left 42]
+image policy-changes-hands 1:1 w=480
+[right]
+big @i1 The policy is on Eli's life, // and it pays __@i1b $500,000__
+list plain
+- @i2 Mina and Eli both own shares of Grizzly Inc.
+- @i3 She buys it from the company for __@i3b $40,000__
+- @i4 She pays __@i4b $20,000__ more in premiums
+--- @tax
+# When Eli dies, __@ti2=yellow most of it is income__
+bridge h=340 $
+- @j1 (start) She gets | __@j1b 500000__
+- @j2 What she // paid for it | __@j2b -40000__
+- @j3 Her // premiums | __@j3b -20000__
+- @j4 (total) Income | ((@j4b=black 440000))
+text @j5 This is __@j5b the transfer-for-value rule__
+--- @safe
+# Some new owners __@ti3 are safe__
+list ticks
+- @k1 __@k1b Eli himself__
+- @k2 __@k2b A partner of Eli's__, or their partnership
+- @k3 __@k3b A corporation__ where Eli is a shareholder or an officer
+- @k6 Somebody who gets it __@k6b as a gift__, and pays nothing
+text @k4 Another shareholder, like Mina, __@k4b=yellow isn't on the list__
+text @k5 So she should __@k5b* buy a new policy__ instead
+```
+
+Now for a trap that business owners fall into. It starts when somebody [ti1] buys a policy that's already there. [i2] Mina and Eli both own shares of Grizzly Inc. [i1] The company has a policy on Eli's life, and it pays [i1b] $500,000. [i3] Mina buys it from the company for [i3b] $40,000, so that she'd have the cash to buy Eli's shares when he dies. [i4] After that, she pays [i4b] $20,000 in premiums. [tax] Then Eli dies. [j1] [j1b] $500,000 comes in. Is it free of tax? No, because she bought the policy. She can only take off [j2] [j2b] what she paid for it, [j3] and [j3b] her premiums. [j4] The other [j4b] $440,000 [ti2] is income. [j5] It's called [j5b] the transfer-for-value rule. [safe] Some new owners [ti3] are safe. If the policy goes to one of them, the money still comes with no tax. [k1] One is [k1b] Eli himself. [k2] Another is [k2b] a partner of his, or their partnership. [k3] And the last is [k3b] a corporation where he's a shareholder or an officer. [k6] And if the policy is [k6b] a gift, there's no sale, so the rule doesn't apply. [k4] But another shareholder, like Mina, [k4b] isn't on the list. [k5] She'd have been better off [k5b] buying a new policy on Eli.
+
+## When you can't work (work)
+
+```screen
+# A disability policy __@ti1 replaces part of your pay__
+text @l0 Often 50% to 70% of it, __@l0b after a waiting period__
+buckets h=190
+- @l1 ![doctor] __@l1+0.2 Your own job__
+  - @l2 It pays if you can't do // __@l2b the job that you had__
+  - @l3 It __@l3b costs more__
+- @l4 ![desk] __@l4+0.2 Any job__
+  - @l5 It pays only if you can't do // __@l5b=yellow any job that fits you__
+  - @l6 It __@l6b costs less__
+--- @who
+# __@ti2 Who paid the premiums__ decides the tax
+stack max=50000 Mina gets $50,000
+- @m1 gray 30000 __@m1b $30,000: taxed__ ;; Grizzly Inc. paid 60% of the premiums
+- @m2 green 20000 __@m2b $20,000: no tax__ ;; She paid 40%
+text @m3 Her 40% came from money __@m3b* that had been taxed__
+--- @trap
+# What if her part __@ti3=yellow was never taxed__?
+stack max=50000 Mina gets $50,000
+- @n1 gray 50000 __@n1b=yellow $50,000: all taxed__ ;; It counts as if Grizzly Inc. had paid 100%
+list plain
+- @n2 She paid from her salary, __@n2b=yellow before tax__
+- @n3 The company's plan for that is called __@n3b a cafeteria plan__
+--- @better
+# Pay a little tax now, and __@ti4 none later__
+[left 38]
+image scale 1:1 w=440
+[right]
+list ticks
+- @n4 She pays her part __@n4b after tax__
+- @n5 Grizzly Inc. adds its part __@n5b to her taxable pay__
+- @n6 Then the whole $50,000 __@n6b* is free of tax__
+```
+
+What if Mina is hurt, and can't work? A disability policy [ti1] replaces part of her pay, [l0] often 50% to 70%, [l0b] after a waiting period. But read what it covers. [l1] Some policies look at your own job. [l2] They pay if you can't do [l2b] the job that you had, like a surgeon who hurts a hand. [l3] Those [l3b] cost more. [l4] Others look at any job. [l5] They pay only if you can't do [l5b] any job that fits you, [l6] so they [l6b] cost less. [who] Is the money taxed? Look at [ti2] who paid the premiums. Say that Mina gets $50,000 from a plan at work. [m1] Grizzly paid 60% of the premiums, and she wasn't taxed on that. So 60% of the money, [m1b] $30,000, is taxed now. [m2] She paid the other 40% herself, [m3] from money [m3b] that had been taxed. So [m2b] $20,000 is free. [trap] But what if her part [ti3] was never taxed? [n2] Many companies let you pay premiums from your salary [n2b] before tax. [n3] That's called [n3b] a cafeteria plan. Then her 40% counts as if the company had paid it, [n1] and [n1b] all $50,000 is taxed. [better] So it can be better to pay [ti4] a little tax now. [n4] Mina pays her part [n4b] after tax. [n5] Grizzly adds its part [n5b] to her taxable pay, so she pays some tax on that, too. [n6] And then, if she's ever hurt, [n6b] the whole $50,000 is free.
+
+## When you need daily help (care)
+
+```screen
+# Long-term care insurance pays __@ti1 for daily help__
+[left 38]
+image elder-bears 1:1 w=450
+[right]
+big @o0 Otto is 64. One day, he may // need __@o0b help every day__
+list plain
+- @o1 It pays for a nursing home, or __@o1b help at home__
+- @o2 Medicare __@o2b=yellow mostly doesn't pay__ for that
+- @o3 The money is __@o3b mostly free of tax__, // up to a daily limit, or the real cost
+--- @otto
+# Otto can __@ti2 deduct some of his premiums__
+table Otto is 64, and his income is $80,000 | Amount
+- @p1 His premiums are $6,000, but the limit at 64 is | __@p1b $4,960__
+- @p2 His other medical bills | __@p2b 3,040__
+- @p3 (total) His medical expenses | __@p3b $8,000__
+- @p4 7.5% of his income | __@p4b (6,000)__
+- @p5 (total) What he can deduct, if he itemizes | ((@p5b $2,000))
+--- @self
+# What if Otto __@ti3 works for himself__?
+table | He is retired | He is self-employed
+- @p6 Is there a limit for his age? | __@p6a Yes__ | __@p6b Yes__
+- @p7 Does he take off 7.5%? | __@p7a Yes__ | __@p7b* No__
+- @p8 Does he have to itemize? | __@p8a Yes__ | __@p8b* No__
+- @p9 (total) What he can deduct | ((@p9a=black $2,000)) | ((@p9b $4,960))
+```
+
+The third risk is a long one. [o0] Otto is 64, and when he's older, he may need [o0b] help every day. [o1] Long-term care insurance [ti1] pays for a nursing home, or for [o1b] help at home. [o2] Many people think that Medicare covers that, but it [o2b] mostly doesn't. [o3] The money that comes is [o3b] mostly free of tax, up to a daily limit, or up to the real cost of the care. [otto] And this time, there's [ti2] a deduction. The premiums count as a medical expense, but only up to a limit that depends on your age. [p1] Otto pays $6,000 a year. At 64, the limit for 2026 is [p1b] $4,960, so the rest doesn't count. [p2] Add [p2b] $3,040 of other medical bills, [p3] and he has [p3b] $8,000. [p4] Then take off 7.5% of his income, as with any medical expense. That's [p4b] $6,000. [p5] It leaves [p5b] $2,000, if he itemizes. [self] That's for somebody who's retired, or has a job. What if Otto [ti3] works for himself? [p6] [p6a] [p6b] The limit for his age is the same. [p7] But he doesn't [p7a] take off 7.5%, [p7b] because it's part of his own health insurance. [p8] [p8a] And he doesn't have to itemize, [p8b] either. [p9] So instead of [p9a] $2,000, he deducts [p9b] the whole $4,960.
+
+## When somebody sues you (umbrella)
+
+```screen
+# An umbrella policy __@ti1 sits on top of the others__
+stack @q0 max=1400000 Mina caused a car crash, and owes $1,400,000
+- @q1 gray 300000 __@q1b $300,000__ ;; Her car insurance
+- @q2 green 1100000 __@q2b $1,100,000__ ;; The umbrella policy
+list plain
+- @q3 It sits on her car and her home insurance, and __@q3b=yellow replaces neither__
+- @q4 The premiums are personal, so they are __@q4b=yellow never deductible__
+--- @gap
+# What if her car insurance __@ti2=yellow is too small__?
+bridge h=300 $
+- @s0 (start) She // owes | __@s0b 1400000__
+- @s1 Car // insurance | __@s1b -100000__
+- @s3 The // umbrella | __@s3b -1100000__
+- @s2 (total) She pays // herself | ((@s2b=black 200000))
+list plain
+- @s4 The umbrella starts only __@s4b at $300,000__, as she agreed
+- @s5 So check __@s5b* the limits under the umbrella__ first
+```
+
+The last risk is a lawsuit. An umbrella policy [ti1] sits on top of the insurance that you already have. [q0] Say that Mina causes a car crash, and she owes $1,400,000. [q1] Her car insurance pays first, up to its limit of [q1b] $300,000. [q2] And the umbrella policy pays the other [q2b] $1,100,000. Without it, she'd lose her savings, and maybe part of her future pay. [q3] It sits on top of both her car and her home insurance, and it [q3b] doesn't replace either one. [q4] And the premiums are a personal expense, so they're [q4b] never deductible. [gap] There's one thing to check. The umbrella policy told Mina [s4] how much car insurance to have, and it starts only above that, [s4b] at $300,000. What if she wanted to save money, [ti2] and cut her car insurance to $100,000? [s0] She still owes [s0b] $1,400,000. [s1] The car insurance pays [s1b] $100,000. [s3] The umbrella still pays [s3b] $1,100,000. [s2] And the last [s2b] $200,000 comes out of her own pocket. [s5] So always check [s5b] the limits under the umbrella.
+
+## All four on one screen (recap)
+
+```screen
+# __@ti1 Deduct it now__, or get it tax-free later?
+table | Deduct what you pay? | Is the money taxed?
+- @t1 Life insurance | __@t1b No__ | __@t1c* No, unless the policy was bought__
+- @t2 Disability | __@t2b No__ | __@t2c* Only what untaxed money paid for__
+- @t3 Long-term care | __@t3b* Yes, up to a limit__ | __@t3c Mostly not__
+- @t4 Umbrella | __@t4b No__ | __@t4c It pays the person who sued__
+--- @watch
+# And four things __@ti2 to watch for__
+recap
+- @u1 :gauge: Paid too fast | @u1b The growth __@u1c* comes out first__
+- @u2 :arrow-right-left: Sold to a co-owner | @u2b Most of the money __@u2c* is income__
+- @u4 :receipt: Premiums before tax | @u4b The disability money __@u4c* is taxed__
+- @u3 :umbrella: An umbrella | @u3b It __@u3c* leaves a gap__ if the others are too small
+```
+
+So let's go back to our two questions. Can you [ti1] deduct what you pay, and is the money taxed? [t1] For life insurance, [t1b] there's no deduction. The money [t1c] isn't taxed, unless somebody bought the policy. [t2] For disability insurance, there's [t2b] no deduction for what you pay. And you're taxed [t2c] only on the part that was paid for with untaxed money. [t3] Long-term care is the one [t3b] with a deduction, up to a limit, and the money is [t3c] mostly free. [t4] And for an umbrella policy, [t4b] there's none. The money [t4c] goes to the person who sued. [watch] And there are four things [ti2] to watch for. [u1] If a life insurance policy is paid for too fast, [u1b] the growth [u1c] comes out first. [u2] If it's sold to a co-owner, [u2b] most of the money [u2c] is income. [u4] If disability premiums are paid before tax, [u4b] the money [u4c] is taxed later. [u3] And if the car or home insurance is too small, [u3b] the umbrella [u3c] leaves a gap.
 
 ## Where to go next (outro)
 
-[links] Good insurance planning protects both the family and the tax return, because one wrong owner or pretax box can undo the coverage. [next] Next, we move into entity tax compliance, starting with how property transfers into a C corporation work under Section 351. [date] Keep a calculator nearby.
+[links] So when you look at somebody's insurance, don't stop at how much it pays. Ask who owns it, and who paid for it, and with what money. [next] In the next video, we turn to companies. Marisol puts her land into a new one, and she gets stock, some cash, and no more mortgage. We'll see how much of her gain is taxed today. [date] Keep a calculator nearby.

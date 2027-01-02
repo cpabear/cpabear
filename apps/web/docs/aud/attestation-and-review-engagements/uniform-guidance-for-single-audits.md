@@ -30,7 +30,7 @@ The \$1,000,000 threshold applies to fiscal years beginning on or after October 
 
 <Picture name="soup-kitchen" />
 
-Federal awards include awards received directly from a federal agency and awards received as a **subrecipient** through a **pass-through entity**, such as a state agency that passes federal money on to local nonprofits. Payments an entity earns as a **contractor** (a vendor selling goods or services under someone else's award) are not federal awards to it. Noncash assistance, such as donated property or food commodities, counts at fair market value when received, and a loan program counts new loans made during the year plus beginning balances of earlier loans that still carry compliance requirements. The Uniform Guidance audit requirements do not apply to for-profit entities. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available to federal agencies, pass-through entities, and the GAO.
+Federal awards include awards received directly from a federal agency and awards received as a **subrecipient** through a **pass-through entity**, such as a state agency that passes federal money on to local nonprofits. Payments an entity earns as a **contractor** (a vendor selling goods or services under someone else's award) are not federal awards to it. Noncash assistance counts too, at its fair market value at the time of receipt: donated property in the year it is received, and food commodities in the year they are distributed or used. A loan program counts new loans made or received during the year plus beginning balances of earlier loans that still carry compliance requirements, because the federal government is at risk until a loan is repaid. An earlier loan with nothing left to do but repay it does not count. Nor do Medicare payments to a clinic or a hospital for treating patients. The Uniform Guidance audit requirements do not apply to for-profit entities. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available to federal agencies, pass-through entities, and the GAO.
 
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
@@ -81,7 +81,7 @@ Bruin Community Foundation, a nongovernmental, not-for-profit entity, had the fo
 |---|---:|
 | Expenditures under grants received directly from federal agencies | \$420,000 |
 | Expenditures under a federal grant passed through by the state | 260,000 |
-| Federal food commodities received, at fair market value when received | 150,000 |
+| Federal food commodities given out, at fair market value when received | 150,000 |
 | New loans made under a federal loan program | 100,000 |
 | Beginning balance of earlier loans under that program that still carry compliance requirements | 300,000 |
 | Unspent balance of a federal grant awarded late in the year | 500,000 |
@@ -213,7 +213,7 @@ small Expended: $1,100,000
 
 ### Program-Specific Audits {/* #program-specific-audits */}
 
-The table above allows a program-specific audit "in limited cases." The case is an auditee that expends federal awards under **only one federal program**. It may elect a program-specific audit instead of a single audit, but only if the program's statutes, regulations, and award terms **do not require a financial statement audit** of the auditee. Research and development is stricter: a program-specific audit of R&D is allowed only if all of the auditee's R&D awards come from the same federal agency (or the same agency and the same pass-through entity) and that agency or pass-through entity approves it in advance.
+The table above allows a program-specific audit "in limited cases." The case is an auditee that expends federal awards under **only one federal program**. It may elect a program-specific audit instead of a single audit, but only if the program's statutes, regulations, and award terms **do not require a financial statement audit** of the auditee. For this test, a [cluster of programs](#clusters-of-programs) other than research and development counts as one program. Research and development is stricter: a program-specific audit of R&D is allowed only if all of the auditee's R&D awards come from the same federal agency (or the same agency and the same pass-through entity) and that agency or pass-through entity approves it in advance.
 
 <Picture name="class-supplies" />
 
@@ -302,14 +302,15 @@ A single audit stacks three layers that apply at the same time. GAAS, including 
 
 The **SEFA** lists every federal award the auditee expended during the period. **The auditee prepares it**, and the auditor audits it. It shows:
 
-- Each federal program, grouped by federal agency, with its **Assistance Listing Number** (formerly the CFDA number)
+- Each federal program, grouped by federal agency, with its **Assistance Listing Number** (formerly the CFDA number), whose first two digits stand for the agency, such as 10 for Agriculture and 17 for Labor
+- For a [cluster of programs](#clusters-of-programs), the cluster's name, each program in it, and the cluster's total (research and development may be listed by award, or by agency and its major subdivision)
 - For awards received through a pass-through entity, the name of the pass-through entity and the award number it assigned
 - Total federal awards expended for each program
 - Amounts the auditee **passed through to subrecipients**
-- For loan and loan guarantee programs, balances outstanding at year-end
-- Notes describing the significant accounting policies used and whether the auditee elected to use the **15% de minimis indirect cost rate** (increased from 10% under the 2024 revision, for eligible entities without a negotiated indirect cost rate)
+- For loan and loan guarantee programs, balances outstanding at year-end, in the notes. This is a different number from the one in the total, which uses the balance at the beginning of the year plus the new loans
+- Notes describing the significant accounting policies used and whether the auditee elected to use the **de minimis indirect cost rate of up to 15%** (increased from 10% under the 2024 revision, for eligible entities without a negotiated indirect cost rate)
 
-The auditor reports on whether the SEFA is fairly stated, in all material respects, **in relation to the financial statements as a whole** (an "in relation to" opinion, the same approach used for supplementary information).
+The auditor reports on whether the SEFA is fairly stated, in all material respects, **in relation to the financial statements as a whole** (an "in relation to" opinion, the same approach used for supplementary information). The auditor uses the same materiality as for the financial statements, not a smaller one for the schedule. The opinion is not possible when the opinion on the financial statements is adverse or a disclaimer, because then there are no fairly stated statements to compare the schedule with.
 
 **Example:** Polar University, a state university, lists 14 federal programs totaling \$18.5 million on its SEFA, including \$2.1 million passed through to research partners that are subrecipients.
 
@@ -329,6 +330,61 @@ Polar University, a state university, prepares a schedule of expenditures of fed
 The auditee prepares the SEFA, which lists each federal program by agency with its Assistance Listing Number, the amount expended, amounts passed through to subrecipients, and loan balances. The auditor audits it and gives an in-relation-to opinion: whether the SEFA is fairly stated, in all material respects, in relation to the financial statements as a whole. That is the approach used for supplementary information, so the auditor does not express a stand-alone opinion on the schedule.
 
 </MultipleChoice>
+
+### Building a Schedule {/* #building-a-schedule */}
+
+Panda County wants to know if it needs a single audit for Year 1. It had these federal awards and receipts:
+
+- **Job training.** A \$700,000 grant from the Department of Labor. The county spent \$400,000 of it this year: \$100,000 on its own staff, \$250,000 passed on to Cub Works, a nonprofit that is a subrecipient, and \$50,000 paid to Polar Inc., a contractor, for software.
+- **School meals.** Cash from the Department of Agriculture, passed through the state. The county spent \$70,000 on breakfasts and \$180,000 on lunches, and its lunches used federal food worth \$50,000.
+- **Clinic loans.** The county owed \$260,000 on January 1 from earlier years, under a loan that still requires it to run the building as a clinic. It borrowed \$90,000 more during the year and paid back \$20,000, so it owed \$330,000 on December 31.
+- **Two other receipts.** \$120,000 from Medicare for treating patients, and \$80,000 from the next county for training that county's staff.
+
+The county prepares this schedule:
+
+```statement
+Panda County
+Schedule of Expenditures of Federal Awards
+Year Ended December 31, Year 1
+
+| Listing number | To subrecipients | Expended
+Department of Agriculture:
+  Passed through the state, award 4471:
+    School breakfasts | 10.553 | | $70,000
+    School lunches, with $50,000 of food | 10.555 | | 230,000
+| | | ---
+      Total child nutrition cluster | | | 300,000
+  Clinic loans | 10.766 | | 350,000
+Department of Labor:
+  Job training | 17.274 | $250,000 | 400,000
+| | --- | ---
+Total | | $250,000 | $1,050,000
+===
+```
+
+The \$300,000 of the job training grant that is not spent yet is left out, and so are the Medicare payments and the \$80,000, for which the county is only a contractor. Cub Works goes in the subrecipient column, and Polar Inc. does not. The loans count as \$260,000 + \$90,000 = \$350,000, while the notes report the \$330,000 owed at year-end.
+
+```drawing
+id: FIG-AUD-01725
+# The old loan decides it
+text: Two bars, with a line at the $1,000,000 threshold. With the old loan, Panda County expends $1,050,000, which is over the line, so it needs a single audit. Without the $260,000 of the old loan, it would seem to expend $790,000, which is under the line.
+slide: aud/15.11/loans/4
+stack max=1250000 With the old loan: a single audit
+- green 1050000 $1,050,000 ;; Expended
+- (mark) 1000000 The threshold: $1,000,000
+stack max=1250000 If the county forgets it: no single audit
+- gray 790000 $790,000 ;; Everything else
+- (hatch) 260000 $260,000 ;; The old loan
+- (mark) 1000000 The threshold: $1,000,000
+[phone]
+stack max=1250000 With the old loan
+- green 1050000 $1,050,000 ;; A single audit
+- (mark) 1000000 $1,000,000
+stack max=1250000 If the county forgets it
+- gray 790000 $790,000 ;; No single audit
+- (hatch) 260000 $260,000 ;; The old loan
+- (mark) 1000000 $1,000,000
+```
 
 ---
 
@@ -457,6 +513,8 @@ A Type A program can be **low risk** only if it was audited as a major program i
 - Known or likely questioned costs exceeding 5% of the program's expenditures
 
 Even when those tests are met, the auditor uses judgment: findings, weak oversight by the federal agency, or changes in personnel or systems can make a program high risk.
+
+The first condition keeps a large program from being skipped for long. Once a Type A program has gone two years without being audited as a major program, it cannot be low risk, so the auditor tests it in the third year, however clean it has been.
 
 <MultipleChoice id="MCQ-AUD-01220">
 
@@ -836,7 +894,7 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 2. **Financial statement findings** required to be reported under GAGAS
 3. **Federal award findings and questioned costs**
 
-**Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. The federal award findings must include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance related to a major program, known questioned costs whenever known or likely questioned costs exceed **\$25,000** for a type of compliance requirement in a major program, and known or likely fraud affecting a federal award. Each finding presents the federal program and award, the **criteria**, the **condition**, the **cause**, the **effect**, any **questioned costs**, whether it repeats a prior finding, a **recommendation**, and the views of responsible officials.
+**Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. The federal award findings must include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance related to a major program, known questioned costs whenever known or likely questioned costs exceed **\$25,000** for a type of compliance requirement in a major program, and known or likely fraud affecting a federal award. The auditor does not have to test programs that are not major, but known questioned costs over \$25,000 that turn up in one of them are reported too. Each finding presents the federal program and award, the **criteria**, the **condition**, the **cause**, the **effect**, any **questioned costs**, whether it repeats a prior finding, a **recommendation**, and the views of responsible officials.
 
 <Picture name="after-school" />
 

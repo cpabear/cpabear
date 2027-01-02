@@ -28,7 +28,7 @@ list plain
 --- @due
 # The mail had to be done by __@d1 April 29__
 [left 38]
-image mail-crates 1:1 w=480
+image calendar 1:1 w=460
 [right]
 list
 - (!) @d2 The bank __@d2+0.9 didn't have enough people__
@@ -72,12 +72,14 @@ doc Remittance list ;; Polar Soap Co., Tuesday
 - Hillside Hotel | 4,000
 - Harbor Gift Shop | 2,300
 - (total) @tot Total | ((@tot+0.5 $7,500))
+text @bfr Before the list, __@bfr+1.2=yellow* nobody knows that it came__
 text @lst2 Now a missing check __@lst2+1.0* leaves a gap__
 --- @stp
 # The stamp makes it __@stp1 hard to cash__
 [left 38]
 image stamp 1:1 w=420
 [right]
+big @rst It's called // __@rst+0.6* a restrictive endorsement__
 text @stp2 The bank that takes it has to __@stp2+1.3* use the money // as the stamp says__
 --- @who
 # Who should __@ti4 open the mail__?
@@ -89,7 +91,7 @@ list
 - (v@two) @two Better still, __@two+0.7* two people together__
 ```
 
-[ti1] [c0] Polar Soap sells soap to hotels and shops, and they pay by check. On Tuesday, [c1] Lakeside Inn sends [c2] $1,200. [nell] [ne] Nell opens the mail, and does [ti2] two things with each check, right away. [a1] First, Nell writes it on a list. That's the remittance list. [a2] Then Nell stamps the back: for deposit only. [why] Why the [ti3] list first? [lst] Until it's written down, Lakeside's check is only paper in an envelope. If it disappears, nobody at Polar Soap knows that it came. [tot] With it, Tuesday's list comes to $7,500, [lst2] and a check that goes missing leaves a gap. [stp] And the stamp makes a check [stp1] hard to cash. [stp2] The bank that takes it has to use the money the way the stamp says. [who] So who should [ti4] do this job? [no1] Somebody who [no2] can't get into the books. [two] And two people together are better than one.
+[ti1] [c0] Polar Soap sells soap to hotels and shops, and they pay by check. On Tuesday, [c1] Lakeside Inn sends [c2] $1,200. [nell] [ne] Nell opens the mail, and does [ti2] two things with each check, right away. [a1] First, Nell writes it on a list. That's the remittance list. [a2] Then Nell stamps the back: for deposit only. [why] Why the [ti3] list first? [lst] Until it's written down, Lakeside's check is only paper in an envelope. [bfr] If it disappears, nobody at Polar Soap knows that it came. [tot] With it, Tuesday's list comes to $7,500, [lst2] and a check that goes missing leaves a gap. [stp] And the stamp makes a check [stp1] hard to cash. It's called [rst] a restrictive endorsement. [stp2] The bank that takes it has to use the money the way the stamp says. [who] So who should [ti4] do this job? [no1] Somebody who [no2] can't get into the books. [two] And two people together are better than one.
 
 ## The check and the paper part ways (split)
 
@@ -230,7 +232,7 @@ Can all three agree, [ti1] and something still be wrong? Yes, in two ways. [a] S
 ## Match the mistake and the control (stops)
 
 ```screen
-# The exam gives you a mistake. __@ti1 Which control finds it?__
+# Start with the mistake. __@ti1 Which control finds it?__
 table What went wrong | Wrong assertion | What finds it
 - @r1 Listed, never deposited | @r1b Cash: __@r1b+0.4 existence__ | @r1c __@r1c+0.5* List and deposit slip__
 - @r2 Deposited, never posted | @r2b Receivables: __@r2b+0.6 existence__ | @r2c __@r2c+0.4* List and postings__
@@ -255,7 +257,7 @@ text @wo2 No bill, so __@wo2+0.2 nobody calls__
 text @wo3 Approval by somebody with __@wo4* no access to the cash // or to the customers' accounts__
 ```
 
-On the exam, you may get a mistake, and have to pick [ti1] the control that finds it. [r1] A check is listed, and never deposited. The books show cash that isn't there, [r1b] so cash fails existence. [r1c] The list and the deposit slip find it. [r2] A check is deposited, and never posted. Now receivables are too high, [r2b] and that's existence, too. [r2c] The list and the postings find it. [r3] A check is taken before the list. [r3b] Receivables are too high again, [r3c] and only the statements will tell. [r4] And the wrong customer? The total is right, and two balances aren't, [r4b] so that's accuracy. [r4c] Check the list name by name, or wait for the statements. [rec] Behind all of these, [rc1] somebody reconciles the bank account every month. [rc2] They don't handle cash, [rc3] and they don't post receivables. [rc4] If cash is in the books, and not in the bank, it shows up here. [wo] And watch for write-offs. A write-off can [ti3] hide a check that somebody took. [wo1] If somebody writes off Lakeside Inn's $1,200, [wo1b] the balance is zero. There's no bill to send, [wo2] and nobody calls. [wo3] So it needs approval from somebody who [wo4] can't get at the cash, or at the customers' accounts.
+Now turn it around. Start with a mistake, and ask [ti1] which control finds it. [r1] A check is listed, and never deposited. The books show cash that isn't there, [r1b] so cash fails existence. [r1c] The list and the deposit slip find it. [r2] A check is deposited, and never posted. Now receivables are too high, [r2b] and that's existence, too. [r2c] The list and the postings find it. [r3] A check is taken before the list. [r3b] Receivables are too high again, [r3c] and only the statements will tell. [r4] And the wrong customer? The total is right, and two balances aren't, [r4b] so that's accuracy. [r4c] Check the list name by name, or wait for the statements. [rec] Behind all of these, [rc1] somebody reconciles the bank account every month. [rc2] They don't handle cash, [rc3] and they don't post receivables. [rc4] If cash is in the books, and not in the bank, it shows up here. [wo] And watch for write-offs. A write-off can [ti3] hide a check that somebody took. [wo1] If somebody writes off Lakeside Inn's $1,200, [wo1b] the balance is zero. There's no bill to send, [wo2] and nobody calls. [wo3] So it needs approval from somebody who [wo4] can't get at the cash, or at the customers' accounts.
 
 ## Let the bank open the mail (lockbox)
 
@@ -263,9 +265,9 @@ On the exam, you may get a mistake, and have to pick [ti1] the control that find
 # With __@ti1 a lockbox__, nobody here touches a check
 svg h=330
 <trail y="180" stops="l1 230, l2 790, l3 1350" />
-<g><icon name="mailbox" x="230" y="20" size="84" /></g>
-<g><icon name="landmark" x="790" y="20" size="84" /></g>
-<g><icon name="file-text" x="1350" y="20" size="84" /></g>
+<g data-at="l1"><picture name="mailbox" x="230" y="150" width="200" height="160" /></g>
+<g data-at="l2"><picture name="bank" x="790" y="150" width="200" height="160" /></g>
+<g data-at="l3"><picture name="report" x="1350" y="150" width="200" height="160" /></g>
 <text x="230" y="250" text-anchor="middle">Checks go to</text><text x="230" y="300" text-anchor="middle" hl="l1+0.9">a box at the bank</text>
 <text x="790" y="250" text-anchor="middle">The bank opens</text><text x="790" y="300" text-anchor="middle" hl="l2+0.9">and deposits them</text>
 <text x="1350" y="250" text-anchor="middle">Polar Soap Co. gets</text><text x="1350" y="300" text-anchor="middle" hl="l3+0.9">a file of who paid</text>
@@ -324,6 +326,7 @@ image parking-booth 1:1 w=480
 list plain
 - @s1 A contractor's cashiers charged ((@s1+0.9 $12)) a car
 - @s2 The count of the cars __@s2+0.8=yellow wasn't accurate__
+- @s3 So nobody could __@s3+0.5=yellow compare it with the money__
 text @sq A cashier could // "...__@sq+0.6=line pocket the money without detection__"
 small Smithsonian Office of the Inspector General, // audit A-04-06, 2004
 --- @lat
@@ -344,7 +347,7 @@ list
 - (v@yes) @yes A machine, a ticket number, // or __@yes+1.6* somebody else__
 ```
 
-And what if there's [ti1] no envelope? [a1] When a check goes missing, [a2] the customer gets another bill, and calls. [b1] When somebody pays cash at a door, and it's never recorded, [b2] nobody calls. [tour] So you need [ti2] a second count. [e1] Polar Soap gives factory tours, for $10 in cash. A turnstile counts [e2] 90 visitors, [e3] so there should be $900. [e4] The cashier turns in $870. [e5] That's short by 3 visitors. Maybe three children came in free. But [e6] somebody asks, on the same day. [lot] In 2004, the Smithsonian's inspector general looked at [ti3] a museum's parking lot. [s1] A contractor's cashiers charged $12 a car. [s2] The count of the cars wasn't accurate, so nobody could compare it with the money. The report said that a cashier could, quote, [sq] "pocket the money without detection." The museum agreed, and wrote new procedures. [lat] Years later, in [lat1] a separate case, [s4] some employees of another contractor stole parking fees. [s5] It was more than $1.3 million, in about three years. [les] So who should count [les1] what ought to be there? [no] Not the person who holds the cash. [yes] A machine can, or ticket numbers, or somebody else.
+And what if there's [ti1] no envelope? [a1] When a check goes missing, [a2] the customer gets another bill, and calls. [b1] When somebody pays cash at a door, and it's never recorded, [b2] nobody calls. [tour] So you need [ti2] a second count. [e1] Polar Soap gives factory tours, for $10 in cash. A turnstile counts [e2] 90 visitors, [e3] so there should be $900. [e4] The cashier turns in $870. [e5] That's short by 3 visitors. Maybe three children came in free. But [e6] somebody asks, on the same day. [lot] In 2004, the Smithsonian's inspector general looked at [ti3] a museum's parking lot. [s1] A contractor's cashiers charged $12 a car. [s2] The count of the cars wasn't accurate, [s3] so nobody could compare it with the money. The report said that a cashier could, quote, [sq] "pocket the money without detection." The museum agreed, and wrote new procedures. [lat] Years later, in [lat1] a separate case, [s4] some employees of another contractor stole parking fees. [s5] It was more than $1.3 million, in about three years. [les] So who should count [les1] what ought to be there? [no] Not the person who holds the cash. [yes] A machine can, or ticket numbers, or somebody else.
 
 ## Recap (recap)
 

@@ -471,6 +471,10 @@ fork
 | **E**xempt from the gross income test | A qualifying child can have any amount of income |
 | **S**upport | The child did not provide more than half of his or her own support |
 
+A **full-time student** is enrolled full time at a school for some part of at least five months of the year, and the months need not be in a row. A student who graduates in May has usually been enrolled in five months, January through May, and so still counts for that year.
+
+Time away at college is a temporary absence, so a student in a dormitory still lives at home for the residency test. The Census Bureau happens to count the same way: "unmarried college students living in dormitories are counted as living in their parent(s)' home." On that count, 60% of Americans aged 18 to 24 lived in a parent's home in 2026, against 18% of those aged 25 to 34, according to a [2026 release](https://www.census.gov/newsroom/press-releases/2026/new-estimates-on-families-and-living-arrangements.html). Living at home is only one of the tests, though.
+
 <Picture name="breakfast" />
 
 When two taxpayers could claim the same child, **tiebreaker rules** decide: a parent wins over a non-parent; between two parents, the one the child lived with longer wins, and if that is equal, the parent with the higher AGI. If the parents do not claim the child, another eligible person may claim the child only if his or her AGI is higher than either parent's.
@@ -579,6 +583,8 @@ stack max=12 Cy's nephew, age 10
 | Relationship or household | A close relative (children and descendants, siblings, parents and ancestors, stepparents, nieces, nephews, aunts, uncles, and in-laws), **or** any person who lives with the taxpayer all year as a member of the household |
 | Gross income | Less than the exemption amount, which still exists for this test even though the deduction is zero (indexed; \$5,300 for 2026, \$5,500 for 2027) |
 | Support | The taxpayer provides more than half of the person's total support |
+
+Cousins are not on the list of close relatives. A cousin, like a friend, can be a dependent only by living with the taxpayer all year. A parent is on the list, and so does not have to live with the taxpayer at all.
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.
 

@@ -1,349 +1,309 @@
 ---
 number: 12.11
 title: Check a draft tax // provision and its note
-subtitle: Rate reconciliation, taxes paid, and balance sheet netting
+subtitle: The rate table, the taxes paid, and the balance sheet
 bear: checklist
 voice: Wren
 spoken: shine
-strip: Rate table | Taxes paid | Netting | Fixed note
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---
 
-## Reviewing a draft tax footnote (hook)
+## What the tax note has to say (hook)
 
 ```screen
-# A draft tax note can __@ti1 balance and still fail GAAP__
-[left 40]
-image checklist 1:1 w=460
-[right]
-big Three areas every reviewer checks under ASC 740
-list plain
-- @h1 __@h1a* Rate reconciliation:__ // statutory to effective rate
-- @h2 __@h2a* Income taxes paid:__ // net of refunds, by jurisdiction
-- @h3 __@h3a* Balance sheet netting:__ // noncurrent, same jurisdiction
---- @tier1
-# Tier 1: disclosures required for __@ti2 all entities__
-[left 40]
-image notes 1:1 w=440
-[right]
-big Both public and private entities
-list plain
-- @t1 Income taxes paid, __@t1a* net of refunds__ // (federal, state, foreign, and 5% rules)
-- @t2 Pretax income split between // __@t2a domestic and foreign__
-- @t3 Income tax expense split among // __@t3a federal, state, and foreign__
---- @tier2
-# Tier 2: what __@ti2b public business entities__ add
-[left 40]
-image report 1:1 w=440
-[right]
-big Extra ASC 740 rate table rules
-list plain
-- @t4 Tabular rate reconciliation in // __@t4a* both dollars and percentages__
-- @t5 Organized into __@t5a* eight required categories__
-- @t6 Detailed breakdown above a // __@t6a* 5% threshold__
---- @priv
-# Private companies and __@ti3 two removed disclosures__
-[left 40]
-image filing-cabinet 1:1 w=440
-[right]
-list plain
-- @p1 Private entities give a // __@p1a* qualitative rate description__
-- @p2 __@p2a=yellow* Removed:__ 12-month forecast of // unrecognized tax benefits
-- @p3 __@p3a=yellow* Removed:__ unrecorded subsidiary // deferred tax liabilities (DTLs)
-```
-
-Computing tax expense is only half the work. [ti1] A draft tax note can tie to the penny and still fail GAAP. Under ASC 740, every reviewer checks three areas: [h1] [h1a] the rate reconciliation, [h2] [h2a] disaggregated income taxes paid, [h3] and [h3a] balance sheet netting. [tier1] Updated tax disclosure rules work in two tiers, starting with [ti2] rules for all entities. [t1] Every company, public or private, discloses income taxes paid, [t1a] net of refunds, split among federal, state, and foreign, plus any 5% jurisdiction. [t2] Every company splits pretax income between [t2a] domestic and foreign, [t3] and splits tax expense across [t3a] federal, state, and foreign. [tier2] Next, look at what [ti2b] public business entities must add. [t4] Public entities present a tabular rate table in [t4a] both dollars and percentages, [t5] using [t5a] eight required categories [t6] and a [t6a] 5% disaggregation threshold. [priv] Catch two quick points before opening a draft. [p1] A private entity like Koala Inc. skips the table and gives a [p1a] qualitative description of significant items instead. [p2] And current rules [ti3] removed two old notes for everyone: [p2a] the 12-month unrecognized benefit estimate, [p3] and cumulative temporary differences on [p3a] unrecorded subsidiary deferred tax liabilities. [title] In this video, we will inspect [draft] Panda Industries' draft rate table, apply [rules] the eight categories and 5% cutoff, check [paid] disaggregated taxes paid, fix [netting] balance sheet netting and unrecognized benefits, and verify [final] the corrected statements.
-
-## Checking the draft rate reconciliation (draft)
-
-```screen
-strip 1
-# Meet Panda Industries' __@ti1 Year 2 tax draft__
-[left 40]
-image marked-return 1:1 w=440
-[right]
-big Panda Industries (public entity)
-list plain
-- @m1 Pretax income: __@m1a $1,000,000__
-- @m2 U.S. statutory rate: __@m2a 21%__
-- @m3 Expected tax at statutory rate: // __@m3v* $210,000__
---- @doc1
-# This __@ti1b draft rate table__ has four classic errors
-doc Staff draft: starts at 21.00% U.S. statutory rate
-- @d2 State tax, net of federal | 3.00%
-- @d3 Foreign tax effects | (1.60%)
-- @d4 Excess tax depreciation | (0.84%)
-- @d5 Tax credits and other | (0.20%)
-- @d6 (total) Effective rate | 21.36%
---- @err1a
-# Error 1: __@ti2 percentages alone__ are not enough
-[left 40]
-image calculator-tape 1:1 w=440
-[right]
-big Missing reporting-currency dollars
-list plain
-- @e1 Draft showed __@e1a=yellow* percentages only__
-- @e2 Public entities must show // __@e2a* both dollars and percentages__
-- @e3 Every line ties back to // __@e3a $210,000__ statutory tax
---- @err1b
-# Error 2: __@ti2b temporary differences__ do not belong here
-[left 40]
-image calendar 1:1 w=440
-[right]
-big Excess tax depreciation is timing only
-list plain
-- @e4 Depreciation shifts tax across years // with __@e4a* zero total tax effect__
-- @e5 It does not move the // __@e5a* effective tax rate__
-- @e6 Remove that __@e6a=yellow (0.84%)__ line
---- @err2
-# Errors 3 and 4: __@ti3 lumped lines__ and __@ti3b missing detail__
-[left 40]
-image magnifier 1:1 w=440
-[right]
-list plain
-- @f1 Foreign (-$16,000) hides // __@f1a=yellow Country A's -$12,000__
-- @f2 Research credits and valuation // allowance __@f2a=yellow buried in "other"__
-- @f3 State line gave __@f3a=yellow no qualitative list__ // of states over 50%
-```
-
-Open the Year 2 draft for Panda Industries, a public business entity. [ti1] [m1] Pretax income from continuing operations is [m1a] $1,000,000. [m2] At the [m2a] 21% U.S. statutory rate, [m3] expected tax is [m3v] $210,000. [doc1] Inspect the staff accountant's [ti1b] draft rate table, which starts at 21% and carries four errors. [d2] It adds 3% for state tax, [d3] lumps all foreign effects together, [d4] drops in excess tax depreciation, [d5] buries credits and allowances in "other", [d6] and lands on 21.36%. [err1a] Fix Error 1 right away: [ti2] percentages alone fail GAAP. [e1] The draft gave [e1a] percentages only, [e2] yet public entities must display [e2a] both dollars and percentages, [e3] anchored to [e3a] $210,000. [err1b] Next fix Error 2: [ti2b] temporary differences stay out of this table. [e4] Excess tax depreciation shifts timing with [e4a] zero change to total tax expense, [e5] so it never moves [e5a] the effective rate. [e6] Delete that [e6a] negative 0.84% line. [err2] Now catch Errors 3 and 4. [f1] The single foreign line hides [f1a] Country A's $12,000 rate benefit. [f2] Research credits and a valuation allowance were [f2a] [ti3] buried in "other". [f3] And the state line skipped the [f3a] [ti3b] qualitative description of top states.
-
-## The eight categories and the 5% threshold (rules)
-
-```screen
-strip 1
-# Categories 1 to 4 of the __@ti1 public rate table__
-table # | Category | Breakdown rule
-- @c1 1 | State and local tax, net of federal | __@c1a* Qualitative >50%__
-- @c2 2 | Foreign tax effects | __@c2a* Country and nature__
-- @c3 3 | Enacted tax law or rate changes | Current-period effect
-- @c4 4 | Cross-border tax laws | __@c4a By nature__
---- @cats2
-# Categories 5 to 8 complete the __@ti1b required list__
-table # | Category | Breakdown rule
-- @c5 5 | Tax credits | __@c5a By nature__
-- @c6 6 | Changes in valuation allowances | Separate category
-- @c7 7 | Nontaxable or nondeductible items | __@c7a By nature__
-- @c8 8 | Changes in unrecognized benefits | __@c8a* Aggregated allowed__
---- @thresh
-# Compute Panda Industries' __@ti2 5% disaggregation cutoff__
-[left 40]
-image calculator-tape 1:1 w=440
-[right]
-eq @th1 $1,000,000 × 21% | @th2 = $210,000
-eq @th3 5% × $210,000 | @th4 = ((@th4v **$10,500**))
-text @th5 As a share of pretax income: __@th5a* 1.05%__
-note @th6 The cutoff ;; Break out applicable items at or above __@th6a* $10,500 (1.05%)__.
---- @catrules
-# Three categories have __@ti3 special breakdown rules__
-cards h=190
-- @cr1 ![foreign-tax-baskets] __@cr1a* Foreign tax__ ;; By __@cr1b* country and nature__
-- @cr2 ![statehouse] __@cr2a* State and local__ ;; List states __@cr2b* over 50%__
-- @cr3 ![audit] __@cr3a* Unrecognized__ ;; __@cr3b* Aggregated__ allowed
---- @fixed1
-# Corrected table, part 1: __@ti4 statutory, state, and foreign__
-table Panda Industries, Year 2 (part 1) | Dollars | Percent
-- @rt1 Tax at U.S. statutory rate | $210,000 | 21.00%
-- @rt2 State and local, net of federal | 30,000 | 3.00%
-- @rt3 Foreign: __@rt3a* Country A rate diff.__ | (12,000) | (1.20%)
-- @rt4 Foreign: other jurisdictions | (4,000) | (0.40%)
-- @rt4s (total) Subtotal | $224,000 | 22.40%
---- @fixed2
-strip done 1 @rt9 22.20%
-# Corrected table, part 2: __@ti5 credits through effective rate__
-table From $224,000 (22.40%) subtotal | Dollars | Percent
-- @rt5 Tax credits: __@rt5a* research credit__ | (14,000) | (1.40%)
-- @rt6 Nontaxable / nondeductible | (4,200) | (0.42%)
-- @rt7 Valuation allowance change | 12,000 | 1.20%
-- @rt8 Unrecognized tax benefit change | 4,200 | 0.42%
-- @rt9 (double) __@rt9a=arrow Income tax expense__ | ((@rt9d $222,000)) | ((@rt9p 22.20%))
-```
-
-Public entities must sort reconciling items into [ti1] eight fixed categories. [c1] One: state and local tax, net of federal benefit, with a [c1a] qualitative list over 50%. [c2] Two: foreign tax effects, broken out by [c2a] country and nature. [c3] Three: enacted tax law or rate changes. [c4] Four: cross-border tax laws [c4a] by nature. [cats2] Finish the [ti1b] required list. [c5] Five: tax credits [c5a] by nature. [c6] Six: valuation allowance changes. [c7] Seven: nontaxable or nondeductible items [c7a] by nature. [c8] Eight: changes in unrecognized tax benefits, which may stay [c8a] aggregated. [thresh] Next compute the [ti2] 5% disaggregation cutoff. [th1] [th2] Statutory tax is $210,000. [th3] Multiply by 5%: [th4] the cutoff is [th4v] $10,500, [th5] or [th5a] 1.05% of pretax income. [th6] Break out applicable items at or above [th6a] $10,500. [catrules] Keep the [ti3] three special rules handy. [cr1] [cr1a] Foreign items split by [cr1b] country and nature. [cr2] [cr2a] State taxes name the states making up [cr2b] over 50% in words. [cr3] [cr3a] Unrecognized benefits may stay [cr3b] aggregated. [fixed1] Rebuild the table with both dollars and percentages, starting with [ti4] statutory, state, and foreign. [rt1] Start at $210,000, or 21%. [rt2] Add $30,000 for state tax, plus the qualitative state list. [rt3] Break out [rt3a] Country A at negative $12,000 since it exceeds $10,500, [rt4] leaving Country B's negative $4,000 in other foreign, [rt4s] subtotaling $224,000. [fixed2] Now finish [ti5] credits through effective rate from that $224,000 subtotal. [rt5] Break out the [rt5a] $14,000 research credit. [rt6] Group municipal interest and fines at negative $4,200 since each is below $10,500. [rt7] Add the $12,000 valuation allowance [rt8] and $4,200 unrecognized benefit. [rt9] [rt9a] Total income tax expense is [rt9d] $222,000, an effective rate of [rt9p] 22.20%.
-
-## Disaggregated income taxes paid (paid)
-
-```screen
-strip 2
-# All entities disclose __@ti1 taxes paid, net of refunds__
-[left 40]
-image refund-check 1:1 w=440
-[right]
-big Catch the refund first
-list plain
-- @p1 Gross federal tax paid: $140,000
-- @p2 Less federal refund: __@p2a* -$10,000__
-- @p3 Net federal tax paid: __@p3a $130,000__
---- @paidbar
-# Split __@ti1b $200,000 net taxes paid__ three ways
-stack max=200000 Total net income taxes paid: __@p4v* $200,000__
-- @pb1 gray 130000 $130,000 ;; Federal (net)
-- @pb2 dark 40000 $40,000 ;; State
-- @pb3 green 30000 $30,000 ;; Foreign
-text @pb4 Next, check every single jurisdiction at __@pb4a* 5% or more__ ($10,000)
---- @p5state
-# Check individual states against the __@ti2 $10,000 cutoff__
+# The income tax note __@n0 explains the tax__
 [left 38]
-image four-envelopes 1:1 w=420
+image notes 1:1 w=460
 [right]
-big 5% × $200,000 = ((@ptv **$10,000**))
-table State | Net paid | Share | Disclose?
-- @j1 State X | $26,000 | 13.0% | __@j1a* Yes__
-- @j2 State Y | 9,000 | 4.5% | @j2a No
-- @j3 State Z | 5,000 | 2.5% | @j3a No
---- @p5for
-# Check foreign countries against the __@ti2b same cutoff__
-table Foreign country | Net paid | Share | Disclose?
-- @j4 Country A | $22,000 | 11.0% | __@j4a* Yes__
-- @j5 Country B | 8,000 | 4.0% | @j5a No
-text @j6 Disclose every single jurisdiction at __@j6a* 5% or more__ of total net taxes paid
---- @splitinc
-# Split __@ti3 pretax income__ between domestic and foreign
-[left 38]
-image globe 1:1 w=440
-[right]
-stack max=1000000 Pretax income: $1,000,000
-- @sp1 gray 800000 __@sp1a $800,000__ ;; Domestic
-- @sp2 green 200000 __@sp2a $200,000__ ;; Foreign
-text @sp0 Required for __@sp0a* both public and private__ entities
---- @splittax
-strip done 2 @sp5 $200,000
-# Split __@ti3b tax expense__ among federal, state, and foreign
-columns h=380 max=200000 $
-- (legend) green Income tax expense: $222,000
-- @sp3 Federal | ((@sp3v=black 168000))
-- @sp4 State | ((@sp4v 30000))
-- @sp5 Foreign | ((@sp5v 24000))
-text @sp6 All three pieces tie back to __@sp6a* $222,000__ on the income statement
+big @n00 It answers __@n00b three questions__
+list plain
+- @n1 Why isn't the tax __@n1b just 21% of income__?
+- @n2 How much tax was __@n2b really paid__, and where?
+- @n3 What is __@n3b still to come__?
+--- @al
+# Every company shows __@al1 three splits__
+table What | How it is split
+- @a1 Income before tax | @a1b __@a1c* United States__ and __@a1d* other countries__
+- @a2 Income tax expense | @a2b __@a2c* Federal, state, and foreign__
+- @a3 Income taxes paid | @a3b __@a3c* Federal, state, and foreign__
+--- @pu
+# A public company __@pu1 shows more__
+buckets h=210
+- @p1 ![stock-exchange-bell] A public company
+  - @p2 Adds __@p2b* a table__ that explains its tax rate
+- @p3 ![family-staff] A private company
+  - @p4 Can explain it __@p4b* in words__
 ```
 
-Move to the second footnote check, required for every entity. [ti1] Disclose income taxes paid, net of refunds, split among federal, state, and foreign. [p1] Panda Industries paid $140,000 in federal tax, [p2] then received a [p2a] $10,000 federal refund. [p3] That nets to [p3a] $130,000 federal; the staff draft forgot the refund. [paidbar] Now show [ti1b] $200,000 net taxes paid across the three buckets: [pb1] $130,000 federal, [pb2] $40,000 state, [pb3] and $30,000 foreign, totaling [p4v] $200,000. [pb4] Next check every individual jurisdiction hitting [pb4a] 5%, or $10,000. [p5state] Test the states against that [ti2] [ptv] $10,000 cutoff. [j1] State X at $26,000 is 13%, so [j1a] disclose State X separately. [j2] State Y at 4.5% [j2a] and [j3] State Z at 2.5% [j3a] stay below 5%. [p5for] Apply the [ti2b] same cutoff abroad. [j4] Country A at $22,000 is 11%, so [j4a] disclose Country A separately, [j5] while Country B at 4% [j5a] stays below 5%. [j6] Every jurisdiction at [j6a] 5% or more gets its own line. [splitinc] Check two companion splits required for [sp0] [sp0a] public and private companies alike. [ti3] Split pretax income between [sp1] domestic at [sp1a] $800,000 [sp2] and foreign at [sp2a] $200,000. [splittax] Then split [ti3b] tax expense three ways: [sp3] federal at [sp3v] $168,000, [sp4] state at [sp4v] $30,000, [sp5] and foreign at [sp5v] $24,000, [sp6] tying right back to [sp6a] $222,000.
+A company's financial statements have a note about income taxes. [n0] It explains the tax, [n00] and answers [n00b] three questions. [n1] Why isn't the tax [n1b] just 21% of income? [n2] How much tax was [n2b] really paid, and where? [n3] And what's [n3b] still to come, in later years? [al] To answer them, every company shows [al1] three splits. [a1] It splits its income before tax [a1b] between [a1c] the United States and [a1d] other countries. [a2] It splits its tax expense [a2b] into [a2c] federal, state, and foreign. [a3] And it does the same [a3b] with the taxes [a3c] it paid. [pu] But a public company [pu1] shows more. [p1] [p2] It adds [p2b] a table that explains its tax rate, line by line. [p3] A private company [p4] can explain that [p4b] in words. [title] In this video, we'll check a draft of one company's tax note. We'll look at [draft] its rate table, [fixes cutoff] find what's wrong, and [fixed] fix it. Then we'll check [paid] the taxes it paid, and [balance uncertain] the balance sheet.
 
-## Fixing balance sheet netting (netting)
+## The draft of the rate table (draft)
 
 ```screen
-strip 3
-# Panda Industries' __@ti1 federal DTL and DTAs__
-table Gross federal deferred taxes | Type | Amount
-- @n1 Depreciation (DTL) | Liability | $150,000
-- @n2 Warranty reversing Year 3 (DTA) | Asset | 25,000
-- @n3 Federal NOL carryforward (DTA) | Asset | 35,000
-- @n3s (total) Gross federal DTA | Asset | $60,000
---- @fedadj
-# Two __@ti1c federal reductions__ adjust that $60,000 DTA
-table Federal adjustments, Dec 31, Year 2 | Effect | Amount
-- @n4 Valuation allowance | Contra-DTA | ($15,000)
-- @n5 Unrecognized tax benefit (Year 5) | Federal | 10,000
-text @n5b Both reduce the federal DTA __@n5c* before netting__ against the $150,000 DTL
---- @otherbs
-# Two more balances stay __@ti1b outside federal netting__
-cards h=200
-- @n6 ![statehouse] __@n6a* State NOL DTA__ ;; $18,000 // Separate jurisdiction
-- @n7 ![bills] __@n7a* Income taxes payable__ ;; $22,000 // Current liability
---- @draftbs
-# Three mistakes in the __@ti2 draft balance sheet__
-[left 40]
-image assets 1:1 w=440
+# Panda Industries makes __@b0 bamboo chairs__
+[left 38]
+image bamboo-chairs 1:1 w=480
+[right]
+big @b1 It is __@b1b a public company__
+eq @b2 $1,000,000 | @b3 × 21% | @b4 = ((@b4+0.3=black $210,000))
+text @b5 But its tax expense is ((@b5b $220,000))
+--- @ef
+# So its tax rate __@ef0 isn't 21%__
+eq @ef1 $220,000 | @ef2 ÷ $1,000,000 | @ef3 = ((@ef3+0.3 22%))
+list plain
+- @ef4 This is the __@ef4b* effective tax rate__
+- @ef5 The table has to go __@ef5b from 21% to 22%__
+--- @dr
+# Here is __@dr0 the draft__
+doc Panda Industries, Year 2: draft
+- @d1 Tax at the U.S. rate | 21.00%
+- @d2 State taxes | 4.74%
+- @d3 Foreign taxes | (1.40%)
+- @d4 Extra depreciation | (0.63%)
+- @d5 Credits and other | (2.34%)
+- @d6 (total) Effective tax rate | ((@d6b=yellow 21.37%))
+text @d7 The real rate is 22%, so __@d7b=yellow something is wrong__
+```
+
+Panda Industries makes [b0] bamboo chairs. [b1] It's [b1b] a public company, so it needs that table. [b2] In Year 2, it earned $1,000,000 before tax. [b3] At the U.S. rate, 21%, [b4] you'd expect a tax of $210,000. [b5] But its tax expense is [b5b] $220,000. [ef] So its tax rate [ef0] isn't 21%. [ef1] Take the $220,000, [ef2] and divide it by income. [ef3] That's 22%, [ef4] and it's called [ef4b] the effective tax rate. [ef5] So the table has to take you [ef5b] from 21% to 22%. [dr] Now, a new accountant wrote [dr0] this draft. [d1] It starts at 21%. [d2] It adds 4.74% for state taxes. [d3] It takes off 1.40% for foreign taxes, [d4] 0.63% for extra depreciation, [d5] and 2.34% for credits and other things. [d6] And it ends at [d6b] 21.37%. [d7] But the real rate is 22%, so [d7b] something's wrong. In fact, there are four things to fix.
+
+## Four things to fix (fixes)
+
+```screen
+# First, it needs __@x0 the dollars, too__
+[left 38]
+image marked-return 1:1 w=460
 [right]
 list plain
-- @b1 Put the $25,000 warranty DTA in // __@b1a=yellow* current assets__
-- @b2 Netted the $18,000 state DTA // against __@b2a=yellow* federal DTL__
-- @b3 Left the $10,000 unrecognized // benefit as a __@b3a=yellow* separate liability__
---- @netrule
-# Four rules control __@ti3 every deferred tax line__
+- @x1 The draft has __@x1b=yellow only percentages__
+- @x2 The table needs __@x2b* dollars and percentages__
+- @x3 So it starts at __@x3b $210,000__, and 21.00%
+--- @te
+# Second, __@te0=yellow take out the depreciation__
+buckets h=200
+- @t1 ![tax-return] This year
+  - @t2 The tax is __@t2b $6,300 lower__
+- @t3 ![calendar] Later years
+  - @t4 The tax is __@t4b $6,300 higher__
+text @t5 The expense __@t5b* does not change__, so the rate doesn't, either
+--- @ck
+# That one line was __@ck0 the whole gap__
+[left 38]
+image puzzle-fit 1:1 w=440
+[right]
+eq @ck1 21.37% | @ck2 + 0.63% | @ck3 = ((@ck3+0.3 22.00%))
+list plain
+- @ck4 The total is right now
+- @ck5 But the table __@ck5b=yellow is not finished__
+--- @lu
+# Third, two lines __@lu0=yellow hide too much__
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list plain
+- @u1 "Foreign taxes" hides __@u1b which countries__
+- @u2 "Credits and other" hides __@u2b three different things__
+- @u3 Anything big needs __@u3b* its own line__
+--- @st
+# Fourth, the state line __@st0 needs a few words__
+[left 38]
+image region 1:1 w=480
+[right]
+list plain
+- @s1 No need for __@s1b a line for each state__
+- @s2 But name the states that make up // __@s2b* more than half__ of it
+```
+
+[x0] First, it needs the dollars, too. [x1] The draft has [x1b] only percentages. [x2] The table has to show [x2b] both, dollars and percentages. [x3] So its first line is [x3b] $210,000, and 21%. [te] Second, [te0] take out the depreciation. It's a temporary difference. [t1] It makes this year's tax [t2] [t2b] $6,300 lower, [t3] but it makes the tax in later years [t4] [t4b] $6,300 higher. So less current tax, and more deferred tax. [t5] The expense, which has both, [t5b] doesn't change, and the tax rate doesn't, either. [ck] And that one line was [ck0] the whole gap. [ck1] Take the draft's 21.37%, [ck2] put back the 0.63%, [ck3] and you're at 22%. [ck4] So the total is right now, [ck5] but the table [ck5b] isn't finished. [lu] Third, two of its lines [lu0] hide too much. [u1] "Foreign taxes" doesn't tell you [u1b] which countries. [u2] "Credits and other" hides [u2b] three different things. [u3] Anything big needs [u3b] its own line, and we'll see in a minute what counts as big. [st] And fourth, the line for state taxes [st0] needs a few words. [s1] You don't need [s1b] a line for each state. [s2] But under the table, you name the states that make up [s2b] more than half of it.
+
+## How big is big? (cutoff)
+
+```screen
+# The cutoff is __@c0 5% of the expected tax__
+[left 38]
+image scale 1:1 w=460
+[right]
+eq @c1 $210,000 | @c2 × 5% | @c3 = ((@c3+0.3 $10,500))
+list plain
+- @c4 At the cutoff, or above it: __@c4b* its own line__
+- @c5 Below it: __@c5b with the other small ones__
+--- @ty
+# Now try __@ty0 each item__
+table What it does to the tax | Amount | $10,500 or more?
+- @i1 Ireland, with a lower tax rate | @i1b $16,000 less | @i1c __@i1c+0.2 Yes__
+- @i2 Canada, with a higher tax rate | @i2b $2,000 more | @i2c __@i2c+0.2=yellow No__
+- @i3 Credit for research | @i3b $30,000 less | @i3c __@i3c+0.2 Yes__
+- @i4 Tax-free interest on city bonds | @i4b $8,400 less | @i4c __@i4c+0.2=yellow No__
+```
+
+How big does an item have to be? The cutoff is [c0] 5% of the expected tax. [c1] Take the $210,000, [c2] and 5% of it [c3] is $10,500. [c4] Anything at that amount, or above it, gets [c4b] its own line. [c5] Anything below it goes in [c5b] with the other small ones. [ty] Now try [ty0] each item. [i1] Ireland has a lower tax rate, [i1b] and that saves $16,000. [i1c] So it gets a line. [i2] Canada's rate is a little higher, [i2b] and that costs $2,000. [i2c] No line. [i3] Panda gets a tax credit for its research, [i3b] and that's $30,000. [i3c] It gets a line. [i4] And it earned some tax-free interest on city bonds, [i4b] which saves $8,400. [i4c] That's under the cutoff, so the table doesn't have to name it.
+
+## The corrected table (fixed)
+
+```screen
+# What do the state taxes __@h0 really cost__?
+[left 38]
+image statehouse 1:1 w=480
+[right]
+big @h1 It pays the states __@h1b $60,000__
+eq @h2 $60,000 | @h2+0.5 × 21% | @h3 = __@h3+0.3 $12,600__
+text @h4 That is how much __@h4b federal tax it saves__
+eq @h5 $60,000 | @h5+0.4 - $12,600 | @h6 = ((@h6+0.3 $47,400))
+--- @fx
+# This table goes __@f0 from 21% to 22%__
+table tight Panda Industries, Year 2 | Dollars | Percent
+- @f1 Tax at the U.S. rate | $210,000 | 21.00%
+- @f2 State taxes, net of the federal saving | ((@f2b=black 47,400)) | 4.74%
+- @f3 Ireland | (16,000) | (1.60%)
+- @f4 Other countries | 2,000 | 0.20%
+- @f5 Research credit | (30,000) | (3.00%)
+- @f6 Valuation allowance | 15,000 | 1.50%
+- @f7 Income that is never taxed | (8,400) | (0.84%)
+- @f8 (double) Income tax expense | @f8b ((@f8b+0.2 $220,000)) | @f8c ((@f8c+0.2 22.00%))
+--- @ca
+# The items go into __@ca0 eight groups__
+table tight About where the tax is | About what caused it
+- @g1 1. State and local taxes | @g5 5. Tax credits
+- @g2 2. Foreign taxes | @g6 6. Valuation allowances
+- @g3 3. New tax laws and rates | @g7 7. Items never taxed or deducted
+- @g4 4. Taxes across borders | @g8 8. Unrecognized tax benefits
+text @g9 None of them is for __@g9b=yellow* temporary differences__
+```
+
+One line needs a little work first. What do the state taxes [h0] really cost? [h1] Panda pays the states [h1b] $60,000. [h2] But it can deduct that on its federal return, [h3] and that saves $12,600 [h4] [h4b] of federal tax. [h5] So the real cost, net of the federal saving, [h6] is $47,400. [fx] Now here's the corrected table, [f0] from 21% to 22%. [f1] It starts with $210,000. [f2] State taxes add [f2b] $47,400. [f3] Ireland has its own line, [f4] and Canada goes under other countries. [f5] The research credit takes off $30,000. [f6] The valuation allowance adds $15,000, for credits that Panda may never use. [f7] And the city bonds are in a line for income that's never taxed. [f8] Add it all up, and you get [f8b] $220,000, [f8c] or 22%. [ca] A public company puts its items into [ca0] eight groups, always the same ones. [g1] State and local taxes. [g2] Foreign taxes, by country. [g3] New tax laws and rates. [g4] Special taxes on business across borders. [g5] Then tax credits. [g6] Valuation allowances. [g7] Items that are never taxed, or never deducted. [g8] And unrecognized tax benefits, for deductions that the IRS may not accept. [g9] None of the eight is for [g9b] temporary differences.
+
+## The taxes it paid (paid)
+
+```screen
+# The draft says it paid __@q0=yellow $210,000__
+[left 38]
+image money-back 1:1 w=480
+[right]
+big @q1 Show the taxes paid, __@q1b* net of refunds__
+eq @q2 $210,000 | @q3 - $10,000 | @q4 = ((@q4+0.3 $200,000))
+--- @sp
+# Split it __@sp0 three ways__
+stack max=200000 Income taxes paid: $200,000
+- @sp1 gray 110000 __@sp1b $110,000__ ;; Federal
+- @sp2 dark 60000 __@sp2b $60,000__ ;; State
+- @sp3 green 30000 __@sp3b $30,000__ ;; Foreign
+--- @na
+# Then name each place with __@na0 5% or more__
+table 5% of $200,000 is $10,000 | Paid | On its own?
+- @r1 California | $51,000 | @r1b __@r1b+0.2* Yes__
+- @r2 Oregon | 9,000 | @r2b __@r2b+0.2=yellow No__
+- @r3 Ireland | 22,000 | @r3b __@r3b+0.2* Yes__
+- @r4 Canada | 8,000 | @r4b __@r4b+0.2=yellow No__
+--- @tc
+# So there are __@tc0 two cutoffs__
+buckets h=200
+- @k1 ![scale] In the rate table
+  - @k2 5% of __@k2b the expected tax__
+  - @k3 $10,500
+- @k4 ![cash] For taxes paid
+  - @k5 5% of __@k5b the taxes paid__
+  - @k6 $10,000
+--- @ot
+# The other two splits __@ot0 have to tie__
+table Panda Industries, Year 2 | Before tax | Tax expense
+- @o1 Federal | | $132,000
+- @o2 State | | 60,000
+- @o3 United States | $800,000 |
+- @o4 Foreign | 200,000 | 28,000
+- @o5 (double) Total | @o5b ((@o5b+0.2=black $1,000,000)) | @o5c ((@o5c+0.2 $220,000))
+--- @go
+# Two things __@go0 are gone from the note__
+[left 38]
+image filing-cabinet 1:1 w=460
+[right]
+list plain
+- @go1 How unrecognized tax benefits // might change __@go1b in 12 months__
+- @go2 The total of __@go2b differences at subsidiaries__ // with no deferred tax
+- @go3 Neither one is __@go3b=yellow required now__
+```
+
+Next, the taxes it paid. This part is for public and private companies alike. The draft says [q0] $210,000. [q1] But you have to show taxes [q1b] net of refunds. [q2] Panda paid that much, [q3] and then the IRS sent $10,000 back. [q4] So the right figure is $200,000. [sp] Split it [sp0] three ways. [sp1] [sp1b] $110,000 was federal, [sp2] [sp2b] $60,000 went to states, [sp3] and [sp3b] $30,000 went abroad. [na] Then name each place that got [na0] 5% or more of the total. 5% of $200,000 is $10,000. [r1] California got $51,000, [r1b] so name it. [r2] Oregon got $9,000, [r2b] so you don't have to. [r3] Ireland got $22,000. [r3b] Name it. [r4] Canada got $8,000. [r4b] You can leave it out. [tc] So watch out. There are [tc0] two cutoffs. [k1] In the rate table, [k2] it's 5% of [k2b] the expected tax, [k3] $10,500. [k4] For taxes paid, [k5] it's 5% of [k5b] the taxes paid, [k6] $10,000. [ot] Now check [ot0] the other two splits. [o1] The expense is $132,000 federal, [o2] $60,000 state, [o4] and $28,000 foreign. [o3] Income is $800,000 in the United States, and $200,000 abroad. [o5] They have to agree with the income statement, [o5b] $1,000,000 of income, [o5c] and $220,000 of tax. [go] And two things [go0] are gone from the note. Companies used to have to say [go1] how their unrecognized tax benefits might change [go1b] in the next 12 months. [go2] They also gave a total for the [go2b] differences at their subsidiaries, if they recorded no deferred tax on them. [go3] If a draft still has either one, [go3b] it isn't required any more.
+
+## The balance sheet (balance)
+
+```screen
+# The draft has __@y0 these deferred taxes__
+table Panda Industries, Year 2 | Government | Amount
+- @y1 Liability: depreciation | Federal | $150,000
+- @y2 Asset: repairs under warranty | Federal | 25,000
+- @y3 Asset: tax credits carried forward | Federal | 35,000
+- @y4 Asset: state tax losses | __@y4b State__ | 18,000
+--- @ml
+# Three rules __@ml0 put them in place__
 list numbers
-- @nr1 __@nr1a* All DTAs and DTLs are noncurrent__ ;; Even Year 3 reversals
-- @nr2 Deduct __@nr2a* valuation allowance__ first ;; Only net DTA offsets DTL
-- @nr3 Net within __@nr3a* one jurisdiction__ ;; Never mix federal and state
-- @nr4 Keep __@nr4a* taxes payable__ separate ;; Current liability
---- @utbrule
-# When an __@ti4 unrecognized benefit__ reduces a DTA
-fork
-- @u1 Is an NOL or credit carryforward available in the same jurisdiction? | @u1b No > Report as a liability // (noncurrent unless paid in 1 yr)
-- @u2 (end) Reduce that DTA instead // of showing a separate liability
---- @utbapp
-# Panda Industries has a __@ti4b $35,000 federal NOL DTA__
-[left 40]
-image tax-return 1:1 w=440
-[right]
-big Same jurisdiction, available to settle
-list plain
-- @ua1 Federal NOL carryforward DTA: // __@ua1a $35,000__
-- @ua2 Federal unrecognized benefit: // __@ua2a $10,000__
-- @ua3 Net effect: __@ua3a* reduces federal DTA__ // by $10,000 (no separate liability)
---- @bridgebs
-strip done 3 @br5 $115,000
-# Compute Panda Industries' __@ti5 net federal DTL__
-bridge h=420 $
-- @br1 (start) Gross federal // DTL | 150000
-- @br2 Gross federal // DTA | -60000
-- @br3 Valuation // allowance | +15000
-- @br4 NOL offset // (unrecognized) | +10000
-- @br5 (total) Net noncurrent // federal DTL | ((@br5v 115000))
+- @m1 Everything is __@m1b* noncurrent__ ;; @m1c The draft had the repairs in current assets
+- @m2 Take off __@m2b* the valuation allowance__ first ;; @m2c $15,000, for the tax credits
+- @m3 Net only within __@m3b* one government__ ;; @m3c The draft mixed state and federal
 ```
 
-Now inspect the balance sheet, starting with [ti1] Panda Industries' federal DTL and DTAs. [n1] A $150,000 federal DTL from depreciation. [n2] A $25,000 federal deferred tax asset, or DTA, for Year 3 warranties, [n3] and a $35,000 federal net operating loss, or NOL, DTA, [n3s] totaling $60,000 gross. [fedadj] Next check [ti1c] two federal reductions against that DTA: [n4] a $15,000 valuation allowance, [n5] and a $10,000 federal unrecognized tax benefit expected to settle in Year 5. [n5b] Both cut the federal DTA [n5c] before netting. [otherbs] Keep two balances [ti1b] outside federal netting: [n6] an $18,000 [n6a] state NOL DTA [n7] and $22,000 of current [n7a] income taxes payable. [draftbs] The [ti2] draft balance sheet made three classic errors. [b1] It placed the warranty DTA in [b1a] current assets. [b2] It netted the state DTA against [b2a] federal DTL. [b3] And it reported the unrecognized benefit as a [b3a] separate liability. [netrule] Follow [ti3] four GAAP rules. [nr1] [nr1a] Every DTA and DTL is noncurrent, even Year 3 reversals. [nr2] Subtract the [nr2a] valuation allowance first, cutting federal DTA from $60,000 to $45,000. [nr3] Net only within [nr3a] one jurisdiction. [nr4] And keep [nr4a] income taxes payable in current liabilities. [utbrule] Check the [ti4] unrecognized benefit rule carefully. [u1] Ask whether an NOL or credit carryforward is available in the same jurisdiction to settle a disallowance. [u2] If yes, reduce that DTA instead of showing a liability. [u1b] If no, show a noncurrent liability, or current only if paid in cash within one year. [utbapp] Apply that rule to Panda Industries. [ua1] Panda holds a [ti4b] [ua1a] $35,000 federal NOL DTA, [ua2] which covers the [ua2a] $10,000 federal unrecognized benefit. [ua3] So the unrecognized benefit [ua3a] reduces the federal DTA with no separate liability. [bridgebs] Now build [ti5] Panda Industries' net federal DTL. [br1] Start at $150,000 gross DTL. [br2] Subtract $60,000 gross DTA. [br3] Add back $15,000 valuation allowance. [br4] Add back $10,000 for the NOL offset. [br5] Net noncurrent federal DTL is [br5v] $115,000.
+Last, the balance sheet. [y0] The draft has these deferred taxes. [y1] There's a federal liability of $150,000, from depreciation. [y2] There are two federal assets. One is $25,000, for repairs under warranty. [y3] The other is $35,000 of tax credits that Panda can carry forward. [y4] And there's an asset of $18,000 for state taxes, [y4b] so it belongs to another government. [ml] Three rules [ml0] put them in place. [m1] One, everything is [m1b] noncurrent. [m1c] The draft had the repairs in current assets, because Panda will make them next year. That doesn't matter. [m2] Two, take off [m2b] the valuation allowance first. [m2c] That's $15,000, for the credits that it may not use. [m3] And three, net only within [m3b] one government. [m3c] The draft took the state asset off the federal liability, and that's not allowed.
 
-## The corrected statements and note (final)
+## A tax benefit that isn't sure (uncertain)
 
 ```screen
-strip 4
-# Panda Industries' __@ti1 corrected balance sheet lines__
-statement Panda Industries ;; Balance sheet excerpt, Dec 31, Year 2 | Amount
-- @f1 (label) Noncurrent assets |
-- @f2 > __@f2a* Deferred tax asset (state)__ | ((@f2v $18,000))
-- @f3 (label) Current liabilities |
-- @f4 > __@f4a Income taxes payable__ | ((@f4v=black $22,000))
-- @f5 (label) Noncurrent liabilities |
-- @f6 > __@f6a* Deferred tax liability (federal, net)__ | ((@f6v $115,000))
---- @whatif
-# What if Panda Industries had __@ti2 no federal NOL__?
-[left 40]
-image audit 1:1 w=440
+# One deduction __@v0 may not hold up__
+[left 38]
+image audit 1:1 w=480
 [right]
-big Same facts, no federal carryforward
+big @v1 It is an __@v1b* unrecognized tax benefit__
 list plain
-- @wi1 Cannot offset an unrelated // __@wi1a=yellow* warranty DTA__
-- @wi2 Net federal DTL becomes // $150,000 - $45,000 = __@wi2a $105,000__
-- @wi3 Separate noncurrent liability // for unrecognized benefit: __@wi3a* $10,000__
---- @privchk
-# What changes if the company is __@ti2b not public__?
-[left 40]
-image exhibits 1:1 w=440
+- @v0a If the IRS says no, Panda Industries // __@v0b owes more tax__
+- @v1c That would be ((@v1d $10,000))
+--- @wg
+# Where does __@wg0 the $10,000__ go?
+fork
+- @v2 Is there a loss or credit to use instead of cash? | @v2b No > Show a liability
+- @v3 (end) Take it off // __@v3b that asset__
+--- @ne
+# Now work out __@ne0 the federal amount__
+bridge h=390 $
+- @w1 (start) Liability | 150000
+- @w2 Two assets | -60000
+- @w3 Valuation // allowance | +15000
+- @w4 Unrecognized // benefit | +10000
+- @w5 (total) Net // liability | ((@w5b 115000))
+--- @bs
+# This is how it looks __@bs0 when it's right__
+statement Panda Industries ;; Balance sheet, December 31, Year 2 | Amount
+- @z1 (label) Noncurrent assets |
+- @z1 > Deferred tax asset, __@z1b state__ | $18,000
+- @z2 (label) Current liabilities |
+- @z2 > __@z2b Income taxes payable__ | 22,000
+- @z3 (label) Noncurrent liabilities |
+- @z3 > Deferred tax liability, __@z3b federal__ | ((@z3c $115,000))
+--- @wn
+# What if it had __@wn0 no credits to use__?
+[left 38]
+image bills 1:1 w=460
 [right]
-big Example: Koala Inc. (private entity)
 list plain
-- @pk1 __@pk1a* Skips__ the tabular rate table // (gives a qualitative note instead)
-- @pk2 __@pk2a* Still reports__ net taxes paid // and 5% jurisdictions
-- @pk3 __@pk3a* Same__ noncurrent and // jurisdiction netting rules
---- @tieout
-strip done 4 @to4 All clear
-# Final __@ti3 reviewer sign-off checklist__
-list ticks
-- (v@to1) Rate table shows __@to1a* dollars and percentages__ // in eight categories
-- (v@to2) Taxes paid are __@to2a* net of refunds__ // with 5% jurisdictions named
-- (v@to3) All DTAs and DTLs are __@to3a* noncurrent__ // within one jurisdiction
-- (v@to4) Unrecognized benefits offset only // __@to4a* same-jurisdiction NOL or credit DTAs__
+- @wn1 The $10,000 would be __@wn1b* a liability__ of its own
+- @wn2 It is noncurrent, unless it will be // __@wn2b paid within a year__
+- @wn3 It can't come off __@wn3b=yellow the repairs' asset__
 ```
 
-Here are [ti1] Panda Industries' corrected balance sheet lines. [f1] [f2] Under noncurrent assets, [f2a] the state deferred tax asset stands alone at [f2v] $18,000. [f3] [f4] Under current liabilities, [f4a] income taxes payable is [f4v] $22,000. [f5] [f6] Under noncurrent liabilities, [f6a] the net federal deferred tax liability is [f6v] $115,000. [whatif] Test one variation: [ti2] what if Panda Industries had no federal NOL or credit carryforward? [wi1] Never net an unrecognized benefit against a [wi1a] warranty or bad-debt DTA. [wi2] Net federal DTL would drop to [wi2a] $105,000, [wi3] and the [wi3a] $10,000 unrecognized benefit would sit as a separate noncurrent liability. [privchk] Check one last twist: [ti2b] what if the company is private, like Koala Inc.? [pk1] Koala [pk1a] skips the tabular rate table and explains major rate drivers in words. [pk2] It [pk2a] still discloses net taxes paid and 5% jurisdictions, [pk3] and follows the [pk3a] exact same balance sheet netting rules. [tieout] Keep this [ti3] four-point sign-off checklist on exam day. [to1] Public rate table in [to1a] dollars and percentages, with temporary items out. [to2] Taxes paid [to2a] net of refunds, naming every 5% jurisdiction. [to3] Every DTA and DTL [to3a] noncurrent, netted strictly within one jurisdiction. [to4] And unrecognized benefits offset only [to4a] same-jurisdiction NOL or credit DTAs.
+One more item. In Year 1, Panda took a deduction that [v0] may not hold up. [v0a] If the IRS says no, Panda [v0b] owes more tax, [v1c] [v1d] $10,000 of it. [v1] So that's [v1b] an unrecognized tax benefit. It can't count on it yet. [wg] Where does [wg0] the $10,000 go? [v2] Ask if Panda has a loss or a credit carried forward, with the same government, that it could use instead of paying cash. [v2b] If not, it shows a liability. [v3] But Panda does have tax credits, so the $10,000 [v3b] comes off that asset. [ne] Now work out [ne0] the federal amount. [w1] Start with the liability, $150,000. [w2] Take off the two assets, $60,000. [w3] The valuation allowance makes the assets smaller, so $15,000 comes back. [w4] The unrecognized benefit does the same, $10,000. [w5] And the net liability is [w5b] $115,000. [bs] This is how it looks [bs0] when it's right. [z1] The [z1b] state asset stands by itself. [z2] [z2b] Income taxes payable is this year's tax, so it's current. [z3] And the [z3b] federal liability is one amount, [z3c] $115,000. [wn] What if Panda had [wn0] no credits or losses to use? [wn1] Then the $10,000 would be [wn1b] a liability of its own. [wn2] It's noncurrent, unless Panda expects to [wn2b] pay it within a year. [wn3] And it could never come off [wn3b] an asset like the repairs.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-strip off
-# Checking a draft tax provision and its note
+# Checking a tax note
 recap
-- @r1 :table-2: Rate table | __@r1a* Dollars and percentages__ (8 categories)
-- @r2 :percent: The 5% cutoff | Foreign by country; __@r2a* state >50% in words__
-- @r3 :globe: Taxes paid | __@r3a* Net of refunds__, plus 5% jurisdictions
-- @r4 :layers: Noncurrent only | Every DTA and DTL is __@r4a* noncurrent__
-- @r5 :git-merge: Netting rule | Deduct allowance; __@r5a* same jurisdiction only__
-- @r6 :shield-check: Unrecognized tax | Reduce only __@r6a* same-jurisdiction NOL/credit DTAs__
+- @re1 :table-2: The rate table | @re1b __@re1c* Dollars and percentages__
+- @re2 :hourglass: Temporary differences | @re2b __@re2c=yellow* Never__ in that table
+- @re3 :ruler: The cutoff | @re3b 5% of __@re3c* the expected tax__
+- @re4 :wallet: Taxes paid | @re4b __@re4c* Net of refunds__, and 5% of the total
+- @re5 :scale: Deferred taxes | @re5b Noncurrent, netted in __@re5c* one government__
+- @re6 :shield-question-mark: Unrecognized benefit | @re6b Comes off __@re6c* a loss or credit__, if there is one
 ```
 
-Here is the whole review map on one screen. [r1] Public rate tables show [r1a] dollars and percentages across eight categories, with temporary differences excluded. [r2] Above 5%, split foreign by country and nature, while describing [r2a] top states in words. [r3] Every entity shows taxes paid [r3a] net of refunds, naming every 5% jurisdiction. [r4] Every DTA and DTL is [r4a] noncurrent, separate from taxes payable. [r5] Deduct valuation allowances first and net within [r5a] one jurisdiction only. [r6] And net unrecognized benefits only against available [r6a] same-jurisdiction NOL or credit DTAs.
+Here's all of it on one screen. [re1] A public company's rate table has [re1b] [re1c] dollars and percentages. [re2] Temporary differences [re2b] [re2c] never go in it. [re3] An item gets its own line [re3b] at 5% of [re3c] the expected tax. [re4] Taxes paid are shown [re4b] [re4c] net of refunds, and you name each place with 5% of the total. [re5] Deferred taxes are noncurrent, [re5b] and you net them only within [re5c] one government. [re6] And an unrecognized tax benefit [re6b] comes off [re6c] a loss or credit carryforward, if there is one.
 
 ## Where to go next (outro)
 
-[links] Check those rules against the exhibits, and draft tax provision tasks become reliable points. [next] In the next video, we open a new chapter on accounting changes: which changes go forward prospectively, and which reach back retrospectively.
+[links] So when you check a tax note, start from the rate on the income statement, and make every line lead you there. [next] In the next video, we'll look at what happens when a company changes its accounting, and which years that changes. [date] Take a break first. You've earned it.

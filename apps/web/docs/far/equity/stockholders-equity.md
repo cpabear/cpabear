@@ -246,6 +246,29 @@ Dr. Land[a] 360,000
 
 **Stock rights** give existing shareholders the right to buy additional shares at a specified price. Issuing pro-rata stock rights to existing shareholders for no consideration requires only a memo entry. If they are exercised, the corporation records an ordinary stock issuance at the exercise price; if they expire, nothing is recorded. By contrast, **stock warrants** issued for cash, for goods or services, or together with debt (such as bonds with detachable warrants) are not memo-only: their fair value (or allocated proceeds) is recognized in APIC when issued.
 
+Rights matter to owners because new shares can shrink an owner's part of the company. Someone who holds 10,000 of a company's 100,000 shares owns 10%. If the company sells 25,000 new shares to other people, the same 10,000 shares are only 8% of 125,000. A **preemptive right**, where a company's owners have one, lets each of them buy enough of the new shares to keep their percentage, and stock rights are how a company offers new shares to its own owners first.
+
+Panda Bio Inc. has 200,000 shares of \$1 par common stock outstanding, trading at \$30. It gives its stockholders one right for each share, and 10 rights plus \$24 buy one new share:
+
+- **The rights are handed out.** No cash comes in and Panda Bio owes nothing, so it writes only a memo.
+- **Stockholders use 150,000 of the rights.** They buy 150,000 ÷ 10 = 15,000 shares and pay 15,000 × \$24 = **\$360,000**.
+- **The other 50,000 rights expire.** They were never on the books, so there is nothing to take off.
+
+```journal
+Dr. Cash[a]                       360,000
+    Cr. Common Stock[e]                15,000
+    Cr. APIC (Common)[e]              345,000
+```
+
+The \$30 market price is not in the entry, because nobody paid it. Now suppose that Panda Bio sells stock warrants to an investor for \$50,000. This time something of value changes hands on the first day, so there is an entry on the first day:
+
+```journal
+Dr. Cash[a]                        50,000
+    Cr. APIC (Stock Warrants)[e]       50,000
+```
+
+If the investor later uses the warrants, the \$50,000 becomes part of what was paid for the new shares. If the warrants expire, it stays in equity, and Panda Bio has no gain.
+
 A **stock subscription** is a contract in which an investor agrees to buy shares now and pay for them later, often in installments. The shares are issued only when they are fully paid. Panda Industries receives subscriptions for 2,000 shares of \$5 par common stock at \$22 per share and collects a 50% down payment:
 
 ```journal
@@ -431,6 +454,14 @@ Dr. Cash[a]                     216,000
     Cr. Additional Paid-in Capital (Preferred)[e]  16,000
 ```
 
+<RealExample logos="bank-of-america, berkshire-hathaway" title="The stock that stopped being cumulative">
+
+In 2011, Berkshire Hathaway paid Bank of America \$5 billion for 50,000 shares of its ["6% Cumulative Perpetual Preferred Stock"](https://www.sec.gov/Archives/edgar/data/70858/000119312511232422/d8k.htm), with warrants to buy common stock. Each share had a liquidation value of \$100,000, so a full year's dividend was 6% of \$5 billion, or \$300 million. Because the stock was cumulative, any year that the bank skipped would have had to be made up before common stockholders received a dividend. In May 2014, the bank's stockholders approved [new terms](https://www.sec.gov/Archives/edgar/data/70858/000007085814000060/bac57148-k.htm) that made the stock noncumulative. From then on, a skipped dividend would be lost.
+
+The \$5 billion had bought two things at once, so it was split between them. The bank's [statement of changes in equity](https://www.sec.gov/Archives/edgar/data/70858/000007085812000155/R5.htm) for 2011 shows about \$2.9 billion of it in preferred stock and about \$2.1 billion in common stock and APIC, where the part for warrants goes.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00456">
 
 Which of the following should Panda Industries report as a liability in its December 31, Year 2, balance sheet?
@@ -458,6 +489,8 @@ Dr. APIC (Preferred)[e]          5,000
     Cr. Common Stock[e]             20,000
     Cr. APIC (Common)[e]            35,000
 ```
+
+The \$5,000 of preferred APIC comes off with the par, which is easy to forget. The market price of the common stock plays no part. If it trades at \$16 that day, the 4,000 new shares are worth \$64,000, but Panda still records \$55,000. Recording \$64,000 would take a \$9,000 loss to balance the entry, and a company has no gain or loss when one class of its own stock replaces another. Total stockholders' equity stays the same, and only the number of common shares outstanding goes up, by 4,000.
 
 <MultipleChoice id="MCQ-FAR-00457">
 
@@ -702,6 +735,22 @@ Dr. Treasury Stock[ce]          35,000
     Cr. Cash[a]                     35,000
 ```
 
+<RealExample logos="home-depot" title="One line takes away most of the equity">
+
+The Home Depot has bought back about 806 million of its own shares over the years, and it keeps them as treasury stock, at cost. On its [balance sheet](https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/R3.htm) at February 1, 2026, everything else in equity comes to \$108.8 billion. The treasury stock takes \$96.0 billion away from that, which leaves total stockholders' equity of \$12.8 billion. None of that cost was ever an asset or an expense.
+
+```drawing
+id: FIG-FAR-01699
+# Buybacks take up most of the equity
+text: The Home Depot, February 1, 2026. Of the $108.8 billion of everything else in equity, treasury stock takes away $96.0 billion and total equity of $12.8 billion is left.
+slide: far/9.3/hook/2
+stack max=108.8 Everything else in equity: $108.8 billion
+- gray 96 $96.0 billion ;; Treasury stock, at cost
+- green 12.8 $12.8 billion ;; Equity that is left
+```
+
+</RealExample>
+
 Polar later reissues 400 of the treasury shares at \$40 per share. The \$5 per share excess over cost (\$2,000) is credited to APIC (Treasury Stock):
 
 ```journal
@@ -796,6 +845,12 @@ Dr. APIC (Common)[e]                 40,000
 ```
 
 Shares bought back and retired at once, without passing through treasury, take the same entry with a credit to Cash in place of Treasury Stock. Retirement leaves total stockholders' equity unchanged, because equity already fell by the \$48,000 cost when the shares were reacquired.
+
+<RealExample logos="apple" title="A buyback with no treasury stock">
+
+Apple retires the shares that it buys back. In fiscal 2026, it [repurchased \$86.5 billion](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R7.htm) of its own stock, yet its balance sheet has no line for treasury stock. Retired shares are no longer issued, so the number of shares issued is the same as [the number outstanding](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R6.htm), about 14.5 billion. The cost still lowers equity. It comes out of Apple's retained earnings rather than sitting in a line of its own.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00462">
 
@@ -1362,6 +1417,33 @@ $$\text{Preferred stock equity} = (1{,}000 \times \$105) + \$16{,}000 = \$121{,}
 
 $$\text{Book value per share} = \frac{\$1{,}200{,}000 - \$121{,}000}{50{,}000} = \$21.58$$
 
+Where each kind of preferred stock is reported matters here too. Panda Bio Inc., an SEC registrant, has total stockholders' equity of \$4,780,000 at December 31, Year 2. It has issued 231,000 common shares and holds 21,000 of them in treasury. It also has three series of preferred stock:
+
+| Series | Terms | Where it is reported |
+|---|---|---|
+| A, \$800,000 | Must be redeemed on June 30, Year 6 | Liability |
+| B, \$400,000 | Holders may ask for cash after Year 5 | Temporary equity |
+| C, \$500,000 | 5,000 shares, \$100 par, 6% cumulative, callable at \$104, two years of dividends in arrears | Stockholders' equity |
+
+Only Series C is in the \$4,780,000, so only Series C comes off:
+
+- **Preferred stock equity:** 5,000 × \$104 = \$520,000, plus arrears of 2 × \$30,000 = \$60,000, is \$580,000.
+- **Common equity:** \$4,780,000 - \$580,000 = \$4,200,000.
+- **Common shares outstanding:** 231,000 - 21,000 = 210,000.
+- **Book value per share:** \$4,200,000 ÷ 210,000 = **\$20.00**.
+
+Each common mistake leads to an answer that looks just as reasonable:
+
+| Mistake | Result | Why it is wrong |
+|---|---:|---|
+| Taking off Series A's \$800,000 too | \$16.19 | It is a liability, so it was never in stockholders' equity |
+| Dividing by all 231,000 shares issued | \$18.18 | Treasury shares are not outstanding |
+| Taking off only the \$500,000 par of Series C | \$20.38 | Its holders are owed the call price and the arrears |
+
+If Series C were noncumulative, the skipped dividends would be lost, and its holders would have a claim to the call price alone. Common equity would be \$4,780,000 - \$520,000 = \$4,260,000, or about \$20.29 a share.
+
+Book value per share is not what the stock sells for. The books mostly carry what the company paid for its assets, while buyers look at what it may earn. A company that has developed a valuable medicine, for example, has already expensed most of the research, so much of the medicine's value is not in its book value at all.
+
 <MultipleChoice id="MCQ-FAR-00474">
 
 At December 31, Year 2, Bear Co. reports total stockholders' equity of \$2,400,000. Its equity includes 5,000 shares of \$100 par, 6% cumulative preferred stock with a liquidation value of \$104 per share, on which one year of dividends is in arrears. Bear has issued 120,000 shares of common stock, of which 20,000 are held in treasury. What is Bear's book value per common share at December 31, Year 2?
@@ -1405,7 +1487,10 @@ When a parent consolidates a subsidiary that it does not wholly own, the portion
 | -------------------------------------- | ------------------------------------------------------- |
 | Common stock issuance                  | Credit par to Common Stock, excess to APIC; issue costs reduce APIC |
 | Noncash issuance                       | Property exchanges: fair value of stock or property, whichever is more readily determinable; nonemployee goods or services (share-based payments): grant-date fair value of equity issued |
+| Stock rights and warrants              | Rights issued for free: memo only; warrants issued for value: credit APIC when issued |
+| Converting preferred to common         | Move the preferred stock's **carrying amount**; no gain or loss |
 | Mandatorily redeemable preferred stock | Classify as a **liability**; dividends are interest expense |
+| Preferred redeemable by the holder     | **Temporary equity** for SEC registrants, stockholders' equity for others; dividends reduce retained earnings |
 | Cumulative preferred arrears           | Disclose in notes; not a liability until declared       |
 | Treasury stock (cost method)           | Record at reacquisition cost; shortfalls on reissue hit APIC (Treasury Stock), then retained earnings |
 | Treasury stock (par value method)      | Record at par; remove original APIC at purchase; excess over original issue price reduces APIC (Treasury Stock) first, then retained earnings |
@@ -1414,6 +1499,7 @@ When a parent consolidates a subsidiary that it does not wholly own, the portion
 | Stock split                            | Memo entry only; par value decreases, shares increase   |
 | Property dividend                      | Remeasure to **fair value**; recognize gain or loss     |
 | Prior period adjustment                | Adjust beginning retained earnings, net of tax          |
+| Book value per share                   | (Total equity - preferred at call or liquidation value, with arrears) ÷ common shares **outstanding** |
 | Noncontrolling interest                | Report in equity, separate from parent's equity         |
 
 ## Review Questions {/* #review-questions */}

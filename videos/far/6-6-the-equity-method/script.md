@@ -36,12 +36,12 @@ logo coca-cola
 stack max=2031 Its share of their profits, in income
 - @i1 green 2031 __@i1c* $2.0 billion__
 stack max=2031 Dividends that they paid it
-- @i2 gray 993 __@i2c $1.0 billion__
+- @i2 gray 993 __@i2c $1.0 billion__ ;; @i4! __@i4b=yellow Not the income__
 text @i3 "... our Company's __@i3b=line proportionate share__ of // the net income or loss of these companies."
 small All of its equity method companies, rounded, from its Form 10-K for 2025
 ```
 
-Sometimes a company owns a piece of another one that's [ti1] big enough to have a say, but too small to control it. [h1] That's usually [h1b] 20% to 50% of the voting stock. [h2] Then it uses [h2b] the equity method. Its share of the other company's profit is its own income, [h3] even if it [h3b] never gets the cash. [coke] Coca-Cola does this with [ti2] some of the companies that bottle its drinks. [c1] It owns [c1b] 28% of one, [c2] [c2b] 22% of another, [c3] and [c3b] 18% of a third. [inc] In 2025, [i1] its share of the profits, from every company like this, was [i1c] $2 billion. [i2] They paid it only [i2c] $1 billion of dividends. [i3] Coca-Cola says that its net income includes [ti3] its [i3b] proportionate share of theirs. So the dividends aren't the income. [title] In this video, we'll see [say] when a company has a say, and [core] run one account for a year. Then we'll look at [excess] a price above book value, [loss] losses, and [adj] three things that change your share. We'll finish with [change] buying and selling shares, and [versus] fair value.
+Sometimes a company owns a piece of another one that's [ti1] big enough to have a say, but too small to control it. [h1] That's usually [h1b] 20% to 50% of the voting stock. [h2] Then it uses [h2b] the equity method. Its share of the other company's profit is its own income, [h3] even if it [h3b] never gets the cash. [coke] Coca-Cola does this with [ti2] some of the companies that bottle its drinks. [c1] It owns [c1b] 28% of one, [c2] [c2b] 22% of another, [c3] and [c3b] 18% of a third. [inc] In 2025, [i1] its share of the profits, from every company like this, was [i1c] $2 billion. [i2] They paid it only [i2c] $1 billion of dividends. [i3] In its own words, Coca-Cola's net income includes [ti3] its [i3b] proportionate share of theirs. That means a share that matches how much it owns. [i4] The dividends [i4b] aren't the income. [title] In this video, we'll see [say] when a company has a say, and [core] run one account for a year. Then we'll look at [excess] a price above book value, [loss] losses, and [adj] three things that change your share. We'll finish with [change] buying and selling shares, and [versus] fair value.
 
 ## When does a company have a say? (say)
 
@@ -104,7 +104,9 @@ journal January 1, Year 1
 journal December 31, Year 1
 - @j3 Dr __@j3b Investment in Sloth Security__ | 60,000
 - @j4 Cr __@j4b* Equity in earnings of investee__ | 60,000
-text @j5 The investee is __@j5b the company that it owns part of__
+list plain
+- @j6! Its share is 30% of $200,000, or __@j6b $60,000__
+- @j5 The investee is __@j5b the company that it owns part of__
 --- @e2
 # Then it pays __@ti3 $50,000 of dividends__
 journal December 31, Year 1
@@ -126,7 +128,7 @@ table Net income, Year 1 | Right | Wrong
 - @m3 (total) Income from the investment | ((@m3b $60,000)) | $75,000
 ```
 
-Think of this as [ti1] a savings account. [b1] When it earns interest, that's [b1b] your income, and the balance goes up. [b2] When you take cash out, that's [b2b] not income. It was yours already, so the balance just goes down. [e0] Panda starts the account [ti5] at the price that it paid. [j1] Debit [j1b] the investment for $600,000, [j2] and credit [j2b] cash. [e1] In Year 1, Sloth [ti2] earns $200,000, and Panda's 30% is $60,000. [j3] Debit [j3b] the investment, [j4] and credit [j4b] equity in earnings of investee. [j5] The investee is just [j5b] the company that you own part of. So that's the interest. [e2] Then Sloth pays [ti3] $50,000 of dividends, and Panda gets $15,000. [d1] Debit [d1b] cash, [d2] and credit [d2b] the investment. [d3] It's [d3b] not income, because it's Panda's own profit being paid out. [tac] So here's [ti4] the account. [t1] $600,000, [t2] plus $60,000, [t3] less $15,000, [t4] is [t4b] $645,000, and that's the number on the balance sheet. [mis] On the exam, here's [ti6] the trap to watch for. [m1] Net income has $60,000, Panda's share of the profit. [m2] If you add [m2b] the dividends, too, you get $75,000, and you've counted the same profit twice. [m3] The answer is just [m3b] $60,000.
+Think of this as [ti1] a savings account. [b1] When it earns interest, that's [b1b] your income, and the balance goes up. [b2] When you take cash out, that's [b2b] not income. It was yours already, so the balance just goes down. [e0] Panda starts the account [ti5] at the price that it paid. [j1] Debit [j1b] the investment for $600,000, [j2] and credit [j2b] cash. [e1] In Year 1, Sloth [ti2] earns $200,000, [j6] and Panda's 30% of that is [j6b] $60,000. [j3] Debit [j3b] the investment, [j4] and credit [j4b] equity in earnings of investee. [j5] The investee is just [j5b] the company that you own part of. So that's the interest. [e2] Then Sloth pays [ti3] $50,000 of dividends, and Panda gets $15,000. [d1] Debit [d1b] cash, [d2] and credit [d2b] the investment. [d3] It's [d3b] not income, because it's Panda's own profit being paid out. [tac] So here's [ti4] the account. [t1] $600,000, [t2] plus $60,000, [t3] less $15,000, [t4] is [t4b] $645,000, and that's the number on the balance sheet. [mis] On the exam, here's [ti6] the trap to watch for. [m1] Net income has $60,000, Panda's share of the profit. [m2] If you add [m2b] the dividends, too, you get $75,000, and you've counted the same profit twice. [m3] The answer is just [m3b] $60,000.
 
 ## What did the extra money buy? (excess)
 
@@ -140,7 +142,7 @@ stack max=600000 $600,000 for 30% of Sloth Security
 [left 32]
 image layer-cake 1:1 w=400
 [right]
-table Panda Industries' price | $600,000
+table Panda Industries' price | ((@y0=black $600,000))
 - @y1 Book value | __@y1b $450,000__
 - @y2 Building, 30% of $200,000 | __@y2b* 60,000__
 - @y3 Goodwill, the rest | __@y3b* 90,000__
@@ -170,7 +172,7 @@ table Year 1 | Income | Investment
 text @l4 Forget it, and both are __@l4b=yellow* $6,000 too high__
 ```
 
-Now look at that price again. Sloth's books say that [x1] it's worth [x1b] $1,500,000, and Panda's 30% of that is only [x2] $450,000. [x3] But it paid $600,000, and that's [ti1] [x3b] $150,000 extra. Why would it do that? [lay] Look at what's [ti5] inside the price. [y1] There's [y1b] the book value. [y2] Then, Sloth's building is worth $200,000 more than its books say, and 30% of that is [y2b] $60,000. [y3] The other [y3b] $90,000 is goodwill. [y4] Panda doesn't record these by themselves. They all stay in [y4b] the one account. [wea] But some parts [ti2] wear out. [w1] A building does, over [w1b] its remaining life. [w2] Inventory goes to expense when it [w2b] is sold. [w3] Land [w3b] never wears out, [w4] and neither does [w4b] goodwill. [ent] The building has [ti3] 10 years left, so $60,000 is $6,000 a year. [k1] Debit [k1b] equity in earnings, because Panda's income is lower. [k2] Credit [k2b] the investment. [k3] Sloth doesn't record this, because [k3b] only Panda paid that extra price. [sta] So [ti4] both numbers go down. [l1] [l2] Take off the $6,000, [l3] and Panda's income is [l3b] $54,000, and the investment is [l3c] $639,000. [l4] If Panda forgets this entry, both numbers are [l4b] $6,000 too high.
+Now look at that price again. Sloth's books say that [x1] it's worth [x1b] $1,500,000, and Panda's 30% of that is only [x2] $450,000. [x3] But it paid $600,000, and that's [ti1] [x3b] $150,000 extra. Why would it do that? [lay] Look at what's [ti5] inside the price, [y0] all $600,000 of it. [y1] There's [y1b] the book value. [y2] Then, Sloth's building is worth $200,000 more than its books say, and 30% of that is [y2b] $60,000. [y3] The other [y3b] $90,000 is goodwill. [y4] Panda doesn't record these by themselves. They all stay in [y4b] the one account. [wea] But some parts [ti2] wear out. [w1] A building does, over [w1b] its remaining life. [w2] Inventory goes to expense when it [w2b] is sold. [w3] Land [w3b] never wears out, [w4] and neither does [w4b] goodwill. [ent] The building has [ti3] 10 years left, so $60,000 is $6,000 a year. [k1] Debit [k1b] equity in earnings, because Panda's income is lower. [k2] Credit [k2b] the investment. [k3] Sloth doesn't record this, because [k3b] only Panda paid that extra price. [sta] So [ti4] both numbers go down. [l1] [l2] Take off the $6,000, [l3] and Panda's income is [l3b] $54,000, and the investment is [l3c] $639,000. [l4] If Panda forgets this entry, both numbers are [l4b] $6,000 too high.
 
 ## When the other company loses money (loss)
 
@@ -215,10 +217,10 @@ table The preferred stock is | Declared | Not declared
 - @r2 Not cumulative | Take them off | __@r2b=yellow* Ignore them__
 --- @oci
 # A share of OCI __@ti2 stays in OCI__
-journal Sloth Security has $10,000 of OCI
+text Sloth Security has __@o0 $10,000__ of other comprehensive income (OCI)
+journal @o3 30% of it
 - @o1 Dr __@o1b Investment in Sloth Security__ | 3,000
 - @o2 Cr __@o2b* Share of investee's OCI__ | 3,000
-small OCI is other comprehensive income.
 --- @ie
 # Panda Industries __@ti3 sells it fences__
 [left 38]
@@ -236,7 +238,7 @@ journal December 31, Year 1
 text @n3 It comes back when Sloth Security __@n3b* sells the rest__
 ```
 
-Three things can change Panda's share. First, say that Sloth has [ti1] preferred stock, and it's cumulative. [f1] Start with $200,000 of net income. [f2] Take off [f2b] the preferred dividends, $20,000, because those stockholders come first. [f3] That leaves [f3b] $180,000, [f4] and 30% of it is [f4b] $54,000. [cum] But what if Sloth never [ti5] declared those dividends? [r1] If the stock is cumulative, you take them off [r1b] either way. [r2] If it isn't, and they weren't declared, [r2b] ignore them. [oci] Second, say that Sloth has $10,000 of OCI. [o1] Panda's 30% goes in [o1b] the investment, [o2] and in [o2b] its own OCI. [ti2] It stays out of net income. [ie] Third, Panda [ti3] sells Sloth some bamboo fences, for its customers. [m1] The profit is $40,000. [m2] But at year-end, a quarter of them are [m2b] still there, so $10,000 of that profit came from a company that Panda partly owns. [m3] Its 30% is [m3b] $3,000, [iej] and that part [ti4] has to wait. [n1] Debit [n1b] equity in earnings, [n2] and credit [n2b] the investment. [n3] Next year, when Sloth [n3b] sells the rest, turn the entry around. And if Sloth sells to Panda, the rule is the same.
+Three things can change Panda's share. First, say that Sloth has [ti1] preferred stock, and it's cumulative. [f1] Start with $200,000 of net income. [f2] Take off [f2b] the preferred dividends, $20,000, because those stockholders come first. [f3] That leaves [f3b] $180,000, [f4] and 30% of it is [f4b] $54,000. [cum] But what if Sloth never [ti5] declared those dividends? [r1] If the stock is cumulative, you take them off [r1b] either way. [r2] If it isn't, and they weren't declared, [r2b] ignore them. [oci] Second, say that Sloth has [o0] $10,000 of other comprehensive income, or OCI. [o3] Panda's 30% of that is $3,000. [o1] It goes in [o1b] the investment, like any other profit, [o2] but the credit goes in [o2b] Panda's own OCI. [ti2] So it stays out of net income. [ie] Third, Panda [ti3] sells Sloth some bamboo fences, for its customers. [m1] The profit is $40,000. [m2] But at year-end, a quarter of them are [m2b] still there, so $10,000 of that profit came from a company that Panda partly owns. [m3] Its 30% is [m3b] $3,000, [iej] and that part [ti4] has to wait. [n1] Debit [n1b] equity in earnings, [n2] and credit [n2b] the investment. [n3] Next year, when Sloth [n3b] sells the rest, turn the entry around. And if Sloth sells to Panda, the rule is the same.
 
 ## Buying more, or selling some (change)
 
@@ -260,9 +262,9 @@ text @q4 Earlier years __@q4b=yellow* are not changed__
 [left 32]
 image calendar 1:1 w=400
 [right]
-table It __@u0 sells a third__ on June 30 | Investment
+table It __@u0 sells a third__ for __@u0b $240,000__ | Investment
 - @u1 January 1 | $645,000
-- @u2 Its 30% of __@u2b* six months' profit__ | 30,000
+- @u2 30% of __@u2b* six months' profit__, $100,000 | 30,000
 - @u3 (total) June 30 | 675,000
 - @u4 A third of it | ((@u4b $225,000))
 --- @sen
@@ -278,7 +280,7 @@ fork
 - @e2 (end) The equity method goes on
 ```
 
-Stakes also change. Say that a company owns [a1] 15% of another, at a fair value of [a1b] $300,000. [a2] It pays [a2b] $200,000 for 10% more, and [ti1] now it has a say. [grw] The equity method starts [ti5] that day. [q1] Debit [q1b] the investment for $500,000. [q2] Credit [q2b] the old shares, at fair value, [q3] and credit [q3b] cash. [q4] Earlier years [q4b] aren't changed. [sel] Now go back to Panda, and leave the building out of it. [u1] It starts Year 2 with $645,000. On June 30, [u0] it sells a third of its shares for $240,000. [u2] First, it [ti2] brings the account up to date. Sloth earned $100,000 in [u2b] those six months, and paid no dividends, so add $30,000. [u3] That's $675,000, [u4] and a third of it is [u4b] $225,000. [sen] [v1] So debit [v1b] cash for $240,000, [v2] take [v2b] $225,000 off the account, [v3] and the [ti3] gain is [v3b] $15,000. [aft] What about [ti4] the shares it keeps? [e1] Panda still has [e1b] 20%, and it still has a say, [e2] so the equity method goes on. [e3] Without a say, the account would stop where it is, and those shares would go to fair value [e3b] from then on.
+Stakes also change. Say that a company owns [a1] 15% of another, at a fair value of [a1b] $300,000. [a2] It pays [a2b] $200,000 for 10% more, and [ti1] now it has a say. [grw] The equity method starts [ti5] that day. [q1] Debit [q1b] the investment for $500,000. [q2] Credit [q2b] the old shares for $300,000, their fair value, [q3] and credit [q3b] cash for the $200,000. [q4] Earlier years [q4b] aren't changed. In those years, the company didn't have a say yet. [sel] Now go back to Panda, and leave the building out of it. [u1] It starts Year 2 with $645,000. On June 30, [u0] it sells a third of its shares for [u0b] $240,000. [u2] First, it [ti2] brings the account up to date. Sloth earned $100,000 in [u2b] those six months, and paid no dividends, so add $30,000. [u3] That's $675,000, [u4] and a third of it is [u4b] $225,000. [sen] Now the entry is easy. [v1] Debit [v1b] cash for $240,000. [v2] Take [v2b] $225,000 off the account. [v3] The difference is the [ti3] gain, [v3b] $15,000, and it goes in net income. [aft] What about [ti4] the shares it keeps? [e1] Panda still has [e1b] 20%, and it still has a say, [e2] so the equity method goes on. [e3] Without a say, the account would stop where it is, and those shares would go to fair value [e3b] from then on.
 
 ## What about the stock's price? (versus)
 
@@ -304,7 +306,7 @@ table If the stake is worth $670,000 | Fair value | Equity method
 logo berkshire-hathaway
 table Equity method investments | Written down in 2025
 - @k1 Kraft Heinz | ((@k1b=black $5.0 billion))
-- @k2 Occidental | ((@k2b=black $5.7 billion))
+- @k2 Occidental Petroleum | ((@k2b=black $5.7 billion))
 text @k3 The drops were __@k3b* other than temporary__
 text @k4 Test the whole investment, __@k4b=yellow* not the goodwill__
 small Rounded, before tax, from Berkshire Hathaway's Form 10-K for 2025

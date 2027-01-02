@@ -425,6 +425,8 @@ In June 2026, Atlanta's city auditor [reported](https://www.atlaudit.org/uploads
 
 **Example:** Cub Entertainment's HR system sends hires, rate changes, and terminations to payroll electronically, and payroll staff have read-only access to the master file. Each quarter, an HR analyst compares the payroll register with HR's list of active employees and investigates every name that appears on one but not the other.
 
+That comparison has a blind spot: it is only as good as HR's own list. Say that a manager at Cub resigns on September 12, and nobody tells HR until October 10. At the end of September, the name is on the register and on HR's list too, so the two agree, and both are wrong. The manager's supervisor is the one who knows. A review by each department head of the names paid in the department would find it, as long as the reviews leave a record that the auditor can inspect.
+
 <MultipleChoice id="MCQ-AUD-00391">
 
 Human resources at Sloth Security recorded an employee's resignation in March, but the notice to the payroll department was lost, and the former employee kept receiving direct deposits through June. Which of the following controls would most directly have detected the problem?
@@ -484,6 +486,8 @@ Each function leaves a record, and the next one works from it. What could go wro
 <Picture name="check" />
 
 Where paychecks are still paper, one that nobody picks up goes to someone outside payroll, not back to the person who prepared it. An unclaimed check can be a sign of an employee who does not exist.
+
+A wrong department code needs a check of its own. It moves pay from one account to another, such as from inventory to selling expense, and leaves total payroll as it was. So comparing the total with the budget can never find it. Someone has to compare each code with the person's job.
 
 A count of names is a quick test of the whole run.
 
@@ -866,6 +870,7 @@ Property and equipment transactions are few but large, so the process relies les
 - **Fixed asset register.** A subledger lists each asset's cost, location, tag number, useful life, and accumulated depreciation, and is reconciled to the general ledger.
 - **Disposals.** Sales and retirements need written authorization, and a notice of each goes to accounting, which removes the asset from the register.
 - **Physical verification.** Periodically, someone independent of the people who use the assets compares the register with the assets on hand, in both directions.
+- **Segregation of duties.** The people who use the assets do not keep the register, and neither they nor the person who keeps it can approve a disposal alone. Someone who had a machine and its record could take the one and erase the other.
 
 The last control catches what the others miss. An asset scrapped or stolen without a disposal notice stays on the register and goes on being depreciated, a problem of **existence**. Tracing from the floor to the register finds assets that were bought but never recorded, often because their cost was expensed, a problem of **completeness**. The reconciliation of the register to the general ledger finds neither, because the register and the ledger still agree with each other.
 
@@ -916,6 +921,15 @@ Cr. Equipment[a] 60,000
 ```
 
 The register had agreed with the general ledger every month. Both carried the same three machines, and neither had the other two.
+
+A missing notice at the start of an asset's life costs depreciation. Panda also builds a conveyor for its own plant, at a cost of \$120,000, and expects to use it for 10 years, with no salvage value. It is ready for use on May 1, but accounting hears of it on November 1, so its cost waits in construction in progress for six months:
+
+- **Monthly depreciation:** \$120,000 / 120 months = \$1,000
+- **Depreciation missed:** 6 months × \$1,000 = **\$6,000**
+
+Depreciation expense is \$6,000 too low, and property is \$6,000 too high. The day the conveyor was ready is what counts, not the day accounting heard.
+
+Nobody can check what nobody counts. In 2008, the Government Accountability Office [counted the computer equipment](https://www.gao.gov/products/gao-08-727) at the headquarters of the Indian Health Service, a federal agency. Of the 3,155 items on the books in 2007, 1,140, or about 36%, were lost, stolen, or unaccounted for. Only a comparison of the list with what was there could show it.
 
 <MultipleChoice id="MCQ-AUD-01991">
 

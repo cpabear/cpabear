@@ -13,11 +13,11 @@ links: Modified Cash Basis: the chapter, practice questions, and a simulation
 ```screen
 # When does __@ti1 money count__?
 buckets h=240
-- @h1 ![cash-box] Cash basis
+- @h0 ![cash-box] Cash basis
   - @h1 Revenue when money __@h1b comes in__
   - @h2 Expense when money __@h2b goes out__
-- @h4 ![alarm-install] Accrual basis
-  - @h4 Revenue when the work __@h4b* is done__
+- @h4 ![alarm-install] __@h6 Accrual basis__
+  - @h3 Revenue when the work __@h4b* is done__
   - @h5 Expense when it __@h5b* is used up__
 --- @gv
 # The U.S. government __@ti2 reports both__
@@ -31,7 +31,7 @@ text @v3 The biggest difference is mostly benefits // __@v3b* promised but not p
 small U.S. Department of the Treasury, Financial // Report of the United States Government, // fiscal year 2025
 ```
 
-If a business keeps cash basis books, it only looks at [ti1] when money moves. [h1] Money [h1b] comes in, and that's revenue. [h2] Money [h2b] goes out, and that's an expense. It's simple, so a lot of small businesses do it. [h4] The accrual basis looks at the work instead. Revenue counts when [h4b] the work is done, [h5] and a cost counts when [h5b] it's used up. [gv] The two can be far apart, and the U.S. government [ti2] reports both. [v0] For the year that ended in September 2025, [v1] the budget deficit, which is mostly counted in cash, was [v1b] $1.78 trillion. [v2] Its accrual number for the same year was a net cost of [v2b] $2.09 trillion. [v3] The biggest difference is mostly [v3b] benefits that were promised, but not paid yet. [title] In this video, we'll take one small business and turn its cash numbers into accrual numbers. We'll look at [balances] what to ask for, and then fix [receivable writeoff unearned] its revenue, and [expenses goods] its costs. We'll do [shortcut] the whole thing again in one step. And we'll end with [truck equity] two places where people slip.
+There are two ways to count a year's profit: [h0] the cash basis, [h4] and the accrual basis. With the cash basis, a business only looks at [ti1] when money moves. [h1] Money [h1b] comes in, and that's revenue. [h2] Money [h2b] goes out, and that's an expense. It's simple, so a lot of small businesses do it. [h6] The accrual basis looks at the work instead. [h3] Revenue counts when [h4b] the work is done, [h5] and a cost counts when [h5b] it's used up. [gv] The two can be far apart, and the U.S. government [ti2] reports both. [v0] For the year that ended in September 2025, [v1] the budget deficit, which is mostly counted in cash, was [v1b] $1.78 trillion. [v2] Its accrual number for the same year was a net cost of [v2b] $2.09 trillion. [v3] The biggest difference is mostly [v3b] benefits that were promised, but not paid yet. [title] In this video, we'll take one small business and turn its cash numbers into accrual numbers. We'll look at [balances] what to ask for, and then fix [receivable writeoff unearned] its revenue, and [expenses goods] its costs. We'll do [shortcut] the whole thing again in one step. And we'll end with [truck equity] two places where people slip.
 
 ## What do you need to know? (balances)
 
@@ -55,14 +55,14 @@ cards h=230
 # The answer is in __@ti3 two balance sheets__
 table | __@b4 January 1__ | __@b5 December 31__
 - @b1 Accounts receivable | $40,000 | $55,000
-- @b1 Prepaid rent | 6,000 | 2,000
-- @b1 Inventory | 30,000 | 26,000
+- @b6 Prepaid rent | 6,000 | 2,000
+- @b7 Inventory | 30,000 | 26,000
 - @b2 Unearned revenue | 10,000 | 16,000
-- @b2 Wages payable | 9,000 | 14,000
-- @b2 Accounts payable | 12,000 | 20,000
+- @b8 Wages payable | 9,000 | 14,000
+- @b9 Accounts payable | 12,000 | 20,000
 ```
 
-This is Sloth Security. It [ti1] puts in alarms, and then it watches the buildings. [s1] In Year 2, it collected $300,000, [s2] and it paid out $188,000. [s3] So its own books show a profit of [s3b] $112,000. [s4] But it's asking for a loan, and the bank wants [s4b] accrual numbers. [tw] Why would those be different? Because cash can come [ti2] at the wrong time. [c1] Some of it comes [c1b] late, for work that was done last year. [c2] Some comes [c2b] early, for work that will be done next year. [c3] And some hasn't moved [c3b] yet, like bills that are waiting on the desk. [bs] To find all that, you need [ti3] two balance sheets: one from [b4] the first day of the year, and one from [b5] the last. [b1] These are the assets that aren't cash, [b2] and these are the liabilities. Each line will fix one number.
+This is Sloth Security. It [ti1] puts in alarms, and then it watches the buildings. [s1] In Year 2, it collected $300,000, [s2] and it paid out $188,000. [s3] So its own books show a profit of [s3b] $112,000. [s4] But it's asking for a loan, and the bank wants [s4b] accrual numbers. [tw] Why would those be different? Because cash can come [ti2] at the wrong time. [c1] Some of it comes [c1b] late, for work that was done last year. [c2] Some comes [c2b] early, for work that will be done next year. [c3] And some hasn't moved [c3b] yet, like bills that are waiting on the desk. [bs] To find all that, you need [ti3] two balance sheets: one from [b4] the first day of the year, and one from [b5] the last. First come the assets that aren't cash: [b1] what customers owe, [b6] the rent that's paid in advance, [b7] and the alarms on the shelf. Then the liabilities: [b2] work that's paid for, but not done yet, [b8] wages, [b9] and the suppliers' bills. Each line will fix one number.
 
 ## Revenue that is still owed (receivable)
 
@@ -108,7 +108,7 @@ list plain
 - @x9 The same account, but // __@x9b another number // is missing__
 ```
 
-Start with the alarms. In Year 2, customers paid [c9] $250,000 for them. [ti1] But which year were they for? [c0] The first $40,000 was [c0b] for alarms that went in last year. That's Year 1's revenue. [c5] So [c5b] $210,000 was for Year 2. [e0] [e1] But that's [ti4] not all of Year 2's work. [e2] On December 31, customers [e2b] still owed $55,000. So the revenue for the year is [rvb] $265,000. [ta] On the exam, a T account does this for you, because it makes you [ti2] solve for the missing number. [a1] Accounts receivable began at 40,000, [a2] and ended at 55,000. [a3] When customers paid, 250,000 came out. [a4] So what went in? Work backward. [w1] Take the 55,000 at the end, [w2] add the cash, [w3] and take off what was there at the start. [a5] That's 265,000. [ow] And if a question goes [ti3] the other way, nothing changes. Say that it gives you the revenue, and asks for the cash. [x5] Start at 40,000, [x6] add the 265,000 of revenue, [x7] and end at 55,000. [x8] So [x8b] 250,000 came out. [x9] It's the same account, [x9b] with another number missing.
+Start with the alarms. In Year 2, customers paid [c9] $250,000 for them. [ti1] But which year were they for? [c0] The first $40,000 was [c0b] for alarms that went in last year. That's Year 1's revenue. [c5] So [c5b] $210,000 was for Year 2. [e0] [e1] But that's [ti4] not all of Year 2's work. [e2] On December 31, customers [e2b] still owed $55,000. So the revenue for the year is [rvb] $265,000. [ta] A T account does this work for you, because you can [ti2] solve for the missing number. [a1] Accounts receivable began at 40,000, [a2] and ended at 55,000. [a3] When customers paid, 250,000 came out. [a4] So what went in? Work backward. [w1] Take the 55,000 at the end, [w2] add the cash, [w3] and take off what was there at the start. [a5] That's 265,000. [ow] And if a question goes [ti3] the other way, nothing changes. Say that it gives you the revenue, and asks for the cash. [x5] Start at 40,000, [x6] add the 265,000 of revenue, [x7] and end at 55,000. [x8] So [x8b] 250,000 came out. [x9] It's the same account, [x9b] with another number missing.
 
 ## A customer who never paid (writeoff)
 
@@ -141,7 +141,7 @@ table Credit losses |
 text @r1 And for revenue, use receivables // __@r1b* before the allowance__
 ```
 
-Now change one thing. Say that one customer [o6] closed its store, and [ti1] never paid [o7] the [o7b] $4,000 that it owed. [o8] Sloth [o8b] wrote that off. [o0] What does the T account do? [o1] The cash still comes out on the right. [o2] But [ti3] so does [o3] the write-off, because nobody owes that money anymore. [o4] Two amounts came out, so more had to go in: [o4b] $269,000. That makes sense. [o5] Sloth did the work, so [o5b] it earned the revenue. It just never got the cash. [tr] And be careful: that write-off [ti2] isn't the expense for the year. [r2] The expense is what was written off, [r3] plus any increase in the allowance. If that went [r3b] from $3,000 to $5,000, [r4] the expense is [r4b] $6,000. [r1] For revenue, use the receivables [r1b] before you take off the allowance.
+Now change one thing. Say that one customer [o6] closed its store, and [ti1] never paid [o7] the [o7b] $4,000 that it owed. [o8] Sloth [o8b] wrote that off. [o0] What does the T account do? [o1] The cash still comes out on the right. [o2] But [ti3] so does [o3] the write-off, because nobody owes that money anymore. [o4] Two amounts came out, so more had to go in: [o4b] $269,000. That makes sense. [o5] Sloth did the work, so [o5b] it earned the revenue. It just never got the cash. [tr] And be careful: that write-off [ti2] isn't the expense for the year. [r2] The expense is what was written off, [r3] plus any increase in the allowance, which is the part that Sloth doesn't expect to collect. If that went [r3b] from $3,000 to $5,000, [r4] the expense is [r4b] $6,000. [r1] For revenue, use the receivables [r1b] before you take off the allowance.
 
 ## Money for work not done yet (unearned)
 
@@ -258,6 +258,7 @@ statement Sloth Security ;; Income statement, Year 2 | Accrual
 - @n3 Wages | (89,000)
 - @n4 Rent | (28,000)
 - (total) @n5 Net income | ((@n5b $100,000))
+text @n6 The cash basis said __@n6b=yellow $112,000__
 --- @ru
 # The shortcut: __@ti2 look at the changes__
 buckets h=200
@@ -273,7 +274,7 @@ bridge h=430 max=140 $
 - @y0 (start) Cash // basis | 112
 - @y1 Customers // owe | +15
 - @y2 Prepaid // rent | -4
-- @y3 Alarms // left | -4
+- @y3 Alarms // in stock | -4
 - @y4 Paid in // advance | -6
 - @y5 Wages // owed | -5
 - @y6 Bills // owed | -8
@@ -289,7 +290,7 @@ list plain
 - @k7 Alarms are an expense when __@k7b sold__: // __@k7c=yellow* leave both alone__
 ```
 
-So here's the income statement that [ti1] the bank wanted. [n1] Revenue of $309,000. [n2] Take off the alarms, [n3] the wages, [n4] and the rent, [n5] and net income is [n5b] $100,000, not 112. [ru] If a question only wants net income, there's a shortcut. You don't need any T accounts. Just [ti2] look at how each balance changed. [x1] If an asset went up, [x1b] add the change, because you have more than your cash shows. [x2] If it went down, [x2b] subtract. [x3] If a liability went up, [x3b] subtract, because you owe more than your cash shows. [x4] If it went down, [x4b] add. [br] Try it, [ti3] line by line. [y0] Start with 112,000. [y1] Receivables went up by 15,000, so add. [y2] Prepaid rent went down by 4,000, [y3] and so did inventory, so subtract both. [y4] The liabilities all went up: 6,000, [y5] 5,000, [y6] and 8,000. [y7] And you land on [y7b] 100,000 again. [kw] One warning, though. Only fix [ti4] what the cash number got wrong. [k6] Sloth's books count alarms as an expense when they're [k6b] paid for, so [k6c] we fixed inventory and accounts payable. [k7] If its books already waited until the alarms were [k7b] sold, we'd [k7c] leave both of those alone.
+So here's the income statement that [ti1] the bank wanted. [n1] Revenue of $309,000. [n2] Take off the alarms, [n3] the wages, [n4] and the rent, [n5] and net income is [n5b] $100,000. [n6] The cash books said [n6b] $112,000. [ru] If a question only wants net income, there's a shortcut. You don't need any T accounts. Just [ti2] look at how each balance changed. [x1] If an asset went up, [x1b] add the change, because you have more than your cash shows. [x2] If it went down, [x2b] subtract. [x3] If a liability went up, [x3b] subtract, because you owe more than your cash shows. [x4] If it went down, [x4b] add. [br] Try it, [ti3] line by line. [y0] Start with 112,000. [y1] Receivables went up by 15,000, so add. [y2] Prepaid rent went down by 4,000, [y3] and so did inventory, so subtract both. [y4] The liabilities all went up: 6,000, [y5] 5,000, [y6] and 8,000. [y7] And you land on [y7b] 100,000 again. [kw] One warning, though. Only fix [ti4] what the cash number got wrong. [k6] Sloth's books count alarms as an expense when they're [k6b] paid for, so [k6c] we fixed inventory and accounts payable. [k7] If its books already waited until the alarms were [k7b] sold, we'd [k7c] leave both of those alone.
 
 ## Slip one: the truck (truck)
 
@@ -304,8 +305,8 @@ table A $30,000 truck, 5 years |
 --- @z0
 # So there are __@ti3 two more steps__
 stack max=30 The truck's price: $30,000
-- @z0 green 6 $6,000 ;; Used up in Year 2
-- @z0 gray 24 $24,000 ;; Still an asset
+- @z5 green 6 $6,000 ;; __@z5b Used up__ in Year 2
+- @z6 gray 24 $24,000 ;; __@z6b Still an asset__
 list numbers
 - @z3 Add back __@z3b* the whole price__
 - @z4 Subtract __@z4b* one year's depreciation__
@@ -320,7 +321,7 @@ bridge h=430 max=125 $
 small In thousands of dollars
 ```
 
-Now the first slip. What if Sloth [ti1] had also bought a truck on January 1, for $30,000 in cash? [z1] On a pure cash basis, the whole price is an expense [z1b] on the day it's paid. [z2] On the accrual basis, the truck is an asset. If it lasts five years, Year 2's expense is only [z2b] $6,000. [z0] So there are [ti3] two more steps. [z3] Add back [z3b] the whole price, [z4] and subtract [z4b] one year of depreciation. Many people do only one of them. [tb] With the truck, the cash profit would be [a6] $82,000. [a7] Add the 30, [a8] and take off the 6. [a9] Then [ti2] make the same changes as before, which came to minus 12. [a0] And now, net income is [a0b] $94,000.
+Now the first slip. What if Sloth [ti1] had also bought a truck on January 1, for $30,000 in cash? [z1] On a pure cash basis, the whole price is an expense [z1b] on the day it's paid. [z2] On the accrual basis, the truck is an asset. If it lasts five years, Year 2's expense is only [z2b] $6,000. [z0] Of that $30,000, [z5] $6,000 was [z5b] used up this year, [z6] and $24,000 is [z6b] still an asset. So there are [ti3] two more steps. [z3] Add back [z3b] the whole price, [z4] and subtract [z4b] one year of depreciation. Many people do only one of them. [tb] With the truck, the cash profit would be [a6] $82,000. [a7] Add the 30, [a8] and take off the 6. [a9] Then [ti2] make the same changes as before, which came to minus 12. [a0] And now, net income is [a0b] $94,000.
 
 ## Slip two: equity (equity)
 
@@ -338,17 +339,17 @@ table Equity, December 31 |
 - @e6 Less: the liabilities | (50,000)
 - (total) @e7 Accrual equity | ((@e7b $93,000))
 --- @e0
-# The wrong answer __@ti3=yellow is waiting for you__
-[left 38]
-image exam-desk 1:1 w=480
-[right]
-list plain
-- @e0 Cash basis equity: $60,000
-- @e1 Year 2's changes: __@e1b=yellow -$12,000__
-- @e2 You get __@e2b=yellow* $48,000__, and that is wrong
+# The changes __@ti3=yellow are not enough__
+table If you use Year 2's changes |
+- @e0 Cash basis equity | $60,000
+- @e1 The changes in Year 2 | (12,000)
+- (total) @e2 You get | ((@e2b=black $48,000))
+- @e3 What it leaves out: January 1 | __@e3b* 45,000__
+- (total) @e10 Accrual equity | ((@e10b $93,000))
+small @e3c $76,000 of other assets on January 1, less $31,000 of liabilities
 ```
 
-And the second slip is equity. [e8] Net income is about the whole year, so you use [e8b] what changed in the year. [e9] But equity is [ti2] about one day. So you use [e9b] everything that's there on that day. [eq] Leave out the truck, and say that Sloth has $60,000 in the bank on December 31. [e4] On a pure cash basis, that's all it has, so that's its equity. [e5] Now [ti1] add all of the other assets at the end of the year, $83,000. [e6] Subtract all of the liabilities, $50,000. [e7] That's [e7b] $93,000. [e0] What if you use the changes instead? [e1] They came to [e1b] minus 12,000, [e2] so you'd get [e2b] $48,000. That answer will probably be there, [ti3] waiting for you.
+And the second slip is equity. [e8] Net income is about the whole year, so you use [e8b] what changed in the year. [e9] But equity is [ti2] about one day. So you use [e9b] everything that's there on that day. [eq] Leave out the truck, and say that Sloth has $60,000 in the bank on December 31. [e4] On a pure cash basis, that's all it has, so that's its equity. [e5] Now [ti1] add all of the other assets at the end of the year, $83,000. [e6] Subtract all of the liabilities, $50,000. [e7] That's [e7b] $93,000. [e0] What if you use the changes instead? [e1] They came to minus 12,000, [e2] so you'd get [e2b] $48,000. But those changes [ti3] aren't enough, because they're only about Year 2. [e3] They leave out what was already there on January 1: [e3b] $45,000, [e3c] after the liabilities. [e10] Put that in, and you're back at [e10b] $93,000.
 
 ## The whole thing on one screen (recap)
 

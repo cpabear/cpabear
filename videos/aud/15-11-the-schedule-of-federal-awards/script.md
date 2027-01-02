@@ -5,338 +5,369 @@ subtitle: Whose spending counts, clusters, and a program-specific audit
 bear: high-five
 voice: Reece
 spoken: shine
-strip: Threshold | Subrecipient | SEFA | Clusters
-links: Uniform Guidance for Single Audits: the full chapter, practice questions, and a simulation
+links: Uniform Guidance for Single Audits: the chapter, practice questions, and a simulation
 ---
 
-## One schedule drives the whole audit (hook)
+## One list of federal money (hook)
 
 ```screen
-# Every single audit starts with __@ti1 one schedule__
+# All the federal money goes __@ti1 on one list__
 [left 38]
-image government 1:1 w=480
+image typing 1:1 w=480
 [right]
-big @sf Schedule of Expenditures // of Federal Awards (SEFA)
+big @sf Schedule of Expenditures // of Federal Awards (__@sf2* SEFA__)
 list plain
-- @tr Decides if a __@tr2* single audit__ // starts at $1,000,000
-- @gr Groups grants into __@gr2* clusters__ // to pick major programs
---- @qs
-# Three traps the exam tests __@ti2 most__
-cards h=200
-- @q1 ![assets] __@q1b* What counts__ ;; Loans, food, unspent // grants, vendor fees
-- @q2 ![handshake] __@q2b* Whose spending__ ;; Subrecipient vs. // contractor rules
-- @q3 ![class-supplies] __@q3b* One program__ ;; When one program // skips a single audit
---- @who
-# Who follows the __@ti3 Uniform Guidance__?
-[left 38]
-image yellow-book-four-pillars 1:1 w=460
-[right]
-big @ug Non-federal entities
-list
-- (v@w1) @w1 __@w1b* Governments, tribes, // universities, nonprofits__
-- (x@w2) @w2 __@w2b=yellow* For-profit companies__ // __@w2c=yellow are never covered__
---- @below
-# Below $1,000,000? __@ti4 Keep records__
-[left 38]
-image filing-cabinet 1:1 w=460
-[right]
-big @rc Exempt from single audit
-list ticks
-- @rc1 No single audit required // for that fiscal year
-- @rc2 Keep records available for // __@rc3* GAO__ and federal agencies
+- @aw __@aw2 Federal awards__: grants, loans, // and other help from the government
+- @ex __@ex2* Expenditures__: what was __@ex3 spent__
+--- @why
+# Three things __@ti2 depend on this list__
+cards h=210
+- @y1 ![search] __@y1b* Is an audit needed?__ ;; A single audit covers // all the federal money
+- @y2 ![checklist] __@y2b* What gets tested?__ ;; The auditor picks // programs from the list
+- @y3 ![report] __@y3b* Is the list right?__ ;; The auditor gives // an opinion on it
 ```
 
-Every single audit under the Office of Management and Budget's Uniform Guidance starts with [ti1] one schedule: [sf] the Schedule of Expenditures of Federal Awards, or SEFA. [tr] Its total decides whether an entity needs a [tr2] single audit at $1,000,000. [gr] And how it [gr2] groups grants into clusters controls which programs get audited. [qs] Three questions trip candidates up [ti2] most often. [q1] First, [q1b] which items count toward $1,000,000, including donated food and loans? [q2] Second, [q2b] whose spending counts when money goes to a subrecipient or a contractor? [q3] Third, when can an auditee with [q3b] one program pick a program-specific audit? [who] First, check who follows [ti3] the Uniform Guidance. [ug] [w1] It covers [w1b] governments, tribes, universities, and nonprofits. [w2] [w2b] For-profit companies [w2c] are never covered, even on $5,000,000 federal contracts. [below] Below $1,000,000? [ti4] Keep records. [rc] You are exempt for that year, [rc1] with no single audit required, [rc2] yet must keep records open for federal agencies and the Government Accountability Office, or [rc3] GAO. [title] In this video, we'll compute [thresh] Bruin Community Foundation's threshold total, split [subcon] Panda County's subrecipient and contractor payments, build [sefa] the federal awards schedule and its opinion, test [clust] Bruin University's clusters, and run the gates for [progspec] a program-specific audit.
+Cities, schools, and nonprofits all spend federal money. When one of them spends a lot, [ti1] it puts all of that money on one list. [sf] The list is called the schedule of expenditures of federal awards, [sf2] or SEFA. [aw] A federal award is [aw2] a grant, a loan, or other help from the federal government. [ex] And expenditures means [ex2] what was [ex3] spent. [why] Why does it matter? Three things [ti2] depend on this list. [y1] It shows [y1b] if you need a single audit, which is one audit that covers all of your federal money. [y2] It shows the auditor [y2b] which programs to test. [y3] And the auditor gives [y3b] an opinion on the list itself. [title] In this video, we'll make the list for one county. We'll look at [spent] what counts as spent, [loans] an old loan, and [passed] work that somebody else does. Then we'll [build] fill in the schedule, [clust] group some programs, and hear [opin] the auditor's opinion. Last, there's [one] a smaller audit, for a group with one program.
 
-## What counts toward $1,000,000? (thresh)
+## What counts as spent? (spent)
 
 ```screen
-strip 1
-# Only federal awards __@ti1 expended__ count
+# Does __@ti1 Panda County__ need a single audit?
 [left 38]
-image foundation-grant 1:1 w=460
+image whole-city-model 1:1 w=480
 [right]
-big @br Bruin Community Foundation
+big @li The line: __@li2* $1,000,000__ // of federal money spent in a year
 list plain
-- @aw Awarded but unspent: // __@aw2=yellow does not count__
-- @th Current Uniform Guidance // threshold: __@th2* $1,000,000__
-text @old Old guides show $750,000; // __@old2* use $1,000,000__
---- @items
-# Four items that __@ti2 clearly count__
-table Year 1 federal activity | Amount | Counts?
-- @i1 Direct federal grants expended | $380,000 | @i1b __@i1b Yes__
-- @i2 State pass-through grant expended | 270,000 | @i2b __@i2b Yes__
-- @i3 Donated food (fair market value) | 140,000 | @i3b __@i3b Yes__
-- @i4 New federal loans made in Year 1 | 110,000 | @i4b __@i4b Yes__
---- @loan0
-# Tricky item one: __@ti5 earlier federal loans__
+- @ru It runs __@ru2 schools__, __@ru3 a clinic__, and __@ru4 job training__
+--- @job
+# Look for the money __@ti2 that was spent__
+stack max=700000 The job training grant: __@jo1 $700,000__ awarded
+- @jo2 green 400000 __@jo2b $400,000__ ;; Spent: it counts
+- @jo3 (hatch) 300000 __@jo3b $300,000__ ;; Not spent yet
+text @jo4 The rest counts __@jo4b in the year it is spent__
+--- @meal
+# Money and food for __@ti3 school meals__
+buckets h=210
+- @me1 ![public-school] Cash, through the state
+  - @me2 The county spent __@me2b $250,000__
+  - @me3 It is __@me3b* still federal money__
+- @me4 ![donated-food] Food from the government
+  - @me5 The county used __@me5b $50,000__ of it
+  - @me6 Worth its __@me6b* fair market value__ // when it arrived
+--- @no
+# These two __@ti4=yellow do not count__
+buckets h=210
+- @no1 ![hospital] $120,000 from Medicare
+  - @no2 It pays the clinic // __@no2b for treating patients__
+  - @no3 That is __@no3b=yellow not a federal award__
+- @no4 ![class-supplies] $80,000 from the next county
+  - @no5 Panda County __@no5b trains its staff__
+  - @no6 That is __@no6b=yellow just a sale__
+--- @far
+# So far, the county is __@ti5 under the line__
+stack max=1000000 Spent so far: __@fa3 $700,000__
+- @fa1 green 400000 __@fa1b $400,000__ ;; Job training
+- @fa2 green 300000 __@fa2b $300,000__ ;; School meals, with the food
+- (hatch) 300000 $300,000 ;; Left to the line
+```
+
+[ti1] This is Panda County. [ru] It runs [ru2] schools, [ru3] a clinic, and [ru4] a job training program, all with some federal money. Does it need a single audit? It does [li] if it spent [li2] $1 million or more of federal money during the year. [job] So look for the money [ti2] that was spent. [jo1] The county was awarded a grant of $700,000 for job training. [jo2] This year, it spent [jo2b] $400,000 of that, so $400,000 counts. [jo3] The other [jo3b] $300,000 isn't spent yet. [jo4] It'll count [jo4b] in the year when the county spends it. [meal] Next, [ti3] the school meals. [me1] The state sent the county some federal cash for meals, [me2] and the county spent [me2b] $250,000. [me3] It's [me3b] still federal money, so it counts. [me4] The government also sends schools some food. [me5] The county used [me5b] $50,000 of that food. No cash moved, but it counts, too. [me6] You value it at [me6b] fair market value, on the day it arrived. [no] Now, two amounts that [ti4] don't count. [no1] The clinic got $120,000 from Medicare. [no2] Medicare is paying [no2b] for the treatment of patients, [no3] so it's [no3b] not a federal award. [no4] And the next county paid Panda County $80,000, out of its own federal grant, [no5] because Panda County [no5b] trained its staff. [no6] For Panda County, that's [no6b] just a sale. [far] So where are we? [fa1] Job training is [fa1b] $400,000, [fa2] and school meals are [fa2b] $300,000. [fa3] That's $700,000, [ti5] and it's under the line.
+
+## A loan from years ago (loans)
+
+```screen
+# Federal loans have __@ti1 a rule of their own__
 [left 38]
-image assets 1:1 w=460
+image loan 1:1 w=440
 [right]
-big @j1 Beginning loan balance: ((@j1a $250,000))
+big @lo1 Count the __@lo1b* new loans__ of this year
+big @lo2 Then add the __@lo2b* old loans__
 list plain
-- @j1b Earlier loans that still carry // __@j1c* continuing compliance__ rules
-- @j1d Counts toward threshold: __@j1e* Yes__
---- @no0
-# Two items that __@ti3=yellow do not count__
-table Excluded Year 1 item | Amount | Why excluded
-- @j2 Unspent grant awarded late | $600,000 | __@j2b=yellow* Not expended__ yet
-- @j3 Vendor fees under county grant | 190,000 | __@j3b=yellow* Contractor sale__, not award
+- @lo3 But only if they still have // __@lo3b rules to follow__, besides paying them back
+- @lo4 Until one is paid back, the government // __@lo4b can lose the money__
+--- @cl
+# The county borrowed __@ti2 to build its clinic__
+[left 36]
+image hospital 1:1 w=440
+[right]
+eq @cl1 $260,000 | @cl3 + $90,000 | @cl4 = ((@cl4+0.3 $350,000))
+list plain
+- @cl1 Still owed on January 1: __@cl1b $260,000__
+- @cl2 It must still __@cl2b run the building as a clinic__
+- @cl3 New this year: __@cl3b $90,000__
 --- @sum
-# The prior loan balance __@ti4 crosses $1,000,000__
-bridge h=340 $
-- @s1 (start) Grants, food, // and new loans | 900000
-- @s2 Prior loans with // compliance rules | +250000
-- @s3 (total) Total expended | 1150000
---- @req0
-strip done 1 @d1 $1,150,000 expended
-# Result for __@ti6 Bruin Community Foundation__
-[left 38]
-image report 1:1 w=460
-[right]
-big @d1 Single audit required
-list ticks
-- @d1a Expended: ((@d1c $1,150,000)) // (over $1,000,000)
-- @d1b Prior compliance loans pushed // the total __@d1d* past the line__
+# Panda County __@ti3 does need a single audit__
+bridge h=420 $
+- @su1 (start) Job // training | 400000
+- @su2 School // meals | +300000
+- @su3 New loan | +90000
+- @su4 Old loan | +260000
+- @su5 (total) Spent | ((@su5b 1050000))
+--- @mi
+# What if you __@ti4=yellow forget the old loan__?
+stack max=1250000 The right total
+- @mi1 green 1050000 __@mi1b $1,050,000__ ;; A single audit
+- (mark) 1000000 The line
+stack max=1250000 Without the old loan
+- @mi2 gray 790000 __@mi2b=yellow $790,000__ ;; It looks like no audit
+- @mi2 (hatch) 260000 $260,000
+- (mark) 1000000 The line
 ```
 
-Start with [br] Bruin Community Foundation, a nonprofit in Year 1. [ti1] The trigger is federal awards expended during the fiscal year, never amounts awarded or received. [aw] Unspent grant awards [aw2] do not count. [th] Under the current Uniform Guidance, the threshold is [th2] $1,000,000. [old] Older guides show $750,000, so [old2] use $1,000,000. [items] First, check [ti2] four items that count. [i1] Direct federal grants expended of $380,000: [i1b] yes. [i2] A state pass-through grant expended for $270,000: [i2b] yes. [i3] Federal food commodities at fair market value when received, $140,000: [i3b] yes. [i4] New federal loans made in Year 1 of $110,000: [i4b] yes. [loan0] Now watch [ti5] earlier federal loans. [j1] Bruin has a [j1a] $250,000 beginning balance of prior loans [j1b] that still carry [j1c] continuing compliance requirements. [j1d] Do they count? [j1e] Yes! [no0] Now check [ti3] two items that do not count. [j2] An unspent $600,000 grant awarded late in Year 1 is [j2b] not expended. [j3] Fees of $190,000 earned as a training vendor under a county grant are a [j3b] contractor sale, not a federal award. [sum] Watch the bridge [ti4] cross $1,000,000. [s1] Grants, food, and new loans total $900,000, still under the line. [s2] Adding $250,000 of prior compliance loans [s3] brings total expenditures to $1,150,000. [req0] So the result for [ti6] Bruin is clear: [d1] a single audit is required, [d1a] at [d1c] $1,150,000 expended, [d1b] because prior compliance loans pushed it [d1d] past the line.
+But the county also has federal loans, and loans have [ti1] a rule of their own. [lo1] You count [lo1b] the new loans of this year. [lo2] And you add [lo2b] the old ones, [lo3] if they still have [lo3b] rules to follow, besides paying them back. Why count an old loan again? [lo4] Because until it's paid back, the government [lo4b] can still lose that money. [cl] Here's the loan. The county borrowed [ti2] to build its clinic. [cl1] On January 1, it still owed [cl1b] $260,000 from earlier years. [cl2] And there's still a rule to follow. It has to [cl2b] run the building as a clinic. So the old $260,000 counts. [cl3] This year, it borrowed [cl3b] another $90,000. [cl4] That makes $350,000. [sum] Now add it all up. [su1] Job training, $400,000. [su2] School meals, $300,000. [su3] The new loan, $90,000. [su4] And the old loan, $260,000. [su5] That's [su5b] $1,050,000, so [ti3] the county does need a single audit. [mi] Look at what that old loan did. [mi1] With it, you have [mi1b] $1,050,000. [mi2] If you [ti4] forget it, you have [mi2b] $790,000, and you'd think that there's no audit at all.
 
-## Subrecipients and contractors (subcon)
+## When somebody else does the work (passed)
 
 ```screen
-strip 2
-# Substance decides: __@ti1 subrecipient or contractor__?
+# The county __@ti1 paid others__ to help
+table The job training grant | Spent
+- @pa1 The county's own staff | $100,000
+- @pa2 Cub Works, a nonprofit | ((@pa2b=black 250,000))
+- @pa3 Polar Inc., a software company | ((@pa3b=black 50,000))
+- @pa4 (total) Panda County counts __@pa4b* all of it__ | ((@pa4c $400,000))
+text @pa5 Does it count for __@pa5b the ones who got it__, too?
+--- @cub
+# Cub Works does __@ti2 part of the county's job__
 [left 38]
-image handshake 1:1 w=460
+image tutoring 1:1 w=460
 [right]
-big @sb Pass-through entity decides
+big @cu0 It is a __@cu1* subrecipient__
 list plain
-- @f1 __@f1b* Substance__ over agreement label
-- @f2 __@f2b No single clue__ settles it
-- @f3 One entity can be a __@f3b subrecipient__ // here and a __@f3c contractor__ elsewhere
---- @tbl1
-# First two clues that __@ti2 separate them__
-table Subrecipient | Contractor
-- @t1 Decides __@t1b* eligibility__ | Sells in __@t1c normal business__
-- @t2 Measured by __@t2b program goals__ | Sells to __@t2c many buyers__
---- @tbl2
-# Next two clues that __@ti6 separate them__
-table Subrecipient | Contractor
-- @t3 Makes __@t3b* program decisions__ | Works in __@t3c competitive market__
-- @t4 Follows __@t4b program rules__ | Ancillary; __@t4c no program rules__
---- @sub1
-# Follow __@ti3 Panda County's__ grant: Bruin
-[left 38]
-image workshop 1:1 w=460
-[right]
-big @b1 Bruin Community Foundation
-list ticks
-- @b1a Receives __@b1b $520,000__ to pick // trainees and design courses
-- @b1c Verdict: __@b1d* Subrecipient__ // (counts __@b1e* $520,000__)
---- @sub2
-# Next payment under __@ti7 the same grant__
+- @cu2 It decides __@cu2b who gets the training__
+- @cu3 It is judged by __@cu3b the program's goals__
+- @cu4 It follows __@cu4b the grant's rules__
+text @cu5 The $250,000 is __@cu5b* federal money to it, too__
+--- @pol
+# Polar Inc. just makes __@ti3 a sale__
 [left 38]
 image software-box 1:1 w=460
 [right]
-big @b2 Polar Tech Inc.
+big @po0 It is a __@po1* contractor__
 list plain
-- @b2a Receives __@b2b $160,000__ for software // sold to many counties
-- @b2c Verdict: __@b2d* Contractor__ // (counts __@b2e=yellow* $0__)
---- @both
-# Now check __@ti4 Panda County's own__ total
-table Panda County Year 1 grant | Amount | Counts?
-- @c1 County staff running program | $420,000 | @c1b Yes
-- @c2 To subrecipient (Bruin) | 520,000 | @c2b __@c2b* Yes__
-- @c3 To contractor (Polar Tech Inc.) | 160,000 | @c3b __@c3b* Yes__
-- @c4 Unspent grant cash | 500,000 | @c4b __@c4b=yellow No__
---- @side
-strip done 2 @d2 Pass-through counts both
-# Who counts __@ti5 how much__?
-cards h=190
-- @sd1 ![government] Panda County ;; __@sd1b* Pass-through__ counts // __@sd1c* both: $1,100,000__
-- @sd2 ![workshop] __@sd2b Bruin Foundation__ ;; Subrecipient counts // __@sd2c* $520,000__
-- @sd3 ![software-box] __@sd3b Polar Tech Inc.__ ;; Contractor counts // __@sd3c=yellow* $0__
+- @po2 This is __@po2b its normal business__
+- @po3 It sells __@po3b to many customers__
+- @po4 It has __@po4b competitors__
+text @po5 The $50,000 is __@po5b=yellow not federal money to it__
+--- @who
+# __@ti4 Who decides__ which one it is?
+[left 38]
+image handshake 1:1 w=480
+[right]
+big @wh1 The county does
+list plain
+- @wh2 It passes the money on, so it is // __@wh2b* the pass-through entity__
+- @wh3 It looks at __@wh3b* what really happens__, // and not at the contract's title
+- @wh4 __@wh4b=yellow No single clue__ decides it
 ```
 
-When a government passes grant money to another group, it is a federal award to that group only if it is a [ti1] subrecipient, not a contractor. [sb] The pass-through entity judges this: [f1] [f1b] substance beats contract labels, [f2] [f2b] no single clue settles it, [f3] and one group can be a [f3b] subrecipient on one grant and a [f3c] contractor on another. [tbl1] Check the first two clues that [ti2] separate them. [t1] A subrecipient decides [t1b] eligibility, while a contractor sells in [t1c] normal business. [t2] A subrecipient is measured by [t2b] program goals, while a contractor sells to [t2c] many buyers. [tbl2] Now check the next two clues that [ti6] separate them. [t3] A subrecipient makes [t3b] program decisions, while a contractor works in a [t3c] competitive market. [t4] A subrecipient follows [t4b] program compliance rules, while a contractor supplies ancillary goods with [t4c] no program rules. [sub1] Apply that to [ti3] Panda County's $1,600,000 job-training grant. [b1] Bruin Community Foundation [b1a] gets [b1b] $520,000 to pick trainees and design courses: [b1c] a [b1d] subrecipient counting [b1e] $520,000 toward its own threshold. [sub2] Next under [ti7] the same grant, [b2] Polar Tech Inc. [b2a] gets [b2b] $160,000 for off-the-shelf software sold to many counties: [b2c] a [b2d] contractor counting [b2e] zero. [both] Now check [ti4] Panda County's side. [c1] County staff salaries of $420,000: [c1b] yes. [c2] The $520,000 to Bruin: [c2b] yes. [c3] The $160,000 to Polar Tech Inc.: [c3b] yes! [c4] The $500,000 still unspent: [c4b] no. [side] Lock in [ti5] both sides. [sd1] Panda County is the [sd1b] pass-through and counts [sd1c] both payments, $1,100,000 total; [sd2] [sd2b] Bruin counts [sd2c] $520,000; [sd3] [sd3b] Polar Tech Inc. counts [sd3c] zero. [d2] Pass-through entities always count both.
+For job training, the county [ti1] paid others to help. [pa1] It spent $100,000 on its own staff. [pa2] It paid [pa2b] $250,000 to Cub Works, a nonprofit. [pa3] And it paid [pa3b] $50,000 to Polar Inc., for software. [pa4] The county counts [pa4b] all of it, [pa4c] $400,000, because paying somebody else is spending, too. [pa5] But does it count for [pa5b] the ones who got it, too? That depends on what they do. [cub] Cub Works does [ti2] part of the county's job. [cu2] It decides [cu2b] who gets the training. [cu3] It's judged by [cu3b] the program's goals, such as how many people find work. [cu4] And it follows [cu4b] the grant's rules. [cu0] So it's called [cu1] a subrecipient. [cu5] When it spends this $250,000, that's [cu5b] federal money on its own list, too. [pol] Polar Inc. just makes [ti3] a sale. [po2] Selling software is [po2b] its normal business. [po3] It sells the same thing [po3b] to many customers, [po4] and it has [po4b] competitors. [po0] So it's [po1] a contractor, [po5] and the $50,000 is [po5b] not federal money on its side. [who] So [ti4] who decides which one it is? [wh1] The county does. [wh2] It passes the money on, so it's called [wh2b] the pass-through entity. [wh3] It looks at [wh3b] what really happens, and not at the contract's title. [wh4] And [wh4b] no single clue decides it.
 
-## Building and auditing the SEFA (sefa)
+## Filling in the schedule (build)
 
 ```screen
-strip 3
-# __@ti1 The auditee__ prepares the SEFA
+# The county __@ti1 makes the list__, not the auditor
+statement Panda County ;; Schedule of Expenditures of Federal Awards, Year 1 | Number | Spent
+- @bu1 (label) __@bu1b Department of Agriculture__
+- @bu2 > __@bu2b Passed through the state__, award 4471 | |
+- @bu3 >> School breakfasts | 10.553 | ((@bu3b=black $70,000))
+- @bu4 >> School lunches, with the food | 10.555 | 230,000
+- @bu5 > Clinic loans | 10.766 | 350,000
+- @bu6 (label) __@bu6b Department of Labor__
+- @bu7 > Job training | 17.274 | 400,000
+- @bu8 (double) __@bu8b=arrow Total__ | | ((@bu8c $1,050,000))
+--- @num
+# Every program has __@ti2 a number__
 [left 38]
-image typing 1:1 w=460
+image checklist 1:1 w=440
 [right]
-big @pr First three required items
-list ticks
-- @p1 Programs by federal agency with // __@p1b* Assistance Listing Number__ (old CFDA)
-- @p2 Pass-through entity // __@p2b name and award number__
-- @p3 Total federal awards // __@p3b expended__ per program
---- @p4b
-# The other __@ti2 three SEFA items__
-[left 64]
-doc Schedule of Federal Awards ;; Panda County, Year 1
-- @d1 Assistance Listing 17.258 | $1,100,000
-- @d2 To subrecipients | __@d2b* $520,000__
-- @d3 Loan balances | __@d3b* Year-end note__
-- @d4 Indirect rate: __@d4b* 15% de minimis__
+big @nu1 Its __@nu1b* Assistance Listing number__
+list plain
+- @nu2 Older books call it the __@nu2b CFDA number__
+- @nu3 The first two digits // stand for __@nu3b the agency__: __@nu3c 10__ is Agriculture
+--- @sub
+# One more column: __@ti3 money passed on__
+table Program | Spent | To subrecipients
+- @sb1 Job training | $400,000 | ((@sb1b $250,000))
+list plain
+- @sb2 Cub Works goes __@sb2b* in this column__
+- @sb3 Polar Inc. __@sb3b=yellow does not__, because it is a contractor
+--- @note
+# Under the schedule, there are __@ti4 notes__
+[left 36]
+image notes 1:1 w=440
 [right]
-note @dm De minimis rate ;; __@dm2* 15%__ under current // rules (was 10%)
---- @lndf
-# Watch the __@ti4 two loan balances__
-buckets h=160
-- @ln1 ![assets] __@ln1b* Threshold test ($1,000,000)__
-  - New Year 1 loans
-  - Plus __@ln1c* beginning balance__ // with continuing compliance
-- @ln2 ![notes] __@ln2b* SEFA footnote disclosure__
-  - Loan and guarantee balances // __@ln2c* outstanding at year-end__
---- @opn
-# How the auditor reports on __@ti3 the SEFA__
+list plain
+- @nt1 Which __@nt1b accounting policies__ the county used
+- @nt2 What it __@nt2b* still owes__ on loans at year-end
+- @nt3 If it uses the __@nt3b* 15% rate__ for indirect costs
+--- @bal
+# One loan, __@ti5=yellow two balances__
+timeline 0..12 pad=60
+- @ba1 0 w=420 January 1 ;; $260,000 owed
+- @ba2 12 w=420 December 31 ;; $330,000 owed
+- @ba3 span green 0..12 Borrowed $90,000, paid back $20,000
+buckets
+- @bb1 In the total
+  - @bb1b The balance __@bb1c* at the start__, // plus the new loan
+- @bb2 In the notes
+  - @bb2b The balance __@bb2c* at the end__
+--- @ind
+# What is __@ti6 the 15% rate__?
 [left 38]
-image report 1:1 w=460
+image bills 1:1 w=440
 [right]
-big @au Audited by Bruin Partners LLP
-list ticks
-- @a1 Express an // __@a1b* "in relation to" opinion__
-- @a2 Fairly stated in relation to // __@a2b* financial statements as a whole__
-- @a3 Same supplementary-information // approach under __@a3b AICPA GAAS__
---- @nop
-strip done 3 @dn3 "In relation to" opinion
-# Three wrong exam answers on __@ti5=yellow SEFA reporting__
-list x
-- @a4 Stand-alone opinion at __@a4b=yellow lower materiality__
-- @a5 __@a5b=yellow Negative assurance__ (review wording)
-- @a6 __@a6b=yellow No report__ because management prepared it
-text @dn3 SEFA gets an __@dn3b* "in relation to" opinion__
+big @in1 For __@in1b indirect costs__
+list plain
+- @in2 Rent, power, and office staff // __@in2b help every program__
+- @in3 With no rate agreed with the government, // you can charge up to __@in3b* 15%__
+- @in4 This is the __@in4b* de minimis__ rate // (it was __@in4c=yellow 10%__ before)
 ```
 
-Who prepares the SEFA? [ti1] Always the auditee, never the auditor. [pr] Learn its six required items, three at a time. [p1] First, each program grouped by federal agency with its [p1b] Assistance Listing Number, formerly the {CFDA|C F D A} number. [p2] Second, for pass-through awards, the pass-through entity's [p2b] name and award number. [p3] Third, total federal awards [p3b] expended per program. [p4b] Look at [ti2] the other three on Panda County's SEFA. [d1] Under Assistance Listing 17.258, [d2] fourth, show amounts [d2b] passed through to subrecipients, here $520,000. [d3] Fifth, disclose loan balances [d3b] outstanding at year-end. [d4] Sixth, note significant accounting policies and whether the auditee elected the [d4b] 15% de minimis indirect cost rate, [dm] for eligible entities without a negotiated rate, [dm2] raised from 10%. [lndf] Don't blur [ti4] the two loan figures. [ln1] [ln1b] The $1,000,000 threshold counts new loans plus the [ln1c] beginning balance of prior compliance loans. [ln2] [ln2b] The SEFA notes report loan balances [ln2c] outstanding at year-end. [opn] Next, how does [au] Bruin Partners {LLP|L L P} report on [ti3] the SEFA? [a1] We give an [a1b] "in relation to" opinion: [a2] fairly stated in relation to the [a2b] financial statements as a whole, [a3] following supplementary-information rules under [a3b] AICPA GAAS. [nop] Reject [ti5] three classic traps: [a4] it is not a stand-alone opinion at [a4b] lower materiality, [a5] not [a5b] negative assurance, [a6] and never [a6b] no report just because management prepared it. [dn3] Always an [dn3b] "in relation to" opinion.
+Now let's fill in the schedule. [ti1] The county makes it, and never the auditor. It goes agency by agency. [bu1] First comes [bu1b] the Department of Agriculture. [bu2] The money for meals [bu2b] came through the state, so the schedule names the state, and gives the state's number for the award. [bu3] Breakfasts, [bu3b] $70,000. [bu4] Lunches, $230,000, with the food in it. [bu5] Then the clinic loans, $350,000. [bu6] Next is [bu6b] the Department of Labor, [bu7] with $400,000 of job training. [bu8] And [bu8b] the total is [bu8c] $1,050,000. [num] See the numbers in the middle? Every program has [ti2] one. [nu1] It's called [nu1b] the Assistance Listing number, [nu2] and older books call it [nu2b] the {CFDA|C F D A} number. [nu3] The first two digits stand for [nu3b] the agency, so [nu3c] 10 is Agriculture. [sub] The schedule needs one more column, for [ti3] money that's passed on. [sb1] Of the $400,000, [sb1b] $250,000 went to subrecipients. [sb2] That's Cub Works, so it goes [sb2b] in this column. [sb3] Polar Inc. [sb3b] doesn't, because it's a contractor. [note] Under the schedule, there are [ti4] notes. [nt1] They say which [nt1b] accounting policies the county used. [nt2] They say what it [nt2b] still owes on its loans at the end of the year. [nt3] And they say if it uses [nt3b] the 15% rate for indirect costs. [bal] Be careful with the loans, because there are [ti5] two balances. [ba1] On January 1, the county owed $260,000. [ba3] During the year, it borrowed $90,000, and paid back $20,000. [ba2] So on December 31, it owed $330,000. [bb1] [bb1b] The total uses the balance [bb1c] at the start, plus the new loan. [bb2] [bb2b] The notes show the balance [bb2c] at the end. [ind] And what's [ti6] the 15% rate? [in1] It's for [in1b] indirect costs. [in2] Think of rent, power, and office staff, which [in2b] help every program a little. [in3] If a group has no rate of its own, agreed with the government, it can charge a flat rate, [in3b] up to 15%. [in4] That's called [in4b] the de minimis rate, and it was [in4c] 10% before.
 
-## Clusters count as one program (clust)
+## Programs that count as one (clust)
 
 ```screen
-strip 4
-# Three kinds of __@ti1 program clusters__
-cards h=190
-- @k1 ![funded-research-lab] __@k1b* R&D cluster__ ;; Research grants // __@k1c across agencies__
-- @k2 ![student] __@k2b* SFA cluster__ ;; Student financial aid // programs grouped
-- @k3 ![government] __@k3b* Other clusters__ ;; Named by __@k3c OMB__ // or __@k3d state-designated__
---- @tier
-# Find Bruin University's __@ti2 Type A line__
+# Breakfasts and lunches are __@ti1 a cluster__
+text @ch4 A cluster is a group of programs that __@ch4b* share the same rules__
+table In the schedule | Spent
+- @ch1 School breakfasts | $70,000
+- @ch2 School lunches | 230,000
+- @ch3 (total) __@ch5b The whole cluster__ | ((@ch3b $300,000))
+--- @kin
+# There are __@ti2 three kinds__ of cluster
+cards h=210
+- @ki1 ![lab] __@ki1b* Research and // development__ ;; From every agency
+- @ki2 ![student] __@ki2b* Student financial aid__ ;; Grants and loans // for students
+- @ki3 ![public-school] __@ki3b* Other clusters__ ;; Named by __@ki4 the government__, // or by __@ki5 a state__
+--- @tes
+# A cluster counts __@ti3* as one program__
 [left 38]
-image university 1:1 w=460
+image funded-research-lab 1:1 w=470
 [right]
-big @bu Bruin University: $12,000,000
+big Koala University's research
 list plain
-- @tr1 Total tier: // __@tr1b $1,000,000 to $34,000,000__
-- @tr2 Type A threshold: // __@tr2b* $1,000,000__
---- @col
-# Add up the cluster __@ti6 before__ the Type A test
-columns h=300 $
-- @c1 gray Aid 1 | 650000
-- @c2 gray Aid 2 | 500000
-- @c3 gray Aid 3 | 350000
-- @c4 green SFA cluster | 1500000
-text @cl Alone: __@cl2 Type B__ each. Together: __@cl3* one Type A program__
---- @uni
-# Count __@ti3 Type A programs__ for Bruin University
-table Type A programs ($1,000,000 line) | Expended | Class
-- @u1 R&D cluster (15 grants, 4 agencies) | $5,400,000 | @u1b __@u1b* Type A (1)__
-- @u2 SFA cluster (3 student aid grants) | 1,500,000 | @u2b __@u2b* Type A (2)__
-- @u3 Teacher training grant | 1,800,000 | @u3b __@u3b* Type A (3)__
---- @unb
-# Now check Bruin University's __@ti4 Type B programs__
-table Type B programs ($1,000,000 line) | Expended | Class
-- @u4 Library services grant | $900,000 | @u4b __@u4b=yellow* Type B__ (under $1M)
-- @u5 Twelve small grants (under $300k) | 2,400,000 | @u5b Type B
---- @clsum
-strip done 4 @d4 Cluster = one program
-# One cluster equals __@ti5 one major program__
-[left 38]
-image funded-research-lab 1:1 w=460
+- @te1 __@te1b 15 grants__, from __@te1c 4 agencies__
+- @te2 The biggest one is __@te2b $500,000__
+- @te3 All together, they are __@te3b $5,400,000__
+--- @lin
+# Add up the cluster __@ti4* first__, and then compare
+[left 50]
+columns h=380 $
+- @ln1 The biggest // grant | ((@ln1b=black 500000))
+- @ln2 green The whole // cluster | ((@ln2b 5400000))
 [right]
-big @d4 Total Type A programs: three
-list ticks
-- @d4a Add cluster grants before // testing the __@d4b* Type A line__
-- @d4c If selected as major, audit the // cluster as __@d4d* one major program__
+big @ln0 The Type A line: __@ln0b $1,000,000__
+list plain
+- @ln5 One grant is __@ln5b=yellow under it__
+- @ln6 The cluster is far over it: // __@ln3* one Type A program__
+- @ln4 If it is picked, it is __@ln4b tested as one__
 ```
 
-Some federal programs share compliance rules so closely that the Uniform Guidance groups them into a [ti1] cluster of programs. There are three kinds. [k1] First, the [k1b] Research and Development, or R&D, cluster: all R&D grants form one cluster even [k1c] across federal agencies. [k2] Second, the [k2b] Student Financial Assistance, or {SFA|S F A}, cluster. [k3] Third, [k3b] other clusters named by the Office of Management and Budget, or [k3c] OMB, in the Compliance Supplement or [k3d] designated by a state. [tier] Before testing clusters, find [ti2] Bruin University's Type A line. [bu] It spends $12,000,000 total, [tr1] inside the [tr1b] $1,000,000 to $34,000,000 tier, [tr2] setting its Type A threshold at [tr2b] $1,000,000. [col] Now [ti6] add up the cluster before testing Type A. [c1] Its three student aid grants spend $650,000, [c2] $500,000, [c3] and $350,000. [cl] Alone, each is [cl2] Type B. [c4] Added together as the {SFA|S F A} cluster, they hit $1,500,000, creating [cl3] one Type A program. [uni] Count [ti3] Bruin University's Type A programs. [u1] The R&D cluster of 15 grants from 4 agencies totals $5,400,000: [u1b] Type A number one, even though no single grant exceeds $550,000. [u2] The {SFA|S F A} cluster totals $1,500,000: [u2b] Type A number two. [u3] The teacher training grant is $1,800,000: [u3b] Type A number three. [unb] Check the [ti4] Type B programs. [u4] The $900,000 library grant is [u4b] Type B under the $1,000,000 line, trapping anyone thinking of $750,000. [u5] And twelve small grants totaling $2,400,000 are [u5b] Type B. [clsum] So [d4] Bruin University has three Type A programs: [d4a] sum each cluster before checking the [d4b] Type A line, [d4c] and remember [ti5] a selected cluster is audited as [d4d] one major program.
+Breakfasts and lunches are [ti1] a cluster. [ch4] That's a group of programs that [ch4b] share the same rules. The schedule lists each one, [ch1] $70,000 [ch2] and $230,000, [ch3] and then gives [ch5b] one total for the cluster, [ch3b] $300,000. [kin] There are [ti2] three kinds. [ki1] [ki1b] Research and development is one cluster, even when the grants come from different agencies. [ki2] [ki2b] Student financial aid is another. [ki3] And there are [ki3b] other clusters, such as school meals. [ki4] The government names those in its guide for auditors, [ki5] or a state does. [tes] Why does this matter? When the auditor picks programs to test, a cluster counts [ti3] as one program. Take Koala University. [te1] It has [te1b] 15 research grants, from [te1c] 4 agencies. [te2] The biggest one is [te2b] $500,000. [te3] All together, they come to [te3b] $5.4 million. [lin] A big program is called Type A, [ln0] and here, the line for that is [ln0b] $1 million. [ln1] Even the biggest grant, at [ln1b] $500,000, [ln5] is [ln5b] under it. But you add up the cluster [ti4] first. [ln2] [ln2b] $5.4 million [ln6] is far over the line, so research is [ln3] one Type A program. [ln4] And if it's picked, it's [ln4b] tested as one.
 
-## Program-specific audits (progspec)
+## What the auditor says about it (opin)
 
 ```screen
-strip off
-# Can an auditee skip a __@ti0 full single audit__?
+# The auditor __@ti1 checks the list__
 [left 38]
-image three-gates 1:1 w=460
+image audit 1:1 w=480
 [right]
-big @ps0 Program-specific audit
 list plain
-- @ps1 Narrower option at or // above __@ps1b $1,000,000__
-- @ps2 Allowed only after passing // __@ps2b* three strict gates__
---- @gates
-# When is a __@ti1 program-specific audit__ allowed?
+- @op1 Does it agree with __@op1b the accounting records__?
+- @op2 Is __@op2b anything missing__, // like an old loan?
+--- @wor
+# Then the auditor __@ti2 gives an opinion__
+[left 36]
+image report 1:1 w=420
+[right]
+text The schedule is...
+big @wo1 __@wo1b* fairly stated, // in all material respects,__
+big @wo2 __@wo2b* in relation to the // financial statements as a whole__
+--- @mea
+# What does __@ti3 "in relation to"__ mean?
+table The auditor's work on the list | Yes or no
+- @ma1 The same materiality as the financial statements | __@ma1b* Yes__
+- @ma2 A smaller materiality, just for the list | __@ma2b=yellow No__
+- @ma3 Only "not aware of any problem," as in a review | __@ma3b=yellow No__
+--- @sta
+# Sometimes this opinion is __@ti4=yellow not possible__
+[left 38]
+image adverse-vs-disclaimer-twin 1:1 w=480
+[right]
+big The opinion on the financial statements is
+list plain
+- @st1 __@st1b=yellow* Adverse__ (they are wrong), or
+- @st2 __@st2b=yellow* A disclaimer__ (no opinion at all)
+text @st3 Then there is __@st3b nothing good to compare with__
+```
+
+So the county has made the list. Now [ti1] the auditor checks it. [op1] Does it agree with [op1b] the accounting records? [op2] And is [op2b] anything missing, like an old loan? [wor] Then the auditor [ti2] gives an opinion. The schedule is [wo1] [wo1b] fairly stated, in all material respects, [wo2] [wo2b] in relation to the financial statements as a whole. [mea] What does [ti3] "in relation to" mean? [ma1] The auditor uses [ma1b] the same materiality as for the financial statements. [ma2] So [ma2b] there's no smaller amount, just for the list. [ma3] It isn't a review, either, where you'd only say that you're [ma3b] not aware of any problem. [sta] And sometimes, it's [ti4] not possible. [st1] What if the opinion on the financial statements is [st1b] adverse, because they're wrong, [st2] or [st2b] a disclaimer, which is no opinion at all? [st3] Then there's [st3b] nothing good to compare the list with.
+
+## A smaller audit for one program (one)
+
+```screen
+# A museum spends $1,200,000 __@ti1 from one grant__
+[left 38]
+image museum-banner 1:1 w=460
+[right]
+big @on0 Kodiak Children's Museum
+list plain
+- @on1 It is __@on1b over $1,000,000__, // so it needs an audit
+- @on2 But it can choose __@on2b* a program-specific audit__
+--- @gat
+# It needs __@ti2 two yeses__
 fork
-- @f1 Expended under __@f1b only one federal program__? | @f1n No > __@f1x=yellow Must do single audit__
-- @f2 Rules leave out a __@f2b required FS audit__? | @f2n No > __@f2x=yellow Must do single audit__
-- @f3 If R&D: __@f3a same agency__ + __@f3b* advance approval__? | @f3n No > __@f3x=yellow Must do single audit__
-- @f4 (end) __@f4b* Eligible__ for a program-specific audit
---- @chk1
-# Test two nonprofits spending __@ti2 $1,300,000__
-buckets h=170
-- @t1 ![class-supplies] __@t1b* Eligible (YES)__
-  - Panda Health Foundation
-  - 1 federal grant, // no FS audit required
-- @t2 ![signing-no] __@t2b=yellow* Not eligible (NO)__
-  - Adds $50,000 from a // __@t2c=yellow second federal program__
-  - Must have a single audit
---- @chk2
-# Two more requests that __@ti4=yellow fail__
-table Entity ($1,300,000 expended) | Result
-- @t3 One grant whose statute requires an FS audit | @t3b __@t3b=yellow* Single audit required__
-- @t4 R&D grants from 3 agencies, no advance approval | @t4b __@t4b=yellow* Single audit required__
-note @rdn R&D requires __@rdn2* same agency__ (and pass-through) // plus __@rdn3* advance approval__
---- @skip
-# What a program-specific audit __@ti3 skips__
+- @ga1 Is all of the money from __@ga1b* one program__? ;; A cluster is one program | @ga1n No > A single audit
+- @ga2 Is it free of any rule that requires // __@ga2b* an audit of its financial statements__? | @ga2n No > A single audit
+- @ga3 (end) It can choose a program-specific audit
+--- @chg
+# Change __@ti3 one fact__, and ask again
 [left 38]
-image class-supplies 1:1 w=460
+image museum-cafe 1:1 w=440
 [right]
-list x
-- @v1 Auditing the entity's // __@v1b complete financial statements__
-- @v2 Running the four-step // __@v2b major program selection__
---- @cov
-# What a program-specific audit __@ti5 reports on__
+big @cg1 It gets __@cg1b $30,000__ // from a __@cg1c second program__
+list plain
+- @cg2 Now it has two programs
+- @cg3 So it needs __@cg3b=yellow* a single audit__
+--- @res
+# For research, the test is __@ti4 stricter__
 [left 38]
-image report 1:1 w=460
+image lab 1:1 w=440
 [right]
-big @v3 Strictly that one program
-list ticks
-- @v3a Program's financial statements // (__@v3b* at minimum, expenditure schedule__)
-- @v3c __@v3d* Internal control__ over the program
-- @v3e __@v3f* Compliance__ with program rules
+list numbers
+- @rs1 All of the awards come from __@rs1b* the same agency__
+- @rs2 That agency __@rs2b* says yes in advance__
+--- @wha
+# What does the auditor __@ti5 look at__?
+buckets h=190
+- @wa1 ![museum-banner] The whole museum
+  - @wa2 __@wa2b=yellow No audit__ of all its statements
+  - @wa3 No programs to pick
+- @wa4 ![coins] The one program
+  - @wa5 A list of __@wa5b what it spent__
+  - @wa6 Its __@wa6b controls__
+  - @wa7 Did it __@wa7b follow the rules__?
 ```
 
-Finally, suppose an auditee asks to skip a [ti0] full single audit. [ps0] A program-specific audit is [ps1] a narrower option at or above [ps1b] $1,000,000, [ps2] allowed only after passing [ps2b] three strict gates. [gates] [ti1] Walk through those gates. [f1] First, does it expend federal awards under [f1b] only one federal program? [f1n] No means [f1x] single audit. [f2] Second, do program statutes and terms leave out a [f2b] required financial statement audit? [f2n] If required, [f2x] single audit. [f3] Third, R&D is stricter: awards must come from the [f3a] same agency, or same pass-through, with [f3b] advance approval. [f3n] Otherwise, [f3x] single audit. [f4] Pass all gates and it is [f4b] eligible. [chk1] Test two nonprofits spending [ti2] $1,300,000. [t1] Panda Health Foundation spends it all under one grant requiring no financial statement audit: [t1b] eligible! [t2] Add $50,000 from a [t2c] second federal program: [t2b] not eligible, single audit required. [chk2] Check two more that [ti4] fail. [t3] One grant whose statute requires a financial statement audit: [t3b] single audit required. [t4] R&D grants from three agencies with no advance approval: [t4b] single audit required. [rdn] R&D demands [rdn2] the same agency plus [rdn3] advance approval. [skip] Notice what a program-specific audit [ti3] skips: [v1] auditing the entity's [v1b] complete financial statements [v2] and [v2b] major program selection. [cov] Instead, it [ti5] reports strictly on [v3] that one program: [v3a] program financial statements, [v3b] at minimum an expenditure schedule, [v3c] [v3d] internal control, [v3e] and [v3f] compliance with program rules.
+Last, there's a smaller audit. [on0] Kodiak Children's Museum spent $1.2 million of federal money, all [ti1] from one grant. [on1] That's [on1b] over $1 million, so it needs an audit. [on2] But it can choose [on2b] a program-specific audit, which looks at that one program. [gat] It needs [ti2] two yeses. [ga1] Is all of the money from [ga1b] one program? For this test, a cluster is one program. [ga1n] If the answer is no, it's a single audit. [ga2] And is the museum free of any rule, in the law or in the grant, that requires [ga2b] an audit of its financial statements? [ga2n] If there is such a rule, it's a single audit, too. [ga3] With two yeses, the museum can choose. [chg] Now change [ti3] one fact. [cg1] The museum also spends [cg1b] $30,000 from a [cg1c] second program. [cg2] Now it has two, [cg3] so it needs [cg3b] a single audit. [res] For research, the test is [ti4] stricter. [rs1] All of the awards have to come from [rs1b] the same agency, [rs2] and that agency has to [rs2b] say yes in advance. [wha] So what does the auditor [ti5] look at? [wa1] [wa2] There's [wa2b] no audit of the whole museum's statements, [wa3] and there are no programs to pick. [wa4] The auditor reports on the one program: [wa5] [wa5b] what it spent, [wa6] its [wa6b] controls, [wa7] and if it [wa7b] followed the rules.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-strip off
 # The schedule of federal awards
 recap
-- @r1 :gauge: $1,000,000 trigger | __@r1b* Expended__ grants, food, __@r1c new + prior loans__
-- @r2 :ban: Excluded items | Unspent grants, __@r2b=yellow* vendor fees__, for-profits
-- @r3 :split: Subrecipient | __@r3b* Subrecipient counts__; county counts __@r3c* both__
-- @r4 :file-check: SEFA & opinion | __@r4b* Auditee prepares__ (__@r4d 15%__); __@r4c* "in relation to"__
-- @r5 :boxes: Clusters | R&D, SFA, others: each is __@r5b* one program__
-- @r6 :target: Program-specific | __@r6b* One program__, no FS audit; __@r6c R&D approval__
+- @r1 :coins: What counts | @r1b Money __@r1c* spent__, with food and loans
+- @r2 :hand-coins: An old loan | @r2b Counts if it __@r2c* still has rules__
+- @r3 :split: Somebody you pay | @r3b A __@r3c* subrecipient__ counts it, too
+- @r4 :list-checks: The schedule | @r4b The __@r4c* county__ makes it
+- @r5 :boxes: A cluster | @r5b Counts as __@r5c* one program__
+- @r6 :scale: The auditor's opinion | @r6b __@r6c* In relation to__ the statements
+- @r7 :target: Only one program | @r7b Maybe __@r7c* a smaller audit__
 ```
 
-Lock in these six rules. [r1] The $1,000,000 trigger counts [r1b] expended grants and fair value food, [r1c] plus new loans and prior compliance loan balances. [r2] Unspent grants, [r2b] contractor vendor fees, and for-profit companies do not count. [r3] A [r3b] subrecipient counts its share, a contractor counts zero, and the pass-through entity counts [r3c] both. [r4] The [r4b] auditee prepares the SEFA with Assistance Listing Numbers, subrecipients, year-end loans, and the [r4d] 15% de minimis note, while the auditor gives an [r4c] "in relation to" opinion. [r5] R&D across agencies, {SFA|S F A}, and other clusters each count as [r5b] one program. [r6] And a program-specific audit requires [r6b] one program with no required financial statement audit, plus same agency and [r6c] advance approval for R&D.
+Here's the whole thing. [r1] [r1b] You count money that was [r1c] spent, and food and loans count, too. [r2] An old loan [r2b] counts if it [r2c] still has rules to follow. [r3] When you pay somebody else, you count it, [r3b] and [r3c] a subrecipient counts it, too. [r4] The schedule [r4b] is made by [r4c] the county, and never by the auditor. [r5] A cluster [r5b] counts as [r5c] one program. [r6] The auditor's opinion [r6b] is [r6c] in relation to the financial statements as a whole. [r7] And with only one program, [r7b] you may be able to choose [r7c] a smaller audit.
 
 ## Where to go next (outro)
 
-[links] Getting the federal awards schedule total, subrecipients, and clusters right sets up every single audit calculation that follows. [next] In the next video, we move to attestation reports and write the exact report on a forecast, a projection, or pro forma financial statements.
+[links] So before you ask what an auditor should test, ask what was spent, and who spent it. [next] In the next video, we'll leave public money, and write reports on numbers that haven't happened yet.

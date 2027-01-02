@@ -11,12 +11,19 @@ links: Risk and Control Matrices: the chapter, practice questions, and simulatio
 ## Two papers about one company (hook)
 
 ```screen
-# On the exam, you may get __@ti1 two papers__
+# From __@ti0 an order__ to __@ti0b the cash__
+cards h=220
+- @s1 ![typing] __@s1 An order__ // comes in
+- @s2 ![delivery-truck] The company // __@s2 ships it__
+- @s3 ![invoice] It __@s3 sends a bill__
+- @s4 ![cash] And the customer // __@s4* pays__
+--- @pp
+# We have __@ti1 two papers__ about it
 buckets h=200
 - @pa ![notes] The client's own story
-  - @pa+1.2 How it sells, bills, // and __@pa2 gets paid__
-- @pb ![audit] The auditors' notes
-  - @pb+0.8 What they saw when they // __@pb2 followed one sale__
+  - @pa+1.2 How it __@pa2 says__ // that it all works
+- @pb ![audit] Our notes
+  - @pb+0.8 What we saw when we // __@pb2 followed one sale__
 --- @two
 # You need __@ti2 two answers__ about each control
 cards h=230
@@ -24,7 +31,7 @@ cards h=230
 - @q2 ![open-gate] __@q2+0.6* Is it in use__?
 ```
 
-On the exam, you may get [ti1] two papers about the same company. [pa] One is the client's own story: how it sells, sends its bills, and [pa2] gets paid. That whole process is called order to cash. [pb] The other is the auditors' notes, from the day they [pb2] followed one sale all the way through. [two] And for each control, you need [ti2] two answers. [q1] Would it work, if everybody did what it says? [q2] And is it really in use? [title] In this video, we'll meet [seven] a company with seven controls. We'll go through [computer] the two that the system does, [credit] the credit check, [credits] what the clerks can do, [report] a report that nobody reads, and [lasttwo] the last two. Then we'll turn [sideways] our answers into a plan, and ask [size] how bad it could get.
+Order to cash is everything that a company does from [ti0] the moment a customer orders something until [ti0b] the money comes in. [s1] An order comes in. [s2] The company ships it, [s3] sends a bill, [s4] and gets paid. When you audit that process, [pp] you have [ti1] two papers about it. [pa] One is the client's own story, of how it [pa2] says that it all works. [pb] The other is your own notes, from the day that you [pb2] followed one sale all the way through. [two] And for each control, you need [ti2] two answers. [q1] Would it work, if everybody did what it says? [q2] And is it really in use? [title] In this video, we'll meet [seven] a company with seven controls. We'll go through [computer] the two that the system does, [credit] the credit check, [credits] what the clerks can do, [report] a report that nobody reads, and [lasttwo] the last two. Then we'll turn [sideways] our answers into a plan, and ask [size] how bad it could get.
 
 ## Meet Bear Co. (seven)
 
@@ -50,7 +57,7 @@ table tight | What could go wrong? | What's supposed to stop it?
 - @c7 7 | A wrong entry, __@c7+0.6 by hand__ | The controller approves it
 ```
 
-Our company is Bear Co. You may know it from the video on walkthroughs. It makes tents and sleeping bags, and it sells them [ti1] to about 600 stores. [y1] They all buy on credit. [y2] From January through October, it sold $66 million. [y3] It's a private company, and we're its auditors. [y4] Materiality is $400,000. Its process has seven controls, for [all] seven things [ti2] that could go wrong. [c1] We bill the wrong price. [c2] We sell to a store that can't pay. [c3] A clerk gives a credit that nobody approved. [c4] We send a bill, and nothing shipped. [c5] Or it shipped, and we never sent a bill. [c6] The customers' accounts don't agree with the ledger. [c7] And somebody makes a wrong entry by hand.
+Our company is Bear Co. It makes tents and sleeping bags, and it sells them [ti1] to about 600 stores. [y1] They all buy on credit. [y2] From January through October, it sold $66 million. [y3] It's a private company, and we're its auditors. [y4] Materiality is $400,000. Its process has seven controls, for [all] seven things [ti2] that could go wrong. [c1] It bills the wrong price. The system is supposed to stop that. [c2] It sells to a store that can't pay. For that, there's a credit check. [c3] A clerk gives a credit that nobody approved. There are rules for the clerks. [c4] It sends a bill, and nothing shipped. The system bills only what shipped. [c5] Or it shipped, and nobody sent a bill. For that, a person reads a report. [c6] The customers' accounts don't agree with the ledger. Somebody checks them every month. [c7] And somebody makes a wrong entry by hand. The controller has to approve it.
 
 ## The two that the system does (computer)
 
@@ -85,6 +92,7 @@ table One sale | Sleeping bags
 - @d2 Shipped | __@d2 190__
 - @d3 Billed | ((@d3 190))
 text @d4 Both controls: __@d4+0.7* good, and in use__
+text @d5 A system does __@d5+1.0* the same thing every time__
 --- @one
 # We may need __@ti3 only one test__
 [left 38]
@@ -96,7 +104,7 @@ list plain
 - @e3 The one sale that we followed // can be __@e3+0.9* the test for the year__
 ```
 
-Start with the two that the system does. Control one is [ti1] the price. [a1] Bear Co. says that clerks enter each order at the price on the list, and [a2] only the pricing manager can change it. [b1] So we asked a clerk to change a price. [b2] They couldn't. The field was locked. [b3] And in the system, we saw that only the pricing manager can change that list. [fou] Control four says that the system bills [ti2] only what shipped. We followed one sale. [d1] The store ordered 200 sleeping bags. [d2] The warehouse had 190, so that's what it shipped. [d3] And the bill was for 190. [d4] So both of these are good, and they're both in use. And here's some good news. A system does the same thing every time. So we may need [one] only [ti3] one test. [e1] If the general {IT|I T} controls are good, and [e2] only the right people can change the system, [e3] then that one sale can be our test for the whole year.
+Start with the two that the system does. Control one is [ti1] the price. [a1] Bear Co. says that clerks enter each order at the price on the list, and [a2] only the pricing manager can change it. [b1] So we asked a clerk to change a price. [b2] They couldn't. The field was locked. [b3] And in the system, we saw that only the pricing manager can change that list. [fou] Control four says that the system bills [ti2] only what shipped. We followed one sale. [d1] The store ordered 200 sleeping bags. [d2] The warehouse had 190, so that's what it shipped. [d3] And the bill was for 190. [d4] So both of these are good, and they're both in use. And here's some good news. [d5] A system does the same thing every time. So we may need [one] only [ti3] one test. [e1] If the general {IT|I T} controls are good, and [e2] only the right people can change the system, [e3] then that one sale can be our test for the whole year.
 
 ## The credit check (credit)
 
@@ -150,10 +158,10 @@ list numbers
 - @i1 Check the limits against // __@i1+0.8 the credit manager's approvals__
 - @i2 Compare every balance // __@i2+0.6* with its limit__
 - @i3 See who __@i3+0.3 pays in January__
-- @i4 Do more work on the __@i4+0.4 allowance__
+- @i4 Do more work on the __@i4+0.4 allowance__, // for what __@i5 stores won't pay__
 ```
 
-Control two is [ti1] the credit check. [a1] The story says that the system holds any order that goes over the limit, for new customers. [b1] We followed Sun Bear Sporting, a customer for seven years. [b2] Its order went $13,400 over the limit, [b3] and the system didn't hold it. Did you notice [a3] the word "new"? [mat] So the two papers agree, and [ti2] it's still a no. [g1] It's in use, because the system does just what the story says. [g2] But out of every $100 of sales, it checks only about $6. [g3] So the design is bad. Now, management says, no problem. [dec] We'll turn it on for everybody [ti3] on December 1. Is that enough? It isn't. [h1] It does nothing about what the stores already owe. [h2] And as we'll see in a minute, clerks can change the limits. [yea] So we [ti4] do it ourselves, at the end of the year. [i1] We check the limits against what the credit manager approved. [i2] Then we compare every balance with its limit. [i3] We see who pays in January, [i4] and we do more work on the allowance.
+Control two is [ti1] the credit check. That's supposed to stop a store from buying more than it can pay for. [a1] The story says that for new customers, the system holds any order that goes over the limit, until the credit manager says yes or no. [b1] We followed an order from Sun Bear Sporting, which has been a customer for seven years. [b2] The order went $13,400 over its limit, [b3] and the system didn't hold it. Did you notice [a3] the word "new"? [mat] So the two papers agree, and [ti2] it's still a no. [g1] It's in use, because the system does just what the story says. [g2] But out of every $100 of sales, it checks only about $6. [g3] So the design is bad. Now, management says, no problem. [dec] We'll turn it on for everybody [ti3] on December 1. Is that enough? It isn't. [h1] It does nothing about what the stores already owe. [h2] And as we'll see in a minute, clerks can change the limits. [yea] So we [ti4] do it ourselves, at the end of the year. [i1] We check the limits against what the credit manager approved. [i2] Then we compare every balance with its limit. [i3] We see who pays in January, [i4] and we do more work on the allowance, which is the part that [i5] Bear Co. doesn't expect to collect.
 
 ## What the clerks can do (credits)
 
@@ -173,7 +181,7 @@ columns h=430
 - @k3 $1,001 to // $1,500 | 110
 - @k4 $1,501 to // $2,000 | 42
 - @k5 green $2,001 to // $2,500 | ((@k6 120))
-small Number of credits with no approval, January through October
+small January through October: __@k0 1,052 credits__ with no approval
 --- @jus
 # 120 credits are __@ti3=yellow just under the limit__
 [left 38]
@@ -202,7 +210,7 @@ list plain
 - @n3 So we look it up __@n3+0.4* somewhere else__
 ```
 
-Control three is a set of rules for the clerks who take the orders. And they [ti1] can do too much. [j1] They can change a store's credit limit. [j2] They can change its address. [j3] And they can give a credit of up to $2,500, with no approval. [j4] Nobody looks at what they changed. [j5] So it's in use, and the design is bad. [siz] By October, they'd given 1,052 credits that [ti2] nobody approved. Let's sort them by size. [k1] There are 480 small ones, [k2] then 300, [k3] then 110, [k4] then only 42. That's what you'd expect. But look at the last group. [k5] It goes back up, [k6] to 120. [jus] Those are all [ti3] just under the limit. [l1] They're about $2,400 each, [l2] and $288,000 in all. [l3] A clerk could be stealing, with a customer's help. [l4] Or a clerk could be splitting one big credit in two, so that a customer doesn't have to wait. [pat] It's a pattern, [ti4] and not proof. So we ask four questions. [m1] Who gave it, and who got it? [m2] When? [m3] What was it for? [m4] And what else changed for that customer? [adr] One more thing. At the end of the year, [n1] we'll write to the stores, and ask what they owe. So where do we get the address? [ti5] Not from Bear Co. [n2] A clerk may have changed it. [n3] We look it up somewhere else.
+Control three is a set of rules for the clerks who take the orders. And they [ti1] can do too much. [j1] They can change a store's credit limit. [j2] They can change its address. [j3] And they can give a credit of up to $2,500, with no approval. [j4] Nobody looks at what they changed. [j5] So it's in use, and the design is bad. [siz] By October, the clerks had given [k0] 1,052 credits that [ti2] nobody approved. Let's sort them by size. [k1] There are 480 small ones, [k2] then 300, [k3] then 110, [k4] then only 42. That's what you'd expect. But look at the last group. [k5] It goes back up, [k6] to 120. [jus] Those are all [ti3] just under the limit. [l1] They're about $2,400 each, [l2] and $288,000 in all. [l3] A clerk could be stealing, with a customer's help. [l4] Or a clerk could be splitting one big credit in two, so that a customer doesn't have to wait. [pat] It's a pattern, [ti4] and not proof. So we ask four questions. [m1] Who? Look at the clerk who gave it, and the customer who got it. [m2] When? Two on the same day would be odd. So would one just after year-end. [m3] What was it for? There should be a return, or a dispute. [m4] And what else changed for that customer, such as the address, or the limit? [adr] One more thing. At the end of the year, [n1] we'll write to the stores, and ask what they owe. So where do we get the address? [ti5] Not from Bear Co. [n2] A clerk may have changed it. [n3] We look it up somewhere else.
 
 ## A report that nobody reads (report)
 
@@ -276,9 +284,10 @@ list plain
 - @s1 Three in October, and // __@s1+0.8* the controller approved them all__
 - @s2 Six and seven: __@s2+0.4* good, and in use__
 - @s3 But people do them, and // we saw __@s3+0.9=yellow* only one month__
+- @s4 To rely on them, // __@s4+0.6* test more of the year__
 ```
 
-Two more, and they're quick. Control six asks if the customers' accounts [ti1] agree with the ledger. [r1] In October they did, [r2] and the controller signed it on November 7. That one's good. But it can't help us with control five. [r3] If a sale was never billed, it isn't in either one, so they still agree. [thr] Control seven is for entries [ti2] made by hand. [s1] There were three in October, and the controller approved all three. [s2] So six and seven are both good, and in use. [s3] But people do them, and we've only seen one month. To rely on them, we'd have to test more of the year.
+Two more, and they're quick. Control six asks if the customers' accounts [ti1] agree with the ledger. [r1] In October they did, [r2] and the controller signed it on November 7. That one's good. But it can't help us with control five. [r3] If a sale was never billed, it isn't in either one, so they still agree. [thr] Control seven is for entries [ti2] made by hand. [s1] There were three in October, and the controller approved all three. [s2] So six and seven are both good, and in use. [s3] But people do them, and we've only seen one month. [s4] To rely on them, we'd have to test more of the year.
 
 ## From answers to a plan (sideways)
 
@@ -315,7 +324,7 @@ cards h=230
 - @w3 ![form] The clerks: // __@w3+0.6=yellow* either one__
 ```
 
-So here are our answers. [t1] One and four are good. [t2] Two and [t3] three have a bad design. [t4] Five isn't in use. [t5] And six and seven are good. That's four out of seven. So [ti1] did it pass? That's the wrong question. We don't plan an audit by control. [asr] We plan it [ti2] by assertion. [u1] Did these sales happen? Four and seven cover that, [u2] so control risk can go down, if they pass our tests. [u3] It's the same for the amounts. [u4] But are all the sales there? Six is for that, and it can't see what was never billed. [u5] So control risk is at the maximum. [u6] It's the same for the right year, [u7] and for whether the stores will pay. [per] And a good design only means that [ti3] you may test it. [v1] You still have to find out if it worked all year. [v2] And because we presume a risk of fraud in revenue, we have to test it this year. We can't use last year's tests. [v3] Then we look at some of the sales, too. [dir] Also, the holes push [ti4] different ways. [w1] With no credit check, receivables may be too high. [w2] With no report, sales are too low. [w3] And the clerks could do either one. So don't hope that they cancel out.
+So here are our answers. [t1] One and four, the price and the bill, are good. [t2] Two, the credit check, wouldn't work, even though it's in use. [t3] It's the same for three, the clerks. Those are both a bad design. [t4] Five, the report, would work, but nobody uses it. [t5] And six and seven are good. That's four out of seven. So [ti1] did it pass? That's the wrong question. We don't plan an audit by control. [asr] We plan it [ti2] by assertion. [u1] Did these sales happen? Four and seven cover that, [u2] so control risk can go down, if they pass our tests. [u3] Are the amounts right? One, four, six, and seven help there, so it can go down, too. [u4] But are all the sales there? Six is for that, and it can't see what was never billed. [u5] So control risk is at the maximum. [u6] Are they in the right year? Four and seven only see what was billed, so that's the maximum, too. [u7] And will the stores pay? No good control covers that one. [per] And a good design only means that [ti3] you may test it. [v1] You still have to find out if it worked all year. [v2] And because we presume a risk of fraud in revenue, we have to test it this year. We can't use last year's tests. [v3] Then we look at some of the sales, too. [dir] Also, the holes push [ti4] different ways. [w1] With no credit check, receivables may be too high. [w2] With no report, sales are too low. [w3] And the clerks could do either one. So don't hope that they cancel out.
 
 ## How bad could it get? (size)
 
@@ -334,20 +343,20 @@ table Sun Bear Sporting |
 doc Control five ;; Our conclusion
 - @z1 Would it work? | Yes
 - @z2 Is it in use? | __@z2+0.3=yellow* Not since August 21__
-- @z3 Does anything else cover it? | __@z3+0.8 No__
+- @z3 Does anything else cover it? | __@z3+2.0 No__
 - @z4 So we will | __@z4+0.4* Match every shipment to a bill__
 --- @who
 # And tell __@ti3 the people in charge__
 buckets h=190
 - @aa1 ![letter] The serious ones
   - @aa1+1.4 Significant deficiencies, // and material weaknesses
-  - @aa5 __@aa5+0.2* In writing__, to those // charged with governance
+  - @aa5 __@aa5+0.2* In writing__, to management, and // those charged with governance
 - @aa2 ![office] If it were a public company
   - @aa3 They would count against // __@aa3+1.4=yellow* our opinion on its controls__
   - @aa4 Unless fixed and tested // __@aa4+1.2* before year-end__
 ```
 
-How bad could it get? Look at two of the holes [ti1] together. [x1] With this order, Sun Bear owes $163,400, [x2] and its limit is $150,000. [x3] Now say that a clerk raises the limit to $200,000. [x4] Then it looks fine. That's why we check the limits first. [wri] Then write down [ti2] what you found. [z1] Say if the control would work, [z2] and if it's in use. [z3] Say if any other control covers that risk. [z4] And say what you'll do about it. [who] Then we tell [ti3] the people in charge. [aa1] The serious ones are significant deficiencies, or material weaknesses. [aa5] They go in writing, to those charged with governance. [aa2] And what if Bear Co. were a public company? [aa3] Then these three would count against our opinion on its controls, [aa4] unless they were fixed and tested before the end of the year.
+How bad could it get? Look at two of the holes [ti1] together. [x1] With this order, Sun Bear owes $163,400, [x2] and its limit is $150,000. [x3] Now say that a clerk raises the limit to $200,000. [x4] Then it looks fine. That's why we check the limits first. [wri] Then write down [ti2] what you found. Here's control five, the report. [z1] Would it work? Yes. [z2] Is it in use? Not since August 21. [z3] Does any other control cover that risk? No. [z4] So say what you'll do about it. We'll match every shipment to a bill. [who] Then we tell [ti3] the people in charge. [aa1] The serious ones are significant deficiencies, or material weaknesses. [aa5] They go in writing, to management, and to those charged with governance, such as the board. [aa2] And what if Bear Co. were a public company? [aa3] Then these three would count against our opinion on its controls, [aa4] unless they were fixed and tested before the end of the year.
 
 ## Recap (recap)
 
@@ -365,4 +374,4 @@ So that's [ti1] seven controls, with two answers for each. [rr1] The client's st
 
 ## Send-off (outro)
 
-[links] So when a client tells you its story, follow one sale, and see. [next] In the next video, we'll get six pieces of evidence for one balance, and put them in order, from the one you'd trust most to the one you'd trust least. [date] That's plenty for one sitting.
+[links] So when a client tells you its story, follow one sale, and see. [next] In the next video, we go back to COSO, and to the three parts of it that people tend to forget: risk assessment, information, and monitoring. [date] That's plenty for one sitting.

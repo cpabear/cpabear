@@ -83,7 +83,7 @@ list plain
 - @i2 They were first due __@i2b in August__
 - @i3 The cafes asked for more time, // and the system __@i3b changed the dates__
 --- @mv
-# We list every __@ti3 changed date__
+# We list every __@ti3 changed date__: __@fif $50,000__
 table tight Days late | Its schedule | After our test
 - @v1 Not due yet | $1,500,000 | @v1 ((@v1b $1,450,000))
 - 1 to 30 | 400,000 | 400,000
@@ -93,7 +93,7 @@ table tight Days late | Its schedule | After our test
 text @v4 At Grizzly Inc.'s own rates, // the allowance goes up by __@v4b* $19,500__
 ```
 
-We start with the schedule itself. [t1] The total is $2.2 million, [t2] and it [ti1] agrees with [t2b] the ledger. [t3] So no money [t3b] is missing from it. [t4] But the total can't tell us if an invoice is [t4b] in the wrong column. [smp] For that, we take a sample. We find the first due date on each invoice, and [smpb] count the days ourselves. [inv] And three of them are [ti2] not new at all. [i1] The schedule says they're [i1b] not due yet, [i2] but they were first due [i2b] in August. [i3] The cafes had asked for more time, and Grizzly's system [i3b] changed the due dates. So what else did it change? [mv] We get a list of every [ti3] changed date, and it comes to $50,000. [v1] That money [v1b] leaves the first column, [v2] and it [v2b] joins the last. [v3] Look at [v3b] the total. It hasn't moved, so checking the total would never have found this. [v4] But the allowance goes up by [v4b] $19,500.
+We start with the schedule itself. [t1] The total is $2.2 million, [t2] and it [ti1] agrees with [t2b] the ledger. [t3] So no money [t3b] is missing from it. [t4] But the total can't tell us if an invoice is [t4b] in the wrong column. [smp] For that, we take a sample. We find the first due date on each invoice, and [smpb] count the days ourselves. [inv] And three of them are [ti2] not new at all. [i1] The schedule says they're [i1b] not due yet, [i2] but they were first due [i2b] in August. [i3] The cafes had asked for more time, and Grizzly's system [i3b] changed the due dates. So what else did it change? [mv] We get a list of every [ti3] changed date, and it comes to [fif] $50,000. [v1] That money [v1b] leaves the first column, [v2] and it [v2b] joins the last. [v3] Look at [v3b] the total. It hasn't moved, so checking the total would never have found this. [v4] But the allowance goes up by [v4b] $19,500.
 
 ## Where do the rates come from? (rates)
 
@@ -129,10 +129,10 @@ image dented-car 1:1 w=480
 list plain
 - @c1 Claims over 360 days old // had a __@c1b 100% allowance__
 - @c2 In 2012, it gave them the average // for all its claims, __@c2b 11% to 16%__
-- @c3 Its attorneys were collecting // only about __@c3b=yellow 2%, later 3%__
---- @gap
+--- @c3
 # An average __@ti2=yellow does not fit the oldest claims__
 logo hertz
+text @c3 Its attorneys were collecting only about __@c3b=yellow 2%, later 3%__
 stack max=100 What it expected to lose
 - @e1 gray 11 ((@e1b=black 11%))
 stack max=100 What it was losing
@@ -145,10 +145,10 @@ table May 2013: what should the fix cost? |
 - @f1 With an allowance of 100% | ((@f1b $7 million))
 - @f2 With 11%, which Hertz used | __@f2b Less than $1 million__
 text @f3 The SEC found that this __@f3b=yellow* did not follow GAAP__
-small SEC order against Hertz, December 31, 2018 (Release No. 33-10601), // settled without admitting or denying. These years are before CECL.
+small SEC order against Hertz, December 31, 2018, settled without // admitting or denying it. These years are before CECL.
 ```
 
-Hertz shows how much a rate can matter. When a driver damages a car, Hertz [ti1] sends a bill. [c1] Claims more than 360 days old used to have [c1b] a 100% allowance. [c2] In 2012, Hertz started sending old claims to attorneys, and gave those the average rate for all its claims, [c2b] 11% to 16%. [c3] But the attorneys were collecting only about [c3b] 2%, and later 3%. [gap] So [e1] Hertz expected to lose [e1b] 11%, [e2] and it was losing [e2b] about 97%. [ti2] An average doesn't fit the oldest claims. [sp] Then, in 2013, its internal auditors found a spreadsheet with [ti3] no allowance for them at all. [f1] At 100%, fixing that would've cost [f1b] $7 million. [f2] At 11%, it cost [f2b] less than $1 million. [f3] The SEC found that this [f3b] didn't follow GAAP. Hertz settled, without admitting or denying it.
+Hertz shows how much a rate can matter. When a driver damages a car, Hertz [ti1] sends a bill. [c1] Claims more than 360 days old used to have [c1b] a 100% allowance. [c2] In 2012, Hertz started sending old claims to attorneys, and gave those the average rate for all its claims, [c2b] 11% to 16%. [c3] But the attorneys were collecting only about [c3b] 2%, and later 3%. So [e1] Hertz expected to lose [e1b] 11%, [e2] and it was losing [e2b] about 97%. [ti2] An average doesn't fit the oldest claims. [sp] Then, in 2013, its internal auditors found a spreadsheet with [ti3] no allowance for them at all. [f1] At 100%, fixing that would've cost [f1b] $7 million. [f2] At 11%, it cost [f2b] less than $1 million. [f3] The SEC found that this [f3b] didn't follow GAAP. Hertz settled, without admitting or denying it.
 
 ## Do we believe the forecast? (forecast)
 
@@ -172,12 +172,12 @@ text @k4 They have to __@k4b* tell one story__
 # One rate __@ti3=yellow never got its increase__
 eq @e1 48% | @e2 + a quarter | @e3 = [g:**60%**]
 table More than 90 days late: $150,000 | Allowance
-- @l1 At the old rate, 40% | $60,000
-- @l2 At 60% | $90,000
+- @l1 At the old rate, 40% | ((@l1b=black $60,000))
+- @l2 At 60% | ((@l2b=black $90,000))
 - @l3 (total) What this adds | ((@l3b $30,000))
 ```
 
-History only tells you about the past, so [ti1] what's coming? [n1] Under CECL, a company also adds a forecast, as long as it's [n1b] reasonable, and it has support. [n2] Grizzly expects [n2b] a quarter more cafes to close next year. [n3] So it raised its rates [n3b] by a quarter. That's why the first three were higher. [ck] Do we believe it? We look for [ti2] anything that disagrees. [k1] We compare it with [k1b] figures from outside the company. [k2] We look at [k2b] its other estimates, [k3] and at [k3b] its sales budget. You can't say that cafes are in trouble here, and plan for a record year there. [k4] They have to [k4b] tell one story, and Grizzly's do. [so] But that old rate [ti3] never got its increase. [e1] Start with 48%, [e2] add a quarter, [e3] and it should be 60%. [l1] On the $150,000 that's really that late, 40% is $60,000. [l2] 60% is $90,000. [l3] So the old rate left out [l3b] $30,000.
+History only tells you about the past, so [ti1] what's coming? [n1] Under CECL, a company also adds a forecast, as long as it's [n1b] reasonable, and it has support. [n2] Grizzly expects [n2b] a quarter more cafes to close next year. [n3] So it raised its rates [n3b] by a quarter. That's why the first three were higher. [ck] Do we believe it? We look for [ti2] anything that disagrees. [k1] We compare it with [k1b] figures from outside the company. [k2] We look at [k2b] its other estimates, [k3] and at [k3b] its sales budget. You can't say that cafes are in trouble here, and plan for a record year there. [k4] They have to [k4b] tell one story, and Grizzly's do. [so] But that old rate [ti3] never got its increase. [e1] Start with 48%, [e2] add a quarter, [e3] and it should be 60%. [l1] On the $150,000 that's really that late, 40% is [l1b] $60,000. [l2] 60% is [l2b] $90,000. [l3] So the old rate left out [l3b] $30,000.
 
 ## The customer that doesn't fit (chain)
 
@@ -228,7 +228,7 @@ stack max=200000 31 to 90 days late at year-end: $200,000
 - @p1 green 150000 __@p1b $150,000__ ;; Paid since then
 - @p2 gray 50000 __@p2b $50,000__ ;; Still open
 list plain
-- @p3 Grizzly Inc. expects to lose $30,000 of that
+- @p3 Grizzly Inc. expects to lose __@p3b $30,000__ of that
 - @p5 For money more than 90 days late, the rate // __@p5b should be 60%__, so the 15% looks fair
 --- @p4
 # Is it __@ti4 really cash__?
@@ -260,7 +260,7 @@ list plain
 small McKesson, Form 10-K for fiscal 2026
 ```
 
-Now we use what's happened since year-end. By February 28, [ti1] some cash has come in. At year-end, $200,000 was 31 to 90 days late. [p1] The cafes have paid [p1b] $150,000 of it, [p2] and [p2b] $50,000 is still open. [p3] Grizzly expects to lose $30,000 of that. [p5] By now, that money is more than 90 days late, and we just saw that the rate for that [p5b] should be 60%. So the 15% looks fair. [p4] But is it [ti4] really cash? A paid invoice leaves the schedule. [m1] So we trace the payments to [m1b] the bank statement. [m2] An invoice also leaves when the company gives the customer a credit memo, and cancels it [m2b] with no money at all. [lb] Then we look back. How did [ti2] last year's estimate do? [y1] It was [y1b] $90,000. [y2] Since then, Grizzly has written off [y2b] $130,000 of those same accounts. [y3] That doesn't prove there was [y3b] an error last year. [y4] But it tells us that Grizzly's estimates [y4b] run low. [tk] They can miss [ti3] the other way, too. [z1] A year later, some of Rite Aid's cash [z1b] had come in, [z2] and McKesson took back [z2b] $206 million. [z3] New facts [z3b] aren't a mistake.
+Now we use what's happened since year-end. By February 28, [ti1] some cash has come in. At year-end, $200,000 was 31 to 90 days late. [p1] The cafes have paid [p1b] $150,000 of it, [p2] and [p2b] $50,000 is still open. [p3] Grizzly expects to lose [p3b] $30,000 of that. [p5] By now, that money is more than 90 days late, and we just saw that the rate for that [p5b] should be 60%. So the 15% looks fair. [p4] But is it [ti4] really cash? A paid invoice leaves the schedule. [m1] So we trace the payments to [m1b] the bank statement. [m2] An invoice also leaves when the company gives the customer a credit memo, and cancels it [m2b] with no money at all. [lb] Then we look back. How did [ti2] last year's estimate do? [y1] It was [y1b] $90,000. [y2] Since then, Grizzly has written off [y2b] $130,000 of those same accounts. [y3] That doesn't prove there was [y3b] an error last year. [y4] But it tells us that Grizzly's estimates [y4b] run low. [tk] They can miss [ti3] the other way, too. [z1] A year later, some of Rite Aid's cash [z1b] had come in, [z2] and McKesson took back [z2b] $206 million. [z3] New facts [z3b] aren't a mistake.
 
 ## What we found (adds)
 

@@ -20,7 +20,7 @@ list plain
 - @a2 Those years __@a2b are over__
 - @a3 So __@a3b how do you fix them__?
 --- @her
-# Hertz had to __@ti2 go back__
+# In 2015, Hertz __@ti2 had to go back__
 logo hertz
 [left 40]
 image smallcar 1:1 w=470
@@ -87,7 +87,7 @@ list plain
 text @f4 Did the old statements use // __@f4b* the facts they had__?
 ```
 
-There are [ti1] three ways to be wrong. [c1] Somebody made [c1b] a math mistake. [c2] Or they used GAAP [c2b] the wrong way. [c3] Or there was a fact that they [c3b] missed, or misused. [csh] And here's one that people forget. Say that a company leaves the cash basis for accrual. [c4] The cash basis [c4b] isn't GAAP. So that's [ti4] an error correction, [c5] and accrual [c5b] corrects the old years. [c6] It's [c6b] not a change in principle. [est] But a number that turns out different [ti2] isn't always an error. [e1] Panda Industries makes bamboo chairs. [e2] At the end of Year 2, it expected to lose [e2b] $50,000 on what its customers owed. [e5] It used [e5b] everything it knew. [new] [e6] So [e6b] $50,000 was a fair estimate. [e3] Then, in Year 3, more customers ran into trouble, and it lost [e3b] $70,000. That's [ti5] new information. [e4] So the other $20,000 is [e4b] Year 3's expense, and Year 2 doesn't change. [typ] Now change one fact. [f1] The estimate was still [f1b] $50,000, [f2] but somebody typed [f2b] $5,000. [ti3] That's an error, because the right number was there all along. [f3] It's [f3b] $45,000, and it belongs in Year 2. [f4] So here's the test. Did the old statements use [f4b] the facts that they had?
+There are [ti1] three ways to be wrong. [c1] Somebody made [c1b] a math mistake. [c2] Or they used GAAP [c2b] the wrong way. [c3] Or there was a fact that they [c3b] missed, or misused. [csh] And here's one that people forget. Say that a company leaves the cash basis for accrual. [c4] The cash basis, which counts money when it moves, [c4b] isn't GAAP. So that's [ti4] an error correction, [c5] and accrual [c5b] corrects the old years. [c6] It's [c6b] not a change in principle. [est] But a number that turns out different [ti2] isn't always an error. [e1] Panda Industries makes bamboo chairs. [e2] At the end of Year 2, it expected to lose [e2b] $50,000 on what its customers owed. [e5] It used [e5b] everything it knew. [new] [e6] So [e6b] $50,000 was a fair estimate. [e3] Then, in Year 3, more customers ran into trouble, and it lost [e3b] $70,000. That's [ti5] new information. [e4] So the other $20,000 is [e4b] Year 3's expense, and Year 2 doesn't change. [typ] Now change one fact. [f1] The estimate was still [f1b] $50,000, [f2] but somebody typed [f2b] $5,000. [ti3] That's an error, because the right number was there all along. [f3] It's [f3b] $45,000, and it belongs in Year 2. [f4] So here's the test. Did the old statements use [f4b] the facts that they had?
 
 ## Depreciation nobody recorded (miss)
 
@@ -104,9 +104,9 @@ list plain
 --- @sta
 # The balance sheet __@ti2 stays wrong__ until it is fixed
 table Off by | Year 1 | Year 2 | Year 3
-- @g1 Net income | $30,000 too high | __@g1b Right__ | __@g1c Right__
+- @g1 Net income | __@g1a=yellow $30,000 too high__ | __@g1b Right__ | __@g1c Right__
 - @g2 Retained earnings | __@g2b=yellow $30,000 too high__ | __@g2c=yellow $30,000 too high__ | __@g2d=yellow $30,000 too high__
-- @g3 Accumulated depreciation | $40,000 too low | $40,000 too low | $40,000 too low
+- @g3 Accumulated depreciation | $40,000 too low | $40,000 too low | __@g3b=yellow $40,000 too low__
 --- @bad
 # It does __@ti3=yellow not belong in Year 3__
 columns h=390 $ max=120000
@@ -122,19 +122,19 @@ journal Found in Year 3
 text @j4 If the tax return missed it, too: debit __@j4b a tax refund receivable__
 ```
 
-Panda Industries has a machine that saws bamboo. [m1] In Year 3, someone finds that Year 1 is missing [m1b] $40,000 of its depreciation. [ti1] That mistake is two years old. [m2] The tax return [m2b] had it right, so only the books are wrong. [m3] At [m3b] 25%, [m4] that's [m4b] $30,000 after tax. [sta] So what's still wrong today? [g1] Net income was too high in Year 1, but Year 2's is [g1b] right, and so is [g1c] Year 3's. [g2] Retained earnings were $30,000 too high at the end of [g2b] Year 1. They were too high at the end of [g2c] Year 2, [g2d] and they still are. [g3] And accumulated depreciation is $40,000 too low. [ti2] That stays wrong until somebody fixes it. [bad] So why not put the expense in Year 3? [ti3] It doesn't belong there. [b1] Year 3's net income is [b1b] $120,000. [b2] With Year 1's mistake in it, it would be [b2b] $90,000. [b3] So Year 3 would look [b3b] worse than it was, and [b4] Year 1 would still be wrong. [ent] Here's what you do. [j1] Debit [j1b] retained earnings, [ti4] because that's where Year 1's income went when the books closed. [j2] Debit [j2b] the deferred tax liability, because the missing expense had made it too high. [j3] And credit [j3b] accumulated depreciation for the full $40,000. [j4] If the tax return had missed it, too, Panda would get tax back, so it would debit [j4b] a refund receivable.
+Panda Industries has a machine that saws bamboo. [m1] In Year 3, someone finds that Year 1 is missing [m1b] $40,000 of its depreciation. [ti1] That mistake is two years old. [m2] The tax return [m2b] had it right, so only the books are wrong. [m3] At [m3b] 25%, [m4] that's [m4b] $30,000 after tax. [sta] So what's still wrong today? [g1] Net income was [g1a] $30,000 too high in Year 1, but Year 2's is [g1b] right, and so is [g1c] Year 3's. [g2] Retained earnings were too high at the end of [g2b] Year 1. They were too high at the end of [g2c] Year 2, [g2d] and they still are. [g3] And accumulated depreciation is [g3b] $40,000 too low. [ti2] That stays wrong until somebody fixes it. [bad] So why not put the expense in Year 3? [ti3] It doesn't belong there. [b1] Year 3's net income is [b1b] $120,000. [b2] With Year 1's mistake in it, it would be [b2b] $90,000. [b3] So Year 3 would look [b3b] worse than it was, and [b4] Year 1 would still be wrong. [ent] Here's what you do. [j1] Debit [j1b] retained earnings for $30,000, [ti4] because that's where Year 1's income went when the books closed. [j2] Debit [j2b] the deferred tax liability for $10,000, because the missing expense had made it too high. [j3] And credit [j3b] accumulated depreciation for the full $40,000. [j4] If the tax return had missed it, too, Panda would get tax back, so it would debit [j4b] a refund receivable.
 
 ## Where a reader sees it (show)
 
 ```screen
 # A __@ti1 prior period adjustment__
 statement Panda Industries ;; Statement of Retained Earnings | Year 3
-- @s1 Retained earnings, January 1, as reported | $500,000
+- @s1 Retained earnings, January 1, as reported | __@s1b $500,000__
 - @s2 __@s2b Prior period adjustment__, net of tax | __@s2c (30,000)__
 - @s3 (total) Retained earnings, January 1, as restated | ((@s3b $470,000))
-- @s4 Net income | 120,000
-- @s5 Dividends | (30,000)
-- @s6 (double) Retained earnings, December 31 | $560,000
+- @s4 Net income | __@s4b 120,000__
+- @s5 Dividends | __@s5b (30,000)__
+- @s6 (double) Retained earnings, December 31 | __@s6b $560,000__
 --- @yrs
 # It depends on __@ti2 the years in the report__
 table The report shows | What Panda Industries fixes
@@ -143,7 +143,7 @@ table The report shows | What Panda Industries fixes
 - @y3 Years 1, 2, and 3 | __@y3b* Year 1's own depreciation__
 ```
 
-On the statements, that's called [ti1] a prior period adjustment. [s1] Panda had reported $500,000 of retained earnings. [s2] The next line [s2b] is the adjustment, net of tax: [s2c] $30,000 less. [s3] So the year starts at [s3b] $470,000, as restated. [s4] Then add Year 3's own income, [s5] take off the dividends, [s6] and it ends at $560,000. The income statement never mentions it. [yrs] But that's a report with only Year 3 in it. What you fix [ti2] depends on the years in the report. [y1] With one year, it's retained earnings at the start of [y1b] Year 3. [y2] With two years, it moves back to the start of [y2b] Year 2. [y3] And if Year 1 is in there, too, you can fix [y3b] Year 1's own depreciation, right where the mistake was made.
+On the statements, that's called [ti1] a prior period adjustment. [s1] Panda had reported [s1b] $500,000 of retained earnings. [s2] The next line [s2b] is the adjustment, net of tax: [s2c] $30,000 less. [s3] So the year starts at [s3b] $470,000, as restated. [s4] Then add Year 3's own income, [s4b] $120,000. [s5] Take off [s5b] $30,000 of dividends, [s6] and it ends at [s6b] $560,000. This year's income statement never mentions the mistake. [yrs] But that's a report with only Year 3 in it. What you fix [ti2] depends on the years in the report. [y1] With one year, it's retained earnings at the start of [y1b] Year 3. [y2] With two years, it moves back to the start of [y2b] Year 2. [y3] And if Year 1 is in there, too, you can fix [y3b] Year 1's own depreciation, right where the mistake was made.
 
 ## Errors that fix themselves (turn)
 
@@ -208,7 +208,7 @@ list plain
 --- @cmp
 # Two years, off in __@ti2 two directions__
 table Expense | Recorded | Should be | Income was
-- @p1 Year 1 | $50,000 | $10,000 | __@p1b $40,000 too low__
+- @p1 Year 1 | __@p1a $50,000__ | __@p1c $10,000__ | __@p1b $40,000 too low__
 - @p2 Year 2 | 0 | 10,000 | __@p2b $10,000 too high__
 - @p3 (total) Both years | $50,000 | $20,000 | ((@p3b $30,000 too low))
 --- @wor
@@ -229,7 +229,7 @@ journal January 1, Year 3
 text @q5 Year 3 records __@q5b its own $10,000__
 ```
 
-Panda bought a machine that bends bamboo. [n1] It cost [n1b] $50,000 on the first day of Year 1, [n2] and it should last [n2b] five years. [n3] But somebody charged all of it to [n3b] repairs expense, [ti1] so it was never on the books as an asset. [n4] Two years later, someone notices. [cmp] [p1] Year 1 took $50,000 of expense, and it should've been $10,000, so income was [p1b] $40,000 too low. [p2] Year 2 took nothing, so its income was [p2b] $10,000 too high. [ti2] They go in two directions, [p3] and together, that's [p3b] $30,000 too low. [wor] So where does [ti4] the $50,000 belong now? [u1] Two years are used up, and that's [u1b] $20,000. [u2] The other [u2b] $30,000 is still an asset. And it's also the income that went missing. [u3] The tax on it is [u3b] $7,500, [u4] which leaves [u4b] $22,500 for retained earnings. [fix] Now put the machine back. [q1] Debit [q1b] the machine for its full cost. [q2] Credit [q2b] accumulated depreciation, because it should be [ti3] two years old by now. [q3] Credit the [q3b] deferred tax asset, because here, too, the tax return was right. [q4] And credit [q4b] retained earnings, because past income was too low. [q5] From here on, it's normal. Year 3 records [q5b] its own $10,000.
+Panda bought a machine that bends bamboo. [n1] It cost [n1b] $50,000 on the first day of Year 1, [n2] and it should last [n2b] five years. [n3] But somebody charged all of it to [n3b] repairs expense, [ti1] so it was never on the books as an asset. [n4] Two years later, someone notices. [cmp] [p1] Year 1 took [p1a] $50,000 of expense, and it should've been [p1c] $10,000, so income was [p1b] $40,000 too low. [p2] Year 2 took nothing, so its income was [p2b] $10,000 too high. [ti2] They go in two directions, [p3] and together, that's [p3b] $30,000 too low. [wor] So where does [ti4] the $50,000 belong now? [u1] Two years are used up, and that's [u1b] $20,000. [u2] The other [u2b] $30,000 is still an asset. And it's also the income that went missing. [u3] The tax on it is [u3b] $7,500, [u4] which leaves [u4b] $22,500 for retained earnings. [fix] Now put the machine back. [q1] Debit [q1b] the machine for its full cost. [q2] Credit [q2b] accumulated depreciation, because it should be [ti3] two years old by now. [q3] Credit the [q3b] deferred tax asset, because here, too, the tax return was right. [q4] And credit [q4b] retained earnings, because past income was too low. [q5] From here on, it's normal. Year 3 records [q5b] its own $10,000.
 
 ## A mistake that is found early (early)
 
@@ -271,8 +271,8 @@ small Macy's Form 8-K of December 11, 2024
 # Each year gets __@ti2 its own correction__
 logo macys
 table Net income, in millions | As reported | Adjustment | As revised
-- @x1 Fiscal 2021 | $1,430 | (11) | $1,419
-- @x2 Fiscal 2022 | 1,177 | (31) | 1,146
+- @x1 Fiscal 2021 | $1,430 | __@x1b (11)__ | $1,419
+- @x2 Fiscal 2022 | 1,177 | __@x2b (31)__ | 1,146
 - @x3 Fiscal 2023 | ((@x3b=black 105)) | (60) | ((@x3c 45))
 small Macy's Form 8-K of December 11, 2024
 --- @wrd
@@ -287,7 +287,7 @@ buckets h=200
 small Macy's Form 8-K of December 11, 2024
 ```
 
-Here's a real one, with three years side by side. [v1] In [v1b] November 2024, Macy's found out that [v2] about [v2b] $151 million of [ti1] delivery expense was missing from its books. It went back about three years. [v3] It said that one employee had, quote, "intentionally made [v3b] erroneous accounting accrual entries." So expenses were too low, and so was a liability. [rev] Look at how Macy's showed it. [ti2] Each year gets its own correction, net of tax. [x1] For fiscal 2021, net income went down by $11 million. [x2] For 2022, by $31 million. [x3] And 2023 went from [x3b] $105 million to [x3c] $45 million. [wrd] What do you call this? It depends on whether it's material. [x4] If the error is material to an old year, [x5] those statements are [x5b] restated. That's what we've been doing. [x6] If it isn't material to any one year, [x7] the company can correct the old years [x7b] in its next filings. [x8] Macy's decided that it was [x8b] this one, and called it [ti3] a revision.
+Here's a real one, with three years side by side. [v1] In [v1b] November 2024, Macy's found out that [v2] about [v2b] $151 million of [ti1] delivery expense was missing from its books. It went back about three years. [v3] It said that one employee had, quote, "intentionally made [v3b] erroneous accounting accrual entries." So expenses were too low, and so was a liability. [rev] Look at how Macy's showed it. [ti2] Each year gets its own correction, net of tax. [x1] For fiscal 2021, net income went down by [x1b] $11 million. [x2] For 2022, by [x2b] $31 million. [x3] And 2023 went from [x3b] $105 million to [x3c] $45 million. [wrd] What do you call this? It depends on whether it's material. [x4] If the error is material to an old year, [x5] those statements are [x5b] restated. That's what we've been doing. [x6] If it isn't material to any one year, [x7] the company can correct the old years [x7b] in its next filings. [x8] Macy's decided that it was [x8b] this one, and called it [ti3] a revision.
 
 ## What the note has to say (notes)
 
@@ -304,8 +304,8 @@ image bamboo-bender 1:1 w=440
 --- @amt
 # And it says __@ti3 by how much__
 table The report shows Years 2 and 3 | Before tax | After tax
-- @z4 __@z4b Retained earnings__, January 1, Year 2 | $40,000 | $30,000
-- @z3 __@z3b Net income__, Year 2 | (10,000) | (7,500)
+- @z4 Retained earnings, January 1, Year 2 | __@z4a $40,000__ | __@z4b $30,000__
+- @z3 Net income, Year 2 | (10,000) | __@z3b (7,500)__
 - @z8 (total) Both | $30,000 | ((@z8b $22,500))
 --- @muc
 # How much __@ti2 detail__?
@@ -318,7 +318,7 @@ list plain
 - @z7 For __@z7b* every year in the report__
 ```
 
-Finally, the note. People relied on the old numbers, so it tells them [ti1] what was wrong. Take the machine. [z1] The note says that the statements [z1b] were restated. [z2] Then it says what the error was: [z2b] a machine went to expense. [amt] Next, [ti3] by how much? Say that the report shows Years 2 and 3. [z4] At the start of Year 2, [z4b] retained earnings go up by $30,000. That's Year 1's $40,000, after tax. [z3] And Year 2's [z3b] net income drops by $7,500, for its own depreciation. [z8] Together, that's [z8b] the $22,500 from our entry. [muc] And how much [ti2] detail does it need? [z5] The note shows [z5b] every line that changed, [z6] and [z6b] earnings per share, [z7] for [z7b] every year in the report.
+Finally, the note. People relied on the old numbers, so it tells them [ti1] what was wrong. Take the machine. [z1] The note says that the statements [z1b] were restated. [z2] Then it says what the error was: [z2b] a machine went to expense. [amt] Next, [ti3] by how much? Say that the report shows Years 2 and 3. [z4] At the start of Year 2, retained earnings go up by [z4b] $30,000. That's Year 1's [z4a] $40,000, after tax. [z3] And Year 2's net income drops by [z3b] $7,500, for its own depreciation. [z8] Together, that's [z8b] the $22,500 from our entry. [muc] And how much [ti2] detail does it need? [z5] The note shows [z5b] every line that changed, [z6] and [z6b] earnings per share, [z7] for [z7b] every year in the report.
 
 ## The whole thing on one screen (recap)
 

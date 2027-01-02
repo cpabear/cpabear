@@ -1,5 +1,4 @@
 {
-  "upholsterer": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a gray work apron over a green shirt stands behind a half-finished green armchair and hammers a small tack into its back with a small wooden mallet. Beside the chair, low on the ground, lies one roll of green cloth. It looks proud of its work. Nothing is above or behind the bear's head. The whole scene fits inside the picture with empty space around it.", "heads": [[0.5, 0.04]]},
   "refused": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a gray vest and a white shirt sits at a small white desk and leans back from the keyboard with both paws raised, puzzled. The gray monitor on the desk is turned toward us and shows only one big plain gray padlock. No words."},
   "empty-file": {"shape": "square", "bears": ["brown"], "shows": "A slim brown bear in a white shirt with a green badge on a cord around its neck stands beside an open drawer of a gray filing cabinet, holds a green folder wide open to show that it is empty, and shrugs with a sheepish smile. The cabinet reaches only to its chest. Nothing is above or behind the bear's head."}
 }

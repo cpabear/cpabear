@@ -484,6 +484,22 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |
 
+Fiduciary funds use the accrual basis, but they report no revenues or expenses, because the money is not the government's. What comes in is an **addition**, and what goes out is a **deduction**. One payment can therefore appear in two funds under two names. When Grizzly County's General Fund pays \$2,000,000 into the trust for its employees' pensions, the General Fund reports an expenditure:
+
+```journal
+Dr. Expenditures (pension contributions)[xp]    2,000,000
+    Cr. Cash[a]                                       2,000,000
+```
+
+The pension trust fund reports an addition for the same \$2,000,000, and later a deduction when it pays a retired employee:
+
+```journal
+Dr. Cash[a]                                     2,000,000
+    Cr. Additions (employer contributions)[add]       2,000,000
+```
+
+An investment pool often mixes the government's own money with money that belongs to other governments. Suppose Grizzly County invests \$40,000,000 together in one qualifying trust, \$28,000,000 of its own and \$12,000,000 that belongs to school districts. Only the \$12,000,000, the external portion, is reported in an investment trust fund. The county's own \$28,000,000 stays in the county funds that put it in.
+
 <MultipleChoice id="MCQ-FAR-00788">
 
 Grizzly County administers a pension plan for its employees. The plan's assets are held in a qualifying trust, and the county reports them in a pension trust fund. Where should Grizzly County report the net position of the pension trust fund in its basic financial statements?
@@ -537,7 +553,7 @@ fork
 - (end) A governmental fund
 ```
 
-San Francisco's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf) for the year ended June 30, 2026, has nearly every kind of fund, and each goes with something you can point to in the city. The shop that maintains the city's vehicles bills the departments. State gas taxes are restricted to streets and highways, and \$41.2 billion is restricted for the pensions of the city's employees.
+San Francisco's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf) for the year ended June 30, 2026, has nearly every kind of fund, and each goes with something you can point to in the city. The shop that maintains the city's vehicles bills the departments. State gas taxes are restricted to streets and highways, and \$41.2 billion is restricted for the pensions of the city's employees. Gifts that people left to the city are in a permanent fund, because only what they earn may be spent.
 
 ```drawing
 id: FIG-FAR-00335
@@ -552,6 +568,23 @@ cards h=230
 ```
 
 A fee alone does not settle the question. San Francisco's six public golf courses charge players, and yet the city reports them in a special revenue fund. A government may use an enterprise fund for any activity that charges the public a fee, but it must use one only when the activity meets one of the three criteria above.
+
+One project can also use several funds, because each part of it has a purpose of its own. When Bear City builds a fire station with bond proceeds, paying the builder, repaying the bonds, and paying the firefighters are in three different funds:
+
+```drawing
+id: FIG-FAR-01695
+# One fire station, three funds
+text: Three things that happen with a new fire station, and the fund for each. Bond money pays the builder in a capital projects fund. The bonds are paid back in a debt service fund. The firefighters are paid from the General Fund.
+slide: far/15.11/purpose/3
+cards h=230
+- ![excavator] The building work ;; Capital projects
+- ![city-bond] Paying back the bonds ;; Debt service
+- ![fire-station] The firefighters' pay ;; General Fund
+```
+
+None of the three funds reports the station as an asset or the bonds as a liability. Only the government-wide statements do.
+
+Two cases with a new building are easy to get wrong. A state grant that may be spent only to build a library sounds like special revenue, since it has one restricted purpose. But that purpose is to build, so it goes in a **capital projects fund**. And when a water utility builds a new plant, the plant and the debt that pays for it stay in the utility's own **enterprise fund**, because a proprietary fund reports its own capital assets and long-term debt.
 
 <MultipleChoice id="MCQ-FAR-00789">
 

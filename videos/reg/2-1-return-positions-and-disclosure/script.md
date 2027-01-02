@@ -22,11 +22,11 @@ list plain
 - @tel And do you have to __@tel2* tell the IRS__?
 --- @ltc
 # A hedge fund firm made __@ti2 a very big claim__
-stack @sl max=108 What Long-Term Capital sold some stock for
+text @nob Two founders of Long-Term Capital had won __@nob2 the Nobel Prize__
+stack @sl max=108 It sold some stock for
 - @sl dark 1 ((@sl2 $1 million))
-stack @ls max=108 The loss that it claimed
+stack @ls max=108 The loss it claimed for 1997
 - @ls green 106 ((@ls2 $106 million))
-text @nob Two of its founders had won __@nob2 the Nobel Prize in economics__
 small Rounded, from Long Term Capital Holdings v. United States, federal court in Connecticut, 2004
 --- @crt
 # In 2004, a court __@ti3 threw out the loss__
@@ -167,7 +167,7 @@ Telling the IRS is called [ti1] disclosure, and there's a form for it. [f1] It's
 cards h=240
 - @x1 ![broken-ladder] __@x1b Too weak__ ;; __@x1c No reasonable basis__
 - @x2 ![no-records] __@x2b No records__ ;; Nothing shows // __@x2c what she paid__
-- @x3 ![tax-shelter] __@x3b A tax shelter__ ;; __@x3c However strong__ it is
+- @x3 ![tax-shelter] __@x3b A tax shelter__ ;; Avoiding tax is // __@x3c a big part of it__
 --- @fr
 # Some claims are __@ti2 not even on the ladder__
 [left 38]
@@ -190,7 +190,7 @@ list plain
 - @sep Leave it out, and there is // __@sep2=yellow a penalty of its own__
 ```
 
-On the exam, watch for [ti1] three things that a form can't save. [x1] One is [x1b] a position that's too weak. With [x1c] no reasonable basis, the form does nothing. [x2] Another is an item with [x2b] no records. If Tina can't show [x2c] what she paid for the wall, it doesn't matter how good her argument is. [x3] And the third is [x3b] a tax shelter, [x3c] however strong it is. We'll come back to that one. [fr] Some claims are [ti2] so bad that they aren't even on the ladder. [wag] A few people write to the IRS that [wag2] wages aren't income. [fri] That's [fri2] frivolous, [f5] and a return like that can [f5b] cost them $5,000, just for sending it. [att] It doesn't matter if they [att2] fill in a form. [mus] And sometimes, you [ti3] have to disclose, no matter how sure you are. [rep1] That's for [rep1b] a reportable transaction, [rep2] such as a deal that the IRS has put on its list of [rep2b] tax avoidance schemes. [f88] It goes on [f88b] Form 8886, [sep] and if you leave it out, there's [sep2] a penalty of its own.
+On the exam, watch for [ti1] three things that a form can't save. [x1] One is [x1b] a position that's too weak. With [x1c] no reasonable basis, the form does nothing. [x2] Another is an item with [x2b] no records. If Tina can't show [x2c] what she paid for the wall, it doesn't matter how good her argument is. [x3] And the third is [x3b] a tax shelter. That's a plan where avoiding tax is [x3c] a big part of the purpose. We'll come back to that one. [fr] Some claims are [ti2] so bad that they aren't even on the ladder. [wag] A few people write to the IRS that [wag2] wages aren't income. [fri] That's [fri2] frivolous, [f5] and a return like that can [f5b] cost them $5,000, just for sending it. [att] It doesn't matter if they [att2] fill in a form. [mus] And sometimes, you [ti3] have to disclose, no matter how sure you are. [rep1] That's for [rep1b] a reportable transaction, [rep2] such as a deal that the IRS has put on its list of [rep2b] tax avoidance schemes. [f88] It goes on [f88b] Form 8886, [sep] and if you leave it out, there's [sep2] a penalty of its own.
 
 ## What goes on the scale (weigh)
 
@@ -233,7 +233,7 @@ timeline 0..10 pad=140
 - @tm2 9.8 __@tm2b January 27, 1999__ ;; The date // on the opinion
 - @tm3 span green 0.5..9.8 More than nine months
 text @tm4 The support has to be there __@tm4b* when you file__
-small Long Term Capital Holdings v. United States, federal court in Connecticut, 2004
+small Long Term Capital Holdings v. United States, 2004
 --- @wh
 # So is an opinion __@ti3 worth nothing__?
 cards h=240
@@ -241,7 +241,7 @@ cards h=240
 - @wh2 ![client-visit] __@wh2b* Reasonable cause__ ;; You told a good adviser everything, // and __@wh2c followed the advice__ // __@wh2d in good faith__
 ```
 
-That's what went wrong at Long-Term Capital. It paid a law firm [ti1] more than $500,000 for an opinion. [quo] But the court said that Long-Term Capital, quote, "has not and [quo1] cannot cite authority, much less [quo2] substantial authority." [tm] And the opinion was [ti2] late, too. [tm1] The return was due in the spring of [tm1b] 1998. [tm2] The written opinion is dated [tm2b] January 27, 1999. [tm3] That's more than nine months later. [tm4] The support has to be there [tm4b] when you file the return. [wh] So is an opinion [ti3] worth nothing? No. [wh1] It can't be your [wh1b] substantial authority, because that comes [wh1c] only from the law. [wh2] But there's another defense, called [wh2b] reasonable cause. If you told a good adviser everything, and [wh2c] followed the advice [wh2d] in good faith, that can save you from the penalty.
+That's what went wrong at Long-Term Capital. It paid a law firm [ti1] more than $500,000 for an opinion. [quo] But the court said that Long-Term Capital, quote, "has not and [quo1] cannot cite authority, much less [quo2] substantial authority." [tm] And the opinion was [ti2] late, too. [tm1] The return was due in the spring of [tm1b] 1998. [tm2] The written opinion is dated [tm2b] January 27, 1999. [tm3] That's more than nine months later. [tm4] The support has to be there [tm4b] when you file the return, so an opinion that comes later can't help. [wh] So is an opinion [ti3] worth nothing? No. [wh1] It can't be your [wh1b] substantial authority, because that comes [wh1c] only from the law. [wh2] But there's another defense, called [wh2b] reasonable cause. If you told a good adviser everything, and [wh2c] followed the advice [wh2d] in good faith, that can save you from the penalty.
 
 ## What changes for the CPA (preparer)
 
@@ -255,11 +255,12 @@ text @pp If he falls short, there is __@pp2 a preparer penalty__ for him
 # With a tax shelter, they __@ti2 need different things__
 buckets h=200
 - @sh1 ![preparer] Luis, the preparer
-  - @sh1 A reasonable belief that it is // __@sh1b* more likely than not__ to win
+  - @sh1 Must believe that it is // __@sh1b* more likely than not__ to win
   - @sh2 Disclosing it __@sh2b=yellow does not lower that__
+  - @sh5 The same for __@sh5b a reportable transaction__
 - @sh3 ![greta] Tina, the taxpayer
   - @sh3 __@sh3b=yellow No rung is high enough__
-  - @sh4 Even at 60%, // it __@sh4b can be penalized__
+  - @sh4 Even 60% __@sh4b can be penalized__
 --- @way
 # Her only way out is __@ti3 reasonable cause__
 table Who claimed it | What it takes
@@ -268,7 +269,7 @@ table Who claimed it | What it takes
 - @w3 Anybody, for a reportable transaction | All of that, and __@w3b it was disclosed__
 ```
 
-[pp] There's [pp2] a penalty for preparers, too, and Luis has [ti1] almost the same ladder. [n1] If the position isn't disclosed, she needs [n1b] substantial authority, and [n1c] so does he. [n2] If it is, [n2b] a reasonable basis is enough for her, [n2c] and for him. [sh] The difference is [ti2] a tax shelter. [sh1] Luis has to reasonably believe that it's [sh1b] more likely than not to win, [sh2] and disclosing it [sh2b] doesn't lower that. [sh3] But for Tina, [sh3b] no rung is high enough. [sh4] Even at 60%, a shelter [sh4b] can be penalized if it loses. [way] So her only way out is that other defense, [ti3] reasonable cause. [w1] For a person, that means [w1b] a good reason, and good faith. [w2] A corporation needs more. It has to have substantial authority, and [w2b] reasonably believe that it's more likely than not to win. [w3] And for a reportable transaction, anybody needs all of that, and [w3b] they must have disclosed it, too.
+[pp] There's [pp2] a penalty for preparers, too, and Luis has [ti1] almost the same ladder. [n1] If the position isn't disclosed, she needs [n1b] substantial authority, and [n1c] so does he. [n2] If it is, [n2b] a reasonable basis is enough for her, [n2c] and for him. [sh] The difference is [ti2] a tax shelter. [sh1] Luis has to reasonably believe that it's [sh1b] more likely than not to win, [sh2] and disclosing it [sh2b] doesn't lower that. [sh5] He needs the same for [sh5b] a reportable transaction. [sh3] But for Tina, [sh3b] no rung is high enough. [sh4] Even at 60%, a shelter [sh4b] can be penalized if it loses. [way] So her only way out is that other defense, [ti3] reasonable cause. [w1] For a person, that means [w1b] a good reason, and good faith. [w2] A corporation needs more. It has to have substantial authority, and [w2b] reasonably believe that it's more likely than not to win. [w3] And for a reportable transaction, anybody needs all of that, and [w3b] they must have disclosed it, too.
 
 ## Change the odds (change)
 

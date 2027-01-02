@@ -5,325 +5,352 @@ subtitle: Where to look, and what to do after finding one
 bear: calculator
 voice: Tegan
 spoken: shine
-strip: Hunt | Dominance | Respond | Report
 links: Auditing Related Parties: the chapter, practice questions, and simulations
 ---
 
-## The deals management leaves out (hook)
+## The names that are not on the list (hook)
 
 ```screen
-# The deals management __@ti1 does not list__
+# A related party __@ti1 can influence a company__
+cards h=230
+- @own ![owner] __@own+0.3 An owner__
+- @fam ![family] __@fam+0.3 The boss's family__
+- @ctl ![office] __@ctl+0.3 A company // that they control__
+text @mis What if __@mis2=yellow* nobody tells the auditor__?
+--- @ref
+# Refco was owed __@ti2* about $430 million__
 [left 38]
-image related-party-hidden-string 1:1 w=480
+image related-party-hidden-string 1:1 w=500
 [right]
-big Undisclosed related parties
+big @rd0 Refco was a broker
 list plain
-- @def Someone who can __@d1* influence the company__
-- @asc Accounting Standards Codification // __@a1* Topic 850 (ASC 850)__: __@arm not arm's length__
-- @risk Main risk: management __@r1=yellow* leaves one out__
---- @why
-# Why asking management __@ti2=yellow is never enough__
-cards h=195
-- @s1 ![audit-team-brainstorm] __@s1b* Team discussion__ ;; Brainstorm how // fraud could hide
-- @s2 ![boss] __@s2b* Ask management__ ;; List every party // and its controls
-- @s3 ![magnifier] __@s3b* Stay alert__ ;; Keep watching // all audit long
---- @meet
-# Meet __@ti3 Kodiak Properties Inc.__
-[left 38]
-image office 1:1 w=460
-[right]
-big Kodiak Properties Inc.
-list plain
-- @biz Manages __@b1 commercial offices__ in Year 2
-- @non Private client under __@g1* AICPA GAAS__
-- @rev Revenue: __@r2 $18 million__ // Materiality: __@m1 $300,000__
-- @ceo CEO Nora Chen owns __@c1 65%__
+- @rd1 It was owed __@rd1+0.6 by another company__
+- @rd2 And its own CEO // __@rd2+0.8* controlled that company__
+small @rd1 Refco, press release, October 11, 2005
+--- @mv
+# So why had __@ti3 nobody seen it__?
+timeline 0..12 pad=0
+- @mv year gray 0..6 One year
+- @mv year gray 6..12 The next year
+- @mv 6 w=300 __@m2+0.4 Year-end__
+- @m1 span gray 0..4.4 The CEO's company owes it
+- @m2 span green 4.6..7.4 __@m2+1.6* Somebody else__
+- @m3 span gray 7.6..12 The CEO's company again
+text @m4 In 2008, the CEO __@m4+0.8 pleaded guilty__
+small @m1 SEC, Litigation Release No. 20460, February 2008
 ```
 
-An undisclosed related party is someone who can [def] [d1] influence an audit client, yet never appears on management's list. [asc] [a1] Accounting Standards Codification Topic 850, or ASC 850, requires disclosing material deals [arm] not at arm's length. [risk] The audit danger is simple: management knows its ties better than we do, and may [ti1] [r1] leave one out. [why] That is why inquiry alone [ti2] is never enough. [s1] We start with the [s1b] engagement team discussion on how related parties could hide fraud. [s2] Next, we [s2b] ask management for its list of related parties and approval controls. [s3] Then we [s3b] stay alert throughout the whole audit. [meet] We will follow [ti3] Kodiak Properties Inc., [biz] a private [b1] office manager in Year 2. [non] Bear and Partners audits it under American Institute of Certified Public Accountants Generally Accepted Auditing Standards, or [g1] AICPA GAAS. [rev] Revenue is [r2] $18 million, and materiality is [m1] $300,000. [ceo] CEO Nora Chen owns [c1] 65%, and her list names just one sister warehouse firm. [title] In this video, we will [hunt] hunt through seven records past management's list, [unusual] spot red flags in an unusual fee, [dominance] test for dominant influence, [respond] follow the five required steps after finding a hidden party, [opinion] handle arm's-length claims and the opinion, and [issuer] see what public company rules add.
+A [ti1] related party is somebody who can influence a company. [own] It could be an owner, [fam] or somebody in the boss's family, [ctl] or another company that they control. If a company does an important deal with one, its notes have to say so. [mis] But what if it never tells us, [mis2] the auditors? [ref] In October 2005, [rd0] a broker called Refco said that it had been owed [ti2] about $430 million [rd1] by another company. [rd2] And its own CEO controlled that company. [mv] So why had [ti3] nobody seen it? [m1] For most of the year, the CEO's company owed that money. [m2] Just before year-end, short-term loans moved the debt to somebody else. [m3] And a few days later, it went back. [m4] In 2008, the CEO pleaded guilty. [title] In this video, we'll [ask] ask one company for its list, [hunt] look in seven other places, and [owner] find a name that isn't on it. We'll [fee] read a strange bill, [boss] watch how the boss decides things, and [respond] see what an auditor has to do next. Then we'll look at [told] what goes in writing, [report] what happens to the opinion, and [public] what's different at a public company.
 
-## Seven places to hunt (hunt)
+## We ask first (ask)
 
 ```screen
-strip 1
-# Look __@ti1 past management's list__
-cards h=180
-- @p1 ![board] __@p1b* Board minutes__ ;; Officer and // affiliate deals
-- @p2 ![contract] __@p2b* Contracts__ ;; Loans, leases, // and guarantees
-- @p3 ![five-audit-letters] __@p3b* Confirmations__ ;; Bank and // legal replies
-- @p4 ![filing-cabinet] __@p4b* Prior files__ ;; Past audits and // predecessor
+# Grizzly Properties Inc. __@ti1 runs office buildings__
+[left 38]
+image office 1:1 w=500
+[right]
+list plain
+- @npb It is __@npb+0.3 not a public company__
+- @nc Nora Chen is the CEO, // and she __@nc2 owns 65%__ of it
+text @mat Materiality is __@mat2* $300,000__
+--- @tm
+# First, __@ti2 our own team talks__
+[left 38]
+image audit-team-brainstorm 1:1 w=500
+[right]
+list plain
+- @tm1 How could somebody here __@tm1+1.0 hide a deal__?
+- @tm2 And __@tm2+0.3* who could do it__?
+--- @q
+# Then we ask for __@ti3 three things__
+cards h=210
+- @q1 ![checklist] __@q1+0.2 The names__ ;; Who is related, // and how?
+- @q2 ![handshake] __@q2+0.2 The deals__ ;; What did they do // this year?
+- @q3 ![stamp] __@q3+0.2* The controls__ ;; Who has to // approve them?
+--- @an
+# Her list has __@ti4=yellow only one name__
+[left 38]
+image warehouse 1:1 w=480
+[right]
+big @an2 Her sister's warehouse company
+list
+- (x@an3) @an3 We can't just __@an3+0.4=yellow take her word__ for it
+- (v@an4) @an4 The name that matters may be // __@an4+1.6* the one that she left out__
+```
+
+[ti1] Grizzly Properties runs office buildings. [npb] It isn't a public company. [nc] Nora Chen is the CEO, and she [nc2] owns 65% of it. [mat] Our materiality is [mat2] $300,000, so a bigger mistake could matter to a reader. [tm] Before we ask her anything, [ti2] our own team sits down and talks. [tm1] How could somebody here hide a deal? [tm2] And who could do it? [q] Then we ask Nora and her staff for [ti3] three things. [q1] Who are the related parties? [q2] What deals did they do with the company this year? [q3] And who has to approve those deals? [an] Nora gives us a list, with [ti4] one name on it. [an2] It's a warehouse company that her sister owns. [an3] But we can't just take her word for it. [an4] The name that matters may be the one that she left out.
+
+## Seven other places (hunt)
+
+```screen
+# Where else __@ti1 could a name turn up__?
+cards h=200
+- @p1 ![board] __@p1+0.2 The minutes__ ;; What did // the board approve?
+- @p2 ![contract] __@p2+0.2 Contracts__ ;; A promise for // somebody else
+- @p3 ![letter] __@p3+0.2 Answers__ ;; From the bank // and the lawyer
+- @p4 ![filing-cabinet] __@p4+0.2* Old files__ ;; Ours, or the // last auditor's
 --- @more
-# __@ti2 Three more records__ that expose ties
-table tight Independent source | What it reveals
-- @q1 __@q1b* Conflict questionnaires__ | Officers' outside interests
-- @q2 __@q2b* Tax and ownership files__ | Affiliates and true owners
-- @q3 __@q3b* SEC proxy filings (issuers)__ | Major owners and officers
+# Three more show __@ti2 who owns what__
+table Where we look | What it shows
+- @q1 __@q1b Conflict-of-interest forms__ | The officers' other businesses
+- @q2 __@q2+0.4 Tax and ownership records__ | Who owns which company
+- @q3 __@q3b* A proxy statement__ // (public companies) | Big owners, and their deals
 --- @bank
-# A bank confirmation __@ti3 breaks the silence__
-[left 59]
-doc Bank confirmation ;; First Valley Bank, Year 2
-- @bk1 Checking account | $840,000
-- @bk2 Term loan | $2,200,000
-- @bk3 (hl@bk3b) Guarantee | __@bk3c* $900,000 (Cedar Crest LLC)__
+# The bank's letter has __@ti3 a name that we don't know__
+[left 60]
+doc First Valley Bank ;; About Grizzly Properties Inc., December 31
+- @b1 Bank account | $840,000
+- @b2 Loan | $2,200,000
+- @b3 Guarantee for // __@b3c Cedar Crest LLC__ | ((@b3b $900,000))
 [right]
-image letter 1:1 w=360
-text @miss Cedar Crest LLC is // __@ms2=yellow* not on the list__
---- @link
-# State filings expose __@ti4=yellow the hidden tie__
-[left 40]
-image related-party-hidden-string 1:1 w=470
-[right]
-doc Ownership check ;; State and tax records
-- @lk1 Company | __@lk1b Cedar Crest LLC__
-- @lk2 Owner | __@lk2b* David Chen (CEO's spouse)__
-- @lk3 Address | __@lk3b Same as Nora's trust__
+image letter 1:1 w=400
+--- @gu
+# What is __@ti4 a guarantee__?
+cards h=210
+- @g1 ![bank] First Valley Bank ;; Lends $900,000
+- @g2 ![dark-office] Cedar Crest LLC ;; Borrows it
+- @g3 ![office] Grizzly Properties Inc. ;; Pays, __@g3b* if it doesn't__
+text @gn Nora's list __@gn+0.8=yellow* doesn't have Cedar Crest LLC__
 ```
 
-Step one: hunt [ti1] past management's list. [p1] Read [p1b] board and committee minutes for officer or affiliate approvals. [p2] Read [p2b] contracts, loans, and guarantees for insider leases or personal debt guarantees. [p3] Check [p3b] bank and legal confirmations for pledged assets or guarantees. [p4] And review [p4b] prior-year audit files and talk to any predecessor auditor. [more] [ti2] Three more records expose hidden ties. [q1] [q1b] Conflict-of-interest questionnaires show officers' outside businesses. [q2] [q2b] Tax returns and ownership records trace affiliates and true owners. [q3] For public companies, [q3b] SEC proxy statements list beneficial owners and executive deals. [bank] At Kodiak Properties Inc., a bank confirmation [ti3] breaks the silence. [bk1] Cash and [bk2] the term loan agree. [bk3] At the bottom, [bk3b] First Valley Bank reports a [bk3c] $900,000 loan guarantee for Cedar Crest LLC. [miss] Cedar Crest is [ms2] missing from management's list. [link] State filings and tax records reveal [ti4] the hidden tie. [lk1] [lk1b] Cedar Crest LLC is [lk2] owned 100% by [lk2b] David Chen, Nora's spouse, [lk3] sharing [lk3b] the exact address of Nora's personal trust.
+So [ti1] where else could a name turn up? [p1] The minutes show which deals the board approved, and with whom. [p2] Contracts and loans may have a promise that the company made for somebody else. [p3] The bank and the lawyer answer our letters, and they may mention a name. [p4] And old files have the names from last year. If another auditor did that audit, we ask them. [more] Three more places show [ti2] who owns what. [q1] Officers fill out [q1b] conflict-of-interest forms, which ask about their other businesses. [q2] Tax returns and ownership records show who owns which company. [q3] And a public company sends its shareholders [q3b] a proxy statement before they vote. It lists the big owners, and their deals with the company. [bank] At Grizzly, we find it in [ti3] the bank's letter. [b1] The bank account is right, [b2] and so is the loan. [b3] But then there's a guarantee, [b3b] for $900,000, for a company called [b3c] Cedar Crest. [gu] What's [ti4] a guarantee? [g1] The bank lent $900,000 [g2] to Cedar Crest. [g3] And Grizzly promised to pay [g3b] if Cedar Crest doesn't. [gn] And that name isn't on Nora's list.
 
-## Warning signs in an unusual deal (unusual)
+## Who is Cedar Crest? (owner)
 
 ```screen
-# Then we spot __@ti1 a December 28 fee__
+# Who __@ti1 owns Cedar Crest LLC__?
+[left 50]
+doc State record ;; Cedar Crest LLC
+- @s1 Business | Advice
+- @s2 Owner | __@s2b* David Chen__
+[right]
+doc Nora Chen's form ;; From last year
+- @f1 Married to | __@f1b* David Chen__
+- @f2 Family businesses | __@f2b=yellow* None__
+--- @map
+# So is it __@ti2 a related party__?
+[left 38]
+image wedding 1:1 w=460
+[right]
+table Who counts | Here
+- @c1 More than 10% of the votes | @c1b __@c1b+0.2 Nora, with 65%__
+- @c2 Their close family | @c2b __@c2b+0.2 David, her spouse__
+- @c3 A company that they control | @c3b __@c3b+0.2* Cedar Crest LLC__
+text @c4 It is a related party, and __@c4b=yellow* nobody told us__
+```
+
+So [ti1] who owns Cedar Crest? [s1] The state has a record of it, [s2] and the owner is [s2b] David Chen. [f1] Now look at the form that Nora filled out last year. [f1b] She's married to David Chen. [f2] And where it asks about family businesses, [f2b] she wrote "none". [map] So does it [ti2] count? [c1] Somebody with more than 10% of the votes is a related party, [c1b] and Nora has 65%. [c2] So is their close family, [c2b] like her spouse. [c3] And so is a company that any of them control. [c3b] That's Cedar Crest. [c4] It's a related party, and [c4b] nobody told us.
+
+## A bill at the end of December (fee)
+
+```screen
+# Is there __@ti1 anything else__?
 [left 58]
-doc Advisory contract ;; Kodiak Properties Inc.
-- @u1 Date | __@u1b December 28, Year 2__
-- @u2 Payee | __@u2b Cedar Crest LLC__
-- @u3 Fee billed | __@u3b* $480,000__
-- @u4 Signed by | __@u4b=yellow Nora Chen alone__
+doc Bill from Cedar Crest LLC ;; To Grizzly Properties Inc.
+- @u1 Date | __@u1+0.5 December 28__
+- @u2 For | Advice
+- @u3 Amount | ((@u3b $480,000))
+- @u4 Approved by | __@u4b=yellow* Only Nora Chen__
 [right]
-image magnifier 1:1 w=370
-text @sut A __@sut2* significant unusual // transaction__
---- @bal
-# Most was paid fast, __@ti5 with $120,000 left__
-stack max=480000 Advisory fee billed by Cedar Crest LLC
-- @ba1 gray 360000 $360,000 ;; Paid before year-end
-- @ba2 green 120000 __@ba2b* $120,000__ ;; Still owed Dec 31
-text @ba3 Both the fee and year-end balance // must be __@ba3b* tested and disclosed__
+image consultant 1:1 w=420
 --- @mkt
-# __@ti2=yellow Twice the going rate__, no clear purpose
-stack max=480000 Advisory fee versus market quotes
-- @mk1 gray 240000 $240,000 ;; Typical market rate
-- @mk2 green 240000 __@mk2b $240,000__ ;; Unexplained excess
-eq @mk3 $480,000 | @mk4 ÷ $240,000 | @mk5 = [g:**2× market**]
-text @pur Always evaluate the __@pur2* business purpose__
---- @flags
-# __@ti3 Four classic red flags__ to watch for
-table tight Red flag | Example
-- @f1 __@f1b* Unusual timing or size__ | Big deal in the last week
-- @f2 __@f2b* Off-market terms__ | No-interest loan or 2× price
-- @f3 __@f3b* Little substance__ | Newly formed shell company
-- @f4 __@f4b* Shared details__ | Same address or officer
---- @who
-# Importance alone __@ti4=yellow is not a related party__
-cards h=190
-- @nr1 ![supermarket] __@nr1b 40% customer__ ;; Ordinary terms // __@nr1c=yellow* Concentration__
-- @nr2 ![bank] __@nr2b Major lender__ ;; Market-rate loan // __@nr2c=yellow* Not related__
-- @nr3 ![shares] __@nr3b 8% investor__ ;; No board seat // __@nr3c=yellow* Not related__
---- @rl
-# Who counts under __@ti6 ASC 850__?
-cards h=190
-- @rl1 ![shareholders] __@rl1b* Principal owners__ ;; Over 10% of // voting stock
-- @rl2 ![family] __@rl2b* Officers & family__ ;; Management and // immediate family
-- @rl3 ![office] __@rl3b* Affiliates__ ;; Investees and // controlled firms
-```
-
-We immediately search disbursements for Cedar Crest and spot [ti1] a [u1] [u1b] December 28, Year 2 advisory contract [u2] with [u2b] Cedar Crest LLC. [u3] The fee is [u3b] $480,000, [u4] and Nora signed it [u4b] alone with no board vote. [sut] That is a [sut2] significant unusual transaction: outside normal operations in timing, size, and terms. [bal] [ba1] Kodiak Properties Inc. already wired $360,000 before December 31, [ba2] leaving [ba2b] $120,000 unpaid at year-end, [ti5] so [ba3] both numbers must be [ba3b] tested and disclosed. [mkt] Market quotes for similar advisory work run [mk1] $240,000. [mk2] Cedar Crest billed an extra [mk2b] $240,000: [mk3] $480,000 [mk4] divided by $240,000 [mk5] equals [ti2] twice the going rate. [pur] Whenever a deal looks strange, evaluate its [pur2] business purpose, because weak rationale often hides a related party or fraud. [flags] Remember [ti3] four exam red flags. [f1] [f1b] Unusual timing or size, like a last-week deal. [f2] [f2b] Off-market terms, like zero-interest officer loans or double pricing. [f3] [f3b] Entities with little economic substance. [f4] And [f4b] shared addresses, owners, or officers. [who] Do not fall for the classic trap: [ti4] importance alone never makes a party related. [nr1] A [nr1b] 40% customer on normal terms is a [nr1c] concentration, not a related party. [nr2] A [nr2b] major bank at market rates is [nr2c] not related, [nr3] and an [nr3b] 8% investor with no board seat is [nr3c] not related either. [rl] Under [ti6] ASC 850, related ties require influence: [rl1] [rl1b] principal owners holding over 10% of voting stock, [rl2] [rl2b] management and their immediate families, [rl3] plus [rl3b] affiliates, equity investees, and firms they control.
-
-## Dominant influence and fraud risk (dominance)
-
-```screen
-strip 2
-# __@ti1* Behavior__, not ownership, shows dominance
-[left 38]
-image boss 1:1 w=470
-[right]
-big Dominant influence
-list plain
-- @own Nora owns __@ow2 65%__ of // Kodiak Properties Inc.
-- @not Ownership alone makes her // a __@nt2 principal owner__
-- @beh Dominance shows in __@bh2* how // decisions get made__
---- @signs
-# __@ti2 Four signs__ of dominant influence
+# Would anybody else __@ti2 pay that much__?
+stack max=480000 The bill: $480,000
+- @k1 gray 240000 ((@k1b=black $240,000)) ;; What others charge
+- @k2 green 240000 ((@k2b $240,000)) ;; Nobody can explain it
+text @sig This is __@sig2 a significant unusual transaction__
+text @pur So what was __@pur2* its business purpose__?
+--- @paid
+# What is __@ti3 in the statements__?
+journal
+- @j1 Dr Fees for advice | 480,000
+- @j2 Cr Cash | 360,000
+- @j3 Cr Owed to Cedar Crest LLC | 120,000
+text @j4 We test __@j4+0.3* the fee, and what is still owed__
+--- @sgn
+# Four things should __@ti4 make you look twice__
 list numbers
-- @d1 __@d1b* Vetoes decisions__ ;; Overrules officers or board
-- @d2 __@d2b* Final approval__ ;; Big deals go to them last
-- @d3 __@d3b* No board debate__ ;; Proposals pass unchallenged
-- @d4 __@d4b* Skips review__ ;; Family deals avoid checks
---- @check
-# Testing Nora Chen at __@ti3 Kodiak Properties Inc.__
-fork
-- @c1 Did she __@c1b veto__ a CFO refinancing? ;; Yes, in June | @c1+0.5 No > Normal governance
-- @c2 Did the board pass it with __@c2b no debate__? ;; Five-minute sign-off | @c2+0.5 No > Controls operate
-- @c3 (end) __@c3b* Fraud risk factor__ under AICPA GAAS
---- @mean
-# Dominant influence is __@ti4=yellow not guilt__, it is risk
-buckets h=190
-- @ho ![board] Not wrongdoing alone
-  - @ho1 Many owner-run firms // are __@ho1b run honestly__
-  - @ho2 Independent audit committee // is a __@ho2b check, not dominance__
-- @rs ![open-gate] Weakens controls
-  - @rs1 Weigh in assessing // __@rs1b* fraud risk__ under GAAS
-  - @rs2 Test __@rs2b* deals they started__ // and read minutes closely
+- @w1 __@w1+0.3 A strange date, or size__ ;; A big deal in the last week
+- @w2 __@w2+0.3 A strange price__ ;; Or a loan with no interest
+- @w3 __@w3+0.3 No real business__ ;; A company that seems to do nothing
+- @w4 __@w4+0.3* Something shared__ ;; An address, an owner, or an officer
 ```
 
-Step two: dominant influence. [own] Nora owns [ow2] 65% of Kodiak Properties Inc. [not] Watch the trap: ownership alone makes her a [nt2] principal owner, not automatically dominant. [beh] [ti1] [bh2] Behavior in how decisions get made proves dominance. [signs] Look for [ti2] four behavioral signs. [d1] First, [d1b] vetoing major management or board decisions. [d2] Second, routing major deals to them for [d2b] final approval. [d3] Third, [d3b] little or no board debate over their proposals. [d4] Fourth, family deals that [d4b] skip independent review. [check] Apply those checks at [ti3] Kodiak Properties Inc. [c1] Did Nora [c1b] veto a CFO-backed refinancing? Yes. [c2] Did the board pass Cedar Crest with [c2b] no debate or independent review? Yes. [c3] Under AICPA GAAS, dominant influence is a [c3b] fraud risk factor we weigh when assessing fraud risk. [mean] Still, dominance is [ti4] not guilt by itself. [ho] [ho1] Many owner-run firms are [ho1b] completely honest, [ho2] and independent audit committee directors act as a [ho2b] check, not a sign of dominance. [rs] Dominance simply weakens controls, [rs1] so we factor it into [rs1b] fraud risk under GAAS, [rs2] test [rs2b] deals the dominant party initiated in more detail, and scrutinize board minutes.
+If there's one deal, [ti1] there may be more. So we search everything that Grizzly paid, and we find a bill from Cedar Crest. [u1] It's dated December 28, [u2] and it's for advice. [u3] It comes to [u3b] $480,000, [u4] and [u4b] only Nora approved it. [mkt] Would anybody else [ti2] pay that much? [k1] Other advisers would charge about [k1b] $240,000. [k2] So nobody can explain the other [k2b] $240,000. [sig] The standards call this [sig2] a significant unusual transaction. Its size, its timing, or its terms aren't normal for this company. [pur] So we ask about [pur2] its business purpose. What did Grizzly need it for? [paid] And what's [ti3] in the statements? [j1] The whole fee is an expense, $480,000. [j2] Grizzly paid $360,000 before year-end, [j3] so it still owed $120,000 on December 31. [j4] We test both. [sgn] In any audit, four things should [ti4] make you look twice. [w1] A strange date, or size, like a big deal in the last week. [w2] A strange price, or a loan with no interest. [w3] A company that seems to do nothing. [w4] And somebody who shares an address, an owner, or an officer with your client.
 
-## After finding a hidden party (respond)
-
-```screen
-strip 3
-# Finding a hidden party triggers __@ti1 five steps__
-svg h=350
-<trail y="150" stops="e1 140, e2 450, e3 760, e4 1070, e5 1380" />
-<g data-at="e1"><icon name="users" x="140" y="64" size="48" /><text x="140" y="216" text-anchor="middle" hl="e1b">Tell team</text><text x="140" y="264" text-anchor="middle" class="ax">Promptly</text></g>
-<g data-at="e2"><icon name="files" x="450" y="64" size="48" /><text x="450" y="216" text-anchor="middle" hl="e2b">Get all deals</text><text x="450" y="264" text-anchor="middle" class="ax">Every one</text></g>
-<g data-at="e3"><icon name="shield-alert" x="760" y="64" size="48" /><text x="760" y="216" text-anchor="middle" hl="e3b">Why missed?</text><text x="760" y="264" text-anchor="middle" class="ax">Control gap</text></g>
-<g data-at="e4"><icon name="clipboard-check" x="1070" y="64" size="48" /><text x="1070" y="216" text-anchor="middle" hl="e4b*">Test deals</text><text x="1070" y="264" text-anchor="middle" class="ax">Substantively</text></g>
-<g data-at="e5"><icon name="search" x="1380" y="64" size="48" /><text x="1380" y="216" text-anchor="middle" hl="e5b*">More hidden?</text><text x="1380" y="264" text-anchor="middle" class="ax">Reconsider</text></g>
---- @sub
-# Substantive tests on __@ti2 agreements and notes__
-cards h=190
-- @t1 ![contract] __@t1b* Agreements__ ;; Business purpose, // approval, matching terms
-- @t2 ![notes] __@t2b* Accounting & notes__ ;; Complete amounts // and year-end balances
---- @ext
-# Confirm externally and check __@ti5 ability to pay__
-cards h=190
-- @t3 ![five-audit-letters] __@t3b* External confirmations__ ;; Confirm terms with // banks or guarantors
-- @t4 ![safe] __@t4b* Ability to pay__ ;; Inspect financials // when party owes client
---- @intent
-# What if the omission was __@ti3=yellow intentional__?
-[left 38]
-image audit-team-brainstorm 1:1 w=470
-[right]
-list numbers
-- @in1 Evaluate the risk of __@in1b=yellow* fraud__
-- @in2 Reassess __@in2b* every other // representation__ management gave
-- @in3 Do __@in3b=yellow* not withdraw or qualify__ // before investigating
---- @rep
-# Put management's word __@ti4 in writing__
-[left 57]
-doc Written representations ;; Management confirms
-- @rp1 Identity of __@rp1b* all related parties__ known
-- @rp2 All relationships and __@rp2b transactions__
-- @rp3 Proper accounting and __@rp3b disclosure__
-[right]
-image signs-report 1:1 w=390
-text @no Never includes a claim // that terms were __@no2=yellow* arm's length__
-```
-
-Step three: uncovering a related party management hid triggers [ti1] five mandatory steps. [e1] First, [e1b] tell the engagement team promptly so nobody overlooks the same name elsewhere. [e2] Second, ask management to [e2b] identify every deal with Cedar Crest, not just the loan guarantee. [e3] Third, ask [e3b] why controls failed to identify the party. [e4] Fourth, [e4b] perform substantive tests on every deal. [e5] Fifth, [e5b] reconsider whether other undisclosed parties exist. [sub] Start substantive testing on [ti2] agreements and notes. [t1] Read the [t1b] contracts for business purpose, authorization, and matching terms. [t2] Check [t2b] accounting and note disclosures for completeness. [ext] When internal records are not enough, look outside and check [ti5] ability to pay. [t3] Send [t3b] confirmations to banks, guarantors, or counterparties. [t4] And for any large balance owed by a related party, inspect its financial statements to check [t4b] ability to pay. [intent] What if Nora hid Cedar Crest [ti3] on purpose? [in1] Intentional omission raises serious [in1b] fraud implications. [in2] We reassess the reliability of [in2b] all other management representations. [in3] Watch the trap: do [in3b] not withdraw or qualify prematurely before investigating the facts. [rep] At completion, management puts its word [ti4] in the representation letter, [rp1] confirming it disclosed [rp1b] every known related party, [rp2] all [rp2b] relationships and deals, [rp3] and proper accounting and [rp3b] disclosure. [no] That letter never claims terms were [no2] arm's length, because arm's-length terms take evidence, not management's promise.
-
-## Arm's-length claims and the opinion (opinion)
+## How the boss decides (boss)
 
 ```screen
-strip 4
-# Note 12 covers __@ti1 the required facts__
-[left 59]
-doc Draft Note 12 ;; Kodiak Properties Inc.
-- @n1 Relationship | __@n1b Owned by CEO's spouse__
-- @n2 Deals | __@n2b $480,000 fee; $900,000 loan__
-- @n3 Owed Dec 31 | __@n3b* $120,000__
-[right]
-image notes 1:1 w=360
-text @n4 Under __@n4b ASC 850__, all four // facts must appear
---- @arm
-# Then Note 12 adds __@ti5=yellow one forbidden line__
-[left 55]
-doc Extra line ;; Draft Note 12
-- @a1 ~~@cut Terms equivalent to arm's length~~
-[right]
-big @a2 __@a2b* Arm's-length claim__
-list plain
-- @a3 Allowed under __@a3b ASC 850__ // only if __@a3c* substantiated__
-- @a4 Paying 2× market rate // __@a4b=yellow* cannot be proven__
---- @dep
-# Unsupported claim versus __@ti2 missing records__
-buckets h=185
-- @ga ![notes] Unsupported arm's-length claim
-  - @ga1 Breaks GAAP: // __@ga1b=yellow* misstatement__
-  - @ga2 __@ga2b* Qualified or adverse__
-  - @ga3 Emphasis paragraph // __@ga3b=yellow* cannot cure__ it
-- @sc ![scope-limitation-locked-door] Refuses contracts
-  - @sc1 Missing evidence: // __@sc1b=yellow* scope limitation__
-  - @sc2 __@sc2b* Qualified or disclaimer__
-  - @sc3 Tell governance, weigh // __@sc3b integrity__
---- @st
-# Two questions decide __@ti3 the audit opinion__
-stairs
-- @st1 Do we have enough // __@st1b evidence__? | @st1+0.5 No > Qualified, or disclaimer
-- @st2 Are accounting and // __@st2b ASC 850 notes right__? | @st2+0.5 No > Qualified, or adverse
-- @st3 (end) __@st3b* Unmodified__ // opinion
---- @em
-# What if huge deals are __@ti6 properly disclosed__?
+# Does Nora have __@ti1 dominant influence__?
 [left 38]
-image report 1:1 w=450
+image crown 1:1 w=440
 [right]
 list
-- (v@em1) @em1 The opinion stays __@em1b* unmodified__, // however large the transactions
-- (v@em2) @em2 Optional __@em2b* emphasis-of-matter__ // paragraph pointing to the note
---- @edge
-# Watch the __@ti4 two disclosure edges__
-table tight Situation | Note under ASC 850?
-- @ed1 Consolidated sale eliminated | @ed1b __@ed1c=yellow* No__
-- @ed2 Ordinary officer salaries | @ed2b __@ed2c=yellow* No__
-- @ed3 Common control, __@ed3b zero deals__ | @ed3c __@ed3d* Yes__
-text @ed4 Disclose __@ed4b* control__ if it could significantly alter results
-```
-
-Step four: reporting. Nora drafts Note 12 with [ti1] the required facts: [n1] [n1b] the spousal tie, [n2] [n2b] the $480,000 fee and $900,000 loan guarantee, [n3] and the [n3b] $120,000 owed at year-end. [n4] Under [n4b] ASC 850, those four facts belong in the note. [arm] Then Nora adds [ti5] one extra line [a1] claiming [cut] terms equivalent to arm's length. [a2] That is an [a2b] arm's-length claim. [a3] [a3b] ASC 850 permits it only when management can [a3c] substantiate it. [a4] Paying double the market rate [a4b] cannot be proven, so the line must come out. [dep] Watch how management's refusal changes the opinion. [ga] Leaving an unsupported arm's-length claim in Note 12 breaks GAAP, creating [ga1] a [ga1b] misstatement, not a scope limitation. [ga2] Issue a [ga2b] qualified or adverse opinion, [ga3] because an emphasis-of-matter paragraph [ga3b] cannot fix a misstated note. [sc] By contrast, refusing contracts gives [ti2] missing records: [sc1] a [sc1b] scope limitation. [sc2] Issue a [sc2b] qualified opinion or disclaimer, [sc3] tell governance, and weigh management's [sc3b] integrity and possible withdrawal. [st] Put [ti3] both questions together. [st1] Enough [st1b] evidence? If not, qualified or disclaimer. [st2] Accounting and [st2b] ASC 850 notes right? If not, qualified or adverse. [st3] Pass both for an [st3b] unmodified opinion. [em] And if huge related party deals are [ti6] properly disclosed? [em1] The opinion stays [em1b] unmodified, [em2] and we may add an optional [em2b] emphasis-of-matter paragraph pointing readers to the note. [edge] Finally, know [ti4] two ASC 850 edges. [ed1] Consolidated sales eliminated in consolidation get [ed1b] [ed1c] no note. [ed2] Ordinary officer salaries get [ed2b] [ed2c] no note either. [ed3] Yet two companies under common control with [ed3b] zero deals still get [ed3c] [ed3d] a yes: [ed4] disclose the [ed4b] control relationship if it could significantly alter results.
-
-## What PCAOB adds for issuers (issuer)
-
-```screen
-strip off
-# Switch to an issuer: __@ti1 Polar Logistics Inc.__
+- (x@o1) @o1 Owning 65% __@o1+1.2=yellow is not enough__ to say so
+- (v@o2) @o2 Look at __@o2+0.4* how decisions are made__
+--- @four
+# There are __@ti2 four signs__
+table The sign | At Grizzly Properties Inc.
+- @d1 She says no, and that's the end of it | @d1b __@d1b+0.4 The CFO's loan, in June__
+- @d2 Big deals wait for her last word | @d2b __@d2b+0.1 Always__
+- @d3 The board hardly talks about them | @d3b __@d3b+0.4 Five minutes, for a budget__
+- @d4 Nobody checks the family's deals | @d4b __@d4b+0.4* The bill for advice__
+--- @mean
+# Has she __@ti3 done something wrong__?
 [left 38]
-image ticker 1:1 w=460
+image open-gate 1:1 w=480
 [right]
-big Public Company Accounting // Oversight Board (PCAOB)
 list plain
-- @pc1 Applies to __@pc1b public issuers__
-- @pc2 Understand __@pc2b* executive officers' // financial relationships__
-- @pc3 Share __@pc3b* our evaluation__ // with the audit committee
---- @exec
-# Understand incentives, __@ti2=yellow not pay fairness__
-buckets h=190
-- @ex1 ![audit] What the PCAOB requires
-  - @ex1a Read __@ex1b* employment contracts__ // and the proxy statement
-  - @ex1c Spot __@ex1d* earnings bonuses__, // loans, and special perks
-- @ex2 ![gavel] What it does NOT require
-  - @ex2a Do __@ex2b=yellow* not judge__ if pay // is reasonable
-  - @ex2c Do __@ex2d=yellow* not audit__ personal // tax returns of officers
---- @ac
-# What goes to __@ti3 the audit committee__
-[left 57]
-doc PCAOB committee report ;; Polar Logistics Inc.
-- @ac1 Our __@ac1b* evaluation__ of identification, // accounting, and disclosure
-- @ac2 Any __@ac2b* undisclosed parties__ found
-- @ac3 __@ac3b* Significant unusual transactions__
-[right]
-image board 1:1 w=390
-text @ac4 Not a deal list, and // __@ac4b=yellow* no arm's-length opinion__
+- @n1 Many owners __@n1+0.3 run an honest company__
+- @n2 But here, __@n2+0.5=yellow nobody can stop her__
+- @n3 That is __@n3+0.3 a fraud risk factor__
+- @n4 So look harder at // __@n4+0.6* the deals that she started__
 ```
 
-Now switch to a public company, [ti1] Polar Logistics Inc., under [pc1] Public Company Accounting Oversight Board, or PCAOB, standards for [pc1b] public issuers. [pc2] First, we must understand [pc2b] executive officers' financial relationships. [pc3] Second, we report [pc3b] our evaluation to the audit committee. [exec] On executive pay, [ti2] understand incentives, not fairness. [ex1] [ex1a] Read [ex1b] employment contracts and the proxy statement [ex1c] to spot [ex1d] earnings-based bonuses, officer loans, or special perks that create pressure to misstate earnings. [ex2] [ex2a] We do [ex2b] not judge whether pay is reasonable, [ex2c] and we do [ex2d] not audit personal taxes. [ac] Finally, know what goes to [ti3] the audit committee. [ac1] Even with clean disclosures, PCAOB standards require our [ac1b] evaluation of how Polar Logistics Inc. identified, accounted for, and disclosed related parties, [ac2] plus any [ac2b] undisclosed parties found [ac3] and [ac3b] significant unusual transactions. [ac4] We do not list every deal, and we give [ac4b] no arm's-length opinion.
+Only Nora approved that bill. So does she have what the standards call [ti1] dominant influence? [o1] She owns 65%, but that isn't enough to say so. [o2] You have to look at how decisions are made. [four] There are [ti2] four signs. [d1] Does she say no, and that's the end of it? [d1b] In June, the CFO wanted a new loan, and she stopped it. [d2] Do big deals wait for her last word? [d2b] Always. [d3] Does the board hardly talk about what she wants? [d3b] It passed her whole budget in five minutes. [d4] And do her family's deals go through with nobody checking? [d4b] That bill did. [mean] That doesn't mean that she's [ti3] done something wrong. [n1] Many owners run an honest company. [n2] But here, nobody can stop her if she isn't honest. [n3] That's a fraud risk factor, something that makes fraud more likely. [n4] So we look harder at the deals that she started.
 
-## The whole playbook on one screen (recap)
+## What we have to do next (respond)
 
 ```screen
-# Hunt, test dominance, respond, and protect the opinion
-recap
-- @r1 :search: Beyond inquiry | __@z1* Minutes, contracts, confirmations, tax files__
-- @r2 :triangle-alert: Unusual deals | Check __@z2* business purpose__ on odd terms
-- @r3 :crown: Dominance | Shown by __@z3* behavior__; weigh __@z4* fraud risk__
-- @r4 :clipboard-check: Found hidden | Tell team, __@z5* get all deals__, test, check more
-- @r5 :file-warning: Arm's length | Unsupported claim: __@z6* GAAP departure__
-- @r6 :landmark: PCAOB issuers | __@z7* Executive ties__ and __@z8* committee evaluation__
+# Nobody told us, so there are __@ti1 five things to do__
+list numbers
+- @e1 __@e1+0.4 Tell our whole team__ ;; Right away
+- @e2 __@e2+0.9 Get every deal__ ;; Not just these two
+- @e3 __@e3+0.4 Ask what failed__ ;; Why did the controls miss it?
+- @e4 __@e4+0.4 Test each deal__ ;; The fee, and the guarantee
+- @e5 __@e5+0.4* Look again__ ;; For any other names
+--- @tst
+# So how do we __@ti2 test the guarantee__?
+table We ask | We look at
+- @t1 What did it promise? | @t1b __@t1b+0.2 The agreement__
+- @t2 Who approved it? | @t2b __@t2b+0.2 The minutes__
+- @t3 Is that the whole deal? | @t3b __@t3b+0.2 A letter from the bank__
+- @t4 Can Cedar Crest LLC pay its loan? | @t4b __@t4b+0.4* Its financial statements__
+text @t5 If it can't, the company could lose up to __@t5b=yellow* $900,000__
+--- @int
+# Did Nora leave it out __@ti3=yellow on purpose__?
+[left 38]
+image key-not-handed-over 1:1 w=480
+[right]
+list
+- (v@i1) @i1 Think about __@i1+0.4=yellow fraud__
+- (v@i2) @i2 Go back over __@i2+0.5* everything else // that she told us__
+- (x@i3) @i3 Don't quit, or change the opinion, // __@i3+1.6* before you have the facts__
 ```
 
-Here is the playbook. [r1] Look past management's list into [z1] minutes, contracts, confirmations, and tax files. [r2] Question the [z2] business purpose of unusual or off-market deals. [r3] Dominant influence shows in [z3] behavior, raising [z4] fraud risk. [r4] Finding a hidden party means telling the team, [z5] getting all deals, asking why controls failed, testing substantively, and checking for others. [r5] An unsupported arm's-length claim is a [z6] GAAP departure, leading to a qualified or adverse opinion. [r6] And for public issuers under PCAOB rules, understand [z7] executive financial relationships and share your [z8] evaluation with the audit committee.
+Cedar Crest is related, and nobody told us. So there are [ti1] five things to do. [e1] We tell our whole team, right away, because somebody may have seen that name already. [e2] We ask for every deal with Cedar Crest, not just these two. [e3] We ask why Grizzly's own controls missed it. [e4] We test each deal. [e5] And we look again, for any other names. [tst] So how do we [ti2] test the guarantee? [t1] What did Grizzly promise? [t1b] We read the agreement. [t2] Who approved it? [t2b] We read the minutes. [t3] Is that the whole deal? [t3b] We can ask the bank. [t4] And can Cedar Crest pay its loan? [t4b] For that, we need its own financial statements. [t5] If it can't, Grizzly could lose up to [t5b] $900,000. [int] Did Nora leave it out [ti3] on purpose? [i1] If it looks that way, we have to think about fraud. [i2] And we go back over everything else that she told us. [i3] But we don't quit, and we don't change our opinion, before we have the facts.
+
+## What goes in writing (told)
+
+```screen
+# At the end, management __@ti1 signs a letter__
+[left 38]
+image signs-report 1:1 w=500
+[right]
+list
+- (v@l1) @l1 We told you about __@l1+0.8 every related party__
+- (v@l2) @l2 And about __@l2+0.3 every deal__ with them
+- (v@l3) @l3 The statements __@l3+0.8* have them right__
+text @l4 It does __@l4+0.4=yellow not replace__ our tests
+--- @note
+# What does __@ti2 the note__ have to say?
+[left 62]
+doc Note 12: Related parties ;; Grizzly Properties Inc.
+- @n1 Who | __@n1+1.6 The CEO's spouse's company__
+- @n2 Fee for advice | __@n2+0.8 $480,000__
+- @n3 Still owed | __@n3+0.5 $120,000__
+- @n4 Guarantee | __@n4+0.5* $900,000__
+[right]
+image notes 1:1 w=400
+--- @arm
+# Nora __@ti3=yellow adds a line__
+[left 52]
+doc One more line ;; For note 12
+- @a1 ~~@cut What anybody would pay~~
+[right]
+big @a2 __@a2+0.3 An arm's-length claim__
+list plain
+- @a3 Only if the company // __@a3+1.2 can prove it__
+- @a4 Others charge ((@a4b=black $240,000))
+```
+
+At the end of the audit, [ti1] management signs a letter to us. [l1] It says that they told us about every related party, [l2] and every deal with them, [l3] and that the statements have them right. [l4] But it doesn't replace our tests. [note] What does [ti2] the note have to say? [n1] First, how they're related. Cedar Crest belongs to the CEO's spouse. [n2] Then the fee, $480,000, [n3] and what's still owed, $120,000. [n4] And the guarantee, $900,000. [arm] Then Nora [ti3] adds a line. [a1] It says that the fee is what anybody would pay. [a2] That's called an arm's-length claim. [a3] The accounting rules allow it only if the company can prove it. [a4] And others charge [a4b] $240,000. So that line [cut] has to come out.
+
+## Wrong, or missing? (report)
+
+```screen
+# Two problems that are __@ti1 easy to mix up__
+buckets h=220
+- @g ![notes] She leaves the line in
+  - @g1 We know that the note __@g1+0.7 is wrong__
+  - @g2 That is __@g2+0.3 a misstatement__
+- @m ![scope-limitation-locked-door] She won't show us the contract
+  - @m1 We __@m1+0.3=yellow can't tell__ if it is wrong
+  - @m2 That is __@m2+0.3* a scope limitation__
+--- @grid
+# How far __@ti2 could it reach__?
+table | It is wrong | We can't tell
+- @r1 Material, but in one place | @r1b __@r1b+0.3 Qualified__ | @r1c __@r1c+0.1 Qualified__
+- @r2 Pervasive: all through the statements | @r2b __@r2b+0.3=yellow Adverse__ | @r2c __@r2c+0.5=yellow* Disclaimer__
+text @r3 She is the one who said no, // so we __@r3+0.8* tell the board__, too
+--- @ok
+# And if the note __@ti3 is right__?
+[left 38]
+image report 1:1 w=480
+[right]
+list
+- (v@k1) @k1 The opinion is __@k1+0.3 unmodified__, // however big the deals are
+- (v@k2) @k2 We may add __@k2+0.4* an emphasis-of-matter // paragraph__ that points to the note
+- (x@k3) @k3 It __@k3+0.6=yellow can't fix__ a wrong note
+```
+
+So what happens to our opinion? There are two problems that are [ti1] easy to mix up. [g] Say that Nora leaves the line in. [g1] We know that the note is wrong. [g2] That's a misstatement. [m] Or say that she won't show us the contract with Cedar Crest, and we can't get the evidence in another way. [m1] Now we can't tell if something's wrong. [m2] That's a scope limitation. [grid] Next, [ti2] how far could it reach? [r1] If it's material, but it stays in one place, [r1b] the opinion is qualified [r1c] both times. [r2] If it's pervasive, which means that it runs all through the statements, [r2b] it's adverse when we know they're wrong, [r2c] and a disclaimer when we can't tell. [r3] And if Nora said no to us, we tell the board, too. [ok] What if the note [ti3] is right? [k1] Then it's unmodified, however big the deals are. [k2] We may add an emphasis-of-matter paragraph, which points readers to the note. [k3] But it can't fix a note that's wrong.
+
+## If the company is public (public)
+
+```screen
+# Whose rules __@ti1 do we follow__?
+table The company | The rules
+- @pu1 Grizzly Properties Inc. // Not public | @pu1b __@pu1b+0.2 The AICPA's__
+- @pu2 A public company | @pu2b __@pu2b+0.2* The PCAOB's__
+text @pu3 They add __@pu3+0.3* two things__
+--- @ex
+# One: how are __@ti2 the executives paid__?
+[left 38]
+image contract 1:1 w=480
+[right]
+list
+- (v@x1) @x1 A bonus that __@x1+0.6 depends on profit__
+- (v@x2) @x2 __@x2+0.4* Loans__, and other favors
+- (x@x3) @x3 We don't say if the pay __@x3+0.8=yellow is too high__
+--- @ac
+# Two: what do we tell __@ti3 the audit committee__?
+[left 38]
+image board 1:1 w=500
+[right]
+list numbers
+- @y1 How well the company __@y1+0.6 finds // and discloses__ its related parties
+- @y2 Any name __@y2+0.5 that nobody told us__
+- @y3 Any __@y3+0.3* significant unusual transaction__
+```
+
+Last, whose rules [ti1] do we follow? [pu1] Grizzly isn't public, so we followed [pu1b] the AICPA's. [pu2] For a public company, [pu2b] it's the PCAOB's, [pu3] and they add two things. [ex] One, we learn how [ti2] the executives are paid. [x1] A bonus that depends on profit is a reason to push the profit up. [x2] We look for loans, too, and other favors. [x3] But we don't say if the pay is too high. [ac] Two, we report to [ti3] the audit committee, the directors who oversee the audit. [y1] We tell them how well the company finds and discloses its related parties. [y2] We tell them about any name that nobody told us, [y3] and about any significant unusual transaction.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Ask, look, and then __@ti1* look again__
+recap
+- @r1 :message-circle-question: Ask | The names, the deals, and __@z1* who approves them__
+- @r2 :search: Look | In __@z2* seven other places__
+- @r3 :receipt: A strange deal | What was __@z3* its business purpose__?
+- @r4 :crown: One boss | Look at __@z4* how decisions are made__
+- @r5 :files: A hidden name | Tell the team, and get __@z5* every deal__
+- @r6 :file-warning: The opinion | Is it __@z6* wrong, or missing__?
+```
+
+So ask, look, and then [ti1] look again. [r1] Ask for the names, the deals, and [z1] who approves them. [r2] Then look in [z2] the other places, like the bank's letter. [r3] When a deal is strange, ask for [z3] its business purpose. [r4] When there's one boss, look at [z4] how decisions are made. [r5] When you find a name that nobody told you, tell your team, and get [z5] every deal. [r6] And for the opinion, ask if something is [z6] wrong, or if it's missing.
 
 ## Where to go next (outro)
 
-[links] Never trust a related party list from only one desk. [next] In the next video, we audit payroll, from the hiring file to the year-end accrual, and hunt for ghosts on the payroll register.
+[links] When a name turns up that nobody mentioned, don't stop at the name. [next] In the next video, we'll audit payroll, from the hiring file to what's still owed at year-end, and look for people who get paid and don't exist.

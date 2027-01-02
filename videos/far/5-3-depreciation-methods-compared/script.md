@@ -41,14 +41,13 @@ small SEC complaint against six former officers // of Waste Management, March 20
 # Salvage value __@ti4=yellow doubled__ in 1993, the SEC said
 logo wm
 [left 40]
-columns h=440 max=34 $
-- @q15 Before | ((@q15b=black 15))
-- @q30 After | ((@q30b 30))
+columns h=440 max=34000 $
+- @q15 Before | ((@q15b=black 15000))
+- @q30 After | ((@q30b 30000))
 [right]
-big @q In its complaint
 text @q "they doubled the salvage value // __@q1+1.6=line of all trucks__"
 text @res The company later restated // its earnings by about __@res2* $1.7 billion__, // for this and other things
-small @q Each truck, in thousands of dollars. // SEC complaint, March 2002
+small @q Each truck. SEC complaint, March 2002
 ```
 
 Depreciation takes [def] the cost of something that lasts for years, and [ti1] spreads it over those years. [yr1] So each year of use [yr2] gets a part of the cost, [yr3] as an expense. [not] It doesn't follow [not2] what the asset would sell for. [two] And it rests on [ti2] two estimates: [life] [life2] how long the asset will last, [sal] and [sal2] what it'll be worth at the end. That's called its salvage value. [wm] Do estimates matter that much? In the 1990s, the SEC said, top officers of Waste Management [ti3] changed both [wm1] for its garbage trucks. [l1] They gave the trucks [l1b] longer lives, [l2] and [l2b] higher salvage values, [l3] with [l3b] nothing to support it. [q] In 1993, the SEC said, [q1] "they [ti4] doubled the salvage value of all trucks," [q15] from [q15b] $15,000 [q30] to [q30b] $30,000. [res] The company later restated its earnings by about [res2] $1.7 billion, for this and other things. [title] In this video, we'll take one machine, and [facts] set up its numbers. Then we'll depreciate it [sl] evenly, [fast] and with two faster methods, and [compare] put them side by side. We'll do it [units] by how much it's used, and [part] for part of a year. Then we'll look at [groups] parts and groups, and at [mine] a mine.
@@ -82,14 +81,13 @@ Panda Industries prints books, and it buys a printing press. [cost] It [cost2] c
 
 ```screen
 # __@sl0 Straight-line__: __@ti1 the same expense__ every year
-columns h=380 max=24 $
-- @s1 Year 1 | ((@s1b 18))
-- @s1+0.3 Year 2 | 18
-- @s1+0.6 Year 3 | 18
-- @s1+0.9 Year 4 | 18
-- @s1+1.2 Year 5 | 18
+columns h=380 max=24000 $
+- @s1 Year 1 | ((@s1b 18000))
+- @s1+0.3 Year 2 | 18000
+- @s1+0.6 Year 3 | 18000
+- @s1+0.9 Year 4 | 18000
+- @s1+1.2 Year 5 | ((@s5b=black 18000))
 eq @e $90,000 ÷ 5 years | @e+0.8 = __@e2+0.7* $18,000 a year__
-small @s1 In thousands of dollars
 --- @ent
 # The credit does not go to __@ti2=yellow the press itself__
 journal December 31, Year 1
@@ -104,7 +102,7 @@ statement Panda Industries ;; Balance sheet, end of year | Year 2 | Year 1
 text @b4 Not __@b4b=yellow the price__ that somebody would pay for it
 ```
 
-The simplest method is called [sl0] straight-line. [e] Take the $90,000, divide it by five years, and [s1] every year gets [ti1] the same expense, [s1b] [e2] $18,000. [ent] At the end of the year, [j1] debit depreciation expense, [j2] and credit accumulated depreciation, not [ti2] the press itself. [bs] So on the balance sheet, [b1] the press stays at its cost, [b2] and accumulated depreciation grows under it. [b3] What's left is called book value: [b3b] $82,000 after Year 1, and [b3c] $64,000 after Year 2. [b4] That isn't [b4b] the price that somebody would pay for the press. It's [ti3] the part of the cost that hasn't been used up yet.
+The simplest method is called [sl0] straight-line. [e] Take the $90,000, divide it by five years, and [s1] every year gets [ti1] the same expense, [e2] $18,000. [s1b] Year 1 gets it, when the press is new, [s5b] and so does Year 5, when it's old. [ent] At the end of the year, [j1] debit depreciation expense, [j2] and credit accumulated depreciation. That's an account of its own, which sits under the press. So the credit doesn't go to [ti2] the press itself. [bs] So on the balance sheet, [b1] the press stays at its cost, [b2] and accumulated depreciation grows under it. [b3] What's left is called book value: [b3b] $82,000 after Year 1, and [b3c] $64,000 after Year 2. [b4] That isn't [b4b] the price that somebody would pay for the press. It's [ti3] the part of the cost that hasn't been used up yet.
 
 ## Two faster methods (fast)
 
@@ -124,7 +122,7 @@ image calendar 1:1 w=460
 [right]
 big @frm1 Life × (life + 1) ÷ 2
 list plain
-- @fv5 5 years: 5 × 6 ÷ 2 = __@fv5b* 15__
+- @fv5 5 years: 5 × 6 ÷ 2 =  __@fv5b* 15__
 - @fv10 10 years: 10 × 11 ÷ 2 = __@fv10b* 55__
 - @up2 Year 2 of 5 gets 4/15, __@up2b=yellow* not 2/15__
 --- @ddb
@@ -144,7 +142,7 @@ table Year | Book value at the start | 40% of it | Left
 - @r2 2 | 60,000 | __@r2b 24,000__ | 36,000
 - @r3 3 | 36,000 | __@r3b 14,400__ | 21,600
 - @r4 4 | 21,600 | __@r4b 8,640__ | 12,960
---- @stop
+--- @fifth
 # It __@ti4 stops at salvage value__
 stack max=12960 The press at the start of Year 5: __@bv5 $12,960__
 - @lim2 green 2960 __@lim3* $2,960__ ;; Year 5's expense
@@ -152,7 +150,7 @@ stack max=12960 The press at the start of Year 5: __@bv5 $12,960__
 eq @f $12,960 × 40% = $5,184, | @f1 __@f2=yellow too much__
 ```
 
-Other methods put more of the expense in the early years. The first is called [syd] sum-of-the-years'-digits, and it [ti1] counts down. Five, plus four, plus three, plus two, plus one, is [add2] 15. [y1] Year 1 has [y1a] five years left, so it gets five fifteenths of the $90,000, or [y1b] $30,000. [y2] Year 2 has [y2a] four left, so it gets [y2b] $24,000. [y3] It keeps going down like that, [y5] to [y5b] $6,000 in Year 5. [tot] And that makes [tot2] $90,000. [frm] For a longer life, there's a quicker way to [ti5] add up the years. [frm1] Multiply the life by the life plus one, and divide by two. [fv5] For five years, that's [fv5b] 15. [fv10] For ten, it's [fv10b] 55. [up2] And don't count up. Year 2 of this press gets four fifteenths, [up2b] not two. [ddb] The other one is called double-declining-balance. [ddb1] Straight-line takes a fifth every year, or [ddb2] 20%. [dbl] [ti2] Double that, to [dbl2] 40%. [bvs] Then take 40% of [bvs2] the book value at the start of each year. [ig] Here, don't [ig2] subtract the salvage value first. [run] [r1] So Year 1 is 40% of $100,000, or [r1b] $40,000. [r2] Year 2 [ti3] starts lower, at $60,000, so it gets [r2b] $24,000. [r3] Then [r3b] $14,400, [r4] and [r4b] $8,640. [stop] Year 5 is different. The press is down to [bv5] $12,960. [f] 40% of that is $5,184, [f1] and that's [f2] too much. [lim] It can't go below its salvage value of [limb] $10,000. [lim2] So [ti4] it stops there, and Year 5 gets only [lim3] $2,960.
+Other methods put more of the expense in the early years. The first is called [syd] sum-of-the-years'-digits, and it [ti1] counts down. Five, plus four, plus three, plus two, plus one, is [add2] 15. [y1] Year 1 has [y1a] five years left, so it gets five fifteenths of the $90,000, or [y1b] $30,000. [y2] Year 2 has [y2a] four left, so it gets [y2b] $24,000. [y3] It keeps going down like that, [y5] to [y5b] $6,000 in Year 5. [tot] And that makes [tot2] $90,000. [frm] For a longer life, there's a quicker way to [ti5] add up the years. [frm1] Multiply the life by the life plus one, and divide by two. [fv5] For five years, that's [fv5b] 15. [fv10] For ten, it's [fv10b] 55. [up2] And don't count up. Year 2 of this press gets four fifteenths, [up2b] not two. [ddb] The other one is called double-declining-balance. [ddb1] Straight-line takes a fifth every year, or [ddb2] 20%. [dbl] [ti2] Double that, to [dbl2] 40%. [bvs] Then take 40% of [bvs2] the book value at the start of each year. [ig] Here, don't [ig2] subtract the salvage value first. [run] [r1] So Year 1 is 40% of $100,000, or [r1b] $40,000. [r2] Year 2 [ti3] starts lower, at $60,000, so it gets [r2b] $24,000. [r3] Then [r3b] $14,400, [r4] and [r4b] $8,640. [fifth] Year 5 is different. The press is down to [bv5] $12,960. [f] 40% of that is $5,184, [f1] and that's [f2] too much. [lim] It can't go below its salvage value of [limb] $10,000. [lim2] So [ti4] it stops there, and Year 5 gets only [lim3] $2,960.
 
 ## The methods side by side (compare)
 
@@ -161,6 +159,8 @@ Other methods put more of the expense in the early years. The first is called [s
 chart h=500 x=0..5 y=0..100:20 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
 - @c1 (hl@c1+1.5) line dark 0,100 1,82 2,64 3,46 4,28 5,10 at=2.2,76 ;; Straight-line
 - @c2 (hl@c2+1.5) line green 0,100 1,60 2,36 3,21.6 4,12.96 5,10 at=0.35,28 ;; Double-declining-balance
+- @cs! dot dark 1,82 at=0.55,95 ;; $82
+- @cf! dot green 1,60 at=1.15,66 ;; $60
 small @c1 Book value of the press, in thousands of dollars
 --- @tab
 # Early or late, __@ti2 the total never changes__
@@ -170,15 +170,15 @@ table Expense | Straight-line | Years'-digits | Double-declining
 - @t3 (total) All five years | $90,000 | __@t3b $90,000__ | $90,000
 --- @inc
 # The method decides __@ti3 which year__ looks better
-columns h=400 max=70 $
+columns h=400 max=70000 $
 - (legend) gray Straight-line
 - (legend) green Double-declining-balance
-- @i1 Year 1 | ((@i1a=black 42)) | ((@i1b 20))
-- @i2 Year 5 | ((@i2a=black 42)) | ((@i2b 57))
-small @inc Income of __@i60 $60,000__ a year, less each year's depreciation. In thousands, rounded
+- @i1 Year 1 | ((@i1a=black 42000)) | ((@i1b 20000))
+- @i2 Year 5 | ((@i2a=black 42000)) | ((@i2b 57040))
+text @inc Income of __@i60 $60,000__ a year, less each year's depreciation
 ```
 
-Put two of them on one chart, and follow the book value. [c1] Straight-line comes down by the same amount every year. [c2] Double-declining drops fast, and then slows down. But both end at [ti1] $10,000. [tab] Here are all three. [t1] In Year 1, the expense is [t1a] $18,000, [t1b] 30,000, or [t1c] 40,000. [t2] By Year 5, the order turns around: [t2a] 18,000, [t2b] 6,000, and [t2c] not even 3,000. [t3] And [ti2] the total [t3b] is always $90,000. [inc] So what does that do to income? Say that Panda makes [i60] $60,000 a year before depreciation. [i1] In Year 1, its income is [i1a] $42,000 with straight-line, and only [i1b] $20,000 with the faster method. [i2] In Year 5, it's still [i2a] 42 with straight-line, but about [i2b] 57 with the other. Nothing about the press changed. The method only decides [ti3] which year gets the expense.
+Put two of them on one chart, and follow the book value. [c1] Straight-line comes down by the same amount every year. [c2] Double-declining drops fast, and then slows down. After one year, [cs] straight-line has the press at $82,000, [cf] and double-declining, at only $60,000. But both end at [ti1] $10,000. [tab] Here are all three. [t1] In Year 1, the expense is [t1a] $18,000, [t1b] 30,000, or [t1c] 40,000. [t2] By Year 5, the order turns around: [t2a] 18,000, [t2b] 6,000, and [t2c] only 2,960. [t3] And [ti2] the total [t3b] is always $90,000. [inc] So what does that do to income? Say that Panda makes [i60] $60,000 a year before depreciation. [i1] In Year 1, its income is [i1a] $42,000 with straight-line, and only [i1b] $20,000 with the faster method. [i2] In Year 5, it's still [i2a] $42,000 with straight-line, but [i2b] $57,040 with the other. Nothing about the press changed. The method only decides [ti3] which year gets the expense.
 
 ## By how much it is used (units)
 
@@ -192,11 +192,10 @@ list plain
 - @u2 $90,000 ÷ 300,000 // = __@u2b* $0.30 a book__
 --- @year
 # A busy year __@ti2 costs more__
-columns h=360 max=28 $
-- @n1 Year 1: 70,000 books | ((@n1b 21))
-- @n2 Year 2: 40,000 books | ((@n2b=black 12))
-eq @n1 70,000 × $0.30 = $21,000
-small @n1 Depreciation expense, in thousands of dollars
+columns h=400 max=28000 $
+- @n1 Year 1: 70,000 books | ((@n1b 21000))
+- @n2 Year 2: 40,000 books | ((@n2b=black 12000))
+small @n1 Depreciation expense, at $0.30 a book
 --- @up
 # Union Pacific counts __@ti3 the tons__
 [left 38]
@@ -228,9 +227,20 @@ table Double-declining-balance | Start of year | × 40% | Expense
 - @d1 Year 1, six months | $100,000 | $40,000 | ((@d1b=black $20,000))
 - @d2 Year 2, a full year | __@d2b $80,000__ | $32,000 | ((@d2c $32,000))
 text @tr Not $24,000: __@tr2=yellow that needs a full first year__
+--- @sy
+# The years'-digits year __@ti3 runs July to June__
+timeline 0..30 pad=70
+- @sy 0 January 1, // Year 1
+- @sy1 6 July 1
+- @sy 12 January 1, // Year 2
+- @sy 24 December 31, // Year 2
+- @sy1 span gray 6..18 Year 1 of the press: __@sy1b $30,000__
+- @sy2 span gray 18..30 Its second: __@sy2b $24,000__
+- @sy3 span row=2 green 12..24 __@sy3b Half of each__
+eq @sy4 $15,000 + $12,000 | @sy4+1 = __@sy5* $27,000__ for Year 2
 ```
 
-[p0] Panda won't always buy on January 1. [p1] Say that it bought the press on [p1b] July 1. The usual way is to count to the nearest month, [p2] so Year 1 gets [p2b] six months out of 12, [ti1] half a year. [p3] With straight-line, that's half of $18,000, or [p3b] $9,000. [dd] With double-declining, [d1] Year 1 is half of $40,000, or [d1b] $20,000. [d2] Now be careful with Year 2. Start from [ti2] the book value, which is [d2b] $80,000, and take 40%. That's [d2c] $32,000. [tr] It isn't the $24,000 that we had before, because [tr2] that came after a full first year.
+[p0] Panda won't always buy on January 1. [p1] Say that it bought the press on [p1b] July 1. The usual way is to count to the nearest month, [p2] so Year 1 gets [p2b] six months out of 12, [ti1] half a year. [p3] With straight-line, that's half of $18,000, or [p3b] $9,000. [dd] With double-declining, [d1] Year 1 is half of $40,000, or [d1b] $20,000. [d2] Now be careful with Year 2. Start from [ti2] the book value, which is [d2b] $80,000, and take 40%. That's [d2c] $32,000. [tr] It isn't the $24,000 that we had before, because [tr2] that came after a full first year. [sy] Sum-of-the-years'-digits needs more care. [sy1] The press's own first year [ti3] runs from July to June, and it's worth [sy1b] $30,000. [sy2] Its second year is worth [sy2b] $24,000. [sy3] Panda's Year 2 takes in [sy3b] half of each. [sy4] So that's $15,000, plus $12,000, [sy5] or $27,000.
 
 ## Parts and groups (groups)
 
@@ -268,7 +278,7 @@ journal A $30,000 van, sold for $8,000
 - @j1 Dr __@j1+0.3 Cash__ | 8,000
 - @j2 Dr __@j2+0.3* Accumulated depreciation__ | 22,000
 - @j3 Cr __@j3+0.3 Vans__ | 30,000
-note @no No gain, and no loss ;; Nobody tracks __@no2* the book value of one van__.
+text @no Nobody tracks __@no2* the book value of one van__
 --- @up
 # Union Pacific __@ti5 depreciates in groups__
 [left 40]
@@ -280,7 +290,7 @@ table Group | Useful life
 - @w2 Ties | __@w2b 34 years__
 - @w4 Locomotives | __@w4b 18 years__
 text @w5 "__@w5b=line no gain or loss is recognized__"
-small @up For a retirement in the ordinary course. // Union Pacific's Form 10-K for 2025
+small @up In the ordinary course of business. Form 10-K for 2025
 ```
 
 Next, [c1] component depreciation. A plane's engines and its body may not last equally long. So a company can depreciate them [ti1] in parts, [c2] with [c2b] one life for the engines, [c3] and [c3b] another for the rest. [c4] U.S. GAAP [c4b] allows it, but doesn't require it. [pln] It [ti4] changes the expense. Here are [own] numbers of our own. [k1] The engines cost [k1b] $4 million, and last ten years. That's [k1c] $400,000 a year. [k2] The rest costs [k2b] $6 million, and lasts 25, so that's [k2c] $240,000. [k3] Together, it's [k3b] $640,000. [k4] As one asset that lasts 25 years, it would be only [k4b] $400,000. [grp] Group, or composite, depreciation goes the other way, with [ti2] one rate for many assets. [g1] Panda does this with its delivery vans. [g2] A year of depreciation on all of them is [g2b] $36,000, [g3] and they cost [g3b] $200,000, [g4] so the rate is [g4b] 18%. [ret] What if Panda sells one? This van cost $30,000, and it sells for $8,000. [j1] Debit cash, [j3] credit the vans for the full cost, [j2] and debit accumulated depreciation for the rest. There's [ti3] no gain or loss, [no] because in a group, nobody tracks [no2] the book value of one van. [up] Union Pacific [ti5] does this, too. It has too many rails and ties to depreciate them one at a time. [w1] Its rail has a life of [w1b] 45 years, [w2] its ties [w2b] 34, [w4] and its locomotives [w4b] 18. [w5] When one is retired in the ordinary course of business, [w5b] no gain or loss is recognized.

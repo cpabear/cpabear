@@ -28,7 +28,7 @@ logo sealed-air
 image bubble-wrap 1:1 w=480
 [right]
 list plain
-- @sa It makes __@sa1 Bubble Wrap__
+- @sa Sealed Air makes __@sa1 Bubble Wrap__
 - @fo It asked __@fo1 four firms__ to compete
 - @hw The winner will be __@hw1 its auditor__
 --- @bd
@@ -82,7 +82,7 @@ list plain
 - @lw Then we ask __@lw2 them__: do you know // of __@lw1 any law__ that was broken?
 ```
 
-Let's follow an audit of our own. [ti1] Polar Inc. makes [sn] [sn1] snowmobiles. [sh] Anyone can [sh1] buy its shares, [pc] so we follow [pc1] the PCAOB. [tm] Before we start, we agree on the terms, and we do that with [ti2] the audit committee. [tm1] The committee gets the engagement letter, [el] and it gets one [tm2] every year. [no3] If we can't agree with them, [no4] we can't do the audit. [jb] They also hear [jb1] how we got the job. Say that management asked us how we'd [bs] account for a big sale. [hp] The committee should know that, in case our answer [hp1] helped us win. [lw] And we ask [lw2] the committee something, too. Do they know of [lw1] any law that Polar may have broken?
+Let's follow an audit of our own. [ti1] Polar Inc. makes [sn] [sn1] snowmobiles. [sh] Anyone can [sh1] buy its shares, [pc] so we follow [pc1] the PCAOB. [tm] Before we start, we agree on the terms, and we do that with [ti2] the audit committee. [tm1] The committee agrees to them, [el] and it gets an engagement letter [tm2] every year, with the terms in it. [no3] If we can't agree with them, [no4] we can't do the audit. [jb] They also hear [jb1] how we got the job. Say that management asked us how we'd [bs] account for a big sale. [hp] The committee should know that, in case our answer [hp1] helped us win. [lw] And we ask [lw2] the committee something, too. Do they know of [lw1] any law that Polar may have broken?
 
 ## What's on the list (list)
 
@@ -96,6 +96,15 @@ timeline 0..15.4 pad=0
 - @m3 span green 9.2..13.7 What comes up
 - @m4 13.77 w=260 __@m4a February 24__ ;; What we found
 - @rp 13.92 ^ w=300 __@rp1 February 28__ ;; Our report
+--- @ar
+# Was it __@ti3 a disagreement__?
+buckets h=190
+- @ar ![quarrel] __@ar1 We argued for two weeks__
+  - @ar2 Then we settled it
+  - @ar3 __@ar4* The committee hears it__
+- @mi ![contract] __@mi1 We were missing a page__
+  - @mi2 We read it, and agreed
+  - @mi3 __@mi4=black* Not a disagreement__
 --- @tb
 # The PCAOB asks for __@ti2 more__
 table | Private: the AICPA | Public: the PCAOB
@@ -106,7 +115,7 @@ table | Private: the AICPA | Public: the PCAOB
 small American Institute of CPAs (AICPA)
 ```
 
-The list is long, but it follows [ti1] the audit. [m1] In [m1a] March, it's the terms. [m2] In [m2a] September, it's the plan. [m3] All winter, it's whatever comes up, like a fight with management, or papers that we can't get. [m4] In [m4a] February, it's what we found, [rp] and all of that comes before [rp1] our report. [tb] A private company's board hears about most of these, too, but the PCAOB asks for [ti2] more. [e1] Take the estimates. The AICPA wants the most sensitive ones, [e2] and the PCAOB wants [e3] every critical one. [c1] Say that Polar corrects an error that we found. A private company's board would only have to hear about it if it's material. [c2] This committee hears about [c3] any error that Polar might have missed without us, unless it's clearly trivial. [d1] The committee also gets [d2] [d3] a draft of our report. [i1] And they get [i2] [i3] a letter about our independence.
+The list is long, but it follows [ti1] the audit. [m1] In [m1a] March, it's the terms. [m2] In [m2a] September, it's the plan. [m3] All winter, it's whatever comes up, like a fight with management, or papers that we can't get. [m4] In [m4a] February, it's what we found, [rp] and all of that comes before [rp1] our report. [ar] When is a fight with management [ti3] a disagreement? [ar1] Say that we argued for two weeks about when to count a sale. [ar2] Then we settled it. [ar3] The committee [ar4] still hears about it. [mi] But maybe we only asked because [mi1] we hadn't seen the whole contract. [mi2] Then we read it, and we agreed. [mi3] That was [mi4] never a disagreement. [tb] A private company's board hears about most of these, too, but the PCAOB asks for [ti2] more. [e1] Take the estimates. The AICPA wants the most sensitive ones, [e2] and the PCAOB wants [e3] every critical one. [c1] Say that Polar corrects an error that we found. A private company's board would only have to hear about it if it's material. [c2] This committee hears about [c3] any error that Polar might have missed without us, unless it's clearly trivial. [d1] The committee also gets [d2] [d3] a draft of our report. [i1] And they get [i2] [i3] a letter about our independence.
 
 ## Who else is on the audit (others)
 
@@ -200,7 +209,7 @@ buckets h=170
   - @ow3 __@ow4=black No pattern__
 ```
 
-Now put three of Polar's guesses next to ours. [b1] For the repairs, Polar used [b1a] $400,000. We'd use [b1b] $460,000. [b2] For old models that won't sell, it's [b2a] 250 against [b2b] 290. [b3] And for customers who won't pay, it's [b3a] 150 against [b3b] 200. All of Polar's numbers are in the range that we'd call reasonable, so [ti1] each one is allowed. [ln] But look at which way they lean. Each one is lower than ours, and each one makes income look better, [l1] by [l1a] $60,000, [l2] [l2a] $40,000, [l3] and [l3a] $50,000. [tt] That's [tt1] $150,000, and all of it goes [ti2] the same way. [bi] So it may be [bi1] management bias. [mx] When they [mx1] all go one way, [mx2] there's nothing to correct, [mx3] but [mx4] the committee hears about [ti3] the pattern. [ow] If [ow1] some went up and some went down, [ow2] [ow3] there [ow4] wouldn't be one.
+Now put three of Polar's guesses next to ours. [b1] For the repairs, Polar used [b1a] $400,000. We'd use [b1b] $460,000. [b2] For old models that won't sell, it's [b2a] $250,000 against [b2b] $290,000. [b3] And for customers who won't pay, it's [b3a] $150,000 against [b3b] $200,000. All of Polar's numbers are in the range that we'd call reasonable, so [ti1] each one is allowed. [ln] But look at which way they lean. Each one is lower than ours, and each one makes income look better, [l1] by [l1a] $60,000, [l2] [l2a] $40,000, [l3] and [l3a] $50,000. [tt] That's [tt1] $150,000, and all of it goes [ti2] the same way. [bi] So it may be [bi1] management bias. [mx] When they [mx1] all go one way, [mx2] there's nothing to correct, [mx3] but [mx4] the committee hears about [ti3] the pattern. [ow] If [ow1] some went up and some went down, [ow2] [ow3] there [ow4] wouldn't be one.
 
 ## A deal with the boss's brother (deal)
 
@@ -248,19 +257,21 @@ image draft-talk 1:1 w=520
 [right]
 list plain
 - @r1 We __@r1a talk about it__ together
-- @r2 Including the // __@r2a* critical audit matters (CAMs)__
+- @r2 It has the // __@r2a* critical audit matters (CAMs)__
+- @r3 Those are // __@r3a the hardest parts__ of our audit
 --- @gr
 # A small error can __@ti2 grow__
 stack max=132 Vacation pay that Polar Inc. leaves out, end of Year 1
 - @y1 green 40 ((@y1a $40,000))
+- (mark) @mt 100 Materiality, $100,000
 stack max=132 Year 2
 - @y2 green 80 ((@y2a $80,000))
 stack max=132 Year 3
 - @y3 green 120 ((@y3a $120,000))
-- (mark) @mt 100 Materiality, $100,000
+- (mark) @y3b 100 Materiality
 ```
 
-Most items can be spoken, if documented. Some papers we [ti1] hand over: [a1] the list of [a1a] errors not fixed and why they're immaterial, [a2] [a2a] important letters to management, [a3] and a copy of [a3a] management's signed representation letter if they don't have it. [a4] They also see [a4a] a draft of our report [r1] so we can [r1a] talk about it, [r2] including the [r2a] critical audit matters, or CAMs, before investors do. [gr] And warn them when a small error can [ti2] grow. [y1] Polar omits [y1a] $40,000 of earned vacation pay. [mt] Materiality is $100,000, so it's small now. [y2] Repeat it, and it's [y2a] 80, [y3] then [y3a] 120.
+Most of this can just be said out loud, if we keep a note of it. But some things are papers, and we [ti1] hand them over. [a1] One is the list of [a1a] errors that nobody fixed, with why they aren't material. [a2] Another is [a2a] any important letter that we sent to management. [a3] And they get a copy of [a3a] the letter that management signed for us, if they don't have it yet. [a4] They also see [a4a] a draft of our report, [r1] so that we can [r1a] talk about it. [r2] It has the [r2a] critical audit matters, or CAMs. [r3] Those are [r3a] the hardest parts of our audit, and the committee hears about them before investors do. [gr] And we warn them when a small error can [ti2] grow. [y1] Say that Polar leaves out [y1a] $40,000 of vacation pay that its people have earned. [mt] Materiality is $100,000, so for now, it's small. [y2] If it happens again next year, that's [y2a] $80,000. [y3] And a year later, it's [y3a] $120,000, and [y3b] that's material.
 
 ## The letter that has to be complete (letter)
 
@@ -271,28 +282,28 @@ image left-out 1:1 w=500
 [right]
 list ticks
 - @k1 __@k1a* Before__ the first audit
-- @k2 __@k2a* Every year__, affirming // in writing we are independent
+- @k2 __@k2a* Every year__, with a line that // says __@k2b we are independent__
 - @k4 We __@k4a talk about it__, and // __@k4b document the discussion__
 small PCAOB independence rules
 --- @k3
 # It has to list __@k3a* everything that may matter__
 cards h=230
-- @v1 ![loan] __@v1a A loan__ ;; From the client
-- @v2 ![share-price] __@v2a Shares__ ;; In the client
+- @v1 ![tax-return] __@v1a Other work__ ;; We do its tax returns
+- @v2 ![leaving] __@v2a An old partner__ ;; Who left us // to work there
 - @v3 ![handshake] __@v3a How we won the job__ ;; That was left out // at Sealed Air
 --- @tx
 # Two kinds of work need __@ti2 more on paper__
 buckets h=180
 - @tx ![tax-return] __@tx1 Tax work__
   - @t1 What we __@t1a would do__
-  - @t2 __@t2a The fee__, and any side deal
+  - @t2 __@t2a The fee__, $30,000, // and any side deal
 - @ic ![locked-files] __@ic1 Work on internal control__
   - @t3 What we __@t3a would do__
 text @cf The committee decides __@cf1* before we start__, not after
 small PCAOB independence rules
 ```
 
-One paper has its own rule: the letter about [ti1] our independence. [k1] It goes out [k1a] before a new client, [k2] and [k2a] every year, affirming in writing that we're independent. [k4] Each time, [k4a] we discuss it with the committee and [k4b] document the discussion. [k3] It must list [k3a] everything between us and Polar that could reasonably matter: [v1] [v1a] a loan, [v2] [v2a] shares, [v3] or, at Sealed Air, [v3a] how the firm won the job. [tx] The committee also pre-approves other work, and two kinds need [ti2] more on paper first. [tx1] For $30,000 of tax returns, [t1] we write down what [t1a] we'd do, [t2] [t2a] the fee, and any side deal. [ic] For [ic1] internal control work, [t3] we describe [t3a] the scope too. [cf] Then we discuss independence, document it, and the committee decides [cf1] before we start, not the finance chief.
+One paper has its own rule: the letter about [ti1] our independence. [k1] The committee gets one [k1a] before we take a new client, [k2] and then [k2a] every year, with a line that says [k2b] we're independent. [k4] Each time, we [k4a] talk about it together, and we [k4b] document the discussion. [k3] It has to list [k3a] everything between us and Polar that could reasonably matter. [v1] Maybe we [v1a] do its tax returns, [v2] or maybe [v2a] an old partner of ours works there now. [v3] At Sealed Air, it was [v3a] how the firm won the job. [tx] The committee also has to approve any other work that we do for Polar, and two kinds need [ti2] more on paper first. [tx1] One is tax work, like preparing a few state returns. [t1] We write down what [t1a] we'd do, [t2] [t2a] the fee, which is $30,000, and any side deal. [ic] The other is [ic1] work on internal control, [t3] and we write down what [t3a] we'd do there, too. [cf] Then we talk about what it might do to our independence, and the committee decides [cf1] before we start. The finance chief can't decide for them.
 
 ## All of it before the report (when)
 
@@ -319,7 +330,7 @@ stairs
 - @g4 (end) No need // to repeat it
 ```
 
-So when does all this happen? In time to help, and always before the report. Say that on [j1] [j1a] January 20, we find out that a sales manager changed the dates on some shipping papers. We [ti1] can't wait a month for the next meeting. So we call the chair, and that's allowed. [j4] But then only the chair knows. [j2] So on [j2a] February 24, we tell the whole committee, [j3] and only then does [j3a] our report go out. [qr] It's the same for [ti3] a quarter. [q5] [q5a] We review the numbers, [q6] and if something comes up, [q6a] we tell the committee, or at least the chair, [q7] before [q7a] Polar files its quarterly report. [mg] And what if [ti2] management has already explained its estimates to them? Then ask three things. [g1] Were we [g1a] in the room? [g2] Did we tell the committee that [g2a] it was enough? [g3] And did we say which policies [g3a] we think are critical? [g4] Then we don't have to repeat it. But if management left something out, we say it ourselves.
+So when does all this happen? In time to help, and always before the report. Say that on [j1] [j1a] January 20, we find out that a sales manager changed the dates on some shipping papers. We [ti1] can't wait a month for the next meeting. So we call the chair, and that's allowed. [j4] But then only the chair knows. [j2] So on [j2a] February 24, we tell the whole committee, [j3] and only then does [j3a] our report go out. [qr] It's the same for [ti3] a quarter. [q5] [q5a] We review the numbers, which takes less work than an audit, [q6] and if something comes up, [q6a] we tell the committee, or at least the chair, [q7] before [q7a] Polar files its quarterly report. [mg] And what if [ti2] management has already explained its estimates to them? Then ask three things. [g1] Were we [g1a] in the room? [g2] Did we tell the committee that [g2a] it was enough? [g3] And did we say which policies [g3a] we think are critical? [g4] Then we don't have to repeat it. But if management left something out, we say it ourselves.
 
 ## The whole thing on one screen (recap)
 

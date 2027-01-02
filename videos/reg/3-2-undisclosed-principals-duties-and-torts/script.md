@@ -21,7 +21,7 @@ list plain
 - @pr __@prw The principal__, who sent the agent
 - @bo Or __@bow both of them__
 --- @dis
-# Disney wanted __@ti2 land near Orlando__
+# In 1964, Disney wanted __@ti2 land near Orlando__
 logo disney
 [left 38]
 image swamp 1:1 w=480
@@ -104,7 +104,7 @@ So Cara signs, and [bn] Ben [ti0] wants his money. [agr] They agreed on [agw] $5
 # Cara agrees to __@ti1=yellow too much__
 stack @st max=70 The price: __@stw $70,000__
 - @s50 gray 50 __@s5w $50,000__ ;; Her limit
-- @s20 dark 20 $20,000 ;; More than she was told
+- @s20 dark 20 __@s2w $20,000__ ;; More than she was told
 list plain
 - @no She has __@now=yellow no actual authority__
 --- @app
@@ -126,15 +126,16 @@ list plain
 - @pro When you sign for somebody, you promise // that you __@prw* have the authority__
 - @brk She __@bkw broke that promise__
 - @she So she is __@shw liable to Ben__
+small @iw The exam's words: the implied warranty of authority
 ```
 
-Now change the price. [st] Cara really wants that train car, and she agrees to [stw] $70,000. [s50] Her limit was [s5w] fifty, [s20] so that's [ti1] too much, [no] and she has [now] no actual authority. [app] In the last video, [ti3] apparent authority saved the seller. Can it save Ben? [cm] It has to come from something that [cmw] the principal showed him. [see] But if she signed only her own name, he doesn't know that there's a principal, so Polar [sew] showed him nothing. [onl] He can only collect [onw] from Cara. [tell] What if [cc] she'd told him that it was [ti2] for Polar? [own] That's still only [oww] her own word, so Polar isn't bound. [pro] But when you sign for somebody, you're promising that you [prw] have the authority to do it. [brk] She [bkw] broke that promise, [she] so [shw] she's liable.
+Now change the price. [st] Cara really wants that train car, and she agrees to [stw] $70,000. [s50] Her limit was [s5w] $50,000, [s20] so that's [s2w] $20,000 [ti1] too much, [no] and she has [now] no actual authority. [app] In the last video, [ti3] apparent authority saved the seller. Can it save Ben? [cm] It has to come from something that [cmw] the principal showed him. [see] But if she signed only her own name, he doesn't know that there's a principal, so Polar [sew] showed him nothing. [onl] He can only collect [onw] from Cara. [tell] What if [cc] she'd told him that it was [ti2] for Polar? [own] That's still only [oww] her own word, so Polar isn't bound. [pro] But when you sign for somebody, you're promising that you [prw] have the authority to do it. [iw] The exam calls that promise the implied warranty of authority. [brk] She [bkw] broke it, [she] so [shw] she's liable to Ben.
 
 ## What Cara owes Polar Inc. (duties)
 
 ```screen
 # Ben would __@ti1 take less__
-stack @st max=50 What Polar Inc. would pay: $50,000
+stack @st max=50 What Polar Inc. would pay: __@stv $50,000__
 - @s45 green 45 __@s4w $45,000__ ;; Ben would take this
 - @s5 dark 5 __@s5w $5,000__ ;; Can Cara keep it?
 list plain
@@ -159,7 +160,7 @@ cards h=165
 - @d5 ![wallet] __@d5w Accounting__ ;; Keep its money // separate
 ```
 
-Let's go back to a week before the sale. Ben tells Cara that he'd [ti1] take less. [s45] He'd take [s4w] $45,000. [st] Polar was ready to pay fifty. [s5] So could she keep the other [s5w] $5,000, and say nothing? [kp] No. She has to [kpw] tell Polar. [fid] If she [ti3] keeps the money, [se] that's [sew] a secret profit. [fi] An agent is [fiw] a fiduciary. [gd] It means that she works for Polar's good, [gdw] and not for her own. [cp] So she can't [cpw] compete with Polar, either. [five] That's loyalty, and it's the first of [ti2] five duties. [d1] After [d1w] loyalty, [d2] there's [d2w] notification. She tells Polar what she learns. [d3] [d3w] Obedience means that she does what it asks, if it's legal and reasonable. [d4] [d4w] Care means that she looks at the rust before she buys. [d5] And [d5w] accounting means that Polar's money stays separate from hers.
+Let's go back to a week before the sale. Ben tells Cara that he'd [ti1] take less. [s45] He'd take [s4w] $45,000. [st] Polar was ready to pay [stv] $50,000. [s5] So could she keep the other [s5w] $5,000, and say nothing? [kp] No. She has to [kpw] tell Polar. [fid] If she [ti3] keeps the money, [se] that's [sew] a secret profit. [fi] An agent is [fiw] a fiduciary. [gd] It means that she works for Polar's good, [gdw] and not for her own. [cp] So she can't [cpw] compete with Polar, either. [five] That's loyalty, and it's the first of [ti2] five duties. [d1] After [d1w] loyalty, [d2] there's [d2w] notification. She tells Polar what she learns. [d3] [d3w] Obedience means that she does what it asks, if it's legal and reasonable. [d4] [d4w] Care means that she looks at the rust before she buys. [d5] And [d5w] accounting means that Polar's money stays separate from hers.
 
 ## What Polar Inc. owes Cara (back)
 
@@ -177,12 +178,12 @@ buckets h=190
 table What Cara paid | | Polar Inc. repays
 - @x1 Ben, for the train car | $50,000 | ((@x1a $50,000))
 - @x2 The trip that Polar Inc. approved | $600 | ((@x2a $600))
-- @x3 A parking ticket, her own fault | $80 | ((@x3a=black $0))
-- (total) @tot Total | $50,680 | __@tow* $50,600__
+- @x3 A parking ticket, her own fault | ((@x3b=black $80)) | ((@x3a=black $0))
+- (total) @tot Total | __@tob $50,680__ | __@tow* $50,600__
 text @rev If she is careless, and Polar Inc. has to pay, __@rvw she pays it back__
 ```
 
-And it [ti1] goes both ways. [b1] Polar owes her [b1w] her pay. [b1b] If they never agreed on a number, it's a fair amount. [b2] It owes her [b2w] her expenses, [b2b] if it authorized them. [b3] And it covers [b3w] her losses, [b3b] if she was acting within her authority. So say that she had to pay Ben. [bill] What does Polar [ti2] pay back? [x1] The whole [x1a] $50,000. [x2] The trip that Polar approved, [x2a] $600. [x3] But a parking ticket was her own fault, so for that one, it's [x3a] nothing. [tot] That makes [tow] $50,600. [rev] And if she's careless, and Polar has to pay somebody for it, [rvw] she has to pay Polar back.
+And it [ti1] goes both ways. [b1] Polar owes her [b1w] her pay. [b1b] If they never agreed on a number, it's a fair amount. [b2] It owes her [b2w] her expenses, [b2b] if it authorized them. [b3] And it covers [b3w] her losses, [b3b] if she was acting within her authority. So say that she had to pay Ben. [bill] What does Polar [ti2] pay back? [x1] The whole [x1a] $50,000. [x2] The trip that Polar approved, [x2a] $600. [x3] But the [x3b] $80 parking ticket was her own fault, so for that one, it's [x3a] nothing. [tot] So she paid [tob] $50,680 in all, and she gets [tow] $50,600 back. [rev] And if she's careless, and Polar has to pay somebody for it, [rvw] she has to pay Polar back.
 
 ## A detour or a frolic (route)
 
@@ -229,7 +230,7 @@ Now somebody gets hurt. [mx] Max drives a truck [ti1] for Polar, [emp] and he's 
 ## A fire in a motel room (case)
 
 ```screen
-# Walgreens sent a manager __@ti1 to open a restaurant__
+# In 1973, Walgreens sent a manager __@ti1 to open a restaurant__
 logo walgreens
 [left 38]
 image hourglass 1:1 w=460
@@ -268,7 +269,7 @@ Here's a real one that was close. In 1973, Walgreens sent a manager to Duluth, M
 cards h=220
 - @g ![guard] A guard holds // the wrong shopper ;; __@g2* The store is liable__
 - @q ![quarrel] A clerk hits a friend // in a private quarrel ;; __@q2=yellow* The store is not__
-- @s ![salesperson] A sales agent lies // about the goods ;; __@s2* The seller is liable__
+- @s ![salesperson] A sales agent lies // about the goods ;; __@s2* The seller usually is__
 --- @lie
 # The lie has __@ti2 a rule of its own__
 table The seller says | Does it help?
@@ -277,7 +278,7 @@ table The seller says | Does it help?
 - @l3 "We never let him talk about the goods, // and we never made it look that way." | __@l3w* Yes__
 ```
 
-And if it's no accident? The question is the same. Was it [ti1] part of the job? [g] A store guard stops the wrong shopper, and won't let her go. Stopping people is what guards are hired for, so [g2] the store is liable. [q] A clerk hits a friend in a private quarrel. That's not the store's business, [q2] even during work hours. [s] And a sales agent lies about the goods. [s2] The seller is liable, but [lie] that lie has [ti2] a rule of its own. What can the seller say? [l1] That it never knew? That [l1w] doesn't help. [l2] That he isn't an employee? That [l2w] doesn't help, either. [l3] What counts is authority. The seller is only safe if the agent had none, actual or apparent, [l3w] to talk about the goods. If he had it, the buyer can get out of the deal, or ask for damages.
+And if it's no accident? The question is the same. Was it [ti1] part of the job? [g] A store guard stops the wrong shopper, and won't let her go. Stopping people is what guards are hired for, so [g2] the store is liable. [q] A clerk hits a friend in a private quarrel. That's not the store's business, [q2] even during work hours. [s] And a sales agent lies about the goods. [s2] The seller usually is liable, but [lie] that lie has [ti2] a rule of its own. What can the seller say? [l1] That it never knew? That [l1w] doesn't help. [l2] That he isn't an employee? That [l2w] doesn't help, either. [l3] What counts is authority. The seller is only safe if the agent had none, actual or apparent, [l3w] to talk about the goods. If he had it, the buyer can get out of the deal, or ask for damages.
 
 ## When it is a contractor (contractor)
 

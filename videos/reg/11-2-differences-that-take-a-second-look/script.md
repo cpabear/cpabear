@@ -57,8 +57,10 @@ table A public company's shares | Worth
 # The gap __@ti2 closes at the sale__
 strip 1
 chart h=500 x=0..3 y=-20000..40000:20000 $ xt="0 Bought, 1 End of 2026, 2 End of 2027, 3 Sold in 2028" right=60
-- @lb line green 0,0 1,30000 2,-10000 3,15000 at=1.95,33000 to=1.25 ;; Gain on the books so far
+- @lb line green 0,0 1,30000 2,-10000 3,15000 at=1.95,31000 to=1.35 ;; Gain on the books so far
 - @lr line dark 0,0 2.94,0 3,15000 at=0.62,-13500 to=0.45 ;; Gain on the return so far
+- @g1 dot dark 1,30000 at=0.62,35500 ;; $30,000
+- @g2 dot dark 2,-10000 at=2.08,-13500 ;; -$10,000
 - @mt! ring 3,15000
 --- @m0
 # On Schedule M-1, __@ti3 the total is zero__
@@ -81,7 +83,7 @@ list plain
 - @no Net income never had them: __@no2=yellow* nothing to take out__
 ```
 
-[co] Kodiak makes [co2] hot air balloons, and [ti1] it buys shares of a public company. [by] They cost [by2] $100,000 in 2026. [e1] At the end of the year, they're worth [e1b] $130,000, [e2] and a year later, only [e2b] $90,000. [e3] In 2028, Kodiak sells them for [e3b] $115,000. [ch] [lb] The books take every change in value, so they go up, and down, and up again. [lr] The return stays at zero, because nothing has been sold. Then comes the sale, and [mt] they meet. [ti2] The gap closes. [m0] What goes on Schedule M-1? [b1] In 2026, only the books have the [b1b] $30,000 gain, so [m1] [m1b] take it away. [b2] In 2027, only the books have the [b2b] $40,000 loss, so [m2] [m2b] add it back. [b3] In 2028, the books start from last year's value, and their gain is [b3b] $25,000. [r3] The return starts from the cost, and its gain is [r3b] $15,000. [m3] Take away [m3b] the other $10,000. [z1] Together, the three come to [ti3] zero, and that's the test for a temporary difference. [ex] But ask if the gain [ti4] went through net income at all, [ni] because that's [ni2] where Schedule M-1 starts. [oc] For bonds that are [oc2] available for sale, [oc3] gains and losses wait in [oc4] other comprehensive income. [no] They were never in net income, so there's [no2] nothing to take out.
+[co] Kodiak makes [co2] hot air balloons, and [ti1] it buys shares of a public company. [by] They cost [by2] $100,000 in 2026. [e1] At the end of the year, they're worth [e1b] $130,000, [e2] and a year later, only [e2b] $90,000. [e3] In 2028, Kodiak sells them for [e3b] $115,000. [ch] [lb] The books take every change in value, so they go [g1] up by $30,000, then down to [g2] $10,000 below the cost, and then up again. [lr] The return stays at zero, because nothing has been sold. Then comes the sale, and [mt] they meet. [ti2] The gap closes. [m0] What goes on Schedule M-1? [b1] In 2026, only the books have the [b1b] $30,000 gain, so [m1] [m1b] take it away. [b2] In 2027, only the books have the [b2b] $40,000 loss, so [m2] [m2b] add it back. [b3] In 2028, the books start from last year's value, and their gain is [b3b] $25,000. [r3] The return starts from the cost, and its gain is [r3b] $15,000. [m3] Take away [m3b] the other $10,000. [z1] Together, the three come to [ti3] zero, and that's the test for a temporary difference. [ex] But ask if the gain [ti4] went through net income at all, [ni] because that's [ni2] where Schedule M-1 starts. [oc] For bonds that are [oc2] available for sale, [oc3] gains and losses wait in [oc4] other comprehensive income. [no] They were never in net income, so there's [no2] nothing to take out.
 
 ## 30% of a cloth mill (stake)
 
@@ -285,7 +287,7 @@ small Rounded, from Tesla's 2013 proxy statement and Form 10-K/A for 2021
 # For top executives, __@ti3 there is a limit__
 strip 4
 [left 38]
-image pay-stubs 1:1 w=440
+image boss 1:1 w=440
 [right]
 big @l1 A public company deducts at most // __@l2 $1 million a year__ of a top executive's pay
 list plain
@@ -319,21 +321,30 @@ timeline 2026..2031 pad=0
 - @ho year gray 2030..2031 2030
 - @h1 span gray row=1 2026..2028 __@h1b 2 years after the grant__
 - @h2 span green row=2 2029..2030 __@h2b 1 year after exercise__
-text @h3 Both must pass, so he can sell in __@h3b* January 2030__
+text @h3 Both must pass, so he keeps them until __@h3b* January 2030__
 --- @ea
 # If he __@ti3=yellow sells too early__
 strip 4
-buckets h=190
-- @ea ![hourglass] He keeps them until both dates pass
-  - @ea Kodiak Inc. has no deduction
-- @ea+0.6 ![check] He sells before that
-  - @e1 A __@e1b=yellow* disqualifying disposition__
-  - @e2 Otto has __@e2b* ordinary income__
-  - @e3 Kodiak Inc. __@e3b* deducts the same amount__
-strip done 4 @e3b It depends
+[left 38]
+image nell-sells 1:1 w=440
+[right]
+big @e1 This is a __@e1b=yellow* disqualifying disposition__
+list plain
+- @e2 Otto has __@e2b* ordinary income__ to report
+- @e3 Kodiak Inc. __@e3b* deducts the same amount__
+- @e4 In __@e4b* the year of the sale__
+--- @sl
+# Say that he __@ti4 sells a month later__
+strip 4
+table Otto's 4,000 shares | Per share | In all
+- @s1 Worth, when he bought them | ((@s1b=black $32)) | @s1c $128,000
+- @s2 What he paid | ((@s2b=black 20)) | @s2c 80,000
+- (total) @s3 Ordinary income for Otto | __@s3b $12__ | __@s3c $48,000__
+text @s4 Kodiak Inc. deducts __@s4b* $48,000__, as it would for a nonqualified option
+strip done 4 @s4b It depends
 ```
 
-[ot] Otto tests the balloons, and he gets [ti1] the other kind: [ot2] 4,000 [ot3] incentive stock options. [bk] On the books, nothing is different: at $6 each, it's $24,000, or [bk2] $8,000 a year. [rt] But Kodiak's return gets [rt2] no deduction, not even when Otto uses them in 2029. [pe] So the expense is [pe2] permanent. [ho] That's true as long as Otto [ti2] keeps his shares until two dates have passed. [h1] One is [h1b] two years after the grant. [h2] The other is [h2b] one year after he uses the options. [h3] Both have to pass, so Otto can sell in [h3b] January 2030. [ea] What if he [ti3] sells before that? [e1] It's called [e1b] a disqualifying disposition. [e2] Otto then has [e2b] ordinary income to report, [e3] and Kodiak [e3b] deducts the same amount, in the year of the sale.
+[ot] Otto tests the balloons, and he gets [ti1] the other kind: [ot2] 4,000 [ot3] incentive stock options. [bk] On the books, nothing is different: at $6 each, it's $24,000, or [bk2] $8,000 a year. [rt] But Kodiak's return gets [rt2] no deduction, not even when Otto uses them in 2029. [pe] So the expense is [pe2] permanent. [ho] That's true as long as Otto [ti2] keeps his shares until two dates have passed. [h1] One is [h1b] two years after the grant, which was in January 2026. [h2] The other is [h2b] one year after he uses the options, in January 2029. [h3] Both have to pass, so Otto has to keep the shares until [h3b] January 2030. [ea] What if he [ti3] sells before that? [e1] It's called [e1b] a disqualifying disposition. [e2] Otto then has [e2b] ordinary income to report, [e3] and Kodiak [e3b] deducts the same amount, [e4] in [e4b] the year of the sale. [sl] Say that he buys his shares and [ti4] sells them a month later, at the same price. [s1] They were worth [s1b] $32 each when he bought them, [s1c] or $128,000, [s2] and he paid [s2b] $20 each, [s2c] or $80,000. [s3] That's [s3b] $12 a share, [s3c] or $48,000 of ordinary income. [s4] So Kodiak deducts [s4b] $48,000, just as it would for the ordinary kind of option.
 
 ## All of them on one Schedule M-1 (form)
 
@@ -342,15 +353,24 @@ strip done 4 @e3b It depends
 strip off
 doc Schedule M-1 ;; Kodiak Inc., 2027
 - @l4 4. Dividends from the mill | @l4 __@l4b +$15,000__
-- @l5 5. Options, for Ada and Otto | @l5 __@l5b +$28,000__
+- @l5 5. Ada's options | @l5 __@l5b +$20,000__
+- @l5o 5. Otto's options | @l5o __@l5p +$8,000__
 - @l5c 5. Loss on the shares | @l5c __@l5d +$40,000__
 - @l7 7. The mill's earnings | @l7 __@l7b -$6,000__
 - @l8 8. Goodwill, bought with the assets | @l8 __@l8b -$12,000__
 - (total) @ne Added to book income | @ne ((@ne2 $65,000))
-text @nw The form does not say __@nw2=yellow* which gaps will close__
+--- @nw
+# The form does not say __@nw2=yellow which gaps will close__
+buckets h=230
+- @c1 ![new-bridge] __@c1+0.3 These do__
+  - @c1b The shares, __@c1c+0.1 and the mill__
+  - @c1d The goodwill, bought with the assets
+- @c2 ![broken-bridge] __@c2+0.3 These may not__
+  - @c2b Otto's options, __@c2c=yellow* permanent__
+  - @c2d Ada's options, __@c2e=yellow* only in part__
 ```
 
-Let's put all of this on one Schedule M-1, for 2027, with the goodwill bought with the assets. [ti1] It fills four lines. [l4] Line 4 is for income that only the return counts: [l4b] the mill's dividends. [l5] Line 5, for expenses that only the books have: [l5b] $20,000 for Ada, $8,000 for Otto, [l5c] and [l5d] the loss on the shares. [l7] Line 7 takes out [l7b] the mill's earnings, [l8] and line 8 takes [l8b] the goodwill's amortization. [ne] In all, they add [ne2] $65,000. [nw] But the form doesn't say [nw2] which gaps will close.
+Let's put all of this on one Schedule M-1, for 2027, with the goodwill bought with the assets. [ti1] It fills four lines. [l4] Line 4 is for income that only the return counts: [l4b] $15,000 of dividends from the mill. [l5] Line 5 is for expenses that only the books have: [l5b] $20,000 for Ada's options, [l5o] [l5p] $8,000 for Otto's, [l5c] and [l5d] $40,000 for the loss on the shares. [l7] Line 7 takes out [l7b] the mill's $6,000 of earnings, [l8] and line 8 takes [l8b] $12,000 for the goodwill. [ne] In all, they add [ne2] $65,000 to book income. [nw] But the form doesn't say [nw2] which gaps will close. That's for you to know. [c1] These do: [c1b] the shares, [c1c] the mill, [c1d] and the goodwill that came with the assets. [c2] These may not: [c2b] Otto's options, which are [c2c] permanent unless he sells early, [c2d] and Ada's, which close [c2e] only in part.
 
 ## On one screen (recap)
 

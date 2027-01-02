@@ -73,6 +73,16 @@ Under AICPA auditing standards, the external auditor may use the internal audit 
 
 Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
 
+**Example:** Sun Bear Hotels, a nonissuer, has an internal audit function that is objective, competent, and disciplined. How far its external auditor uses the function's tests depends on the area:
+
+| Area | Judgment and Risk | Who Does the Work |
+|---|---|---|
+| Invoices for supplies | Routine, low risk | Mostly internal audit, which tested 500 invoices. The external auditor reperforms 40 of them and compares the results |
+| Payroll bank account | A little more risk | The external auditor does more of the work itself |
+| Allowance for credit losses | An estimate, with significant judgment | The external auditor does the work itself |
+
+If the 40 invoices give the same results, the function's work on the invoices holds up. If they do not, the external auditor cannot rely on the other 460 without finding out why.
+
 <MultipleChoice id="MCQ-AUD-00584">
 
 The internal audit function of Bear Co., a nonissuer, meets every condition for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which of the following areas should the external auditor do the most of the work directly, relying least on internal audit's work?
@@ -97,27 +107,33 @@ Even a strong internal audit function cannot take over the external auditor's ju
 When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AICPA auditing standards add safeguards:
 
 - The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
-- Before the work starts, the auditor obtains two **written acknowledgments**:
-  - From **management or those charged with governance**, confirming that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor.
-  - From the **internal auditors themselves**, confirming that they will keep specific matters confidential as instructed by the external auditor and will inform the external auditor of any threat to their objectivity.
-- Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that the internal audit function has reported or will report to management or those charged with governance, or that relate to the external auditor's decisions about using the internal audit function.
+- Before the work starts, the auditor obtains a **written acknowledgment** from management or those charged with governance that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor. It is often part of the engagement letter.
+- The external auditor may also tell the internal auditors to keep specific matters confidential and to report any threat to their objectivity. Sometimes it asks them to acknowledge that in writing too, but the standards leave that to the auditor's judgment.
+- The external auditor decides what to hand over by weighing the internal auditors' objectivity and competence, the risk of material misstatement, and the judgment that the work takes. The more there is at stake, the more of the work it does itself.
 
-PCAOB standards also permit direct assistance, with a two-gate evaluation: the auditor evaluates the internal auditors' **competence and objectivity** (with no separate systematic-and-disciplined-approach gate and no required written acknowledgment letters for direct assistance). The external auditor still supervises, reviews, evaluates, and tests their work and makes all significant judgments.
+The standards have no fixed list of forbidden work, but weighing those factors keeps four kinds of work with the external auditor:
+
+1. Significant judgments
+2. Work in higher-risk areas that takes more than limited judgment
+3. Work that the internal auditors were involved in and that the internal audit function reports on, where they would be checking themselves
+4. Decisions about using the internal audit function
+
+PCAOB standards also permit direct assistance, with a two-gate evaluation: the auditor evaluates the internal auditors' **competence and objectivity** (with no separate systematic-and-disciplined-approach gate and no required written acknowledgment for direct assistance). The external auditor still supervises, reviews, evaluates, and tests their work and makes all significant judgments.
 
 <MultipleChoice id="MCQ-AUD-00585">
 
-Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained the required written acknowledgments. Which of the following tasks may Honeycomb assign to them?
+Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained Bear's required written acknowledgment. Which of the following tasks may Honeycomb assign to them?
 
 - [o] Vouching a sample of routine disbursements, selected by Honeycomb, to invoices
   > Vouching routine items that Honeycomb selected involves little judgment and no higher-risk area, so it is the kind of work direct assistance is for, under Honeycomb's direction, supervision, and review.
 - Evaluating the reasonableness of the assumptions behind the warranty reserve
-  > Evaluating an estimate's key assumptions involves significant judgment, usually in a higher-risk area, which AICPA auditing standards keep away from internal auditors providing direct assistance.
+  > Evaluating an estimate's key assumptions involves significant judgment, usually in a higher-risk area. The external auditor makes those judgments itself.
 - Testing purchasing controls that internal audit reviewed and reported on this year
-  > Internal auditors may not perform procedures on work they were involved in and that internal audit has reported, or will report, to management or those charged with governance.
+  > Internal audit has already reported on these controls, so its staff would be checking their own work. They are not objective enough for this task.
 - Deciding which of the internal audit function's reports the audit can rely on
-  > Decisions about using the internal audit function's work belong to the external auditor, and AICPA auditing standards bar internal auditors from performing procedures related to them.
+  > Decisions about using the internal audit function's work belong to the external auditor. Internal auditors would be judging how far their own department can be trusted.
 
-Under AICPA auditing standards, internal auditors providing direct assistance work under the external auditor's direction, supervision, and review. They may not perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that internal audit has reported or will report, or that relate to the external auditor's decisions about using internal audit. Routine procedures on items the external auditor selects are what remains.
+Under AICPA auditing standards, internal auditors providing direct assistance work under the external auditor's direction, supervision, and review. To decide what to assign, the auditor weighs their objectivity and competence, the assessed risk, and the judgment involved. That keeps four kinds of work with the external auditor: significant judgments, higher-risk work that takes more than limited judgment, work that internal audit has done and reported on, and decisions about using internal audit. Routine procedures on items the external auditor selects are what remains.
 
 </MultipleChoice>
 
@@ -202,7 +218,7 @@ An oil company's report shows management's specialists at work. ExxonMobil's own
 
 <Picture name="report" />
 
-Under AICPA auditing standards, the auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion unless doing so is required by law or regulation (or appears in describing a key audit matter), because readers might take the reference as a qualification or as a division of responsibility. A **modified** report may refer to an external specialist when that helps explain the modification, and any reference must make clear that it does not reduce the auditor's responsibility. [When the Report May Mention a Specialist](#when-the-report-may-mention-a-specialist) explains these exceptions and sets these rules beside the PCAOB's.
+Under AICPA auditing standards, the auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion, except in describing a key audit matter, because readers might take the reference as a qualification or as a division of responsibility. A **modified** report may refer to an external specialist when that helps explain the modification, and any reference must make clear that it does not reduce the auditor's responsibility. [When the Report May Mention a Specialist](#when-the-report-may-mention-a-specialist) explains these exceptions and sets these rules beside the PCAOB's.
 
 <MultipleChoice id="MCQ-AUD-00587">
 
@@ -506,19 +522,19 @@ A mention of the auditor's own specialist never divides responsibility, under ei
 
 | The Report | AICPA (Nonissuer) | PCAOB (Issuer) |
 |---|---|---|
-| **Unmodified or unqualified opinion** | No mention, unless required by law or regulation or in describing a key audit matter (see below) | PCAOB standards do not forbid a mention. Its usual place is a **critical audit matter**, whose wording may not seem to reduce the auditor's responsibility |
+| **Unmodified or unqualified opinion** | No mention, except in describing a key audit matter (see below) | PCAOB standards do not forbid a mention. Its usual place is a **critical audit matter**, whose wording may not seem to reduce the auditor's responsibility |
 | **Modified opinion** | An **external** specialist may be mentioned when that helps readers understand the modification. The report says that this does not reduce the auditor's responsibility, and the auditor may need the specialist's permission | No rule forbids it, for example to explain the departure from an unqualified opinion |
 
-For a nonissuer, there are two narrow exceptions to the general bar in an unmodified report: when reference to the auditor's specialist is **required by law or regulation**, or when the auditor is engaged to report **key audit matters** and explains in describing one that it used an internal or external specialist. In either case, the reference does not reduce the auditor's sole responsibility for the opinion (and when required by law or regulation, the report explicitly states that it does not).
+For a nonissuer, there is one narrow exception to the general bar in an unmodified report. When the auditor is engaged to report **key audit matters**, it may explain in describing one that it used an internal or external specialist. The mention does not reduce the auditor's sole responsibility for the opinion.
 
 ```drawing
 id: FIG-AUD-00216
 # May the report mention the auditor's specialist? (AICPA)
-text: Two questions under AICPA auditing standards. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified, a reference is allowed only if required by law or regulation, or in describing a key audit matter (internal or external). Otherwise, the report does not mention one.
+text: Two questions under AICPA auditing standards. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified, the report may mention one, internal or external, only in describing a key audit matter. Otherwise, the report does not mention one.
 slide: aud/8.10/report/3
 fork
 - Is the opinion modified? | Yes > An external specialist, to explain why
-- Is it required by law or regulation, or in a key audit matter? | Yes > Allowed, without reducing auditor responsibility
+- Is it in describing a key audit matter? | Yes > An internal or external specialist
 - (end) No mention
 ```
 
@@ -537,7 +553,7 @@ Cub Entertainment, a nonissuer, engaged its auditor to report key audit matters.
 - That it used a specialist, but only if the specialist is from outside the firm
   > The limit to an external specialist belongs to a mention that explains a modified opinion. In a key audit matter, the specialist may be internal or external.
 
-For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist unless required by law or regulation or in describing a key audit matter, because readers might take a mention as a qualification or as a division of responsibility. When the auditor has been engaged to report key audit matters, it may say in describing one that it used a specialist, who may be internal or external. The mention tells readers how the matter was addressed. It does not reduce the auditor's responsibility for the opinion.
+For a nonissuer, a report with an unmodified opinion does not mention the auditor's specialist, because readers might take a mention as a qualification or as a division of responsibility. There is one exception. When the auditor has been engaged to report key audit matters, it may say in describing one that it used a specialist, who may be internal or external. The mention tells readers how the matter was addressed. It does not reduce the auditor's responsibility for the opinion.
 
 </MultipleChoice>
 
@@ -554,18 +570,18 @@ In its unqualified report on Grizzly Industries, an issuer, the auditor describe
 - It may mention the appraiser only if Grizzly's audit committee agrees
   > The auditor decides what its report says about a critical audit matter. The audit committee's agreement is not a condition.
 
-The rules differ by the kind of client. For an issuer, PCAOB standards do not forbid a mention of the auditor's specialist, and the usual place for one is the description of a critical audit matter, where it helps to explain how the auditor addressed the matter. The wording may not seem to reduce the auditor's responsibility for the opinion. For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, unless required by law or regulation or in describing a key audit matter.
+The rules differ by the kind of client. For an issuer, PCAOB standards do not forbid a mention of the auditor's specialist, and the usual place for one is the description of a critical audit matter, where it helps to explain how the auditor addressed the matter. The wording may not seem to reduce the auditor's responsibility for the opinion. For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, except in describing a key audit matter.
 
 ```drawing
 id: FIG-AUD-01072
 # The kind of client decides where a mention may go
-text: A table. Mention the appraiser?, Nonissuer: By law, or in a key audit matter; Issuer: No rule against it. Share responsibility?, Nonissuer: Never; Issuer: Never.
+text: A table. Mention the appraiser?, Nonissuer: Only in a key audit matter; Issuer: No rule against it. Share responsibility?, Nonissuer: Never; Issuer: Never.
 table Opinion not modified | Nonissuer | Issuer
-- Mention the appraiser? | By law, or in a key audit matter | __No rule against it__
+- Mention the appraiser? | Only in a key audit matter | __No rule against it__
 - Share responsibility? | Never | Never
 [phone]
 table | Nonissuer | Issuer
-- Mention? | In two cases | __Allowed__
+- Mention? | In one case | __Allowed__
 - Share responsibility? | Never | Never
 ```
 
@@ -615,7 +631,7 @@ Whatever work the auditor uses, the responsibility for the opinion stays with th
 
 :::danger[Common Exam Trap]
 
-Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, a report with an **unmodified** opinion does not refer to a specialist unless required by law or regulation or in describing a key audit matter. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
+Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, a report with an **unmodified** opinion does not refer to a specialist, except in describing a key audit matter. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
 
 :::
 
@@ -643,10 +659,10 @@ Whatever work the auditor uses, it keeps sole responsibility for the opinion: it
 | Topic | Key Takeaway |
 |---|---|
 | **Internal audit function** | AICPA: evaluate objectivity, competence, and a systematic and disciplined approach; PCAOB: evaluate competence and objectivity; the auditor makes all significant judgments |
-| **Direct assistance** | Permitted under AICPA and PCAOB standards; directed, supervised, and reviewed; AICPA requires written acknowledgments from both management/governance and the internal auditors themselves (PCAOB does not); barred from significant judgments and higher-risk areas needing more than limited judgment |
+| **Direct assistance** | Permitted under AICPA and PCAOB standards; directed, supervised, and reviewed; AICPA requires a written acknowledgment from management or governance first (PCAOB does not); the auditor keeps significant judgments and higher-risk work that takes more than limited judgment |
 | **Specialists** | Evaluate competence, capabilities, and objectivity before using the work |
 | **Three specialist roles** | Management's specialist is evidence to test; an auditor's employed specialist is supervised as a team member; an auditor's engaged specialist requires scope agreement, objectivity inquiry, and work evaluation |
-| **Mention of an auditor's specialist** | AICPA: not in an unmodified report unless required by law or regulation or in a key audit matter; an external specialist may help explain a modified opinion. PCAOB: usually in a critical audit matter. Never reduces auditor responsibility |
+| **Mention of an auditor's specialist** | AICPA: not in an unmodified report, except in describing a key audit matter; an external specialist may help explain a modified opinion. PCAOB: usually in a critical audit matter. Never reduces auditor responsibility |
 | **IT auditors** | Engagement team members subject to supervision and review |
 | **Making reference** | To a referred-to auditor (AICPA) or another firm (PCAOB); the only way to divide responsibility |
 
@@ -667,7 +683,7 @@ Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer
 - That Polar has found the internal auditors to be objective and competent
   > Evaluating the internal auditors' objectivity and competence is the external auditor's job, and Honeycomb has already done it. It cannot rest on the client's word.
 
-Before using internal auditors to provide direct assistance under AICPA auditing standards, the external auditor obtains two written acknowledgments: one from management or those charged with governance confirming that the internal auditors will be allowed to follow the external auditor's instructions without entity intervention, and a second from the internal auditors themselves confirming that they will keep specific matters confidential as instructed and inform the external auditor of any threat to their objectivity. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
+Before using internal auditors to provide direct assistance under AICPA auditing standards, the external auditor obtains a written acknowledgment from management or those charged with governance that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in their work. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
 
 </MultipleChoice>
 

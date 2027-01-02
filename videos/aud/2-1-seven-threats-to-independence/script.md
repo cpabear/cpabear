@@ -87,12 +87,12 @@ table In the Code | Can it be enforced?
 --- @six
 # The six __@ti3 principles__, in plain words
 list numbers
-- @x1 Responsibilities ;; Use __@x1+0.4 good judgment__
-- @x2 The public interest ;; __@x2+0.2 Serve the public__
-- @x3 Integrity ;; __@x3+0.2 Be honest__
-- @x4 Objectivity and independence ;; __@x4+0.2 Be fair, and independent__
-- @x5 Due care ;; __@x5+0.2 Do careful work__, and keep learning
-- @x6 Scope and nature of services ;; Think of all of these // __@x6+1.2 before you offer a service__
+- @x1 Responsibilities ;; Use __@x1+1.9 good judgment__
+- @x2 The public interest ;; __@x2+1.9 Serve the public__
+- @x3 Integrity ;; __@x3+1.0 Be honest__
+- @x4 Objectivity and independence ;; __@x4+2.2 Be fair, and independent__
+- @x5 Due care ;; __@x5+0.9 Do careful work__, and keep learning
+- @x6 Scope and nature of services ;; Think of all of these // __@x7 before you offer a service__
 --- @look
 # Is there a rule for __@ti2 Maya's problem__?
 table What if | Is there a rule?
@@ -103,7 +103,7 @@ text @cure A safeguard __@cure2=yellow* cannot save__ what a rule forbids
 text @np No rule does not mean __@np+0.6=yellow* no problem__
 ```
 
-You start by looking for [ti1] a rule. [aic] Bear is a private company, so for Maya, the rules are in the Code of Professional Conduct, from [aic2] the AICPA. [p1] At the top, it has six principles, the ideals of the profession. [p1b] They can't be enforced on their own. [p2] The rules can. Break one, [p2b] and you can be disciplined. [p3] And the interpretations explain the rules. If you depart from one, [p3b] you have to be able to [p3c] justify it. [six] The six [ti3] principles are simple enough. [x1] Use good judgment, [x2] serve the public, [x3] be honest, [x4] be fair and independent, [x5] do careful work and keep learning, [x6] and think about all of these before you offer a client a service. [look] So is there a rule for [ti2] Maya's problem? [own] If her husband owned Bear's shares, [own2] yes. His count as hers, and even one is too many. [job] If her husband were the CFO, [job2] yes, there's a rule for that, too. [cure] And when a rule says no, that's the end of it. [cure2] You can't fix it with an extra review. [dan] But what about her husband's brother? [none] The Code's family rules don't reach that far. [np] That doesn't mean that there's no problem. It means that you have to work it out.
+You start by looking for [ti1] a rule. [aic] Bear is a private company, so for Maya, the rules are in the Code of Professional Conduct, from [aic2] the AICPA. [p1] At the top, it has six principles, the ideals of the profession. [p1b] They can't be enforced on their own. [p2] The rules can. Break one, [p2b] and you can be disciplined. [p3] And the interpretations explain the rules. If you depart from one, [p3b] you have to be able to [p3c] justify it. [six] The six [ti3] principles are simple enough. [x1] Responsibilities means that you use good judgment. [x2] The public interest means that you serve the public, and not only your client. [x3] Integrity is being honest. [x4] Objectivity and independence is being fair, and being independent when you audit. [x5] Due care is careful work, and it means that you keep learning. [x6] And scope and nature of services means that you think about all of these [x7] before you offer a client a service. [look] So is there a rule for [ti2] Maya's problem? [own] If her husband owned Bear's shares, [own2] yes. His count as hers, and even one is too many. [job] If her husband were the CFO, [job2] yes, there's a rule for that, too. [cure] And when a rule says no, that's the end of it. [cure2] You can't fix it with an extra review. [dan] But what about her husband's brother? [none] The Code's family rules don't reach that far. [np] That doesn't mean that there's no problem. It means that you have to work it out.
 
 ## Four steps when there is none (steps)
 
@@ -224,8 +224,9 @@ svg h=560
 # A safeguard can come from __@ti2 three places__
 cards h=230
 - @g1 ![law-books] The profession, // or __@g1+0.6 the law__
-- @g2 ![office] __@g2+0.2 The client__
+- @g2 ![office] __@g2+0.2 The client__ ;; A strong board
 - @g3 ![review-talk] __@g3+0.2 The firm__ ;; Another partner // __@g3b reviews the work__
+text @ca The client's safeguards are __@ca+1.2=yellow* never enough alone__
 --- @new
 # Maya __@ti3 hands over__ the audit
 [left 38]
@@ -237,7 +238,7 @@ list ticks
 - @n3 The firm __@n3+0.5 can go on__ with the audit
 ```
 
-Back to Maya. The threat is familiarity, so [ti1] how big is it? [line] The Code draws a line, called an acceptable level. [rea] Imagine a reasonable person who knows all the facts. Would they likely say that you can still be fair? [f1] Dan is [f1b] family, by marriage. [f2] The two families [f2b] are close. [f3] And he doesn't build the canoes. He [f3b] answers for the numbers that Maya judges. That's over the line. [sg] So the firm needs a safeguard, and it can come from [ti2] three places. [g1] The profession or the law can set one up, [g2] the client can have one, [g3] or the firm can add its own, such as [g3b] another partner who reviews the work. This time, a review isn't enough for the firm. [new] So Maya [ti3] hands over the audit [n1] to a different partner, who has no ties to Dan. [n2] Now the threat is small enough, [n3] and the firm can go on.
+Back to Maya. The threat is familiarity, so [ti1] how big is it? [line] The Code draws a line, called an acceptable level. [rea] Imagine a reasonable person who knows all the facts. Would they likely say that you can still be fair? [f1] Dan is [f1b] family, by marriage. [f2] The two families [f2b] are close. [f3] And he doesn't build the canoes. He [f3b] answers for the numbers that Maya judges. That's over the line. [sg] So the firm needs a safeguard, and it can come from [ti2] three places. [g1] The profession or the law can set one up, [g2] the client can have one, such as a strong board, [g3] or the firm can add its own, such as [g3b] another partner who reviews the work. [ca] But the client's safeguards are never enough alone. You need one of the others, too. [new] This time, the firm decides that a review isn't enough. So Maya [ti3] hands over the audit [n1] to a different partner, who has no ties to Dan. [n2] Now the threat is small enough, [n3] and the firm can go on.
 
 ## Three more hard moments (more)
 
@@ -268,8 +269,17 @@ list plain
 flow
 - @b1 Could the boss's way be acceptable? | Yes > You are __@b1b done__
 - @b2 Does the boss __@b2+0.4 fix it__? | Yes > Done
-- @b3 Do __@b3+0.6 the CFO or the board__? | Yes > Done
+- @b3 Do __@b3+1.6 the CFO or the board__ fix it? | Yes > Done
 - @b4 (end) Think about __@b5 leaving__, and __@b6 a lawyer__
+--- @sub
+# What you can't do is __@ti5=yellow go along with it__
+[left 38]
+image unsold-canoes 1:1 w=500
+[right]
+big @sub1 __@sub1+0.4* Subordination of judgment__
+list plain
+- @sub2 You let somebody else's view // __@sub2+1.0 replace your own__
+- @sub3 The rule on integrity and objectivity // __@sub3+0.9=yellow* forbids it__
 --- @law
 # A client __@ti3=yellow may have broken a law__
 [left 38]
@@ -279,10 +289,10 @@ list numbers
 - @l1 __@l1+0.3 Understand__ what happened
 - @l2 __@l2+0.3 Talk to management__, // and to the board if it is needed
 - @l3 __@l3+0.5 Decide__ what else to do, such as leaving
-text @l4 It is still __@l4+0.5* the client's secret__, // unless a law says to tell, // or the client agrees
+text @l4 It is still __@l4+0.5* the client's secret__, unless // __@l5=yellow a law says to tell__, or the client agrees
 ```
 
-The Code has more hard moments, and they aren't all about audits. Here's one. [cf1] One of your clients wants to buy another one, [cf1b] and both of them ask you for advice. They want [ti1] opposite things, and that's [cf2] a conflict of interest. [cf3] You tell both of them, [cf4] and you get their consent, [cf5] even when you've made the threat small enough. [bs] The second one is for accountants inside a company. [bs1] Bear has [bs2] $400,000 of canoes that will never sell. [bs3] "Leave them on the books," [ti2] says the boss. [bs4] But the accountant thinks that this is materially wrong. [do] So [ti4] who should hear about it? [b1] First, ask if the boss's way could be acceptable. If it is, [b1b] you're done. [b2] If not, tell the boss. [b3] If that doesn't work, go higher, to the CFO, or to the board and its audit committee. [b4] And if they won't fix it, think about writing it down, about [b5] leaving, and about talking to [b6] a lawyer. What you can't do is go along with it. [law] And the third one: a client [ti3] may have broken a law. [l1] Understand what happened. [l2] Talk to management, and to the board if it's needed. [l3] Then decide what else to do. [l4] But it's still the client's secret, unless a law says to tell, or the client agrees.
+The Code has more hard moments, and they aren't all about audits. Here's one. [cf1] One of your clients wants to buy another one, [cf1b] and both of them ask you for advice. They want [ti1] opposite things, and that's [cf2] a conflict of interest. [cf3] You tell both of them, [cf4] and you get their consent, [cf5] even when you've made the threat small enough. [bs] The second one is for accountants inside a company. [bs1] Bear has [bs2] $400,000 of canoes that will never sell. [bs3] "Leave them on the books," [ti2] says the boss. [bs4] But the accountant thinks that this is materially wrong. [do] So [ti4] who should hear about it? [b1] First, ask if the boss's way could be acceptable. If it is, [b1b] you're done. [b2] If not, tell the boss. [b3] If that doesn't work, go higher, to the CFO, or to the board and its audit committee. [b4] And if they won't fix it, think about writing it down, about [b5] leaving, and about talking to [b6] a lawyer. [sub] What you can't do is [ti5] go along with it. [sub1] That's called subordination of judgment. [sub2] It means that you let somebody else's view replace your own, [sub3] and the rule on integrity and objectivity forbids it. [law] And the third one: a client [ti3] may have broken a law. First, [l1] understand what happened. [l2] Then talk to management, and to the board if it's needed. [l3] Then decide what else to do, which can mean leaving the client. [l4] But it's still the client's secret. You can't tell others, unless [l5] a law says so, or the client agrees.
 
 ## The whole decision (recap)
 

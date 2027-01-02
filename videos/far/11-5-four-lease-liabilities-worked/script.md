@@ -85,19 +85,19 @@ stack max=90000 Four payments of $22,500: $90,000
 strip done 1 @c3 $77,965
 --- @d0
 # Bear Co. could __@d1 combine the two__, and owe more
-columns h=390 $
+columns h=320 $
 - (legend) green The lease liability on day one
 - @d2 Split | 77965
-- @d3 Combined | ((@d3+0.6 103953))
+- @d3 Combined: // __@d3b* all $30,000__ | ((@d3+0.6 103953))
 text @d4 The practical expedient: one choice __@d5* for a whole class__
 --- @e0
-# Two wrong answers __@e1=yellow to watch for__
+# Two mistakes __@e1=yellow to watch for__
 table If you got | You used | The mistake
 - @e2 $93,558 | $27,000, the price alone | __@e2b=yellow* The company pays less than that__
 - @e3 $72,767 | $30,000 - __@e3a=yellow $9,000__ | __@e3b=yellow* The discount belongs to both__
 ```
 
-Start with the forklifts. [a2] Bear pays [a2b] $30,000 at the end of each year, [a3] for [a3b] four years, [a4] and the rate is [a4b] 6%. The catch is in the payment. It covers [a1] two things: the forklifts, and a mechanic who keeps them running. [b0] Only the forklifts are [b1] a lease. The repairs are a service. So split the payment by what each would cost alone. [b2] The forklifts would cost $27,000 a year, [b3] and the repairs, $9,000. [b4] Together, that's $36,000, and the forklifts are 75% of it. [b5] Take 75% of what Bear really pays, and that's $22,500. [b6] The other $7,500 [b7] isn't in the liability. It's [b8] an expense as the repairs are done. [c0] So discount [c1] only the $22,500. [c2] Use the ordinary annuity for four payments, [c3] and the liability is $77,965. [c4] Bear will pay $90,000 in all. [c5] The difference is [c5b] interest that hasn't built up yet. [d0] Bear could also choose to [d1] combine the two. [d2] Then, in place of $77,965, [d3] the liability is $103,953, because the whole $30,000 counts. [d4] It's called the practical expedient, and it's one choice [d5] for a whole class of assets. If a question doesn't mention it, split the payment. [e0] There are [e1] two wrong answers to watch for. [e2] $93,558 uses the price of the forklifts alone. But Bear [e2b] pays less than that, because it gets a discount for taking both. [e3] And $72,767 takes off [e3a] the full $9,000 for repairs. That gives the whole discount to the forklifts, and [e3b] it belongs to both.
+Start with the forklifts. [a2] Bear pays [a2b] $30,000 at the end of each year, [a3] for [a3b] four years, [a4] and the rate is [a4b] 6%. The catch is in the payment. It covers [a1] two things: the forklifts, and a mechanic who keeps them running. [b0] Only the forklifts are [b1] a lease. The repairs are a service. So split the payment by what each would cost alone. [b2] The forklifts would cost $27,000 a year, [b3] and the repairs, $9,000. [b4] Together, that's $36,000, and the forklifts are 75% of it. [b5] Take 75% of what Bear really pays, and that's $22,500. [b6] The other $7,500 [b7] isn't in the liability. It's [b8] an expense as the repairs are done. [c0] So discount [c1] only the $22,500. [c2] Use the ordinary annuity for four payments, [c3] and the liability is $77,965. [c4] Bear will pay $90,000 in all. [c5] The difference is [c5b] interest that hasn't built up yet. [d0] Bear could also choose to [d1] combine the two. [d2] Then, in place of $77,965, [d3] the liability is $103,953, because [d3b] the whole $30,000 counts. [d4] It's called the practical expedient, and it's one choice [d5] for a whole class of assets. If a question doesn't mention it, split the payment. [e0] There are [e1] two mistakes to watch for. [e2] $93,558 uses the price of the forklifts alone. But Bear [e2b] pays less than that, because it gets a discount for taking both. [e3] And $72,767 takes off [e3a] the full $9,000 for repairs. That gives the whole discount to the forklifts, and [e3b] it belongs to both.
 
 ## The warehouse: a way to leave (warehouse)
 
@@ -177,7 +177,7 @@ strip done 3 @c5 $58,213
 --- @d0
 # The asset __@d1* includes the first payment__
 journal January 1, Year 1
-- @d2 Dr __@d2+0.3 Right-of-use asset__ | 78,213
+- @d2 Dr __@d2+0.3 Right-of-use asset__ | __@d2b 78,213__
 - @d3 Cr __@d3+0.3 Lease liability__ | 58,213
 - @d4 Cr __@d4+0.3 Cash__ | 20,000
 text @d5 $78,213 is the __@d6=yellow* asset, not the liability__
@@ -192,7 +192,7 @@ eq @e4 $78,213 ÷ 10 years = | @e5 ((@e5+0.4* $7,821))
 text @e6 Not $19,553, which __@e7=yellow stops after 4 years__
 ```
 
-Then the conveyor, which has [a1] two catches: the date of the rent, and an option to buy. [a2] The rent is $20,000, and it's due every [a2b] January 1, starting today. [a3] That's for four years, at [a3b] 6% again. [a4] And at the end, Bear can buy it for [a4b] $6,000. [o0] [o2] By then, it should still be worth $35,000. [o3] Nobody gives up a price like that, so Bear is [o1] reasonably certain to buy, and the $6,000 is one of its payments. [b0] Now put each payment [b1] on its date. [b2] The first $20,000 is paid [b2b] today. [b3] Three more follow, at the start of Years 2, 3, and 4. [b4] And the $6,000 comes at [b4b] the end of Year 4. [c0] [c2] With the annuity due, all four payments of rent are worth $73,460. [c3] The first $20,000 is already paid, so take it out. [c4] Then [c1] put in the price to buy, which is worth $4,753 today. [c5] The liability is $58,213. [d0] In the entry, the asset [d1] includes the first payment. [d2] Debit the right-of-use asset for $78,213, because Bear has the use of the conveyor. [d3] Credit the liability for what's still to pay, [d4] and credit cash for what was paid today. [d5] So if you chose $78,213 for the liability, you [d6] found the asset. [e0] [e2] The lease ends after four years, [e3] but the conveyor should last for 10, and Bear's going to own it. So [e1] amortize the asset over its whole life. [e4] That's [e5] $7,821 a year. [e6] Dividing by four gives $19,553, and [e7] that's only right for something you give back.
+Then the conveyor, which has [a1] two catches: the date of the rent, and an option to buy. [a2] The rent is $20,000, and it's due every [a2b] January 1, starting today. [a3] That's for four years, at [a3b] 6% again. [a4] And at the end, Bear can buy it for [a4b] $6,000. [o0] [o2] By then, it should still be worth $35,000. [o3] Nobody gives up a price like that, so Bear is [o1] reasonably certain to buy, and the $6,000 is one of its payments. [b0] Now put each payment [b1] on its date. [b2] The first $20,000 is paid [b2b] today. [b3] Three more follow, at the start of Years 2, 3, and 4. [b4] And the $6,000 comes at [b4b] the end of Year 4. [c0] [c2] With the annuity due, all four payments of rent are worth $73,460. [c3] The first $20,000 is already paid, so take it out. [c4] Then [c1] put in the price to buy, which is worth $4,753 today. [c5] The liability is $58,213. [d0] In the entry, the asset [d1] includes the first payment. [d2] Debit the right-of-use asset, because Bear has the use of the conveyor. [d2b] It's $78,213. [d3] Credit the liability for what's still to pay, [d4] and credit cash for what was paid today. [d5] So if you get $78,213 for the liability, you've [d6] found the asset. [e0] [e2] The lease ends after four years, [e3] but the conveyor should last for 10, and Bear's going to own it. So [e1] amortize the asset over its whole life. [e4] That's [e5] $7,821 a year. [e6] Dividing by four gives $19,553, and [e7] that's only right for something you give back.
 
 ## The truck: a promised value (truck)
 
@@ -292,7 +292,7 @@ columns h=430 $
 - @b6+0.8 Finance lease // liabilities | 126289
 ```
 
-So where does it all land? [a1] The two kinds of lease are kept apart, so sort them first. [a2] The forklifts [a3] and the warehouse meet none of the five tests, so [a3b] they're operating leases. [a4] Bear is reasonably certain to buy the conveyor, [a4b] so that's a finance lease. [a5] And so is the truck, [a5b] because of the 90% test. [b0] That gives [b1] two pairs of lines. [b2] The operating leases add up to $388,455, [b4] and it's the same on both sides. [b3] The finance leases have assets of $146,289, [b5] but liabilities of only $126,289. [b6] The gap is $20,000. That's [b7] the conveyor's first payment, already made.
+So where does it all land? [a1] The two kinds of lease are kept apart, so sort them first. [a2] The forklifts [a3] and the warehouse meet none of the five tests, so [a3b] they're operating leases. [a4] Bear is reasonably certain to buy the conveyor, [a4b] so that's a finance lease. [a5] And so is the truck, [a5b] because of the 90% test. [b0] That gives [b1] two pairs of lines. [b2] The operating leases add up to $388,455, [b4] and it's the same on both sides. [b3] The finance leases have assets of $146,289, [b5] but liabilities of only $126,289. [b6] For these, the asset is $20,000 more than the liability. That's [b7] the conveyor's first payment. It's part of the asset, and Bear doesn't owe it anymore.
 
 ## Which leases can stay off? (short)
 

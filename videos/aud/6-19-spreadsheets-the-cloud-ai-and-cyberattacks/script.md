@@ -1,332 +1,283 @@
 ---
 number: 6.19
 title: Spreadsheets, the cloud, // AI, and cyberattacks
-subtitle: What each adds to the risk, and what an auditor asks
+subtitle: Four new ways for the numbers to go wrong
 bear: fishing
 voice: Tegan
 spoken: shine
-strip: Spreadsheets | Cloud | AI | Cyberattacks
 links: Information Technology Controls: the chapter, practice questions, and simulations
 ---
 
-## Four risks outside the core ledger (hook)
+## Four places to look (hook)
 
 ```screen
-# Accounting no longer lives inside __@ti1 one locked box__
+# Some of the accounting happens __@h0=yellow somewhere else__
+cards h=230
+- @a1 ![spreadsheet] In __@a1+0.3 a spreadsheet__
+- @a2 ![office-in-the-cloud] On somebody // __@a2+0.5 else's computers__
+- @a3 ![robot] In __@a3+0.3* an AI__
+--- @q0
+# For each one, ask __@q00 three questions__
 [left 38]
-image laptops 1:1 w=490
-[right]
-big @er Beyond the core ERP
-list plain
-- @sp __@sp2* Spreadsheets__ hold key estimates
-- @cl __@cl2* The cloud__ runs core billing
-- @aia __@aia2* AI models__ code routine bills
-- @cy __@cy2* Cyberattacks__ threaten networks
---- @ask
-# For every new tool, ask __@ti2 three questions__
-cards h=200
-- @q1 ![exhibits] __@q1b* Role__ ;; What it does // in reporting
-- @q2 ![siem-log-radar] __@q2b* Risk__ ;; What could // go wrong
-- @q3 ![zero-trust-keycard] __@q3b* Control__ ;; What stops // or finds it
---- @who
-# Meet __@ti3 Kodiak Cloud Inc.__ in Year 2
-[left 38]
-image cloud-desk 1:1 w=480
-[right]
-big Bear Partners LLP audits Kodiak Cloud Inc.
-list plain
-- @w1 Credit loss reserve in // a __@w1b shared spreadsheet__
-- @w2 Billing on a __@w2b SaaS__ cloud app
-- @w3 Invoices coded by // __@w3b an AI tool__
-- @w4 A November __@w4b=yellow ransomware attack__
-```
-
-Modern accounting rarely stays inside [ti1] one locked box. [er] Even with a strong enterprise resource planning, or ERP, system, critical accounting spills outside it. [sp] [sp2] Spreadsheets hold key estimates. [cl] [cl2] The cloud runs core billing. [aia] [aia2] Artificial intelligence, or AI, codes routine bills. [cy] And [cy2] cyberattacks threaten networks. [ask] None of those changes the auditor's basic job. For every new tool, we ask [ti2] three questions: [q1] its [q1b] role in financial reporting, [q2] the [q2b] risk of what could go wrong, [q3] and the [q3b] controls that stop or catch it. [who] We will answer all three at [ti3] Kodiak Cloud Inc. in Year 2, where Bear Partners LLP faces all four risks at once: [w1] a credit loss reserve in a [w1b] shared spreadsheet, [w2] billing on a [w2b] {SaaS|sass} cloud app, [w3] invoices coded by [w3b] an AI tool, [w4] and a November [w4b] ransomware attack. [title] In this video, we inspect [euc formula] spreadsheets and end-user tools, [cloud] cloud responsibility lines, [ai] AI retraining risk, [cyber] ransomware and outage completeness, [audit] and how all four shape our audit approach.
-
-## Spreadsheets and end-user computing (euc)
-
-```screen
-strip 1
-strip done 1 @eu0 EUC
-# Spreadsheets sit outside __@ti1 formal IT controls__
-[left 38]
-image calculator-tape 1:1 w=490
-[right]
-big @eu0 End-user computing (EUC)
-list plain
-- @eu1 Spreadsheets, small databases, // and scripts built by __@eu1b business users__
-- @eu2 Used for high-judgment figures: // __@eu2b* reserves, allocations, fair values__
-- @eu3 Usually outside IT's // __@eu3b=yellow* access and change controls__
---- @rsk
-# Three risks in __@ti2 open spreadsheets__
-table What goes wrong | Why auditors care
-- @r1 __@r1b Formula changed__ without review | Wrong numbers look clean on screen
-- @r2 Open access on __@r2b a shared drive__ | Anyone can overwrite logic or inputs
-- @r3 __@r3b Several versions__ in circulation | Close entry pulls from an old copy
---- @rsk2
-# Two more risks: __@ti3 untested logic, no trail__
-[left 38]
-image exhibits 1:1 w=470
-[right]
-list
-- (x@r4) @r4 __@r4b Logic never tested__ ;; Hidden bugs repeat every quarter
-- (x@r5) @r5 __@r5b=yellow* No change log__ ;; Unlike an ERP, nobody knows who edited what
-```
-
-First, spreadsheets. [eu0] Auditors group spreadsheets, small databases, and user scripts under [eu1] end-user computing, or {EUC|E U C}, because [eu1b] business users build and maintain them outside IT. [eu2] They show up right where judgment matters most: [eu2b] reserves, allocations, and fair values. [eu3] Yet they usually sit outside [ti1] [eu3b] formal IT access and change controls. [rsk] That puts familiar risks inside [ti2] open spreadsheets. [r1] Someone can change a [r1b] formula without review. [r2] A file on [r2b] an open shared drive lets anyone edit inputs or logic. [r3] Staff email copies around, leaving [r3b] several versions in circulation. [rsk2] Two more problems make errors stick: [ti3] [r4] complex formulas run with [r4b] logic nobody ever tested, [r5] and unlike a formal ERP system, there is [r5b] no change log showing who edited what or when.
-
-## One broken formula at Kodiak Cloud Inc. (formula)
-
-```screen
-# Row 5 was added, and __@ti1=yellow the sum stopped at row 4__
-[left 52]
-svg h=540 w=760
-<path class="gr" d="M86 58H740M86 128H740M86 198H740M86 268H740M86 338H740M86 408H740M86 478H740M86 58V478M456 58V478M740 58V478" />
-<text class="ax" x="271" y="38" text-anchor="middle">A</text><text class="ax" x="598" y="38" text-anchor="middle">B</text>
-<text class="ax" x="48" y="106" text-anchor="middle">1</text><text class="ax" x="48" y="176" text-anchor="middle">2</text><text class="ax" x="48" y="246" text-anchor="middle">3</text><text class="ax" x="48" y="316" text-anchor="middle">4</text><text class="ax" x="48" y="386" text-anchor="middle">5</text><text class="ax" x="48" y="456" text-anchor="middle">6</text>
-<text x="110" y="106" font-weight="500">Customer</text><text x="716" y="106" text-anchor="end" font-weight="500">Expected loss</text>
-<g data-at="s1"><text x="110" y="176">Account 1</text><text x="716" y="176" text-anchor="end">$30,000</text><text x="110" y="246">Account 2</text><text x="716" y="246" text-anchor="end">10,000</text><text x="110" y="316">Account 3</text><text x="716" y="316" text-anchor="end">20,000</text></g>
-<g data-at="s2"><text x="110" y="386" hl="s2b=yellow*">Account 4</text><text x="716" y="386" text-anchor="end" ring="s2c=black">$25,000</text></g>
-<g data-at="s3"><text x="110" y="456" font-weight="500">Total</text><text x="716" y="456" text-anchor="end" font-weight="500" hl="s3b=yellow">$60,000</text></g>
-<text data-at="s4" class="ax" x="86" y="528" hl="s4b=yellow*">Cell B6: =SUM(B2:B4)</text>
-[right]
-list plain
-- @s1b Data exported from // the __@s1c ERP__
-- @s5 Formula stops at // __@s5b row 4__
-- @s6 True total: __@s6b $85,000__
-- @s7 Reserve is __@s7b=yellow* $25,000 too low__
---- @gap
-# One skipped row cuts the reserve by __@ti4=yellow $25,000__
-stack max=85000 Kodiak Cloud Inc., credit loss reserve
-- @g1 gray 60000 $60,000 ;; In the spreadsheet total
-- @g2 green 25000 __@g2b=yellow* $25,000__ ;; Left out of SUM(B2:B4)
-text @g3 Anyone reading only the total // __@g3b=yellow never notices__
---- @ect
-# Four controls bring __@ti2 IT discipline__ to EUC
-[left 38]
-image checklist 1:1 w=480
+image baking 1:1 w=480
 [right]
 list numbers
-- @c1 __@c1b* Restrict access__ to the folder
-- @c2 __@c2b* Lock and protect__ formula cells
-- @c3 __@c3b* Second-person review__ of formula edits
-- @c4 Reconcile ERP exports for // __@c4b* completeness__
---- @trap
-# What does __@ti3=yellow NOT__ fix EUC risk?
-buckets h=210
-- @t1 ![locked-files] Weak substitutes
-  - @t1a Saving monthly copies // in a backup folder
-  - @t1b Preparer rechecking // __@t1c=yellow* her own formulas__
-- @t2 ![audit] Auditor's response
-  - @t2a Treat as higher risk; // validate ERP export
-  - @t2b __@t2c* Recalculate independently__
+- @q1 What does it do __@q1+0.9 for the financial statements__?
+- @q2 What could __@q2+0.5=yellow go wrong__?
+- @q3 What would __@q3+0.4* stop it__?
+text @q4 Our company is Kodiak Bakeries Inc.
 ```
 
-Watch how one tiny edit breaks an estimate at Kodiak Cloud Inc. [s1] An accountant [s1b] exports overdue accounts from the [s1c] ERP into a shared sheet: $30,000, $10,000, and $20,000. [s2] In December, she adds [s2b] Account 4 in row 5 for [s2c] $25,000. [s3] Look at cell B6: the total prints [s3b] $60,000. [s4] The formula says [s4b] {SUM|sum} of B2 through B4. [s5] [ti1] It stopped at [s5b] row 4, leaving the true total of [s6] [s6b] $85,000 short by [s7] [s7b] $25,000. [gap] Look at that bar: [g1] $60,000 makes the total, [g2] and [ti4] [g2b] $25,000 disappears outside the formula. [g3] Anyone checking only the bottom line [g3b] never notices. [ect] Four controls bring [ti2] IT discipline to {EUC|E U C}: [c1] [c1b] restrict folder access, [c2] [c2b] lock and protect formula cells, [c3] require an independent [c3b] second-person review of every formula change, [c4] and reconcile exported ERP data for [c4b] completeness. [trap] Watch the exam traps that [ti3] do not fix {EUC|E U C} risk. [t1] [t1a] Saving monthly copies preserves old files without blocking bad edits. [t1b] And a preparer rechecking [t1c] her own formulas is never independent. [t2] Without real {EUC|E U C} controls, [t2a] we treat the sheet as higher risk, validate the ERP export, [t2b] and [t2c] recalculate independently.
+A company may have a good accounting system, and locks on all of it. But some of the accounting happens [h0] somewhere else. [a1] It's in a spreadsheet on somebody's desk. [a2] It's on computers that belong to another company. [a3] Or an AI is doing it. And any of these can be attacked. [q0] That sounds like a lot to learn. But for each one, you ask the same [q00] three questions. [q1] What does it do for the financial statements? [q2] What could go wrong? [q3] And what would stop it? [q4] We'll ask them at Kodiak Bakeries, which bakes bread for grocery stores. [title] In this video, we'll start with [sheet] a spreadsheet that has a twin. We'll see who looks after what when a program is [cloud] in the cloud, and what happens when [ai] an AI learns something new. Then somebody [attack] locks up the sales system, and we'll [back] look for what got lost. And at the end, we'll see what all of it [audit] does to your audit.
 
-## Cloud computing: IaaS, PaaS, and SaaS (cloud)
+## A spreadsheet with a twin (sheet)
 
 ```screen
-strip 2
-strip done 2 @cl0 Cloud
-# Moving to the cloud shifts __@ti1 some controls, never all__
+# Who built it? __@ti1 Not the IT department__
 [left 38]
-image cloud-shared-layers 16:9 w=540
+image spreadsheet 1:1 w=450
 [right]
-big @cl0 Three cloud models
+big @b1 End-user computing
 list plain
-- @cl1 Provider owns and runs // part of the __@cl1b IT stack__
-- @cl2 The model sets where // __@cl2b* the boundary sits__
-- @cl3 Kodiak Cloud Inc. keeps // __@cl3b* key ITGCs__ in every model
-small @cl3 ITGCs: IT general controls
---- @mod
-# IaaS and PaaS: Kodiak Cloud Inc. still runs __@ti2 its own apps__
-table Model | Provider manages | Kodiak Cloud Inc. manages
-- @m1 __@m1b IaaS__ ;; Infrastructure | __@m1c Data centers, servers,__ // storage, and networks | Operating systems, databases, // apps, user access, and data
-- @m2 __@m2b PaaS__ ;; Platform | Infrastructure plus // __@m2c operating systems__ | Apps it builds or installs, // user access, and data
---- @mod2
-# SaaS: the provider runs the app, __@ti6 not everything__
-table Model | Provider manages | Kodiak Cloud Inc. manages
-- @m3 __@m3b* SaaS__ ;; Software | Infrastructure, platform, // and the application | __@m3c* User access, settings,__ // and its own data
-text @m3d Even in SaaS, the customer __@m3e* never hands off__ user access or settings
---- @prv
-# What the provider's __@ti4 SOC 1 report__ covers
-[left 38]
-image data-center 1:1 w=480
-[right]
-big @p1 SaaS billing provider
-list plain
-- @p1a __@p1e Physical security__ // at its data centers
-- @p1b Database __@p1f backups__ // and recovery tests
-- @p1c Changes to the // __@p1d* application code__
-small @p1 SOC: System and Organization Controls
---- @usr
-# What Kodiak Cloud Inc. __@ti3 still controls__ under SaaS
-[left 38]
-image zero-trust-keycard 1:1 w=480
-[right]
-big @u1 Tested at Kodiak Cloud Inc.
-list numbers
-- @u1a __@u1b* User access__ ;; Approve, change, and remove logins
-- @u1c __@u1d* Configuration__ ;; Billing rules and approval limits
-- @u1e __@u1f* Its own data__ ;; Inputs entered and reports used
---- @pkg
-# Packaged vs. custom software shifts __@ti5 our IT focus__
-buckets h=210
-- @k1 ![cloud-desk] Packaged or SaaS app
-  - @k1a Client cannot change // the source code
-  - @k1b Focus on __@k1c* access__ // and __@k1d* configuration__
-- @k2 ![software-code-sprint] Custom or modified app
-  - @k2a Client programmers edit // the code directly
-  - @k2b Focus heavily on // __@k2c* program change controls__
+- @b2 Spreadsheets and small databases // that __@b2+1.6 the accountants made__
+- @b3 Often for the numbers that // take __@b3+1.5 the most judgment__
+- @b4 And __@b4+0.2=yellow* nobody controls them__ // like the main system
+--- @tw
+# Two copies, and __@tw0=yellow two answers__
+buckets h=200
+- @c1 ![preparer] On her own computer
+  - @c2 She adds a store that // may not pay __@c2+1.0 $25,000__
+  - @c3 The allowance is __@c3+0.4 $85,000__
+- @c4 ![moved-accounts] On the shared drive
+  - @c5 The old one, without that store
+  - @c6 __@c6+0.3=yellow $60,000__ goes in the ledger
+text @c7 The books are wrong by ((@c7+0.8 $25,000))
+--- @ct
+# What would have __@ct0 stopped it__?
+list ticks
+- (v@d1) @d1 One copy, in a folder that __@d1+1.2 few people can open__
+- (v@d2) @d2 __@d2+0.3 Locks__ on the formulas
+- (v@d3) @d3 __@d3+0.3 Somebody else__ checks each change
+- (v@d4) @d4 The list of stores __@d4+1.0* agrees with the system__
+--- @nf
+# What __@nf0=yellow wouldn't__?
+cards h=230
+- (x@e1) @e1 ![calendar] Saving a copy every month: // it keeps __@e1+1.5=yellow the mistake, too__
+- (x@e2) @e2 ![typing] Checking her own work: // she'll __@e2+1.5=yellow* miss it again__
 ```
 
-Next, the cloud. [cl0] In a cloud arrangement, an outside provider owns and runs [cl1] part of the [cl1b] IT stack. [cl2] Which model the company picks sets [cl2b] where the boundary sits. [cl3] Here is the exam rule: moving to the cloud shifts [ti1] some IT general controls, or {ITGCs|I T G C's}, to the provider, never all of them, so Kodiak Cloud Inc. keeps [cl3b] key controls in every model. [mod] First look at the two models where Kodiak runs [ti2] its own apps. [m1] Under [m1b] {IaaS|I A A S}, Infrastructure as a Service, the provider manages [m1c] data centers, servers, storage, and networks, while Kodiak runs operating systems, databases, apps, user access, and data. [m2] Under [m2b] {PaaS|pass}, Platform as a Service, the provider adds [m2c] operating systems, while Kodiak manages its apps, access, and data. [mod2] Now compare [m3] [m3b] {SaaS|sass}, Software as a Service: the provider runs the application itself, [ti6] not everything, because Kodiak still manages [m3c] user access, settings, and its own data. [m3d] Even in SaaS, the customer [m3e] never hands off access or settings. [prv] For Kodiak's SaaS billing app, [p1] we look to the provider's [ti4] SOC 1, or System and Organization Controls, report for [p1a] [p1e] physical security, [p1b] database [p1f] backups, [p1c] and changes to [p1d] application code. [usr] But [u1] Kodiak keeps [ti3] three jobs we test at Kodiak itself: [u1a] [u1b] user access, [u1c] [u1d] configuration settings like billing rules and approval limits, [u1e] and [u1f] its own data and reports. [pkg] The same logic explains how software type shifts [ti5] our IT focus: [k1] [k1a] with packaged or SaaS software where the client cannot change source code, [k1b] focus on [k1c] access and [k1d] configuration; [k2] [k2a] with custom software that client programmers modify, [k2b] focus heavily on [k2c] program change controls.
+Let's start with the spreadsheet. Who built it? [ti1] It wasn't the IT department. [b1] The exam calls this end-user computing. [b2] It means spreadsheets, small databases, and other tools that the accountants made for themselves. [b3] You'll often find them behind the numbers that take the most judgment, such as bad debts and fair values. [b4] And nobody controls them the way that they control the main system. [tw] So here's what happened at Kodiak. There were two copies, and [tw0] two answers. [c1] An accountant works out the allowance, which is for customers who may never pay. [c2] In December, she adds a store that may not pay its $25,000. [c3] So her total is $85,000. [c4] But she saved it on her own computer. [c5] The one on the shared drive is the old one, without that store. [c6] And that's the one that went in the ledger, at $60,000. [c7] So the books are wrong by $25,000. [ct] What would have [ct0] stopped it? [d1] Keep one copy, in a folder that only a few people can open. [d2] Put locks on the formulas. [d3] Have somebody else check each change. [d4] And make sure that the list of stores agrees with the main system, so that nobody's left out. [nf] And what [nf0] wouldn't help? [e1] Saving a copy every month. That keeps the mistake, too. [e2] And it doesn't help if she checks her own work, because she'll miss it again.
 
-## Artificial intelligence in accounting (ai)
-
-```screen
-strip 3
-strip done 3 @a1 AI models
-# To an auditor, an AI tool is __@ti1 another IT application__
-[left 38]
-image ai-schedule-magnifier 1:1 w=490
-[right]
-big @a1 How companies use AI
-list plain
-- @a2 Code vendor invoices to // __@a2b general ledger accounts__
-- @a3 Match customer payments to // __@a3b open invoices__
-- @a4 Flag unusual entries or // help build __@a4b estimates__
---- @air
-# Four distinctive risks of __@ti2 AI tools__
-table Risk | What can go wrong at Kodiak Cloud Inc.
-- @k1 __@k1b Data quality__ | Missing or dirty input data corrupts outputs
-- @k2 __@k2b=yellow* Model retraining__ | Updated model goes live without change control
-- @k3 __@k3b Hard to explain__ | Output looks authoritative, yet is __@k3c=yellow wrong__
-- @k4 __@k4b Learned bias__ | Model repeats historical mistakes or skew
---- @ret
-# Retraining is __@ti3* a program change__
-[left 38]
-image software-code-sprint 1:1 w=490
-[right]
-big Kodiak Cloud Inc.'s invoice model
-list
-- (x@rt1) @rt1 Data scientists retrain monthly // and deploy __@rt1b=yellow the same day__
-- (x@rt2) @rt2 Skips formal __@rt2b=yellow change management__
-- (!) @rt3 Miscoded invoices distort // __@rt3b=yellow* expense vs. asset classification__
---- @aic
-# Controls over AI follow __@ti4 the ITGC pattern__
-cards h=220
-- @ac1 ![keys] __@ac1b* Access__ ;; Lock down models // and training data
-- @ac2 ![checklist] __@ac2b* Change control__ ;; Test and approve // each new version
-- @ac3 ![siem-log-radar] __@ac3b* Monitoring__ ;; Track accuracy // over time
-- @ac4 ![audit] __@ac4b* Output review__ ;; Management checks // before recording
---- @ain
-# What does __@ti5=yellow NOT__ stop bad retraining?
-buckets h=210
-- @n1 ![two-key-encryption] Encryption and backups
-  - @n1a Protect confidentiality // and recovery
-  - @n1b Do __@n1c=yellow* not__ check // invoice coding accuracy
-- @n2 ![checklist] Change management
-  - @n2a Separate development // from production
-  - @n2b __@n2c* Test and approve__ // every retrained model
-```
-
-Third, artificial intelligence, or AI. [a1] To an auditor, an AI tool is [ti1] another IT application inside financial reporting. [a2] Kodiak Cloud Inc. uses AI to code vendor invoices to [a2b] general ledger accounts. [a3] Companies also use AI to match payments to [a3b] open invoices, [a4] flag odd entries, or assist with [a4b] estimates. [air] Still, [ti2] AI brings four distinctive risks. [k1] [k1b] Data quality: outputs depend on complete, accurate inputs. [k2] [k2b] Model retraining: a model can be updated outside formal change controls. [k3] Outputs can be [k3b] hard to explain and look authoritative even when [k3c] wrong. [k4] And a model can carry [k4b] bias from past data. [ret] Watch the retraining trap at Kodiak. [rt1] Data scientists retrain the invoice model monthly and deploy it [rt1b] the same day. [rt2] Skipping [rt2b] change management means a flawed model can silently miscode capital equipment as expense, distorting [rt3] [rt3b] classification. [ti3] Retraining is a program change. [aic] So AI controls follow [ti4] the {ITGC|I T G C} pattern: [ac1] [ac1b] restrict access to models and data, [ac2] apply [ac2b] change control to test and approve each new version, [ac3] [ac3b] monitor performance, [ac4] and add management [ac4b] output review before posting. [ain] Watch the exam trap on what [ti5] does not fix retraining. [n1] [n1a] Encryption protects confidentiality, and backups help recovery, [n1b] but neither [n1c] checks whether a new model codes invoices right. [n2] Only [n2a] separating development from production and [n2b] [n2c] testing and approving each version does.
-
-## Cyberattacks and ransomware outages (cyber)
+## Who looks after what? (cloud)
 
 ```screen
-strip 4
-strip done 4 @cy0 Cyber
-# A cyberattack hits __@ti1 the financial statements__
-[left 38]
-image firewall-shield-wall 1:1 w=490
-[right]
-big @cy0 Four financial-statement risks
-list plain
-- @c1 Financial data __@c1b lost or corrupted__
-- @c2 __@c2b Unauthorized__ transactions processed
-- @c3 Operations disrupted, threatening // __@c3b* completeness__
-- @c4 Direct costs, __@c4b claims, and disclosures__
---- @ran
-# Year 2 ransomware at __@ti2 Kodiak Cloud Inc.__
-timeline 0..61 pad=0
-- @t0 year gray 0..30 Nov
-- @t0b year gray 30..61 Dec
-- @t1 10 w=270 __@t1b Nov 10__ ;; Billing locked
-- @t2 26 w=270 __@t2b Nov 24__ ;; Restored
-- @t3 61 w=240 __@t3b Dec 31__ ;; Year-end
-- @t4 span green 10..26 __@t4b=yellow* 2-week outage__
-text @t5 Staff kept shipping goods and wrote sales on paper // to key in later: __@t5b=yellow* completeness__ is most at risk
---- @why
-# Why __@ti3 completeness__, and not cutoff?
-table Revenue assertion | Directly threatened by this outage?
-- @w1 __@w1b* Completeness__ | __@w1c* Yes__: paper sales can be lost or never keyed in
-- @w2 Cutoff | __@w2b No__: restored in November, well before December 31
-- @w3 Occurrence | __@w3b No__: real goods actually shipped to customers
-- @w4 Classification | __@w4b No__: entered invoices post to revenue accounts
---- @ask2
-# What our audit team asks __@ti4 after an outage__
-cards h=220
-- @a1 ![locked-files] __@a1b* Data recovery__ ;; How backups were // restored cleanly
-- @a2 ![servers] __@a2b* Outage records__ ;; Trace shipments // to billed invoices
-- @a3 ![report] __@a3b* Costs and claims__ ;; Expense, contingencies, // insurance, disclosures
-```
-
-Fourth, cyberattacks. [cy0] Breaches and ransomware hit [ti1] the financial statements directly in four ways. [c1] Data can be [c1b] lost or corrupted. [c2] Attackers can push [c2b] unauthorized transactions. [c3] Outages disrupt operations, putting [c3b] completeness at risk. [c4] And the company faces cleanup costs, customer [c4b] claims, contingent liabilities, and disclosures. [ran] Follow what happened at [ti2] Kodiak Cloud Inc. [t0] [t1] On [t1b] November 10, Year 2, ransomware locked billing. [t4] During that [t4b] two-week outage, staff kept shipping and wrote sales on paper. [t2] IT restored billing on [t2b] November 24, [t0b] [t3] weeks before [t3b] December 31. [t5] Which revenue assertion is most at risk? [t5b] Completeness. [why] See [ti3] why completeness beats every other choice. [w1] [w1b] Completeness is [w1c] yes, because paper sales can be lost or skipped during re-entry. [w2] Cutoff is [w2b] no, because recovery finished before year-end. [w3] Occurrence is [w3b] no, because real orders shipped. [w4] Classification is [w4b] no, because entered sales still post to revenue. [ask2] So [ti4] after an outage, our audit team asks three things: [a1] how IT verified clean [a1b] data recovery, [a2] whether every shipment during the outage reached an invoice by testing [a2b] outage records, [a3] and whether [a3b] costs, claims, insurance recoveries, and disclosures follow GAAP.
-
-## How these four shape the audit (audit)
-
-```screen
-strip off
-# Strong vs. weak IT shifts __@ti1 the audit approach__
-buckets h=210
-- @h1 ![checklist] Effective ITGCs
-  - @h1a Rely on automated controls
-  - @h1b __@h1c* Combined approach__: // less substantive work
-- @h2 ![locked-files] Weak ITGCs
-  - @h2a Cannot rely on app controls // or system reports
-  - @h2b Move toward // __@h2c* substantive work__
---- @two
-# Spreadsheets and cyberattacks __@ti3 expand testing__
-table What we find | Auditor's response
-- @h3 Uncontrolled spreadsheets | Check ERP exports and __@h3b* reperform calculations__
-- @h4 Recent cyber incident | Test data integrity and __@h4b* outage completeness__
---- @lim
-# One big exception: __@ti2=yellow no paper trail__
-fork
-- @f1 Are IT controls // effective? | @f1y Yes > __@f1b Combined approach__
-- @f2 Are substantive tests // enough on their own? ;; High-volume electronic data, __@f2c=yellow no paper trail__ | @f2y Yes > Substantive approach
-- (end) @f3 __@f3b* Must test the controls__
---- @pap
-# Why paperless volume __@ti4 forces control tests__
-[left 38]
-image servers 1:1 w=470
+# The cloud is __@ti1 somebody else's computers__
+[left 46]
+image cloud-shared-layers 1:1 w=540
 [right]
 list plain
-- @p1 Thousands of electronic orders // leave __@p1b=yellow no paper trail__
-- @p2 Substantive tests alone cannot // supply __@p2b enough evidence__
-- @p3 So the auditor __@p3b* must test controls__ // over that processing
+- @f1 Some of the controls __@f1+0.5 move to them__
+- @f2 __@f2+0.2=yellow* Never all__ of them
+--- @md
+# Three ways to rent __@md0 from the cloud__
+cards h=230
+- @h1 ![servers] The computers alone ;; @h1b __@h1b+0.3 Infrastructure__ // as a service (IaaS)
+- @h2 ![office-in-the-cloud] A place to build // your own programs ;; @h2b __@h2b+0.3 Platform__ // as a service (PaaS)
+- @h3 ![software-box] The whole program ;; @h3b __@h3b+0.3* Software__ // as a service (SaaS)
+--- @g0
+# So who looks after __@g00 what__?
+table | Computers (IaaS) | Place to build (PaaS) | Program (SaaS)
+- @g1 The machines | They do | They do | They do
+- @g2 The operating system | __@g2b You do__ | They do | They do
+- @g3 The program | __@g3b You do__ | __@g3c You do__ | They do
+- @g4 Log-ins and data | __@g4b=yellow You do__ | __@g4b=yellow You do__ | __@g4b=yellow* You do__
+--- @kb
+# Kodiak Bakeries rents __@kb0 its billing program__
+buckets h=200
+- @i1 ![servers] The provider's part
+  - @i2 The machines, and the program
+  - @i3 Read __@i3+0.3* its SOC 1 report__
+- @i4 ![restaurant] What we test at the bakery
+  - @i5 Who can __@i5+0.2 log in__
+  - @i6 The __@i6+0.2 settings__: prices and limits
+  - @i7 Its own __@i7+0.3* data and reports__
+--- @pk
+# Can the company __@pk0 change the program__?
+buckets h=230
+- @k1 ![software-box] No, it's rented, or came in a box
+  - Look hardest at // __@k1b log-ins and settings__
+- @k2 ![typing] Yes, its own people wrote it
+  - Look hardest at __@k2b* changes__
 ```
 
-Pull all four risks into our audit strategy. [h1] When {ITGCs|I T G C's} and application controls work, [h1a] we can rely on automated controls [h1b] and use a [h1c] combined approach with less substantive work. [h2] When ITGCs fail, or a SaaS user skips access controls, [h2a] we cannot rely on dependent app controls or reports, [h2b] so we shift toward [ti1] [h2c] substantive work. [two] Spreadsheets and cyber incidents [ti3] expand testing too: [h3] for uncontrolled spreadsheets, check ERP exports and [h3b] reperform calculations; [h4] after a cyber incident, test data integrity and [h4b] outage completeness. [lim] Just remember one crucial exam exception: [ti2] no paper trail. [f1] Ask first if IT controls work. [f1y] If yes, use a [f1b] combined approach. [f2] If not, ask whether substantive tests alone give enough evidence. [f2y] If yes, go substantive. [f2c] If not, [f3] we [f3b] must test the controls. [pap] Why does paperless volume [ti4] force control tests? [p1] When thousands of transactions run electronically with [p1b] no paper trail, [p2] substantive procedures alone cannot give [p2b] sufficient appropriate evidence, [p3] so we [p3b] must test controls over that processing.
+Next, the cloud. The cloud is just [ti1] somebody else's computers. [f1] So when a company moves there, some of the controls move to the other company. [f2] But never all of them. Which ones? That depends on what it rents. [md] There are three ways to rent [md0] from the cloud. [h1] You can rent the computers alone. [h1b] The exam calls that infrastructure as a service. [h2] You can rent a place to build your own programs. [h2b] That's platform as a service. [h3] Or you can rent the whole program, all finished, [h3b] and that's software as a service. [g0] So who looks after [g00] what? [g1] In all three, the provider looks after the machines. [g2] The operating system is what runs the machine, such as Windows. [g2b] If you rent only the computers, that's your job. [g3] And the program itself? [g3b] You look after it in the first, [g3c] and in the second. [g4] But now look at the last row. Who can log in, and the data. [g4b] That's you, every time. [kb] Kodiak rents [kb0] its billing program, all finished. [i1] So how do we audit that? [i2] The machines and the program are the provider's part. [i3] For those, we read its SOC 1 report, where another auditor tests its controls. [i4] But there's a part that nobody else will test for us. [i5] Who can log in. [i6] The settings, such as prices, and how much credit a store can have. [i7] And the data and the reports that come out. [pk] The same idea works for any program. Ask if the company can [pk0] change it. [k1] If it rents the program, or bought it in a box, it can't. [k1b] So look hardest at the log-ins and the settings. [k2] If its own programmers wrote it, they can change anything, [k2b] so look hardest at changes.
 
-## All four risks on one screen (recap)
+## When the AI learns something new (ai)
 
 ```screen
-strip off
-# Recap: __@ti1 four modern IT risks__
+# An AI is __@ti1 one more program__
+[left 38]
+image robot-matches-invoices 1:1 w=470
+[right]
+text @l1 It reads each bill, and picks __@l1+1.3 an account__
+list plain
+- @l2 It learns from old bills, // and from __@l2+1.3=yellow their mistakes__
+- @l3 It can sound __@l3+0.4=yellow sure, and be wrong__
+- @l4 It may not say __@l4+0.6=yellow* why__
+--- @jl
+# In July, it __@jl0=yellow changed__
+columns h=400
+- @m1 June | 2
+- @m2 July | 9
+small Bills in every 100 that went to the wrong account
+text @m3 It had half a year of new bills, and __@m4=yellow* nobody tested it__
+--- @ov
+# Five ovens went to __@ov0=yellow the wrong account__
+[left 38]
+image oven 1:1 w=440
+[right]
+eq @n1 5 ovens × $6,000 | @n1b = ((@n1b+0.3 $30,000))
+text @n2 Supplies expense is __@n2+0.6=yellow too high__
+text @n3 Equipment is __@n3+0.3=yellow* too low__
+--- @rt
+# A new version is __@rt0* a program change__
+svg h=390
+<trail y="240" stops="o1 200, o2 720, o3 1240" />
+<g data-at="o1"><picture name="test-once-machine" x="200" y="188" width="210" height="180" /><text x="200" y="330" text-anchor="middle" hl="o1+0.4">Test it on old bills</text></g>
+<g data-at="o2"><picture name="signing" x="720" y="188" width="200" height="180" /><text x="720" y="330" text-anchor="middle" hl="o2+0.5">Somebody else says yes</text></g>
+<g data-at="o3"><picture name="robot" x="1240" y="188" width="190" height="180" /><text x="1240" y="330" text-anchor="middle" hl="o3+0.3*">Then use it</text></g>
+--- @wh
+# And after that, __@wh0 keep watching__
+buckets h=190
+- @r1 ![ai-schedule-magnifier] This helps
+  - @r2 A person checks its answers // __@r2+1.0 before__ they're in the ledger
+  - @r3 Somebody counts __@r3+0.4* its mistakes__
+- @r4 ![locked-files] This doesn't
+  - @r5 Secret codes, or a backup
+  - @r6 The answers would be __@r6+0.5=yellow* just as wrong__
+```
+
+Now, the AI. To an auditor, an AI is [ti1] one more program. [l1] At Kodiak, it reads each bill, and picks an account for it. What could go wrong? [l2] It learns from old bills, so it also learns from their mistakes. [l3] It can sound sure, and be wrong. [l4] And it may not be able to tell you why it chose what it did. [jl] And there's one more, and it's easy to miss. In July, it [jl0] changed. [m1] In June, two bills in every hundred went to the wrong account. [m2] In July, it was nine. [m3] Why? That month, somebody taught it with half a year of new bills, and then just switched it on. [m4] Nobody tested it. [ov] So what did that do? Five new ovens went to [ov0] the wrong account. [n1] They cost $6,000 each, [n1b] so that's $30,000. [n2] Supplies expense is too high, [n3] and equipment is too low. [rt] When you teach an AI something new, that's [rt0] a program change, like any other. [o1] So first, test the new version on old bills, where you know the right answer. [o2] Somebody else says yes. [o3] And only then does it go to work. [wh] After that, [wh0] keep watching. [r1] What helps? [r2] A person checks its answers before they're in the ledger. [r3] And somebody counts its mistakes every month, so that a jump from two to nine gets noticed. [r4] What doesn't help? [r5] Putting the bills in a secret code, or making a backup. Those are good things to do. [r6] But the answers would be just as wrong.
+
+## Somebody locks the door (attack)
+
+```screen
+# In 2023, somebody got into __@ti1=yellow Clorox's computers__
+[left 38]
+image grocery-aisle 1:1 w=460
+[right]
+list plain
+- @s1 It had to handle orders __@s1+0.7 by hand__
+- @s2 Stores __@s2+0.2=yellow ran out__
+- @s3 Sales that quarter fell __@s3+0.6=yellow 20%__
+- @s4 The attack cost it // about __@s4+0.8* $24 million__ that quarter
+small The Clorox Company, quarterly report for September 30, 2023
+--- @rw
+# At Kodiak Bakeries, the files are __@rw0=yellow locked__
+timeline 0..12 pad=0
+- year gray 0..12 From August, Year 2
+- @t1 2.7 w=300 September 4 ;; Locked
+- @t2 4.9 w=300 October 2 ;; Back again
+- @t3 11.6 w=300 December 31 ;; Year-end
+- @t4 span green 2.7..4.9 __@t4+0.3=yellow* On paper__
+--- @pp
+# The bread __@pp0 still goes out__
+cards h=250
+- @u1 ![delivery-truck] Each driver // __@u1+0.5 writes a slip__
+- @u2 ![typing] Four weeks later, // somebody __@u2+1.0=yellow* types them all in__
+```
+
+Now for the attack. It happens to real companies. In August 2023, somebody got into [ti1] the computers at Clorox, which makes bleach and a lot of other things. [s1] For weeks, it had to handle orders by hand. [s2] Stores ran out of its products. [s3] That quarter, its sales fell 20%, and it said that the attack was the main reason. [s4] And the attack cost it about $24 million, in that one quarter. [rw] At Kodiak, it's ransomware. Somebody [rw0] locks up your files, and asks for money to open them. [t1] On September 4, the sales system is locked. [t2] Four weeks later, on October 2, it's back. [t3] That's almost three months before the end of the year. [t4] And for those four weeks, everything's on paper. [pp] People still want bread, so the trucks [pp0] still go out. [u1] At each store, the driver writes a slip. [u2] And when the system's back, somebody has to sit down and type them all in.
+
+## What got lost? (back)
+
+```screen
+# Which slip __@ti1=yellow never got typed__?
+[left 42]
+image missing-invoice 1:1 w=560
+[right]
+table Four weeks in September |
+- @v1 Slips from the drivers | 900
+- @v2 Bills in the system | 862
+- (total) @v3 Missing | ((@v3+0.3 38))
+text @v4 Is anything missing? That's __@v4+1.0 completeness__
+text @v5 After an attack, it's __@v5+1.2* the first worry__
+--- @as
+# Why isn't it __@as0 something else__?
+table What could be wrong? | At Kodiak Bakeries
+- @w1 A sale that isn't real | No, the truck went out
+- @w2 A sale in the wrong year | No, it was __@w2b all by October 2__
+- @w3 A sale that's missing | __@w3+0.9=yellow* Yes__, it's still on paper
+--- @wy
+# Start with __@wy0 the paper__
+svg h=400
+<arrow x="0" y="20" width="1460" class="green" data-at="x1" text="From the slips to the bills: you find the 38" />
+<g data-at="x2"><picture name="shipping-log" x="220" y="330" width="260" height="200" /></g><text x="220" y="385" text-anchor="middle" data-at="x2" hl="x2+0.4">900 slips</text>
+<g data-at="x3"><picture name="invoice" x="1200" y="330" width="240" height="190" /></g><text x="1200" y="385" text-anchor="middle" data-at="x3">862 bills</text>
+text @x4 The other way, you'd find 862 out of 862, // and __@x5=yellow* nothing missing__
+--- @mo
+# And four __@mo0 more things__ to ask
+list plain
+- @y1 Did the data come back __@y1+0.5 whole__? ;; Compare it with what was there before
+- @y2 Did anybody use the open door __@y2+0.9 to pay themselves__?
+- @y3 What does the company __@y3+0.6 owe__ now? ;; Repairs, customers, and insurance
+- @y4 And what has to go __@y4+0.5* in the notes__?
+```
+
+So what could go wrong in all that typing? A slip could [ti1] never get typed. [v1] The drivers wrote 900 slips. [v2] The system has 862 bills for those four weeks. [v3] So 38 are missing. [v4] When you ask if anything is missing, that's completeness. [v5] And after an attack like this, it's the first thing to worry about. [as] Why isn't it [as0] something else? [w1] Did somebody make up a sale? That isn't the worry here, because the trucks really went out. [w2] Is a sale in the wrong year? No. [w2b] They were all made by October 2, long before the year ended. [w3] But a sale that's still on paper isn't in the books at all. [wy] So how do you find the 38? You start with [wy0] the paper. [x1] Go from the slips to the bills. [x2] Take the slips, [x3] and look for each one in the system. [x4] What if you went the other way? You'd start with 862 bills, find a slip for every one, [x5] and think that nothing was missing. [mo] And there are four [mo0] more things to ask. [y1] Did the data come back whole? Compare it with what was there before. [y2] Did anybody use the open door to pay themselves? [y3] And what does the company owe now? There may be repairs, angry customers, and insurance. [y4] And some of that may have to go in the notes.
+
+## What it does to your audit (audit)
+
+```screen
+# What we do at __@ti1 Kodiak Bakeries__
+table It happened here | So we...
+- @z1 The spreadsheet | Check the list of stores, and __@z1b add it up ourselves__
+- @z2 The cloud | Read the SOC 1 report, and __@z2b test the log-ins__
+- @z3 The AI | Look at bills from __@z3b July on__
+- @z4 The attack | Go from __@z4b* the slips to the bills__
+--- @nc
+# Weak controls usually mean __@nc0 more testing__
+stack max=1000 If the controls work
+- @aa1 green 500 Test the controls
+- @aa2 gray 350 Test the numbers
+stack max=1000 If they don't
+- @aa3 gray 950 __@aa3+0.5* Test many more of the numbers__
+--- @pa
+# What if there's __@pa0=yellow nothing on paper__?
+[left 38]
+image servers 1:1 w=440
+[right]
+list plain
+- @ab1 A store online makes // __@ab1+0.6 2 million small sales__
+- @ab2 The only record is __@ab2+0.5=yellow in the system__
+- @ab4 So you'd be asking it // __@ab4+0.8 about itself__
+text @ab3 Then testing numbers isn't enough. // You __@ab3+2.0* have to test the controls__
+--- @ne
+# And if those controls __@ne0=yellow don't work__?
+[left 38]
+image shrug 1:1 w=480
+[right]
+text @ac1 You may not have // __@ac1+0.6=yellow enough evidence__
+text @ac2 And that can change // __@ac2+0.5* your opinion__
+```
+
+So what does all this do to your audit? Here's what we'd do at [ti1] Kodiak. [z1] For the spreadsheet, we check that the list of stores is complete, [z1b] and add it up ourselves. [z2] For the cloud, we read the SOC 1 report, [z2b] and test the log-ins at the bakery. [z3] For the AI, we look hardest at the bills from [z3b] July on. [z4] And for the attack, we go from [z4b] the slips to the bills. [nc] There's a pattern here. When controls are weak, we usually do [nc0] more testing of the numbers. [aa1] If the controls work, we test them, [aa2] and then we need to test fewer of the numbers. [aa3] If they don't, we can't lean on them, so we test a lot more of the numbers. [pa] But that doesn't always work. What if there's [pa0] nothing on paper? [ab1] Think of a store online, with two million small sales. [ab2] The only record of them is in the system. You could look at screens all day, [ab4] and you'd only be asking the system about itself. [ab3] So testing the numbers isn't enough by itself, and you have to test the controls. [ne] And if those controls [ne0] don't work? [ac1] Then you may not be able to get enough evidence. [ac2] And that can change your opinion.
+
+## Recap (recap)
+
+```screen
+# New tools, and __@ti1 the same three questions__
 recap
-- @z1 :table-2: Spreadsheets | EUC: __@z1b* lock formulas__, check ERP exports, review
-- @z2 :cloud: Cloud | IaaS, PaaS, SaaS: user keeps __@z2b* access and settings__
-- @z3 :cpu: AI tools | Retraining is a __@z3b* program change__; test and approve
-- @z4 :shield-alert: Cyberattacks | Check recovery, __@z4b* outage completeness__, disclosures
-- @z5 :git-branch: Audit plan | Weak ITGCs go substantive, unless __@z5b* no paper trail__
+- @v01 :circle-question-mark: Ask | What does it do, __@v1b* what could go wrong, what stops it__?
+- @v02 :table: Spreadsheet | One copy, and __@v2b* somebody else checks it__
+- @v03 :cloud: The cloud | You always keep __@v3b* the log-ins and the data__
+- @v04 :bot: The AI | New version? __@v4b* Test it first__
+- @v05 :lock: The attack | Look for __@v5b* what's missing__
+- @v06 :file-x: No paper | You __@v6b* have to test the controls__
 ```
 
-Let's tie [ti1] all four risks together. [z1] End-user spreadsheets, or {EUC|E U C}, sit outside IT, so [z1b] lock formulas, check ERP exports, and add independent review. [z2] Across {IaaS|I A A S}, {PaaS|pass}, and {SaaS|sass}, moving to the cloud shifts some controls, never all; the customer always keeps [z2b] user access, settings, and its data. [z3] Treat AI like any IT application: retraining is a [z3b] program change that needs testing, approval, and output review. [z4] After a cyberattack, test data recovery, [z4b] outage completeness, and related costs or disclosures. [z5] And while weak {ITGCs|I T G C's} usually push substantive work, high-volume electronic processing with [z5b] no paper trail still forces us to test controls.
+So these are new tools, and [ti1] the same three questions. [v01] What does it do, [v1b] what could go wrong, and what would stop it? [v02] A spreadsheet needs one copy, and [v2b] somebody else to check it. [v03] In the cloud, you always keep [v3b] the log-ins and the data. [v04] When an AI learns something new, [v4b] test it first. [v05] After an attack, look for [v5b] what's missing. [v06] And when there's nothing on paper, you [v6b] have to test the controls.
 
-## Where to go next (outro)
+## Send-off (outro)
 
-[links] Spreadsheets, the cloud, AI, and cyber incidents change how transactions move, never the questions an auditor asks. [next] In the next video, we open a cloud provider's SOC 1 report and work through four real holes: a gap period, an exception, customer controls, and a provider's provider. [date] Get a glass of water first.
+[links] The tools will keep changing. The questions won't. [next] In the next video, we get a SOC report on a client's payroll company, and it has holes in it. We'll work out how much each hole matters. [date] Go and get some air first.

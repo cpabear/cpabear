@@ -113,7 +113,7 @@ stack max=600 Current liabilities __@x0* at year-end__: $600,000
 eq @x3 Operating cash flow ratio: | @x3 $300,000 ÷ $600,000 | @x4 = ((@x4+0.2 0.50))
 ```
 
-The exam likes this one. On December 31, Panda [ti1] pays its suppliers [p0] some of what it owes them, [p0b] $60,000. [p6] What does that do to [p6b] the current ratio? [pay] [p1] Current assets go down [p1b] by $60,000, [p2] and current liabilities do, too, [p2b] by the same amount. [p5] Working capital is the first minus the second, so it's [p5b] still $600,000. [p3] But the ratio was [p3b] 2.00, and now it's $1,140,000 over $540,000, or [p4] about 2.11. [ti4] It went up. [bel] That's because it [b1] started above one. [b1b] Take the same amount off both sides, and it rises. [b2] Say that Panda had only half a million of current assets. Then the ratio starts [b2b] at 0.83, and the same payment takes it to [b2c] 0.81. [ti2] It goes the other way, [b2d] down. [b3] And borrowing cash for a few months [b3b] does the reverse. [ocf] Another ratio looks at [ti3] the cash that came in during the year. [x1] Panda's operations brought in [x1b] $300,000. [x3] Divide that by its current liabilities [x0] at year-end, not the average, [x4] and you get 0.50. [x2] A whole year of cash leaves half of the bills [x2b] not covered.
+Now, what can change this ratio? On December 31, Panda [ti1] pays its suppliers [p0] some of what it owes them, [p0b] $60,000. [p6] What does that do to [p6b] the current ratio? [pay] [p1] Current assets go down [p1b] by $60,000, [p2] and current liabilities do, too, [p2b] by the same amount. [p5] Working capital is the first minus the second, so it's [p5b] still $600,000. [p3] But the ratio was [p3b] 2.00, and now it's $1,140,000 over $540,000, or [p4] about 2.11. [ti4] It went up. [bel] That's because it [b1] started above one. [b1b] Take the same amount off both sides, and it rises. [b2] Say that Panda had only half a million of current assets. Then the ratio starts [b2b] at 0.83, and the same payment takes it to [b2c] 0.81. [ti2] It goes the other way, [b2d] down. [b3] And borrowing cash for a few months [b3b] does the reverse. [ocf] Another ratio looks at [ti3] the cash that came in during the year. [x1] Panda's operations brought in [x1b] $300,000. [x3] Divide that by its current liabilities [x0] at year-end, not the average, [x4] and you get 0.50. [x2] A whole year of cash leaves half of the bills [x2b] not covered.
 
 ## How long customers take to pay (collect)
 
@@ -124,14 +124,14 @@ image chairs-on-credit 1:1 w=500
 [right]
 list plain
 - @s1 Credit sales this year: __@s1b $3,650,000__
-- @s2 In one day: __@s2b $10,000__
+- @s2 ÷ 365 days = __@s2b $10,000__ a day
 - @s3 What the shops owed, // on average: __@s3b* $400,000__
 --- @d1
 # __@ti2 40 days__ of sales are waiting
 blocks 40 ;; $10,000 for each day | 40 days
 - @d1+0.5 green 40
 eq @d2 $400,000 ÷ $10,000 a day | @d3 = ((@d3+0.2 40 days))
-text @d4 __@d4b* Days sales outstanding__, or DSO
+text @d4 __@d4b* Days sales outstanding__, or DSO: __@d6 lower is better__
 text @d5 If it goes up, shops are __@d5b=yellow paying more slowly__
 --- @turn
 # Turnover __@ti3 gets you there, too__
@@ -150,7 +150,7 @@ text @o4 Sales come __@o4b* all year__, and a balance is __@o4c* only one day__
 text @o5 Use the average, __@o5b* unless the question gives you something else__
 ```
 
-Why is Panda short of cash? Start with its customers. The shops take the chairs now, and [ti1] pay later. [s1] Panda sold [s1b] $3,650,000 on credit this year. [s2] Divide by 365, and that's [s2b] $10,000 a day. [s3] On average, the shops owed it [s3b] $400,000. [d1] [d2] At $10,000 a day, that's [ti2] [d3] 40 days of sales that haven't been paid for. [d4] It's called [d4b] days sales outstanding, or DSO. [d5] If it goes up, the shops are [d5b] paying more slowly. [turn] Turnover [ti3] gets you there, too. [t1] For [t1b] receivable turnover, divide net credit sales by the average net receivables. [t2] The shops pay a little over nine times a year. [t3] For [t3b] the days, divide 365 by that, [t4] and it's 40 again. [cr] Cash sales [cr2] stay out, unless net sales are all that a question gives you. [avg] And why [ti4] the average? [o1] On January 1, the shops owed $350,000, [o2] and on December 31, $450,000. [o4] Sales come in [o4b] all year, but a balance is [o4c] only one day. [o3] So [o5] to compare the two, use the average, $400,000, [o5b] unless the question gives you something else.
+Why is Panda short of cash? Start with its customers. The shops take the chairs now, and [ti1] pay later. [s1] Panda sold [s1b] $3,650,000 on credit this year. [s2] Divide by 365, and that's [s2b] $10,000 a day. [s3] On average, the shops owed it [s3b] $400,000. [d1] [d2] At $10,000 a day, that's [ti2] [d3] 40 days of sales that haven't been paid for. [d4] It's called [d4b] days sales outstanding, or DSO. [d6] A lower number is better, because the cash comes back sooner. [d5] If it goes up, the shops are [d5b] paying more slowly. [turn] Turnover [ti3] gets you there, too. [t1] For [t1b] receivable turnover, divide net credit sales by the average net receivables. [t2] The shops pay a little over nine times a year. [t3] For [t3b] the days, divide 365 by that, [t4] and it's 40 again. [cr] Cash sales [cr2] stay out, unless net sales are all that a question gives you. [avg] And why [ti4] the average? [o1] On January 1, the shops owed $350,000, [o2] and on December 31, $450,000. [o4] Sales come in [o4b] all year, but a balance is [o4c] only one day. [o3] So [o5] to compare the two, use the average, $400,000, [o5b] unless the question gives you something else.
 
 ## How long the goods wait (stock)
 
@@ -161,7 +161,7 @@ image chair-pile 1:1 w=500
 [right]
 list plain
 - @c1 Cost of goods sold: __@c1b $2,190,000__
-- @c2 In one day: __@c2b $6,000__
+- @c2 ÷ 365 days = __@c2b $6,000__ a day
 --- @inv
 # The chairs __@ti4 wait 90 days__
 columns h=300 $ lines=1
@@ -237,7 +237,7 @@ table Panda Industries could | What changes | The cycle
 - @o1 Give shops 60 days to pay | It collects later | @o1n! __@o1n+0.2=yellow Longer__
 - @o2 Keep more chairs, to be safe | They wait longer | @o2n! __@o2n+0.2=yellow Longer__
 - @o3 Pay suppliers early, for a discount | Cash leaves sooner | @o3n! __@o3n+0.2=yellow Longer__
-- @o4 Pay suppliers after 45 days | Cash leaves later | @o4n! __@o4n+0.2* Shorter__
+- @o4 Pay suppliers after 45 days, not 30 | Cash leaves later | @o4n! __@o4n+0.2* Shorter__
 text @o5 Pay too late, and suppliers __@o5b=yellow may not like it__
 --- @amz
 # Amazon collects __@ti2* before it pays__
@@ -323,7 +323,7 @@ list plain
 - @z3 Before you compare two companies, // __@z3b* check the method__
 ```
 
-One more thing can change a ratio, even if the business is the same. Say that bamboo [l1] [ti4] costs more [l2] every month. [l3] LIFO treats the newest load as [l3b] the first one sold, so what's left [l1b] in inventory is January's. [look] So LIFO leaves [ti1] old costs in inventory. [m1] Cost of goods sold is [m1b] higher, [m2] and inventory is [m2b] lower. [m3] Turnover divides one by the other, so it looks [m3b] higher, [m4] and the current ratio looks [m4b] lower. [bear] To compare a LIFO company with the others, [ti2] go back to FIFO. Bear Co. makes chairs, too. [n3] On LIFO, its turnover is [n3b] 6. [n0] Its LIFO reserve, the difference in inventory between the two methods, went from [n0b] $40,000 to [n0c] $60,000. [n1] For cost of goods sold, [n1b] subtract [n1c] the increase, $20,000, [n1d] [n2] and for the average inventory, [n2b] add [n2c] the average reserve, $50,000. [n2d] [n3c] Now it's [n3d] 4. So Bear isn't selling faster. It only counts differently. [cst] Remember Costco? It [ti3] uses LIFO in the United States. [z1] On FIFO, its inventory [z1b] could look larger, [z2] and its 26 days [z2b] could look longer. [z3] So before you compare two companies, [z3b] check the method.
+One more thing can change a ratio, even if the business is the same. Say that bamboo [ti4] costs more every month: [l1] $1,000 a load in January, [l2] $1,200 in June, [l3] and $1,400 in December. LIFO treats the newest load as [l3b] the first one sold, so what's left [l1b] in inventory is January's. [look] So LIFO leaves [ti1] old costs in inventory. [m1] Cost of goods sold is [m1b] higher, [m2] and inventory is [m2b] lower. [m3] Turnover divides one by the other, so it looks [m3b] higher, [m4] and the current ratio looks [m4b] lower. [bear] To compare a LIFO company with the others, [ti2] go back to FIFO. Bear Co. makes chairs, too. [n3] On LIFO, its turnover is [n3b] 6. [n0] Its LIFO reserve, the difference in inventory between the two methods, went from [n0b] $40,000 to [n0c] $60,000. [n1] For cost of goods sold, [n1b] subtract [n1c] the increase, $20,000, [n1d] [n2] and for the average inventory, [n2b] add [n2c] the average reserve, $50,000. [n2d] [n3c] Now it's [n3d] 4. So Bear isn't selling faster. It only counts differently. [cst] Remember Costco? It [ti3] uses LIFO in the United States. [z1] On FIFO, its inventory [z1b] could look larger, [z2] and its 26 days [z2b] could look longer. [z3] So before you compare two companies, [z3b] check the method.
 
 ## The whole thing on one screen (recap)
 

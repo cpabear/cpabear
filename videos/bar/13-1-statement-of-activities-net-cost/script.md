@@ -4,185 +4,333 @@ title: What each service // costs the taxpayer
 subtitle: The statement of activities, from left to right
 bear: coins
 voice: Reece
+spoken: shine
 ---
 
 ## Parks or the library? (hook)
 
 ```screen
-# Which one should the council look at first?
-[left 52]
-image city-safety-hub 1:1 w=440
+# The __@ti1* statement of activities__
+[left 42]
+image whole-city-model 1:1 w=520
 [right]
-table A year in Kodiak Falls | To run
-- @a Parks | $3 million
-- @b Library | $1.2 million
+big @a1 For each service of a city
+list plain
+- @a2 What it __@a2b costs__
+- @a3 What it __@a3b brings in__ by itself
+- @a4 What is left __@a4b* for the taxpayers__
+--- @kf
+# Kodiak Falls has to __@ti2 trim its budget__
+[left 42]
+image budget-becomes-law 1:1 w=520
+[right]
+table A year | To run
+- @p Parks | ((@pb $3,000,000))
+- @l Library | ((@lb=black 1,200,000))
+text @q Which one should the council // __@q1 look at first__?
+--- @ans
+# Parks looks like __@ti3=yellow the easy answer__
+cards h=250
+- @q2 ![program-fees-swimming-pool] Parks ;; It costs more to run
+- @q3 ![new-library] The library ;; It __@q3b* costs the taxpayers__ more
 ```
 
-Kodiak Falls has to trim its budget, and the council is looking at two services. [a] Parks costs $3 million a year to run. [b] The library costs $1.2 million. So if the council wants to help the people who pay the taxes, which one should it look at first? Parks seems like the easy answer. [title] But there's a statement that would point them to the library, and in this video, we'll fill it in.
+[ti1] The statement of activities shows what a city does with its money, [a1] one service at a time. [a2] It shows what each service [a2b] costs, [a3] what the service [a3b] brings in by itself, [a4] and what's left [a4b] for the taxpayers to pay. [kf] Take Kodiak Falls, a small city that has to [ti2] trim its budget. The council is looking at two services. [p] Parks costs [pb] $3 million a year to run. [l] The library costs [lb] $1.2 million. [q] So if the council wants to help the people who pay the taxes, [q1] which one should it look at first? [ans] [q2] Parks costs more, so it looks like [ti3] the easy answer. [q3] But the statement of activities points to the library. [q3b] It's the one that costs the taxpayers more. [title] In this video, we'll see [net] why that is, [kinds] what goes on the statement, [cost] how to fill in the cost [program] and the revenue, [tax] and where a tax goes. [works] Then we'll work one service all the way through, [all] and read the whole page, [foot] down to the last line.
 
 ## What is left for the taxpayer (net)
 
 ```screen
-# Take off what the service brings in by itself
-[left 66]
-stack max=3 Parks, $3 million
-- @p1 gray 2.5 $2.5 million ;; Tickets and passes
-- @p2 gray 0.1
-- @p3 green 0.4 $0.4 million ;; Taxpayers
-stack max=3 Library, $1.2 million
-- @l1 gray 0.1
-- @l2 green 1.1 $1.1 million ;; Taxpayers
-text @def Cost, less the service's own revenue, is its ==@def2 net cost==
+# __@ti1 Parks__: its visitors pay for most of it
+[left 40]
+image program-fees-swimming-pool 1:1 w=480
 [right]
-image factory 1:1 w=380
+table Parks | This year
+- @c Cost | __@cb $3,000,000__
+- @t Tickets and passes | __@tb -2,500,000__
+- @g A state grant | __@gb -100,000__
+- (total) @n Left for the taxpayers | ((@nb $400,000))
+--- @lib
+# __@ti2 The library__: there is nothing to sell
+[left 40]
+image new-library 1:1 w=480
+[right]
+table Library | This year
+- @c2 Cost | __@c2b $1,200,000__
+- @t2 Tickets and passes | @t2b 0
+- @g2 A state grant | __@g2b -100,000__
+- (total) @n2 Left for the taxpayers | ((@n2b $1,100,000))
+--- @two
+# Put the two __@ti3 side by side__
+stack max=3000000 Parks costs $3,000,000
+- @b1 gray 2600000 $2,600,000 ;; Tickets, passes, and the grant
+- @b2 green 400000 __@b2b $400,000__ ;; Taxpayers
+stack max=3000000 The library costs $1,200,000
+- @b3 gray 100000
+- @b4 green 1100000 __@b4b* $1,100,000__ ;; Taxpayers
+--- @def
+# What is left is the net cost
+cards join=-|= h=230
+- @x1 ![garbage-truck] __@x1b Cost__ ;; What it spends
+- @x2 ![program-fees-swimming-pool] __@x2b Its own revenue__ ;; What it brings in
+- @x3 ![taxes-fill-the-gap] __@x3b* Net cost__ ;; What taxes cover
+text @x4 The column is called __@x4b* net (expense) revenue__
 ```
 
-Here's why. Parks spent $3 million. [p1] But it sells rink tickets and camp passes, and those bring in $2.5 million. [p2] It got a small grant, too, for $100,000. [p3] So the taxpayers cover only $400,000. The library spent $1.2 million. [l1] It has no tickets to sell. All it got was a $100,000 grant, [l2] and the taxpayers cover the other $1.1 million. So the library is less than half the size, and it costs them almost three times as much. [def] Take what a service costs, subtract what it brings in by itself, [def2] and you have its net cost. The statement of activities shows that number for every service in town.
+Start with [ti1] parks. [c] It cost [cb] $3 million. [t] But it sells pool tickets and camp passes, and those brought in [tb] $2.5 million. [g] It also got a small state grant, [gb] $100,000. [n] So the taxpayers cover only [nb] $400,000. [lib] Now look at [ti2] the library. [c2] It cost [c2b] $1.2 million. [t2] It has no tickets to sell, [t2b] so there's nothing here. [g2] All it got was [g2b] a $100,000 grant. [n2] So the taxpayers cover [n2b] $1.1 million. [two] Now put the two [ti3] side by side. [b1] Most of the cost of parks is already paid, [b2] and the taxpayers add [b2b] $400,000. [b3] The library is less than half the size, [b4] and they add [b4b] $1.1 million. That's almost three times as much. [def] So take what a service [x1] [x1b] costs, [x2] subtract [x2b] what it brings in by itself, [x3] and you have its [x3b] net cost. [x4] The statement calls that column [x4b] net expense or revenue, because a few services bring in more than they cost.
+
+## Who is on the statement (kinds)
+
+```screen
+# __@ti1 The whole city__, in two groups
+buckets h=220
+- @g1 ![fire-station] __@g1b* Governmental activities__ ;; Paid for mostly by taxes
+  - @g2 Police, streets, parks, library
+- @b1 ![water-company] __@b1b* Business-type activities__ ;; Paid for by their customers
+  - @b2 The water utility
+--- @odd
+# Two things that are __@ti2=yellow easy to get wrong__
+buckets h=220
+- @i1 ![truck-repair] __@i1b An internal service fund__ ;; A garage for the city's own trucks
+  - @i2 Usually with the // __@i2b* governmental activities__
+- @f1 ![held-for-others] __@f1b Money held for others__ ;; A pension trust for its workers
+  - @f2 __@f2b=yellow* Not on the statement__ at all
+```
+
+Now, who goes on the statement? [ti1] The whole city does, in two groups. [g1] The first is [g1b] governmental activities. They're paid for mostly by taxes. [g2] The police, the streets, parks, and the library are all here. [b1] The second is [b1b] business-type activities. Their customers pay for them. [b2] In Kodiak Falls, that's the water utility, which sends out bills. [odd] Two things are [ti2] easy to get wrong. [i1] One is [i1b] an internal service fund, such as a garage that fixes the city's own trucks. It sends bills, like a business. [i2] But it works mostly for the police and the other departments, so it usually goes with [i2b] the governmental activities. [f1] The other is [f1b] money that the city holds for others, such as a pension trust. [f2] The city can't spend it on its services, so it's [f2b] not on the statement at all.
 
 ## The expense column (cost)
 
 ```screen
-# The first column is the full cost of the year
-[left 66]
-stack max=9 Public safety, $9 million
-- @pay gray 8.1 $8.1 million ;; Pay and supplies
-- @dep green 0.6
-- @pen green 0.3 $0.9 million ;; Not paid in cash
-note @trk New fire truck, $1.2 million ;; ==@trk2 Only this year's depreciation== is an expense
+# The first column is __@ti1 expenses__
+buckets h=220
+- @u1 ![coins] __@u1b The cash that it paid__
+  - @u2 __@u2b=yellow Not the expense__
+- @u3 ![pump-wears-out] __@u3b What it used up__
+  - @u4 __@u4b* The expense__
+--- @ps
+# What __@ti4 public safety__ used up
+[left 40]
+image fire-station 1:1 w=480
 [right]
-image working-capital-pipes 1:1 w=380
+table Public safety | This year
+- @pay Pay and supplies | __@payb $8,100,000__
+- @dep Depreciation | __@depb 600,000__
+- @pen Leave and pensions, paid later | __@penb 300,000__
+- (total) @te Expenses | ((@teb $9,000,000))
+--- @trk
+# A new fire truck is __@ti2=yellow not an expense yet__
+[left 40]
+image cash-out-vs-used-up 1:1 w=500
+[right]
+table A new fire truck |
+- @tr1 The city pays | __@tr1b $1,200,000__
+- @tr2 The truck lasts | __@tr2b 12 years__
+- (total) @tr3 Expense, each year | ((@tr3b $100,000))
 --- @dir
-# Each service gets the costs that are clearly its own
-table Depreciation on | Used by | Goes to
-- @sta Fire station | Public safety | Public safety
-- @share Shared building | Police and parks | Split between the two
-- @hall Town hall | Everybody | No split needed
+# Each service gets __@ti3* its direct expenses__
+table Cost | Where it goes
+- @sta Depreciation of a fire station | @sta2 __@sta3 Public safety__
+- @sh A building that police and parks share | @sh2 __@sh3 Split between the two__
+- @rd Streets and bridges | @rd2 __@rd3 Public works__, which maintains them
+- @hall City hall, which serves everybody | @hall2 __@hall3 No split needed__
+- @int Interest on the city's debt | @int2 __@int3* A line of its own__
 ```
 
-Start at the left, with expenses. In FAR, you saw that the government-wide statements count the way a business does. So the cost of public safety isn't the cash that it paid out. [pay] There's pay and supplies, $8.1 million. [dep] There's $600,000 of depreciation. [pen] And there's $300,000 of leave and pensions that people earned this year, and will get later. [trk] The town also bought a new fire truck, for $1.2 million. You won't find that here. [trk2] You'll find one year of its depreciation. [dir] Each service gets its direct expenses, the ones that clearly belong to it. [sta] The fire station's depreciation is easy. [share] When the police share a building with the parks office, you split it. [hall] Town hall serves everybody, so you don't have to split that one.
+The first column is [ti1] expenses. They're on full accrual, the way a business counts them. So don't look at [u1] [u1b] the cash that a service paid this year. [u2] That's [u2b] not the expense. [u3] Look at [u3b] what it used up. [u4] [u4b] That's the expense. [ps] Take [ti4] public safety. [pay] Its pay and supplies cost [payb] $8.1 million. [dep] It used up [depb] $600,000 of its buildings and trucks. That's depreciation. [pen] And its workers earned [penb] $300,000 of leave and pensions, which the city will pay later. [te] That's [teb] $9 million in all. [trk] Say that the city also bought a new fire truck. [tr1] It paid [tr1b] $1.2 million, but that's [ti2] not an expense yet. It's an asset. [tr2] The truck lasts [tr2b] 12 years, [tr3] so each year, only [tr3b] $100,000 is an expense. [dir] So which service gets which cost? Each one gets [ti3] its direct expenses, the ones that clearly belong to it. [sta] Depreciation of a fire station [sta2] goes to [sta3] public safety. [sh] If the police and the parks office share a building, [sh2] you [sh3] split its cost between them. [rd] Streets and bridges [rd2] usually go to [rd3] public works, which takes care of them. [hall] City hall serves everybody, [hall2] so there's [hall3] no need to split it. [int] And interest on the city's debt [int2] normally gets [int3] a line of its own.
 
 ## What the service brings in (program)
 
 ```screen
-# Three columns for what a service brings in
-table What came in | Column | Service
-- @t Rink tickets | Charges for services | Parks
-- @f Speeding fines | Charges for services | Public safety
-- @b State grant for a bridge | Capital grants | Public works
-[left 50]
-note @r1 A charge ;; Goes to the service that earned it
-[right]
-note @r2 A grant ;; Goes to the service it is restricted to
+# __@ti1* Program revenue__ has three columns
+buckets h=190
+- @c1 ![program-fees-swimming-pool] __@c1b* Charges // for services__ ;; What people pay
+  - @c2 Pool tickets
+- @o1 ![over-budget-police-car] __@o1b* Operating // grants__ ;; To run a service
+  - @o2 Police training
+- @k1 ![new-bridge] __@k1b* Capital // grants__ ;; To build or buy
+  - @k2 A bridge, __@k3 $2,000,000__
+--- @wide
+# Charges are __@ti2 more than tickets and fees__
+cards h=230
+- @f ![truck-fine] __@f2 Fines__ ;; Public safety brought them in
+- @m ![stamp] __@m2 Permits, licenses__ ;; A street permit, for one
+- @j ![handcuffs] __@j2 Work for a neighbor__ ;; __@j3 Housing its prisoners__
+--- @who
+# Which service __@ti3 does it go to__?
+buckets h=220
+- @r1 ![coins] __@r1b A charge__
+  - @r2 To the service // __@r2b* that earned it__
+- @s1 ![grant-hand-to-hand] __@s1b A grant__
+  - @s2 To the service // __@s2b* it is restricted to__
 --- @one
-# One check for two services: read the letter
+# One check __@ti4 for two services__
 [left 50]
-doc Grant award ;; State to Kodiak Falls
-- @g1 (hl@hi) Police training | $500,000
-- @g2 (hl@hi+0.3) Road repair | 900,000
+doc Grant award ;; From the state to Kodiak Falls
+- @g1 (hl@g1b) Police training | $500,000
+- @g2 (hl@g2b) Road repair | 900,000
 - (total) @g3 Total | $1,400,000
 [right]
 list plain
-- @y1 The letter gives an amount for each ;; Two operating grants
-- @y2 If it only gave the total ;; General revenue, all of it
+- @y1 Public safety ;; Operating grant of __@y1b $500,000__
+- @y2 Public works ;; Operating grant of __@y2b $900,000__
+--- @none
+# What if __@ti5=yellow nobody split it__?
+[left 50]
+doc Grant award ;; From the state to Kodiak Falls
+- @z1 Police training, road repair | __@z2=yellow No amounts__
+- (total) Total | $1,400,000
+[right]
+list plain
+- @z3 No service can claim it
+- @z4 All __@z4b $1,400,000__ is // __@z4c* general revenue__
 ```
 
-Next, there are three columns for what the service brings in. That's called program revenue. [t] Rink tickets are charges for services, and parks sold them. [f] So are speeding fines. That sounds odd, because nobody wants to buy one. But public safety brought them in, so they're a charge, and so are permits and licenses. [b] The state sent $2 million to build a bridge. That's a capital grant, for public works. [r1] So a charge goes to the service that earned it, [r2] and a grant goes to the service it's restricted to. [one] Now a harder one. The state sent one check, [g3] for $1.4 million, and it's for two services. [hi] The award names an amount for each of them. [g1] $500,000 is for police training, [g2] and $900,000 is for road repair. [y1] So you have two operating grants, one for each service. But what if nobody had split it, in the award or in the town's application? [y2] Then you couldn't say who it belongs to, and the whole $1.4 million would be general revenue.
+Next comes what each service brings in. That's called [ti1] program revenue, and it has three columns. [c1] First, [c1b] charges for services, [c2] such as pool tickets. [o1] Then, [o1b] operating grants. That's money from somebody else to run a service, [o2] such as a grant for police training. [k1] And last, [k1b] capital grants, which are money to build or buy something. [k2] This year, the state gave the city [k3] $2 million for a bridge. [wide] Charges are [ti2] more than tickets and fees. [f] [f2] Fines count. Nobody wants to buy a speeding ticket, but public safety brought that money in. [m] [m2] Permits and licenses count, too. [j] And so does [j2] work for a neighbor, such as [j3] housing its prisoners for a fee. [who] So which service [ti3] does it go to? [r1] [r1b] A charge goes to the service [r2] [r2b] that earned it. [s1] [s1b] A grant goes to the service [s2] that [s2b] it's restricted to. [one] Here's a harder one. The state sent one check [ti4] for two services. [g1] The award says that [g1b] $500,000 is for police training, [g2] and [g2b] $900,000 is for road repair. [g3] So you split the $1.4 million. [y1] Public safety gets a grant of [y1b] $500,000, [y2] and public works gets [y2b] $900,000. [none] But what if [ti5] nobody split it, in the award or in the city's application? [z1] It just names the two, [z2] with no amounts. [z3] Then you can't say how much belongs to either one. [z4] So the whole [z4b] $1.4 million is [z4c] general revenue. It goes at the foot of the page.
 
 ## The tax for roads (tax)
 
 ```screen
-# A tax is never program revenue, even a tax for roads
-svg h=440
-<text x="900" y="60" font-weight="500" data-at="pw" data-fx="fade">Public works</text>
-<text class="ax" x="900" y="108" data-at="pw" data-fx="fade">The road department did not earn it</text>
-<icon name="fuel" x="230" y="200" size="100" data-at="g" />
-<text x="230" y="362" text-anchor="middle" font-weight="500" data-at="g" data-fx="fade">Gasoline tax</text>
-<text class="ax" x="230" y="410" text-anchor="middle" data-at="g" data-fx="fade">$800,000, only for roads</text>
-<road y="250" from="380" to="840" class="green" data-at="gen" />
-<rect x="888" y="218" width="318" height="60" fill="var(--tint)" data-at="gen" data-fx="sweep" />
-<text x="900" y="262" font-weight="500" data-at="gen" data-fx="fade">General revenues</text>
-<text class="ax" x="900" y="314" data-at="gen" data-fx="fade">At the foot of the page, with every other tax</text>
-note @why The net cost is what taxpayers cover ;; @why2 Take a tax off first, and you hide it
-```
-
-Here's the one that catches people. [g] Kodiak Falls collects $800,000 of gasoline tax, and by law, it can only be spent on roads. So does it come off the cost of public works? [pw] It feels like it should. But the road department didn't earn that money, and nobody granted it. Drivers paid a tax. [gen] And every tax is a general revenue, even one that's dedicated to a single service. It goes to the foot of the page. There's a good reason. [why] The net cost is there to show what the taxpayers cover. [why2] If you took their taxes off first, you'd hide the very thing that you're trying to show.
-
-## Your turn with public works (try)
-
-```screen
-# What does public works cost the taxpayer?
-[left 56]
-table Public works | Millions
-- Expenses | $6.0
-- Street permits | 0.4
-- Road repair grant | 0.9
-- Bridge grant | 2.0
-- Gasoline tax for roads | 0.8
+# A tax that can __@ti1 only pay for roads__
+[left 40]
+image fuel-tax-for-roads 1:1 w=480
 [right]
-countdown
-image statehouse 1:1 w=290
---- @done
-# Three of the four come off
-[left 60]
-bridge h=440 $
-- @e (start) Expenses | 6
-- @p Permits | -0.4
-- @r Road repair | -0.9
-- @b Bridge | -2
-- @n (total) Net cost | 2.7
+big @g Gasoline tax: ((@gb $800,000))
+list plain
+- @g2 By law, it is __@g2b only for roads__
+- @g3 Does it lower the net cost // __@g3b of public works__?
+--- @chk
+# It is __@ti2=yellow not program revenue__
+table Is it... |
+- @h1 Money that the road department earned? | @h1b __@h1c=yellow No__
+- @h2 A grant to the road department? | @h2b __@h2c=yellow No__
+- @h3 A tax that drivers paid? | @h3b __@h3c Yes__
+text @h4 Every tax is __@h4b* general revenue__
+--- @why
+# Why a tax is __@ti3 never taken off__
+[left 40]
+image taxes-fill-the-gap 1:1 w=460
 [right]
-note @trap Did you get $1.9 million? ;; That takes off the gasoline tax, too
-image courthouse 1:1 w=290
+list plain
+- @w1 Net cost shows // __@w1b* what the taxpayers cover__
+- @w2 Take their taxes off first, // and you __@w2b=yellow hide it__
 ```
 
-Now you try one. This is public works: what it cost, and four things that came in. What's its net cost? [stop] Stop the video here, and work it out. [pause 8] [done] All right. [e] Start with $6 million. [p] The permits come off, [r] and so does the road repair grant. [b] The bridge grant comes off, too, even though the bridge isn't an expense. It's for this service, so it's program revenue. [n] And you're at $2.7 million. [trap] If you got $1.9 million, you took off the gasoline tax.
+Now for the one that catches people. Kodiak Falls has a tax that can [ti1] only pay for roads. [g] It's a tax on gasoline, and it brought in [gb] $800,000. [g2] By law, the city can spend it [g2b] only on roads. [g3] So does it lower the net cost [g3b] of public works? [chk] It feels like it should. [h1] But did the road department earn that money? [h1b] [h1c] No. [h2] Did somebody grant it to the department? [h2b] [h2c] No. [h3] Drivers paid a tax. [h3b] [h3c] So it's [ti2] not program revenue. [h4] Every tax is [h4b] general revenue, even one that can only be spent on a single service. [why] There's a good reason why a tax is [ti3] never taken off. [w1] The net cost is there to show [w1b] what the taxpayers cover. [w2] If you took their taxes off first, you'd [w2b] hide the very thing that it's there to show.
 
-## The whole statement (all)
+## Public works, one line at a time (works)
 
 ```screen
-# The top half, from cost to net cost
-table tight In millions | Expenses | Charges | Operating grants | Capital grants | Net
-- Public safety | @x $9.0 | @c $0.7 | @o $0.5 | | @n $(7.8)
-- Public works | @x 6.0 | @c 0.4 | @o 0.9 | @k 2.0 | @n (2.7)
-- Parks | @x 3.0 | @c 2.5 | @o 0.1 | | @n (0.4)
-- Library | @x 1.2 | | @o 0.1 | | @n (1.1)
-- Interest on debt | @i 0.6 | | | | @n (0.6)
-- (total) Governmental | @tot 19.8 | @tot 3.6 | @tot 1.6 | @tot 2.0 | @tot (12.6)
-- @w Water utility | @w 5.0 | @w 5.6 | | @w 0.2 | @w2 0.8
+# Public works: __@ti1 four things came in__
+[left 40]
+image pavement-crew 1:1 w=480
+[right]
+table Public works | Program revenue?
+- @m1 Street permits, $400,000 | @m1b __@m1c Yes__, a charge
+- @m2 Road repair grant, $900,000 | @m2b __@m2c Yes__, operating
+- @m3 Bridge grant, $2,000,000 | @m3b __@m3c Yes__, capital
+- @m4 Gasoline tax, $800,000 | @m4b __@m4c=yellow No__, a tax
+--- @sum
+# Take off __@ti2 three of the four__
+bridge h=400 $
+- @e1 (start) Expenses | ((@e1b=black 6000000))
+- @e2 Permits | ((@e2b -400000))
+- @e3 Road repair // grant | ((@e3b -900000))
+- @e4 Bridge // grant | ((@e4b -2000000))
+- @e5 (total) Net cost | ((@e5b 2700000))
+text @bx With the gasoline tax off, too: __@bxb=yellow $1,900,000, too low__
 ```
 
-So here's the top half of the statement. [x] Expenses on the left, [i] with interest on the town's debt on a line of its own. [c] Then the charges, [o] the operating grants, [k] and the capital grants. [n] Take those three off, and the last column is the net. The parentheses mean that it costs more than it brings in. [tot] Together, the governmental activities leave $12.6 million for somebody else to pay. [w] The water utility is down here, by itself. Its customers pay for it, so it's a business-type activity. [w2] It brought in $800,000 more than it cost, so there's nothing for the taxpayers to cover.
+Let's use all of that on public works, where [ti1] four things came in. [m1] Street permits brought in $400,000. [m1b] [m1c] That's a charge, so it comes off. [m2] The road repair grant was $900,000. [m2b] It [m2c] comes off, too. [m3] So does the $2 million [m3b] [m3c] for the bridge. The bridge itself isn't an expense, but the grant is for this service. [m4] And the gasoline tax, $800,000? [m4b] [m4c] No. That one's a tax. [sum] So take off [ti2] three of the four. [e1] Start with [e1b] $6 million. [e2] Take off [e2b] $400,000 of permits, [e3] [e3b] $900,000 for road repair, [e4] and [e4b] $2 million for the bridge. [e5] And the net cost is [e5b] $2.7 million. [bx] Take off the gasoline tax, too, and you'd get [bxb] $1.9 million, which is too low.
 
-## Who pays for the rest (foot)
+## The top half, read across (all)
 
 ```screen
-# The bottom half says who paid
-table tight In millions | Governmental | Business-type | Total
-- @n Net (expense) revenue | $(12.6) | $0.8 | $(11.8)
-- @t All taxes | 12.4 | | 12.4
-- @s State aid for any use | 0.7 | | 0.7
-- @i Investment earnings | 0.2 | 0.1 | 0.3
-- @tr Transfers | 0.3 | (0.3) | 0
-- @u Unusual or infrequent items | | |
-- (total) @ch Change in net position | $1.0 | $0.6 | $1.6
+# The __@ti1 governmental activities__, in millions
+table tight | Expenses | Charges | Operating grants | Capital grants | Net
+- Public safety | @x __@x1 $9.0__ | @c $0.7 | @o $0.5 | | @n $(7.8)
+- Public works | @x 6.0 | @c 0.4 | @o 0.9 | @k __@k1 2.0__ | @n __@n1 (2.7)__
+- Parks | @x 3.0 | @c __@c1 2.5__ | @o 0.1 | | @n (0.4)
+- Library | @x 1.2 | | @o __@o1 0.1__ | | @n (1.1)
+- @i Interest on debt | @i __@i1 0.6__ | | | | @n (0.6)
+- (total) @tot Total | @tot 19.8 | @tot 3.6 | @tot 1.6 | @tot 2.0 | @tot ((@tot1 (12.6)))
+--- @red
+# What each one __@ti2 costs the taxpayers__
+columns h=430 $
+- (legend) green Net cost
+- @v1 Public safety | ((@v1b 7800000))
+- @v2 Public works | ((@v2b 2700000))
+- @v3 Library | ((@v3b 1100000))
+- @v4 Interest | 600000
+- @v5 Parks | ((@v5b=black 400000))
+--- @wat
+# __@ti3 The water utility__ pays for itself
+[left 40]
+image water-company 1:1 w=460
+[right]
+table Water utility | This year
+- @w1 Expenses | __@w1b $5,000,000__
+- @w2 Charges for services | __@w2b 5,600,000__
+- @w3 Capital grant | __@w3b 200,000__
+- (total) @w4 Net revenue | ((@w4b $800,000))
 ```
 
-[n] The bottom half starts with that net cost, and shows what covered it. [t] Taxes, $12.4 million. That's property, sales, and yes, the gasoline tax. [s] State aid that the town can spend on anything, [i] and what it earned on its investments. Those are the general revenues. [tr] Then transfers. The utility sent $300,000 to the town. It's plus in one column and minus in the other, so the total is zero. If there had been a flood, or anything else that's unusual or infrequent, [u] it would get its own line after that. [ch] And the last line is the change in net position. Kodiak Falls ended the year $1.6 million better off.
+Here are all of the [ti1] governmental activities. Read across. [x] [x1] Expenses are on the left, [i] with [i1] interest on a line of its own. [c] Then come the three columns of program revenue. [c1] Charges, [o] [o1] operating grants, [k] and [k1] capital grants. [n] Take those off, and the last column is the net. [n1] The parentheses mean that a service costs more than it brings in. [tot] In all, these services leave [tot1] $12.6 million for somebody else to pay. [red] That last column is the one to read. It's what each service [ti2] costs the taxpayers. [v1] Public safety costs them the most, [v1b] $7.8 million. [v2] Then it's public works, at [v2b] $2.7 million. [v3] The library is next, at [v3b] $1.1 million. [v4] [v5] Parks is last, with just [v5b] $400,000. [wat] Under all of that is [ti3] the water utility. [w1] It cost [w1b] $5 million to run. [w2] Its customers paid [w2b] $5.6 million, [w3] and it got a capital grant of [w3b] $200,000. [w4] So it brought in [w4b] $800,000 more than it cost. Nobody's taxes have to pay for water.
+
+## The bottom half: who paid (foot)
+
+```screen
+# Who covers __@ti1 the $12.6 million__?
+[left 40]
+image taxes-fill-the-gap 1:1 w=460
+[right]
+table General revenues | This year
+- @t __@t1* All taxes__ | __@tb $12,400,000__
+- @s State aid __@s1 for any use__ | __@sb 700,000__
+- @v Investment earnings | __@vb 200,000__
+- (total) @gt Total | ((@gtb $13,300,000))
+--- @stm
+# Down to __@ti2 the last line__
+[left 40]
+image borrow-next-door 1:1 w=480
+[right]
+table Governmental activities | This year
+- @n1 Net expense | __@n1b $(12,600,000)__
+- @g1 General revenues | __@g1b 13,300,000__
+- @tr Transfer from the utility | __@trb 300,000__
+- (total) @ch Change in net position | ((@chb $1,000,000))
+text @tn Transfer between two governmental funds: __@tnb=yellow not shown__
+--- @tot
+# The utility, and then __@ti4 the whole city__
+table | Governmental | Business-type | Total
+- @n2 Net (expense) revenue | $(12,600,000) | @n2 __@n2b $800,000__ | @n3 $(11,800,000)
+- @g2 General revenues | 13,300,000 | @g2 __@g2b 100,000__ | @n3 13,400,000
+- @tr2 Transfers | 300,000 | @tr2 __@tr2b (300,000)__ | @tr3 __@tr3b 0__
+- (total) @ch2 Change in net position | $1,000,000 | @ch2 ((@ch2b=black $600,000)) | @ch3 ((@ch3b $1,600,000))
+--- @ord
+# The bottom half always runs __@ti3 in this order__
+cards h=210
+- @o1 ![property-tax-lineup] __@o1b General // revenues__ ;; All taxes
+- @o2 ![endowment-gift] __@o2b Endowment // gifts__ ;; To keep and invest
+- @o3 ![borrow-next-door] __@o3b Transfers__ ;; Between the // two groups
+- @o4 ![flooded-home] __@o4b Unusual or // infrequent__ ;; Such as a flood
+```
+
+So who covers [ti1] the $12.6 million? That's the bottom half of the statement, and it starts with the general revenues. [t] There are [t1] all of the taxes, [tb] $12.4 million. That's property tax, sales tax, and yes, the gasoline tax. [s] There's state aid that the city can spend [s1] on anything, [sb] $700,000. [v] And there's [vb] $200,000 of investment earnings. [gt] In all, that's [gtb] $13.3 million. [stm] Now go down to [ti2] the last line. [n1] The governmental activities needed [n1b] $12.6 million, [g1] and the general revenues brought in [g1b] $13.3 million. [tr] The water utility also sent the city [trb] $300,000, which is a transfer. [ch] So the governmental activities ended the year [chb] $1 million better off. [tn] A transfer between two governmental funds [tnb] isn't shown at all, because both of them are in this column. [tot] Now do the same for the utility. [n2] It had its [n2b] $800,000, [g2] it earned [g2b] $100,000 of interest, [tr2] and it gave away [tr2b] $300,000. [ch2] So it's up by [ch2b] $600,000. [n3] Last, look at [ti4] the whole city. [tr3] The transfer is [tr3b] zero here, because the money only moved from one group to the other. [ch3] And the change in net position is [ch3b] $1.6 million. [ord] The bottom half always runs [ti3] in this order. [o1] First, [o1b] the general revenues. [o2] Then, [o2b] gifts to an endowment, if there are any. [o3] Then, [o3b] the transfers. [o4] And last, anything [o4b] unusual or infrequent, such as a flood. It gets a line of its own.
 
 ## The columns to keep (recap)
 
 ```screen
-# From cost to net cost
+# From __@ti1 cost__ to net cost
 recap
-- @r1 Expenses | @r1b Full accrual, with depreciation
-- @r2 Charges for services | @r2b To the service that earned them
-- @r3 Grants | @r3b To the service they are restricted to
-- @r4 Net (expense) revenue | @r4b What general revenues cover
-- @r5 Taxes, even dedicated ones | @r5b At the foot, never in the columns
+- @r1 :receipt: Expenses | @r1b __@r1c* Full accrual__, with depreciation
+- @r2 :ticket: Charges for services | @r2b To the service that __@r2c* earned them__
+- @r3 :hand-coins: Grants | @r3b To the service they are __@r3c* restricted to__
+- @r4 :equal: Net (expense) revenue | @r4b What __@r4c* the taxpayers__ cover
+- @r5 :fuel: Taxes, even for one service | @r5b Always __@r5c* general revenue__
 ```
 
-Let's put it in order. [r1] Expenses come first, [r1b] at their full cost, with depreciation in them. [r2] Charges for services [r2b] go to the service that earned them. [r3] Grants [r3b] go to the service they're restricted to. [r4] What's left is the net expense, [r4b] and general revenues have to cover it. [r5] And taxes, even dedicated ones, [r5b] stay at the foot of the page.
+Let's put it in order, from [ti1] cost to net cost. [r1] Expenses come first, [r1b] on [r1c] full accrual, with depreciation in them. [r2] Charges for services [r2b] go to the service that [r2c] earned them. [r3] Grants [r3b] go to the service that they're [r3c] restricted to. [r4] What's left is the net expense, [r4b] and that's what [r4c] the taxpayers have to cover. [r5] And a tax, even one for a single service, [r5b] is always [r5c] general revenue, at the foot of the page.
 
 ## Next (outro)
 
-[links] [next] In the next video, we'll move to the governmental funds, and drop a year of transactions into their columns.
+[links] So before a city cuts a service, it should ask what the service costs its taxpayers, and not only what it costs to run. [next] In the next video, we'll move to the governmental funds, and put a year of transactions into their columns.

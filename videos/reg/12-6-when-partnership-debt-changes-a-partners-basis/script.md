@@ -99,7 +99,7 @@ In 2026, the partnership [ti1] borrows twice. [l1] First, [l1b] $40,000 for two 
 ## One partner signs a guarantee (sign)
 
 ```screen
-# The bank __@ti1 makes an offer__
+# In 2027, the bank __@ti1 makes an offer__
 [left 38]
 image selma-signs 1:1 w=500
 [right]
@@ -149,7 +149,7 @@ image check 1:1 w=470
 [right]
 big @p1 __@p1b $40,000__, in 2027
 list plain
-- @p2 Do not use the profit shares
+- @p2 Do not use __@p2b=yellow 25% and 75%__
 - @p3 Ask __@p3b* whose loan it was__
 - @p4 It was __@p4b all Floyd's__
 --- @cl
@@ -166,12 +166,12 @@ table Each $1,000 of the loan paid back takes off | Floyd | Selma
 - @x2 After she signed | __@x2a* 0__ | __@x2b* 1,000__
 ```
 
-Later in 2027, the partnership [ti1] pays off the balloon loan. [p1] That's [p1b] $40,000 less debt. [p2] So whose basis goes down? It's easy to take 25 and 75% here, but that's wrong. [p3] Ask [p3b] whose loan it was. [p4] It was [p4b] all Floyd's. [cl] So [ti2] Floyd's basis drops, [c1] from [c1b] 60,000 [c2] to [c2b] $20,000. And Selma's [c3] doesn't change at all. [mo] When the mortgage is paid down, it works [ti3] the same way. [x1] Before Selma signed, each $1,000 paid back would've taken [x1a] 250 off his basis, and [x1b] 750 off hers. [x2] Now it takes [x2a] nothing off his, and [x2b] the whole 1,000 off hers. It's her loan now, so it's her basis.
+Later in 2027, the partnership [ti1] pays off the balloon loan. [p1] That's [p1b] $40,000 less debt. [p2] So whose basis goes down? It's easy to take [p2b] 25 and 75% here, but that's wrong. [p3] Ask [p3b] whose loan it was. [p4] It was [p4b] all Floyd's. [cl] So only [ti2] Floyd's basis goes down. [c1] It was [c1b] $60,000. [c2] Take off the whole loan, and it's [c2b] $20,000. Selma's was 140,000, and it [c3] doesn't change at all. [mo] When the mortgage is paid down, it works [ti3] the same way. [x1] Before Selma signed, each $1,000 paid back would've taken [x1a] 250 off his basis, and [x1b] 750 off hers. [x2] Now it takes [x2a] nothing off his, and [x2b] the whole 1,000 off hers. It's her loan now, so it's her basis.
 
 ## A barn with a loan on it (barn)
 
 ```screen
-# Floyd puts in __@ti1 an old barn__
+# In 2028, Floyd puts in __@ti1 an old barn__
 [left 38]
 image balloon-barn 1:1 w=500
 [right]
@@ -198,12 +198,12 @@ stack @n2 max=130000 Floyd's basis, with the barn: $130,000
 # Selma __@ti4 keeps her 75%__
 table Selma's basis | Amount
 - @s1 Before | $140,000
-- @s2 She puts in cash, too | __@s2b 60,000__
+- @s2 Cash: three times __@s2a Floyd's $20,000__ | __@s2b 60,000__
 - @s3 Her 75% of the barn's loan | __@s3b 75,000__
 - (total) @s4 After | ((@s4b $275,000))
 ```
 
-In 2028, the balloons need a home, so [ti1] Floyd puts in an old barn. [b1] It's worth [b1b] $120,000, [b2] and his basis in it is [b2b] 110,000. [b3] But there's a loan on it, of [b3b] $100,000. [b4] The partnership takes over that loan. The lender can take the barn, and [b4b] nobody has to pay it personally. [br] Let's follow Floyd's basis. [f0] He has [f0b] 20,000. [f1] The barn adds [f1b] its basis, not its value. [f2] The loan [f2b] isn't his anymore, so it comes off. [f3] But now it's a nonrecourse loan of the partnership, so [ti2] his 25% [f3b] comes back. [f4] He ends at [f4b] $55,000. [nt] The loan leaves and his share comes back [ti3] in one deal, so only the net counts. [n0] That's 100,000 less 25,000, [n1] or [n1b] 75,000 treated as cash paid to him. [n2] His basis, with the barn, covers [n2b] all of it, so there's no gain. [sm] Selma wants [ti4] to keep her 75%. [s1] The barn is worth 20,000 more than its loan, [s2] so she puts in three times that, [s2b] $60,000 in cash. [s3] And she gets [s3b] 75,000 of the barn's loan. [s4] Now her basis is [s4b] $275,000.
+In 2028, the balloons need a home, so [ti1] Floyd puts in an old barn. [b1] It's worth [b1b] $120,000, [b2] and his basis in it is [b2b] 110,000. [b3] But there's a loan on it, of [b3b] $100,000. [b4] The partnership takes over that loan. The lender can take the barn, and [b4b] nobody has to pay it personally. [br] Let's follow Floyd's basis. [f0] He has [f0b] 20,000. [f1] The barn adds [f1b] its basis, not its value. [f2] The loan [f2b] isn't his anymore, so it comes off. [f3] But now it's a nonrecourse loan of the partnership, so [ti2] his 25% [f3b] comes back. [f4] He ends at [f4b] $55,000. [nt] The loan leaves and his share comes back [ti3] in one deal, so only the net counts. [n0] That's 100,000 less 25,000, [n1] or [n1b] 75,000 treated as cash paid to him. [n2] His basis, with the barn, covers [n2b] all of it, so there's no gain. [sm] Selma wants [ti4] to keep her 75%. [s1] She had 140,000. [s2] The barn is worth [s2a] $20,000 more than its loan, so that's what Floyd really put in. She puts in three times that, [s2b] 60,000 in cash. [s3] And she gets [s3b] 75,000 of the barn's loan. [s4] Now her basis is [s4b] $275,000.
 
 ## A third partner joins (join)
 
@@ -293,12 +293,13 @@ list plain
 - @k7 A gain goes on Form 8949 // __@k7b and Schedule D__
 --- @sc
 # In an S corporation, __@ti2=yellow none of this works__
-table What happens | A partner | A shareholder
-- @s1 The business borrows from a bank | A share is basis | __@s1b* No basis__
-- @s2 An owner signs a guarantee | It can move the shares | __@s2b* No basis__
+table Does it add basis? | A partner | A shareholder
+- @s1 The business borrows from a bank | Yes, a share | __@s1b* No__
+- @s2 An owner signs a guarantee | It can | __@s2b* No__
+text @s3 A shareholder has to __@s3b* lend the money__ to get basis for it
 ```
 
-Where does Floyd see this? [ti1] On his Schedule K-1. This is the one for 2027. [k1] It has his share of the debt, at the beginning of the year and at the end. [k2] His 20,000 of nonrecourse debt [k2b] went to Selma. [k3] His 40,000 of recourse debt [k3b] was paid off. [k4] So among his distributions, it shows [k4b] 60,000, [k5] treated [k5b] as cash paid to him. [k6] The partnership doesn't work out his gain. [k6b] He compares that with his own basis. [k7] If there's a gain, it goes on Form 8949, [k7b] and Schedule D. [sc] And if this were an S corporation, [ti2] none of it would work. [s1] A bank's loan to the corporation [s1b] gives a shareholder no basis, [s2] and [s2b] neither does signing a guarantee.
+Where does Floyd see this? [ti1] On his Schedule K-1. This is the one for 2027. [k1] It has his share of the debt, at the beginning of the year and at the end. [k2] His 20,000 of nonrecourse debt [k2b] went to Selma. [k3] His 40,000 of recourse debt [k3b] was paid off. [k4] So among his distributions, it shows [k4b] 60,000, [k5] treated [k5b] as cash paid to him. [k6] The partnership doesn't work out his gain. [k6b] He compares that with his own basis. [k7] If there's a gain, it goes on Form 8949, [k7b] and Schedule D. [sc] And if this were an S corporation, [ti2] none of it would work. [s1] When the corporation borrows from a bank, a shareholder gets [s1b] no basis. [s2] Signing a guarantee [s2b] doesn't help, either. [s3] To get basis for a loan, the shareholder has to [s3b] lend the corporation the money.
 
 ## The debt on one screen (recap)
 
@@ -317,4 +318,4 @@ So each time, ask whose loan it is [ti1] after the change. [r1] A new loan goes 
 
 ## Where to go next (outro)
 
-[links] When the debt changes, cut it up again, and compare each share before and after. [next] In the next video, we'll review a draft Form 1065, with a partnership agreement, a ledger, and a few messages from the software. [date] Try it before we do.
+[links] When the debt changes, cut it up again, and compare each share before and after. [next] In the next video, we'll review a draft Form 1065 for a company that makes bamboo chairs. It has seven mistakes, and the software noticed only one. [date] See you there.

@@ -43,27 +43,28 @@ logo pwc
 table Who | What they said
 - @b1 PwC | It "believed the lawsuit // __@b1+1.8=line impaired its independence__"
 - @b2 Simon | It "does __@b2+0.8=line not believe__ that // PWC's independence was impaired"
-text @b3 We found __@b3+0.4* no ruling__ on it
+text @b3 We found __@b3+0.4* no ruling__ on who was right
 small @bo Simon Worldwide, Form 8-K, April 2002
 ```
 
-On the exam, an independence question is usually [h1] a short story, [h2] and you make one decision. [h3] Is the auditor still independent? [mc] Here's a real one, where an auditor quit [ti1] over a prize game. [mc1] A company called Simon ran prize games for McDonald's, like Monopoly. [mcb] In 2001, it came out that one of Simon's own people had stolen winning pieces. [mc2] {PwC|P W C} audited Simon. [mc3] Simon says that it had a second job, too, watching over the pieces for the big prizes. [dd] [d1] On March 26, 2002, {PwC|P W C} signed its audit report. [d2] Three days later, Simon sued it over that second job. [d3] And on April 17, {PwC|P W C} quit, and took back its report. [bo] So, was it still independent? [b1] {PwC|P W C} believed that the lawsuit "impaired its independence." [b2] Simon did "not believe" that. [b3] We found no ruling on it. [title] In this video, we'll decide twelve short cases, two at a time: [invest] a fund and a trust, [bank] two loans and some savings, [close] a sister and a friend, [jobs] two job changes, [gifts] a bill and a watch, [last] and a tax return and a lawsuit. [how] First, how to work one, [differ] and at the end, where the answers differ.
+On the exam, an independence question is usually [h1] a short story, [h2] and you make one decision. [h3] Is the auditor still independent? [mc] Here's a real one, where an auditor quit [ti1] over a prize game. [mc1] A company called Simon ran prize games for McDonald's, like Monopoly. [mcb] In 2001, it came out that one of Simon's own people had stolen winning pieces. [mc2] {PwC|P W C} audited Simon. [mc3] Simon says that it had a second job, too, watching over the pieces for the big prizes. [dd] [d1] On March 26, 2002, {PwC|P W C} signed its audit report. [d2] Three days later, Simon sued it over that second job. [d3] And on April 17, {PwC|P W C} quit, and took back its report. [bo] So, was it still independent? The two sides didn't agree. [b1] {PwC|P W C} believed that the lawsuit "impaired its independence." [b2] But Simon, in its own filing, said that it did "not believe" that. [b3] And we found no ruling on who was right. [title] In this video, we'll decide twelve short cases, two at a time: [invest] a fund and a trust, [bank] two loans and some savings, [close] a sister and a friend, [jobs] two job changes, [gifts] a bill and a watch, [last] and a tax return and a lawsuit. [how] First, how to work one, [differ] and at the end, where the answers differ.
 
 ## How to work a case (how)
 
 ```screen
-# Every case has the same __@ti1 four questions__
+# Every case has the same __@ti1 five questions__
 list numbers
 - @h1 Whose rules? ;; __@h1+0.4 AICPA__, and for a public client, __@h1b the SEC and PCAOB__
 - @h2 Who has the tie? ;; You, __@h2+1.2 your family__, or the firm
-- @h3 What kind of tie is it? ;; Shares, __@h3+1.2 a loan__, a job, a gift
-- @h4 When? ;; During the audit, or __@h4+0.8 the year it covers__
+- @h3 What kind of tie is it? ;; __@h3b Shares, a loan, a job, a gift__
+- @h4 When? ;; During the audit, or __@h4b the year it covers__
+- @h5 Does the amount matter? ;; For your own shares, __@h5b=yellow never__
 --- @te
 # Three people __@te+0.8 at our firm__
 image our-team 2:1 w=1050 | @sam Sam: senior | @nora Nora: manager | @ines Ines: partner
 ```
 
-Every case has [ti1] the same four questions. [h1] Whose rules? It's the AICPA's for everybody, [h1b] and for a public client, the SEC's and the PCAOB's on top. [h2] Who has the tie: you, your family, or the firm? [h3] What kind of tie is it? [h4] And when? Usually, one of these decides the case. [te] Our cases are about three people at our firm. [sam] Sam is a senior, [nora] Nora is a manager, [ines] and Ines is the partner in charge.
+Every case has [ti1] the same five questions. [h1] Whose rules? It's the AICPA's for everybody, [h1b] and for a public client, the SEC's and the PCAOB's on top. [h2] Who has the tie: you, your family, or the firm? [h3] What kind of tie is it? [h3b] It could be shares, a loan, a job, or a gift. [h4] When was it? During the audit, [h4b] or in the year that it covers? [h5] And does the amount matter? For shares that you own yourself, [h5b] it never does. For other ties, it can. Usually, one of these five decides the case. [te] Our cases are about three people at our firm. [sam] Sam is a senior, [nora] Nora is a manager, [ines] and Ines is the partner in charge.
 
 ## A fund, and a trust (invest)
 
@@ -106,7 +107,8 @@ image will 1:1 w=460
 big @c2 A firm in Colorado audited some funds
 list plain
 - @t1 A tax partner in the lead partner's office // __@t1+2.4 never worked on the audit__
-- @t2 And was a trustee, or on the committee, // of __@t2+1.8 seven trusts and partnerships__
+- @t2 __@t2+0.3 Seven trusts and partnerships__ // had money in those funds
+- @t2b And the partner was __@t2b+0.8 a trustee__, // or on their committee
 small @c2 SEC, Release No. 34-94570, March 31, 2022
 --- @t3
 # Who decides __@t3+0.6* what the trust buys__?
@@ -118,7 +120,7 @@ list
 small @t3 SEC, Release No. 34-94570, March 31, 2022
 ```
 
-[c1] Case one. Nora has a fund that owns our client's shares. [f1] She has $60,000 in it, and [f2] 1% of the fund is our client. [f3] So her part of the client is $600. [f4] It's a big index fund with many companies, so it's [f4b] diversified. [f5] And she owns 5% or less of the fund. [f6] So we're independent, for a private client and a public one. [w] The question is, what kind of fund is it? [w1] Make it a small one, [w2] with 25% in our client, so it isn't diversified. [w3] Now her part is $15,000. [w4] For a private client, [w4b] we ask if that's material to her. [w5] For a public client, a fund like this with 20% or more in it [w5b] is like owning the shares herself. [w5c] So any amount is too much. [c2] Case two is real. A firm in Colorado audited some funds. [t1] A tax partner in the lead partner's office never worked on that audit. [t2] But seven trusts and partnerships had put money in those funds, and the partner was a trustee, or on their committee. [t3] So, who decided what they bought? [t4] The SEC found that the partner did. [t5] So the firm wasn't independent. [t6] For a private client, the AICPA's answer is the same. [t7] If you're only named as a trustee, for later, that's fine.
+[c1] Case one. Nora has a fund that owns our client's shares. [f1] She has $60,000 in it, and [f2] 1% of the fund is our client. [f3] So her part of the client is $600. [f4] It's a big index fund with many companies, so it's [f4b] diversified. [f5] And she owns 5% or less of the fund. [f6] So we're independent, for a private client and a public one. [w] The question is, what kind of fund is it? [w1] Make it a small one, [w2] with 25% in our client, so it isn't diversified. [w3] Now her part is $15,000. [w4] For a private client, [w4b] we ask if that's material to her. [w5] For a public client, a fund like this with 20% or more in it [w5b] is like owning the shares herself. [w5c] So any amount is too much. [c2] Case two is real. A firm in Colorado audited some funds. [t1] A tax partner in the lead partner's office never worked on that audit. [t2] But seven trusts and partnerships had put money in those funds, [t2b] and the partner was a trustee, or on their committee. [t3] So, who decided what they bought? [t4] The SEC found that the partner did. [t5] So the firm wasn't independent. [t6] For a private client, the AICPA's answer is the same. [t7] But if you're only named as a trustee, for later, and you have no say yet, that's fine.
 
 ## Two loans, and a savings account (bank)
 
@@ -164,7 +166,7 @@ list plain
 # How high __@p3+0.4* is her job__?
 table Her job | Private client | Public client
 - @p6 Drives a truck | @p6 Fine | @p6b __@p6b Fine__
-- @p4 Runs a small part | @p4 __@p4+3.0 Fine__ | @p5 __@p5+3.2=yellow* Likely a problem__
+- @p4 Runs __@p4=line a small part__ | @p4b __@p4b+0.5 Fine__ | @p5 __@p5+3.2=yellow* Likely a problem__
 - @p7 Is the CFO | @p7 A problem | @p7b __@p7b=yellow A problem__
 --- @c6
 # Case 6: Ines owns a cabin __@c6+1.6 with the client's CFO__
@@ -184,7 +186,7 @@ buckets h=170
   - @b4b No direct business with // __@b4b+1.0=yellow a client's CFO__, however small
 ```
 
-[c5] Case five. Nora's sister [p0] works in the client's accounting department. [p1] She works out what customers owe at the small branches, [p2] and reports to the controller. [p3] How high is her job? [p4] For a private client, only a key position counts, like somebody who runs a big part of the accounting. Hers is a small part, so it's fine. [p5] For a public client, all it takes is more than a very small influence on the records. So that's likely a problem. [p6] If she drove a truck, [p6b] she'd be fine under both. [p7] If she were the {CFO|C F O}, [p7b] she'd be a problem under both. [c6] Case six. Ines and the client's {CFO|C F O} are old friends, and they buy a cabin together. [b1] They rent it out on weekends. [b1b] Each one paid $20,000, which isn't material to Ines. [b2] Does the size matter? [b3] For a private client, it does. [b3b] This rule is only about an investment that's material to her. [b3c] But we still have to think about the friendship. [b4] For a public client, it doesn't. [b4b] She can't have a direct business with the client's {CFO|C F O}, not even a small one.
+[c5] Case five. Nora's sister [p0] works in the client's accounting department. [p1] She works out what customers owe at the small branches, [p2] and reports to the controller. [p3] How high is her job? [p4] For a private client, only a key position counts, like somebody who runs a big part of the accounting. [p4b] Hers is a small part, so it's fine. [p5] For a public client, all it takes is more than a very small influence on the records. So that's likely a problem. [p6] If she drove a truck, [p6b] she'd be fine under both. [p7] If she were the {CFO|C F O}, [p7b] she'd be a problem under both. [c6] Case six. Ines and the client's {CFO|C F O} are old friends, and they buy a cabin together. [b1] They rent it out on weekends. [b1b] Each one paid $20,000, which isn't material to Ines. [b2] Does the size matter? [b3] For a private client, it does. [b3b] This rule is only about an investment that's material to her. [b3c] But we still have to think about the friendship. [b4] For a public client, it doesn't. [b4b] She can't have a direct business with the client's {CFO|C F O}, not even a small one.
 
 ## Two people change jobs (jobs)
 
@@ -230,7 +232,7 @@ list
 timeline 0..14 pad=0
 - @i1 year gray 0..10 Year 2
 - @i1 year gray 10..14 Year 3
-- @i1 4 w=300 __@i1+0.6 June__ ;; We did the tax work
+- @i1 4 w=300 __@i1+0.6 June__ ;; We do the tax work
 - @i2 7.5 ^ w=340 __@i2+0.2 October__ ;; The audit starts
 - @i3 11.5 w=340 __@i3+0.2 February__ ;; We sign the report
 text @iq When does __@iq+0.6* the bill__ have to be paid?
@@ -240,6 +242,7 @@ buckets h=190
 - @i4 ![report] Private client ;; __@i4+1.8 The date of our report__
   - @i4b About __@i4b+0.4 eight months old__
   - @i4c Under a year: __@i4c+0.8* weigh the threat__
+  - @i4d Over a year: __@i4d+0.6=yellow no__, without a safeguard
 - @i5 ![calendar] Public client ;; __@i5+3.0=yellow The start of the audit__
   - @i5b Or the client __@i5b+0.4* commits to a plan__
 --- @c10
@@ -247,10 +250,10 @@ buckets h=190
 cards h=230
 - @g1 ![gift-watch] A $900 watch, for Ines ;; Gift: has to be // __@g3* clearly insignificant__ ;; __@g3b=yellow* Not independent__
 - @g2 ![stadium-seats] A ball game with the CFO, for Nora ;; Entertainment: has to be // __@g4* reasonable__ ;; __@g4b* Fine__
-text @g5 The SEC names no amount: it looks at __@g5+1.6 what it is, and how often__
+text @g5 The SEC names no amount: it looks at __@g5b what it is, and how often__
 ```
 
-[c9] Case nine. The client owes us $60,000, [i1] for tax work that we did in June. [i2] The audit starts in October, [i3] and we'll sign the report in February. [iq] When does the bill have to be paid? [i4] For a private client, we look at the date of the report. [i4b] The bill is about eight months old by then. [i4c] That's under a year, so we weigh the threat. [i5] For a public client, the SEC's staff says that it should generally be paid before the audit starts, [i5b] or the client commits to a plan. [c10] Case ten. A watch and a ball game from the {CFO|C F O}. [g1] For Ines, the {CFO|C F O} gives a $900 watch. [g2] For Nora, the {CFO|C F O} takes her to a ball game, in ordinary seats. One is a gift, and one is entertainment. [g3] A gift has to be clearly insignificant. The watch isn't, so [g3b] we aren't independent. [g4] Entertainment attended with the client only has to be reasonable, and one game with the {CFO|C F O} is. [g4b] That's fine. [g5] For a public client, the SEC doesn't name an amount. It looks at what it is, and how often it happens.
+[c9] Case nine. The client owes us $60,000, which is a lot for us, [i1] for tax work that we did in June. [i2] The audit starts in October, [i3] and we'll sign the report in February. [iq] When does the bill have to be paid? [i4] For a private client, we look at the date of the report. [i4b] The bill is about eight months old by then. [i4c] That's under a year, so we weigh the threat. [i4d] If it were over a year old, we'd have to have a safeguard. [i5] For a public client, the SEC's staff says that it should generally be paid before the audit starts, [i5b] or the client commits to a plan. [c10] Case ten. A watch and a ball game from the {CFO|C F O}. [g1] For Ines, the {CFO|C F O} gives a $900 watch. [g2] For Nora, the {CFO|C F O} takes her to a ball game, in ordinary seats. One is a gift, and one is entertainment. [g3] A gift has to be clearly insignificant. The watch isn't, so [g3b] we aren't independent. [g4] Entertainment attended with the client only has to be reasonable, and one game with the {CFO|C F O} is. [g4b] That's fine. [g5] For a public client, the SEC doesn't name an amount. [g5b] It looks at what it is, and how often it happens.
 
 ## A tax return, and a lawsuit (last)
 
@@ -296,11 +299,12 @@ table tight | Private client | __@v7=yellow Public client__
 - @v6 The __@v6 CFO's own tax return__ | Fine | @v6 __@v6+1.0=yellow No__
 ```
 
-These are the ones where a public client [ti1] changes the answer. [v1] A loan on a second home. [v2] Savings over the limit. [v3] A small cabin with the {CFO|C F O}. [v4] A relative with a small accounting job. [v5] A manager who becomes the controller. [v6] And the {CFO|C F O}'s own tax return. In all six, we can be fine with the private client, and [v7] not with the public one.
+In six of our cases, a public client [ti1] changes the answer. [v1] A loan on a second home, because the SEC only spares your main one. [v2] Savings over the limit, because the SEC allows none. [v3] A small cabin with the {CFO|C F O}, because there, the size doesn't matter. [v4] A relative with a small accounting job, because even a small influence can count. [v5] A manager who becomes the controller, because of the year off. [v6] And the {CFO|C F O}'s own tax return, because of the PCAOB's rule. In all six, we can be fine with the private client, and [v7] not with the public one.
 
 ## Before you go (recap)
 
 ```screen
+# In every case, look for __@ti1* the one fact__ that decides it
 recap
 - @r1 :chart-pie: Shares and trusts | Who __@r1+1.6* makes the decisions__?
 - @r2 :landmark: Loans and savings | Old, or new? __@r2+1.6* Over the limit__?
@@ -309,8 +313,8 @@ recap
 - @r5 :scale: Lawsuits | __@r5+0.8* About the audit__, and probable?
 ```
 
-Let's go over the questions. [r1] For shares, funds, and trusts, ask who makes the decisions. [r2] For loans and savings, ask if the loan is old, and if the savings are over the limit. [r3] For family and jobs, ask what the job is, and when it started. [r4] For bills and gifts, ask how old, and how large. [r5] And for a lawsuit, ask if it's about the audit, and if it's probable.
+Let's go over them. In every case, look for [ti1] the one fact that decides it. [r1] For shares, funds, and trusts, ask who makes the decisions. [r2] For loans and savings, ask if the loan is old, and if the savings are over the limit. [r3] For family and jobs, ask what the job is, and when it started. [r4] For bills and gifts, ask how old, and how large. [r5] And for a lawsuit, ask if it's about the audit, and if it's probable.
 
 ## See you there (outro)
 
-[links] When a case looks hard, find the one fact that changes the answer. [next] Next, we'll go back to the start of an audit, before we say yes to a client at all, with three questions in a row.
+[links] When a case looks hard, ask the five questions in order, and one of them will settle it. [next] But what if there's no rule for it at all? That's next: how to name a threat, weigh it, and find a safeguard that works.

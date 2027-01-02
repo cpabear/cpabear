@@ -35,11 +35,19 @@ buckets h=160
 - @ill ![statehouse] Illinois
   - @ill2 It gets __@ill3 a share__, too
   - @ill4 A bill for about __@ill5* $4 million__
-text @back The state courts used the wrong test __@cons under the Constitution__, // so the case was __@back2=yellow sent back__
-small MeadWestvaco v. Illinois Department of Revenue, U.S. Supreme Court, 2008
+--- @back
+# The Supreme Court __@bk0 did not settle it__
+[left 38]
+image judge 1:1 w=480
+[right]
+big 2008
+list plain
+- @cons The state courts had used // __@cons2=yellow the wrong test__
+- @back2 So the case was __@back3* sent back__
+small MeadWestvaco v. Illinois, U.S. Supreme Court, 2008
 ```
 
-When a company works in more than one state, each piece of its income goes one of two ways. [bus] You [bus2] share it out among its states, [non] [non2] or you [ti1] give all of it to one state. A lot can depend on which. [md] Mead was a paper company in Ohio. [buy] In 1968, it bought a small data company, for [buy2] $6 million. [grow] Part of that [grow2] grew into [ti2] Lexis, the legal research service. [sel] In 1994, Mead sold it, for about [sel2] $1.5 billion. [gn] The gain was [gn2] just over $1 billion. [fight] So which state could tax that gain? [ohio] [ohio2] Mead said Ohio, and [ohio3] only Ohio. [ill] [ill2] Illinois wanted [ill3] a share, [ill4] and it sent a bill for about [ill5] $4 million. [back] The Supreme Court didn't settle who was right. It looked at what [cons] the Constitution lets a state tax. It said that the state courts had used the wrong test for that, and [back2] sent the case back. [title] In this video, we'll see [share] why most income is shared, [single] what goes to one state, [tests] and the two tests that tell them apart. Then we'll sort [year] a whole year for a company that makes bikes.
+When a company works in more than one state, each piece of its income goes one of two ways. [bus] You [bus2] share it out among its states, [non] [non2] or you [ti1] give all of it to one state. A lot can depend on which. [md] Mead was a paper company in Ohio. [buy] In 1968, it bought a small data company, for [buy2] $6 million. [grow] Part of that [grow2] grew into [ti2] Lexis, the legal research service. [sel] In 1994, Mead sold it, for about [sel2] $1.5 billion. [gn] The gain was [gn2] just over $1 billion. [fight] So which state could tax that gain? [ohio] [ohio2] Mead said Ohio, and [ohio3] only Ohio. [ill] [ill2] Illinois wanted [ill3] a share, [ill4] and it sent a bill for about [ill5] $4 million. [back] In 2008, the Supreme Court [bk0] didn't settle who was right. [cons] It said that the state courts had used [cons2] the wrong test for what the Constitution lets a state tax, [back2] and it [back3] sent the case back. [title] In this video, we'll see [share] why most income is shared, [single] what goes to one state, [tests] and the two tests that tell them apart. Then we'll sort [year] a whole year for a company that makes bikes.
 
 ## Why most income is shared (share)
 
@@ -217,27 +225,21 @@ list
 
 If it's nonbusiness income, only one state gets it. Which one? For land and buildings, it's [ti1] where they are. [p1] [p1b] The rent from the apartments [p1c] goes to [p1d] State B, where the building is. [p2] And [p2b] the gain on the empty land [p2c] goes to [p2d] State C. [hm] Interest and dividends don't sit anywhere. So if they're nonbusiness income, they go to the company's [ti2] home state. But which one is that? [h1] Panda's bosses are in [h1b] State A. [h2] Most of its workers are in [h2b] State B. [h3] And it was incorporated in [h3b] State D. [home] [cd] The exam calls the home state the [cd2] commercial domicile. [v1] It's the place where the business [v1b] is run from. [x1] It isn't where the company was [x1b] incorporated, [x2] or where [x2b] most of its workers are. [v2] So Panda's home is [v2b] State A, and its interest [ti3] goes there.
 
-## Four quick ones (sort)
+## Four more of Panda's (sort)
 
 ```screen
-# Shared, or __@ti1 one state's__?
-cards h=230
-- @m1 ![factory-machine] __@m1b A machine__ ;; It made bikes
-- @m2 ![farmer] __@m2b Rent__ ;; From a farmer
-- @m3 ![shop] __@m3b Interest__ ;; On a late bill
-- @m4 ![shares] __@m4b Dividends__ ;; On shares
---- @ans
-# Where each one goes
-buckets
-- @sh Shared by all three states
-  - @a1 The gain on __@a1b* the machine__
-  - @a2 The bike store's __@a2b* interest__
-- @on One state's
-  - @a3 The farmer's rent: __@a3b* State C__
-  - @a4 The dividends: __@a4b* State A__
+# Two more that __@ti1 all three states share__
+cards h=300
+- @m1 ![factory-machine] Gain on a machine ;; It __@a1* made bikes__
+- @m3 ![shop] Interest on a late bill ;; It came from // __@a3* selling bikes__
+--- @one
+# Two more that __@ti2 go to one state__
+cards h=300
+- @m2 ![farmer] Rent from a farmer ;; Where the land is: // __@a2* State C__
+- @m4 ![shares] Dividends on shares ;; The home state: // __@a4* State A__
 ```
 
-Here are four more from Panda, from earlier years. Are they shared, [ti1] or one state's? [m1] It sells [m1b] a machine that made bikes, at a gain. [m2] It gets [m2b] rent from a farmer, who used the empty land before it was sold. [m3] It gets [m3b] interest from a bike store that paid its bill late. [m4] And it gets [m4b] dividends, on shares that it holds as an investment. [ans] [sh] [a1] The machine [a1b] worked in the business, so that gain is shared. [a2] So is [a2b] the interest from the bike store, because it came from selling bikes. [on] The other two have nothing to do with bikes. [a3] The rent goes where the land is, [a3b] State C. [a4] And the dividends go home, [a4b] to State A.
+Here are four more pieces of income, from Panda's earlier years. [m1] First, it sold a machine at a gain. That machine [a1] made bikes, so it worked in the business, and [ti1] all three states share the gain. [m3] Next, a bike store paid its bill late, so Panda got some interest. That came from [a3] selling bikes, so they share it, too. [one] The other two had nothing to do with bikes, [ti2] so each one goes to one state. [m2] There was rent from a farmer, who used the empty land before it was sold. That goes where the land is, [a2] to State C. [m4] And there were dividends, on shares that Panda held as an investment. Those go home, [a4] to State A.
 
 ## One company's whole year (year)
 
@@ -281,10 +283,10 @@ image stake 1:1 w=470
 big @x2a No sorting at all
 list plain
 - @x2b 25% × $2,940,000 = __@x2c=yellow* $735,000__
-- @x2d State B would tax a part of __@x2e the gain // on the land__, and a part of the interest
+- @x2d State B would tax a part of __@x2e the gain // on the land__, and a part of __@x2f the interest__
 ```
 
-Now put it all together, for this year. [y1] The bike profit is shared by [y1b] all three states. [y2] So is the gain [y2b] on the old factory. [y3] The gain on the land goes to [y3b] State C, [y4] the rent goes to [y4b] State B, [y5] and the interest goes to [y5b] State A. That's everything [ti1] sorted. [bb] Now, how much does [ti2] State B tax? [e1] Add up the income that's shared, [e2] and you get [e3] $2.4 million. [e4] State B's share is 25%, [e5] so that's [e6] $600,000. [e7] So it taxes [e7b] that much of the shared income, [e8] plus [e8b] all of the rent, which makes [e9] $700,000. [chk] Do the same for the others, and you can check that you didn't [ti3] miss any. [g1] State A taxes [g1b] $1,240,000, [g2] State B, [g2b] $700,000, [g3] and State C, [g3b] $1 million. [g4] Together, that's [g4b] every dollar that Panda made, counted once. [x1] A question may offer you two easy mistakes. [x1a] One gives State B the factory's [ti4] whole gain, because the factory is there. [x1b] Its share of the bike profit is [x1c] $500,000. [x1d] Add the gain and the rent, [x1e] and you'd get [x1f] $1 million. [x2] The other [x2a] skips the sorting, and takes [ti5] 25% of everything. [x2b] That's [x2c] $735,000. [x2d] But now State B is taxing a part of [x2e] the gain on the land, which belongs to State C, and a part of the interest, which belongs to State A.
+Now put it all together, for this year. [y1] The bike profit is $2 million, and it's shared by [y1b] all three states. [y2] The gain on the old factory is $400,000, and it's shared, [y2b] too. [y3] The gain on the land is also $400,000, and all of it goes to [y3b] State C. [y4] The rent, $100,000, goes to [y4b] State B, [y5] and the interest, $40,000, goes to [y5b] State A. That's everything [ti1] sorted. [bb] Now, how much does [ti2] State B tax? [e1] Add up the income that's shared, [e2] and you get [e3] $2.4 million. [e4] State B's share is 25%, [e5] so that's [e6] $600,000. [e7] So it taxes [e7b] that much of the shared income, [e8] plus [e8b] all of the rent, which makes [e9] $700,000. [chk] Do the same for the others, and you can check that you didn't [ti3] miss any. [g1] State A taxes [g1b] $1,240,000, [g2] State B, [g2b] $700,000, [g3] and State C, [g3b] $1 million. [g4] Together, that's [g4b] every dollar that Panda made, counted once. [x1] A question may offer you two easy mistakes. [x1a] One gives State B the factory's [ti4] whole gain, because the factory is there. [x1b] Its share of the bike profit is [x1c] $500,000. [x1d] Add the gain and the rent, [x1e] and you'd get [x1f] $1 million. [x2] The other [x2a] skips the sorting, and takes [ti5] 25% of everything. [x2b] That's [x2c] $735,000. [x2d] But now State B is taxing a part of [x2e] the gain on the land, which belongs to State C, and a part of [x2f] the interest, which belongs to State A.
 
 ## Change one fact (change)
 

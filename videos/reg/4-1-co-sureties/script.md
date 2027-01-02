@@ -67,14 +67,22 @@ cards h=290
 [left 38]
 image contract 1:1 w=460
 [right]
-big @mp The exception: // __@mp2* the main purpose rule__
+big @wp To pay __@wp2 somebody else's debt__
 list plain
-- @pop A company that sells popcorn // promises __@pop+1.6 by phone__
+- @wp3 A spoken promise // __@wp3+0.6=yellow* is not enough__
+--- @mp
+# One exception: __@mp2* the main purpose rule__
+[left 38]
+image consultant 1:1 w=480
+[right]
+big @pop Koala Inc. buys its popcorn // from __@pop+1.4 another company__
+list plain
+- @pop1 That company promises // to pay, __@pop1+1 by phone__
 - @pop2 Mostly to __@pop2+0.3 help itself__
 - @pop3 So its spoken promise __@pop3+0.4 counts__
 ```
 
-Koala Inc. [koa] runs a small movie theater. [need] It needs new seats, and a bigger screen, so it borrows [hund] $100,000 from a bank. The bank isn't sure that Koala can pay it back. [ow] So it turns to [ti2] the three owners, [an] Anna, [br] Bruno, [cl] and Cleo. [th] Each of them owns a third of the company. [amt] They all sign, but not for the same amount. [a1] Anna promises to pay up to [a2] $100,000. [b1] Bruno promises up to [b2] $60,000, [c1] and Cleo, up to [c2] $40,000. [wri] And they really do have to sign. A promise to pay somebody else's debt has to be [wr2] in writing. [mp] There's one exception, called [mp2] the main purpose rule. [pop] Say that Koala buys its popcorn from another company, and that company tells the bank by phone, "If Koala doesn't pay, we will." [pop2] It does that mostly to help itself, because Koala is its biggest customer. [pop3] Then the spoken promise counts.
+Koala Inc. [koa] runs a small movie theater. [need] It needs new seats, and a bigger screen, so it borrows [hund] $100,000 from a bank. The bank isn't sure that Koala can pay it back. [ow] So it turns to [ti2] the three owners, [an] Anna, [br] Bruno, [cl] and Cleo. [th] Each of them owns a third of the company. [amt] They all sign, but not for the same amount. [a1] Anna promises to pay up to [a2] $100,000. [b1] Bruno promises up to [b2] $60,000, [c1] and Cleo, up to [c2] $40,000. [wri] And they really do have to sign. [wp] A promise to pay [wp2] somebody else's debt has to be [wr2] in writing, [wp3] so saying yes over the phone isn't enough. [mp] There's one exception, called [mp2] the main purpose rule. [pop] Say that Koala buys its popcorn from another company, [pop1] and that company tells the bank by phone, "If Koala doesn't pay, we will." [pop2] It does that mostly to help itself, because Koala is its biggest customer. [pop3] Then the spoken promise counts.
 
 ## Who gets the first call? (call)
 
@@ -93,7 +101,7 @@ image phonecall 1:1 w=500 | @ann Anna
 [right]
 big @all Can it ask her for __@all2 all $80,000__?
 list
-- (v@pri) @pri Yes: she is __@pr2* primarily liable__
+- (v@pri) @pri Yes: she is __@pr2* primarily liable__ ;; As soon as Koala Inc. __@dfl defaults__
 - (v@nos) @nos No need to __@ns2 sue Koala Inc.__ first
 - (v@nn) @nn No need to __@nn2 tell Anna__ // about the default
 --- @sbf
@@ -111,7 +119,7 @@ table Who signed | When the bank can ask
 - @p3 __@p3b Guarantor of collection__ | @p4 Only after it __@p4+0.4=yellow* tries to collect, // and fails__
 ```
 
-[loan] For two years, Koala pays, and the loan goes down by [pd] $20,000. Then it [stp] stops. [lf] So there's [lf2] $80,000 left. [ph] The next morning, the bank makes [ti2] one phone call. It calls [ann] Anna, [all] and it asks for [all2] all of it. Can it do that? [pri] Yes. A surety is [pr2] primarily liable. That means that it's her debt, too, and the bank can ask for it as soon as Koala defaults. [nos] The bank doesn't have to [ns2] sue Koala first. [nn] It doesn't even have to [nn2] tell Anna that Koala missed a payment. [sbf] The Small Business Administration has a form for this, and it says so [ti3] plainly. [sq] Quote, "Lender is [sq2] not required to seek payment from any other source before [sq3] demanding payment from Guarantor." [prom] But read what somebody signed, because the exam uses [ti4] three names. [p1] A surety is liable [p1b] right away. [p2] So is a guarantor of payment. [p2b] There's no difference in the timing. [p3] But a [p3b] guarantor of collection makes a weaker promise. [p4] The bank has to try to collect from the borrower first, and fail.
+[loan] For two years, Koala pays, and the loan goes down by [pd] $20,000. Then it [stp] stops. [lf] So there's [lf2] $80,000 left. [ph] The next morning, the bank makes [ti2] one phone call. It calls [ann] Anna, [all] and it asks for [all2] all of it. Can it do that? [pri] Yes. A surety is [pr2] primarily liable. That means that it's her debt, too, and the bank can ask for it as soon as Koala [dfl] defaults, which means that it doesn't pay on time. [nos] The bank doesn't have to [ns2] sue Koala first. [nn] It doesn't even have to [nn2] tell Anna that Koala missed a payment. [sbf] The Small Business Administration has a form for this, and it says so [ti3] plainly. [sq] Quote, "Lender is [sq2] not required to seek payment from any other source before [sq3] demanding payment from Guarantor." [prom] But read what somebody signed, because the exam uses [ti4] three names. [p1] A surety is liable [p1b] right away. [p2] So is a guarantor of payment. [p2b] There's no difference in the timing. [p3] But a [p3b] guarantor of collection makes a weaker promise. [p4] The bank has to try to collect from the borrower first, and fail.
 
 ## How much the bank can ask for (limits)
 
@@ -168,9 +176,10 @@ table What you do | You get
 - @m1 Split $80,000 __@m1+0.6=yellow evenly__ | ((@m1b=black $26,667))
 - @m2 Take 50% of __@m2+0.8=yellow the first loan__, $100,000 | ((@m2b=black 50,000))
 - (total) @m3 Take 50% of __@m3+0.6 what is still owed__ | ((@m3b $40,000))
+text @pb __@pb2 $20,000__ of the first loan was already paid back
 ```
 
-So what is Anna's share? You might think it's [ti1] a third each. [t0] They do each own a third of the company. [t1] But they didn't promise the same amount, so they don't bear the same amount. [lim] Add up the three limits. It comes to [lm2] $200,000. Now divide each limit by [ti2] that total. [l1] Anna's share is [l1b] 50%. [l2] Bruno's is [l2b] 30%, [l3] and Cleo's is [l3b] 20%. [owe] Then take those shares of [ow2] what's still owed. [o1] Anna bears [o1b] $40,000, [o2] Bruno bears [o2b] $24,000, [o3] and Cleo bears [o3b] $16,000. [trap] The exam's wrong answers often come from [ti3] two mistakes. [m1] One is to split the $80,000 evenly, [m1b] which gives you $26,667. [m2] The other is to use the loan that they started with, [m2b] and get $50,000. But $20,000 of that was already paid back. [m3] It's 50% of what's still owed, [m3b] so it's $40,000.
+So what is Anna's share? You might think it's [ti1] a third each. [t0] They do each own a third of the company. [t1] But they didn't promise the same amount, so they don't bear the same amount. [lim] Add up the three limits. It comes to [lm2] $200,000. Now divide each limit by [ti2] that total. [l1] Anna's share is [l1b] 50%. [l2] Bruno's is [l2b] 30%, [l3] and Cleo's is [l3b] 20%. [owe] Then take those shares of [ow2] what's still owed. [o1] Anna bears [o1b] $40,000, [o2] Bruno bears [o2b] $24,000, [o3] and Cleo bears [o3b] $16,000. [trap] It's easy to make one of [ti3] two mistakes here. [m1] The first is to split the $80,000 evenly, [m1b] which gives you $26,667. [m2] The other is to use the loan that they started with, [m2b] and get $50,000. But [pb] [pb2] $20,000 of that was already paid back. [m3] So it's 50% of what's still owed, [m3b] and that's $40,000.
 
 ## Getting the rest back (back)
 
@@ -218,11 +227,12 @@ image projector 1:1 w=520
 [right]
 big @pj2 The bank had a claim on // Koala Inc.'s __@pj2+0.9 projector__
 list plain
+- @col The projector is __@col2* the collateral__
 - @now Anna pays the bank __@now+0.9* in full__
 - @why So she can collect // __@why2 from the projector__
 ```
 
-Anna also has three rights against Koala, and the names sound alike. So start with one question. [ti1] Has she paid the bank yet? [bef] Koala has defaulted, and she hasn't paid. [ex] Then she can ask a court to make Koala pay its own debt. [exo] That's exoneration. [aft] Once she pays, she has two more. [rb] She can get her money back from Koala, if it has any. [rei] That's reimbursement. [sub] And the last one is [sb2] subrogation, which means that she takes the bank's place. [dif] All three are against Koala. Contribution is the one against [df2] the other owners. [prj] And here's why it helps to take the bank's place. [pj2] Say that the bank had a claim on Koala's projector. [now] Once Anna has paid the bank in full, that claim [nw2] is hers. [why] So if Koala has no cash, she can still collect [why2] from the projector.
+Anna also has three rights against Koala, and the names sound alike. So start with one question. [ti1] Has she paid the bank yet? [bef] Koala has defaulted, and she hasn't paid. [ex] Then she can ask a court to make Koala pay its own debt. [exo] That's exoneration. [aft] Once she pays, she has two more. [rb] She can get her money back from Koala, if it has any. [rei] That's reimbursement. [sub] And the last one is [sb2] subrogation, which means that she takes the bank's place. [dif] All three are against Koala. Contribution is the one against [df2] the other owners. [prj] And here's why it helps to take the bank's place. [pj2] Say that the bank had a claim on Koala's projector. [col] Property that stands behind a debt like that is called [col2] the collateral. [now] Once Anna has paid the bank in full, that claim [nw2] is hers. [why] So if Koala has no cash, she can still collect [why2] from the projector.
 
 ## The bank lets one of them go (release)
 
@@ -273,7 +283,7 @@ list plain
 # The borrower's troubles __@ti1=yellow do not help Anna__
 cards h=240
 - @x1 ![closed-office] It is __@x1b bankrupt__ ;; That is why the // bank wanted Anna
-- @x2 ![student] The borrower // is __@x2b a child__ ;; That excuse is only // for the borrower
+- @x2 ![gamer] The borrower // is __@x2b a child__ ;; That excuse is only // for the borrower
 - @x3 ![worried] It __@x3b lied to Anna__ ;; Unless __@x3c the bank knew__
 --- @good
 # These __@ti2 do help__ her
@@ -293,13 +303,13 @@ text @p6 Anna owes less, // by __@p6+0.4* what the collateral was worth__
 # The bank and Koala Inc. __@ti4 change the loan__
 buckets h=210
 - @up ![anna] Nobody paid her to sign
-  - @up2 The change is __@up2+0.3 material__
+  - @up2 The change is __@up2+0.3 material__: // big enough to matter
   - @up3 She is __@up3+0.2* released completely__
 - @fee ![insurance] A company that signs for a fee
   - @fe2 It is released only if // __@fe2+0.9* its risk is materially bigger__
 ```
 
-What if Anna doesn't want [no1] to pay at all? [al1] To keep it simple, say that she signed alone, [al2] and that Koala still owes $80,000. Which reasons work? [bad] The borrower's own troubles [ti1] don't help her. [x1] Koala is [x1b] bankrupt. But that's the very reason why the bank wanted Anna. [x2] Or say that the borrower was [x2b] a child, too young to be bound by a contract. That excuse is personal, so only the borrower can use it. [x3] And if Koala [x3b] lied to get her to sign, that's between the two of them, unless [x3c] the bank knew. [good] What [ti2] does help is something about the debt, or something that the bank did. [y1] The debt is [y1b] already paid. [y2] The bank [y2b] lied to her, or threatened her. [y3] Or the bank [y3b] let Koala go, and didn't say that it was keeping its rights against her. [pro] Now say that the bank [ti3] gives up its claim on the projector, without asking her. [p30] The projector was worth $30,000. She could've collected from it, [p6] so that much comes off, [p50] and she owes [p5b] $50,000. [chg] And last, the bank and Koala [ti4] change the loan. They raise the interest rate, and add a year. [up] Nobody asks Anna, [up2] and the change is material. That isn't the loan that she signed for. [up3] So she's released completely, because nobody paid her to sign. [fee] A company that signs for a fee has it harder. [fe2] It's released only if the change makes its risk materially bigger.
+What if Anna doesn't want [no1] to pay at all? [al1] To keep it simple, say that she signed alone, [al2] and that Koala still owes $80,000. Which reasons work? [bad] The borrower's own troubles [ti1] don't help her. [x1] Koala is [x1b] bankrupt. But that's the very reason why the bank wanted Anna. [x2] Or say that the borrower was [x2b] a child, too young to be bound by a contract. That excuse is personal, so only the borrower can use it. [x3] And if Koala [x3b] lied to get her to sign, that's between the two of them, unless [x3c] the bank knew. [good] What [ti2] does help is something about the debt, or something that the bank did. [y1] The debt is [y1b] already paid. [y2] The bank [y2b] lied to her, or threatened her. [y3] Or the bank [y3b] let Koala go, and didn't say that it was keeping its rights against her. [pro] Now say that the bank [ti3] gives up its claim on the projector, without asking her. [p30] The projector was worth $30,000. She could've collected from it, [p6] so that much comes off, [p50] and she owes [p5b] $50,000. [chg] And last, the bank and Koala [ti4] change the loan. They raise the interest rate, and add a year. [up] Nobody asks Anna, [up2] and the change is material, which means big enough to matter. That isn't the loan that she signed for. [up3] So she's released completely, because nobody paid her to sign. [fee] A company that signs for a fee has it harder. [fe2] It's released only if the change makes its risk materially bigger.
 
 ## The whole thing on one screen (recap)
 

@@ -1,164 +1,230 @@
 ---
 number: 7.6
 title: Research someone else pays for, // or that you buy
-subtitle: Funded R&D arrangements and acquired in-process R&D under ASC 730 and ASC 805
+subtitle: Who takes the risk, and what exactly did you buy?
 bear: idea
 voice: Wren
 spoken: shine
 ---
 
-## Why the general R&D rule is only half the exam (hook)
+## One drug, two answers (hook)
 
 ```screen
-# Most R&D is expensed, until __@ti1 someone else pays or sells it__
-[left 40]
-image funded-research-lab 1:1 w=480
+# __@ti1 Research that isn't all yours__
+text @h3 The usual rule: research and development (R&D) is __@h3b an expense__
+cards h=250
+- @h1 ![funded-research-lab] __@h1b Somebody else pays__ ;; A client, or investors
+- @h2 ![unfinished-invention] __@h2b You buy it half finished__ ;; A project that somebody // already started
+--- @dr
+# One drug, one price, and __@ti2 two answers__
+[left 38]
+image medicine 1:1 w=450
 [right]
-big @one Three exam twists break // the __@one2* "expense it all"__ habit
-list plain
-- @a1 __@a1a* Contract R&D:__ work performed // strictly for a customer
-- @a2 __@a2a* Funded R&D:__ outside money that // may be a __@a2b=yellow disguised loan__
-- @a3 __@a3a* Acquired IPR&D:__ research bought // in a deal or asset purchase
---- @far
-# Where FAR stops, and __@ti2 BAR digs deeper__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Internal R&D expensed as incurred // unless assets have alternative use
-- @b1 ![lab] BAR
-  - @b2 Tests __@b3* who bears the failure risk__ // and __@b4* how the project was acquired__
+table What Polar Inc. buys | The $1,200,000 drug project
+- @d1 The whole company | __@d1b* An asset__
+- @d2 Only the rights to the drug | __@d2b=yellow* An expense, today__
 ```
 
-If you remember one rule about research and development under ASC 730, it's probably "expense it as incurred." That handles your own lab work, yet BAR loves the two edge cases where that reflex fails. [ti1] What happens when an outside party funds your lab, or when you buy someone else's half-finished research? [one] Three exam twists break the [one2] "expense it all" habit. [a1] First, [a1a] contract R&D you run strictly for a customer is not your R&D expense at all. [a2] Second, [a2a] funded R&D looks like outside funding, yet if you have to pay the money back regardless of success, it's a [a2b] disguised loan. [a3] Third, [a3a] acquired in-process R&D, or {IPR&D|I P R and D}, can sit on your balance sheet as an indefinite-lived asset, depending on how you bought it. [far] In FAR, [f1] [f2] you learn the baseline rule for internal R&D. [b1] In [ti2] BAR, [b2] the exam tests [b3] who carries the failure risk and [b4] which deal structure brought the research onto your books. [title] In this video, we'll separate [own] your own R&D from contract work at Bear Co., trace [funded] who bears the financial risk in funded R&D, spot [presume] the four triggers that presume repayment, compare [business] IPR&D in a business combination versus [asset] an asset acquisition.
+A company does research and development, and it's an expense. That's [h3] [h3b] the usual rule. But what if [ti1] the research isn't all yours? [h1] Maybe [h1b] somebody else pays for it. [h2] Or maybe [h2b] you buy a project that's only half finished. [dr] Here's how strange it can get. Polar Inc. wants a new drug that isn't ready yet, and it's worth $1.2 million. [d1] If Polar buys the whole company, the project is [d1b] an asset. [d2] If it only buys the rights to the drug, for the same price, it's [d2b] an expense, today. So that's [ti2] two answers. [title] In this video, we'll start with [job] work for a client, and then [loan] money from investors. We'll see [signs] when that money is really a loan. Then Polar will [buy] buy the company, and we'll follow [after] what happens to the project. And at the end, it will [rights] buy only the rights, [crate] and then a whole crate of things at one price.
 
-## Own R&D versus contract R&D (own)
+## Work that you do for a client (job)
 
 ```screen
-# Bear Co.'s lab runs __@ti1 three projects__ at once
-table Bear Co. lab spending | Project | Amount | Classification
-- @p1 Project Alpha | Own device | $375,000 | __@c1* R&D expense__
-- @p2 Project Beta | Own device | $250,000 | __@c2* R&D expense__
-- @p3 Client contract | Built for customer | $155,000 | __@c3=yellow* Cost of contract services__
-- (total) @p4 __@p4a=arrow Total R&D expense__ | | ((@tot $625,000)) | Alpha + Beta only
---- @why
-# Why customer-paid lab work leaves __@ti2 R&D expense__
-[left 40]
+# One lab, __@ti1 three projects__
+table Bear Co.'s lab, Year 2 | Cost | Whose project?
+- @p1 A new tent | __@p1b $375,000__ | @p1c __@p1d Its own__
+- @p2 A new lamp | __@p2b 250,000__ | @p2c __@p2d Its own__
+- @p3 A test for a client | __@p3b 155,000__ | @p3c __@p3d=yellow The client's__
+--- @sp
+# Only its own projects are __@ti2* R&D expense__
+stack max=780 What the lab spent: __@s0 $780,000__
+- @s1 green 625 __@s1b* $625,000__ ;; R&D expense
+- @s2 dark 155 __@s2b=yellow $155,000__ ;; The client's
+--- @cl
+# The client's work is __@ti3 a job that Bear Co. sells__
+[left 38]
 image contract 1:1 w=450
 [right]
-big @w1 Follow the customer contract, not the lab coat
+table The client's contract | Amount
+- @c1 Revenue, a fixed price | __@c1b $200,000__
+- @c2 Cost of contract services | __@c2b (155,000)__
+- (total) @c3 Profit | __@c3b $45,000__
+```
+
+Bear Co. has a laboratory, and this year, it works on [ti1] three projects. [p1] It spends [p1b] $375,000 on a new tent, [p1c] and that's [p1d] its own project. [p2] It spends [p2b] $250,000 on a new lamp, [p2c] and that's [p2d] its own, too. [p3] And it spends [p3b] $155,000 on tests for a client. [p3c] The client pays for the work, and it owns the results, so that project is [p3d] the client's. [sp] The lab spent [s0] $780,000, and it was the same people in white coats the whole time. But [ti2] only Bear's own projects are R&D expense. [s1] That's the tent and the lamp, [s1b] $625,000. [s2] The other [s2b] $155,000 is not. So what is it? [cl] It's [ti3] a job that Bear sells, like a plumber who fixes your sink. [c1] The client pays a fixed price of [c1b] $200,000, and that's revenue. [c2] The [c2b] $155,000 is the cost of that job, and it's called cost of contract services. [c3] So Bear makes [c3b] $45,000.
+
+## Money from investors (loan)
+
+```screen
+# Investors pay for __@ti1 a new glue__
+[left 38]
+image canoe-repair 1:1 w=450
+[right]
 list plain
-- @w2 Bear Co. earns __@w2a* service revenue__ // under ASC 606 as it works
-- @w3 The $155,000 is matched as // __@w3a* cost of contract services__
-- @w4 Calling it R&D expense // __@w4a=yellow overstates R&D__ by $155,000
+- @g1 Bear Co. gets __@g1b $500,000__ // from investors
+- @g2 It has to __@g2b develop a new glue__
+- @g3 If the glue works, // __@g3b they share in the money__
+- @g4 Is it __@g4b revenue__, or __@g4c a loan__?
+--- @qu
+# If it fails, __@ti2* does Bear Co. still pay them back__?
+cards h=230
+- @y1 ![loan] __@y1b Yes: it is a loan__ ;; Bear Co. takes the risk
+- @n1 ![handshake] __@n1b No: it is a job for them__ ;; The investors take the risk
+--- @en
+# So what does Bear Co. __@ti3 write down__?
+table | It is a loan | It is a job for them
+- @r1 __@r1a The $500,000__ | @r1b __@r1c* A liability__ | @r1d __@r1e* Paid for a service__
+- @r2 __@r2a The cost of the glue__ | @r2b __@r2c* R&D expense__ | @r2d __@r2e* Cost of that service__
 ```
 
-Start with the cleanest separation. Bear Co. runs three projects inside the same lab this year. [ti1] [p1] Project Alpha spends $375,000 developing Bear's next-generation cooler: that's Bear's [c1] R&D expense. [p2] Project Beta spends $250,000 on a new insulation foam: also Bear's [c2] R&D expense. [p3] The third project spends $155,000 testing a prototype under a paid contract for an outside client. That $155,000 is not R&D expense on Bear's income statement; it's [c3] cost of contract services. [p4] [p4a] Bear Co. reports total R&D expense of [tot] $625,000, Alpha plus Beta only. [why] [w1] Why? Follow the contract, not the lab coat. [w2] Because Bear Co. performs work for a customer and records [w2a] revenue under ASC 606, [w3] the matching costs belong in [w3a] cost of contract services, leaving [ti2] R&D expense clean. [w4] Lump that $155,000 into R&D and you [w4a] overstate R&D expense.
+Now let's say that the money comes from investors. [g1] They give Bear [g1b] $500,000, [g2] and Bear has to develop [ti1] [g2b] a new glue. [g3] If the glue works, [g3b] they get a share of the money that it makes. [g4] So is that $500,000 [g4b] revenue, or is it [g4c] a loan? If Bear calls it revenue, it might have to give back money that it said it earned. [qu] There's one question that decides it. If the glue fails, [ti2] does Bear still have to pay them back? [y1] If the answer's yes, then Bear takes the risk. [y1b] It's a loan, whatever the contract calls it. [n1] If the answer's no, the investors take the risk, and they could lose everything. Then [n1b] Bear is doing a job for them. [en] So [ti3] what does Bear write down? [r1] Take [r1a] the $500,000. [r1b] If it's a loan, it's [r1c] a liability. [r1d] If it's a job, it's [r1e] payment for a service. [r2] And take [r2a] the cost of the glue. [r2b] With a loan, it's Bear's own [r2c] R&D expense. [r2d] With a job, it's [r2e] the cost of that service, as it was for the client.
 
-## Who bears the failure risk? (funded)
-
-```screen
-# Funded R&D turns on __@ti1 one single question__
-flow
-- @q1 Must the company repay the funding // even if the research fails? ;; Look at substance, not just the contract label | No > __@n1* Contract R&D__ (revenue & cost of services)
-- (end) @q2 __@q2a* Borrowing + own R&D__ (record a liability; expense R&D as incurred)
---- @polar
-# Polar Inc. runs __@ti2 two funded projects__ side by side
-buckets h=190
-- @g1 ![bank] __@g1a* Project Gamma__ (Polar bears risk)
-  - @g2 Receives $350,000 from investors; // __@g2a=yellow must repay__ even if it fails
-  - @g3 Records __@g3a* $350,000 liability__ // (not revenue)
-  - @g4 Expenses full __@g4a* $500,000 R&D__
-- @d1 ![handshake] __@d1a* Project Delta__ (Funders bear risk)
-  - @d2 Repayment depends __@d2a* solely__ // on commercial success
-  - @d3 Funders eat the loss // if the prototype fails
-  - @d4 Accounted for as // __@d4a* contract services__
-```
-
-Now turn to funded R&D, where outside investors hand a company cash to run a specific project. [ti1] Under ASC 730, one question decides the entire accounting treatment: [q1] is there a genuine transfer of financial risk to the funders? Ask it bluntly: must the company repay the funding even if the research fails? If the answer is no, the funders truly bear the risk of failure, and you have [n1] a contract to perform R&D for others. If the answer is yes, the company bears the risk, so [q2] [q2a] the funding is a loan, and the lab work is the company's own R&D. [polar] Watch Polar Inc. run [ti2] two funded projects. [g1] On [g1a] Project Gamma, Polar receives $350,000 and spends $500,000, [g2] but the agreement requires Polar to [g2a] repay the investors whether the product works or not. [g3] Polar debits cash and credits a [g3a] $350,000 liability, never revenue, [g4] and expenses all [g4a] $500,000 as its own R&D expense. [d1] On [d1a] Project Delta, [d2] repayment depends [d2a] solely on commercial success. [d3] If Delta flops, the investors lose their money. [d4] Risk genuinely transferred, so Polar accounts for Delta as [d4a] contract services.
-
-## Four triggers that presume repayment (presume)
+## When the contract says no (signs)
 
 ```screen
-# Even without a written promise, __@ti1 repayment is presumed__ if...
-[left 64]
+# Four signs that it is __@ti1 a loan anyway__
 list numbers
-- @t1 Intention to repay ;; Management plans to pay back regardless of outcome
-- @t2 Severe economic penalty ;; Failing to repay forfeits __@t2a=yellow essential IP or assets__
-- @t3 Related-party funding ;; Funder is a __@t3a=yellow related party__ (such as a CEO's partnership)
-- @t4 Essentially complete ;; Research is __@t4a=yellow already nearly done__ when funding arrives
+- @t1 It __@t1b says it will pay__ them back, whatever happens
+- @t2 It would suffer __@t2b a severe economic penalty__ if it didn't
+- @t3 The investors are __@t3b a related party__
+- @t4 The project is __@t4b essentially complete__ already
+--- @ce
+# Who is behind __@ti2 the investors__?
+[left 38]
+image boss 1:1 w=450
 [right]
-image loan 1:1 w=420
---- @cases
-# Two exam traps that look like risk transfer, __@ti2 yet fail__
-buckets h=190
-- @b1 ![handover] __@b1a* Bear Co. ($500,000)__
-  - @b2 Funded by a partnership // controlled by Bear's __@b2a=yellow CEO__
-  - @b3 Related-party trigger fires: // __@b3a* record a $500k liability__
-- @k1 ![award-clock] __@k1a* Kodiak ($800,000)__
-  - @k2 Prototype is already // __@k2a=yellow essentially complete__
-  - @k3 Almost no research risk left: // __@k3a* record an $800k liability__
-```
-
-Here's where BAR tests judgment. A clever contract might skip an explicit repayment clause, yet the substance still says the company will pay the funders back. [ti1] ASC 730 lists four conditions where repayment is presumed, forcing liability accounting unless clear evidence proves otherwise. [t1] First, the company indicates an intention to repay regardless of results. [t2] Second, refusing to repay triggers a severe economic penalty, such as surrendering [t2a] core patents or vital equipment. [t3] Third, the funding party is a [t3a] related party. [t4] Fourth, the research is [t4a] essentially complete when the funding contract is signed, leaving almost no research risk to transfer. [cases] Look at [ti2] two classic exam cases. [b1] [b1a] Bear Co. takes $500,000 from a limited partnership [b2] controlled by Bear's [b2a] CEO, with repayment tied to success on paper. [b3] Because it's a related party, repayment is presumed: Bear records a [b3a] $500,000 liability and expenses its own R&D. [k1] [k1a] Kodiak Partners takes $800,000 for a device whose prototype is already [k2] [k2a] essentially complete. [k3] Because virtually no development risk remains, Kodiak also records an [k3a] $800,000 liability.
-
-## Acquired IPR&D in a business combination (business)
-
-```screen
-# Polar Inc. buys Kodiak Biotech for __@ti1 $8,000,000__ (ASC 805)
-[left 70]
-bridge h=440 $M
-- @b1 (start) Purchase price | 8.0
-- @b2 gray Other net assets (FV) | -5.3
-- @b3 green Acquired IPR&D (FV) | -1.2
-- @b4 (total) Goodwill | 1.5
-text @b5 Acquired IPR&D is capitalized at __@b5a* fair value__ as an __@b5b* indefinite-lived intangible__
+list plain
+- @e1 The contract: pay it back // __@e1b only if the glue works__
+- @e2 The investors: a partnership that // Bear Co.'s __@e2b=yellow chief executive controls__
+- @e3 So Bear Co. is __@e3b* presumed to repay__
+--- @jo
+# So it is __@ti3 a liability__, not revenue
+[left 30]
+image ledger 1:1 w=400
 [right]
-image patent-seal-vault 1:1 w=380
---- @after
-# What happens to that __@ti2 $1,200,000 IPR&D__ next?
-cards h=190
-- @s1 ![checklist] __@s1+0.2* While in progress__ ;; Keep at $1.2M; test // __@s1a* annually for impairment__
-- @s2 ![factory] __@s2+0.2* Approved (10-yr life)__ ;; Reclassify to finite life; // amortize __@s2a* $120,000/yr__
-- @s3 ![torn-report] __@s3+0.2* Abandoned__ ;; Write off entire // __@s3a=yellow $1,200,000 loss__
-note @c1 Ongoing costs to finish the project ;; Always __@c1a=yellow* expensed as R&D as incurred__ (never added to the $1.2M!)
+journal Bear Co.
+- @j1 Dr Cash | __@j1b 500,000__
+- @j2 Cr Funding liability | __@j2b* 500,000__
+- @j3 Dr Research and development | __@j3b 420,000__
+- @j4 Cr Cash | __@j4b 420,000__
 ```
 
-Now switch to buying research from someone else. The rule splits cleanly depending on whether you acquire a whole business under ASC 805 or buy standalone assets. Start with a business combination. [ti1] Polar Inc. acquires Kodiak Biotech for $8,000,000. [b1] Start from the $8.0 million purchase price. [b2] Other identifiable net assets at fair value account for $5.3 million. [b3] Kodiak also has an active drug candidate in clinical trials with a fair value of $1.2 million. Even if that drug has no alternative future use, ASC 805 requires Polar to capitalize acquired {IPR&D|I P R and D} at [b5] [b5a] fair value as an [b5b] indefinite-lived intangible asset. [b4] The remaining $1.5 million is goodwill. [after] Now track what happens to that [ti2] $1,200,000 asset afterward. [s1] While the research continues, Polar does not amortize it; Polar tests it [s1a] annually for impairment, or sooner if bad news hits. [s2] Once regulators approve the drug for a 10-year commercial life, Polar reclassifies it to a finite-lived intangible and amortizes [s2a] $120,000 a year. [s3] If the project fails and Polar abandons it, Polar writes off the full [s3a] $1,200,000 immediately. [c1] Watch one huge trap: any extra costs Polar spends after the acquisition to finish the drug are [c1a] expensed as R&D as incurred, never added to the $1.2 million asset.
+Here's the hard part. Sometimes the contract says no, and it's [ti1] a loan anyway. There are four signs to look for. [t1] One, the company [t1b] says that it's going to pay the investors back, whatever happens. [t2] Two, if it didn't pay, it would suffer [t2b] a severe economic penalty, so it would surely choose to pay. [t3] Three, the investors are [t3b] a related party. [t4] And four, when they sign, the project is [t4b] essentially complete. If the work is nearly done, there isn't much risk left to take. [ce] So look again at the glue, and ask who's behind [ti2] the investors. [e1] The contract says that Bear pays them back [e1b] only if the glue works. [e2] But the investors are a partnership, and Bear's own [e2b] chief executive controls it. That's the third sign. Would Bear really let its own boss lose the money? [e3] The rules say probably not, so Bear is [e3b] presumed to repay, unless there's strong evidence that it won't. [jo] So [ti3] it's a liability. [j1] Bear gets [j1b] $500,000 in cash, [j2] and owes [j2b] $500,000. [j3] Then it spends [j3b] $420,000 on the glue this year, and that's its own R&D expense, [j4] [j4b] paid in cash.
 
-## IPR&D in an asset acquisition (asset)
+## Buy the whole company (buy)
 
 ```screen
-# Buying IPR&D as an __@ti1 asset purchase__ flips the rule
-table How you bought the IPR&D | No alternative future use | Has alternative future use
-- @r1 Business combination (ASC 805) | __@a1* Capitalize at FV__ // (indefinite-lived) | __@a2* Capitalize at FV__ // (indefinite-lived)
-- @r2 Asset acquisition (ASC 730) | __@a3=yellow* Expense immediately__ // as R&D | __@a4* Capitalize & amortize__ // over useful life
---- @grizzly
-# Two asset purchases, __@ti2 two opposite entries__
-buckets h=190
-- @x1 ![lab] __@x1a* No alternative use ($1.2M)__
-  - @x2 Single-purpose drug formula // bought outside a business deal
-  - @x3 Dr R&D expense __@x3a=yellow $1,200,000__
-- @y1 ![factory-machine] __@y1a* Alternative use: Grizzly ($200k)__
-  - @y2 Base compound usable across // __@y2a* four future product lines__
-  - @y3 Capitalize $200,000; amortize // __@y3a* $50,000/yr__ over 4 years
+# Polar Inc. buys __@ti1 Kodiak Biotech__
+[left 38]
+image company-handover-deal 1:1 w=450
+[right]
+list plain
+- @b1 It pays __@b1b $8,000,000__ in cash
+- @b2 It gets a whole business: // __@b2b people, labs, and customers__
+- @b3 And a drug that is still being tested ;; __@b3b* In-process R&D__
+--- @pa
+# The project goes on the books __@ti2* at fair value__
+bridge h=440 $
+- @v1 (start) Price | 8000000
+- @v2 gray Other net assets | -5300000
+- @v3 green In-process R&D | -1200000
+- @v4 (total) Goodwill | 1500000
+text Leave the project out, and it hides in __@v5=yellow the goodwill__
 ```
 
-Now contrast that with an [ti1] asset acquisition, where you buy a bundle of patents or compounds that does not meet the definition of a business. Here ASC 730 controls, and alternative future use decides everything. [r1] In a business combination, acquired {IPR&D|I P R and D} is always [a1] [a2] capitalized at fair value, whether or not it has another use. [r2] In an asset acquisition, if the acquired research has no alternative future use, you [a3] expense the entire purchase price immediately as R&D. Only if it has alternative future use do you [a4] capitalize and amortize it. [grizzly] See [ti2] both sides in action. [x1] [x1a] Suppose Polar bought Kodiak's $1.2 million single-purpose drug formula [x2] as a standalone asset purchase rather than buying the whole company. [x3] With no alternative future use, Polar expenses all [x3a] $1,200,000 as R&D on day one. [y1] Contrast that with [y1a] Grizzly Industries paying $200,000 for a chemical compound [y2] usable across [y2a] four future product lines over four years. [y3] Because it has alternative future use, Grizzly capitalizes $200,000 and amortizes [y3a] $50,000 a year into R&D expense.
+Now Polar goes shopping. It buys [ti1] Kodiak Biotech, a small drug company. [b1] It pays [b1b] $8 million, [b2] and it gets a whole business, with [b2b] people, labs, and customers. [b3] It also gets a drug that's still being tested. A project like that, started but not finished, is called [b3b] in-process R&D. [pa] When you buy a business, you put everything that you got on the books, and that includes the project, [ti2] at fair value. [v1] So start with the price, $8 million. [v2] The other assets, less the debts, are worth $5.3 million. [v3] The drug project is worth $1.2 million, and it's an asset, even if it can't be used for anything else. [v4] What's left is goodwill, $1.5 million. If Polar had left the project out, it would just be hiding in [v5] the goodwill.
 
-## The whole thing on one screen (recap)
+## What happens to the project (after)
 
 ```screen
-# Funded R&D and acquired IPR&D
+# While the tests __@ti1 are still going on__
+[left 34]
+image unfinished-invention 1:1 w=420
+[right]
+list plain
+- @w1 Amortize it? ;; __@w1b No, its life is indefinite__
+- @w2 Test it for impairment? ;; __@w2b Every year, or sooner after bad news__
+- @w3 Spend $400,000 more to finish it? ;; __@w3b=yellow That is R&D expense__, not part of the asset
+--- @fi
+# Then it ends __@ti2 in one of two ways__
+cards h=230
+- @x1 ![approval-seal] __@x1b The drug is approved__ ;; __@x1c $1,200,000 ÷ 10 years__ // = __@x1d* $120,000 a year__
+- @x2 ![worthless] __@x2b The project is abandoned__ ;; Write off __@x2c=yellow* all $1,200,000__
+--- @ba
+# And if there is __@ti3 bad news on the way__?
+stack max=1200 On the books: __@z1 $1,200,000__
+- @z0 gray 1200 In-process R&D
+stack @z2 max=1200 After the delay
+- @z3 green 900 __@z3b $900,000__ ;; Fair value
+- @z4 dark 300 __@z4b=yellow $300,000__ ;; Loss
+text @z5 One step: compare it with __@z5b* fair value__
+```
+
+So Polar has a $1.2 million asset that isn't finished. What happens next? [ti1] While the tests are going on, [w1] Polar doesn't amortize it, because [w1b] its life is indefinite. Nobody knows when it will be ready. [w2] But it tests the asset for impairment [w2b] every year, or sooner if there's bad news. [w3] And what if Polar spends another $400,000 to finish the drug? You might want to add that to the asset. [w3b] But no, that's Polar's own research, so it's R&D expense. [fi] Then the project ends [ti2] in one of two ways. [x1] If [x1b] the drug is approved, it now has a life. Say that's [x1c] 10 years. So Polar amortizes [x1d] $120,000 a year. [x2] If [x2b] the project is abandoned, Polar writes off [x2c] all of it, $1.2 million. [ba] And there can be [ti3] bad news on the way. [z0] The project is on the books at [z1] $1.2 million. [z2] Then the tests are delayed, [z3] and now it's only worth [z3b] $900,000. [z4] So there's a loss of [z4b] $300,000. [z5] It's only one step. You compare it with [z5b] fair value, and you don't look at undiscounted cash flows at all.
+
+## Buy only the rights (rights)
+
+```screen
+# Now Polar Inc. buys __@ti1 only the rights__
+[left 38]
+image patent-seal-vault 1:1 w=450
+[right]
+list plain
+- @a1 The same drug, for __@a1b $1,200,000__
+- @a2 No people, no labs: // it is __@a2b not a business__
+- @a3 The drug has __@a3b no other use__
+- @a4 R&D expense today: __@a4b=yellow* $1,200,000__
+- @a5 As if it had __@a5b done the work itself__
+--- @fk
+# Two questions __@ti2 about a project you buy__
+fork branch=940
+- @q1 Did you buy a business? | @y1 Yes > __@y1b An asset, at fair value__
+- @q2 Can you use it for something else? | @y2 Yes > __@y2b An asset, amortized__
+- (end) @qe __@qe1=yellow* An expense, today__
+```
+
+Now go back, and say that Polar didn't buy the company. It buys [ti1] only the rights. [a1] It's the same drug, for [a1b] $1.2 million. [a2] But this time, there are no people and no labs, so Polar has [a2b] not bought a business. It's called an asset acquisition. [a3] And the drug has [a3b] no other use. [a4] So the whole [a4b] $1.2 million is R&D expense, on the day that Polar buys it. [a5] It's as if Polar had [a5b] done that work itself, in its own lab. [fk] So there are [ti2] two questions about a project that you buy. [q1] First, did you buy a business? [y1] If you did, it's [y1b] an asset, at fair value, whatever its use. If you didn't, [q2] ask if you can use the project for something else. [y2] If you can, it's [y2b] an asset, and you amortize it. And if you can't, [qe] it's [qe1] an expense, today.
+
+## One price for a whole crate (crate)
+
+```screen
+# A crate of things, for __@ti1 one price__
+[left 38]
+image lab-bundle-price 1:1 w=450
+[right]
+table What Polar Inc. paid | Amount
+- @k1 The price | __@k1b $2,900,000__
+- @k2 Legal fees | __@k2b 100,000__
+- (total) @k3 Cost of the crate | __@k3b* $3,000,000__
+--- @sh
+# Split the cost by __@ti2* fair value__
+table In the crate | Fair value | × 120% | Then
+- @m1 Equipment | __@m1b $750,000__ | @m1c __@m1c+0.3 $900,000__ | @m1e Asset
+- @m2 A patent | __@m2b 500,000__ | @m2c __@m2c+0.3 600,000__ | @m2e Asset
+- @m3 A research project | __@m3b 1,250,000__ | @m3c __@m3c+0.3 1,500,000__ | @m3e __@m3f=yellow* Expense__
+- (total) @m4 Total | __@m4b $2,500,000__ | @m4c $3,000,000 |
+list plain
+- @m6 $3,000,000 ÷ $2,500,000 = __@m6b 120%__
+- @m5 No business, so __@m5b no goodwill__
+```
+
+One last case. Polar buys a crate of things from a lab, for [ti1] one price. [k1] It pays [k1b] $2.9 million, [k2] plus [k2b] $100,000 of legal fees. [k3] It isn't a business, so the fees go into the cost, and that makes [k3b] $3 million. [sh] Now split that cost by [ti2] fair value. [m1] The equipment is worth [m1b] $750,000, [m2] a patent is worth [m2b] $500,000, [m3] and a research project is worth [m3b] $1,250,000. [m4] Together, that's [m4b] $2.5 million. [m6] But Polar paid [m4c] $3 million, which is [m6b] 120% of that. So each one gets 120% of its fair value. [m1c] The equipment gets $900,000, [m1e] and it's an asset. [m2c] The patent gets $600,000, [m2e] and it's an asset, too. [m3c] And the research project gets $1.5 million. It has no other use, [m3e] so that part is [m3f] an expense today. [m5] And since it's not a business, there's [m5b] no goodwill, even though Polar paid extra.
+
+## Who takes the risk, and what did you buy? (recap)
+
+```screen
+# Two questions: __@ti1 whose risk__, and __@ti2 what did you buy__?
 recap
-- @r1 :file-text: Contract R&D | Customer work is __@r1a* cost of services__, not R&D
-- @r2 :landmark: Funded R&D | Repay on failure = __@r2a* loan liability__ + own R&D
-- @r3 :alert-triangle: Repayment presumed | Intent, __@r3a* severe penalty__, related party, or nearly done
-- @r4 :briefcase: Business combo | Capitalize IPR&D at __@r4a* fair value__ (indefinite-lived)
-- @r5 :flask-conical: Asset purchase | Expense unless it has __@r5a* alternative future use__
-- @r6 :refresh-cw: Costs to finish | Post-deal R&D is __@r6a* always expensed__ as incurred
+- @r1 :handshake: Work for a client | @r1b __@r1b+0.3* Cost of services__
+- @r2 :landmark: Investors you must repay | @r2b __@r2b+0.3* A liability__, and your own R&D
+- @r3 :users: One of the four signs | @r3b __@r3b+0.3* Presumed to repay__
+- @r4 :building-2: Bought with a business | @r4b __@r4b+0.3* An asset__, at fair value
+- @r5 :pill: Bought alone, no other use | @r5b __@r5b+0.3=yellow* An expense, today__
+- @r6 :flask-conical: The cost to finish it | @r6b __@r6b+0.3=yellow* Always an expense__
 ```
 
-Here's the whole map on one screen. [r1] Lab work performed strictly for a customer belongs in [r1a] cost of contract services, not R&D expense. [r2] In funded R&D, ask who bears failure risk: if you must repay even if the project fails, record a [r2a] loan liability and expense your R&D. [r3] Repayment is presumed for intention to repay, a [r3a] severe economic penalty, a related-party funder, or research that's essentially complete. [r4] In a business combination under ASC 805, capitalize acquired {IPR&D|I P R and D} at [r4a] fair value as an indefinite-lived intangible, then amortize on approval or write off on abandonment. [r5] In an asset acquisition, expense it at once unless it has [r5a] alternative future use. [r6] And post-acquisition spending to finish the project is [r6a] always expensed as incurred.
+So you have two questions. [ti1] Whose risk is it, [ti2] and what did you buy? [r1] If you do the work for a client, [r1b] it's a cost of services. [r2] If investors pay, and you must pay them back, [r2b] it's a liability, and the research is your own. [r3] If you see one of the four signs, [r3b] you're presumed to repay. [r4] If a project comes with a business, [r4b] it's an asset, at fair value. [r5] If you buy it alone, and it has no other use, [r5b] it's an expense, today. [r6] And what you spend to finish it [r6b] is always an expense.
 
 ## Where to go next (outro)
 
-[links] Whenever a BAR question hands you a research project, ask two questions before touching the journal: who bears the risk of failure, and did the company buy a whole business or a standalone asset? [next] Next, we move into Unit 8 on revenue recognition and stock compensation, starting with multi-element revenue contracts. [date] Keep a calculator nearby.
+[links] So when a project isn't all yours, ask who loses the money if it fails, and then ask if you bought a whole business. [next] Next, we leave research, and we get to revenue. We'll open one contract with a customer, and read it line by line.

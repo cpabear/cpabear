@@ -70,6 +70,13 @@ stack max=40000 Withdrawn and taxed: $40,000
 
 A nonqualified withdrawal is taxed under those ordering rules, not pro rata. Until the owner has withdrawn every dollar of contributions and conversions, nothing is included in income; after that, earnings are ordinary income and, before 59½ and without an exception, also bear the 10% additional tax.
 
+> **Example:** Taylor, age 50, has a Roth IRA worth \$27,000, of which \$20,000 is contributions and \$7,000 is earnings. Taylor withdraws \$22,000 to repair a roof.
+>
+> - **From the Roth IRA:** the first \$20,000 is Taylor's own contributions, so it is free of tax. The last \$2,000 is earnings: **\$2,000** of ordinary income and \$200 of additional tax.
+> - **The same \$22,000 from a traditional IRA with no basis:** all **\$22,000** is ordinary income, and the additional tax is \$2,200.
+
+This access to contributions is one reason a client who may need the money early leans toward a Roth IRA.
+
 <MultipleChoice id="MCQ-TCP-00176">
 
 Kim, age 45, opened her first Roth IRA in 2018 and has contributed \$30,000 to it in all, with no conversions or rollovers. In 2026, when the account is worth \$40,000, Kim withdraws \$36,000 to buy a car. What amount of the withdrawal is included in Kim's gross income, and what amount of 10% additional tax is due, respectively?
@@ -224,6 +231,37 @@ small The $35,000 is also under the $50,000 cap.
 
 </MultipleChoice>
 
+#### One-Person 401(k) Plans {/* #one-person-401k-plans */}
+
+An owner whose business has no employees, other than perhaps a spouse, can set up a **one-person 401(k)**, often called a solo 401(k). It follows the ordinary 401(k) rules, but the owner fills both roles. As the employee, the owner defers salary, up to \$24,500 for 2026, plus a catch-up of \$8,000 from age 50 or \$11,250 at ages 60 through 63. As the employer, the business adds up to 25% of the owner's pay. An overall limit, \$72,000 for 2026, caps the deferrals and the employer's contributions together, and the catch-up does not count toward it.
+
+Only pay counts. When the business is an S corporation, the 25% applies to the W-2 wages it pays the owner, never to the owner's distributions or share of the profit. So an owner who keeps the salary low to save payroll tax also shrinks what the company can contribute.
+
+> **Example:** Kai, age 55, is the only worker in his S corporation, which pays him a \$100,000 salary and a \$60,000 distribution in 2026.
+>
+> | Contribution | Solo 401(k) | SEP |
+> |---|---:|---:|
+> | Kai's deferral | \$24,500 | \$0 |
+> | Kai's catch-up | 8,000 | 0 |
+> | The company, 25% × \$100,000 | 25,000 | 25,000 |
+> | **Total** | **\$57,500** | **\$25,000** |
+>
+> The \$60,000 distribution adds nothing to either plan. Leaving out the catch-up, the solo 401(k) holds \$49,500, well under the \$72,000 limit.
+
+```drawing
+id: FIG-TCP-01162
+# A solo 401(k) takes more than twice what a SEP does
+text: What can go in for Kai, who is 55 and earns $100,000 in 2026. In a solo 401(k), Kai defers $24,500 and a catch-up of $8,000, and the company adds $25,000, for $57,500 in all. In a SEP, only the company's $25,000 goes in.
+stack max=57500 Solo 401(k): $57,500
+- green 24500 $24,500 ;; Kai's deferral
+- green 8000 $8,000 ;; Catch-up
+- gray 25000 $25,000 ;; The company
+stack max=57500 SEP: $25,000
+- gray 25000 $25,000 ;; The company
+```
+
+Beginning in 2026, a catch-up must go in as a **Roth** contribution, with no deduction, if the employee's wages from that employer were more than \$150,000 in the year before (an indexed amount). The rule applies to every 401(k) plan, not only to a one-person plan.
+
 #### Rollovers and Mandatory Withholding {/* #rollovers-and-mandatory-withholding */}
 
 <Picture name="lastday" />
@@ -232,7 +270,7 @@ When an employee leaves a job, the 401(k) balance can stay in the plan, move to 
 
 One exception to the additional tax belongs to employer plans alone. An employee who leaves the job in or after the year he or she turns 55 owes no additional tax on distributions from that employer's plan. IRAs have no such exception, so a 56-year-old retiree who will need money soon may do better to leave it in the 401(k) than to roll it to an IRA first.
 
-> **Example:** Kodiak Corp.'s plan pays Robin, age 50, a \$50,000 distribution of her pretax balance and withholds \$10,000. Within 60 days Robin deposits the \$40,000 she received in an IRA but does not replace the \$10,000. The \$10,000 is ordinary income and bears a \$1,000 additional tax, and the \$10,000 withheld counts as a payment of her tax for the year.
+> **Example:** Kodiak Corp.'s plan pays Robin, age 50, a \$50,000 distribution of her pretax balance and withholds \$10,000. Within 60 days Robin deposits the \$40,000 she received in an IRA but does not replace the \$10,000. The \$10,000 is ordinary income and bears a \$1,000 additional tax, and the \$10,000 withheld counts as a payment of her tax for the year. Had Robin added \$10,000 of her savings and deposited the full \$50,000, nothing would be taxed, and she would get the \$10,000 back through her tax return.
 
 <MultipleChoice id="MCQ-TCP-00181">
 
@@ -264,6 +302,36 @@ stack max=100000 Put in an IRA within 60 days: $90,000
 
 </MultipleChoice>
 
+#### One IRA Rollover a Year {/* #one-ira-rollover-a-year */}
+
+Money can move from one IRA to another in two ways. In a **trustee-to-trustee transfer**, the first IRA's trustee sends it straight to the second, the owner never holds it, and there is no limit on how often that happens. In a **60-day rollover**, the owner takes the money out and puts it back in an IRA within 60 days. An individual may do that only **once in any 12-month period**, counting all of his or her IRAs together, traditional, Roth, SEP, and SIMPLE alike. The 12 months run from the day the first distribution is received, not from January 1.
+
+A second rollover inside the 12 months fails, whichever IRA it comes from. The distribution is taxed as if it had been kept, with the 10% additional tax for an owner under 59½, and the money put into the other IRA is a regular contribution, so whatever exceeds the year's contribution limit is an excess contribution that bears a 6% excise tax for each year it stays there.
+
+The limit covers only IRA-to-IRA rollovers that pass through the owner's hands. A rollover from an employer's plan to an IRA does not count, and neither does a conversion to a Roth IRA.
+
+> **Example:** On March 10, 2026, Taylor, age 48, takes \$15,000 out of one traditional IRA and deposits it in another on April 20. That rollover is tax-free. On November 5, 2026, she takes \$20,000 out of a third traditional IRA and deposits it in a fourth two weeks later. Fewer than 12 months have passed since March 10, so the \$20,000 is ordinary income and bears a \$2,000 additional tax, if none of the IRAs holds any basis. A trustee-to-trustee transfer in November would have cost nothing.
+
+#### Exceptions to the 10% Additional Tax {/* #exceptions-to-the-10-additional-tax */}
+
+The 10% additional tax is meant to keep retirement money in place until age 59½, and the law lifts it where the need for the money is plain. An exception removes only the additional tax. The distribution itself is still ordinary income. And some exceptions belong to one kind of account alone, which is easy to overlook when a client is about to move money from one to the other. SEP and SIMPLE IRAs count as IRAs here.
+
+| Reason for the distribution | Employer plan | IRA |
+|---|---|---|
+| The owner has died or is disabled | Yes | Yes |
+| Medical expenses above 7.5% of AGI, even for someone who does not itemize | Yes | Yes |
+| Substantially equal periodic payments | Yes | Yes |
+| Birth or adoption of a child, up to \$5,000 | Yes | Yes |
+| Leaving the job in or after the year the employee turns 55 | Yes | No |
+| Payment to a former spouse under a qualified domestic relations order | Yes | No |
+| Higher education expenses | No | Yes |
+| A first home, up to \$10,000 in a lifetime | No | Yes |
+| Health insurance premiums while unemployed | No | Yes |
+
+**Substantially equal periodic payments** are a series of withdrawals, at least one a year, based on the owner's life expectancy. They let somebody who retires early draw on an account at any age (from an employer's plan, only after leaving the job), but the series has to run for 5 years or until age 59½, whichever is longer. An owner who changes the payments before then owes the 10% for all of the earlier years after all, with interest.
+
+> **Example:** Avery, age 45, has AGI of \$60,000, including \$9,000 he withdrew from a traditional IRA to pay \$9,500 of hospital bills that insurance does not cover. The part of the bills above 7.5% of AGI is \$9,500 - \$4,500 = \$5,000, so \$5,000 of the withdrawal escapes the additional tax. The other \$4,000 bears \$400. All \$9,000 is ordinary income.
+
 ### Annuities {/* #annuities */}
 
 <Picture name="retired" />
@@ -279,6 +347,14 @@ An **annuity** is a contract, usually with an insurance company, that exchanges 
 | **Costs** | Mortality and expense charges and surrender charges usually exceed mutual fund fees |
 
 > **Example:** Lee, a retiree, paid \$100,000 for an annuity that pays \$800 a month for life. Lee's expected return under the IRS tables is \$160,000. The exclusion ratio is \$100,000 ÷ \$160,000 = 62.5%, so \$500 of each \$800 payment is tax-free and \$300 is ordinary income. Once Lee has recovered the full \$100,000, every later payment is fully taxable.
+
+For payments that last for life, the expected return is a year's payments times a number of years from the IRS's life expectancy table, such as 12.5 years for a person whose payments start at 75. The table is about averages. A retiree who outlives it has excluded the whole investment by then, which is why later payments are taxable in full. One who dies before recovering the investment gets the rest of it back another way: the unrecovered amount is deducted on the final income tax return.
+
+Before the payments begin, the order is different, and it is the order that makes an annuity a poor place for money a client may need soon.
+
+> **Example:** Jordan, age 50, paid \$40,000 for a deferred annuity that is now worth \$60,000, and takes out \$25,000. The \$20,000 of earnings comes out first, so \$20,000 is ordinary income and bears a \$2,000 additional tax. Only the last \$5,000 is a tax-free return of what he paid.
+
+The same \$25,000 would be treated in another way in other accounts. From a Roth IRA, the owner's own contributions come out first, free of tax. From a 529 plan, each dollar is part contribution and part earnings. From a life insurance policy that is not a modified endowment contract, the premiums paid come out first (see [Life Insurance](#life-insurance)).
 
 Buying an annuity inside an IRA or 401(k) rarely makes sense. The account already defers tax, so the annuity adds cost without adding a tax benefit.
 
@@ -336,6 +412,8 @@ stack max=100000 Taylor's annuity: $100,000
 | **Employer cost** | Predictable (the match or contribution percentage) | Variable and potentially large |
 | **Vesting** | Employer contributions may vest over time | Benefits vest under the plan's terms |
 
+The two kinds of plan also have different limits, and that gives a pension one clear use for a small business. In a defined contribution plan, the law limits what goes **in** for each person, \$72,000 for 2026 before catch-ups. In a defined benefit plan, it limits the yearly pension that comes **out**, and the company may contribute whatever an actuary says it takes to fund that pension. For an owner in his or her fifties or sixties, with few years left to fund it, that can be well over \$72,000 a year, all of it deductible. The price is a commitment. The company must keep funding the plan in a bad year, and must cover its employees too, so a pension suits an older owner with high and steady profits and a small staff, not a business whose profits come and go.
+
 <MultipleChoice id="MCQ-TCP-00184">
 
 Panda Industries is deciding whether to offer its employees a 401(k) plan with a 5% matching contribution or a traditional pension plan that pays a benefit based on years of service and final pay. Which of the following is a feature of the 401(k) plan rather than the pension plan?
@@ -361,7 +439,7 @@ Many small employers skip the cost and paperwork of a 401(k) and offer a plan bu
 
 A **simplified employee pension (SEP)** is funded by the employer alone. Each year the employer may contribute up to 25% of each eligible employee's compensation, within an indexed dollar limit, but it must contribute the same percentage for every eligible employee, the owner included. Contributions are discretionary, so the employer can skip a lean year. For a self-employed owner, the 25% works out to 20% of net self-employment earnings after the deduction for half of self-employment tax.
 
-A **SIMPLE IRA** is for employers with 100 or fewer employees. Employees defer salary into it, up to an indexed limit below the 401(k) limit, and each year the employer must make one of two contributions: a dollar-for-dollar match of each employee's deferrals up to 3% of that employee's compensation, or a 2% nonelective contribution for every eligible employee, whether or not the employee defers. Withdrawals follow the IRA rules, with one difference: during the first 2 years of an employee's participation, the additional tax on an early withdrawal is **25%** instead of 10%.
+A **SIMPLE IRA** is for employers with 100 or fewer employees. Employees defer salary into it, up to an indexed limit below the 401(k) limit, and each year the employer must make one of two contributions: a dollar-for-dollar match of each employee's deferrals up to 3% of that employee's compensation, or a 2% nonelective contribution for every eligible employee, whether or not the employee defers. Withdrawals follow the IRA rules, with one difference: during the first 2 years of an employee's participation, the additional tax on an early withdrawal is **25%** instead of 10%. An employer with 25 or fewer employees gets a somewhat higher deferral limit than a larger one.
 
 > **Example:** Grizzly Inc.'s SIMPLE IRA plan uses the 3% match. Lee earns \$50,000 and defers \$4,000, so Grizzly matches \$1,500, 3% of Lee's pay. Had Lee deferred \$1,000, the match would be \$1,000. Under the 2% nonelective option, Grizzly would contribute \$1,000 for Lee however much Lee deferred.
 
@@ -376,6 +454,10 @@ stack max=5500 Lee defers $4,000
 - gray 4000 $4,000 ;; Lee
 - green 1500 $1,500 ;; Grizzly's match
 ```
+
+For an owner with a staff, the choice often turns on what the plan costs for everyone else. A SEP that is generous to the owner has to be just as generous to the staff, in percentage terms, while a SIMPLE IRA's cost stops at a few percent of pay.
+
+> **Example:** Besides its owner, Honeycomb Design has employees who earn \$200,000 in all, and every one of them is eligible. To put 25% of her own pay into a SEP, the owner must put in 25% for the employees too, or \$50,000. With a SIMPLE IRA, the 3% match costs at most \$6,000 for them, and less if some do not defer, and the 2% nonelective contribution costs \$4,000.
 
 <MultipleChoice id="MCQ-TCP-00185">
 
@@ -457,7 +539,19 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 >
 > The traditional 401(k) wins because Drew deducts at 32% and pays tax at 22%. If Drew's rate in retirement were also 32%, both columns would end at \$13,600.
 
+The tie at equal rates surprises many clients, who expect the Roth's tax-free growth to win. But both accounts give up the same percentage of the same money, one after the growth and one before it, and the order does not change the product: \$10,000 × 2 × (1 - 0.32) = \$10,000 × (1 - 0.32) × 2 = \$13,600. So neither the growth rate nor the number of years decides the choice. Only the two tax rates do. The clearest case for a Roth is a student or part-time worker whose standard deduction covers all of his or her pay: a deduction now would save \$0 of tax, while the Roth's withdrawals will come out tax-free later.
+
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
+
+When the client is the owner of a small business, the schedule compares kinds of plans as well:
+
+| Plan | Who puts money in | Vesting | Whom it suits |
+|---|---|---|---|
+| **SEP** | The employer alone, the same percentage for everyone | At once | An owner with few or no employees who wants to skip lean years |
+| **SIMPLE IRA** | Employees, plus a 3% match or 2% for everyone | At once | A small staff, at a low cost to the employer |
+| **401(k)** | Employees, plus the employer if it chooses | Employer's money may vest over time | A larger staff, or an employer that wants people to stay |
+| **Solo 401(k)** | The owner, in both roles | At once | An owner with no employees who wants to save the most |
+| **Defined benefit** | The employer, as an actuary figures | Over time | An older owner with high, steady profits |
 
 ```drawing
 id: FIG-TCP-00040
@@ -522,6 +616,10 @@ The blueprint asks you to understand the risks of common investments and to comp
 | **Inflation (purchasing power) risk** | Returns do not keep pace with inflation |
 | **Liquidity risk** | The investment cannot be sold quickly at a fair price |
 | **Reinvestment risk** | Cash flows must be reinvested at lower rates |
+
+Interest rate risk grows with the time left until a bond matures, because its owner is stuck with the old rate for longer. Interest rate risk and reinvestment risk also pull in opposite directions: rising rates hurt the value of a bond that the client may have to sell, and falling rates hurt a client whose bond matures and has to be replaced.
+
+> **Example:** A \$100,000 bond pays 5.5% a year. Market rates for similar bonds rise to 6.5%, so a buyer will pay less than face value for the old bond's smaller interest payments. With 10 years left, the bond is worth about **\$92,800**. With only 2 years left, it is worth about **\$98,200**. Either way, an owner who holds it to maturity still collects the full \$100,000.
 
 <MultipleChoice id="MCQ-TCP-00188">
 
@@ -622,6 +720,30 @@ columns h=440 stacked lines=2
 - Municipal bond // yields 3.5% | 3.5%
 ```
 
+The answer belongs to the investor, not to the bonds, so start with the investor's tax rate and check whether the 3.8% tax applies.
+
+> **Example:** Alex is in the 24% bracket, does not owe the net investment income tax, and looks at the same two bonds.
+>
+> - Corporate bond after-tax return: 5% × (1 - 0.24) = **3.80%**
+> - Municipal bond after-tax return: **3.50%**
+> - Tax-equivalent yield of the municipal bond: 3.5% ÷ (1 - 0.24) = **4.61%**, less than the 5% that the corporate bond pays
+>
+> Alex should buy the corporate bond. The two bonds break even at a tax rate of 1 - (3.5% ÷ 5%) = 30%.
+
+State tax works the same way. If Jordan's state taxes interest at 5% and exempts only its own cities' bonds, a municipal bond from another state yielding 3.5% leaves 3.5% × (1 - 0.05) = 3.33%, while an in-state bond with the same yield leaves all 3.5%.
+
+For stock, add up the after-tax amounts of the dividends and the gain, each at its own rate, and divide by the cost. How long the stock was held decides the rate on the gain.
+
+> **Example:** Jordan, who owes the 3.8% tax and pays 20% on qualified dividends and long-term gains, buys stock for \$50,000, receives \$1,000 of qualified dividends, and sells the stock for \$54,000.
+>
+> | After-tax amount | Held more than a year | Held a year or less |
+> |---|---:|---:|
+> | Dividends: \$1,000 × (1 - 0.238) | \$762 | \$762 |
+> | Gain: \$4,000 × (1 - 0.238) | 3,048 | |
+> | Gain: \$4,000 × (1 - 0.408) | | 2,368 |
+> | **Total** | **\$3,810** | **\$3,130** |
+> | **After-tax return** (total ÷ \$50,000) | **7.62%** | **6.26%** |
+
 <MultipleChoice id="MCQ-TCP-00190">
 
 Morgan, the CFO of Kodiak Corp., is in the 35% bracket and owes the 3.8% net investment income tax on investment income. Morgan is comparing a municipal bond yielding 4% with a corporate bond yielding 6%. Ignore state income taxes. What is the municipal bond's tax-equivalent yield for Morgan?
@@ -659,6 +781,13 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 <Picture name="student" />
 
 Every distribution is part contributions and part earnings, in the same proportion as the whole account. If an account worth \$30,000 holds \$10,000 of earnings, one-third of any distribution is earnings. When a distribution is not used for qualified expenses, only that earnings portion is taxable, and only it can bear the 10% additional tax; the contributions come back tax-free because they were made with after-tax dollars.
+
+> **Example:** Casey's 529 plan is worth \$40,000, of which \$16,000 (40%) is earnings. In a year when the plan could pay \$15,000 of Casey's costs tax-free, it distributes \$20,000. Casey also has an \$8,000 tax-free scholarship.
+>
+> - **Excess distribution:** \$20,000 - \$15,000 = \$5,000
+> - **Part that is a return of contributions:** 60% × \$5,000 = \$3,000, which is not taxed
+> - **Part that is earnings:** 40% × \$5,000 = **\$2,000** of ordinary income
+> - **Additional tax:** **\$0**, because the \$5,000 excess is no more than the scholarship. Without the scholarship, it would be 10% × \$2,000 = \$200.
 
 <MultipleChoice id="MCQ-TCP-00191">
 
@@ -776,6 +905,19 @@ cards h=230
 - ![apartments] Room and board ;; From the 529 plan, // never for the credit
 ```
 
+> **Example:** Sam, a full-time student at Koala College, has a 2027 bill of \$27,000: \$15,000 for tuition, fees, and books, and \$12,000 for room and board. Sam has an \$8,000 tax-free scholarship, and Sam's parent, whose income is below the phase-out range, owns a 529 plan for Sam. Match each source to the costs that it may pay, and use no cost twice:
+>
+> | Who pays | Tuition, fees, and books | Room and board |
+> |---|---:|---:|
+> | Scholarship | \$8,000 | \$0 |
+> | The parent's savings, for the credit | 4,000 | 0 |
+> | 529 plan, tax-free | 3,000 | 12,000 |
+> | **Total** | **\$15,000** | **\$12,000** |
+>
+> The 529 plan can pay \$15,000 tax-free, and the \$4,000 from savings earns the \$2,500 credit. Had the plan paid that \$4,000 as well, the withdrawal would still be tax-free, but there would be no credit at all.
+
+Check the parent's income first. In a year when it is over the phase-out range, there is no credit to protect, and the 529 plan can pay that \$4,000 too.
+
 <MultipleChoice id="MCQ-TCP-00194">
 
 In 2026, Morgan's son is a full-time, first-year student at Polar University. His tuition and required fees are \$12,000, his room and board, within the cost-of-attendance allowance, is \$6,000, and he receives a \$5,000 tax-free scholarship that must be used for tuition. Morgan will claim the full \$2,500 American opportunity tax credit (AOTC) and pay the rest of the costs from his 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
@@ -831,6 +973,10 @@ An employer's educational assistance program can pay up to \$5,250 a year of an 
 ### Grants and Scholarships {/* #grants-and-scholarships */}
 
 A **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform. A tax-free scholarship also reduces the expenses that count toward the education credits and tax-free 529 distributions.
+
+What the college calls the money does not decide its treatment. For each line of an award letter, ask two questions: what does the money pay for, and does the student have to work for it?
+
+> **Example:** Robin's award letter lists an \$8,000 tuition grant, a \$2,000 "meal scholarship", and a \$1,500 "lab fellowship" that pays for the lab work every student in the program must do. The tuition grant is tax-free. The meals are not a qualified expense, and the fellowship is pay for services, so **\$3,500** is income.
 
 :::tip[Planning Strategy]
 
@@ -929,7 +1075,22 @@ Insurance planning questions focus on what each type of policy is for and how it
 
 Cash value withdrawals are the reverse of an annuity's: basis comes out first, and only the excess over the premiums paid is ordinary income. A policy paid up too quickly to meet the Code's seven-pay test is a **modified endowment contract (MEC)**, and its withdrawals and loans come out earnings first, like an annuity's, with a 10% additional tax before 59½. A MEC's death benefit is still tax-free.
 
+The **seven-pay test** looks at the first 7 years of the policy. It asks what level premium, paid once a year, would pay for the policy's benefits in full after 7 payments. If the owner has paid more by any point in those years than those level premiums would add up to, the policy is a MEC, and it stays one for good. Congress wrote the test to stop people from using life insurance as a tax-deferred savings account with a little insurance attached.
+
+> **Example:** Casey, age 50, has paid \$30,000 of premiums on a whole life policy with a cash value of \$50,000, and withdraws \$35,000.
+>
+> | Casey's \$35,000 | The policy is not a MEC | The policy is a MEC |
+> |---|---:|---:|
+> | Comes out first | \$30,000 of premiums, tax-free | \$20,000 of earnings, taxed |
+> | Comes out next | \$5,000 of earnings, taxed | \$15,000 of premiums, tax-free |
+> | **Ordinary income** | **\$5,000** | **\$20,000** |
+> | 10% additional tax | \$0 | \$2,000 |
+>
+> A \$35,000 policy loan would not be taxed at all from the first policy. From the MEC, it would be taxed just like the withdrawal.
+
 Who owns the policy matters. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the insured's estate, provided the insured survives the transfer by three years. Business owners also need to watch their buy-sell agreements. In *Connelly v. United States* (2024), the Supreme Court held that when a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them. A cross-purchase agreement, in which the owners insure each other, keeps the proceeds out of the corporation's value.
+
+The amounts in the case show what is at stake. Michael Connelly owned 77.18% of a building supply company, which used \$3 million of insurance on his life to redeem his shares. His estate valued the company without the insurance, at \$3.86 million. The IRS added the \$3 million, which brought the company to \$6.86 million and the shares to about \$5.3 million, and the [Supreme Court agreed](https://www.law.cornell.edu/supremecourt/text/23-146). The estate owed \$889,914 more in tax.
 
 <MultipleChoice id="MCQ-TCP-00198">
 
@@ -1045,6 +1206,15 @@ stack max=400000 If sold to Avery, the insured
 | **Premiums** | Qualified long-term care premiums count as medical expenses, up to age-based limits (indexed), subject to the 7.5% of AGI floor; self-employed individuals can deduct them above the line |
 | **Benefits** | Generally tax-free up to a per diem limit (indexed) or the actual cost of care |
 
+Two people who pay the same premiums can end up with very different deductions. An employee or a retiree has to itemize, and loses the first 7.5% of AGI. A self-employed person deducts the premiums with the rest of his or her health insurance, as an adjustment to income, so there is no floor and no need to itemize. The age-based limit applies to both.
+
+> **Example:** Quinn, age 64, has AGI of \$100,000 and pays \$7,000 of long-term care premiums in 2026, when the limit for ages 61 through 70 is \$4,960. Quinn has \$5,540 of other unreimbursed medical expenses.
+>
+> - **If Quinn is retired and itemizes:** \$4,960 + \$5,540 = \$10,500 of medical expenses, less the floor of 7.5% × \$100,000 = \$7,500, leaves a deduction of **\$3,000**
+> - **If Quinn is self-employed,** with enough profit to cover it: the premiums alone give an above-the-line deduction of **\$4,960**, and the other medical expenses are still subject to the floor
+>
+> In both cases, the \$2,040 of premiums over the limit is never deductible.
+
 <MultipleChoice id="MCQ-TCP-00201">
 
 Lee, age 66, is retired, itemizes deductions, and has AGI of \$60,000 for 2026. During the year, Lee pays \$5,500 of premiums on a qualified long-term care insurance contract and \$2,000 of other unreimbursed medical expenses. Assume the age-based limit on deductible long-term care premiums for Lee's age is \$4,800. What amount can Lee deduct as medical expenses for 2026?
@@ -1082,6 +1252,20 @@ stack max=7500 What counts: $6,800
 | **Purpose** | Adds liability coverage **above** the limits of homeowners, auto, and other underlying policies |
 | **Coverage** | Catastrophic liability claims, such as lawsuits after an accident |
 | **Tax treatment** | Premiums are personal expenses and **not deductible** |
+
+An umbrella policy does not replace the policies under it. Its insurer requires the client to carry a stated amount of liability coverage on the home and the cars, and the umbrella pays only above that amount, whether or not the client still has it. A client who cuts the auto policy to save a little premium opens a gap between the two, and the client pays for whatever falls into it. So a review of an umbrella policy starts with the limits of the policies beneath it.
+
+> **Example:** Robin's umbrella policy requires \$250,000 of liability coverage on his car, but he has lowered his auto policy's limit to \$150,000. He causes an accident and is liable for \$900,000. The auto policy pays \$150,000, and the umbrella pays the part above \$250,000, or \$650,000. Robin pays the \$100,000 in between himself.
+
+```drawing
+id: FIG-TCP-01163
+# Robin pays for the gap between his two policies
+text: Who pays the $900,000 that Robin owes after an accident. His auto policy pays the first $150,000. The umbrella policy pays only above $250,000, so it pays $650,000. The $100,000 between the two comes from Robin.
+stack max=900000 Robin owes $900,000
+- gray 150000 $150,000 ;; Auto policy
+- green 100000 $100,000 ;; Robin
+- gray 650000 $650,000 ;; Umbrella policy, above $250,000
+```
 
 ### Disability Insurance {/* #disability-insurance */}
 
@@ -1148,6 +1332,14 @@ Inherited property generally takes a basis equal to its FMV at the date of death
 
 :::
 
+> **Example:** Jamie and a friend buy a cabin for \$300,000. Jamie pays \$210,000 of the price, or 70%. When Jamie dies, the cabin is worth \$500,000.
+>
+> | How they held title | Included in Jamie's gross estate | Who receives Jamie's interest |
+> |---|---:|---|
+> | Joint tenants with right of survivorship | 70% × \$500,000 = \$350,000 | The friend |
+> | The same, if the two were married | 50% × \$500,000 = \$250,000 | The surviving spouse |
+> | Tenants in common with equal shares | 50% × \$500,000 = \$250,000 | Whoever Jamie's will names |
+
 <MultipleChoice id="MCQ-TCP-00203">
 
 Kai and Kai's brother bought land for \$200,000 as joint tenants with right of survivorship. Kai paid the entire price. When Kai dies, the land is worth \$800,000, and it passes to the brother without probate. What amount is included in Kai's gross estate?
@@ -1199,6 +1391,8 @@ stack max=500000 Robin's half: basis of $200,000
 
 Beneficiary designations on retirement accounts, life insurance, and payable-on-death or transfer-on-death accounts **override** the will. If a client's will leaves everything to the children but the 401(k) beneficiary form still names a former spouse, the former spouse receives the account. (Federal law governs employer plans, so the form controls. For IRAs and life insurance, many states revoke a former spouse's designation automatically at divorce, but no client should rely on that instead of updating the form.)
 
+Federal law also protects a husband or wife. A married employee's 401(k) goes to the surviving spouse, whoever the form names, unless the spouse has agreed in writing to somebody else. So an employee who remarries and wants the 401(k) to go to the children of a first marriage needs the new spouse's signature. An IRA has no such federal rule.
+
 | Asset | Passes Under |
 |---|---|
 | Retirement accounts (IRAs, 401(k)s) | The **beneficiary designation** on file with the plan or custodian |
@@ -1207,7 +1401,7 @@ Beneficiary designations on retirement accounts, life insurance, and payable-on-
 | Brokerage accounts | A **transfer-on-death (TOD)** designation |
 | Other real and personal property | The **will**, unless the property is jointly owned with survivorship rights |
 
-Assets that pass by beneficiary designation, survivorship, or POD and TOD designations avoid probate, but they are still included in the gross estate. The choice of beneficiary also affects income tax. A surviving spouse can roll an inherited IRA into their own IRA, while most other beneficiaries must empty an inherited IRA within 10 years, paying tax on traditional IRA withdrawals as they go.
+Assets that pass by beneficiary designation, survivorship, or POD and TOD designations avoid probate, but they are still included in the gross estate. The choice of beneficiary also affects income tax. A surviving spouse can roll an inherited IRA into their own IRA, while most other beneficiaries must empty an inherited IRA within 10 years, paying tax on traditional IRA withdrawals as they go. Naming one's own estate as the beneficiary is usually a mistake. It sends the account through probate after all, and because an estate is not an individual, the account must often be emptied sooner, within 5 years if the owner dies before the required beginning date.
 
 :::warning
 

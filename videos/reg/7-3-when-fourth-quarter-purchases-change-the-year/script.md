@@ -104,6 +104,7 @@ stack max=240000 $240,000 in all
 - @lq green 120000 __@lq2* $120,000: 50%__ ;; November
 - @rs gray 120000 $120,000 ;; February, May, and August
 - (mark) @fo 96000 40%
+text @cl One test for __@cl2* every class__: 5-year, 7-year, and 15-year
 text @ys Yes, so all four are on __@ys2* the mid-quarter convention__
 --- @trp
 # The mistake: __@ti5=yellow counting the food truck__
@@ -115,9 +116,10 @@ stack max=320000 With the food truck: 37.5%
 - @t37 gray 120000 __@t38=yellow $120,000__ ;; November
 - gray 200000 $200,000 ;; The rest, and the food truck
 - (mark) @t40 128000 40%
+text @wr That looks like __@wr2=yellow* the half-year convention__, for all four
 ```
 
-[up] Now meet [ti1] Ursa Pies Inc. [u1] It sells pies from [u1x] its own shops. [u2] In 2026, it bought [u2x] six things, [u3] and it [u3x] elected out of bonus depreciation. [tl] It started in [ti2] February, [feb] with ovens for [feb2] $60,000. [apr] In April came a food truck, for [apr2] $80,000, [may] and in May a delivery truck, for [may2] 40. [jul] In July, it bought a building, for [jul2] $900,000. [aug] In August, it was freezers, for [aug2] 20. [nov] And in November, a kitchen for its second shop, for [nov2] $120,000. [out] Now, [ti3] two of these don't count. [bl] The building is out, [bl2] because real estate has [bl3] its own convention. [ft] And the food truck is out, [ft2] because Ursa [ft3] sold it in September. If you buy and sell something in the same year, [ft4] there's [ft5] no depreciation, and it's not in the test. [in] The other four cost $240,000. [lq] The kitchen, in the last quarter, is [lq2] half of that, [rs] and the rest of the year is the other half. [fo] The limit is [ti4] 40%, so Ursa is over it. [ys] And it isn't only the kitchen that changes. All four purchases are on [ys2] the mid-quarter convention. [trp] Watch out for [ti5] the food truck. If you count it, [t37] November is only [t38] 37 and a half percent, [t40] and you get the wrong answer.
+[up] Now meet [ti1] Ursa Pies Inc. [u1] It sells pies from [u1x] its own shops. [u2] In 2026, it bought [u2x] six things, [u3] and it [u3x] elected out of bonus depreciation. [tl] It started in [ti2] February, [feb] with ovens for [feb2] $60,000. [apr] In April came a food truck, for [apr2] $80,000, [may] and in May a delivery truck, for [may2] 40. [jul] In July, it bought a building, for [jul2] $900,000. [aug] In August, it was freezers, for [aug2] 20. [nov] And in November, a kitchen for its second shop, for [nov2] $120,000. [out] Now, [ti3] two of these don't count. [bl] The building is out, [bl2] because real estate has [bl3] its own convention. [ft] And the food truck is out, [ft2] because Ursa [ft3] sold it in September. If you buy and sell something in the same year, [ft4] there's [ft5] no depreciation, and it's not in the test. [in] The other four cost $240,000. [cl] They go into one test together, [cl2] whatever class they're in. [lq] The kitchen, in the last quarter, is [lq2] half of that, [rs] and the rest of the year is the other half. [fo] The limit is [ti4] 40%, so Ursa is over it. [ys] And it isn't only the kitchen that changes. All four purchases are on [ys2] the mid-quarter convention. [trp] Watch out for [ti5] the food truck. If you count it, [t37] November is only [t38] 37 and a half percent, [t40] and that's under the line. [wr] So you'd use [wr2] the half-year convention, and get all four purchases wrong.
 
 ## What each purchase gets (rates)
 
@@ -237,7 +239,13 @@ columns h=285 $ max=100000 lines=2
 - @y7 2027 | ((@y7z=black 76800)) | ((@y7x 80000))
 list plain
 - @y8 2027: 40% of the $200,000 __@y8x* not yet deducted__
-- @y9 The other $4,800 __@y9x comes later__
+--- @bk
+# The $8,000 was __@bk2* only late__
+bridge h=400 $
+- (start) @bk Behind, in 2026 | ((@b6x=black 8000))
+- @b7 green 2027 | ((@b7x -3200))
+- @y9 green Later years | ((@y9x -4800))
+- (total) @b9 Still behind | ((@b9x=black 0))
 --- @tk
 # Then it sells __@ti2 the delivery truck__
 [left 38]
@@ -246,7 +254,14 @@ image delivery-truck 1:1 w=460
 list plain
 - @k1 It keeps __@k1x* the convention__ it started with
 - @k2 So it is sold in __@k2x the middle of a quarter__, too
-- @k3 A full year of depreciation would be __@k3x $7,200__
+--- @fy
+# First, a full year for 2028
+table The delivery truck | Amount
+- @z1 Cost | ((@z1x=black $40,000))
+- @z2 2026: 25% | ((@z2x=black (10,000)))
+- @z3 2027: 40% of $30,000 | ((@z3x=black (12,000)))
+- (total) @z4 Left for 2028 | ((@z4x=black $18,000))
+- @k3 2028: 40% of $18,000 | ((@k3x $7,200))
 --- @qs
 # In which quarter of 2028 __@ti3 is it sold__?
 columns h=370 $ max=8000 lines=2
@@ -264,7 +279,7 @@ bridge h=430 $
 - (total) @a5 Basis | ((@a5x 11700))
 ```
 
-What about the second year? Let's go back to the plan with no Section 179. [y6] Ursa deducted [y6x] $40,000 in 2026, and there's [y8] $200,000 [y8x] left. [y7] 40% of that is [y7x] $80,000, more than [y7z] the 76,800 that the half-year convention would give. So [ti1] $3,200 of the $8,000 comes back in the second year, [y9] and the other $4,800 [y9x] comes later. [tk] Now say that in 2028, Ursa sells [ti2] its delivery truck. [k1] An asset [k1x] keeps its convention until it's gone. [k2] So the truck is sold in [k2x] the middle of a quarter, too. [k3] A full year of depreciation would be [k3x] $7,200, [qs] and it gets part of that. [ti3] When does it sell? [q1] If it's in the first quarter, that's a month and a half, or [q1x] $900. [q2] In the second quarter, it's [q2x] 2,700, [q3] and in the third, [q3x] 4,500. [q4] In November, it's 10 and a half months, or [q4x] $6,300. [ba] Then you need [ti4] the basis, for the gain or the loss. [a1] Start with the cost, [a2] take off the first year, [a3] the second, [a4] and this [a4x] 6,300, [a5] and there's [a5x] $11,700 left.
+What about the second year? Let's go back to the plan with no Section 179. [y6] Ursa deducted [y6x] $40,000 in 2026, and there's [y8] $200,000 [y8x] left. [y7] 40% of that is [y7x] $80,000, more than [y7z] the 76,800 that the half-year convention would give. So [ti1] some of the deduction comes back. [bk] Remember, the rule cost Ursa [b6x] $8,000 in the first year. [b7] In the second year, [b7x] $3,200 of that comes back, [y9] and the other [y9x] $4,800 comes later. [b9] In the end, [b9x] nothing is lost. [bk2] It's only late. [tk] Now say that in 2028, Ursa sells [ti2] its delivery truck. [k1] An asset [k1x] keeps its convention until it's gone. [k2] So the truck is sold in [k2x] the middle of a quarter, too. [fy] Start with a full year. [z1] The truck cost [z1x] $40,000. [z2] It got [z2x] 10,000 in 2026, [z3] and [z3x] 12,000 in 2027. [z4] So [z4x] 18,000 is left, [k3] and 40% of that is [k3x] $7,200. [qs] Now it gets only part of that. [ti3] When does it sell? [q1] If it's in the first quarter, that's a month and a half, or [q1x] $900. [q2] In the second quarter, it's [q2x] 2,700, [q3] and in the third, [q3x] 4,500. [q4] In November, it's 10 and a half months, or [q4x] $6,300. [ba] Then you need [ti4] the basis, for the gain or the loss. [a1] Start with the cost, [a2] take off the first year, [a3] the second, [a4] and this [a4x] 6,300, [a5] and there's [a5x] $11,700 left.
 
 ## The slower system (ads)
 
@@ -282,6 +297,7 @@ cap Total depreciation, by the end of each year
 chart h=460 x=2025..2035 y=0..90000:30000 $ xt="2026 2026, 2028 2028, 2031 2031, 2035 2035"
 - @g1 line gray 2025,0 2026,18000 2027,46800 2028,64080 2029,74448 2030,84816 2031,90000 2035,90000 at=2026.6,76000 to=2028 ;; Ohio
 - @g2 line green 2025,0 2026,5000 2027,15000 2028,25000 2029,35000 2030,45000 2031,55000 2032,65000 2033,75000 2034,85000 2035,90000 at=2032.4,38000 to=2031 ;; Canada
+text The first year: __@g1y* $18,000__ in Ohio, __@g2y* $5,000__ in Canada
 --- @mu
 # Some property __@ti3 has to use ADS__
 cards h=220
@@ -298,7 +314,7 @@ buckets h=230
   - @v5 Bonus depreciation // __@v6* still applies__
 ```
 
-There's one more system. Say that Ursa buys [ti1] two sets of ovens, at $90,000 each. [oh] One goes to a shop in Ohio, on [oh2] regular MACRS, [oh3] over five years. [ca] The other goes to Canada, [ca2] and property that's used mainly outside the United States has to use [ca3] {ADS|A D S}, [an] [an2] the Alternative Depreciation System. That's straight-line, and for these ovens, it's [ca4] nine years. [ch] [g1] In Ohio, the first year is $18,000, and it's all done by 2031. [g2] In Canada, the first year is only 5,000, half a year of 10, and [ti2] it takes until 2035. [mu] So [ti3] who has to use it? [u1] Property that's [u1x] used mainly abroad, [u2] a car that's used [u2x] 50% or less for business, [u3] property paid for with [u3x] tax-exempt bonds, [u4] and [u4x] some real estate. [vs] Anybody else can choose it. But [ti4] having to use it isn't the same as choosing it. [v1] If the property [v1x] has to use it, [v2] there's [v3] no bonus depreciation at all. [v4] If you only [v4x] chose it, [v5] bonus depreciation [v6] still applies, unless you elect out of that, too.
+There's one more system. Say that Ursa buys [ti1] two sets of ovens, at $90,000 each. [oh] One goes to a shop in Ohio, on [oh2] regular MACRS, [oh3] over five years. [ca] The other goes to Canada, [ca2] and property that's used mainly outside the United States has to use [ca3] {ADS|A D S}, [an] [an2] the Alternative Depreciation System. That's straight-line, and for these ovens, it's [ca4] nine years. [ch] [g1] In Ohio, the first year is [g1y] $18,000, and it's all done by 2031. [g2] In Canada, a full year is $10,000. The first year is half of that, [g2y] $5,000, and [ti2] it takes until 2035. [mu] So [ti3] who has to use it? [u1] Property that's [u1x] used mainly abroad, [u2] a car that's used [u2x] 50% or less for business, [u3] property paid for with [u3x] tax-exempt bonds, [u4] and [u4x] some real estate. [vs] Anybody else can choose it. But [ti4] having to use it isn't the same as choosing it. [v1] If the property [v1x] has to use it, [v2] there's [v3] no bonus depreciation at all. [v4] If you only [v4x] chose it, [v5] bonus depreciation [v6] still applies, unless you elect out of that, too.
 
 ## The whole test, in order (recap)
 

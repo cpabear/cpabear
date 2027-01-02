@@ -47,10 +47,10 @@ text @e3 Four amounts, so three of them // __@e3b* give you the fourth__
 --- @how
 # Every time, __@ti2 the same four steps__
 list numbers
-- @s1 __@s1b Draw it__ ;; The balance at the start, and at the end
-- @s2 __@s2b Fill it in__ ;; Everything that the facts give you
-- @s3 __@s3b Solve it__ ;; The gap is what makes it balance
-- @s4 __@s4b* Ask what was paid__ ;; If some is unpaid, do the payable, too
+- @s1 __@s1b Draw it__ ;; The start, and the end
+- @s2 __@s2b Fill it in__ ;; What the facts give you
+- @s3 __@s3b Solve it__ ;; Find the gap
+- @s4 __@s4b* Ask what was paid__ ;; Check the payable, too
 --- @last
 # Why __@ti4 the last step__ matters
 cards h=220
@@ -66,7 +66,7 @@ cards h=210
 - @g4 ![bank] Repaid on // __@g4b its bank loan__
 ```
 
-Here's why it works. A T account [ti1] has to balance. [e1] The balance at the start, plus [e1b] what came in, [e2] equals [e2b] what went out, plus the balance at the end. [e3] So if you know three of those four, they [e3b] give you the fourth. [how] That gives us [ti2] the same four steps every time. [s1] [s1b] Draw the account, with its balance at the start and at the end. [s2] [s2b] Fill in everything that the facts give you. [s3] [s3b] Solve for the gap. [s4] And then [s4b] ask what was paid, because the gap isn't always cash. [last] Why does [ti4] the last step matter? [l1] A machine can be bought, and [l1b] not paid for yet. [l2] A dividend can be declared, and [l2b] not paid out yet. [l3] The statement wants [l3b] the cash. [griz] We'll use them on Grizzly Inc., which [ti3] makes jam. For its statement of cash flows, we need [g1] what it paid for [g1b] equipment, [g2] what it paid in [g2b] income taxes, [g3] what it paid in [g3b] dividends, [g4] and how much it repaid on [g4b] its bank loan.
+Here's why it works. A T account [ti1] has to balance. [e1] The balance at the start, plus [e1b] what came in, [e2] equals [e2b] what went out, plus the balance at the end. [e3] So if you know three of those four, they [e3b] give you the fourth. [how] That gives us [ti2] the same four steps every time. [s1] First, [s1b] draw the account, with its balance at the start and at the end. [s2] Second, [s2b] fill in everything that the facts give you. [s3] Third, [s3b] solve for the gap, which is the number that makes it balance. [s4] And fourth, [s4b] ask what was paid, because the gap isn't always cash. [last] Why does [ti4] the last step matter? [l1] A machine can be bought, and [l1b] not paid for yet. [l2] A dividend can be declared, and [l2b] not paid out yet. [l3] The statement wants [l3b] the cash. [griz] We'll use them on Grizzly Inc., which [ti3] makes jam. For its statement of cash flows, we need [g1] what it paid for [g1b] equipment, [g2] what it paid in [g2b] income taxes, [g3] what it paid in [g3b] dividends, [g4] and how much it repaid on [g4b] its bank loan.
 
 ## Cash paid for equipment (equip)
 
@@ -127,14 +127,14 @@ list plain
 - @p6 The sale is __@p6b its own line__
 --- @trap
 strip done 1
-# Put in the $36,000, and you are __@ti5=yellow off by the gain__
+# Put in the $36,000, and you are __@ti5=yellow off by the $6,000 gain__
 table Grizzly Inc. | Right | The common mistake
 - @t1 Taken out for the sale | $30,000 | ((@t1b=black $36,000))
 - @t2 Bought | 230,000 | ((@t2b=black 236,000))
 - @t3 (total) Paid for equipment | $200,000 | ((@t3b=black $206,000))
 ```
 
-Start with equipment, and [ti1] what the facts give you. [f1] Net of depreciation, it went from [f1b] $500,000 to [f1c] $620,000. [f2] What Grizzly owed the seller went from [f2b] $15,000 to [f2c] $45,000. [yr] Then there are [ti6] three facts about the year. [f3] Depreciation was [f3b] $80,000. [f4] Grizzly sold an old jar filler for [f4b] $36,000, [f5] at a gain of [f5b] $6,000. [out] The sale needs work first. It takes [ti2] the carrying amount off the books, and not what the buyer paid. [o1] The buyer paid [o1b] $36,000. [o2] [o2b] $6,000 of that was gain. [o3] So the books had carried the machine at [o3b] $30,000. [o4] If it had been a loss, you'd [o4b] add it instead. [acc] Now draw the account, and find what was [ti3] bought. [b1] It starts at $500,000. [b2] Depreciation takes out 80, [b3] and the sale takes out 30. [b4] With nothing bought, it would end at [b4b] $390,000. [b5] But it's at [b5b] $620,000. [b6] So Grizzly bought [b7] $230,000 of equipment. [pay] Is that what it [ti4] paid? Go to what it owes. [p1] It owed $15,000, [p2] and bought $230,000 more. [p2b] That's [p2c] $245,000. [p3] It still owes [p3b] $45,000. [p4] So it paid [p5] $200,000, and that goes in investing. [p6] The sale gets [p6b] a line of its own. [trap] And if you'd put the buyer's [t1] [t1b] $36,000 in the account? [t2] Then you'd get [t2b] $236,000 bought, [t3] and [t3b] $206,000 paid. That's [ti5] off by the gain.
+Start with equipment, and [ti1] what the facts give you. [f1] Net of depreciation, it went from [f1b] $500,000 to [f1c] $620,000. [f2] What Grizzly owed the seller went from [f2b] $15,000 to [f2c] $45,000. [yr] Then there are [ti6] three facts about the year. [f3] Depreciation was [f3b] $80,000. [f4] Grizzly sold an old jar filler for [f4b] $36,000, [f5] at a gain of [f5b] $6,000. [out] The sale needs work first. It takes [ti2] the carrying amount off the books, and not what the buyer paid. [o1] The buyer paid [o1b] $36,000. [o2] [o2b] $6,000 of that was gain. [o3] So the books had carried the machine at [o3b] $30,000. [o4] If it had been a loss, you'd [o4b] add it instead. [acc] Now draw the account, and find what was [ti3] bought. [b1] It starts at $500,000. [b2] Depreciation takes out $80,000, [b3] and the sale takes out $30,000. [b4] With nothing bought, it would end at [b4b] $390,000. [b5] But it's at [b5b] $620,000. [b6] So Grizzly bought [b7] $230,000 of equipment. [pay] Is that what it [ti4] paid? Go to what it owes. [p1] It owed $15,000, [p2] and bought $230,000 more. [p2b] That's [p2c] $245,000. [p3] It still owes [p3b] $45,000. [p4] So it paid [p5] $200,000, and that goes in investing. [p6] The sale gets [p6b] a line of its own. [trap] What if you take out the buyer's [t1] [t1b] $36,000, and not the $30,000? [t2] Then the account needs more to balance: [t2b] $236,000 bought. [t3] And the payment comes to [t3b] $206,000. That's too much, [ti5] by the $6,000 gain.
 
 ## Income taxes paid (tax)
 
@@ -185,7 +185,7 @@ table Ross Stores, fiscal 2025 | In millions
 small Rounded, from Ross Stores, Inc.'s Form 10-K for fiscal 2025
 ```
 
-Next, income taxes. [x1] Grizzly's tax expense is [x1b] $90,000, but [ti1] not all of that was paid this year. [x2] Some of it is still owed, in income taxes payable. [x3] And some is put off for years, in a deferred tax liability. [x4] Together, tax that isn't paid yet went from [x4b] $50,000 to [x4c] $75,000. [tac] So don't draw two accounts. [ti2] Put both in one. [y1] It starts at $50,000. [y2] The year's expense adds $90,000, [y2b] so that's [y2c] $140,000 in all. [y5] At the end, [y5b] $75,000 isn't paid yet. [y3] So Grizzly paid [y4] $65,000. [chk] The entry for the year [ti3] checks it. [j1] Debit [j1b] tax expense for $90,000. [j2] Credit [j2b] cash for $65,000, [j3] [j3b] taxes payable for 5, [j4] and [j4b] the deferred tax liability for 20. It balances. [j5] And if there's a deferred tax asset, put it [j5b] on the other side of the account. [ross] Does it work for a real company? Here's Ross Stores, in fiscal 2025. [o1] Its tax expense was $697.1 million. [o2] The two tax liabilities rose by $92.5 million. [o3] So our answer is [o3b] $604.6 million. [o4] It reports [o4b] $605.6 million, so we [ti4] came within $1 million.
+Next, income taxes. [x1] Grizzly's tax expense is [x1b] $90,000, but [ti1] not all of that was paid this year. [x2] Some of it is still owed, in income taxes payable. [x3] And some is put off for years, in a deferred tax liability. [x4] Together, tax that isn't paid yet went from [x4b] $50,000 to [x4c] $75,000. [tac] So don't draw two accounts. [ti2] Put both in one. [y1] It starts at $50,000. [y2] The year's expense adds $90,000, [y2b] so that's [y2c] $140,000 in all. [y5] At the end, [y5b] $75,000 isn't paid yet. [y3] So Grizzly paid [y4] $65,000. [chk] The entry for the year [ti3] checks it. [j1] Debit [j1b] tax expense for $90,000. [j2] Credit [j2b] cash for $65,000, [j3] [j3b] taxes payable for $5,000, [j4] and [j4b] the deferred tax liability for $20,000. It balances. [j5] And if there's a deferred tax asset, put it [j5b] on the other side of the account. [ross] Does it work for a real company? Here's Ross Stores, in fiscal 2025. [o1] Its tax expense was $697.1 million. [o2] The two tax liabilities rose by $92.5 million. [o3] So our answer is [o3b] $604.6 million. [o4] It reports [o4b] $605.6 million, so we [ti4] came within $1 million.
 
 ## Dividends paid (divs)
 
@@ -232,7 +232,7 @@ list plain
 - @d3 So it paid __@d4+1.2* $75,000__
 ```
 
-Next, dividends. Grizzly gave its owners [ti2] two of them this year. [k0] One was in cash, and [k0b] that's the amount we need. [k1] The other was in stock, worth [k1b] $20,000. [k2] A stock dividend [k2b] pays no cash. [k3] But it still [k3b] lowers retained earnings, so it belongs in the account. [re] So what was [ti1] declared in cash? [r1] Retained earnings starts at $400,000, [r2] and net income adds $270,000. [r3] The stock dividend takes out 20, [r3b] and that leaves [r3c] $650,000. [r4] But the account ended at [r4b] $590,000. [r5] So Grizzly declared [r6] $60,000 in cash. [dpay] Now, what was [ti3] paid? [d1] Grizzly already owed $20,000 from last year, [d2] and it declared 60 more. [d2b] That's [d2c] $80,000. [d5] At the end, it owes only [d5b] $5,000. [d3] So it paid [d4] $75,000, more than it declared. That goes in financing.
+Next, dividends. Grizzly gave its owners [ti2] two of them this year. [k0] One was in cash, and [k0b] that's the amount we need. [k1] The other was in stock, worth [k1b] $20,000. [k2] A stock dividend [k2b] pays no cash. [k3] But it still [k3b] lowers retained earnings, so it belongs in the account. [re] So what was [ti1] declared in cash? [r1] Retained earnings starts at $400,000, [r2] and net income adds $270,000. [r3] The stock dividend takes out $20,000, [r3b] and that leaves [r3c] $650,000. [r4] But the account ended at [r4b] $590,000. [r5] So Grizzly declared [r6] $60,000 in cash. [dpay] Now, what was [ti3] paid? [d1] Grizzly already owed $20,000 from last year, [d2] and it declared $60,000 more. [d2b] That's [d2c] $80,000. [d5] At the end, it owes only [d5b] $5,000. [d3] So it paid [d4] $75,000, more than it declared. That goes in financing.
 
 ## Debt repaid (debt)
 
@@ -331,7 +331,7 @@ buckets h=190
   - @c3c __@c3d Bonds turned into stock__
 ```
 
-Now turn it around, because [ti1] any number can be missing. Say you know what was bought, and need the gain. [v1] Start at 500, [v2] add 230, [v3] and take out 80. [v4] To end at $620,000, [v5] the sale must have taken out [v6] $30,000. [v7] The jar filler sold for [v7b] $36,000, [v8] so the gain is [v8b] $6,000. [ovn] What if part of that was an oven, and its seller [ti3] took a long-term note? [n1] Grizzly bought $230,000, [n2] but [n2b] $25,000 of that needs no cash. [n3] Add the 15 it owed before, [n5] and take out the 45 it still owes. [n4] So it paid [n4b] $175,000, and the note is disclosed. [noc] The hard questions hide something that went through the account [ti2] without any cash. [c1] For equipment, look for [c1b] a note to the seller, [c1c] or an impairment. [c2] For retained earnings, look for [c2b] stock dividends, [c2c] and corrections of errors. [c3] And for debt, look for [c3b] discount that was amortized, [c3c] or [c3d] bonds that were turned into stock.
+Now turn it around, because [ti1] any number can be missing. Say you know what was bought, and need the gain. [v1] Start at $500,000, [v2] add $230,000, [v3] and take out $80,000. [v4] To end at $620,000, [v5] the sale must have taken out [v6] $30,000. [v7] The jar filler sold for [v7b] $36,000, [v8] so the gain is [v8b] $6,000. [ovn] What if part of that was an oven, and its seller [ti3] took a long-term note? [n1] Grizzly bought $230,000, [n2] but [n2b] $25,000 of that needs no cash. [n3] Add the $15,000 that it owed before, [n5] and take out the $45,000 that it still owes. [n4] So it paid [n4b] $175,000, and the note is disclosed. [noc] The hard questions hide something that went through the account [ti2] without any cash. [c1] For equipment, look for [c1b] a note to the seller, [c1c] or an impairment. [c2] For retained earnings, look for [c2b] stock dividends, [c2c] and corrections of errors. [c3] And for debt, look for [c3b] discount that was amortized, [c3c] or [c3d] bonds that were turned into stock.
 
 ## The test: Ulta Beauty (ulta)
 
@@ -341,41 +341,41 @@ logo ulta-beauty
 [left 38]
 image beauty-shop 1:1 w=450
 [right]
-table Fiscal 2024, in thousands | Amount
-- @a1 Start | $1,182,335
-- @a2 Depreciation | 266,736
-- @a3 __@a3b Lost on what it scrapped__ | 11,566
-- @a4 End | 1,239,295
-small Ulta Beauty, Inc.'s Form 10-K for fiscal 2024
+table Fiscal 2024, in millions | Amount
+- @a1 Start | $1,182.3
+- @a2 Depreciation | 266.7
+- @a3 __@a3b Lost on what it scrapped__ | 11.6
+- @a4 End | 1,239.3
+small Rounded, from Ulta Beauty, Inc.'s Form 10-K for fiscal 2024
 --- @sol
 # What did Ulta Beauty __@ti2 buy__?
 logo ulta-beauty
 tacct Property and equipment, net
-- @b1 left Start | 1,182,335
-- @b2 right Depreciation | 266,736
-- @b3 right Scrapped | 11,566
-- @b5 left Bought | @b6! ((@b6+0.3 335,262))
-- @b4 left (total) End | 1,239,295
-small In thousands. "Bought" is our own figure.
+- @b1 left Start | 1,182.3
+- @b2 right Depreciation | 266.7
+- @b3 right Scrapped | 11.6
+- @b5 left Bought | @b6! ((@b6+0.3 335.3))
+- @b4 left (total) End | 1,239.3
+small In millions, rounded. "Bought" is our own figure.
 --- @upay
 # And what did it __@ti3 pay__?
 logo ulta-beauty
 tacct Bought, and not paid for yet
-- @p1 right Start | 61,757
-- @p2 right Bought | 335,262
-- @p4 left Paid | @p5! ((@p5+0.3 374,458))
-- @p3 right (total) End | 22,561
-small In thousands. "Paid" is our own figure.
+- @p1 right Start | 61.8
+- @p2 right Bought | 335.3
+- @p4 left Paid | @p5! ((@p5+0.3 374.5))
+- @p3 right (total) End | 22.6
+small In millions, rounded. "Paid" is our own figure.
 --- @same
 # Its statement of cash flows __@ti4 says the same__
 logo ulta-beauty
-table In thousands of dollars | Amount
-- @s1 Our T accounts | ((@s1b $374,458))
-- @s2 Capital expenditures, as reported | ((@s2b $374,458))
+table Fiscal 2024, with nothing rounded | Amount
+- @s1 Our T accounts | ((@s1b $374,458,000))
+- @s2 Capital expenditures, as reported | ((@s2b $374,458,000))
 text @s3 The balance sheet __@s3b* never shows that number__
 ```
 
-Now for the real test: [ti1] Ulta Beauty again. [a1] Its account starts at $1,182.3 million. [a2] Depreciation was $266.7 million. [a3] It also scrapped some things, and shows no cash for them, so its loss of $11.6 million is [a3b] their whole carrying amount. [a4] And the account ends at $1,239.3 million. [sol] So what did it [ti2] buy? [b1] [b2] [b3] Take out the depreciation, and what was scrapped. [b4] To end where it did, [b5] Ulta must have bought [b6] $335.3 million of property and equipment. [upay] But what did it [ti3] pay? [p1] It started the year owing $61.8 million for earlier purchases. [p2] It bought $335.3 million more, [p3] and ended the year owing $22.6 million. [p4] So it paid about $374.5 million, or [p5] $374,458,000 to the thousand. [same] And what does its statement of cash flows say? [s1] We got [s1b] $374,458,000. [s2] Ulta reports [s2b] the same number, [ti4] to the thousand. [s3] And the balance sheet [s3b] never shows that number.
+Now for the real test: [ti1] Ulta Beauty again. [a1] Its account starts at $1,182.3 million. [a2] Depreciation was $266.7 million. [a3] It also scrapped some things, and shows no cash for them, so its loss of $11.6 million is [a3b] their whole carrying amount. [a4] And the account ends at $1,239.3 million. [sol] So what did it [ti2] buy? [b1] Begin with the start, [b2] take out the depreciation, [b3] and take out what was scrapped. [b4] To end where it did, [b5] Ulta must have bought [b6] $335.3 million of property and equipment. [upay] But what did it [ti3] pay? [p1] It started the year owing $61.8 million for earlier purchases. [p2] It bought $335.3 million more, [p3] and ended the year owing $22.6 million. [p4] So it paid [p5] $374.5 million. [same] And what does its statement of cash flows say? [s1] With nothing rounded, we get [s1b] $374,458,000. [s2] Ulta reports [s2b] the same number, [ti4] to the thousand. [s3] And the balance sheet [s3b] never shows that number.
 
 ## And Coca-Cola's dividends (coke)
 
@@ -385,12 +385,12 @@ logo coca-cola
 [left 30]
 image soda-crate 1:1 w=370
 [right]
-tacct Reinvested earnings, in millions
-- @k1 right Start | 76,054
-- @k2 right Net income | 13,107
-- @k4 left Dividends | @k5! ((@k5+0.3 8,779))
-- @k3 right (total) End | 80,382
-small The Coca-Cola Company's Form 10-K for 2025
+tacct Reinvested earnings, in billions
+- @k1 right Start | 76.1
+- @k2 right Net income | 13.1
+- @k4 left Dividends | @k5! ((@k5+0.3 8.8))
+- @k3 right (total) End | 80.4
+small Rounded, from The Coca-Cola Company's Form 10-K for 2025
 --- @two
 # It works __@ti2 two years in a row__
 logo coca-cola
@@ -400,7 +400,7 @@ table Dividends, in millions | 2024 | 2025
 text @y3 What it declared, __@y3b* it paid in the same year__
 ```
 
-And here's Coca-Cola, and its [ti1] retained earnings, which it calls reinvested earnings. [k1] It started 2025 with $76.1 billion. [k2] Net income for its own shareholders added $13.1 billion. [k3] And it ended with $80.4 billion. [k4] So the dividends must have been about $8.8 billion, or [k5] $8,779 million to the million. [two] [y1] That's [y1b] our answer. [y2] And its statement of cash flows [y2b] says the same. It works for the year before, too: [y2c] $8,359 million, so that's [ti2] two years in a row. [y3] We didn't need a second account, because Coca-Cola [y3b] paid its dividends in the year that it declared them.
+And here's Coca-Cola, and its [ti1] retained earnings, which it calls reinvested earnings. [k1] It started 2025 with $76.1 billion. [k2] Net income for its own shareholders added $13.1 billion. [k3] And it ended with $80.4 billion. [k4] So the dividends must have been [k5] $8.8 billion. [two] [y1] In millions, our answer is [y1b] $8,779. [y2] And its statement of cash flows [y2b] says the same. It works for the year before, too, at [y2c] $8,359 million. That's [ti2] two years in a row. [y3] We didn't need a second account, because Coca-Cola [y3b] paid its dividends in the year that it declared them.
 
 ## The whole thing on one screen (recap)
 

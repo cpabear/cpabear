@@ -1,244 +1,272 @@
 ---
 number: 3.7
 title: Follow one change // from request to release
-subtitle: Every step, every control total, and the audit evidence left behind
+subtitle: Five stops, the record at each one, and the one that's missing
 bear: checklist
 voice: Boyd
 spoken: shine
-strip: Request | Build & test | Release | Convert
+strip: Ask | Approve | Test | Release | Watch
 links: Change Management: the chapter, practice questions, and a simulation
 ---
 
-## Following one change end to end (hook)
+## The policy in one hand (hook)
 
 ```screen
-# A walkthrough traces __@ti1 one change__ from start to finish
+# Does a company __@real really do__ what its policy says?
 [left 38]
-image conveyor 1:1 w=470
+image follow-one-case 1:1 w=500
 [right]
-big Change management
-list plain
-- @what Every update must be __@b1* authorized, tested, and documented__
-- @seg Kept __@b2* segregated__ and __@b3* reversible__
-- @all Applies to code, __@b4 infrastructure, data, and procedures__
---- @griz
-# Our running case: __@ti2 Grizzly Inc.'s billing discount__
+big @one Take __@one+0.5 one change__
+text @fol Follow it from __@fol+1 the day somebody asked__ // to __@fol+3 the day it went live__
+big @wk That's __@wk+0.5* a walkthrough__
+--- @bb
+# Brown Bear Foods sells food to restaurants, online
 [left 38]
-image plan 1:1 w=470
+image delivery-truck 1:1 w=480
 [right]
-big Grizzly Inc.
-list plain
-- @req Request: __@d2 2% early-payment discount__
-- @d10 Paid on day 10: __@yes gets the discount__
-- @d11 Paid on day 11: __@no=yellow no discount__
-- @gl Posts to the __@gla sales discounts account__
+text @was Delivery costs $15
+big @new __@new+1 Free delivery__ on orders // of ((@new2=black $200 or more))
+--- @you
+# You're the auditor
+cards h=250
+- @h1 ![plan] __@h1+0.3 The policy__ ;; What's supposed to happen
+- @h2 ![old-folder] __@h2+0.3 This one change__ ;; What did happen
 ```
 
-A change management walkthrough picks [ti1] one real production change and follows it from its first ticket to live monitoring. [what] At every stop, the auditor checks whether the change stayed [b1] authorized, tested, and documented, [seg] [b2] segregated, and [b3] reversible. [all] Remember, those rules apply to [b4] hardware, firewall rules, configurations, and data, not just program code. At Bear Co., changing a firewall rule protecting accounting servers without a ticket broke change management even though no code changed. [griz] Now let's follow one billing change at [ti2] Grizzly Inc. [req] The billing manager asks IT to add a [d2] 2% early-payment discount. [d10] Invoices paid within 10 days [yes] get the discount. [d11] Paid on day 11, [no] they don't. [gl] Every discount posts straight to [gla] sales discounts. [title] In this video, we'll trace this change through [request] ticket and pre-deploy approval, [testing] environments and testing, [release] separate release and monitoring, and [evidence] the exact audit evidence left behind. Then we'll cover [convert] data conversion control totals and [review] the post-implementation review.
+How do you find out if a company [real] really does what its policy says? [one] You take one change to its system, [fol] and you follow it, from the day somebody asked for it to the day it went live. [wk] That's called a walkthrough. [bb] Brown Bear Foods sells food to restaurants, online. [was] Delivery costs $15. In March, the sales manager wanted one small change. [new] Free delivery, on every order [new2] of $200 or more. [you] You're the auditor. [h1] You've got the company's policy in one hand, [h2] and this one change in the other. [title] In this video, we'll stop at each step, and ask for the record that proves it happened. One of those records is going to be missing. Then we'll look at what a walkthrough can't tell you, and at a change that moves data, and not a program.
 
-## Ticket, risk assessment, and approval (request)
+## Somebody asks (ask)
 
 ```screen
 strip 1
-# __@ti1 Write the acceptance rules__ before anyone codes
+# First, find out __@pol+1 what the policy says__
 [left 38]
 image checklist 1:1 w=460
 [right]
-big Ticket in Jira or ServiceNow
 list numbers
-- @r1 Reason & risk ;; Scope and __@r1b affected modules__
-- @r2 __@r2+0.2* Acceptance criteria__ ;; Day 10 yes, day 11 no, // __@r2b agreed up front__
-- @r3 Rollback plan ;; Steps to __@r3b reverse a failure__
-- @r4 Pre-deploy approval ;; Owner or __@r4b Change Advisory Board__
---- @date
-strip done 1 @b6 Before deploy
-# Approval must come __@ti2=yellow before deployment__
-timeline 0..10 pad=0
-- @t1 1.5 w=260 __@t1b May 10__ ;; Ticket opened & tested
-- @t2 5 w=280 __@t2b May 14__ ;; Deployed to production
-- @t3 8.5 w=290 __@t3b=yellow May 18__ ;; Approved 4 days late
-- @sp span gray 5..8.5 Live without authorization
-text @br Bear Co.: __@b6=yellow* 6 of 25__ non-emergency changes __@b6b approved late__ = __@ex* 6 authorization exceptions__
+- @y1 Somebody asks, __@y1+0.6 in a ticket__
+- @y2 Somebody else approves, __@y2+0.8 before the work__
+- @y3 It's tested, and __@y3+1 the results are kept__
+- @y4 __@y4+0.3 Another person__ puts it live
+- @y5 Somebody __@y5+0.5 watches it__ for a week
+--- @tkt
+strip done 1 March 3
+# Then open the ticket
+doc Ticket 2207 ;; March 3
+- @k1 Who asked | The sales manager
+- @k2 Why | To get bigger orders
+- @k3 It works if | __@k3a $200__ pays nothing, and // __@k3b $199.99__ pays $15
+- @k4 To undo it | Put back last week's version
+--- @crt
+# Those are called __@crt+0.5* acceptance criteria__
+[left 38]
+image signing 1:1 w=480
+[right]
+big @bf Written down __@bf+0.5 before anybody builds it__
+text @af Afterward? __@af+2=yellow You'd just describe what you got__
 ```
 
-Step one starts in a ticketing tool such as Jira or ServiceNow. [r1] The billing manager opens a formal request stating the business reason, the risk, and [r1b] which modules the discount affects. [r2] Before anyone writes a single line of code, she writes the [ti1] acceptance criteria into the ticket: day 10 gets 2%, day 11 gets zero, and the entry hits sales discounts. [r2b] Criteria agreed up front keep testing honest, because criteria written afterward tend to describe whatever got built. [r3] The ticket also documents a rollback procedure so operations knows how to [r3b] reverse a failed release. [r4] Then the business owner, or a [r4b] change advisory board for higher-risk changes, authorizes the work. [date] Watch the timing trap: approval must come [ti2] before deployment. [t1] If a change is tested on [t1b] May 10, [t2] pushed live on [t2b] May 14, [t3] and signed off on [t3b] May 18, [sp] unapproved code ran live for four days. [br] At Bear Co., all 25 sampled changes passed staging tests, yet [b6] 6 non-emergency changes were [b6b] approved two to five days late. Signing afterward only acknowledges a change; unless handled under the emergency policy, those are [ex] 6 authorization exceptions.
+[pol] Before you look at the change, you read the policy. This one is short. [y1] Somebody asks for the change, in a ticket. [y2] Somebody else approves it, before the work starts. [y3] It gets tested, and the results are kept. [y4] Another person puts it live. [y5] And somebody watches it for a week. Those are our five stops. [tkt] So here's the first one, the ticket. It's number 2207, from March 3. [k1] The sales manager asked for it, [k2] to get bigger orders. [k3] And look at this part. It says how we'll know that it works. [k3a] An order of exactly $200 pays nothing for delivery. [k3b] An order of $199.99 still pays $15. [k4] And the ticket says how to undo the change, if it goes wrong. [crt] That part about how we'll know it works has a name. Those are the acceptance criteria. [bf] They're written down before anybody builds a thing. [af] If you write them afterward, you just describe what you got. So the first stop is fine.
 
-## Building and testing across environments (testing)
+## Somebody else says yes (approve)
 
 ```screen
 strip 2
-# Keep environments apart, and __@ti1 mask test data__
-[left 42]
-image laptops 1:1 w=440
-[right]
-svg h=380 w=860
-<trail y="110" stops="e1 140, e2 430, e3 720" />
-<icon name="terminal" x="140" y="16" size="64" data-at="e1" />
-<icon name="flask-conical" x="430" y="16" size="64" class="green" data-at="e2" />
-<icon name="server" x="720" y="16" size="64" data-at="e3" />
-<text x="140" y="176" text-anchor="middle" class="sm" font-weight="500" data-at="e1">Development</text>
-<text x="140" y="218" text-anchor="middle" class="ax sm" data-at="e1">Developers</text>
-<text x="430" y="176" text-anchor="middle" class="sm" font-weight="500" data-at="e2">Staging / QA</text>
-<text x="430" y="218" text-anchor="middle" class="ax sm" data-at="e2">Masked data</text>
-<text x="720" y="176" text-anchor="middle" class="sm" font-weight="500" data-at="e3">Production</text>
-<text x="720" y="218" text-anchor="middle" class="ax sm" data-at="e3">No dev access</text>
-<text x="430" y="318" text-anchor="middle" class="sm" data-at="msk" hl="msk+0.3">Polar Inc.: mask SSNs and bank numbers</text>
---- @qa
-# Testing widens in scope, and __@ti2 version control__ tracks code
+# Who said yes, __@when2 and when__?
+timeline 0..12 pad=190
+- @a1 0 March 3 ;; The sales manager asks
+- @a2 4 March 5 ;; The sales director approves
+- @a3 6.6 March 6 ;; The work starts
+text @a4 A different person: __@a4+0.3 yes__
+text @a5 Allowed to approve it: __@a5b yes__
+text @a6 Before the work started: __@a6b* yes__
+--- @em
+strip done 2 March 5
+# Is __@em+1=yellow "fine with me"__ enough?
 [left 38]
-image robot-test 1:1 w=450
+image approval-seal 1:1 w=440
 [right]
-list numbers
-- @q1 Unit test ;; Dev checks __@q1b one module__
-- @q2 Integration & system ;; QA checks __@q2b connected specs__
-- @q3 __@q3+0.2* Regression test__ ;; Reruns library for __@q3b old features__
-- @q4 Version control (Git) ;; Diffs lines; __@q4b restores old code__
---- @uat
-strip done 2 @u4 Business signs
-# __@ti3 User acceptance testing (UAT)__ belongs to the business
-[left 38]
-image signing 1:1 w=460
-[right]
-big @u0 Who tests against the criteria?
-list
-- (v@u1) @u1 Grizzly Inc. billing staff run __@u1b day-10 and day-11 cases__
-- (v@u2) @u2 Billing manager __@u4* signs off UAT__ in the ticket
-- (x@u3) @u3 Polar Inc. trap: IT manager signed payroll UAT // __@u3b=yellow* IT cannot grade its own work__
+big @nm A name, a date, and the change it's for
+text @em2 Kept __@em2+0.5 in the ticket__, where anybody can find it
 ```
 
-Next, Grizzly's change travels across three separate environments. [e1] Developers build the logic in development. [e2] Testing runs in staging, also called test or {QA|Q A}, mirroring production. [e3] Production is live, with developers locked out. [msk] Watch the data privacy trap at Polar Inc.: its database administrator copied live payroll records, complete with Social Security and bank account numbers, into staging for realism. Logging queries or restricting access doesn't fix that. Never copy live production data into test environments unless you [ti1] mask or anonymize sensitive fields first. [qa] Inside staging, testing widens step by step. [q1] The developer runs unit tests on [q1b] the discount module alone. [q2] The {QA|Q A} team runs integration tests confirming the discount passes cleanly into receivables and the general ledger, plus system tests against [q2b] full specifications. [q3] Regression testing pulls earlier cases from the test library so [q3b] existing features like invoice numbering and credit memos don't break. [q4] Meanwhile, [ti2] version control such as Git keeps every source-code version so developers can compare two releases line by line and [q4b] restore the earlier code if a billing bug hits production, as Panda Industries needed when a release broke its discounts. [uat] Finally comes [ti3] user acceptance testing, or {UAT|U A T}. [u0] Who owns it? [u1] Grizzly's billing staff test the [u1b] day-10 and day-11 cases, [u2] and the billing manager [u4] signs off {UAT|U A T} in the ticket. [u3] At Polar Inc., an IT project manager ran and signed payroll {UAT|U A T}. That fails immediately: [u3b] IT cannot grade its own work. Only the business owner confirms business needs are met.
+The second stop is the approval, and there are three things to check. [when2] The sales manager [a1] asked on March 3. [a2] The sales director approved it on March 5. [a3] The work started on March 6. [a4] So is it a different person? Yes. [a5] Is that somebody who's allowed to approve it? You look in the policy, [a5b] and yes. [a6] And was it before the work started? [a6b] Yes. [em] What if somebody tells you that the director said "fine with me" in the hallway? You can't check that. [nm] You want a name, a date, and the change that it's for, [em2] kept in the ticket.
 
-## Separate release and live monitoring (release)
+## Three tests, and a missing one (testing)
 
 ```screen
 strip 3
-# __@ti1 Someone else__ promotes the tested code
-[left 42]
-image cicd-release-gate 3:2 w=490
-[right]
-list
-- (v@p1) @p1 __@p1+0.2* Independent release manager__ // or locked CI/CD pipeline
-- (v@p2) @p2 Developers have __@p2b=yellow* no production access__
-- (v@p3) @p3 Rollback plan ready for // __@p3b fast reversal__
-- (x@p4) @p4 Kodiak Corp. trap: programmer // copied __@p4b=yellow his own approved code__
---- @mon
-strip done 3 @m4 Ticket closed
-# __@ti2 Watch live behavior__, then close the trail
+# It's built, and tested, __@aw+0.5 away from the live system__
 [left 38]
-image siem-log-radar 1:1 w=450
+image software-code-sprint 1:1 w=500
 [right]
-list numbers
-- @m1 Deploy live ;; System writes __@m1b deployment log__
-- @m2 Monitor logs ;; Watch __@m2b error queues & jobs__
-- @m3 Verify postings ;; Confirm __@m3b live GL entries__
-- @m4 Close ticket ;; Full trail __@m4b* ready for audit__
+big @vc Version control: __@vc2 three lines changed__
+text @vc3 And __@vc3+1 nothing else__
+text @msk The customers in it are __@msk+1 made up__
+text @msk2 Never __@msk2+0.5=yellow copies of real people__
+--- @tt
+# What does the policy want, and __@sees what do you see__?
+table The test | <The record
+- @t1 The developer checks the new lines | <@t1b __@t1b+0.3 March 9__
+- @t2 The testers check it with the rest | <@t2b __@t2b+0.3 March 11__
+- @t3 The sales team tries $200 and $199.99 | <@t3b __@t3b+0.3 Signed March 12__
+- @t4 The old tests are run again | <@t4b __@t4b+0.3=yellow Nothing__
+--- @sav
+strip done 3 One missing
+# "We ran it. __@sav2=yellow We just didn't save it__"
+[left 38]
+image lost-records 1:1 w=480
+[right]
+big @may Maybe they did
+text @cant But __@cant2=yellow you can't check it__
+--- @dev
+# So you write down __@dev2* a deviation__
+table The old tests | <What it says
+- @v1 The policy | <Run them, and keep the results
+- @v2 The ticket | <__@v2+1=yellow Nothing__
+text @wrk The change may work fine. __@wrk2=yellow It's still a deviation__
+text @once Next: did it happen __@once2 once, or all the time__?
 ```
 
-Now Grizzly's change is ready for production. [p1] An [ti1] independent release manager, or a locked {CI/CD|C I C D} pipeline with enforced peer review and automated test gates, promotes the tested code from staging to production. [p2] The developer who wrote the discount logic stays out of production, with [p2b] no direct update rights. [p3] Operations holds the rollback plan ready for [p3b] fast reversal if live billing fails. [p4] Watch Kodiak Corp.'s segregation flaw: changes were approved and tested in staging, yet once the IT manager signed off, the programmer [p4b] copied his own code into production. Even with good tickets and tests, letting the author deploy breaks segregation of duties, because nothing stops untested code next time. [mon] Release isn't the finish line. [m1] Pushing live writes an automatic [m1b] deployment log. [m2] Operations [ti2] monitors live behavior across [m2b] error queues and batch posting jobs. [m3] Billing confirms the first live discounts post to the [m3b] right general ledger accounts. [m4] Only then does the team close the ticket, leaving a [m4b] complete audit trail.
+The third stop is the longest. [aw] The change gets built and tested away from the live system. [vc] Version control shows you what was changed. [vc2] It's three lines, [vc3] and nothing else. That's what you want to see. [msk] And the customers in the test system are made up. [msk2] You don't copy real people's data into a place where every developer can look. [tt] Now the tests. For each one that the policy asks for, [sees] you ask for the record. [t1] The developer checked the new lines. [t1b] That's there, from March 9. [t2] The testers checked that it works with the rest of the system. [t2b] March 11. [t3] The sales team tried an order of $200, and one of $199.99, [t3b] and the sales manager signed on March 12. It has to be them, and not IT, because they know what they asked for. [t4] And the policy says to run all of the old tests again, in case the change broke something else. [t4b] There's nothing there. You ask the team, and [sav] they say, "We ran it. [sav2] We just didn't save it." [may] And maybe that's true. [cant] But you have no record, so [cant2] you can't check it. [dev] So you write down [dev2] a deviation. That's any place where what happened isn't what the policy says. [v1] The policy says to run the old tests, and keep the results. [v2] The ticket says nothing. [wrk] The change may work fine. [wrk2] It's still a deviation. [once] And your next question is whether this happened [once2] once, or all the time.
 
-## What a walkthrough proves, and misses (evidence)
-
-```screen
-strip 3
-# __@ti1 Exact audit evidence__ at every step
-table tight Walkthrough step | Evidence the auditor inspects
-- @e1 1. Request & risk | Ticket with reason, __@e1b rollback, and criteria__
-- @e2 2. Authorization | Owner or CAB sign-off __@e2b* before deploy__
-- @e3 3. Dev & testing | Git diff, QA logs, and __@e3b* business UAT sign-off__
-- @e4 4. Release & access | Deploy log, deployer ID, __@e4b* prod access list__
-- @e5 5. Monitoring | Live alerts, logs, and __@e5b ticket closure__
---- @lim
-# One clean walkthrough __@ti2=yellow proves less than you think__
-[left 38]
-image audit 1:1 w=450
-[right]
-big @po Polar Inc.: 1 clean change
-list tight
-- (v@l1) @l1 Proves controls are __@l1b* implemented__
-- (x@l2) @l2 Not all year: needs a __@l2b period sample__
-- (x@l3) @l3 Not completeness: trace __@l3b* production log__
-- (x@l4) @l4 Not who could deploy: inspect __@l4b access list__
-```
-
-Here is the [ti1] exact audit evidence you inspect at every stop. [e1] In the ticket: business justification, [e1b] rollback plan, and pre-agreed criteria. [e2] For authorization: owner or {CAB|C A B} approval timestamped [e2b] before deployment. [e3] For testing: the Git diff, {QA|Q A} logs, and [e3b] business owner {UAT|U A T} sign-off. [e4] For release: the server's deployment log, deployer user ID, and [e4b] production access list. [e5] For closure: [e5b] post-deploy monitoring records compared against written policy. Any departure between what happened and what the policy requires is a deviation. [lim] Now know the classic walkthrough trap. [po] At Polar Inc., an auditor picks one payroll change from tickets, traces it to monitoring, and every step agrees with policy. [l1] That proves only that Polar's controls are [l1b] implemented as documented. Three conclusions go [ti2] too far. [l2] One change doesn't prove year-long operating effectiveness; that requires a [l2b] sample across the period. [l3] Picking from tickets cannot prove nothing bypassed ticketing; finding un-ticketed changes means tracing backward from the [l3b] production deployment log. [l4] And seeing the release manager deploy this one change shows who did it, not who could; confirming developers stay out requires inspecting the [l4b] production access list.
-
-## Data conversion controls before go-live (convert)
+## Going live, and watching (release)
 
 ```screen
 strip 4
-# Moving data into a new system needs __@ti1 its own controls__
+# March 14: __@lv it goes live__
 [left 38]
-image handover 3:2 w=460
+image rocket-ship 1:1 w=480
 [right]
-list numbers
-- @c1 __@c1+0.2 Clean old data__ ;; Drop duplicates and // __@c1b obsolete records__
-- @c2 __@c2+0.2* Check three totals__ ;; Record count, dollar, // and __@c2b hash total__
-- @c3 __@c3+0.2 Owner sign-off__ ;; Reconcile trial balance // and __@c3b subledgers__
-- @c4 __@c4+0.2 Keep old read-only__ ;; Verify records __@c4b later__
---- @bear
-# Bear Co.: counts and dollars match, __@ti2=yellow hash total fails__
-table Bear Co., open receivables | Old system | New system | Match?
-- @b1 Number of open invoices | ((@b1a 4,800)) | 4,800 | Yes
-- @b2 Dollar total | ((@b2a $2,150,000)) | $2,150,000 | Yes
-- @b3 __@b3h* Hash total__ (customer IDs) | 18,420,900 | 18,419,750 | __@b3n=yellow* Differs__
-text @b4 Same count and dollars, yet __@b4b=yellow* wrong customer numbers__: hold sign-off
---- @panda
-strip done 4 @p4 $45,000 off
-# Panda Industries: __@ti3=yellow only the dollar total differs__
-[left 50]
-table Open AP | Old | New
-- @p1 Invoices | 1,250 | 1,250
-- @p2 Dollars | ((@p2a=black $3,480,000)) | ((@p2b $3,435,000))
-- @p3 Vendor hash | 9,876,540 | 9,876,540
+big @o1 Who put it there?
+text @o2 The system's log: __@o2b the release manager__
+text @o3 __@o3+0.5 Not the developer__ who wrote it
+text @o3b One person with both jobs __@o3b+1.5=yellow can change anything__
+--- @o4
+# And who __@o4+1 could have__ put it there?
+[left 38]
+image access-list-review 1:1 w=500
 [right]
-bridge h=330 $ min=3400000
-- @p2 (start) Old AP | 3480000
-- @p4 green Altered // amounts | -45000
-- @p5 (total) New AP | 3435000
-text @p6 40 past-due invoices? __@p6b=yellow Distractor__
+big @o5 The people who can change the live system
+text @o5b Developers on the list: __@o5b+0.5* none__
+--- @w0
+strip done 4 March 14
+strip done 5 March 21
+# Did anybody __@w0+1 watch it__?
+[left 38]
+image dashboard-inspector 1:1 w=480
+[right]
+table The first day | Orders
+- @w1 $200 or more | 96
+- @w2 Charged for delivery | __@w2+0.5* 0__
+text @w3 Watched for a week, and __@w3+1.5 closed on March 21__
 ```
 
-Now scale up from one code change to replacing an entire system. Moving master files, like customers, vendors, and employees, plus open balances into a new system needs [ti1] four data conversion controls. [c1] First, clean old data before moving it, removing duplicates, fixing known errors, and dropping [c1b] obsolete records so old problems don't carry over. [c2] Second, compare three control totals from the old system against the new system: record count, dollar total, and [c2b] hash total. [c3] Third, have business owners reconcile the old closing trial balance and [c3b] subledger totals to the new opening balances, compare parallel-run outputs before retiring the old system, and formally sign off. [c4] Fourth, keep the old database read-only so anyone can verify converted records [c4b] later. [bear] See what each total diagnoses at Bear Co. moving open receivables. [b1] Both systems hold [b1a] 4,800 invoices, ruling out dropped or duplicated records. [b2] Both total [b2a] $2,150,000, so no amount changed. [b3] Only the [b3h] hash total of customer numbers, a sum meaningless on its own, [ti2] [b3n] differs. [b4] That proves some invoices landed under the [b4b] wrong customer numbers, so Bear holds go-live sign-off until every mismatch is fixed. [panda] Now try Panda Industries moving open {AP|A P}. [p1] Counts agree at 1,250 invoices. [p3] Vendor hash totals agree at 9,876,540, confirming every invoice reached the right vendor. [p2] Only dollars [ti3] differ, falling from [p2a] $3,480,000 to [p2b] $3,435,000, [p4] $45,000 off, [p5] proving invoice amounts were altered during the move. [p6] And knowing 40 invoices are more than 90 days past due is a pure [p6b] exam distractor.
+The fourth stop is March 14, when [lv] it goes live. [o1] Who put it there? Don't ask. [o2] Look at the system's own log. It was [o2b] the release manager, [o3] and not the developer who wrote it. That matters. [o3b] A person who can write a change and also put it live can change anything, and nobody would see it. [o4] So you also ask who could have done it. [o5] You read the list of people who can change the live system, [o5b] and there are no developers on it. Good. [w0] And the last stop. Did anybody watch it afterward? [w1] On the first day, 96 orders were for $200 or more. [w2] None of them was charged for delivery. [w3] They watched it for a week, and then they closed the ticket, on March 21.
 
-## The post-implementation review (review)
+## What one change can't tell you (limits)
 
 ```screen
 strip off
-# Go-live is not the end: __@ti1 post-implementation review__
+# Four good stops, and __@dv1=yellow one deviation__
 [left 38]
-image review-talk 1:1 w=460
+image policy-and-practice-side-by-side 1:1 w=500
 [right]
-big @kd Kodiak Corp., 6 months after go-live
-list numbers
-- @v1 __@v1+0.2* Business case__ ;; Actual costs & benefits // vs. __@v1b approved plan__
-- @v2 __@v2+0.2* Live controls__ ;; Do approval rules // __@v2b work as designed__?
-- @v3 __@v3+0.2* Lessons learned__ ;; Improvements for // the __@v3b next project__
---- @diff
-# Do not mix up __@ti2 four change reviews__
-cards h=160
-- @d1 ![signing] __@d1+0.2 UAT__ ;; Before go-live: // meets user needs
-- @d2 ![handover] __@d2+0.2 Parallel run__ ;; Old & new live // side by side
-- @d3 ![robot-test] __@d3+0.2 Regression__ ;; Retests old code // after changes
-- @d4 ![report] __@d4+0.2* Post-impl. review__ ;; Months later: // __@d4b value & controls__
+big @now These steps __@now2* are in place__
+text @now3 The company does more than __@now3+1 write them down__
+--- @lim
+# What can't you say, __@lim2=yellow from one change__?
+table You still don't know | <So you need
+- @m1 If it worked __@m1+1 all year__ | <@m1b __@m1b+0.3* A sample__ from the whole year
+- @m2 If a change __@m2+1 skipped the ticket__ | <@m2b __@m2b+0.5* The live system's log__
+- @m3 If the old tests are __@m3+1.5 often missing__ | <@m3b __@m3b+0.5* More tickets__
+text @pk You picked this one __@pk+1=yellow from the tickets__, so of course it has one
 ```
 
-Conversion work doesn't end on go-live day. A few months later, organizations hold a [ti1] post-implementation review. [kd] Take Kodiak Corp.: six months after its new purchasing system went live, a team from internal audit and purchasing checks three things. [v1] First, do actual costs and benefits match the [v1b] approved business case? [v2] Second, do the approval controls configured in the system actually [v2b] operate as designed? [v3] Third, what lessons from this rollout should shape Kodiak's [v3b] next system project? [diff] Keep these [ti2] four exam labels straight. [d1] {UAT|U A T} happens before go-live to confirm business requirements. [d2] A parallel run operates old and new systems side by side before retiring the old one. [d3] Regression testing reruns earlier cases after a code change. [d4] Only the post-implementation review looks back months after go-live at [d4b] business-case value, live controls, and lessons learned.
+So, five stops. Four of them were good, and [dv1] one has a deviation. What can you say now? [now] You can say that these steps [now2] are in place. [now3] The company didn't just write them down. It uses them. [lim] But be careful about [lim2] what you can't say. [m1] You can't say that they worked all year. This was one change, in March. [m1b] For that, you need a sample from the whole year. [m2] You can't say that every change had a ticket. [pk] You picked this one from the tickets, so of course it has one. [m2b] To find a change that skipped the ticket, you start from the live system's log. [m3] And you can't say if the old tests are often missing. [m3b] For that, you open more tickets.
 
-## Everything on one screen (recap)
+## When the yes comes late (late)
 
 ```screen
-# One change, and one conversion, in order
-recap
-- @r1 :clipboard-list: Request & criteria | @r1b Write __@z1* acceptance criteria__ and rollback up front
-- @r2 :calendar: Authorization | @r2b Approved __@z2* before deployment__; late sign-off fails
-- @r3 :user-check: Testing & UAT | @r3b Mask staging data; __@z3* business owner__ signs UAT
-- @r4 :rocket: Separate release | @r4b Independent deployer; __@z4=yellow* no dev access__ to prod
-- @r5 :search: Walkthrough limit | @r5b Proves __@z5* implementation__ only, not full year or bypasses
-- @r6 :table-2: Data conversion | @r6b Clean, match __@z6* count, dollars, hash__, then review later
+# Another ticket, and __@lt=yellow the dates don't work__
+timeline 0..12 pad=190
+- @l1 2 April 8 ;; It goes live
+- @l2 8.5 April 13 ;; The director // approves it
+- @l3 span gray 2..8.5 Live, and nobody said yes
+text @l4 Signing later __@l4+2=yellow doesn't fix those five days__
+text @l5 It says the director __@l5+1 knows about it now__
+--- @emg
+# Isn't that how __@emg+1 an emergency__ works?
+[left 38]
+image night-repair-crew 1:1 w=480
+[right]
+big @e1 Yes, if __@e1+0.5* the policy says so__
+text @e2 For this one, nothing was broken
+text @e3 So it's __@e3+0.5=yellow an exception__, and you write it down
 ```
 
-Here it is on one screen. [r1] Start with a ticket capturing risk, rollback steps, and [r1b] [z1] pre-agreed acceptance criteria before coding starts. [r2] Confirm authorization was [r2b] [z2] dated before deployment; approving a normal change late is an exception. [r3] Keep environments apart, mask production data copied to staging, and ensure the [r3b] [z3] business owner signs {UAT|U A T}, never IT. [r4] Use an independent deployer so developers keep [r4b] [z4] zero direct production access, then monitor live behavior. [r5] Remember one clean walkthrough proves [r5b] [z5] implementation only; full-year reliance takes a sample, and completeness starts from the production log. [r6] And for data conversions, clean first, agree [r6b] [z6] counts, dollars, and hash totals, keep old data read-only, and hold a post-implementation review months later.
+So you open another ticket. [lt] Look at the dates on this one. [l1] It went live on April 8. [l2] The director approved it on April 13. [l3] So for five days, a change was running that nobody had said yes to. [l4] Signing it later doesn't fix those five days. [l5] It only tells you that the director knows about it now. [emg] You might say, "Isn't that how an emergency works?" [e1] It is, if the policy says so, and if it really was an emergency. [e2] But nothing was broken here. Somebody just forgot. [e3] So it's an exception, and you write it down.
+
+## When the change is the data (convert)
+
+```screen
+# It isn't always __@mv0+1 a program__
+cards h=250
+- @x1 ![firewall] __@x1+0.3 A firewall rule__ ;; Who can get in
+- @x2 ![calendar] __@x2+0.3 A setting__ ;; A limit, or a date
+- @x3 ![database] __@x3+0.3 The data itself__ ;; Moved to a new system
+--- @mv
+# The same company __@mv+1 moves its bills__ to a new system
+[left 38]
+image moving 1:1 w=500
+[right]
+big @mv2 Now __@mv2+0.5 the data__ changes place
+text @mv3 The record you ask for: __@mv3+1.5* three totals__
+--- @tot
+# 640 unpaid bills, before and after
+table Added up | Old system | New system | <So
+- @c1 How many | 640 | @c1b 640 | <@c1c None was lost
+- @c2 Supplier numbers | 3,312,076 | @c2b 3,312,076 | <@c2c The suppliers look right
+- @c3 Dollars | $918,400 | @c3b $919,300 | <@c3c __@c3c+0.5=yellow An amount changed__
+text @hs Supplier numbers, added up: __@hs+1* a hash total__
+--- @nine
+# Off by ((@nine+0.8=black $900))
+[left 38]
+image calculator-tape 1:1 w=460
+[right]
+big @n9 $900 __@n9+0.5 divides by 9__
+text @n10 Often, __@n10+0.3 two digits traded places__
+text @n11 One bill was for $1,240
+text @n12 Now it says __@n12+0.5=yellow $2,140__
+--- @own
+# Who says that __@own+1 the move is done__?
+[left 38]
+image second-partner-review 1:1 w=500
+[right]
+list numbers
+- @s1 __@s1+0.3 Fix it__, and run the totals again
+- @s2 __@s2+0.5* The owner of the numbers__ signs
+- @s3 The old data stays, and __@s3+1 nobody can change it__
+- @s4 Months later: __@s5* a post-implementation review__
+```
+
+[mv0] Both of those were changes to a program. But the same five stops work for [x1] a firewall rule, which decides who can get into the network, [x2] or for a setting. [x3] And sometimes, the change is the data. [mv] Say that Brown Bear Foods moves its unpaid bills to a new system. [mv2] The data goes from one place to another, [mv3] and the record that you ask for is three totals. [tot] [c1] The old system had 640 bills, [c1b] and the new one has 640, [c1c] so none was lost. [c2] Then you add up the supplier numbers. [hs] That sum means nothing by itself, and it's called a hash total. [c2b] It's the same on both sides, [c2c] so the suppliers look right. [c3] But the dollars went from $918,400 [c3b] to $919,300. [c3c] So an amount changed on the way. [nine] It's off by $900. And here's an old trick. [n9] $900 divides evenly by 9, [n10] and that often means that two digits traded places. [n11] So they look, and they find it. One bill was for $1,240, [n12] and now it says $2,140. [own] [s1] They fix it, and run the totals again. [s2] The person who owns the numbers signs, and not IT. [s3] The old data stays, and nobody can change it. [s4] And a few months later, somebody asks if the new system does what the company bought it to do. [s5] That's the post-implementation review.
+
+## The record at every stop (recap)
+
+```screen
+# At every stop, __@rc ask for the record__
+recap
+- @r1 :message-square: Ask | A ticket, with __@r1+1.5* how we'll know it works__
+- @r2 :user-check: Approve | Somebody else, __@r2+1.5* before the work__
+- @r3 :flask-conical: Test | __@r3+1* Every test__ the policy asks for, with results
+- @r4 :rocket: Release | __@r4+1* Not the developer__, by the system's own log
+- @r5 :eye: Watch | __@r5+0.8* A week__, and then the ticket closes
+text @rd No record? __@rd2=yellow It's a deviation__, even if the change works
+```
+
+So at every stop, [rc] ask for the record. [r1] The ticket, with how we'll know that it works. [r2] The approval, from somebody else, before the work starts. [r3] Every test that the policy asks for, with its results. [r4] The release, by somebody who isn't the developer, and you read that in the system's own log. [r5] And a week of watching, before the ticket closes. [rd] If there's no record, [rd2] it's a deviation, even if the change works fine.
 
 ## Where to go next (outro)
 
-[links] Every solid change leaves an unbroken trail from ticket to live monitoring and beyond. [next] In the next unit, we move from systems to data, starting with data warehouses and why analytical tables form a star.
+[links] So don't ask if they follow the policy. Pick one change, and go and see. [next] In the next video, somebody at the head office asks one big question, and the cash registers in 40 stores slow to a crawl. We'll see where a question like that belongs, and why the data there is laid out like a star.

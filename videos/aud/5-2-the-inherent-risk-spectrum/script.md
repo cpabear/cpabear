@@ -100,7 +100,8 @@ list plain
 - @n2 __@n2+0.2 Nothing to guess__
 --- @pay
 # Payroll is __@ti2 a lot bigger__
-columns h=340 $ Payroll, in millions
+cap Koala Inc.'s payroll, in millions
+columns h=300 $
 - @p1 First quarter | 3.5
 - @p2 Second | 3.5
 - @p3 Third | 3.5
@@ -206,9 +207,11 @@ svg h=440
 <g><picture name="battery-shelf" x="760" y="212" width="225" height="210" /><text x="760" y="336" text-anchor="middle">Batteries</text></g>
 <g><picture name="city-bikes" x="1185" y="212" width="225" height="210" /><text x="1185" y="336" text-anchor="middle">City sale</text></g>
 <g data-at="sw!" data-fx="fade"><picture name="battery-time" x="1455" y="212" width="225" height="210" /><text x="1455" y="336" text-anchor="middle" hl="sw+0.6">Warranty</text></g>
+<text x="800" y="414" text-anchor="end" data-at="s2m" hl="s2m+0.4">$2 million sits above</text>
+<text x="812" y="414" data-at="s14" hl="s14+0.3">$14 million</text>
 ```
 
-Now the last one. Koala has a new battery, with a new warranty. [fix] If it breaks, Koala fixes it for free, [est] and it expects that to cost [est2] $2 million. That's a small number, next to payroll. But [ti1] nobody has used this battery for long. [when] So what does Koala [ti2] really know? [m4] It's been selling the battery for four months. [m60] And the warranty lasts five years. [unk] Nobody knows how many will fail by then. [cnt4] So count the factors. [w1] The battery is new, and that's change. [w2] There's very little history, and that's uncertainty. [w3] So Koala's engineers have to use judgment, and that's subjectivity. [w4] And its managers get a bonus on profit, so a low estimate is good for them. [w5] That's bias. We have four factors, and they're [ti3] all pushing the same way. [top] So the [sw] $2 million goes above everything else, [ti4] even the $14 million.
+Now the last one. Koala has a new battery, with a new warranty. [fix] If it breaks, Koala fixes it for free, [est] and it expects that to cost [est2] $2 million. That's a small number, next to payroll. But [ti1] nobody has used this battery for long. [when] So what does Koala [ti2] really know? [m4] It's been selling the battery for four months. [m60] And the warranty lasts five years. [unk] Nobody knows how many will fail by then. [cnt4] So count the factors. [w1] The battery is new, and that's change. [w2] There's very little history, and that's uncertainty. [w3] So Koala's engineers have to use judgment, and that's subjectivity. [w4] And its managers get a bonus on profit, so a low estimate is good for them. [w5] That's bias. We have four factors, and they're [ti3] all pushing the same way. [top] So where does the warranty go? [sw] Right up here, [ti4] at the top. [s2m] It's only $2 million, and it sits above everything else, [s14] even payroll, at $14 million.
 
 ## Where would you put this one? (nvidia)
 
@@ -260,11 +263,11 @@ text @bo For both, __@bo+0.5* every fraud risk__ is significant, // __@mdl+0.8 e
 cards h=190
 - @r1 ![covered-eyes] __@r1+0.3* Override__ ;; By management
 - @r2 ![bike-buyer] __@r2+0.3* Revenue__ ;; The presumed // fraud risk
-- @r3 ![handshake] __@r3+0.4* Related parties__ ;; Deals __@r3b outside // normal business__
+- @r3 ![handshake] __@r3c* Related parties__ ;; Deals __@r3b outside // normal business__ // (AICPA rules)
 text @tr Look for these __@tr+0.5 before the biggest number__
 ```
 
-So what happens [zone] at this end? When inherent risk is close to the upper end, it's called [ti1] a significant risk. For Koala, that's [zc] the city sale, [zw] and the warranty. [pc] The two sets of rules [ti2] define it differently. [ai] The AICPA uses [ai2] the spectrum. [pc2] For a public company, the PCAOB says it in fewer words: [spc] a risk that needs special audit consideration. [bo] And for both, every fraud risk is a significant risk, [mdl] even one from the middle of the scale, like a theft of batteries that's big enough to matter. [rule] So some of them are significant [ti3] wherever you'd put them on the scale. [r1] Management could override the controls, and that's a risk in every company. [r2] There's the fraud risk that you presume in revenue. [r3] And there are significant deals with related parties, [r3b] outside the normal course of business. On the exam, [tr] look for one of those before you look for the biggest number.
+So what happens [zone] at this end? When inherent risk is close to the upper end, it's called [ti1] a significant risk. For Koala, that's [zc] the city sale, [zw] and the warranty. [pc] The two sets of rules [ti2] define it differently. [ai] The AICPA uses [ai2] the spectrum. [pc2] For a public company, the PCAOB says it in fewer words: [spc] a risk that needs special audit consideration. [bo] And for both, every fraud risk is a significant risk, [mdl] even one from the middle of the scale, like a theft of batteries that's big enough to matter. [rule] So some of them are significant [ti3] wherever you'd put them on the scale. [r1] Management could override the controls, and that's a risk in every company. [r2] There's the fraud risk that you presume in revenue. [r3] And in an AICPA audit, like Koala's, so is a significant deal with [r3c] a related party, [r3b] outside the normal course of business. On the exam, [tr] look for one of those before you look for the biggest number.
 
 ## A significant risk gets more work (work)
 

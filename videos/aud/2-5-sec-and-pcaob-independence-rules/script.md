@@ -31,7 +31,7 @@ stack max=46.1 EY's bill to Walmart for fiscal 2026
 - @au gray 44.7 ((@au+0.3 $44.7 million)) ;; The audit
 stack max=46.1
 - @ot green 1.4 __@ot+0.9 $1.4 million__ ;; All other work
-small @wal Walmart, 2026 proxy statement
+small @wal __@wal2 $46.1 million__ in all. Walmart, 2026 proxy statement
 --- @com
 # Walmart's committee __@ti3* said yes first__
 logo walmart | ey
@@ -45,7 +45,7 @@ list plain
 - @tax0 EY did no tax work, // but tax work __@tax1 isn't banned__
 ```
 
-An auditor has to be independent. [ind] That means that nothing ties it to the company it audits. [two] For a public company, [sec] the SEC and [pca] the PCAOB add rules of their own, and [ti1] they're stricter. [dec] Above all, they decide two things: [sel] what else the auditor can sell to that company, [yes] and who has to say yes first. [wal] Here's what that looks like at Walmart. For fiscal 2026, its auditor, {EY|E Y}, billed it $46.1 million. [au] $44.7 million of that was for the audit, [ti2] or 97%. [ot] All the other work came to $1.4 million. [com] And [ac] the audit committee, [ac1] a few members of Walmart's board, had [ti3] said yes to all of it [bef] before the work began. [tax0] {EY|E Y} did no tax work for Walmart. [tax1] That isn't banned. It just didn't do any. [title] In this video, [grizzly] an ice cream company goes public, and we're its auditors. We'll see [test] the question behind the SEC's rules, [ban] what we have to stop doing, [tax] what we can keep, [committee] and how its committee says yes. Then we'll look at [people] whose tax return we can't do, [circle] who else in our firm the rules reach, [year] and what we put in writing every year.
+An auditor has to be independent. [ind] That means that nothing ties it to the company it audits. [two] For a public company, [sec] the SEC and [pca] the PCAOB add rules of their own, and [ti1] they're stricter. [dec] Above all, they decide two things: [sel] what else the auditor can sell to that company, besides the audit, [yes] and who has to say yes before the work starts. [wal] Here's what that looks like at Walmart. For fiscal 2026, its auditor, {EY|E Y}, billed it [wal2] $46.1 million. [au] $44.7 million of that was for the audit, [ti2] or 97%. [ot] All the other work came to $1.4 million. [com] And [ac] the audit committee, [ac1] a few members of Walmart's board, had [ti3] said yes to all of it [bef] before the work began. [tax0] {EY|E Y} did no tax work for Walmart. [tax1] That isn't banned. It just didn't do any. [title] In this video, [grizzly] an ice cream company goes public, and we're its auditors. We'll see [test] the question behind the SEC's rules, [ban] what we have to stop doing, [tax] what we can keep, [committee] and how its committee says yes. Then we'll look at [people] whose tax return we can't do, [circle] who else in our firm the rules reach, [year] and what we put in writing every year.
 
 ## Grizzly Inc. goes public (grizzly)
 
@@ -133,10 +133,11 @@ list numbers
 - @b5 Internal audits
 --- @g2
 # And __@g2+0.5 the other four__
-cards h=230
-- @g2 ![boss] __@g2+1.5 We'd be management__ ;; @b6 Making its decisions, // or choosing its people
-- @g3 ![megaphone] __@g3+1.4 We'd take its side__ ;; @b7 Broker, or // investment banker ;; @b8 Lawyer, or // expert witness
-- @b9 ![gavel] Anything else ;; That __@b9+1.7 the PCAOB bans__
+table What's wrong with it | The service
+- @b6a __@b6a+0.4 We'd be management__ | @b6 6. Making its decisions, or choosing its people
+- @g3 __@g3+0.9 We'd take its side__ | @b7 7. Its broker, or its investment banker
+- @g3 Here, too | @b8 8. Its lawyer, or its expert witness
+- @b9 The PCAOB says so | @b9 9. Anything else that __@b9+2.0 the PCAOB bans__
 --- @gr
 # Which of __@ti2 our four jobs__ can we keep?
 table What we did for Grizzly Inc. | Now that it's public
@@ -147,7 +148,7 @@ table What we did for Grizzly Inc. | Now that it's public
 text @x5 The committee __@x5+1.6=yellow can't allow__ a banned service
 ```
 
-So [sx0] where does that list come from? [sx] It's in the Sarbanes-Oxley Act, a law from 2002. [sx1] Congress banned nine services for a public company's auditor, [sx2] and the SEC put them in its rules. [nine] All [ti1] nine have a reason behind them. [g1] In five of them, we'd be checking our own work. [b1] That's bookkeeping, [b2] setting up the computer system that the numbers come from, [b3] valuing something, [b4] actuarial work, like that pension cost, [b5] and internal audits. [g2] In the next one, we'd be management, [b6] making its decisions, or choosing its people. [g3] Then there are two where we'd take its side: [b7] as its broker, or its investment banker, [b8] and as its lawyer, or an expert who speaks for it. [b9] And the ninth is anything else that the PCAOB decides to ban. [gr] Now go back to [ti2] our four jobs. [x1] Keeping the books is banned. [x2] The pension cost is actuarial work, so that's banned. [x3] Internal audits are banned. [x4] But the tax return isn't on the list. [x5] And if a service is banned, even the audit committee can't allow it.
+So [sx0] where does that list come from? [sx] It's in the Sarbanes-Oxley Act, a law from 2002. [sx1] Congress banned nine services for a public company's auditor, [sx2] and the SEC put them in its rules. [nine] All [ti1] nine have a reason behind them. [g1] In five of them, we'd be checking our own work. [b1] That's bookkeeping, [b2] setting up the computer system that the numbers come from, [b3] valuing something, [b4] actuarial work, like that pension cost, [b5] and internal audits. [g2] Then come the other four. [b6a] In number six, we'd be management, [b6] making its decisions, or choosing its people. [g3] Next are two where we'd take its side: [b7] as its broker, or its investment banker, [b8] and as its lawyer, or an expert who speaks for it. [b9] And the ninth is anything else that the PCAOB decides to ban. [gr] Now go back to [ti2] our four jobs. [x1] Keeping the books is number one, so it's banned. [x2] The pension cost is actuarial work, so that's banned, too. [x3] Internal audits are number five. [x4] But the tax return isn't on the list. [x5] And if a service is banned, even the audit committee can't allow it.
 
 ## Can we still do the tax return? (tax)
 
@@ -167,15 +168,21 @@ list numbers
 - @s1 We describe the work and the fee // __@s1+0.9 in writing__
 - @s2 We talk about __@s2+1.6 our independence__
 - @s3 We __@s3+0.3 write down__ what was said
-text @ic For __@ic+0.8 internal control__ work: written scope // and independence discussion, without a fee structure
+text @ic For __@ic+1.5 internal control__ work, it's the same, // but __@ic2* the fee can stay out__
 --- @nt
 # The PCAOB bans __@nt+0.7=yellow two kinds of tax work__
-cards h=250
-- @t1 ![tax-shelter] A __@t1+0.6=yellow listed__, aggressive, // or __@t1b=yellow confidential__ tax plan ;; For the company
-- @t2 ![shoebox] Tax work for the people // who __@t2+1.4=yellow oversee the numbers__ ;; For themselves
+[left 34]
+image tax-shelter 1:1 w=440
+[right]
+big @t1 1. Some tax plans __@t1+1.2 for the company__
+list plain
+- @tl __@tl+0.5=yellow Listed__: the IRS has called it tax avoidance
+- @ta __@ta+0.5=yellow Aggressive__: our idea, to avoid tax, and not // __@ta2 more likely than not__ to be allowed
+- @t1b __@t1b+0.5=yellow Confidential__: the client has to keep it secret
+big @t2 2. Tax returns for the people // who __@t2+1.8 oversee the numbers__
 ```
 
-Is [ti1] tax work allowed, then? Look at two companies [a0] that {EY|E Y} audits. [a1] For fiscal 2025, Apple paid it $4.5 million for tax work. [a2] Walmart paid nothing. [a3] Both are fine, as long as the committee says yes first. [st] And before the committee decides, the PCAOB wants [ti2] three steps from us. [s1] We describe the work in writing, and what we'd charge for it. [s2] We talk with the committee about what it could do to our independence. [s3] And we write down what was said. [ic] For nonaudit work on the company's internal control, we describe the scope in writing, discuss the potential effects on our independence, and document that discussion, though the rule does not require a written fee structure. [nt] But the PCAOB bans two kinds of tax work. [t1] One is a listed transaction that the IRS flags as tax avoidance, or another aggressive tax plan made to avoid tax that isn't at least more likely than not to be allowed. [t1b] A confidential one is banned, too, where the client has to keep the plan secret. [t2] The other is personal tax work for the people who oversee the numbers. We'll come back to them.
+Is [ti1] tax work allowed, then? Look at two companies [a0] that {EY|E Y} audits. [a1] For fiscal 2025, Apple paid it $4.5 million for tax work. [a2] Walmart paid nothing. [a3] Both are fine, as long as the committee says yes first. [st] And before the committee decides, the PCAOB wants [ti2] three steps from us. [s1] We describe the work in writing, and what we'd charge for it. [s2] We talk with the committee about what it could do to our independence. [s3] And we write down what was said. [ic] If the extra work is about Grizzly's internal control, and not its taxes, it's the same three steps, [ic2] except that we don't have to put the fee in writing. [nt] But the PCAOB bans two kinds of tax work. [t1] The first is a risky tax plan for the company, and there are three of those. [tl] A listed one, which means that the IRS has called it tax avoidance. [ta] An aggressive one: it was our idea, it's there to avoid tax, and it isn't at least [ta2] more likely than not to be allowed. [t1b] And a confidential one, where the client has to keep the plan secret. [t2] The second kind is personal tax work for the people who oversee the numbers. We'll come back to them.
 
 ## How the committee says yes (committee)
 
@@ -217,7 +224,7 @@ list numbers
 text @m3 If we all knew and just forgot to ask, __@m3+1.5=yellow it fails__
 ```
 
-So how does the committee say yes? [h1] At a public company, the audit committee [ti1] hires us, sets our pay, and oversees our work. [h2] It has to say yes to every service before it starts, even the audit. The exam calls that [h2b] preapproval. [h2c] It can go service by service, or write detailed rules ahead of time. [h3] It can also let one of its members say yes, and tell the others later. [cf] But it can't leave that to management. Say that [ti2] Grizzly's CFO signs our letter for a tax project. [c1] The fee is $30,000. [c2] The CFO agreed, [c3] and the audit committee never heard about it. [c4] That signature isn't enough, [c4b] so we can't start. [ex] There's one small exception, called [dm] de minimis, which means too small to matter. [e1] Say that Grizzly pays us [e1b] a million dollars this year, for everything. [e2] For all the work like this together, the limit is [ti3] 5% of that, so $50,000. [e3] And during the audit, we also did a project for [e3b] $40,000, and nobody had asked the committee. So we're under the limit. [mo] There are two more tests. [m1] When we started, Grizzly [m1b] didn't see that this wasn't part of the audit. [m2] And the committee hears about it promptly, and says yes [m2b] before the audit ends. [m3] If everybody knew, and we just forgot to ask, that's not good enough.
+So how does the committee say yes? [h1] At a public company, the audit committee [ti1] hires us, sets our pay, and oversees our work. [h2] It has to say yes to every service before it starts, even the audit. The exam calls that [h2b] preapproval. [h2c] It can go service by service, or write detailed rules ahead of time. [h3] It can also let one of its members say yes, and tell the others later. [cf] But it can never leave that to management. Say that [ti2] Grizzly's CFO signs our letter for a tax project. [c1] The fee is $30,000. [c2] The CFO agreed, [c3] and the audit committee never heard about it. [c4] That signature isn't enough, [c4b] so we can't start. [ex] There's one small exception, called [dm] de minimis, which means too small to matter. [e1] Say that Grizzly pays us [e1b] a million dollars this year, for everything. [e2] For all the work like this together, the limit is [ti3] 5% of that, so $50,000. [e3] And during the audit, we also did a project for [e3b] $40,000, and nobody had asked the committee. So we're under the limit. [mo] There are two more tests. [m1] When we started, Grizzly [m1b] didn't see that this wasn't part of the audit. [m2] And the committee hears about it promptly, and says yes [m2b] before the audit ends. [m3] If everybody knew, and we just forgot to ask, that's not good enough.
 
 ## Whose tax return we can't do (people)
 
@@ -259,10 +266,12 @@ list numbers
 - @o3 A partner or manager with __@o3b 10 hours // or more__ of other work for the client
 - @o4 The other partners in // __@o4+1.0 the lead partner's office__
 --- @fa
-# What about __@ti2 their families__?
-table Of a covered person | What breaks independence
-- @f1 Husband, wife, // or dependents | __@f1b=yellow Even one share__ of Grizzly Inc.
-- @f2 Any of them, or __@f2c+0.2 parents, // grown children, brothers, // and sisters__ | __@f2b=yellow A job__ there in accounting, // or overseeing the reporting
+# What about __@ti2 everybody else__?
+table Who | What breaks independence
+- @f1 Their husband, wife, // or dependents | __@f1b=yellow Even one share__ of Grizzly Inc.
+- @f3 Their parents, grown children, // brothers, or sisters | __@f3b=yellow More than 5%__ of the shares
+- @f2 Anybody in those two rows | __@f2b=yellow A job__ there in accounting, // or overseeing the reporting
+- @f4 Any other professional in our firm | __@f4b=yellow More than 5%__ of the shares
 --- @mn
 # Two rules about __@mn+0.4 money__
 cards h=250
@@ -270,7 +279,7 @@ cards h=250
 - @y2 ![stake] No fee that depends on the result ;; Such as __@y2b=yellow a share of a tax refund__. // The AICPA bans it, too
 ```
 
-Now, who can't own shares of Grizzly? Our firm can't, of course. And then there are the people that the SEC calls [ti1] covered persons. There are four groups, a lot like the AICPA's covered members. [o1] There's the audit team. [o2] There are their bosses, all the way up to the head of the firm. [o3] There's any partner or manager who does other work for Grizzly, for [o3b] ten hours or more. [o4] And there are the other partners in the lead partner's office. [fa] What about [ti2] their families? [f1] A husband, a wife, or a dependent can't own [f1b] even one share of Grizzly, just like the covered person. [f2] And nobody in the family can have [f2b] a job at Grizzly in accounting, or overseeing the reporting. [f2c] Here, parents, grown children, brothers, and sisters count, too. [mn] Then there are two rules about money. [y1] The SEC says that an audit partner can't be paid for [y1b] selling other work to that client. [y2] And just as under the AICPA's rules, we can't charge Grizzly a fee that depends on the result, [y2b] like a share of a tax refund.
+Now, who can't own shares of Grizzly? Our firm can't, of course. And then there are the people that the SEC calls [ti1] covered persons. There are four groups, a lot like the AICPA's covered members. [o1] There's the audit team. [o2] There are their bosses, all the way up to the head of the firm. [o3] There's any partner or manager who does other work for Grizzly, for [o3b] ten hours or more. [o4] And there are the other partners in the lead partner's office. [fa] What about [ti2] everybody else? [f1] Their husband, wife, and dependents can't own [f1b] even one share of Grizzly, just like the covered person. [f3] Their parents, grown children, brothers, and sisters can own a few, [f3b] but never more than 5%. [f2] And nobody in the family can have [f2b] a job at Grizzly in accounting, or overseeing the reporting. [f4] Then there's any other professional in our firm, even in a faraway office. [f4b] More than 5% of Grizzly breaks it there, too. [mn] Then there are two rules about money. [y1] The SEC says that an audit partner can't be paid for [y1b] selling other work to that client. [y2] And just as under the AICPA's rules, we can't charge Grizzly a fee that depends on the result, [y2b] like a share of a tax refund.
 
 ## What we write every year (year)
 
@@ -289,10 +298,12 @@ list numbers
 [left 38]
 image pcaob-board 1:1 w=460
 [right]
-big @ei1 Covers registered firms and // __@ei1+1.0 their associated persons__
+big @ei1 Since __@ei1+0.3 December 15, 2026__
+text @ei1b For the firm, and __@ei1b+0.6 its associated persons__
 list
-- (x@ei2) @ei2 No __@ei2+0.4=yellow* knowing or reckless__ // misrepresentation of facts
-- (x@ei3) @ei3 No __@ei3+0.4=yellow omitting material facts__ // or subordinating judgment
+- (x@ei2) @ei2 Getting a fact wrong, // __@ei2b=yellow knowingly or recklessly__
+- (x@ei3) @ei3 __@ei3+0.3=yellow Leaving out__ a material fact
+- (x@ei4) @ei4 Letting somebody else decide: // __@ei4b=yellow subordinating judgment__
 --- @cm
 # Private and public, __@ti2 side by side__
 table | Grizzly Inc., private | Grizzly Inc., public
@@ -302,11 +313,12 @@ table | Grizzly Inc., private | Grizzly Inc., public
 - @z4 A yearly letter | __@z4b Not required__ | __@z4c* Required__
 ```
 
-The PCAOB wants one more thing that private clients don't need. [v0] Before accepting a public audit, and [ti1] every year after, we write to the audit committee. [v1] We list every relationship affecting independence, [v2] discuss it and keep a record, [v3] and confirm our independence in writing. [ei] Under PCAOB {EI|E I} 1000, [ei1] registered firms and associated persons must act with integrity and objectivity: [ei2] never knowingly or recklessly misrepresenting facts, [ei3] omitting material facts, or subordinating judgment. [cm] Here is Grizzly before and after, [ti2] side by side. [z1] One set of rules becomes three. [z2] Keeping its books? [z2b] Yes, if management decides; [z2c] now, never. [z3] Its tax return? [z3b] Yes before; [z3c] now only with preapproval. [z4] The yearly letter? [z4b] Not required before, [z4c] now required.
+The PCAOB wants one more thing that private clients don't need. [v0] Before accepting a public audit, and [ti1] every year after, we write to the audit committee. [v1] We list every relationship affecting independence, [v2] discuss it and keep a record, [v3] and confirm our independence in writing. [ei] And it has its own rule for integrity and objectivity, called {EI|E I} 1000. [ei1] Since December 15, 2026, [ei1b] it covers the firm, and everybody who works on its public audits. [ei2] You can't misstate a fact, [ei2b] knowingly or recklessly. [ei3] Leaving out a fact that matters is just as bad. [ei4] And you can't let somebody else make up your mind for you, [ei4b] not the client, and not your boss. [cm] So here's Grizzly before and after, [ti2] side by side. [z1] One set of rules has become three. [z2] Can we keep its books? [z2b] We could, as long as management decided. [z2c] Now, never. [z3] Its tax return? [z3b] That was the same, [z3c] and now the committee has to say yes first. [z4] And a yearly letter? [z4b] Nobody asked for one before, [z4c] and now we have to write it.
 
 ## Before you go (recap)
 
 ```screen
+# What changes at __@ti1 a public company__
 recap
 - @r1 :scale: AICPA, SEC, and PCAOB | Follow __@r1+1.8* the strictest__
 - @r2 :eye: The SEC's test | __@r2+0.9* A reasonable investor__ with all the facts
@@ -316,7 +328,7 @@ recap
 - @r6 :users: The CFO's own tax return | __@r6+1.4=yellow* Banned__
 ```
 
-Let's go over it. [r1] A public company has three sets of rules, and you follow the strictest. [r2] The SEC's test is a reasonable investor, who knows all the facts. [r3] Nine services are banned, and no safeguard helps. [r4] Tax work is fine, if the audit committee says yes first. [r5] The de minimis exception stops at 5% of the year's fees, and it has two more tests. [r6] And we can't do a personal tax return for the CFO, or for anyone else who oversees the reporting.
+Let's go over what changes at [ti1] a public company. [r1] It has three sets of rules, and you follow the strictest. [r2] The SEC's test is a reasonable investor, who knows all the facts. [r3] Nine services are banned, and no safeguard helps. [r4] Tax work is fine, if the audit committee says yes first. [r5] The de minimis exception stops at 5% of the year's fees, and it has two more tests. [r6] And we can't do a personal tax return for the CFO, or for anyone else who oversees the reporting.
 
 ## See you there (outro)
 

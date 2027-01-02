@@ -42,7 +42,7 @@ list plain
 - @j9 It had written off __@j9b only $1.5 billion__
 ```
 
-When a company sells on credit, some of its customers [h1] will never pay. [h2] The allowance for credit losses is the company's estimate of [h3] the money that it [h3b] doesn't expect to get. [h4] It's subtracted from the receivables, [h5] so the balance sheet shows only [h5b] what should really come in. [jp] Look at JPMorgan Chase, in the first three months of 2020. Its allowance started at [j1] $14.3 billion. [j2] A new rule added $4.3 billion on the first day. That's CECL, for [j2a] current expected credit losses, the rule in this video. That [j2b] $4.3 billion wasn't an expense. Starting the rule changed [j2c] retained earnings instead. [j3] The bank wrote off only $1.5 billion of loans. [j5] But it recorded [j5b] $8.3 billion of expense, [j6] and the allowance ended at $25.4 billion. [j7] Why so much? It was looking [j7b] ahead. The pandemic had just started, and the bank's forecast had the economy shrinking fast. [j8] So most of that expense was for losses that it [j8b] expected. [j9] It had only written off [j9b] $1.5 billion so far. [title] In this video, we'll see [early] why the loss comes first, [aging apart] how to estimate it, and [off] what happens when a customer fails. Then we'll find [exp debit back] the expense, and look at [other] customers who paid too much.
+When a company sells on credit, some of its customers [h1] will never pay. [h2] The allowance for credit losses is the company's estimate of [h3] the money that it [h3b] doesn't expect to get. [h4] It's subtracted from the receivables, [h5] so the balance sheet shows only [h5b] what should really come in. [jp] Look at JPMorgan Chase, in the first three months of 2020. The allowance for its loans started at [j1] $14.3 billion. [j2] A new rule added $4.3 billion on the first day. That's CECL, for [j2a] current expected credit losses, the rule in this video. That [j2b] $4.3 billion wasn't an expense. Starting the rule changed [j2c] retained earnings instead. [j3] The bank wrote off only $1.5 billion of loans. [j5] But it recorded [j5b] $8.3 billion of expense, [j6] and the allowance ended at $25.4 billion. [j7] Why so much? It was looking [j7b] ahead. The pandemic had just started, and the bank's forecast had the economy shrinking fast. [j8] So most of that expense was for losses that it [j8b] expected. [j9] It had only written off [j9b] $1.5 billion so far. [title] In this video, we'll see [early] why the loss comes first, [aging apart] how to estimate it, and [off] what happens when a customer fails. Then we'll find [exp debit back] the expense, and look at customers who [disc] pay early, or [other] pay too much.
 
 ## Why the loss comes first (early)
 
@@ -128,7 +128,8 @@ image one-apart 1:1 w=500
 [right]
 big @p2 It owes $10,000, and it is bankrupt
 list plain
-- @p3 __@p4 Take it out__ of the schedule
+- @p0 The other shops: __@p0b* a pool__, one estimate
+- @p3 __@p4 Take it out__ of the pool
 - @p5 Estimate its loss __@p6* by itself__
 - @p7 Leave it in, and you // __@p8=yellow count it twice__
 --- @x1
@@ -138,7 +139,8 @@ image weigh-dates 1:1 w=500
 [right]
 big @x1b A practical expedient
 list plain
-- @x3 For __@x3b current accounts receivable and // contract assets__ from customer contracts
+- @x3 Current receivables and contract // assets from __@x3b sales to customers__
+- @x8 __@x8+0.2=yellow Not for loans__
 - @x4 Today's conditions are // __@x5* assumed to last__
 - @x6 __@x7=yellow Still adjust__ past losses for them
 --- @v0
@@ -152,7 +154,7 @@ list plain
 - @v6 The looking stops when // __@v7 the statements are ready__
 ```
 
-Two things can change the estimate. First, say that one of those shops owes Bear [p2] $10,000, and it's filed for bankruptcy. It isn't like the others anymore, so it [p1] stands alone. [p3] [p4] Take it out of the schedule, [p5] and estimate its loss [p6] by itself. [p7] If you do that, and also leave it in, [p8] you've counted it twice. [x1] Second, there's a shortcut, called [x1b] a practical expedient. A company may [x2] skip the forecast. [x3] It's only for [x3b] current accounts receivable and current contract assets from revenue contracts with customers, not for loans or other short-term receivables. [x4] The company just assumes that the conditions on December 31 [x5] will last. [x6] But it [x7] still has to adjust its past losses to match those conditions. [v0] And a company that uses the shortcut, and isn't public, [v1] can do one thing more. [v2] It can look at which customers paid [v3] after year-end. [v4] If the money's already in, those balances [v5] need no allowance. [v6] It can keep looking until [v7] the statements are ready to go out.
+Two things can change the estimate. First, say that one of those shops owes Bear [p2] $10,000, and it's filed for bankruptcy. [p0] The other shops are all alike, so Bear can estimate them together, as a group called [p0b] a pool. But this one isn't like the others anymore, so it [p1] stands alone. [p3] [p4] Take it out of the pool, [p5] and estimate its loss [p6] by itself. [p7] If you do that, and also leave it in, [p8] you've counted it twice. [x1] Second, there's a shortcut, called [x1b] a practical expedient. A company may [x2] skip the forecast. [x3] It's only for current accounts receivable and contract assets that come from [x3b] sales to customers, [x8] and not for loans. [x4] The company just assumes that the conditions on December 31 [x5] will last. [x6] But it [x7] still has to adjust its past losses to match those conditions. [v0] And a company that uses the shortcut, and isn't public, [v1] can do one thing more. [v2] It can look at which customers paid [v3] after year-end. [v4] If the money's already in, those balances [v5] need no allowance. [v6] It can keep looking until [v7] the statements are ready to go out.
 
 ## When a shop fails (off)
 
@@ -193,7 +195,7 @@ journal The $500 that came back
 - @q4 Cr __@q4+0.2 Accounts receivable__ | 500
 ```
 
-Now it's November of Year 2, and that shop [o1] closes for good. [o2] It still owes Bear [o2b] $3,000. [o3] So Bear [o4] writes it off. [w0] [w1] Debit the allowance, [w2] and credit accounts receivable. There's [w3] no expense here. [w4] Bear already recorded one, back when it [w5] built the allowance. [n0] And look at the balance sheet. [n1] Before the write-off, the shops owed $180,000. [n2] The allowance was $6,000, [n2b] so the net was $174,000. [n3] The write-off takes $3,000 off the receivables, [n4] and $3,000 off the allowance. [n6] So the net [n5] doesn't move at all. [rc] And sometimes, a customer [rc1] pays after all. [rc2] Say that [rc2b] $500 comes in from a shop that Bear wrote off long ago. [rc3] First, you [rc4] undo the write-off. [rc5] Then you [rc6] record the cash. [q1] So put the $500 back in receivables, [q2] and back in the allowance. [q3] Then debit cash, [q4] and take the receivable off again. It's [q5] not a gain. All it does is raise the allowance.
+Now it's November of Year 2, and that shop [o1] closes for good. [o2] It still owes Bear [o2b] $3,000. [o3] So Bear [o4] writes it off. [w0] [w1] Debit the allowance for $3,000. That's what it was for. [w2] And credit accounts receivable, because that money isn't coming. There's [w3] no expense here. [w4] Bear already recorded one, back when it [w5] built the allowance. [n0] And look at the balance sheet. [n1] Before the write-off, the shops owed $180,000. [n2] The allowance was $6,000, [n2b] so the net was $174,000. [n3] The write-off takes $3,000 off the receivables, [n4] and $3,000 off the allowance. [n6] So the net [n5] doesn't move at all. [rc] And sometimes, a customer [rc1] pays after all. [rc2] Say that [rc2b] $500 comes in from a shop that Bear wrote off long ago. [rc3] First, you [rc4] undo the write-off. [rc5] Then you [rc6] record the cash. [q1] So put the $500 back in receivables, [q2] and back in the allowance. [q3] Then debit cash, [q4] and take the receivable off again. It's [q5] not a gain. All it does is raise the allowance.
 
 ## The expense is what is missing (exp)
 
@@ -215,6 +217,7 @@ list plain
 journal December 31, Year 2
 - @en1 Dr __@en1+0.2 Credit loss expense__ | 7,000
 - @en2 Cr __@en2+0.2 Allowance for credit losses__ | 7,000
+text @en4 The allowance ends the year at __@en4+0.6 $8,000__
 --- @bs
 # The balance sheet shows __@bs1 what should come in__
 statement Bear Co. ;; From its statements, Year 2
@@ -227,7 +230,7 @@ statement Bear Co. ;; From its statements, Year 2
 text @b5 Not __@b6 the $8,000 needed__, and not __@b7 the $5,500 written off__
 ```
 
-So where does the expense come from? Follow the allowance through Year 2. [e1] It starts at $6,000. [e2] Write-offs take out $5,500, [e3] and the money that came back adds $500. [e3b] That leaves [e3c] $1,000. [e4] But the aging schedule says that [e4b] it has to end at [e4c] $8,000. [e5] So Bear needs [e5b] $7,000 more, and that's the expense for the year. [en] [en1] Debit credit loss expense, [en2] and credit the allowance. That [en3] fills the gap. [bs] Now look at the statements. [b1] The shops owe $200,000. [b2] The allowance takes off $8,000. [b3] The net is $192,000, and that's [bs1] what should really come in. [b4] And the income statement has $7,000 of expense. [b5] That isn't [b6] the $8,000 from the schedule, and it isn't [b7] the $5,500 that Bear wrote off.
+So where does the expense come from? Follow the allowance through Year 2. [e1] It starts at $6,000. [e2] Write-offs take out $5,500, [e3] and the money that came back adds $500. [e3b] That leaves [e3c] $1,000. [e4] But the aging schedule says that [e4b] it has to end at [e4c] $8,000. [e5] So Bear needs [e5b] $7,000 more, and that's the expense for the year. [en] So on December 31, Bear records it. [en1] Debit credit loss expense for $7,000, [en2] and credit the allowance. That [en3] fills the gap, [en4] and the allowance ends the year at $8,000. [bs] Now look at the statements. [b1] The shops owe $200,000. [b2] The allowance takes off $8,000. [b3] The net is $192,000, and that's [bs1] what should really come in. [b4] And the income statement has $7,000 of expense. [b5] That isn't [b6] the $8,000 from the schedule, and it isn't [b7] the $5,500 that Bear wrote off.
 
 ## When the balance is on the wrong side (debit)
 
@@ -279,16 +282,40 @@ table The allowance in Year 3 | Amount
 - @k6 (total) At the end | $9,000
 --- @ka
 # Only write-offs __@kc bring it down__
-bridge h=420 $
+bridge h=360 $
 - @kb (start) Start of // Year 3 | 8000
-- @kb+0.6 Expense | +6500
-- @kb+1.2 Came // back | +300
+- @kb3a Expense | +6500
+- @kb4a Came // back | +300
 - @kd! Written // off | -5800
 - @kb2 (total) End of // Year 3 | 9000
-eq @kb3 $14,800 - $9,000 = | @kd ((@kd+0.6 $5,800))
+eq @kb5 $8,000 + $6,500 + $300 = ((@kb5+0.3=black $14,800))
+eq @kb3 $14,800 - $9,000 = ((@kd+0.6 $5,800))
 ```
 
-A question can also turn this around. It gives you the expense, and [k1] leaves out the write-offs. Say that it's Year 3. [k2] The allowance starts at $8,000. [k3] The expense is $6,500, [k4] and $300 comes back from old write-offs. [k6] At the end of the year, the allowance is $9,000. [k5] So how much did Bear [k5b] write off? [ka] Start with everything that went in. [kb] $8,000, plus $6,500, plus $300, is $14,800. [kb2] But only $9,000 is left, [kb3] and only write-offs [kc] bring it down. [kd] So Bear wrote off $5,800.
+A question can also turn this around. It gives you the expense, and [k1] leaves out the write-offs. Say that it's Year 3. [k2] The allowance starts at $8,000. [k3] The expense is $6,500, [k4] and $300 comes back from old write-offs. [k6] At the end of the year, the allowance is $9,000. [k5] So how much did Bear [k5b] write off? [ka] Start with everything that went in. [kb] $8,000, [kb3a] plus $6,500, [kb4a] plus $300, is [kb5] $14,800. [kb2] But only $9,000 is left, [kb3] and only write-offs [kc] bring it down. [kd] So Bear wrote off $5,800.
+
+## Customers who pay early (disc)
+
+```screen
+# Bear Co. offers __@ti1 a discount for paying early__
+[left 38]
+image early-discount-saved 1:1 w=500
+[right]
+big @d1 $10,000 of skis, __@d1b 2/10, n/30__
+list plain
+- @d2 2% off __@d2b within 10 days__
+- @d3 The full price __@d3b within 30__
+- @d4 10,000 × 2% = __@d4+1* $200__
+--- @gn
+# The $200 can be recorded __@ti2 in two ways__
+table | Gross method | Net method
+- @g1 At the sale | ((@g2 $10,000)) | ((@g3 $9,800))
+- @g4 Paid in time | @g5 __@g5+0.2 Sales discounts__ of $200 | @g6 Nothing more
+- @g7 Paid late | @g8 Nothing more | @g9 __@g9+0.2 Extra revenue__ of $200
+text @g10 Sales discounts __@g11* lower revenue__. They are not a credit loss.
+```
+
+Not every dollar that doesn't come in is a credit loss. Sometimes, Bear gives [ti1] a discount for paying early. [d1] It sells $10,000 of skis, and the invoice says [d1b] {2/10, n/30|two ten, net thirty}. [d2] That means 2% off if the shop pays [d2b] within 10 days, [d3] and the full price [d3b] within 30. [d4] 2% of $10,000 is $200. [gn] You can record that in [ti2] two ways. [g1] Under the gross method, the sale goes in at [g2] the full $10,000. Under the net method, it's [g3] $9,800, without the discount. [g4] Say the shop pays in time. The gross method then [g5] records a $200 sales discount, [g6] and the net method has nothing more to do. [g7] Say it pays late. [g8] Now the gross method has nothing more, [g9] and the net method records $200 of extra revenue. [g10] Sales discounts [g11] lower revenue, and they never touch the allowance.
 
 ## Customers who paid too much (other)
 

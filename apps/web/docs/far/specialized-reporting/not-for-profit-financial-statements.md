@@ -69,6 +69,20 @@ buckets h=250
   - Perpetual (endowment)
 ```
 
+The top of the statement looks like a business's balance sheet, and only the bottom differs. Suppose that Kodiak Kennels Inc., a business, and Bear Haven, a not-for-profit animal shelter, have the same totals:
+
+| | Kodiak Kennels Inc. | Bear Haven |
+|---|---:|---:|
+| Total assets | \$400,000 | \$400,000 |
+| Total liabilities | \$100,000 | \$100,000 |
+| Common stock | \$120,000 | |
+| Retained earnings | \$180,000 | |
+| Net assets without donor restrictions | | \$235,000 |
+| Net assets with donor restrictions | | \$65,000 |
+| Total equity, or total net assets | \$300,000 | \$300,000 |
+
+The business shows where its equity came from. The shelter shows what donors have said about its net assets.
+
 ### Net Assets Without Donor Restrictions {/* #net-assets-without-donor-restrictions */}
 
 These are resources with **no donor-imposed restrictions**. The governing board may set some of them aside for a purpose, creating **board-designated** funds (a board-designated endowment is sometimes called a **quasi-endowment**). Board-designated funds stay in the **without donor restrictions** class, because the board can reverse its own designation at any time. They may be shown separately within that class or disclosed in the notes.
@@ -83,6 +97,8 @@ These are resources subject to **donor-imposed** stipulations of two kinds:
 <Picture name="notes" />
 
 Notes to the statement of financial position describe the amounts and purposes of donor restrictions and board designations. NFPs also disclose information about **liquidity**: qualitative information on how they manage liquid resources to meet cash needs for general expenditures within one year, and quantitative information on the financial assets available for those expenditures within one year of the balance sheet date. [Worked Example: NFP Statement of Financial Position](./nfp-statement-of-financial-position.md) builds a complete statement and its liquidity note from a trial balance and supporting documents.
+
+Bear Haven shows why readers need that note. It has \$90,000 in the bank, and Friday's payroll is \$40,000, so it seems to have plenty. But \$65,000 of the cash is a gift that the donor restricted to a new cat wing. Only \$25,000 is available for payroll and the shelter's other general expenses, which is \$15,000 too little. The balance of cash does not say so by itself.
 
 ---
 
@@ -173,6 +189,47 @@ Expenses are reported by **function**:
 
 Many natural expenses, such as salaries, occupancy, and depreciation, benefit more than one function and must be allocated across program and supporting services on a reasonable and consistent basis (for example, salaries based on estimates of time and effort, and occupancy or depreciation based on square footage). Under U.S. GAAP for not-for-profit entities, every NFP must disclose in its notes a description of the **methods used to allocate costs** among program and supporting functions.
 
+<Picture name="heart-screening" />
+
+To find a cost's function, ask what it was for, not what kind of cost it is. Kodiak Heart Fund, a not-for-profit, sends nurses out in a van to give free heart screenings. The van's depreciation may sound like an office cost, but the van is there for the screenings, so it is a program expense. The yearly audit is management and general, and the pay of the person who writes requests for grants is fundraising.
+
+One bill may belong to all three. The fund pays \$60,000 of rent for one building and divides it by floor space: \$40,000 for the screening rooms, \$12,000 for the office, and \$8,000 for the fundraisers. Once every cost has both labels, one table holds them all:
+
+```statement
+Kodiak Heart Fund
+Expenses by Nature and Function, Year 1
+
+| Programs | Management and general | Fundraising | Total
+Salaries | $220,000 | $50,000 | $15,000 | $285,000
+Medical supplies | 65,000 | - | - | 65,000
+Printing and postage | 35,000 | - | 15,000 | 50,000
+Rent | 40,000 | 12,000 | 8,000 | 60,000
+Depreciation | 30,000 | 8,000 | 2,000 | 40,000
+---
+Total expenses | $390,000 | $70,000 | $40,000 | $500,000
+===
+```
+
+The table adds up to the same \$500,000 across and down. Donors often look first at the program share: \$390,000 of \$500,000, or 78 cents of each dollar, went to the mission.
+
+<RealExample logos="american-heart-association" title="Where 82 cents of each dollar went">
+
+In the year ended June 30, 2026, the American Heart Association spent about \$1.36 billion. [Its audited statements](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en) sort that money by function, and a table sets each function against the kinds of cost in it. About \$1.11 billion went to programs, such as research, training, and public health education. Management and general took \$121 million, and fundraising took \$124 million. By our own arithmetic, that is 82, 9, and 9 cents of each dollar:
+
+```drawing
+id: FIG-FAR-01683
+# 82 cents of each dollar went to programs
+text: One dollar of the American Heart Association's expenses in the year ended June 30, 2026, in three parts. 82 cents went to programs, 9 cents to management and general, and 9 cents to fundraising.
+slide: far/15.5/hook/2
+stack max=100 One dollar of expenses
+- green 82 82 cents ;; Programs
+- gray 18 18 cents ;; Management and general, // and fundraising
+```
+
+Its notes also give \$278 million of joint costs, mostly for special events and direct mail that serve a program and ask for money at once. About 24% of that was charged to fundraising, and the rest to programs and to management and general.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00714">
 
 Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, rescues and cares for injured bears and teaches the public about them. Its Year 1 expenses included:
@@ -233,6 +290,18 @@ stack max=200000 It fails any one of the three
 - gray 200000 $200,000 ;; Fundraising
 ```
 
+The list of people who get the mailing can change the answer by itself. Suppose that Kodiak Conservation Foundation pays for a booklet that tells campers to lock up their food, so that wild animals stay away, and that asks for a gift on its last page:
+
+| The mailing | Do the joint costs get split? |
+|---|---|
+| The booklet, to everyone with a camping permit | Yes: these people can act on the message |
+| The booklet, to past donors, picked because they gave before | No: it fails the audience criterion |
+| The booklet, to past donors who were picked because they also have a camping permit | It can: the need for the message is a main reason that they are on the list |
+| The booklet, to a bought list of people with high incomes | No: it fails the audience criterion |
+| A card to campers that says only "Wild animals need you, please give" | No: it fails the purpose and content criteria |
+
+Donors watch the result. Say that Kodiak's other costs for the year are \$600,000 of program expense, \$150,000 of management and general, and \$50,000 of fundraising, and that the booklet costs \$200,000, of which 60% is the advice to campers. When the cost may be split, programs are \$720,000 of the \$1,000,000 total, or 72 cents of each dollar. When it may not, they are \$600,000, or 60 cents, for the same booklet.
+
 <MultipleChoice id="MCQ-FAR-00715">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, spent \$90,000 to mail a brochure that urges parents to read to their children for 20 minutes a day and includes a reply card asking for donations. The content is, by Bruin's estimate, 40% educational. Bruin chose the recipients only because they had given to similar charities in the past. What amount, if any, of the mailing's cost should Bruin report as program services expense?
@@ -282,6 +351,8 @@ Contributions that donors restrict for the **acquisition of long-lived assets** 
 <Picture name="library-site" />
 
 Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under the FASB's crypto asset accounting rules, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
+
+The income on an endowment is sorted the same way. Suppose that Polar's endowment earns \$30,000 of dividends. If the university can spend them, they are an operating inflow, as they would be for a business. If the donor requires that the income be added to the endowment, it is restricted for a long-term purpose, and the \$30,000 is a financing inflow.
 
 For any gift of cash, then, ask who restricted it, and for what:
 
@@ -382,6 +453,12 @@ The change in net assets also includes revenues and gains that brought in no ope
 <Picture name="giving" />
 
 Donated securities have one more rule. If the NFP had no limitations of its own on selling them and converts them to cash nearly immediately after receiving them, the proceeds are classified as if the donor had given cash: an operating inflow, or a financing inflow if the donor restricted the gift to a long-term purpose. If instead the NFP holds the securities as investments and sells them later, the proceeds are an investing inflow.
+
+<RealExample logos="moma" title="Gifts subtracted in one section and added in another">
+
+In the year ended June 30, 2026, the Museum of Modern Art received \$11.4 million of cash that donors restricted to buildings and permanent endowment. Those gifts were revenue, so they are in the change in net assets. The museum's [statement of cash flows](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) subtracts them in operating activities and reports the same \$11.4 million in financing activities. The museum also sold \$3.5 million of donated securities that were restricted for the same purposes, and that cash is in financing activities too.
+
+</RealExample>
 
 Polar University's total net assets increased by \$700,000 in Year 1. The change includes \$60,000 of unrealized gains on investments, a \$20,000 gain on investments sold for \$220,000, and laboratory equipment donated at a fair value of \$90,000; depreciation was \$100,000. Net cash provided by operating activities is \$700,000 + \$100,000 - \$60,000 - \$20,000 - \$90,000 = \$630,000. The \$220,000 from the sale is an investing inflow, and the equipment gift is disclosed as a noncash investing and financing activity.
 
@@ -485,6 +562,76 @@ fork
 ```
 
 </MultipleChoice>
+
+### The Whole Statement, Both Ways {/* #the-whole-statement-both-ways */}
+
+<Picture name="two-checks" />
+
+Kodiak College, a private, not-for-profit college, gets two checks on the same day in Year 1, for \$400,000 each. The first donor writes that the money is for a new library. The second donor sets no limits, and the college's board votes to spend that check on the library too. The building is the same, but the first check is a financing inflow and the second is an operating inflow, because only a donor can restrict a gift.
+
+Kodiak's total net assets go up by \$900,000. That includes both checks, a \$50,000 unrealized gain on investments, and \$60,000 of donated laboratory equipment. Depreciation is \$120,000, receivables go up by \$30,000, and payables go up by \$10,000. The college also pays its builder \$650,000:
+
+```statement
+Kodiak College
+Statement of Cash Flows
+Year 1
+
+| Amount
+Cash flows from operating activities:
+  Change in total net assets | $900,000
+  Depreciation | 120,000
+  Increase in receivables | (30,000)
+  Increase in payables | 10,000
+  Contribution restricted for the library | (400,000)
+  Unrealized gain on investments | (50,000)
+  Contributed equipment | (60,000)
+---
+    Net cash provided by operating activities | 490,000
+Cash flows from investing activities:
+  Payments for the library building | (650,000)
+Cash flows from financing activities:
+  Contribution restricted for the library | 400,000
+---
+Increase in cash | $240,000
+===
+```
+
+Paying the builder is an investing outflow, whichever check the cash came from. The equipment brought in no cash, so the college discloses it as a noncash investing and financing activity. If some of the first check were still in the bank at year-end, it would be part of the ending balance, because the statement explains the change in all cash, restricted cash included.
+
+Under the direct method, the operating section lists the cash itself, and the other two sections stay as they are:
+
+```statement
+Kodiak College
+Cash Flows From Operating Activities, Direct Method
+
+| Year 1
+Cash received from students | $2,700,000
+Cash received from contributions without donor restrictions | 400,000
+Cash paid to employees and suppliers | (2,610,000)
+---
+Net cash provided by operating activities | $490,000
+===
+```
+
+The first check is not in this list, so there is nothing to take out. A business that uses the direct method must also present a reconciliation of net income to operating cash, which is the indirect method in a separate schedule. An NFP that uses the direct method does not have to present one.
+
+The usual mistake is to leave the first check in operating activities. That section would then show \$890,000, financing activities would show zero, and cash would still go up by \$240,000. No total gives the error away, so go back to what the donor wrote.
+
+In Year 2, the college pays the builder the last \$150,000, and the library opens. The donor's restriction is met when the library is placed in service, so \$400,000 moves from one class of net assets to the other on the statement of activities. No cash moves, so the release is nowhere on the statement of cash flows. The gift stays a financing inflow of Year 1, while the building is an investing outflow in each year that the college pays for it:
+
+```drawing
+id: FIG-FAR-01684
+# The gift and the building can be in different years
+text: A line of two years. In Year 1, the $400,000 gift comes in, which is financing, and the builder is paid $650,000, which is investing. In Year 2, the builder is paid $150,000, which is investing, and then the library opens.
+slide: far/15.9/later/3
+timeline 0..24 pad=0
+- 3 w=340 The gift, $400,000 ;; __Financing__
+- 9 w=340 The builder, $650,000 ;; Investing
+- 16 w=340 The builder, $150,000 ;; Investing
+- 22 w=250 Library opens
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+```
 
 ---
 
@@ -908,6 +1055,16 @@ small The general fund is the board's own, so it is left out.
 
 **Colleges and universities.** Tuition revenue is reported net of scholarships that require no service from the student, which are shown as a **scholarship allowance** (a reduction of gross tuition). Payments to students who perform services, such as teaching assistantships, are **expenses**. If Polar University bills \$10,000,000 of tuition, awards \$1,500,000 of merit scholarships, and pays \$400,000 of assistantship stipends, it reports net tuition revenue of \$8,500,000 and \$400,000 of compensation expense.
 
+The entry for the tuition keeps both the gross amount and the allowance:
+
+```journal
+Dr. Student accounts receivable[a]              8,500,000
+Dr. Scholarship allowance[cr]                   1,500,000
+    Cr. Tuition revenue[r]                           10,000,000
+```
+
+It does not matter to tuition who pays for the scholarships. If donors gave Polar University \$600,000 to use for scholarships, the gifts would be contribution revenue with donor restrictions, released from restriction as the university awards the scholarships. Net tuition revenue would still be \$8,500,000.
+
 <Picture name="heart-screening" />
 
 **Health care.** NFP hospitals follow the revenue recognition standard for patient revenue, reported at the amount the provider expects to be entitled to: gross charges less contractual adjustments with insurers, discounts, and **implicit price concessions** (amounts the provider does not expect to collect at the time of service). **Charity care**, service provided to patients who are not expected to pay, is **never recognized as revenue**; the notes disclose the charity care policy and its cost. **Bad debt expense** arises only when a patient's ability to pay declines after the service.
@@ -922,6 +1079,21 @@ Bear Valley Hospital has gross charges of \$5,000,000, contractual adjustments o
 | Net patient service revenue | \$3,650,000 |
 
 The charity care is excluded from revenue entirely. The notes disclose it at the hospital's cost of providing the care, not at the \$300,000 of standard charges.
+
+Charity care, implicit price concessions, and bad debts are all care that nobody pays for in full. What tells them apart is when the hospital knew:
+
+| What the hospital knew, and when | What it is | How it is reported |
+|---|---|---|
+| The patient qualifies for free care under its policy | Charity care | No revenue, and the cost in the notes |
+| At the time of service, it expected to collect less than it billed | Implicit price concession | Less revenue |
+| After the service, the patient's ability to pay got worse | Bad debt (a credit loss) | An expense, and revenue stays as it was |
+
+Suppose that patients who could pay when Bear Valley treated them later lose their jobs, and that the hospital no longer expects to collect \$40,000 from them. Net patient service revenue is still \$3,650,000, and the loss is an expense:
+
+```journal
+Dr. Credit loss expense (bad debt expense)[x]   40,000
+    Cr. Allowance for credit losses[ca]              40,000
+```
 
 <MultipleChoice id="MCQ-FAR-00737">
 

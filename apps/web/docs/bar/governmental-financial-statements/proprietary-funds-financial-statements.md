@@ -570,6 +570,19 @@ GASB 103 prescribes this order:
 
 **Unusual or infrequent items** replaced the old special and extraordinary items. They are transactions or events that are unusual in nature **or** infrequent in occurrence, such as flood damage, and each one is shown separately as the last flow before the change in net position. The notes say which program or function it relates to and whether management controlled it.
 
+The subtotal for noncapital subsidies shows whether a fund can keep running on its fees and its regular support. Polar City's bus system, for example, never covers its costs with fares. It has an operating loss of \$3,000,000, and the General Fund transfers \$3,200,000 to it every year. Operating income alone suggests a fund in trouble, but operating income (loss) and noncapital subsidies is a positive \$200,000. If the same \$3,200,000 had to be spent on new buses, it would be reported below the subtotal, which would stay at a \$3,000,000 loss.
+
+```drawing
+id: FIG-BAR-01522
+# The yearly transfer covers the loss on the buses
+text: A bus system's year. Its operating loss is $3,000,000, and the transfer from the General Fund is $3,200,000, which is $200,000 more than the loss.
+stack max=3200000 Operating loss: $3,000,000
+- gray 3000000 $3,000,000 ;; Costs that fares do not cover
+stack max=3200000 Transfer from the General Fund: $3,200,000
+- gray 3000000 $3,000,000 ;; Covers the loss
+- green 200000 $200,000 ;; Left
+```
+
 :::warning[Superseded Format]
 
 Older materials show "income before contributions, transfers, and special and extraordinary items," with capital contributions and transfers listed below nonoperating items. That is the superseded GASB 34 format. For 2027, transfers are noncapital subsidies (or, if restricted for capital, other nonoperating items), capital contributions are other nonoperating revenues, and special and extraordinary items no longer exist.

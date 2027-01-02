@@ -5,355 +5,286 @@ subtitle: Ask why it happened, and decide what else it touches
 bear: checklist
 voice: Gillian
 spoken: shine
-strip: Classify | Project | Measure | Controls
 links: Substantive Procedures: the chapter, practice questions, and a simulation
 ---
 
-## Why every exception gets a second look (hook)
+## When two numbers don't match (hook)
 
 ```screen
-# An exception is __@ti1 a difference__, not a verdict yet
+# An exception is __@t0 a difference__
+buckets h=230
+- @a1 ![ledger] What the company's books say
+  - @a2 This store owes __@a2b $26,000__
+- @b1 ![letter] What the evidence says
+  - @b2 The store says __@b2b=yellow $20,000__
+text @t2 It may be nothing, or __@t2b the first sign of a pattern__
+--- @qs
+# We ask __@q0 three questions__ about it
 [left 38]
 image magnifier 1:1 w=480
 [right]
-big Test of details exception
+list numbers
+- @q1 Are the books __@q1b really wrong__?
+- @q2 __@q2b* Why__ did it happen?
+- @q3 What else __@q3b* does it touch__?
+--- @co
+# Meet __@ko Kodiak Distribution Inc.__
+[left 38]
+image tagged-tents 1:1 w=480
+[right]
+big @k1 It sells tents __@k1b to stores__
 list plain
-- @rec What the client's books // __@rec2 recorded__
-- @evi What the audit evidence // __@evi2* actually supports__
-- @gap Your work starts when // the two __@gap2=yellow do not match__
---- @ask
-# One difference can mean __@ti2 three different things__
-cards h=190
-- @t1 ![calendar] __@t1b* Timing__ ;; Reverses cleanly // after year-end
-- @t2 ![misstatement-three-buckets] __@t2b* Misstatement__ ;; One stray error, // or a pattern
-- @t3 ![board] __@t3b=yellow* Fraud__ ;; Override or // fake entries
---- @rules
-# Both U.S. rulebooks ask __@ti3 the same question__
-[left 38]
-image workpaper-review-notes 1:1 w=480
-[right]
-list
-- (v@ai) @ai __@ai2* AICPA GAAS__ (nonissuers): // investigate nature and cause
-- (v@pc) @pc __@pc2* PCAOB__ (issuers): // project and weigh control impact
-- (x@ign) @ign Never set an exception aside // just because it __@ign2=yellow* looks small__
-small @ai AICPA GAAS: American Institute of CPAs // Generally Accepted Auditing Standards. // PCAOB: Public Company Accounting Oversight Board
+- @k2 On December 31, Year 2, // the stores owe it __@k2b $4,000,000__
+- @k3 Not public, so we follow __@k3b AICPA__ standards ;; @k3c American Institute of CPAs
 ```
 
-When a test of details turns up a difference between [rec] what the client [rec2] recorded and [evi] what your audit evidence [evi2] actually supports, you have found an exception. That difference is [ti1] not a final verdict yet. [gap] Your real audit work starts when the two numbers [gap2] do not match. [ask] One difference can mean [ti2] three very different things. [t1] It could be pure [t1b] timing, like cash in transit clearing cleanly in January. [t2] It could be a true [t2b] misstatement, either one stray error or a wider pattern. [t3] Or it could be an early warning sign of [t3b] fraud. [rules] Both U.S. rulebooks ask [ti3] the same core question: why did it happen, and what else does it touch? [ai] Under [ai2] AICPA Generally Accepted Auditing Standards, or GAAS, for private nonissuers, [pc] and [pc2] Public Company Accounting Oversight Board, or PCAOB, standards for public issuers, [ign] you never brush an exception aside just because the dollar amount [ign2] looks small. [title] In this video, we will [meet] meet one client's receivables sample, [classify] separate timing from true misstatements, [project] project every error including an isolated-looking duplicate, [measure] track down a systematic pricing flaw, [controls] read what findings say about internal control, and [interim] respond to an interim surprise.
+When auditors test a number, they compare [a1] what the company's books say [b1] with what the evidence says. Here, [a2] the books say that a store owes [a2b] $26,000. [b2] The store says [b2b] $20,000. That's an exception, which just means [t0] a difference. [t2] It may be nothing. It may be one small mistake. Or it may be [t2b] the first sign of a pattern. [qs] So we ask [q0] three questions. [q1] Are the books [q1b] really wrong? [q2] [q2b] Why did it happen? [q3] And what else [q3b] does it touch? [co] Our client is [ko] Kodiak Distribution Inc. [k1] It sells tents, and other camping gear, [k1b] to stores. [k2] At the end of Year 2, those stores owe it [k2b] $4,000,000. [k3] It isn't a public company, so we follow the standards of [k3b] the AICPA, [k3c] the American Institute of CPAs. [title] In this video, we'll see [three] three differences, [real] which of them are really wrong, [project] and what they say about the whole account. Then, [oneoff] a mistake that looks like bad luck, [why] one that's a pattern, [control] what it means for the controls, [early] and what changes if we find it early.
 
-## Meet Kodiak Distribution Inc. (meet)
+## Three differences (three)
 
 ```screen
-# One Year 2 audit at __@ti1 Kodiak Distribution Inc.__
-[left 38]
-image warehouse 1:1 w=480
-[right]
-big Kodiak Distribution Inc.
+# We ask about $400,000 of it
+stack max=4000000 What the stores owe: $4,000,000
+- @s1 green 400000 10%
+- @s2 gray 3600000 $3,600,000 ;; We never see these
 list plain
-- @biz Wholesale distributor of // __@biz2 camping equipment__
-- @non Private nonissuer audited under // __@gaas* AICPA GAAS__ by __@firm Bear Partners LLP__
-- @pop December 31, Year 2 receivables: // __@pop2 $4,000,000__
---- @samp
-# Our sample covers __@ti2 $400,000__ of receivables
-stack max=4000000 Kodiak Distribution Inc. receivables
-- @uns gray 3600000 $3,600,000 ;; Remaining population
-- @tes green 400000 __@tes2 $400,000__ ;; Nonstatistical sample (10%)
---- @mat
-# Two thresholds set __@ti3 before testing begins__
-table Planning threshold | Amount
-- @pm Performance materiality | ((@pm2=black $180,000))
-- @tm Tolerable misstatement for receivables | ((@tm2 $120,000))
-text @tm3 We compare projected receivables error // against __@tm4* tolerable misstatement__
---- @exc
-# Three replies come back __@ti4=yellow with differences__
-[left 38]
-image invoice 1:1 w=460
-[right]
-table tight Sample item | Difference
-- @e1 Payment mailed // December 30, Year 2 | __@e1b $6,000__
-- @e2 Two invoices billed // above contract price | __@e2b $3,000__
-- @e3 One duplicate invoice // from July 18, Year 2 | __@e3b $5,000__
+- @s1 Our sample: stores that owe __@s1b $400,000__
+- @s0 We write to the stores, and ask __@s0b how much they owe__
+- @s3 The sample is __@s3b 10%__ of the account
+--- @an
+# Three answers __@e0=yellow don't match__
+cards h=230
+- @e1 ![mailbox] __@e1b A late check__ ;; @e1c $6,000
+- @e2 ![price-list] __@e2b A wrong price__ ;; @e2c $3,000, // on two bills
+- @e3 ![invoice] __@e3b Billed twice__ ;; @e3c $5,000
 ```
 
-Let's follow one audit from start to finish. [ti1] Kodiak Distribution Inc. is [biz] a wholesale distributor of [biz2] camping equipment. [non] It is a private nonissuer, so our firm, [firm] Bear Partners, audits it under [gaas] AICPA GAAS. [pop] On December 31, Year 2, recorded receivables total [pop2] $4,000,000. [samp] To test existence and accuracy, we confirm a nonstatistical sample of [ti2] [tes] [tes2] $400,000, which is 10% of the account, leaving [uns] $3,600,000 untested. [mat] Two key limits were set [ti3] before testing began. [pm] Overall performance materiality is [pm2] $180,000, [tm] and tolerable misstatement for receivables is [tm2] $120,000. [tm3] When results return, we compare our receivables projection against [tm4] tolerable misstatement. [exc] Most confirmation replies agree cleanly with the books, [ti4] but three items come back with differences. [e1] One customer reports mailing a [e1b] $6,000 check on December 30, Year 2. [e2] Two invoices were billed above the signed contract price by [e2b] $3,000. [e3] And one [e3b] $5,000 invoice was billed twice on July 18, Year 2.
+We can't check with every store, so we take a sample. [s1] We pick stores that owe [s1b] $400,000 in all. [s2] The other $3,600,000, we never see. [s0] Then we write to those stores, and ask [s0b] how much they owe. [s3] So our sample is [s3b] 10% of the account. [an] Most of the answers agree with the books. But three of them [e0] don't match. [e1] One store says that [e1b] its check is in the mail. [e1c] That's $6,000. [e2] One says that it was charged [e2b] the wrong price, [e2c] on two bills. That's $3,000 too much. [e3] And one was [e3b] billed twice for the same order, [e3c] for $5,000.
 
-## Step 1: sort timing from misstatement (classify)
-
-```screen
-strip 1
-# First, check if the books are __@ti1 actually wrong__
-[left 52]
-doc Customer reply ;; December 31, Year 2
-- @c1 Balance per Kodiak Distribution Inc. | $26,000
-- @c2 Check mailed December 30, Year 2 | 6,000
-- @c3 Balance per customer | ((@c3b $20,000))
-[right]
-big Why the two numbers differ
-text @dif Customer subtracted cash // __@dif2 when it mailed the check__
---- @dep
-strip 1
-# Trace the check into __@ti2 January Year 3 cash__
-[left 38]
-image check 1:1 w=460
-[right]
-list
-- (v@j3) @j3 Check arrived and posted // __@j3b January 3, Year 3__
-- (v@ok) @ok Cash was __@ok2 in transit__ // on December 31, Year 2
-- (x@no) @no __@no2* Not a misstatement__: // exclude from projection
---- @sort
-strip 1
-# Only __@ti3 $8,000__ enters the misstatement total
-table tight Sample exception | Amount | Misstatement?
-- @s1 Check in transit | $6,000 | __@s1b $0__ (timing)
-- @s2 Pricing overcharges | 3,000 | __@s2b $3,000__
-- @s3 July 18 duplicate | 5,000 | __@s3b $5,000__
-- (total) @tot Sample misstatements | | ((@tot2 $8,000))
-```
-
-Step one is to classify every exception before touching a calculator. Ask whether the client's books are [ti1] actually wrong. [c1] For the first reply, Kodiak recorded $26,000. [c2] The customer mailed a $6,000 check on December 30, Year 2, [c3] and says it owes [c3b] $20,000. [dif] Why do the two numbers differ? Because the customer reduced its payable [dif2] the day it mailed the check. [dep] We verify that by tracing the payment into [ti2] January Year 3 cash receipts. [j3] The bank deposit confirms the check arrived and posted on [j3b] January 3, Year 3. [ok] Because cash was still [ok2] in transit at December 31, Kodiak's year-end receivable was completely right. [no] That makes it a timing difference, [no2] not a misstatement, so we exclude it. [sort] Now tally the sample. [s1] The check in transit adds [s1b] zero. [s2] The pricing overcharges add [s2b] $3,000. [s3] The July 18 duplicate adds [s3b] $5,000. [tot] Together, [ti3] [tot2] $8,000 enters our projection.
-
-## Step 2: project every sample misstatement (project)
+## Are the books really wrong? (real)
 
 ```screen
-strip 2
-# Compute the __@ti1 projected misstatement__
-eq @r1 $8,000 ÷ $400,000 | @r2 __@r2b = 2%__
-eq @p1 2% × $4,000,000 | @p2 = ((@p2b $80,000))
-text @sc Each dollar in our sample stands for // __@sc2 ten dollars__ in the population
---- @dbl
-strip 2
-# Watch out for the __@ti2=yellow double-count trap__
-columns h=280 $ lines=1
-- @co1 green Correct projection | ((@co1b 80,000))
-- @co2 gray Wrong: adds sample twice | ((@co2b=black 88,000))
-text @inc The $80,000 projection __@inc2* already includes__ the $8,000 found: // adding $8,000 again counts it __@trap2=yellow* twice__
---- @iso
-strip 2
-# What if the $5,000 duplicate __@ti3=yellow looks isolated__?
+# The store says that __@r0 it has paid__
+table  | What is owed
+- @r1 In Kodiak Distribution Inc.'s books | $26,000
+- @r2 Check mailed on December 30 | (6,000)
+- @r3 (total) In the store's books | ((@r3b $20,000))
+--- @wh
+# Where was the check __@w0 at year-end__?
+timeline 0..6 pad=0
+- @w1 1 w=320 December 30 ;; The store mails it
+- @w2 2 w=320 row=2 December 31 ;; The year ends
+- @w3 5 w=320 January 3 ;; It arrives
+- @w4 span green 1..5 __@w4b In the mail__
+list plain
+- @w5 So the books were __@w5b* right__
+- @w6 This is a __@w6b* timing difference__, not a misstatement
+--- @nc
+# But what if no check __@n0=yellow ever came__?
 [left 38]
 image shrug 1:1 w=480
 [right]
-big July 18 power failure
 list plain
-- @pwr Outage stopped a billing batch // and a clerk __@pwr2 restarted it__
-- @chk We check __@chk2 every July 18 bill__: // zero other duplicates
-- @tmp Management asks us to // __@tmp2=yellow drop the $5,000__ from projection
---- @us
-strip 2
-# Under U.S. standards, __@ti4* the duplicate stays in__
-stack max=80000 Projected misstatement under U.S. rules: $80,000
-- @sp1 gray 30000 __@sp1b $30,000__ ;; From $3,000 pricing errors
-- @sp2 green 50000 __@sp2b $50,000__ ;; From $5,000 duplicate
-stack max=80000 Excluding duplicate from projection: __@noa=yellow* not allowed__
-- @sp3 gray 30000 $30,000 ;; Pricing only
-- @sp4 (hatch) 5000 __@sp4b=yellow $5,000__ ;; Actual only
---- @diff
-strip 2
-# U.S. standards versus __@ti5 international standards__
-table tight Rulebook | Isolated-looking misstatement
-- @d1 __@d1b* AICPA GAAS__ (nonissuers) | __@d1c* Project it__ with all others: $80,000
-- @d2 __@d2b* PCAOB__ (issuers) | __@d2c* Project it__ with all others: $80,000
-- @d3 International standards | Rare proven __@d3c=yellow anomaly__ // excluded from projection: $35,000
---- @rep
-strip 2
-# A written promise __@ti6=yellow cannot override the rule__
-[left 38]
-image letter 1:1 w=460
-[right]
-list
-- (x@re1) @re1 Management letter calling it // a one-time event: __@re1b=yellow no exception__
-- (v@re2) @re2 U.S. standard setters removed // the carve-out so it __@re2b* cannot be misused__
+- @n1 The store may be __@n1b wrong__
+- @n2 Kodiak Distribution Inc. may have // put it __@n2b in another store's account__
+- @n3 Or somebody __@n3b=yellow stole it__
+--- @to
+# So __@o0 $8,000__ of it is really wrong
+table The difference | Amount | Misstatement
+- @o1 A late check | $6,000 | __@o1b None__
+- @o2 A wrong price | 3,000 | __@o2b $3,000__
+- @o3 Billed twice | 5,000 | __@o3b 5,000__
+- @o4 (total) In our sample | | ((@o4b $8,000))
 ```
 
-Step two is projection. [r1] Using the ratio approach, divide $8,000 of sample misstatements by the $400,000 sampled, [r2] giving a [r2b] 2% error rate. [p1] Apply 2% to all $4,000,000 of receivables, [p2] and the [ti1] projected misstatement is [p2b] $80,000. [sc] Because our sample covers 10%, each sample dollar represents [sc2] ten dollars in the population. [dbl] Watch out for [ti2] the double-count trap on the CPA exam. [co1] The right answer is [co1b] $80,000, [co2] not [co2b] $88,000. [inc] That $80,000 [inc2] already includes the $8,000 found in your sample; adding $8,000 on top counts it [trap2] twice. [iso] Now comes the exam's favorite twist. What if the $5,000 duplicate [ti3] looks isolated? [pwr] Suppose a brief power outage stopped the July 18 billing run, and a clerk [pwr2] restarted it. [chk] We inspect [chk2] every July 18 bill and find zero other duplicates. [tmp] Management asks us to [tmp2] leave the $5,000 out of our projection. [us] Under U.S. standards, [ti4] the duplicate stays in. [sp1] Pricing errors project to [sp1b] $30,000, [sp2] and the duplicate projects to [sp2b] $50,000, totaling $80,000. Projecting [sp3] only pricing and adding [sp4] [sp4b] $5,000 at actual gives $35,000, which [noa] U.S. rules forbid. [diff] Compare U.S. rules with [ti5] international standards. [d1] Both [d1b] AICPA GAAS [d1c] and [d2] [d2b] PCAOB standards [d2c] require projecting every misstatement in the sample. [d3] Only international auditing standards allow leaving a proven [d3c] anomaly out in extremely rare circumstances. [rep] And [ti6] a written promise changes nothing. [re1] Even a management representation letter calling it a one-time event gives [re1b] no exception. [re2] U.S. boards left that carve-out out on purpose so it [re2b] cannot be misused.
+Start with the first question. Are the books really wrong? Take the store with the check. [r1] Kodiak's books say $26,000. [r2] The store mailed a check for $6,000 on December 30, [r0] so in its own books, that's already paid. [r3] It shows [r3b] $20,000. [wh] So where was the check [w0] at year-end? We look at Kodiak's bank deposits. [w1] The store mailed it on December 30. [w2] The year ended on December 31. [w3] And it arrived on January 3. [w4] So at year-end, it was still [w4b] in the mail. [w5] Kodiak hadn't been paid yet, and its books were [w5b] right. [w6] We call this [w6b] a timing difference. It isn't a misstatement, which is a number that's really wrong. [nc] But what if no check [n0] ever came? Then we'd keep looking. [n1] Maybe the store is [n1b] wrong. [n2] Maybe Kodiak put the money [n2b] in another store's account. [n3] Or maybe somebody [n3b] stole it. So we always follow the money to the bank. [to] Now we can add up what's wrong. [o1] The late check is [o1b] nothing. [o2] The wrong price is [o2b] $3,000. [o3] The bill that went out twice is [o3b] $5,000. [o4] That makes [o0] [o4b] $8,000.
 
-## Step 3: follow a systematic cause (measure)
+## From the sample to the whole account (project)
 
 ```screen
-strip 3
-# Why did two invoices __@ti1 carry the wrong price__?
+# The sample __@p0 speaks for the rest__
+eq @p1 $8,000 | @p2 ÷ $400,000 | @p3 = __@p3b 2%__
+eq @p4 $4,000,000 | @p5 × 2% | @p6 = ((@p6b $80,000))
+text @p7 This is the __@p7b* projected misstatement__
+--- @tw
+# Don't add the __@d0=yellow $8,000 again__
+columns h=340 $
+- @d1 green Right | ((@d1b 80000))
+- @d2 gray Wrong | ((@d2b=black 88000))
+text @d3 The $80,000 __@d3b* already has the $8,000 in it__
+--- @li
+# Is $80,000 __@l0 too much__?
+stack max=120000 The most that we can accept in this account: $120,000
+- @l1 green 80000 __@l1b $80,000__ ;; Projected
+- @l2 gray 40000 __@l2b $40,000__ ;; Room that is left
+list plain
+- @l3 $120,000 is the __@l3b* tolerable misstatement__
+- @l4 The closer we get to it, the more __@l4b=yellow the real amount may pass it__
+--- @kp
+# Every misstatement goes __@kp0 on a list__
+[left 38]
+image checklist 1:1 w=460
+[right]
+list plain
+- @kp1 We ask Kodiak Distribution Inc. // __@kp1b to correct its books__
+- @kp2 We __@kp2b* list every misstatement__ that we find
+- @kp3 At the end, we look at them __@kp3b all together__
+```
+
+But $8,000 is only what we found in the sample. What about the stores that we didn't ask? [p0] The sample speaks for them, too. [p1] We take the $8,000, [p2] and divide it by the $400,000 that we checked. [p3] So [p3b] 2% of our sample was wrong. [p4] Then we take the whole account, [p5] and say that 2% of it is wrong, too. [p6] That's [p6b] $80,000. [p7] It's called [p7b] the projected misstatement. [tw] There's one easy mistake here. Don't add [d0] the $8,000 again. [d1] The answer is [d1b] $80,000, [d2] and not [d2b] $88,000. [d3] The $80,000 is for the whole account, so [d3b] it already has the $8,000 in it. [li] Is $80,000 [l0] too much? When we planned this test, we decided on the most that we could accept in this account. [l3] That's called [l3b] tolerable misstatement. Here, it's $120,000. [l1] We're at [l1b] $80,000, [l2] so there's [l2b] $40,000 of room left. [l4] But remember that this is only an estimate. The closer we get to the limit, the more likely it is that [l4b] the real amount is over it. [kp] So what happens with these numbers? [kp1] We ask Kodiak [kp1b] to correct its books. [kp2] And we keep [kp0] [kp2b] a list of every misstatement in the audit. [kp3] At the end, we look at them [kp3b] all together.
+
+## A mistake that looks like bad luck (oneoff)
+
+```screen
+# On July 18, __@u0=yellow the power went out__
+[left 38]
+image unplugged 1:1 w=460
+[right]
+list plain
+- @u1 The computer stopped // __@u1b in the middle of the bills__
+- @u2 A clerk __@u2b started it again__
+- @u3 One store got the same bill twice: __@u3b $5,000__
+--- @on
+# It happened __@v0 only once__
+[left 38]
+image boss 1:1 w=480
+[right]
+list plain
+- @v1 We check __@v1b every bill__ from July 18
+- @v2 We find __@v2b no other duplicates__
+- @v3 The manager: "That was bad luck. // __@v3b=yellow Leave it out__ of your estimate."
+--- @st
+# Under U.S. standards, __@x0* it stays in__
+stack max=80000 Our estimate: $80,000
+- @x1 gray 30000 __@x1b $30,000__ ;; From the wrong price
+- @x2 green 50000 __@x2b $50,000__ ;; From the double bill
+stack max=80000 Without the double bill: __@x3=yellow not allowed__
+- @x4 gray 30000 $30,000
+--- @wy
+# Who lets you __@y0 leave it out__?
+table The standards | Can we leave it out?
+- @y1 AICPA | __@y1b=yellow No__
+- @y2 PCAOB, for public companies // (Public Company Accounting Oversight Board) | __@y2b=yellow No__
+- @y3 International | Only in __@y3b extremely rare__ cases
+list plain
+- @y4 The sample stands for __@y4b* bills that we never saw__
+- @y5 There may have been __@y5b other bad days__
+```
+
+Now the second question. Why did it happen? Let's look at the store that was billed twice. [u0] On July 18, the power went out. [u1] The computer stopped [u1b] in the middle of the day's bills. [u2] A clerk [u2b] started it again, [u3] and one store got the same bill twice. That was the [u3b] $5,000. [on] Could there be more like it? [v1] We check [v1b] every bill from July 18, [v2] and we find [v2b] no others. So it happened [v0] only once. [v3] Then the manager says, "That was just bad luck. [v3b] Leave it out of your estimate." Can we? [st] No. Under U.S. standards, [x0] it stays in. [x1] In our estimate, the wrong price stands for [x1b] $30,000, [x2] and the double bill stands for [x2b] $50,000. [x4] If we left it out, we'd be down to $30,000, [x3] and that's not allowed. [wy] So who [y0] does let us? [y1] The AICPA's standards [y1b] don't let you leave it out. [y2] Neither do [y2b] the PCAOB's, for public companies. [y3] International standards do, but only in [y3b] extremely rare cases. Why are U.S. standards so strict? [y4] Because the sample stands for [y4b] thousands of bills that we never saw. We know about one bad day. [y5] But there may have been [y5b] others. And if we could leave out bad luck, soon everything would look like bad luck.
+
+## A mistake that is a pattern (why)
+
+```screen
+# Two bills had __@z0=yellow the old price__
 [left 38]
 image price-list 1:1 w=480
 [right]
-big North Coast Retail contract
+big @z1 The store is __@z1b North Coast Retail__
 list plain
-- @cut Customer contract cut prices // by __@cut2 5% on October 1__
-- @sys Billing master file was // __@sys2=yellow* never updated__
---- @pat
-strip 3
-# One stale master file __@ti5=yellow hits every Q4 bill__
+- @z2 From October 1, its price is __@z2b 5% lower__
+- @z3 Nobody __@z3b=yellow changed it in the computer__
+--- @sh
+# The two causes reach __@h0 very different places__
+buckets h=230
+- @h1 ![unplugged] The power cut
+  - @h2 __@h2b One day__, in July
+- @h3 ![price-list] The old price
+  - @h4 __@h4b=yellow Every bill__ to this store, // since October 1
+--- @al
+# So we look at __@g0* the whole group__
+big @g0b North Coast Retail: __@g0c 14 bills__ since October 1
+eq @g1 $360,000 | @g2 × 5% | @g3 = ((@g3b $18,000))
+list plain
+- @g4 For this group, we don't estimate. We __@g5b* know__.
+- @g6 For the rest, we still __@g6b go by the sample__
+--- @sm
+# Ask what the mistakes __@m0 have in common__
+cards h=230
+- @m1 ![gear-shop] __@m1b One customer__
+- @m2 ![warehouse] __@m2b One place__
+- @m3 ![calendar] __@m3b One period__
+--- @fr
+# Or did somebody do it __@f0=yellow on purpose__?
 [left 38]
-image invoice 1:1 w=460
+image ghost-employee-payroll 1:1 w=500
 [right]
-big A systematic pattern
+big @f1 Then it is __@f1b=yellow fraud__
 list plain
-- @evr Not a random clerical slip // on __@evr1 two stray invoices__
-- @evr2 Every Q4 invoice to North Coast Retail // is __@evr3=yellow* overstated by 5%__
---- @act
-strip 3
-# When errors share a feature, __@ti2 trace the full group__
-fork
-- @f1 Does the cause hit a // specific group of bills? | @f1+1.2 No > Rely on sample projection
-- @f2 Can Kodiak Distribution Inc. // list every bill in that group? | @f2+1.2 No > Extend sample testing
-- @f3 (end) __@f3b* Measure the whole group__ directly
---- @exact
-strip 3
-# Measure the __@ti3 exact overstatement__ on North Coast Retail
-table Q4 bills to North Coast Retail | Amount
-- @ex1 All 14 Q4 invoices verified | __@ex1b $360,000__
-- @ex2 Unentered contract discount | __@ex2b 5%__
-- (total) @ex3 Exact misstatement measured | ((@ex3b $18,000))
-text @ex4 Direct measurement beats estimating // when you can __@ex5* identify every affected item__
---- @why2
-strip 3
-# Asking why __@ti4 still pays off three ways__
-cards h=200
-- @w1 ![search] __@w1b* Measure directly__ ;; Pull every affected bill // and verify the total
-- @w2 ![audit] __@w2b* Spot control gaps__ ;; Ask why controls // missed the update
-- @w3 ![workpaper-review-notes] __@w3b* Accumulate__ ;; Carry all errors // to the summary
+- @f2 Even a small amount __@f2b can matter__
+- @f3 We think again about __@f3b* the risk of fraud__
+- @f4 And we tell __@f4b* the right people__ at the company
 ```
 
-If every error stays in the projection, why investigate the cause? Because the cause shows you where else to look. [cut] Tracing the two pricing errors reveals Kodiak gave North Coast Retail a [cut2] 5% contract discount starting October 1. [sys] Nobody updated the billing master file, so those bills [ti1] carried the wrong price and stayed [sys2] stale. [pat] One stale master file [ti5] hits every fourth-quarter bill. [evr] This is not an accidental slip on [evr1] two stray invoices. [evr2] Every single fourth-quarter bill to North Coast Retail is [evr3] overstated by 5%. [act] Follow the decision tree when errors share a common feature, such as one customer, one product line, one location, or one temporary clerk. [f1] Does the cause hit a specific group? Yes, fourth-quarter bills to North Coast Retail. [f2] Can Kodiak list every bill in that group? Yes. [f3] So instead of guessing from the sample alone, we [ti2] [f3b] measure the whole group directly. [exact] Here is the [ti3] exact error. [ex1] All 14 verified fourth-quarter invoices total [ex1b] $360,000. [ex2] At the missing [ex2b] 5% discount, [ex3] the exact misstatement is [ex3b] $18,000. [ex4] Measuring directly beats estimating whenever you can [ex5] pinpoint every affected item. [why2] Asking why [ti4] pays off three ways. [w1] You [w1b] measure systematic groups directly. [w2] You [w2b] uncover why controls missed the price update. [w3] And you [w3b] carry both known and projected errors to the summary of misstatements at the end of the audit.
+If everything stays in the estimate, why do we ask about the cause? Because the cause tells us where else to look. [z0] Take the two bills with the wrong price. [z1] Both went to one store, [z1b] North Coast Retail. [z2] It has a contract, and from October 1, its price is [z2b] 5% lower. [z3] But nobody [z3b] changed it in the computer. [sh] So look at how far [h0] each cause reaches. [h1] The power cut touched [h2] [h2b] one day in July. [h3] But the old price is on [h4] [h4b] every bill to this store, since October 1. That's a pattern. [al] And when there's a pattern, we can look at [g0] the whole group. [g0b] Kodiak lists every bill to North Coast Retail since October 1. There are [g0c] 14, and none has been paid yet. [g1] They come to $360,000. [g2] Each one is 5% too high, [g3] so together, they're too high by [g3b] $18,000. [g4] For this group, we don't have to estimate. We [g5b] know. [g6] For the rest of the account, we still [g6b] go by the sample. [sm] So when you find more than one mistake, ask what they [m0] have in common. [m1] It may be [m1b] one customer, as it was here. [m2] It may be [m2b] one place, like a single warehouse. [m3] Or [m3b] one period, like the weeks when somebody new did the job. [fr] And there's one more cause to think about. Did somebody do it [f0] on purpose? [f1] Then it's [f1b] fraud, [f2] and even a small amount [f2b] can matter, because it tells us whom we can't trust. [f3] We think again about [f3b] the risk of fraud in the whole audit, [f4] and we tell [f4b] the right people at the company, above whoever did it.
 
-## Step 4: what exceptions say about controls (controls)
+## What it says about the controls (control)
 
 ```screen
-strip 4
-# Substantive results speak __@ti1* in one direction only__
+# Somebody should have __@c0=yellow caught the old price__
 [left 38]
 image careless 1:1 w=480
 [right]
-big Controls versus balances
 list plain
-- @c0 Tests of details check // __@c0b dollar amounts__
-- @c1 Their findings can disprove // a control, __@c1b=yellow* never prove one__
---- @dir
-strip 4
-# Compare what __@ti2 each substantive outcome__ means
-tree
-- @tr Substantive testing result
-  - @tr1 Misstatement a control should // have caught ;; __@tr1b=yellow* Control is not operating effectively__
-  - @tr2 Zero misstatements found // in the account ;; __@tr2b* No evidence that controls work__
---- @zwhy
-strip 4
-# Why zero errors __@ti5=yellow cannot prove controls work__
+- @c1 A manager __@c1b reviews the prices__ every month
+- @c2 The old price stayed __@c2b=yellow for three months__
+- @c3 So that control __@c3b=yellow isn't working__
+--- @cw
+# That changes __@c4 three things__
+list numbers
+- @c5 We can't __@c5b rely on the control__
+- @c6 Control risk __@c6b goes up__ ;; @c6c The risk that the company's own checks miss a mistake
+- @c7 It may be __@c7b* a control deficiency__ ;; @c7c A weakness in the company's controls
+--- @pu
+# In a public company, it can be __@i0=yellow more serious__
 [left 38]
-image magnifier 1:1 w=460
+image pcaob-board 1:1 w=480
 [right]
-list
-- (x@z1) @z1 Maybe __@z1b no errors happened__ // to occur this year
-- (x@z2) @z2 Maybe someone caught them // __@z2b outside the control__
-- (x@z3) @z3 Maybe our sample tested // __@z3b only part of the account__
---- @two
-strip 4
-# Account 1: receivables at __@ti3 Kodiak Distribution Inc.__
-[left 38]
-image invoice 1:1 w=460
-[right]
-big Price-file review failed
 list plain
-- @b1a Monthly review should have // caught the __@b1b=yellow stale rate__
-- @b1c Reconsider reliance and // __@b1d=yellow* raise control risk__
-- @b1e Evaluate the gap as a // __@b1f* control deficiency__
---- @pay
-strip 4
-# Account 2: payroll at __@ti6 Kodiak Distribution Inc.__
-[left 38]
-image pay-stubs 1:1 w=460
-[right]
-big Zero misstatements found
-list plain
-- @b2a Tests of details found // __@b2b zero payroll errors__
-- @b2c Controls over payroll // were __@b2d=yellow never tested__
-- @b2e Clean numbers prove nothing: // __@b2f* control risk stays at maximum__
---- @iss
-strip 4
-# For a public issuer, __@ti4 PCAOB adds a sharp rule__
-[left 38]
-image pcaob-board 1:1 w=460
-[right]
-list
-- (v@i1) @i1 Auditor detects a __@i1b* material misstatement__
-- (v@i2) @i2 Company controls __@i2b=yellow would not have caught it__
-- (!@i3) @i3 Strong indicator of a // __@i3b=yellow* material weakness__ in internal control
+- @i1 We find __@i1b a material misstatement__
+- @i2 The company's own controls // __@i2b=yellow would not have found it__
+- @i3 PCAOB: a sign of __@i3b* a material weakness__
 ```
 
-Step four is heavily tested on the CPA exam: what do substantive results say about internal control? They speak [ti1] in one direction only. [c0] Tests of details check [c0b] dollar amounts, not how controls operated. [c1] Their findings can disprove a control, [c1b] never prove one. [dir] Look at [ti2] both outcomes. [tr] Start with your substantive result. [tr1] Finding a misstatement that a control should have prevented or detected is direct evidence the [tr1b] control is not operating effectively, even if earlier tests showed signed approvals. [tr2] Flip it around: finding zero misstatements provides [tr2b] no evidence that controls work. [zwhy] Why can zero errors [ti5] never prove controls work? [z1] Maybe [z1b] no errors happened to occur this year. [z2] Maybe someone caught mistakes [z2b] outside the formal control. [z3] Or maybe your sample covered [z3b] only part of the account. Evidence that a control works comes only from testing the control. [two] Look at [ti3] receivables at Kodiak. [b1a] The monthly price-file review missed the [b1b] stale rate. [b1c] We reconsider reliance, [b1d] raise control risk, [b1e] and evaluate the gap as a [b1f] control deficiency. [pay] Now look at [ti6] payroll. [b2a] Tests of details found [b2b] zero payroll errors, [b2c] yet payroll controls were [b2d] never tested. [b2e] Clean numbers prove nothing about controls, so [b2f] control risk stays at the maximum. [iss] For a public company in an integrated audit, [ti4] PCAOB standards add a sharp rule. [i1] Detecting a [i1b] material misstatement [i2] under circumstances showing company controls [i2b] would not have caught it [i3] strongly indicates a [i3b] material weakness in internal control.
+Now the third question. What else does it touch? Start with the controls. [c0] Somebody at Kodiak should've caught the old price. [c1] A manager [c1b] reviews the price list every month. [c2] But the old price stayed there [c2b] for three months. [c3] So that control [c3b] isn't working. [cw] That changes [c4] three things. [c5] We can't [c5b] rely on that review, even if it passed our test earlier. [c6] Control risk [c6b] goes up. [c6c] That's the risk that the company's own checks miss a mistake. [c7] And this may be [c7b] a control deficiency, [c7c] a weakness that the company has to fix. [pu] In a public company, it can be [i0] more serious. [i1] Say that we find [i1b] a material misstatement, one that's big enough to matter. [i2] And the company's own controls [i2b] wouldn't have found it. [i3] Under the PCAOB's standards, that's a sign of [i3b] a material weakness, the worst kind of control problem.
 
-## What if surprises hit at an interim date? (interim)
+## If we find it early (early)
 
 ```screen
-strip off
-# Interim testing rests on __@ti5 a low-risk plan__
+# What if we ask the stores __@j0 in September__?
 timeline 8..13 pad=0
 - year gray 8..13 Year 2
-- @sep 9 w=360 __@sep2 September 30__ ;; __@y2=yellow $45,000 unrecorded__ // credit memos found
-- @dec0 12 w=320 December 31 ;; Year-end balance
-- @pln span gray 9..12 Planned: analytical rollforward only
---- @mod
-# Unexpected interim errors __@ti1 change the rest of the year__
-timeline 8..13 pad=0
-- year gray 8..13 Year 2
-- @kep 9 w=360 September 30 ;; __@kep2 Interim evidence kept__
-- @dec 12 w=320 __@dec2 December 31__ ;; Confirm more // year-end balances
-- span gray 9..12 Old plan: analytics alone
-- @now span green row=2 9..12 Now: __@now2* test Q4 credit memos__ in detail
---- @resp
-# Reevaluate risk, __@ti2 do not just book the error__
+- @j1 9 w=400 __@j1b September 30__ ;; @j1c $45,000 of returns // __@j1d=yellow were never recorded__
+- @j2 12 w=320 December 31 ;; Year-end
+- @j3 span gray 9..12 Our plan: __@j3b compare totals__
+--- @cg
+# Fixing the $45,000 __@x5=yellow is not enough__
 [left 38]
-image calendar 1:1 w=470
+image calendar 1:1 w=460
 [right]
-list
-- (x@x1) @x1 Book $45,000 and keep // the old Q4 plan: __@x1b=yellow wrong__
-- (v@v1) @v1 __@v1b* Revise the risk assessment__ // upward for receivables
-- (v@v2) @v2 Modify __@v2b* nature, timing, and extent__ // for the remaining period
---- @frd
-# Always check whether a pattern __@ti3=yellow signals fraud__
-[left 38]
-image board 1:1 w=460
-[right]
-list
-- (v@fd1) @fd1 Unrecorded returns stacked // __@fd1b=yellow near year-end__
-- (v@fd2) @fd2 Override of pricing or // __@fd2b=yellow billing controls__
-- (v@fd3) @fd3 Reassess fraud risk and // __@fd3b* tell those charged with governance__
---- @ada
-# Data analytics flagging items __@ti4 is not sampling__
-[left 38]
-image ai-schedule-magnifier 1:1 w=460
-[right]
-big PCAOB technology-assisted testing
-list plain
-- @ad1 Investigate every __@ad1b* flagged item__ // for error or control gaps
-- @ad3 Flagged items __@ad3b=yellow* cannot be projected__ // to the rest of the account
---- @unf
-# Never ignore the __@ti6=yellow unflagged items__
-[left 38]
-image dashboard-inspector 1:1 w=460
-[right]
-big PCAOB rule on items not selected
-list plain
-- @ad2 Scanning all rows does not mean // every row was __@ad2b=yellow tested__
-- @ad4 Consider if unflagged items could // hold a __@ad4b* material misstatement__
-- @ad5 If so, perform __@ad5b* substantive tests__ // on the rest of the account
+list numbers
+- @x6 Think again about __@x6b the risk__
+- @x7 Check the returns __@x7b* from October to December__
+- @x8 Ask more stores __@x8b* on December 31__
 ```
 
-Now change one fact: timing. Interim testing rests on [ti5] a low-risk plan. Say you confirmed receivables early on [sep] [sep2] September 30, Year 2, [pln] planning only an analytical rollforward through [dec0] December 31. Then September 30 uncovers [y2] $45,000 of unrecorded credit memos for customer returns. [mod] [ti1] Unexpected interim errors change the rest of the year. [now] Instead of analytics alone, you [now2] test fourth-quarter credit memos in detail, [dec] confirm another sample at [dec2] December 31, [kep] while [kep2] keeping the interim results as evidence. [resp] Even if $45,000 sits below performance materiality, [x1] you cannot [ti2] just book the adjustment and keep the [x1b] old Q4 plan, because the same breakdown may keep running. [v1] Standards require you to [v1b] revise risk upward [v2] and modify the [v2b] nature, timing, and extent of remaining-period tests. [frd] Always check whether a pattern [ti3] signals fraud. [fd1] Look for unrecorded returns piled [fd1b] near year-end [fd2] or signs of management [fd2b] overriding billing controls. [fd3] Reassess fraud risk and [fd3b] inform those charged with governance. [ada] Finally, on public company audits, flagging items with data analytics [ti4] is not sampling. [ad1] Under PCAOB rules, investigate every [ad1b] flagged item for misstatements or control deficiencies. [ad3] Because flagged items were picked for looking unusual, they [ad3b] cannot be projected. [unf] And never ignore [ti6] unflagged items. [ad2] Scanning every row does not mean every row was [ad2b] tested. [ad4] Consider whether unflagged items could hold a [ad4b] material misstatement, [ad5] and if so, perform [ad5b] substantive tests on them.
+One last case. What if we ask the stores early, [j0] in September? [j1] That's allowed when the risk is low. We write to them on [j1b] September 30. [j2] For the months up to December 31, [j3] we plan only to [j3b] compare the totals, and see if they make sense. [j1c] But then the answers show $45,000 of returns that [j1d] were never recorded. We didn't expect that. [cg] So is it enough for Kodiak to fix [x5] the $45,000? No. Whatever went wrong may still be going on. [x6] So we think again about [x6b] the risk, and we change our plan. [x7] We check the returns [x7b] from October to December, one by one. [x8] And we ask more stores [x8b] on December 31.
 
-## Six habits for every exception (recap)
+## The whole thing on one screen (recap)
 
 ```screen
-# Ask why it happened, and __@ti1 what else it touches__
+# One mistake, __@ti1 or a pattern__?
 recap
-- @r1 :filter: Classify | Separate __@r1b* timing__ from misstatements
-- @r2 :calculator: Project | __@r2b* Include the sample__; never double count
-- @r3 :shield-alert: U.S. rules | AICPA and PCAOB __@r3b* project one-offs__
-- @r4 :search: Patterns | Measure the __@r4b* whole affected group__
-- @r5 :arrow-right: Controls | Errors show __@r5b* failure__; zero proves nothing
-- @r6 :calendar: Interim | Revise risk; __@r6b* strengthen remaining tests__
+- @r11 :clock: Timing difference | The books are right, so it __@z11* doesn't count__
+- @r12 :calculator: Projection | The sample's rate, on __@z12* the whole account__
+- @r13 :zap: Bad luck | Under U.S. standards, it __@z13* stays in__
+- @r14 :search: A pattern | Look at __@z14* the whole group__
+- @r15 :shield-alert: Controls | One that missed it __@z15=yellow* isn't working__
+- @r16 :calendar: Found early | __@z16* Change the plan__ for the rest of the year
 ```
 
-Whenever a test of details turns up a difference, ask why it happened and [ti1] what else it touches. [r1] Classify first so you separate [r1b] timing from true misstatements. [r2] Project every error without double counting, because the total [r2b] already includes the sample. [r3] Remember AICPA and PCAOB [r3b] project one-offs too, with no anomaly carve-out. [r4] For systematic causes, measure the [r4b] whole affected group directly. [r5] Apply the one-way rule: errors show [r5b] control failure, while zero errors prove nothing about controls. [r6] And after interim surprises, revise risk and [r6b] strengthen remaining-period tests.
+So when two numbers don't match, is it one mistake, [ti1] or a pattern? [r11] First, if it's only timing, the books are right, and it [z11] doesn't count. [r12] If they're wrong, take the sample's rate, and use it on [z12] the whole account. [r13] A mistake that looks like bad luck [z13] stays in the estimate. [r14] If the mistakes have something in common, look at [z14] the whole group. [r15] A control that missed a mistake [z15] isn't working. [r16] And if you find it early, [z16] change the plan for the rest of the year.
 
 ## Where to go next (outro)
 
-[links] Every exception is a lead, and following its cause protects the whole audit. [next] Next, we step back near the end of the audit for the last look at the whole picture, and test what to do when management's explanation does not hold up.
+[links] You'll find practice questions on this with the chapter, on our website. [next] In the next video, the audit is almost done. We'll take one last look at the whole picture, and find two things that don't make sense.

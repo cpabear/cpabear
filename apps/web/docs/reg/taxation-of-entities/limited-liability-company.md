@@ -96,6 +96,18 @@ buckets h=200
   - __=yellow A taxable sale__
 ```
 
+The two ways leave different amounts behind, even when the new member ends up with the same share. Kate is the only member of Panda Chairs LLC, whose assets are worth \$300,000 and have a \$120,000 basis. Dan comes in for 20%. He can put \$75,000 into the LLC, which makes it worth \$375,000, or he can pay Kate \$60,000 for 20% of what she owns:
+
+| | Dan pays the LLC | Dan pays Kate |
+|---|---:|---:|
+| Kate's amount realized | \$0 | \$60,000 |
+| Basis of what she sold (20% × \$120,000) | 0 | (24,000) |
+| **Kate's gain** | **\$0** | **\$36,000** |
+| Kate's outside basis | 120,000 | 96,000 |
+| Dan's outside basis | 75,000 | 60,000 |
+
+The character of Kate's \$36,000 depends on the assets, because she is treated as selling a share of each one rather than an interest in a partnership. The reverse is different. When an LLC taxed as a partnership drops to one member because one member buys out the other, the seller is treated as selling a partnership interest and may have a gain or a loss on it.
+
 Elected classification works differently. An LLC that has elected to be taxed as a corporation stays a corporation however many members it has, so a corporate LLC that drops to one member does not become disregarded.
 
 > **Example:** Cub Logistics LLC, owned by Bear Co. alone, is disregarded. On July 1, 2026, Polar Inc. contributes \$300,000 of cash to Cub for a 40% interest. From July 1, Cub is a partnership and files Form 1065 for the rest of 2026, while its results before July 1 stay on Bear's Form 1120. Neither Bear nor Polar recognizes gain on the change.
@@ -192,7 +204,7 @@ table The LLC files | It is taxed as
 - Form 2553 | S corporation
 ```
 
-After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.
+After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months. Neither does a change that comes only from a new number of members, because no one elected it. The 60 months run from the date the election takes effect, not from the date the members change their minds, and the IRS can allow a change sooner if more than half of the LLC belongs to new owners.
 
 > **Example:** Cub Entertainment LLC has two members and makes no election, so it files Form 1065 as a partnership. After a few profitable years, it files Form 2553 to be taxed as an S corporation. From then on it files Form 1120-S, and a member who works in the business must be paid reasonable W-2 compensation.
 
@@ -275,6 +287,30 @@ An election to change classification is more than new paperwork. The regulations
 Moving into corporate status is usually tax free, because the members control the corporation they are treated as forming. Moving out is expensive. In a complete liquidation, the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests, so the appreciation is taxed twice.
 
 > **Example:** Polar Ventures LLC, taxed as a C corporation, elects to be taxed as a partnership effective January 1, 2030. Its assets have a fair market value of \$900,000 and an adjusted basis of \$600,000. Polar Ventures is treated as liquidating, so it recognizes \$300,000 of gain on its final Form 1120, and each member recognizes gain or loss equal to the value received less the basis of his or her interest. The members' deemed contribution of the assets to the new partnership is tax free.
+
+The basis that the members bring in follows them. Say that Panda Chairs LLC, a partnership in which Kate's outside basis is \$120,000 and Dan's is \$75,000, elects to be a C corporation. Neither recognizes gain, and their stock takes the same \$195,000 of basis. One thing can make the move in taxable: if the debts that the corporation takes over are more than the basis of the assets, the excess is gain, as in any §351 exchange.
+
+Years later, Panda Chairs elects to be a partnership again, when its assets are worth \$700,000 and have a \$200,000 basis. Now both levels are taxed:
+
+1. **The corporation.** Its gain is \$700,000 - \$200,000 = \$500,000, and its tax is \$500,000 × 21% = **\$105,000**.
+2. **The members.** They are treated as receiving \$700,000 - \$105,000 = \$595,000 for stock with a basis of \$195,000, so together they have **\$400,000** of gain.
+
+Nobody bought anything, so no money came in to pay either tax. What the members get for it is a new basis: the assets go into the new partnership with a basis of \$700,000.
+
+```drawing
+id: FIG-REG-01403
+# The same growth is taxed at both levels
+text: Two bars. The corporation's assets are worth $700,000: $200,000 is their basis, and $500,000 is gain taxed to the corporation. After its tax, $595,000 is left for the members: $195,000 is the basis of their stock, and $400,000 is gain taxed to them.
+slide: reg/12.12/out/3
+stack max=700000 The corporation's assets: $700,000
+- gray 200000 $200,000 ;; Their basis
+- green 500000 $500,000 ;; Gain, taxed to the corporation
+stack max=700000 Left for the members: $595,000
+- gray 195000 $195,000 ;; Basis of their stock
+- green 400000 $400,000 ;; Gain, taxed again
+```
+
+An LLC with one member is treated the same way when that member is an individual. When the one member is a corporation, the LLC is its subsidiary, and closing a subsidiary into its parent is generally tax free to both.
 
 <MultipleChoice id="MCQ-REG-00735">
 

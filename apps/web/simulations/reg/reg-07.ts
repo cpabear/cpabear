@@ -73,7 +73,7 @@ const priority = picker(PRIORITY);
 const HOLDING = [
   "Short-term: a donee never adds the donor's holding period",
   "Long-term: the donor's holding period is added",
-  "Short-term: the holding period starts on the gift date",
+  "Short-term: the holding period starts the day after the gift",
   "Long-term, whatever the holding period",
   "Short-term: the holding period starts on the date of death",
 ];
@@ -793,8 +793,8 @@ export const simulations: TbsQuestion[] = [
         [
           cell("Line 3: Delmore Systems"),
           holding(
-            "Short-term: the holding period starts on the gift date",
-            "The loss was measured from the $20,000 value at the date of the gift, not the donor's basis, so the donor's holding period is not added. The holding period runs from September 15, 2025 to August 3, 2026, which is 322 days, so the loss is short-term.",
+            "Short-term: the holding period starts the day after the gift",
+            "The loss was measured from the $20,000 value at the date of the gift, not the donor's basis, so the donor's holding period is not added. The gift was on September 15, 2025, and the sale on August 3, 2026, which is 322 days later, so the loss is short-term.",
           ),
         ],
         [

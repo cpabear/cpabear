@@ -317,4 +317,4 @@ So here's the whole thing. [r1] The clock starts on the due date or the filing d
 
 ## Where to go next (outro)
 
-[links] When a question gives you a lot of dates, write down two of them first: when the return was due, and when it was filed. [next] In the next video, the law isn't clear, and we'll see how sure you have to be before you can put something on a return.
+[links] When a question gives you a lot of dates, write down two of them first: when the return was due, and when it was filed. [next] In the next video, a CPA lies on one tax return, and we'll see who can punish them for it, and how.

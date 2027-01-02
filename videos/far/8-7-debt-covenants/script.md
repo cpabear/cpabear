@@ -41,7 +41,7 @@ text @j3 "Therefore, the Company __@j3b=line reclassified the Term Loan into cur
 small Rounded, from iRobot's Form 10-Q for the first quarter of 2025, Note 2
 ```
 
-A debt covenant is a promise that a borrower makes [ti1] to its lender. [h1] It can be to keep its debt low, or to keep enough income. [h2] If the borrower breaks it, the lender may be able to ask for [h2b] all of the money back, even if it never missed a payment. [ir] Look at iRobot, [i1] the maker of the Roomba. [i2] Its term loan had a covenant: its auditor's report had to show [i2b] no going-concern doubt. [i3] In March 2025, the report [i3b] raised that doubt, [ti2] breaking the covenant. [i4] The lenders waived the breach, but only [i4b] until May 6. [ib] On its next balance sheet, at March 29, 2025, [ti3] the whole loan moved to current liabilities. [j1] Total current liabilities went from [j1b] $218 million at the end of December [j2] to [j2b] $428 million. [j3] Its note put it plainly: "Therefore, the Company [j3b] reclassified the Term Loan into current liabilities." [title] In this video, we'll see [promises cert] what lenders ask for, and check four promises. We'll work out [ebit words] the numbers, the way that the loan agreement defines them. And we'll see [whole waive grace] what a broken promise does to a balance sheet, and what can save it.
+A debt covenant is a promise that a borrower makes [ti1] to its lender. [h1] It can be to keep its debt low, or to keep enough income. [h2] If the borrower breaks it, the lender may be able to ask for [h2b] all of the money back, even if it never missed a payment. [ir] Look at iRobot, [i1] the maker of the Roomba. [i2] Its term loan had a covenant: its auditor's report had to show [i2b] no going-concern doubt. [i3] In March 2025, the report [i3b] raised that doubt, [ti2] breaking the covenant. [i4] The lenders waived the breach, but only [i4b] until May 6. [ib] On its next balance sheet, at March 29, 2025, [ti3] the whole loan moved to current liabilities. [j1] Total current liabilities went from [j1b] $218 million at the end of December [j2] to [j2b] $428 million. [j3] Its note put it plainly: "Therefore, the Company [j3b] reclassified the Term Loan into current liabilities." [title] In this video, we'll see [promises cert] what lenders ask for, and check four promises. We'll work out [ebit words] the numbers, the way that the loan agreement defines them. And we'll see [whole waive] what a broken promise does to a balance sheet, [grace more] and what can save it.
 
 ## What lenders ask for (promises)
 
@@ -141,7 +141,7 @@ stack max=360000 It needs 3 × $120,000 = $360,000
 text @s3 Or with the same income, interest of __@s3b $100,000__
 ```
 
-That $300,000 is worth a closer look, because a question may not hand it to you. [e1] It often starts from net income, [e1b] $135,000 here. [ti1] Then you add things back. [e2] The income tax was [e2b] $45,000, [e3] and the interest was [e3b] $120,000. [e4] That's [e4b] $300,000. [e5] It's called earnings before interest and taxes, or [e5b] {EBIT|E B I T}. [wr] What if you [ti2] stop too early? [w1] With net income alone, [w1b] the ratio would be only [w1c] 1.1, [w1d] because [w1e] neither one was added back. [w2] With income before taxes, [w2b] it would be [w2c] 1.5, [w2d] because [w2e] the interest is still missing. [w3] [w3b] The right one is [w3c] 2.5, [w3d] with nothing missing. [sh] So [ti3] how close was Bear? It needs three times its interest, which is $360,000. [s1] It has $300,000, [s2] so it's [s2b] $60,000 short. [s3] Or it could have passed with the same income, and [s3b] less debt to pay interest on.
+That $300,000 is worth a closer look. [e1] A question often starts from net income, [e1b] $135,000 here. [ti1] Then you add things back. [e2] The income tax was [e2b] $45,000, [e3] and the interest was [e3b] $120,000. [e4] That's [e4b] $300,000. [e5] It's called earnings before interest and taxes, or [e5b] {EBIT|E B I T}. [wr] What if you [ti2] stop too early? [w1] With net income alone, [w1b] the ratio would be only [w1c] 1.1, [w1d] because [w1e] neither one was added back. [w2] With income before taxes, [w2b] it would be [w2c] 1.5, [w2d] because [w2e] the interest is still missing. [w3] [w3b] The right one is [w3c] 2.5, [w3d] with nothing missing. [sh] So [ti3] how close was Bear? It needs three times its interest, which is $360,000. [s1] It has $300,000, [s2] so it's [s2b] $60,000 short. [s3] Or it could have passed with the same income, and [s3b] less debt to pay interest on.
 
 ## The agreement's own definitions (words)
 
@@ -174,7 +174,7 @@ table $100,000 of bonds | Amount
 text @f4 Which one is the debt? // __@f4b* The agreement says.__
 ```
 
-Here's the part that's easy to miss. The numbers on the balance sheet aren't always the numbers that count. A loan agreement [ti1] has its own dictionary. [d1] It says what counts as [d1b] a current asset, [d2] and what counts as [d2b] debt. [d3] When you check a covenant, use [d3b] its definitions, even if they aren't the usual ones. [cr] Say that Bear's agreement [ti2] leaves out any money that its officers owe it. [c1] Bear has $900,000 of current assets, [c2] but [c2b] [c2c] $180,000 of that is loans to its officers. [c3] [c3b] So only $720,000 counts. [c4] The usual ratio is [c4a] 1.8, [c4b] but the agreement's ratio is [c4c] 1.44. [c5] It needs 1.5, [c5b] so now [c5c] that promise is broken, too. [bd] The same thing happens with [ti3] bonds. [f1] Say that a company has bonds with a face value of $100,000. [f2] After the discount and the issue costs, [f3] they're on the balance sheet at [f3b] $94,000. [f4] So which one counts as debt? You can't tell from the balance sheet. [f4b] The agreement says.
+Here's an easy one to miss. A loan agreement [ti1] has its own dictionary, so the numbers on the balance sheet aren't always the ones that count. [d1] It says what counts as [d1b] a current asset, [d2] and what counts as [d2b] debt. [d3] When you check a covenant, use [d3b] its definitions, even if they aren't the usual ones. [cr] Say that Bear's agreement [ti2] leaves out any money that its officers owe it. [c1] Bear has $900,000 of current assets, [c2] but [c2b] [c2c] $180,000 of that is loans to its officers. [c3] [c3b] So only $720,000 counts. [c4] The usual ratio is [c4a] 1.8, [c4b] but the agreement's ratio is [c4c] 1.44. [c5] It needs 1.5, [c5b] so now [c5c] that promise is broken, too. [bd] The same thing happens with [ti3] bonds. [f1] Say that a company has bonds with a face value of $100,000. [f2] After the discount and the issue costs, [f3] they're on the balance sheet at [f3b] $94,000. [f4] So which one counts as debt? You can't tell from the balance sheet. [f4b] The agreement says.
 
 ## One broken promise moves the whole loan (whole)
 
@@ -190,8 +190,8 @@ list plain
 --- @mov
 # If the bank can call it, __@ti1* all of it is current__
 stack max=1800000 Before: total liabilities of $1,800,000
-- @b1 gray 500000 $500,000 ;; Current
-- @b1+0.4 (hatch) 1300000 $1,300,000 ;; Noncurrent
+- @b1 gray 500000 __@b1b $500,000__ ;; Current
+- @b2 (hatch) 1300000 __@b2b $1,300,000__ ;; Noncurrent
 stack max=1800000 After
 - @a1 green 1700000 __@a1b $1,700,000__ ;; Current
 - @a2 (hatch) 100000 $100,000 ;; Noncurrent
@@ -214,7 +214,7 @@ list plain
 - @o2 And Bear Co. still hasn't // __@o2b missed a payment__
 ```
 
-Now, what does that do to Bear's balance sheet? [ti4] [z1] The loan is due in [z1b] Year 6, so it was noncurrent. Go back to the usual definitions, [z2] so Bear broke just [z2b] one promise, times interest earned. [z3] And say that this lets [z3b] the bank call the loan. [mov] Then [ti1] all of it is current. [b1] Before, Bear had $500,000 of current liabilities, and $1,300,000 of noncurrent ones. [a1] After, [a1b] $1,700,000 is current, [a2] and only $100,000 isn't. [dom] And that hits [ti2] the current ratio. [m1] [m1b] The current assets are the same. [m2] [m2b] But the current liabilities are now [m2c] $1,700,000. [m3] The ratio was [m3b] 1.8, [m3c] and now it's [m3d] 0.53. [m4] It doesn't matter that Bear only [m4b] missed by $60,000. [m5] And it isn't [m5b] only the next payment that moves. The whole loan does. [dm2] Look at [ti3] what happened there. [o1] Bear also promised a current ratio of 1.5, so now [o1b] that one is broken, too. [o2] And it still hasn't [o2b] missed a single payment.
+Now, what does that do to Bear's balance sheet? [ti4] [z1] The loan is due in [z1b] Year 6, so it was noncurrent. Go back to the usual definitions, [z2] so Bear broke just [z2b] one promise, times interest earned. [z3] And say that this lets [z3b] the bank call the loan. [mov] Then [ti1] all of it is current. [b1] Before, Bear had [b1b] $500,000 of current liabilities, [b2] and [b2b] $1,300,000 of noncurrent ones. [a1] Move the whole $1,200,000 loan, and [a1b] $1,700,000 is current, [a2] and only $100,000 isn't. [dom] And that hits [ti2] the current ratio. [m1] [m1b] The current assets are the same. [m2] [m2b] But the current liabilities are now [m2c] $1,700,000. [m3] The ratio was [m3b] 1.8, [m3c] and now it's [m3d] 0.53. [m4] It doesn't matter that Bear only [m4b] missed by $60,000. [m5] And it isn't [m5b] only the next payment that moves. The whole loan does. [dm2] Look at [ti3] what happened there. [o1] Bear also promised a current ratio of 1.5, so now [o1b] that one is broken, too. [o2] And it still hasn't [o2b] missed a single payment.
 
 ## A waiver has to last (waive)
 
@@ -260,12 +260,12 @@ small From iRobot's Form 10-Q for the first quarter of 2025, Note 2
 --- @nxt
 # What if covenants are __@ti4 tested again within 12 months__?
 table At future test dates within a year | Classification
-- @k1 __@k1b Probable__ that Bear Co. will comply | @k1c __@k1d* Noncurrent__
-- @k2 __@k2b=yellow Not probable__ (and not waived) | @k2c __@k2d=yellow* Current__
-text @k3 A waiver for Year 1 alone is __@k3b=yellow not enough__ if another breach is coming
+- @k1 __@k1b Probable__ that it will fail one | @k1c __@k1d=yellow* Current__
+- @k2 __@k2b Not probable__ that it will fail | @k2c __@k2d* Noncurrent__
+text @k3 So a waiver for Year 1 alone is __@k3b=yellow not always enough__
 ```
 
-Can Bear keep the loan out of current liabilities? There are two ways, and the first is that the bank [ti1] gives up its right to call the loan. [w1] That's [w1b] a waiver. [w2] It has to come before the statements [w2b] are issued, [w3] and it has to last for [w3b] more than a year from the balance sheet date. [tl] Let's try [ti2] a few of them. [t0] The balance sheet date is [t0b] December 31, Year 1, [t1] and the statements come out on March 31. [t2] So a waiver has to reach [t2b] past the next December 31. [x1] The first one is signed in January, and it runs to October 31. [x1c] That's only 10 months after the balance sheet date, [x1e] so the loan [x1f] is current. [x2] The second runs to June 30, Year 3. [x2c] That's 18 months, [x2e] so the loan [x2f] stays noncurrent. [lt] [x3] The third one runs just as long. [x4] But the bank doesn't sign it until [x4b] April. [x5] The statements came out [x5b] on March 31, so it's [ti5] too late. [ir] Now look back at why iRobot's waiver [ti3] was far too short. [i1] Its balance sheet date was March 29, 2025. [i2] The waiver ran only to [i2b] May 6, just a few weeks later. [i3] One year out was [i3b] March 29, 2026. [i4] Anything ending before that leaves the loan [i4b] current. [i5] Only a waiver reaching past that date keeps it [i5b] noncurrent. [nxt] One more catch with waivers: what if the loan agreement [ti4] tests covenants again within the next 12 months? [k1] The debt stays [k1c] [k1d] noncurrent only if it's [k1b] probable that Bear will meet those upcoming tests, too. [k2] If it's [k2b] not probable, and those future dates aren't waived, the loan is [k2c] [k2d] current. [k3] A waiver for Year 1 alone [k3b] isn't enough if another breach is coming within the year.
+Can Bear keep the loan out of current liabilities? There are two ways, and the first is that the bank [ti1] gives up its right to call the loan. [w1] That's [w1b] a waiver. [w2] It has to come before the statements [w2b] are issued, [w3] and it has to last for [w3b] more than a year from the balance sheet date. [tl] Let's try [ti2] a few of them. [t0] The balance sheet date is [t0b] December 31, Year 1, [t1] and the statements come out on March 31. [t2] So a waiver has to reach [t2b] past the next December 31. [x1] The first one is signed in January, and it runs to October 31. [x1c] That's only 10 months, [x1e] so the loan [x1f] is current. [x2] The second runs to June 30, Year 3. [x2c] That's 18 months, [x2e] so the loan [x2f] stays noncurrent. [lt] [x3] The third one runs just as long. [x4] But the bank doesn't sign it until [x4b] April. [x5] The statements came out [x5b] on March 31, so it's [ti5] too late. [ir] Now look back at why iRobot's waiver [ti3] was far too short. [i1] Its balance sheet date was March 29, 2025. [i2] The waiver ran only to [i2b] May 6, just a few weeks later. [i3] One year out was [i3b] March 29, 2026. [i4] Anything ending before that leaves the loan [i4b] current. [i5] Only a waiver reaching past that date keeps it [i5b] noncurrent. [nxt] One more catch with waivers: what if the loan agreement [ti4] tests covenants again within the next 12 months? [k1] If it's [k1b] probable that Bear will fail one of those tests, the loan is [k1c] [k1d] current, even with the waiver. [k2] If a failure [k2b] isn't probable, [k2c] the loan stays [k2d] noncurrent. [k3] So a waiver for Year 1 alone [k3b] isn't always enough.
 
 ## Time to fix it (grace)
 
@@ -299,6 +299,31 @@ fork
 
 The second way is in the agreement itself. [ti1] It may give the borrower time to cure the breach. [g1] That's called [g1b] a grace period. [g2] Say the agreement gives Bear 90 days to [g2b] cure the violation before the bank can call the loan. [g3] If it's probable that Bear will cure the violation within that grace period, the loan [g3b] stays noncurrent. [g4] Otherwise, if a cure isn't probable in time, the loan is [g4b] current. [pr] So [ti2] will Bear probably cure it in time? [q1] Say that Bear has signed a deal to sell some land, [q1b] and the cash will let it pay down debt and cure the breach. Then a cure is probable, [q1c] and the loan stays [q1d] noncurrent. [q2] But if it only hopes for a snowy winter, [q2b] there's no solid plan, [q2c] and the loan is [q2d] current. [map] Now we can put [ti3] the whole decision together. [f1] On the balance sheet date, is there a broken promise that lets the bank [f1b] call the loan? [f1n] If not, [f1c] nothing changes. [f2] If so, did the bank [f2b] give up that right in time, for more than a year? [f2n] Then it's [f2c] noncurrent. [f3] Is there a grace period, and [f3b] is a cure probable? [f3n] That's [f3c] noncurrent, too. [f4] If there's no waiver, and no probable cure, all of it is current.
 
+## Two more cases to know (more)
+
+```screen
+# What if it breaks the promise __@ti1 after the year ends__?
+timeline 0..4 pad=170
+- @b0 0 w=330 __@b0b December 31__ ;; Balance sheet date
+- @b1 1.6 ^ w=330 __@b1b=yellow February__ ;; The promise is broken
+- @b2 3.2 w=330 March 31 ;; Statements out
+list plain
+- @b3 At year-end, every promise was kept: // usually __@b3b* still noncurrent__
+- @b4 The notes __@b4b tell the readers__ what happened
+--- @sub
+# What if the agreement says __@ti2 "a material adverse change"__?
+[left 36]
+image banker 1:1 w=460
+[right]
+big @s0 The bank __@s0b decides what that means__
+table Will it call the loan? | The loan
+- @s1 __@s1+0.2 Probable__ | @s1b __@s1c=yellow* Current__
+- @s2 __@s2+0.2 Reasonably possible__ | @s2b Noncurrent, and __@s2c* disclosed__
+- @s3 __@s3+0.2 Remote__ | @s3b __@s3c* Noncurrent__
+```
+
+Two more cases can come up. What if Bear breaks the promise [ti1] after the year ends? [b0] On December 31, [b0b] it kept every one. [b1] Then in February, [b1b] it breaks one, [b2] before the statements come out. [b3] The balance sheet shows how things were on December 31, so the loan is usually [b3b] still noncurrent. [b4] But the notes have to [b4b] tell the readers what happened. [sub] And some agreements don't use a number at all. They let the bank call the loan after [ti2] "a material adverse change", [s0] and the bank [s0b] decides what that means. It's called a subjective acceleration clause. Ask how likely the bank is to use it. [s1] If it's probable, [s1b] the loan is [s1c] current. [s2] If it's only reasonably possible, [s2b] it stays noncurrent, and the clause is [s2c] disclosed. [s3] And if the chance is remote, [s3b] it's [s3c] noncurrent, and you don't even have to mention it.
+
 ## The whole thing on one screen (recap)
 
 ```screen
@@ -316,4 +341,4 @@ Here's the whole thing. [r1] A covenant is [r1b] a promise, and breaking it is a
 
 ## Where to go next (outro)
 
-[links] So when you see a loan that isn't due for years, check its promises before you call it noncurrent. [next] In the next video, we leave the lenders behind, and turn to the owners. A company issues its own stock. [date] Enjoy the rest of your day.
+[links] So when you see a loan that isn't due for years, check its promises before you call it noncurrent. [next] In the next video, a company pays its debt back in pieces. It makes equal payments on one loan, and it buys back just part of its bonds. [date] Enjoy the rest of your day.

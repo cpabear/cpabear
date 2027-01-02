@@ -16,9 +16,10 @@ links: Adjusting Journal Entries: the chapter, practice questions, and a simulat
 image calendar 1:1 w=460
 [right]
 list plain
+- @a3 At year-end, it puts each amount // __@a3b* in the right year__
+- @a0 Cash moves on one day, // but __@a0b the work can take months__
 - @a1 Some amounts were recorded __@a1b too early__
 - @a2 Some are __@a2b not recorded yet__
-- @a3 At year-end, an entry puts each one // __@a3b* in the right year__
 --- @nf
 # Netflix gets paid __@ti2 before the month starts__
 logo netflix
@@ -32,7 +33,7 @@ list plain
 small Rounded, from Netflix's Form 10-K for 2025
 ```
 
-Cash moves on one day, but the work behind it can take a year. So at the end of a year, some amounts were recorded [a1] [a1b] too early, [a2] and some [a2b] aren't recorded yet. [a3] An adjusting entry [ti1] fixes that. It puts each amount [a3b] in the right year. [nf] You can see it at Netflix. Its members pay [ti2] before each month starts. [n1] So on December 31, 2025, it had [n1b] about $1.8 billion, mostly from monthly fees, for days that hadn't come yet. [n2] That's [n2b] about two weeks of its revenue. [n3] And because it hadn't earned that money, it [n3b] wasn't in the revenue for 2025. [title] In this video, we'll close the year at a small movie theater. We'll start with [map] one question, and then [prepaid] what it paid for early, [unearned] and what its customers did. After that, there's [accrue] work that isn't in the books yet, [real] and a real balance sheet. Then we'll see [equip] a projector, [skip] what happens when you forget an entry, [flip] and when an entry runs backwards.
+An adjusting entry [ti1] fixes the year. [a3] You make it at the end of a year, to put each amount [a3b] in the year where it belongs. Why would it be in the wrong one? [a0] Because cash moves on one day, and [a0b] the work behind it can take months. [a1] So some amounts were recorded [a1b] too early, [a2] and some [a2b] aren't recorded yet. [nf] You can see it at Netflix. Its members pay [ti2] before each month starts. [n1] So on December 31, 2025, it had [n1b] about $1.8 billion, mostly from monthly fees, for days that hadn't come yet. [n2] That's [n2b] about two weeks of its revenue. [n3] And because it hadn't earned that money, it [n3b] wasn't in the revenue for 2025. [title] In this video, we'll close the year at a small movie theater. We'll start with [map] one question, and then [prepaid] what it paid for early, [unearned] and what its customers did. After that, there's [accrue] work that isn't in the books yet, [real] and a real balance sheet. Then we'll see [equip] a projector, [skip] what happens when you forget an entry, [flip] and when an entry runs backwards.
 
 ## Which came first? (map)
 
@@ -155,7 +156,7 @@ journal December 31, Year 1
 timeline -1.2..13.2 pad=0
 - @t0 year gray -1.2..3 Year 1
 - @t2 year gray 3..13.2 Year 2
-- @t0 0 w=260 October 1 ;; The loan starts
+- @t0 0 w=300 October 1 ;; It borrows $40,000
 - @t1 3 w=300 December 31 ;; Year-end
 - @t2 12 w=260 September 30 ;; It is due
 - @g1 span green 0..3 Three months
@@ -186,16 +187,16 @@ logo american-airlines
 [left 38]
 image plane 1:1 w=460
 [right]
-statement American Airlines Group ;; December 31, 2025 | Billions
-- @m1 __@m1b Prepaid expenses and other__ | @m1c $0.8
-- @m2 __@m2b Air traffic liability__ | @m2c 7.2
-- @m3 __@m3b Accrued salaries and wages__ | @m3c 2.1
+statement American Airlines Group ;; Balance sheet, December 31, 2025 | 2025
+- @m1 __@m1b Prepaid expenses and other__ | @m1c $0.8 billion
+- @m2 __@m2b Air traffic liability__ | @m2c 7.2 billion
+- @m3 __@m3b Accrued salaries and wages__ | @m3c 2.1 billion
 [full]
 text @m4 The big one is __@m4b* tickets for flights that have not left__
 small Rounded, from American Airlines Group's Form 10-K for 2025
 ```
 
-So what do those entries [ti2] leave on Cub's balance sheet? There are two assets. [s1] It has a receivable for [s1b] the party, [s2] and [s2b] eight months of insurance. And there are three liabilities: [s3] [s3b] a week of wages, [s4] [s4b] three months of interest, [s5] and [s5b] ten months of passes. [aal] This is a real one, from American Airlines at the end of 2025, and it has [ti1] the same accounts. [m1] In [m1b] prepaid expenses and other, it had [m1c] about $0.8 billion. Costs paid early go there, like Cub's insurance. [m2] The [m2b] air traffic liability was [m2c] about $7.2 billion. [m4] Those are [m4b] tickets for flights that hadn't left yet, so they're like Cub's passes. [m3] And [m3b] accrued salaries and wages were [m3c] about $2.1 billion, for work that was done and not paid for yet.
+So what do those entries [ti2] leave on Cub's balance sheet? There are two assets. [s1] There's the $2,500 that it should get for [s1b] the party, [s2] and the insurance, where [s2b] eight months are left, at $8,000. And there are three liabilities. [s3] Cub owes $3,000 for [s3b] the last week of wages. [s4] It owes $900 for [s4b] three months of interest. [s5] And it still owes its customers [s5b] ten months of movies, and that's the $5,000. [aal] This is a real one, from American Airlines at the end of 2025, and it has [ti1] the same accounts. [m1] In [m1b] prepaid expenses and other, it had [m1c] about $0.8 billion. Costs paid early go there, like Cub's insurance. [m2] The [m2b] air traffic liability was [m2c] about $7.2 billion. [m4] Those are [m4b] tickets for flights that hadn't left yet, so they're like Cub's passes. [m3] And [m3b] accrued salaries and wages were [m3c] about $2.1 billion, for work that was done and not paid for yet.
 
 ## The projector (equip)
 
@@ -223,10 +224,10 @@ text @s4 It is a deferral, but the amount is __@s4b* an estimate__
 journal December 31, Year 1
 - @j1 Dr __@j1b Depreciation expense__ | ((@j1c 1,600))
 - @j2 Cr __@j2b* Accumulated depreciation__ | ((@j2c 1,600))
-text @j3 The balance sheet keeps the cost, // and shows __@j3b $8,400__ after depreciation
+text @j3 The balance sheet keeps __@j3a the $10,000 cost__, // and shows __@j3b $8,400__ after depreciation
 ```
 
-There's one more thing that Cub [ti1] paid for early, and it's a big one. [e1] On January 1, it bought a projector for [e1b] $10,000. [e2] It should last [e2b] five years, and then sell for [e2c] $2,000. [e3] So the part to use up is [e3b] $8,000. [spr] Over five years, that's [ti2] $1,600 a year. [s1] The first piece goes in Year 1, [s2] and there's one for each of the next four years. [s3] The salvage value stays. [s4] So this is a deferral, too, but the amount is [s4b] an estimate. Nobody knows what a used projector will sell for in five years. [jrn] [j1] Debit [j1b] depreciation expense for [j1c] $1,600. [j2] The credit is different this time. It goes to [ti3] a contra account, [j2b] accumulated depreciation, [j2c] for the same amount. [j3] That way, the balance sheet still shows the $10,000 cost, and then [j3b] $8,400 after depreciation.
+There's one more thing that Cub [ti1] paid for early, and it's a big one. [e1] On January 1, it bought a projector for [e1b] $10,000. [e2] It should last [e2b] five years, and then sell for [e2c] $2,000. [e3] So the part to use up is [e3b] $8,000. [spr] Over five years, that's [ti2] $1,600 a year. [s1] The first piece goes in Year 1, [s2] and there's one for each of the next four years. [s3] The salvage value stays. [s4] So this is a deferral, too, but the amount is [s4b] an estimate. Nobody knows what a used projector will sell for in five years. [jrn] [j1] Debit [j1b] depreciation expense for [j1c] $1,600. [j2] The credit is different this time. It goes to [ti3] a contra account, [j2b] accumulated depreciation, [j2c] for the same amount. [j3] That way, the balance sheet still shows [j3a] the $10,000 cost, and then [j3b] $8,400 after depreciation.
 
 ## What if you forget one? (skip)
 
@@ -240,7 +241,7 @@ bridge h=420 $
 - @b4 Wages | -3,000
 - @b5 Interest | -900
 - @b6 Projector | -1,600
-- @b7 (total) After | 24,000
+- @b7 (total) After | ((@b7b 24,000))
 --- @ins
 # Forget the insurance, and __@ti2 two statements are wrong__
 table If the insurance is forgotten | Right | Wrong
@@ -277,7 +278,7 @@ list plain
 - @z3 Depreciation: nothing brings back // __@z3b=yellow Year 1's $1,600__
 ```
 
-Do six small entries matter? [b0] Before them, Cub's [ti1] income before taxes was $30,000. [b1] The party adds $2,500, [b2] and the passes add $1,000. [b3] The insurance takes away $4,000, [b4] the wages $3,000, [b5] the interest $900, [b6] and the projector $1,600. [b7] So the right number is $24,000. [ins] Now say that somebody forgets the insurance. [m1] The expense is [m1b] zero, when it should be $4,000. [m2] The asset stays at [m2b] $12,000. [m3] And income is [m3b] $28,000. So [ti2] two statements are wrong, [m4] and both are [m4b] $4,000 too high. [wag] What if it's the wages? [g1] Then Year 1's income is [g1b] $3,000 too high. [g2] In January, Cub pays the wages, and it calls them [g2b] a Year 2 expense. [g3] So [ti3] Year 2 is wrong, too: its income is [g3b] $3,000 too low. [col] [y1] Year 1 should be $24,000, and it shows [y1b] $27,000. [y2] And say that Year 2 should be $32,000. It shows [y2b] $29,000. [y3] Add the two years, and you get [y3b] $56,000 both ways. The error [ti5] cancels out, so it's called [y4] a counterbalancing error. [y5] And if nobody forgets again, retained earnings are right [y5b] at the end of Year 2. [dep] [z1] It works because the payment in January [z1b] brings the expense in. [z2] The insurance is the same, since the policy runs out [z2b] in Year 2. [z3] But a missed depreciation entry [ti4] doesn't fix itself. Nothing in Year 2 brings back [z3b] the $1,600 from Year 1.
+Do six small entries matter? [b0] Before them, Cub's [ti1] income before taxes was $30,000. [b1] The party adds $2,500, [b2] and the passes add $1,000. [b3] The insurance takes away $4,000, [b4] the wages $3,000, [b5] the interest $900, [b6] and the projector $1,600. [b7] So the right number is [b7b] $24,000. [ins] Now say that somebody forgets the insurance. [m1] The expense is [m1b] zero, when it should be $4,000. [m2] The asset stays at [m2b] $12,000. [m3] And income is [m3b] $28,000. So [ti2] two statements are wrong, [m4] and both are [m4b] $4,000 too high. [wag] What if it's the wages? [g1] Then Year 1's income is [g1b] $3,000 too high. [g2] In January, Cub pays the wages, and it calls them [g2b] a Year 2 expense. [g3] So [ti3] Year 2 is wrong, too: its income is [g3b] $3,000 too low. [col] [y1] Year 1 should be $24,000, and it shows [y1b] $27,000. [y2] And say that Year 2 should be $32,000. It shows [y2b] $29,000. [y3] Add the two years, and you get [y3b] $56,000 both ways. The error [ti5] cancels out, so it's called [y4] a counterbalancing error. [y5] And if nobody forgets again, retained earnings are right [y5b] at the end of Year 2. [dep] [z1] It works because the payment in January [z1b] brings the expense in. [z2] The insurance is the same, since the policy runs out [z2b] in Year 2. [z3] But a missed depreciation entry [ti4] doesn't fix itself. Nothing in Year 2 brings back [z3b] the $1,600 from Year 1.
 
 ## When the entry runs backwards (flip)
 

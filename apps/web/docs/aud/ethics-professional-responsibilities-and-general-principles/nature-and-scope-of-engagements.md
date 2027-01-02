@@ -40,7 +40,13 @@ fork
 - (end) GAAS, as for Bear Co.'s audit
 ```
 
+A government stays a nonissuer even when the public owns its bonds, because governments don't have to register their bonds with the SEC. New York City [owed \$52.7 billion on its general obligation bonds](https://comptroller.nyc.gov/wp-content/uploads/2026/11/3-Managements-Discussion-and-Analysis-FY26-1.pdf) on June 30, 2026. Its auditor, Grant Thornton, [reported in October](https://comptroller.nyc.gov/wp-content/uploads/2026/11/2-Independent-Auditors-Report-FY26-1.pdf) that it had audited the city "in accordance with auditing standards generally accepted in the United States of America", which is GAAS, not the PCAOB's standards.
+
+**Example:** Kodiak County has bonds that the public owns, and a federal grant whose terms call for an audit under Government Auditing Standards. The county is a nonissuer, so its audit starts from GAAS, and GAGAS add a few requirements on top.
+
 One review of a nonissuer does not follow the SSARSs. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AICPA auditing standards (GAAS)** rather than the SSARSs. The SSARSs' review standard covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, PCAOB auditing standards govern interim reviews.
+
+**Example:** Two private companies ask Bear Partners LLP to review their first quarter. The firm audits Kodiak Retail Co.'s annual statements, so that review follows GAAS. It does not audit Polar Systems Corp., so that review, the same work on the same kind of statements, follows the SSARSs. The GAAS standard builds on what an auditor already knows about the company from its annual audit.
 
 <MultipleChoice id="MCQ-AUD-00079">
 
@@ -237,6 +243,10 @@ GAAS set out the overall requirements that apply to every audit of a nonissuer. 
 <Picture name="law-books" />
 
 The standards also use two levels of obligation. An **unconditional requirement** (the word "must") has to be followed whenever it is relevant. A **presumptively mandatory requirement** (the word "should") also has to be followed, except that in rare circumstances the auditor may depart from it by performing alternative procedures that achieve its intent and documenting the justification.
+
+So "should" doesn't mean what it means at home, where it is only good advice. The auditor is expected to depart from a "should" only when it calls for a specific procedure that would not work in this audit. The file then shows why the departure was justified and how the other procedures reached the same goal. Since they did reach it, the report does not change: a justified departure is not a limitation on the scope of the audit.
+
+The fifth requirement turns on the word **relevant**. A section of GAAS is relevant when it is in effect and the circumstances it addresses exist. Panda Corp. has no internal auditors, for example, so the section on using the work of internal auditors is not relevant to its audit. The auditor's report can still say that the audit followed GAAS, and it does not list the sections that did not apply.
 
 **Example:** Honey Entertainment's revenue rose 40% while the rest of its industry was flat. Skepticism leads the auditor to treat the increase as a possible risk rather than good news, judgment shapes the extra procedures, and the auditor does not conclude until the evidence explains the increase.
 

@@ -299,6 +299,20 @@ Selling a plant is not a regular transaction for Kodiak, but the plant was used 
 
 </MultipleChoice>
 
+### When a state may tax a share at all {/* #when-a-state-may-tax-a-share-at-all */}
+
+The two tests above come from state law. Behind them is a limit that no state can change. Under the Constitution, a state may tax a share of income earned in several states only when the income comes from a **unitary business** that operates partly in that state. Activities or companies form one unitary business when they depend on each other: one supplies the other, the same people manage both, or they share their buying, advertising, and back-office work. Owning another company's shares is not enough by itself.
+
+Bendix made parts for cars and airplanes, and it did some of its business in New Jersey. In 1977 and 1978 it bought 20.6% of ASARCO, a mining company, and in 1981 it sold the shares at a gain of \$211.5 million. New Jersey taxed a share of the gain. In 1992, the [Supreme Court](https://www.law.cornell.edu/supct/html/91-615.ZO.html) ruled that it could not, because the two companies had nothing to do with each other's business.
+
+<RealExample logos="lexisnexis" title="A $1 billion gain, and a share for Illinois">
+
+Mead, a paper company in Ohio, bought a small data company for \$6 million in 1968. Part of it grew into Lexis, the legal research service, which Mead sold in 1994 for about \$1.5 billion, at a gain of just over \$1 billion. Mead told Illinois that the gain was nonbusiness income and belonged to Ohio. Illinois wanted a share, and billed it for about \$4 million of tax and penalties. In 2008, the [Supreme Court](https://www.law.cornell.edu/supct/html/06-1413.ZO.html) did not decide who was right. It held that the state courts had used the wrong test, since the question was whether Mead and Lexis were one unitary business, and it sent the case back.
+
+</RealExample>
+
+The same idea decides which companies file together in the states that require [combined reporting](#combined-reporting).
+
 ---
 
 ## Apportionment {/* #apportionment */}
@@ -477,6 +491,12 @@ columns h=300
 small The District of Columbia uses sales alone, too
 ```
 
+<RealExample logos="gillette" title="Six companies that wanted the old formula back">
+
+The choice of formula can be worth a lot of money. Starting in 1993, California counted sales twice and divided by four. Gillette and five other companies asked to use the older formula, with its three equal factors, and claimed about \$34 million back for the years 1993 to 2005. In 2015, the [California Supreme Court](https://scocal.stanford.edu/opinion/gillette-co-v-franchise-tax-bd-34453) ruled that the state could insist on its new formula. California has since moved on again, to sales alone.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00874">
 
 Bear Co. manufactures equipment in State M, where it keeps most of its property and payroll, and ships its products from State M to customers in many states. It files income tax returns in every state where its customers are located. State M apportions business income using a single sales factor. Bear's data for the current year are:
@@ -543,6 +563,25 @@ On the exam, the steps are usually:
 3. **Remove nonbusiness income** to leave apportionable business income.
 4. **Apportion** the business income using the state's formula.
 5. **Add** nonbusiness income allocated to the state.
+
+> **Example:** Ursa Furniture Inc. makes and sells chairs. Its headquarters is in State H, and 40% of its business income is apportioned to State M. Its federal taxable income is \$2,900,000. That is after a deduction of \$120,000 for state income taxes, includes \$50,000 of interest on U.S. Treasury bonds, and leaves out \$30,000 of interest on other states' bonds. It also includes two items of nonbusiness income: a \$200,000 gain on empty land in State M that Ursa held as an investment, and \$100,000 of dividends on shares that have nothing to do with chairs. The other interest is business income, from the cash that Ursa keeps to run the business.
+>
+> | Step | Amount |
+> |---|---:|
+> | 1. Federal taxable income | \$2,900,000 |
+> | 2. Add back the state income taxes | 120,000 |
+> | 2. Add the interest on other states' bonds | 30,000 |
+> | 2. Subtract the Treasury interest | (50,000) |
+> | Income after State M's modifications | 3,000,000 |
+> | 3. Remove the land gain and the dividends | (300,000) |
+> | Apportionable business income | 2,700,000 |
+> | 4. State M's 40% | 1,080,000 |
+> | 5. Add the gain on the State M land | 200,000 |
+> | **State M taxable income** | **\$1,280,000** |
+>
+> The dividends go to State H, Ursa's commercial domicile, so State M taxes none of them.
+
+Each step that is skipped leaves its own wrong answer. Without the modifications, State M's income would be \$1,240,000. With no nonbusiness income removed, 40% of everything is \$1,200,000. And without the last step, it is \$1,080,000.
 
 <MultipleChoice id="MCQ-REG-00875">
 
@@ -642,7 +681,7 @@ Suppose that Panda Manufacturing's own books show \$300,000 of income and Panda 
 id: FIG-REG-00279
 # California starts from the income of both
 text: Two buildings. Panda Manufacturing, in California, has $300,000 of income and sells everything it makes to Panda Sales, in Nevada, which has $1,700,000. Combined reporting adds the two, and California apportions the $2,000,000.
-slide: reg/14.4/extra
+slide: reg/14.6/comb/3
 svg h=440
 <g><picture name="factory" x="190" y="270" width="270" height="250" /><text x="190" y="336" text-anchor="middle">Panda Manufacturing</text><text class="ax" x="190" y="388" text-anchor="middle">California: $300,000</text></g>
 <road y="160" from="350" to="630" />
@@ -655,6 +694,10 @@ svg h=520
 <g><picture name="office" x="620" y="210" width="190" height="210" /><text x="620" y="270" text-anchor="middle">Sales</text><text class="ax" x="620" y="318" text-anchor="middle">Nevada: $1,700,000</text></g>
 <g><text x="0" y="420" font-weight="500">$2,000,000 combined</text><text class="ax" x="0" y="472">California apportions this</text></g>
 ```
+
+California's share of that comes from the factors of the whole group, and its formula counts sales alone. If 25% of the group's sales to customers are in California, it taxes 25% × \$2,000,000 = \$500,000. The sales from Panda Manufacturing to Panda Sales are left out of the income and out of the sales factor, as if one business had moved its goods from one room to another. Combining can also work in a group's favor: if Panda Sales had a loss, the loss would reduce the income that California apportions.
+
+A combined report is not the same as a federal **consolidated return**. A consolidated return needs a parent that owns at least 80% of each subsidiary, and the companies do not have to work together. A combined report usually needs common ownership of more than 50%, and the companies do have to work together, as one unitary business.
 
 <MultipleChoice id="MCQ-REG-00877">
 
@@ -696,6 +739,8 @@ Most states tax partnerships and S corporations through their owners, just as th
 IRS guidance allows the entity-level deduction. The One Big Beautiful Bill Act (OBBBA) raised the individual cap starting in 2025 but phases the higher cap back down to \$10,000 for high-income taxpayers, and it did not restrict PTET deductions, so the election remains valuable, especially for high-income owners (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#the-salt-cap)).
 
 > **Example:** Grizzly Partners, owned equally by two partners, elects its state's PTET and pays \$50,000 of state tax on its \$1,000,000 of income. It deducts the \$50,000 in computing ordinary business income, so each partner's K-1 shows \$475,000 instead of \$500,000. Had the partners paid the tax themselves, it would have counted toward their capped itemized deductions for state and local taxes.
+
+Only a pass-through entity can make this election. A C corporation pays state income tax on its own income and already deducts it, and a sole proprietorship is not an entity separate from its owner. An owner whose entity made the election does not also deduct the same tax on Schedule A.
 
 <MultipleChoice id="MCQ-REG-00878">
 

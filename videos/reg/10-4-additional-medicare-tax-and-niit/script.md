@@ -78,7 +78,7 @@ Before any numbers, let's see what each tax is on. [a0] The first is called [a0b
 
 ```screen
 # Each tax starts __@ti1 above a line__
-table Filing status | The line, for both taxes
+table Filing status | The line, __@s9 for both taxes__
 - @s1 Married, on a joint return | ((@s1c $250,000))
 - @s2 Married, on separate returns | ((@s2c $125,000))
 - @s3 Single, or head of household | ((@s3c $200,000))
@@ -103,7 +103,7 @@ buckets h=230
 small AGI: adjusted gross income
 ```
 
-You owe a tax only on what's [ti1] above its line. [s1] On a joint return, the line is [s1c] $250,000. [s2] If a married couple files separately, each one gets half of that, [s2c] $125,000. [s3] For a single person, or a head of household, it's [s3c] $200,000. [s5] The exam calls it [s5a] a threshold, and inflation [s5b] doesn't move it, so you can be asked to know it. That's the same for both taxes, with one exception. [s4] This is [ro] Rose. Her husband died last year, and she has a young son at home. [s6] So this year, she's [s6b] a qualifying surviving spouse, and she has [ti3] two different lines. [s7] For the first tax, hers is [s7b] $200,000. [s8] For the second, it's [s8b] $250,000. [m0] And what do you [ti2] compare with the line? [m1] For the first tax, [m1b] it's [m1c] only your pay. [m2] For the second, [m2b] it's your [m2c] modified adjusted gross income. [m3] And that has [m3b] your pay in it, too. So a big salary can bring your investments over the line.
+You owe a tax only on what's [ti1] above its line. [s1] On a joint return, the line is [s1c] $250,000. [s2] If a married couple files separately, each one gets half of that, [s2c] $125,000. [s3] For a single person, or a head of household, it's [s3c] $200,000. [s5] The exam calls it [s5a] a threshold, and inflation [s5b] doesn't move it, so you can be asked to know it. The lines are the same [s9] for both taxes, with one exception. [s4] This is [ro] Rose. Her husband died last year, and she has a young son at home. [s6] So this year, she's [s6b] a qualifying surviving spouse, and she has [ti3] two different lines. [s7] For the first tax, hers is [s7b] $200,000. [s8] For the second, it's [s8b] $250,000. [m0] And what do you [ti2] compare with the line? [m1] For the first tax, [m1b] it's [m1c] only your pay. [m2] For the second, [m2b] it's your [m2c] modified adjusted gross income. [m3] And that has [m3b] your pay in it, too. So a big salary can bring your investments over the line.
 
 ## The 0.9%, for a couple (couple)
 

@@ -152,6 +152,27 @@ Riley's amount at risk was \$40,000 of cash less the \$40,000 of loss that clear
 
 </MultipleChoice>
 
+### Who Loses if the Debt Is Not Paid {/* #who-loses-if-the-debt-is-not-paid */}
+
+One question sorts most debts: if the activity failed and the debt were never repaid, who would lose the money? Real estate is the exception, because a bank's mortgage counts even though the loss would be the bank's.
+
+| The Debt | Who Would Lose | At Risk? |
+|---|---|---|
+| The owner is personally liable | The owner | Yes |
+| The owner is not liable but pledged property that the activity does not use, such as stock | The owner, up to the property's value | Yes, up to that value |
+| No one is liable, and it is secured by the activity's own equipment | The lender | No |
+| No one is liable, and a bank holds a mortgage on real estate used in the activity | The bank | Yes, as qualified nonrecourse financing |
+| No one is liable, and the seller of the real estate holds the note | The seller | No |
+
+The question works in the other direction too. An owner who is protected against a loss is not at risk for that part, even if the money in the business is the owner's own.
+
+> **Example:** Hugo is a partner in Brown Bear Fishing. He contributed \$30,000 of cash and a boat with an adjusted basis of \$20,000 and a value of \$35,000. His share of the partnership's debt is \$25,000 of a loan for which he is personally liable and \$45,000 of a loan secured only by the partnership's boats.
+>
+> - **Basis:** \$30,000 + \$20,000 + \$25,000 + \$45,000 = \$120,000.
+> - **At risk:** \$30,000 + \$20,000 + \$25,000 = \$75,000.
+>
+> If his share of the year's loss is \$100,000, all of it clears basis, \$75,000 clears the at-risk limit, and \$25,000 is suspended. If a relative had agreed to cover the first \$10,000 of Hugo's losses, he would have only \$65,000 at risk, and \$35,000 would be suspended.
+
 ### When the Amount at Risk Falls Below Zero {/* #when-the-amount-at-risk-falls-below-zero */}
 
 Losses allowed under §465 reduce the amount at risk, and so do distributions. A distribution can push the amount at risk below zero even when the owner still has basis, because basis includes the owner's share of nonrecourse debt and the amount at risk does not. Without a further rule, an investor could deduct losses funded by nonrecourse borrowing and then withdraw the borrowed cash tax-free.
@@ -326,6 +347,27 @@ A taxpayer materially participates by meeting any one of the seven tests, and tw
 
 </MultipleChoice>
 
+#### Whose Hours, and Which Years {/* #whose-hours-and-which-years */}
+
+<Picture name="hardware-shop" />
+
+The seven tests are short, but each one depends on which hours and which years go into it. Four points decide many close cases:
+
+- **A spouse's hours count.** A married owner adds the spouse's participation to their own, even if the spouse owns none of the business and even if they file separate returns. An owner with 460 hours whose spouse works 50 has 510 and passes test 1.
+- **Test 4 counts only activities over 100 hours.** An owner who works 360 hours in one business, 170 in a second, and 60 in a third adds up the first two: 360 + 170 = 530, so both are nonpassive. The third is under 100 hours, so it adds nothing and stays passive.
+- **A limited partner needs a better reason.** Suppose an owner works 300 hours and no one else works more. A sole proprietor or general partner materially participates under test 3. A limited partner does not, because tests 2, 3, 4, and 7 are closed to limited partners.
+- **The 10 years of test 5 move.** Only the 10 years just before the tax year count, so an owner who stops working does not pass forever. Years that passed only because of test 5 itself do not count toward the five.
+
+> **Example:** Sandy ran a hardware store full time through 2021, then stopped working there but kept it. Test 5 still keeps the store nonpassive in 2026 and 2027, but not in 2028.
+>
+> | Tax Year | Years Looked At | Years That Count | Result |
+> |---|---|---|---|
+> | 2026 | 2016-2025 | 2016-2021: six | Nonpassive |
+> | 2027 | 2017-2026 | 2017-2021: five | Nonpassive |
+> | 2028 | 2018-2027 | 2018-2021: four | Passive |
+>
+> Had Sandy's business been an accounting practice, a personal service activity, any three earlier years would have been enough under test 6, however long ago they were.
+
 #### Grouping Activities {/* #grouping-activities */}
 
 The material participation tests are applied activity by activity, so what counts as one activity matters. Under Reg. §1.469-4, a taxpayer may treat two or more trade or business activities, or two or more rental activities, as a single activity if together they form an **appropriate economic unit** for measuring gain or loss. The factors are similarities and differences in the types of business, common control, common ownership, geographic location, and interdependencies such as shared customers, employees, suppliers, or accounting. Once activities are grouped, the taxpayer's hours in all of them count together, so an owner who splits 600 hours between two related businesses meets the 500-hour test for the combined activity.
@@ -392,6 +434,35 @@ stack max=60000 Suspended, after A's $20,000 of income: $40,000
 
 </MultipleChoice>
 
+#### Suspended Losses in the Next Year {/* #suspended-losses-in-the-next-year */}
+
+A suspended loss does not wait outside the computation. Each year it goes back in as a deduction of the activity it belongs to, next to that activity's income or loss for the new year, and everything is netted again. The split is then worked out from the new amounts.
+
+> **Example:** In 2026, Vince's three passive activities are a car wash with \$30,000 of income, a storage business with a \$60,000 loss, and a brewery with a \$40,000 loss. In 2027, the car wash earns \$35,000, and the other two break even.
+>
+> | | Storage | Brewery | Total |
+> |---|---:|---:|---:|
+> | 2026 loss | \$60,000 | \$40,000 | \$100,000 |
+> | Share of the losses | 60% | 40% | 100% |
+> | Absorbed by the car wash in 2026 | (18,000) | (12,000) | (30,000) |
+> | **Suspended at the end of 2026** | **\$42,000** | **\$28,000** | **\$70,000** |
+> | Absorbed by the car wash in 2027 | (21,000) | (14,000) | (35,000) |
+> | **Suspended at the end of 2027** | **\$21,000** | **\$14,000** | **\$35,000** |
+>
+> The car wash's income is not taxed in either year, and none of the suspended loss belongs to the car wash. If Vince then sells his interest in the brewery to an unrelated buyer, only the brewery's \$14,000 is released.
+
+```drawing
+id: FIG-TCP-01158
+# Each loss gets its share of the car wash's income
+text: Vince's two loss activities in 2026. The storage business lost $60,000: $18,000 is absorbed by the car wash's income and $42,000 is suspended. The brewery lost $40,000: $12,000 is absorbed and $28,000 is suspended.
+stack max=60000 Storage: $60,000
+- green 18000 $18,000 ;; Absorbed
+- (hatch) 42000 $42,000 ;; Suspended
+stack max=60000 Brewery: $40,000
+- green 12000 $12,000 ;; Absorbed
+- (hatch) 28000 $28,000 ;; Suspended
+```
+
 #### Property Rented to the Owner's Business {/* #property-rented-to-the-owners-business */}
 
 <Picture name="rents-to-itself" />
@@ -401,6 +472,8 @@ A taxpayer with suspended passive losses might try to create passive income to a
 The rule applies whatever the form of the business: a sole proprietorship, a partnership, or a corporation. It reaches only the net income from that property; the taxpayer's other rentals and passive activities are netted as usual. A client who owns both an operating business and its building should not expect the rent to free suspended losses from other passive investments.
 
 > **Example:** Quinn owns a warehouse and leases it to Polar Inc., an S corporation in which Quinn works full time. The lease produces \$40,000 of net rental income. Quinn also has a \$25,000 loss from a limited partnership interest in Kodiak Partners and no other passive activities. The rent is nonpassive, so it cannot absorb the partnership loss: Quinn reports the \$40,000 as nonpassive income, and the whole \$25,000 loss is suspended.
+
+The tenant decides the answer, so look there first. If Quinn leased the same warehouse to an unrelated business in which Quinn does no work, the \$40,000 would be passive: it would absorb the whole \$25,000 loss, and Quinn would report \$15,000. If the lease to Polar lost money instead, that loss would be an ordinary passive rental loss, and it would be suspended with the other one. The rule does not make the lease a bad idea, because Polar deducts the rent that Quinn reports. It only means that the rent frees no passive losses.
 
 <MultipleChoice id="MCQ-TCP-00127">
 
@@ -779,6 +852,51 @@ stack max=250000 The NOL: $238,000
 
 </MultipleChoice>
 
+### One Loss Through All Four Limits {/* #one-loss-through-all-four-limits */}
+
+<Picture name="camp-gear" />
+
+One loss can be stopped more than once, and each part that is stopped waits under its own limit. This example takes a single partner's loss all the way through, and then into the next year.
+
+> **Example:** Maya, who is single, is a partner in Timberline Outfitters and works 600 hours a year in its store. Her share of its 2026 loss is \$440,000, and she also has \$400,000 of wages and \$30,000 of dividends. She contributed \$160,000 of cash and equipment with an adjusted basis of \$100,000 and a value of \$150,000. Her share of the partnership's debt is \$80,000 of a bank loan that she would have to repay and \$60,000 of an equipment loan for which no one is liable.
+>
+> 1. **Basis:** \$160,000 + \$100,000 + \$80,000 + \$60,000 = \$400,000, so **\$40,000** is suspended.
+> 2. **At risk:** the same amounts without the equipment loan, or \$340,000, so **\$60,000** more is suspended.
+> 3. **Passive activity:** Maya works more than 500 hours, so nothing is suspended.
+> 4. **Excess business loss:** \$340,000 - \$256,000 = **\$84,000**, which becomes an NOL. Her wages and dividends are not business income, so they do not raise the limit.
+>
+> Maya deducts \$256,000, which leaves \$400,000 + \$30,000 - \$256,000 = \$174,000 of income before her other deductions.
+
+```drawing
+id: FIG-TCP-01159
+# Three of the four limits stop part of Maya's loss
+slide: tcp/3.6/total
+text: A running total. Maya's loss is $440,000. Basis stops $40,000, the at-risk rules stop $60,000, and the excess business loss limit stops $84,000. She deducts $256,000. The passive activity rules stop nothing.
+bridge h=400 $
+- (start) Her loss | 440000
+- Basis | -40000
+- At risk | -60000
+- Excess // business | -84000
+- (total) green Deducted | 256000
+[phone]
+table Maya's loss | Amount
+- Her loss | $440,000
+- Stopped by basis | (40,000)
+- Stopped by at risk | (60,000)
+- Excess business loss | (84,000)
+- (total) Deducted | $256,000
+```
+
+Clearing an early limit does not always raise the deduction. Had Maya contributed \$40,000 more in December, all \$440,000 would have cleared basis and \$380,000 would have cleared the at-risk limit. The excess business loss would then have been \$380,000 - \$256,000 = \$124,000, and she would still have deducted \$256,000.
+
+The same is true in later years: a loss that gets past one limit meets the next.
+
+> **Example, continued:** In 2027, Maya's share of Timberline's income is \$50,000, and nothing is distributed. Her other taxable income is \$90,000.
+>
+> - **Basis** rises to \$50,000, so the \$40,000 clears it.
+> - **The amount at risk** also rises to \$50,000, but \$60,000 + \$40,000 = \$100,000 is now waiting there. \$50,000 clears and offsets the year's income, and \$50,000 stays suspended.
+> - **The NOL** of \$84,000 offsets up to 80% × \$90,000 = \$72,000 of her other income, and \$12,000 carries to 2028.
+
 ---
 
 ## Disposition of a Passive Activity {/* #disposition-of-a-passive-activity */}
@@ -861,6 +979,47 @@ small The basis rises from $150,000 to $180,000 at death.
 ```
 
 </MultipleChoice>
+
+### The Same Losses, Four Ways Out {/* #the-same-losses-four-ways-out */}
+
+<Picture name="storage-units" />
+
+What an owner gets from suspended losses depends on who receives the interest. The facts below stay the same in every case, and only the way out changes, so the amounts can be compared.
+
+> **Example:** Vince owns a limited partnership interest in a storage business. The interest is worth \$62,000, its adjusted basis is \$50,000, and \$42,000 of passive losses from it are suspended. The partnership has no liabilities, and Vince has no other passive income.
+>
+> | What Vince Does | What Happens to the \$42,000 |
+> |---|---|
+> | **Sells to a stranger** for \$62,000 | All of it is released: \$12,000 offsets the gain, and \$30,000 offsets any other income |
+> | **Sells to his sister** for \$62,000 | \$12,000 offsets the gain, which is passive income; \$30,000 stays suspended, and it is still Vince's |
+> | **Gives it to his daughter** | No one deducts it; it raises her basis to \$92,000 for a gain, but her basis for a loss is the \$62,000 value |
+> | **Dies holding it** | The \$12,000 step-up in basis uses up that much; the other \$30,000 is deductible on his final return |
+
+```drawing
+id: FIG-TCP-01160
+# Who gets the interest decides what Vince can deduct
+text: Vince's $42,000 of suspended losses in three cases. Sold to a stranger, $12,000 covers the gain and $30,000 offsets any income. Sold to his sister, $12,000 covers the gain and $30,000 waits. If he dies holding the interest, $12,000 is lost to the step-up and $30,000 is deducted on his final return.
+stack max=42000 Sold to a stranger
+- gray 12000 $12,000 ;; Covers the gain
+- green 30000 $30,000 ;; Offsets any income
+stack max=42000 Sold to his sister
+- gray 12000 $12,000 ;; Covers the gain
+- (hatch) 30000 $30,000 ;; Waits
+stack max=42000 Kept until he dies
+- (hatch) 12000 $12,000 ;; Lost
+- green 30000 $30,000 ;; On his final return
+```
+
+Each of the last three has a catch:
+
+- **The sister.** A related party, for this rule, includes a brother or sister, a spouse, a parent or child, and a company that the seller owns more than half of. Vince deducts the \$30,000 in the year his sister sells the interest to someone who is not related to him.
+- **The gift.** If the daughter sells for \$62,000, she has neither a gain nor a loss. The added basis saved her from a \$12,000 gain, and the other \$30,000 of losses helps no one. Vince would do better to sell to the stranger, deduct the losses, and give her the cash.
+- **The death.** The more the interest has gained, the less is left to deduct. At a value of \$80,000, the step-up is \$30,000 and only \$12,000 is deductible. At \$100,000, the step-up is \$50,000, more than all of the losses, so nothing is.
+
+An owner can also be only partly out:
+
+- **Selling half to a stranger.** The gain is \$31,000 - \$25,000 = \$6,000. Vince has not sold his entire interest, so the losses are not released. The gain is passive income, though, so \$6,000 of the losses offsets it, and \$36,000 stays suspended.
+- **Selling all of it for payments over several years.** If Vince reports one-third of the \$12,000 gain this year, \$4,000, then one-third of the losses is released with it: \$42,000 × 1/3 = \$14,000.
 
 ### The Donee's Basis After a Gift {/* #the-donees-basis-after-a-gift */}
 

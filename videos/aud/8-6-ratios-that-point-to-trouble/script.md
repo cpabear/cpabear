@@ -37,7 +37,7 @@ small @sec SEC order, May 15, 2001, settled without // admitting or denying the 
 text @cl The ratios could not prove it. // They could show __@cl2 where to look__.
 ```
 
-One number from a company's books doesn't tell you much. [ti1] Put two of them side by side, and they can show you where the trouble might be. [sun] Take Sunbeam, which made blenders, toasters, and grills. [sal] In 1997, its sales went up by 19%. [rec] The amount that customers owed it went up by 38%. [inv] And its inventory went up by 58%. Those usually grow about as fast as sales do, so why did they grow [ti2] two and three times as fast? [sec] Later, [ti3] Sunbeam corrected its numbers for 1997. The SEC found that the new income was only [half] about half of what it had reported. [cl] The ratios couldn't prove that. But they could show you [cl2] where to look. [title] In this video, we do that for a company that makes winter coats. [twice] We look at the start of the audit, and at the end. [days margin turn] We learn three ratios, [push] and which way each mistake moves them. [months] Then we look at the sales by month, [test again] and find out what went wrong.
+One number from a company's books doesn't tell you much. [ti1] Put two of them side by side, in a ratio, and they can show you where the trouble might be. [sun] Take Sunbeam, which made blenders, toasters, and grills. [sal] In 1997, its sales went up by 19%. [rec] The amount that customers owed it went up by 38%. [inv] And its inventory went up by 58%. Those usually grow about as fast as sales do, so why did they grow [ti2] two and three times as fast? [sec] Later, [ti3] Sunbeam corrected its numbers for 1997. The SEC found that the new income was only [half] about half of what it had reported. [cl] The ratios couldn't prove that. But they could show you [cl2] where to look. [title] In this video, we do that for a company that makes winter coats. [twice] We look at the start of the audit, and at the end. [days margin turn] We learn three ratios, [push] and which way each mistake moves them. [months] Then we look at the sales by month, [test again] and find out what went wrong.
 
 ## Twice in every audit (twice)
 
@@ -65,28 +65,28 @@ There are [ti1] two times in every audit when we look at the whole picture. [pla
 
 ```screen
 # Our client sells __@ti1 winter coats__
-[left 38]
-image coat-rack 1:1 w=500
+[left 34]
+image coat-rack 1:1 w=450
 [right]
 table tight Polar Inc. | Year 1 | Year 2
-- @s1 Credit sales | $3,650,000 | $4,380,000
-- @s2 Receivables | 300,000 | __@s2+0.8=yellow 684,000__
+- @s1 Credit sales, __@s1+0.8 up 25%__ | $8,760,000 | $10,950,000
+- @s2 Receivables, __@s2+2.2=yellow up 136%__ | 864,000 | 2,040,000
 text @ask How long does __@ask+0.6 a customer take to pay__?
 --- @day
 # First, what does it sell __@ti4 in a day__?
 table tight Polar Inc. | Year 1 | Year 2
-- Credit sales | $3,650,000 | $4,380,000
+- Credit sales | $8,760,000 | $10,950,000
 - @day Days in a year | ÷ 365 | ÷ 365
-- (total) @da1 Sales in a day | __@da1+1.2 $10,000__ | __@da2 $12,000__
+- (total) @da1 Sales in a day | __@da1+1.2 $24,000__ | __@da2 $30,000__
 --- @r
-# __@ti2 57 days__ of sales are still unpaid
+# __@ti2 68 days__ of sales are still unpaid
 table tight Polar Inc. | Year 1 | Year 2
-- @r Receivables, at year-end | $300,000 | $684,000
-- @r+1.0 Sales in a day | $10,000 | $12,000
-- (total) @y1 Days' sales in receivables | ((@y1+2.6=black 30 days)) | ((@y2+2.6 57 days))
-blocks 60 ;; Day 1 | Day 60
-- @y1+2.6 gray 30
-- @y2+2.6 green 27
+- @r Receivables, at year-end | $864,000 | $2,040,000
+- @r+1.0 Sales in a day | $24,000 | $30,000
+- (total) @y1 Days' sales in receivables | ((@y1+2.6=black 36 days)) | ((@y2+2.6 68 days))
+blocks 70 ;; Day 1 | Day 70
+- @y1+2.6 gray 36
+- @y2+2.6 green 32
 --- @mean
 # It went up, and __@ti3=yellow nothing explains it__
 cards h=250
@@ -95,7 +95,7 @@ cards h=250
 text @same Same customers, and the same 30 days to pay
 ```
 
-Our client is Polar, and it makes [ti1] winter coats. [s1] Its sales went up by 20%, to $4,380,000. [s2] But the amount that customers owe it has more than doubled. [ask] So how long do they take to pay? That's our first ratio, days' sales in receivables. [day] Take the credit sales, and divide them by 365. That's what Polar sells [ti4] in one day. [da1] In Year 1, it's $10,000. [da2] In Year 2, it's $12,000. [r] Now, how many days of sales are in the receivables? [y1] $300,000, at $10,000 a day, is 30 days. [y2] And $684,000, at $12,000 a day, is [ti2] 57 days. [mean] It's nearly twice as long, and [ti3] nothing explains it. [same] Polar has the same customers, and they still get 30 days to pay. So there are two things to worry about. [m1] Maybe some of them can't pay. Then is the amount [m1b] right? That's valuation. [m2] Or maybe some of them never bought anything. Then the sale never [m2b] happened, and the receivable doesn't exist.
+Our client is Polar, and it makes [ti1] winter coats. [s1] Its sales went up by 25%, to $10,950,000. [s2] But the amount that customers owe it went up by 136%. That's more than double. [ask] So how long do they take to pay? That's our first ratio, days' sales in receivables. [day] Take the credit sales, and divide them by 365. That's what Polar sells [ti4] in one day. [da1] In Year 1, it's $24,000. [da2] In Year 2, it's $30,000. [r] Now, how many days of sales are in the receivables? [y1] $864,000, at $24,000 a day, is 36 days. [y2] And $2,040,000, at $30,000 a day, is [ti2] 68 days. [mean] It's nearly twice as long, and [ti3] nothing explains it. [same] Polar has the same customers, and they still get 30 days to pay. So there are two things to worry about. [m1] Maybe some of them can't pay. Then is the amount [m1b] right? That's valuation. [m2] Or maybe some of them never bought anything. Then the sale never [m2b] happened, and the receivable doesn't exist.
 
 ## Ratio 2: how much is left? (margin)
 
@@ -108,8 +108,8 @@ stack max=100 Year 1: out of $100 of sales
 - @c1 gray 60 $60 ;; Cost of the coats
 - @m1 green 40 __@m1+0.5 $40__ ;; Gross profit
 stack max=100 Year 2: out of $100 of sales
-- @c2 gray 55 $55 ;; Cost of the coats
-- @m2 green 45 __@m2+0.4 $45__ ;; Gross profit
+- @c2 gray 54 $54 ;; Cost of the coats
+- @m2 green 46 __@m2+0.4 $46__ ;; Gross profit
 text @nop __@nop+0.6=yellow* Same prices, same costs__
 --- @fake
 # A sale with no coat __@ti2=yellow has no cost__
@@ -126,15 +126,15 @@ text @fl3 Other companies like it did not change
 text @fl4 Look at the __@fl4+0.5* inventory__, and at __@fl5* revenue near year-end__
 ```
 
-The second ratio is the gross margin. [c1] In Year 1, out of every $100 of sales, $60 paid for the coats, [m1] and $40 was left. That's 40%. [c2] In Year 2, [m2] it's 45%. That sounds like good news. But Polar has [nop] the same prices, and the same costs. So how does the same coat make [ti1] more profit? [fake] Think about a sale that never happened. [k1] When Polar really sells a coat, it records $200 of revenue, and $120 of cost. [k2] If somebody makes up a sale, there's $200 of revenue, [k3] but no coat left the building, so there may be [ti2] no cost. [k4] And the margin goes up. [fall] It can [ti3] fall, too. [fl1] Say that another client's margin [fl2] drops from 40% to 31%, [fl3] and other companies like it didn't change. [fl4] Then you look harder at its inventory, [fl5] and at which year its last sales belong in.
+The second ratio is the gross margin. [c1] In Year 1, out of every $100 of sales, $60 paid for the coats, [m1] and $40 was left. That's 40%. [c2] In Year 2, [m2] it's 46%. That sounds like good news. But Polar has [nop] the same prices, and the same costs. So how does the same coat make [ti1] more profit? [fake] Think about a sale that never happened. [k1] When Polar really sells a coat, it records $200 of revenue, and $120 of cost. [k2] If somebody makes up a sale, there's $200 of revenue, [k3] but no coat left the building, so there may be [ti2] no cost. [k4] And the margin goes up. [fall] It can [ti3] fall, too. [fl1] Say that another client's margin [fl2] drops from 40% to 31%, [fl3] and other companies like it didn't change. [fl4] Then you look harder at its inventory, [fl5] and at which year its last sales belong in.
 
 ## Ratio 3: how fast does it sell? (turn)
 
 ```screen
 # This one __@ti1 did not move__
 table tight Polar Inc. | Year 1 | Year 2
-- @t1 Cost of goods sold | $2,190,000 | $2,409,000
-- @t2 Average inventory | 365,000 | 401,500
+- @t1 Cost of goods sold | $5,256,000 | $5,913,000
+- @t2 Average inventory | 876,000 | 985,500
 - (total) @t3 Inventory turnover | ((@t3+0.6=black 6 times)) | ((@t3+1.6=black 6 times))
 text @clear So the warehouse is __@clear+0.6* not the first place__ to look
 --- @old
@@ -158,7 +158,7 @@ svg h=330
 <g data-at="q0"><text x="560" y="70" text-anchor="middle" hl="q2=yellow">Receivables</text><path d="M330 104H790" stroke="var(--text)" stroke-width="4" /><text x="560" y="162" text-anchor="middle">Sales in a day</text></g>
 <g data-at="q2"><pointer from="880 84" to="880 20" class="green" data-at="q2" /><text x="920" y="70">up by the whole sale</text></g>
 <g data-at="q1"><text x="0" y="70" class="sm">A sale that</text><text x="0" y="114" class="sm" hl="q1+0.6=yellow">never happened</text></g>
-<g data-at="q3"><text x="920" y="162">up by very little</text></g>
+<g data-at="q3"><text x="920" y="162">up by the sale ÷ 365</text></g>
 <g data-at="q4"><text x="560" y="290" text-anchor="middle" hl="q4+0.6=yellow*">So the days go up</text></g>
 --- @tab
 # Each mistake pushes __@ti1 one of the two__
@@ -174,7 +174,7 @@ text @sb1 Days' sales in receivables
 columns h=280 lines=1
 - @sb1 gray 1996 | ((@sb1+2.0=black 79))
 - @sb1b green 1997 | ((@sb1b+0.4 92))
-text @sb2 In 1997 it reported a profit, and __@sb2b=yellow its operations used about $8 million of cash__
+text @sb2 In 1997 it reported a profit, but __@sb2b=yellow its operations used about $8 million of cash__
 small @sb1 Days are ours. Sunbeam Corporation, Form 10-K for 1997
 --- @sb3
 # Does the reason __@ti5=yellow explain it all__?
@@ -189,7 +189,7 @@ table tight Sunbeam | 1997
 small @sb3 Sunbeam Corporation, Form 10-K for 1997
 ```
 
-Which mistake moves which ratio? The exam likes to ask that. So take one at a time, and [q0] look at the two numbers in the ratio. [q1] Say that somebody makes up a credit sale. [q2] The whole sale is added to receivables, and nobody will ever pay it. [q3] But the sales in a day hardly change, because that one sale is spread over 365 days. [q4] So [ti3] the days go up. [tab] Now go through four mistakes. [p1] Credit sales that aren't real? [p1a] The days go up, [n1] and you worry about occurrence and existence. [p2] Real customers who can't pay? [p2a] The days go up again, [n2] but this time, it's valuation. [p3] Old stock that should have been written down? There's extra inventory, [p3a] so the turnover goes down. [n3] That's valuation, too. [p4] Stock that somebody counted twice? [p4a] That's extra inventory again, so the turnover goes down. [n4] And that's existence. So [ti1] each mistake points to one of these two ratios. [sbm] Now go [ti2] back to Sunbeam. [sb1] Its days' sales in receivables went from 79, [sb1b] to 92. That's our own math. [sb2] It reported a profit, [sb2b] and its operations still used about $8 million of cash. [sb3] What was the company's reason? Higher receivables, because of higher sales. [sb4] But sales were up by 19%, [sb5] and receivables were up by 38%. More sales [ti5] can explain only part of that, so you'd keep asking.
+Which mistake moves which ratio? The exam likes to ask that. So take one at a time, and [q0] look at the two numbers in the ratio. [q1] Say that somebody makes up a credit sale. [q2] The whole sale is added to receivables, and nobody will ever pay it. [q3] But the sales in a day hardly change, because that one sale is spread over 365 days. [q4] So [ti3] the days go up. [tab] Now go through four mistakes. [p1] Credit sales that aren't real? [p1a] The days go up, [n1] and you worry about occurrence and existence. [p2] Real customers who can't pay? [p2a] The days go up again, [n2] but this time, it's valuation. [p3] Old stock that should have been written down? There's extra inventory, [p3a] so the turnover goes down. [n3] That's valuation, too. [p4] Stock that somebody counted twice? [p4a] That's extra inventory again, so the turnover goes down. [n4] And that's existence. So [ti1] each mistake points to one of these two ratios. [sbm] Now go [ti2] back to Sunbeam. [sb1] Its days' sales in receivables went from 79 in 1996, [sb1b] to 92 in 1997. That's our own math. [sb2] And in 1997, it reported a profit. That should bring in cash, [sb2b] but its operations used about $8 million of it. [sb3] What was the company's reason? Higher receivables, because of higher sales. [sb4] But sales were up by 19%, [sb5] and receivables were up by 38%. More sales [ti5] can explain only part of that, so you'd keep asking.
 
 ## Look at the sales by month (months)
 
@@ -206,21 +206,21 @@ small @rul AICPA: American Institute of CPAs. // PCAOB: Public Company // Accoun
 --- @jul
 # December looks __@ti1=yellow too good__
 columns h=430 $ lines=1
-- @jul gray September | 340,000
-- @jul+0.2 gray October | 330,000
-- @jul+0.4 gray November | 330,000
-- @dec green December | ((@dec+0.8 750,000))
+- @jul gray September | 835,000
+- @jul+0.2 gray October | 825,000
+- @jul+0.4 gray November | 825,000
+- @dec green December | ((@dec+0.8 1,875,000))
 text @hid The year's total __@hid+0.5=yellow would hide it__
 --- @cap
 # Could it have made __@ti2 that many coats__?
 [left 32]
 image factory 1:1 w=420
 [right]
-stack max=21900 Its factory can make
-- @make gray 21000 21,000 coats
-stack max=21900 At $200 each, its sales are
-- @sold green 21000 21,900 coats
-- @sold (hatch) 900 __@sold+1.4=yellow 900__
+stack max=54750 Its factory can make
+- @make gray 50000 50,000 coats
+stack max=54750 At $200 each, its sales are
+- @sold green 50000 54,750 coats
+- @sold (hatch) 4750 __@sold+1.4=yellow 4,750__
 text @buy It buys no coats, and __@sto its stock did not go down__
 --- @jan
 # Do they __@ti3=yellow come back__ in January?
@@ -233,7 +233,7 @@ list
 - (x@jan3) @jan3 Then they __@jan3+0.6=yellow may not be sales__ at all
 ```
 
-For revenue, [ti4] we have to look closer. [pre] We already presume that there's [pre2] a risk of fraud in it. [rul] So when we plan, the AICPA's rules say that we have to use analytical procedures on revenue. [rul2] The PCAOB's rules are similar. [jul] So we look at Polar's sales by month. Most months are about $330,000. [dec] December is $750,000, and that looks [ti1] too good. [hid] You'd never see it in the total for the year. [cap] Here's another one. Could Polar have made [ti2] that many coats? [make] Its factory can make 21,000 a year. [sold] But at $200 each, its sales come to 21,900. [buy] It doesn't buy coats from anybody else, and [sto] its stock didn't go down. So where did the other 900 come from? [jan] And in January, do the coats [ti3] come back? [jan1] If a lot of them do, [jan2] maybe there was a side agreement that let customers return them. [jan3] Then December's sales may not be sales at all.
+For revenue, [ti4] we have to look closer. [pre] We already presume that there's [pre2] a risk of fraud in it. [rul] So when we plan, the AICPA's rules say that we have to use analytical procedures on revenue. [rul2] The PCAOB's rules are similar. [jul] So we look at Polar's sales by month. Most months are about $825,000. [dec] December is $1,875,000, and that looks [ti1] too good. [hid] You'd never see it in the total for the year. [cap] Here's another one. Could Polar have made [ti2] that many coats? [make] Its factory can make 50,000 a year. [sold] But at $200 each, its sales come to 54,750. [buy] It doesn't buy coats from anybody else, and [sto] its stock didn't go down. So where did the other 4,750 come from? [jan] And in January, do the coats [ti3] come back? [jan1] If a lot of them do, [jan2] maybe there was a side agreement that let customers return them. [jan3] Then December's sales may not be sales at all.
 
 ## From a clue to a test (test)
 
@@ -241,7 +241,7 @@ For revenue, [ti4] we have to look closer. [pre] We already presume that there's
 # A ratio is a clue, so __@ti1 we go and test__
 svg h=360
 <trail y="150" stops="k1 230, k2 790, k3 1350" />
-<g data-at="k1"><icon name="search" x="230" y="44" size="56" /><text x="230" y="226" text-anchor="middle">The clue</text><text x="230" y="276" text-anchor="middle" class="sm">57 days, and a big December</text></g>
+<g data-at="k1"><icon name="search" x="230" y="44" size="56" /><text x="230" y="226" text-anchor="middle">The clue</text><text x="230" y="276" text-anchor="middle" class="sm">68 days, and a big December</text></g>
 <g data-at="k2"><icon name="shield-alert" x="790" y="44" size="56" /><text x="790" y="226" text-anchor="middle">The risk</text><text x="790" y="276" text-anchor="middle" class="sm" hl="k2+0.8=yellow*">Are the sales real?</text></g>
 <g data-at="k3"><icon name="clipboard-check" x="1350" y="44" size="56" /><text x="1350" y="226" text-anchor="middle">The tests</text><text x="1350" y="276" text-anchor="middle" class="sm" hl="k3+0.8*">Is it true?</text></g>
 --- @hows
@@ -250,7 +250,7 @@ cards h=260
 - @hw1 ![postbox] Write to the customers ;; Do they __@hw1b owe it__?
 - @hw2 ![delivery-truck] Go from each sale // to its shipping record ;; Did the coats __@hw2b leave__?
 --- @find
-# $365,000 of coats __@ti2=yellow never left__
+# $1,095,000 of coats __@ti2=yellow never left__
 [left 38]
 image truck 1:1 w=480
 [right]
@@ -260,16 +260,16 @@ list
 - (v@f3) @f3 And we do __@f3+0.3* more work on fraud__
 ```
 
-Does any of this prove that something's wrong? No. [k1] A ratio is only a clue. [k2] It tells you which risk to worry about. For Polar, it's whether the sales are real. [k3] And then [ti1] you go and test that. [hows] How? [hw1] We write to the customers, and ask if [hw1b] they owe the money. [hw2] And we take each sale in the books, and [ti3] we look for its shipping record, to see if [hw2b] the coats ever left. [find] And this is what we find. [f1] $365,000 of those sales have no shipping records, because [ti2] the coats never left. [f2] So Polar takes them out of its sales, and out of its receivables. [f3] And we do more work on fraud, because this doesn't look like a simple mistake.
+Does any of this prove that something's wrong? No. [k1] A ratio is only a clue. [k2] It tells you which risk to worry about. For Polar, it's whether the sales are real. [k3] And then [ti1] you go and test that. [hows] How? [hw1] We write to the customers, and ask if [hw1b] they owe the money. [hw2] And we take each sale in the books, and [ti3] we look for its shipping record, to see if [hw2b] the coats ever left. [find] And this is what we find. [f1] $1,095,000 of those sales have no shipping records, because [ti2] the coats never left. [f2] So Polar takes them out of its sales, and out of its receivables. [f3] And we do more work on fraud, because this doesn't look like a simple mistake.
 
 ## The same ratios, at the end (again)
 
 ```screen
 # With audited numbers, __@ti1 it makes sense__
 table tight Polar Inc. | Year 1 | Year 2, before | __@aud+0.3 Year 2, audited__
-- @a1 Sales | $3,650,000 | $4,380,000 | __@b1 $4,015,000__
-- @a2 Days' sales in receivables | 30 | 57 | ((@b2+0.6 29))
-- @a3 Gross margin | 40% | 45% | ((@b3+0.6 40%))
+- @a1 Sales | $8,760,000 | $10,950,000 | __@b1 $9,855,000__
+- @a2 Days' sales in receivables | 36 | 68 | ((@b2+0.6 35))
+- @a3 Gross margin | 40% | 46% | ((@b3+0.6 40%))
 --- @odd
 # What if something __@ti2=yellow still looks strange__?
 [left 38]
@@ -287,7 +287,7 @@ list numbers
 text @g4 Such as: sales jump in the last month, and __@g5=yellow* the cash does not come in__
 ```
 
-Now we're near the end of the audit, and we do the overall review. We use the same ratios, but this time, [aud] the numbers are audited. [a1] Sales are [b1] $4,015,000. [a2] The days' sales in receivables are [b2] 29. [a3] And the gross margin is [b3] back to 40%. So [ti1] it makes sense again. [odd] But what if something [ti2] still looks strange? [war] Say that Polar's warranty cost used to be 2% of its sales, and now it's 1%. [war2] And nothing in our work explains it. [risk] Then we've found a risk that we didn't see before, so we [ti3] don't sign yet. [g1] You change your risk assessment, [g2] and you do more work before the report goes out. [g3] And you ask if it could be fraud. [g4] One sign of that is when sales jump in the last month of the year, [g5] and the cash doesn't come in.
+Now we're near the end of the audit, and we do the overall review. We use the same ratios, but this time, [aud] the numbers are audited. [a1] Sales are [b1] $9,855,000. [a2] The days' sales in receivables are [b2] 35. [a3] And the gross margin is [b3] back to 40%. So [ti1] it makes sense again. [odd] But what if something [ti2] still looks strange? [war] Say that Polar's warranty cost used to be 2% of its sales, and now it's 1%. [war2] And nothing in our work explains it. [risk] Then we've found a risk that we didn't see before, so we [ti3] don't sign yet. [g1] You change your risk assessment, [g2] and you do more work before the report goes out. [g3] And you ask if it could be fraud. [g4] One sign of that is when sales jump in the last month of the year, [g5] and the cash doesn't come in.
 
 ## Recap (recap)
 

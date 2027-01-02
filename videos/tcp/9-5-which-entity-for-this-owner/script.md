@@ -1,313 +1,273 @@
 ---
 number: 9.5
 title: Which entity // for this owner?
-subtitle: Three business owners, three entities, and the cost to switch later
+subtitle: Three owners, three entities, and what it costs to switch later
 bear: checklist
 voice: Boyd
 spoken: shine
-strip: C corp & 1202 | S corp & FICA | Partnership & debt | Switching later
-links: Formation and Liquidation: the chapter, practice questions, and a simulation
+links: Formation and Liquidation of Business Entities: the chapter, its practice questions, and a simulation
 ---
 
-## One choice that shapes every year, and the exit (hook)
+## Three owners (hook)
 
 ```screen
-# Choosing an entity decides __@ti1 two tax bills__
+# A new business has to __@ti0 choose an entity__
+cards h=270
+- @n1 ![office] __@n1b C corporation__ ;; It pays its own tax
+- @n2 ![three-storefronts] __@n2b S corporation__ ;; The owners pay the tax
+- @n3 ![partners] __@n3b Partnership__ ;; The owners pay the tax
+text @n4 The last two are called __@n4b* pass-throughs__
+--- @w0
+# Your choice changes __@ti1 two things__
 [left 38]
-image signpost 1:1 w=450
+image signpost 1:1 w=460
 [right]
-big @op Match the business, and check the exit
 list plain
-- @an How profit is taxed __@anb* every year__
-- @ex What it costs to __@exb* convert or exit__ later
---- @three
-# Three business owners, __@ti2 three different goals__
-cards h=220
-- @o1 ![office] __@o1b Maya__ ;; Reinvest profits, raise capital, sell stock
-- @o2 ![store] __@o2b Devon__ ;; Active shop, pay profit out, cut payroll tax
-- @o3 ![apartments] __@o3b Elena__ ;; Rental building, big mortgage, mixed investors
---- @five
-# Five questions that __@ti3 drive the answer__
-table Ask first | Points toward
-- @q1 Foreign or corporate owners? | __@q1b=yellow Rules out S corp__
-- @q2 Early losses plus entity debt? | __@q2b Partnership or LLC__
-- @q3 Active profit paid out every year? | __@q3b S corporation__
-- @q4 Reinvest profits or Section 1202 exit? | __@q4b C corporation__
-- @q5 Special allocations or property out? | __@q5b Partnership or LLC__
+- @w1 The tax __@w1b every year__ ;; Once, or twice?
+- @w2 The tax __@w2b* when you leave__ ;; If you sell, close, or switch
+--- @t
+# Three owners, and __@ti2 none of them has picked yet__
+cards h=270
+- @o1 ![laptop] __@o1b Maya__ ;; Writes software, and // wants to sell out one day
+- @o2 ![builder] __@o2b Devon__ ;; Fixes houses, and // takes the profit home
+- @o3 ![apartments] __@o3b Elena__ ;; Buys apartments, // with a big mortgage
 ```
 
-Choosing an entity puts C corporations, S corporations, and partnerships side by side, because one choice decides [ti1] two tax bills. [op] First, [an] how profit is taxed [anb] every year. Second, [ex] what it costs to [exb] convert or exit later. [three] Today we'll match [ti2] three very different owners. [o1] [o1b] Maya is building a software startup, reinvesting profits, raising venture capital, and planning to sell her stock. [o2] [o2b] Devon runs an active renovation shop, pays out profit, and wants lower self-employment tax. [o3] [o3b] Elena is buying apartments with a big mortgage plus foreign and corporate co-investors. [five] Five questions [ti3] drive the answer on the exam. [q1] Foreign or corporate owners? [q1b] Cross off S corporation. [q2] Early losses plus entity debt? [q2b] Partnership or LLC. [q3] Active profit paid out every year? [q3b] S corporation. [q4] Reinvesting profits or a Section 1202 sale? [q4b] C corporation. [q5] Special allocations or property out later? [q5b] Partnership or LLC. [title] We'll match [ccorp] Maya, [scorp] Devon, and [partnership] Elena to their best entity, then price switching later, [convertin] partnership into corporation and [convertout] C corporation into partnership, before [match] reviewing every deal-breaker.
+When somebody starts a business, [ti0] they have to choose an entity. [n1] [n1b] A C corporation pays its own tax. [n2] In [n2b] an S corporation, [n3] or [n3b] a partnership, the profit goes on the owners' own returns, [n4] so those two are called [n4b] pass-throughs. [w0] That choice changes [ti1] two things, [w1] the tax that you pay [w1b] every year, [w2] and the tax that you pay [w2b] when you leave. [t] So today we have three owners, [ti2] and none of them has picked yet. [o1] [o1b] Maya writes software, and she wants to sell her company one day. [o2] [o2b] Devon fixes up houses, and he takes the profit home every year. [o3] And [o3b] Elena's buying apartments, with a big mortgage. [title] In this video, we'll find the right entity for each of them, and then see what it costs to change your mind.
 
-## Reinvesting profits and Section 1202 (ccorp)
+## Five questions, in order (order)
 
 ```screen
-strip 1
-# Owner one: Maya's __@ti1 Glacier Software Inc.__
+# Ask about __@ti1 the owner__, in this order
+table The question | If the answer is yes
+- @q1 1. Is an owner from abroad, or a company? | @y1 __@y1b=yellow Not an S corporation__
+- @q2 2. Will it borrow, and lose money early? | @y2 __@y2b A partnership__
+- @q3 3. Does the owner work there, for the profit? | @y3 __@y3b An S corporation__
+- @q4 4. Will the profit stay in, until a sale? | @y4 __@y4b A C corporation__
+- @q5 5. Will the owners split things unevenly? | @y5 __@y5b A partnership__
+```
+
+There are [ti1] five questions to ask, and the order helps. [q1] First, who are the owners? [y1] If one of them is a foreigner who doesn't live here, or a corporation, or a partnership, [y1b] it can't be an S corporation. [q2] Second, will it borrow money, and lose money in its first years? [y2] That points to [y2b] a partnership. [q3] Third, does the owner work in the business, and take the profit out every year? [y3] That's [y3b] an S corporation. [q4] Fourth, will the profit stay in the company until the owner sells it? [y4] That's [y4b] a C corporation. [q5] And fifth, do the owners want to split things unevenly? [y5] Only [y5b] a partnership can do that. Now let's try these on our three owners.
+
+## Maya keeps the profit inside (maya)
+
+```screen
+# Maya's company is __@ti1 Glacier Software Inc.__
 [left 38]
-image laptop 1:1 w=450 | @my Maya
+image laptop 1:1 w=450
 [right]
-big @my High-growth startup with outside investors
 list plain
-- @m1 Keeps __@m1b all profits__ inside to grow
-- @m2 Issuing __@m2b preferred stock__ to venture capital investors
-- @m3 Plans to sell founder stock in __@m3b 4 to 5 years__
---- @ret
-# Retaining $200,000: the __@ti2 21% rate__ wins for now
-columns h=290 max=80000 $
-- (legend) green C corporation (21% retained)
-- (legend) gray Pass-through (37% + QBI)
-- (legend) dark Pass-through (37%, no QBI)
-- @r1 Annual tax on $200,000 | ((@rv1 42000)) | ((@rv2=black 59200)) | ((@rv3=black 74000))
-small @r4 Retained profits still need a __@r4b business purpose__
---- @qsbs
-# Only a C corporation unlocks __@ti3 Section 1202 QSBS__
+- @m1 __@m1b All of the profit__ stays in, to grow
+- @m2 Investors want __@m2b preferred stock__ ;; They get paid before the other owners
+- @m3 She wants to sell her stock in __@m3b about five years__
+--- @r
+# Her __@ti2 $400,000__ of profit stays in the company
+columns h=300 max=126000 $
+- (legend) green C corporation, at 21%
+- (legend) gray Pass-through, at 37% of 80%
+- @r1 This year's tax | ((@v1 84000)) | ((@v2=black 118400))
+text @r0 In a pass-through, she pays __@r0b=yellow with no cash in her hands__
+text @r2 A C corporation's second tax __@r2b waits for a dividend or a sale__
+--- @q
+# Only __@ti3 C corporation stock__ can be tax-free at the end
 [left 34]
 image qsbs-exclusion-shield 2:3 w=350
 [right]
-big @qs Qualified Small Business Stock (QSBS)
+big @q0 Section 1202: __@q0b qualified small business stock__
 list plain
-- @q1 Must be newly issued __@q1b* C corporation stock__
-- @q2 S corp or partnership equity __@q2b=yellow* never qualifies__
-- @q3 Unlimited owners, __@q3b multiple stock classes__, ready for an IPO
---- @tier
-strip done 1 @t4 C corp
-# Section 1202 QSBS tiers __@ti4 after July 4, 2025__
-timeline 0..6 pad=0 w=320
-- @t1 year gray 0..2.4 Under 3 yrs
-- @t2 year green 2.4..6 QSBS
-- @t2 3.5 __@t2b 3 years__ ;; 50% ($4,000,000)
-- @t3 4.6 ^ __@t3b 4 years__ ;; 75% ($6,000,000)
-- @t4 5.5 __@t4b* 5 years__ ;; 100% ($8,000,000)
-eq @t5 Maya's $8,000,000 gain at 4.5 years: | @t6 __@t6b* $6,000,000 excluded__
-small @t7 Incorporating an LLC later protects only __@t7b=yellow post-conversion gain__ and resets the clock
+- @qa __@qab New shares__, straight from the company
+- @qb A small company that runs __@qbb an active business__
+- @qc In an S corporation or a partnership, __@qcb=yellow it never works__
+--- @h
+# How long does Maya __@ti4 hold her stock__?
+text @h0 Say that her gain is __@h0b $4,000,000__
+timeline 0..6 pad=0 w=330
+- @h1 year gray 0..3 All of it is taxed
+- @h2 year green 3..6 Tax-free part
+- @h2 3 __@h2b 3 years: 50%__ ;; @h2c $2,000,000
+- @h3 4 ^ __@h3b 4 years: 75%__ ;; @h3c $3,000,000
+- @h4 5 __@h4b* 5 years: 100%__ ;; @h4c $4,000,000
+text @h5 For stock that she got __@h5b after July 4, 2025__
 ```
 
-Start with owner one. [my] Maya is launching [ti1] Glacier Software Inc. [m1] She plans to keep [m1b] all profits inside to grow, [m2] issue [m2b] preferred stock to venture capital investors, [m3] and sell her founder shares in [m3b] four to five years. That is a textbook C corporation. [ret] Compare the annual tax on $200,000 of retained profit. [r1] At the [ti2] 21% rate, Glacier pays [rv1] $42,000 now, while dividend tax waits. A top-bracket pass-through owner pays [rv2] $59,200 with the permanent 20% QBI deduction, or [rv3] $74,000 if QBI phases out, even taking no cash out. [r4] Just keep retained earnings tied to a real [r4b] business purpose so the 20% accumulated earnings tax does not apply. [qsbs] Even bigger: only a C corporation unlocks [ti3] Section 1202, [qs] Qualified Small Business Stock, or QSBS. [q1] Shares must be newly issued [q1b] C corporation stock. [q2] S corporation and partnership equity [q2b] never qualify. [q3] C corporations also allow unlimited owners, [q3b] multiple classes of stock, and a clean path to an IPO. [tier] For QSBS bought [ti4] after July 4, 2025, partial exclusions start early. Suppose Maya buys for $1,000,000 and sells for $9,000,000, an $8,000,000 gain under the per-company cap. [t1] Under three years: zero excluded. [t2] At [t2b] three years: 50%, or $4,000,000. [t3] At [t3b] four years: 75%, or $6,000,000. [t4] At [t4b] five years: 100%, taxing nothing. [t5] Selling at four and a half years, [t6] [t6b] $6,000,000 escapes tax. [t7] Converting an LLC later protects only [t7b] post-conversion gain and restarts the holding clock.
+Maya's company is [ti1] Glacier Software. [m1] She'll keep [m1b] all of the profit inside, so that it can grow. [m2] She wants money from investors, and they ask for [m2b] preferred stock, which gets paid before the other owners do. [m3] And she hopes to sell her own stock in [m3b] about five years. That's a C corporation. [r] Let's see why. Say that [ti2] $400,000 of profit stays in the company. [r1] A C corporation pays 21%, and that's [v1] $84,000. [r0] In a pass-through, Maya pays the tax herself, [r0b] even though she didn't take any cash. At 37%, on 80% of the profit, that's [v2] $118,400. [r2] A C corporation has a second tax, but it waits [r2b] until there's a dividend or a sale. [q] And when she sells, there may be a prize. [q0] It's {Section 1202|Section twelve oh two}, for what the law calls [q0b] qualified small business stock. [qa] She has to get [qab] new shares from the company itself. [qb] It has to be a small company that runs [qbb] an active business, like hers. [qc] And it has to be a C corporation, [ti3] because in an S corporation or a partnership, [qcb] it never works. [h] How much does she save? That depends on [ti4] how long she holds the stock. [h0] Say that her gain is [h0b] $4 million. [h1] In less than three years, all of it is taxed. [h2] At three years, [h2b] 50% is tax-free, [h2c] and that's $2 million. [h3] At four years, it's [h3b] 75%, [h3c] or $3 million. [h4] And at five years, it's [h4b] all of it. [h4c] She'd pay no federal income tax on $4 million. [h5] Those are the rules for stock that she got [h5b] after July 4, 2025.
 
-## Active service owners and payroll tax (scorp)
+## Devon works there (devon)
 
 ```screen
-strip 2
-# Owner two: Devon's __@ti1 Grizzly Renovations Inc.__
+# Devon's company is __@ti1 Grizzly Renovations Inc.__
 [left 38]
-image builder 1:1 w=450 | @dv Devon
+image builder 1:1 w=450
 [right]
-big @dv Profitable, active, and paying cash out
 list plain
-- @d1 Sole U.S. citizen owner, working __@d1b full time__
-- @d2 Earns __@d2b $150,000__ a year, paid out to Devon
-- @d3 Borrows little, wants to cut __@d3b* self-employment tax__
---- @fica
-# One profit, and __@ti2 $12,014__ less payroll tax
-columns h=290 max=25000 $
-- (legend) gray Single-member LLC (SE tax)
-- (legend) green S corporation (FICA on $60,000 salary)
-- @f1 Annual payroll / SE tax | ((@fv1=black 21194)) | ((@fv2 9180))
-eq @f2 LLC: 15.3% × 92.35% × $150,000 = $21,194 | @f3 S corp: 15.3% × $60,000 = [g:$9,180]
---- @trap
-# The trap: salary must be __@ti3 reasonable__
+- @d1 He's the only owner, and he __@d1b works there__
+- @d2 It makes __@d2b $120,000__ a year
+- @d3 He __@d3b takes it all home__
+--- @p
+# What does he pay for __@ti2 Social Security and Medicare__?
+columns h=300 max=19000 $
+- (legend) gray On his own: 15.3% on almost all of it
+- (legend) green S corporation: 15.3% on a $70,000 salary
+- @p1 Payroll taxes for the year | ((@p2=black 16955)) | ((@p3 10710))
+text @p5 On his own, it's called __@p5b self-employment tax__. // In an S corporation, __@p7 only his salary counts__
+--- @p4
+# So the S corporation __@ti4 saves him money__
+[left 38]
+image pay-stubs 1:1 w=450
+[right]
+eq @p4 $16,955 | @p4 - $10,710 | @p4 = ((@p4b* $6,245))
+text @p6a Some of it goes back __@p6 in income tax__, // because __@p8 his 20% deduction__ gets smaller
+--- @s
+# The salary has to be __@ti3 reasonable__
 [left 38]
 image tilted-scale 1:1 w=450
 [right]
-big @tr Remaining profit escapes FICA and SE tax
 list plain
-- @tr1 Pay $0 salary, and the IRS reclassifies payouts as __@tr1b=yellow* wages__
-- @tr2 Triggers back __@tr2b FICA__ at 15.3%, plus penalties and interest
-- @tr3 C corp dividends would hit __@tr3b=yellow 39.8%__ combined tax
---- @gates
-strip done 2 @gt3 S corp
-# Three gates every __@ti4 S corporation__ must clear
-[left 38]
-image three-gates 4:3 w=470
-[right]
-list numbers
-- @gt1 At most __@gt1b* 100 shareholders__
-- @gt2 Only __@gt2b eligible owners__: U.S. individuals, estates, certain trusts
-- @gt3 Only __@gt3b* one class of stock__ (voting differences are fine)
+- @s1 What would you pay __@s1b somebody else__ to do his job?
+- @s2 With no salary, the IRS can call his payouts __@s2b=yellow* wages__
+- @s3 Then he owes the payroll tax, __@s3b and penalties__
 ```
 
-Now meet owner two. [dv] Devon is starting [ti1] Grizzly Renovations Inc. [d1] He's a U.S. citizen working [d1b] full time. [d2] It earns [d2b] $150,000 before paying him, paid out each year. [d3] He borrows little and wants to cut [d3b] self-employment tax. Here, an S corporation wins. [fica] Compare payroll taxes when $60,000 is a reasonable salary, below the Social Security wage base. [f1] As a single-member LLC, [f2] Devon owes SE tax on 92.35% of all $150,000 at 15.3%, or [fv1] $21,194. As an S corporation, [f3] FICA of 15.3%, both halves combined, hits only his $60,000 salary: [fv2] $9,180. That saves [ti2] $12,014 every year. [trap] [tr] The rest of the profit passes through free of FICA and SE tax, but the salary must be [ti3] reasonable. [tr1] Pay zero salary and distribute everything, and the IRS treats distributions as [tr1b] wages, [tr2] charging back [tr2b] FICA, penalties, and interest. [tr3] Meanwhile, a C corporation paying out profits hits [tr3b] 39.8% combined tax. [gates] Just clear all three [ti4] S corporation gates: [gt1] up to [gt1b] 100 shareholders, [gt2] all [gt2b] eligible U.S. owners, [gt3] and [gt3b] one class of stock, with voting differences allowed.
+Devon's company is [ti1] Grizzly Renovations. [d1] He's the only owner, and he [d1b] works there full time. [d2] It makes [d2b] $120,000 a year, before it pays him anything, [d3] and he [d3b] takes it all home. He's an S corporation, and the reason is [p] [ti2] Social Security and Medicare. Those two cost 15.3%. [p1] If he works on his own, he pays that on almost all of his profit, [p5] and it's called [p5b] self-employment tax. It comes to [p2] $16,955. In an S corporation, [p7] only his salary counts. If that's $70,000, the tax is [p3] $10,710. [p4] So [ti4] he saves [p4b] $6,245 a year. [p6a] Some of that goes back [p6] in income tax, because [p8] his 20% deduction gets smaller, but he's still ahead. [s] There's one rule that he can't forget. His salary has to be [ti3] reasonable. [s1] That means about what he'd have to pay [s1b] somebody else to do the same job. [s2] If he takes no salary at all, the IRS can treat the money that he took out [s2b] as wages. [s3] Then he owes the payroll tax anyway, [s3b] with penalties.
 
-## Real estate, debt basis, and LLCs (partnership)
+## Elena borrows a lot (elena)
 
 ```screen
-strip 3
-# Owner three: __@ti1 Elena's__ Kodiak Properties LLC
+# Elena's company is __@ti1 Kodiak Properties LLC__
 [left 38]
-image landlord 5:4 w=470
-[right]
-big @el Four equal investors buying apartments
-list plain
-- @e1 Includes a __@e1b=yellow nonresident alien__ and a __@e1c=yellow C corporation__
-- @e2 Each puts in __@e2b $50,000__ cash; LLC borrows an __@e2c $800,000__ mortgage
-- @e3 Year 1 depreciation creates a __@e3b $400,000__ loss ($100,000 each)
---- @debt
-# Entity debt gives __@ti2 outside basis__ in a partnership
-columns h=340 max=280000 $
-- (legend) green Partnership / multi-member LLC
-- (legend) gray S corporation
-- @b1 Basis per owner | ((@bv1 250000)) | ((@bv2=black 50000))
-- @b2 Year 1 loss allowed | ((@bv3 100000)) | ((@bv4=black 50000))
-text @b3 S shareholders get __@b3b=yellow* zero basis__ from bank loans; C corp losses stay inside
---- @flex
-# Two more reasons real estate picks __@ti3 a partnership__
-[left 38]
-image partners 5:4 w=470
+image apartments 1:1 w=450
 [right]
 list plain
-- @p1 __@p1b* Special allocations__: split profits and losses flexibly
-- @p2 __@p2b* Property distributions__: generally no entity-level gain
-- @p3 Still check __@p3b at-risk__ (qualified nonrecourse debt counts) and passive rules
---- @ctb
-strip done 3 @c3 LLC / partnership
-# Check-the-box: a multi-member LLC __@ti4 protects every owner__
-[left 38]
-image contract 1:1 w=440
-[right]
-table 2+ owners (taxed as partnership) | Owner liability
-- @c1 General partnership | __@c1b=yellow Personally liable__
-- @c2 Limited partnership | General partner exposed
-- @c3 Multi-member LLC | __@c3b* All protected__
+- @e1 __@e1b Three owners__, with equal shares
+- @e2 One of them is a corporation ;; So __@e2b=yellow it can't be an S corporation__
+- @e3 An LLC with two or more owners ;; It's taxed as __@e3b a partnership__
+- @e4 The owners __@e4b don't owe its debts__ personally
+--- @b
+# In a partnership, a loan __@ti2 adds to her basis__
+table Elena's basis | Partnership | S corporation
+- @b1 The cash she put in | @b1a ((@b1b=black $40,000)) | @b1a $40,000
+- @b2 Her share of the $540,000 loan | @b2a ((@b2b=black 180,000)) | @b2c ((@b2d=black 0))
+- (total) @b3 Her basis | @b3a ((@b3b* $220,000)) | @b3c ((@b3d=black $40,000))
+--- @l
+# So how much of __@ti3 the first year's loss__ can she use?
+text @l0 The loss is $210,000, and her share is __@l0b $70,000__
+table @l1 | Partnership | S corporation
+- @l1 Her basis | $220,000 | $40,000
+- (total) @l2 The loss that her basis allows | @l2a ((@l2b* $70,000)) | @l2c ((@l2d=black $40,000))
+text @l3 In a C corporation: __@l3b=yellow $0__, because the loss stays inside
+--- @x
+# A partnership has __@ti4 two more advantages__
+cards h=270
+- @x1 ![twice-sliced-pie] __@x1b Special allocations__ ;; Uneven splits, with // __@x3 substantial economic effect__
+- @x2 ![deed] __@x2b Property can come out__ ;; Usually with no tax then
 ```
 
-Now look at owner three. [el] [ti1] Elena and three co-investors are forming Kodiak Properties LLC for an apartment complex. [e1] Two investors are a [e1b] nonresident alien and a [e1c] C corporation, ruling out an S corporation immediately. [e2] Each puts in [e2b] $50,000 cash, and the LLC takes an [e2c] $800,000 nonrecourse mortgage, $200,000 per owner. [e3] Year 1 depreciation creates a [e3b] $400,000 loss, or $100,000 each. [debt] Watch what entity debt does to [ti2] outside basis. [b1] In a partnership or multi-member LLC, each investor adds $200,000 of mortgage debt to $50,000 cash for [bv1] $250,000 of basis. In an S corporation, bank debt adds nothing, leaving [bv2] $50,000. [b2] So the partnership clears all [bv3] $100,000 of loss, while the S corporation caps it at [bv4] $50,000. [b3] S owners get [b3b] zero basis from bank loans, and C corporation losses don't pass through at all. [flex] Two more perks seal [ti3] a partnership for real estate: [p1] [p1b] special allocations of profits and losses, [p2] and [p2b] distributing appreciated property with no entity-level gain. [p3] Investors still face [p3b] at-risk, where qualified nonrecourse real estate loans count, and passive limits. [ctb] Under check-the-box, a multi-member LLC [ti4] protects every owner: [c1] a general partnership leaves partners [c1b] personally liable, [c2] a limited partnership exposes its general partner, [c3] while a multi-member LLC is a partnership by default with [c3b] full protection.
+Elena's company is [ti1] Kodiak Properties. [e1] It has [e1b] three owners, with equal shares. [e2] One of them isn't a person. It's a corporation, [e2b] so an S corporation isn't possible. [e3] She'll use an {LLC|L L C}. With two or more owners, it's taxed [e3b] as a partnership, [e4] and the owners [e4b] don't owe its debts personally. [b] But the best reason is the mortgage. You can't deduct a loss that's bigger than your basis. And in a partnership, [ti2] the company's loans add to your basis. [b1] Elena put in [b1a] [b1b] $40,000 of cash. [b2] The company borrowed $540,000, and [b2a] her third of that is [b2b] $180,000. [b3] So her basis is [b3a] [b3b] $220,000. In an S corporation, [b2c] the company's loan gives her [b2d] nothing, [b3c] and she'd have only [b3d] $40,000. [l] Now say that [ti3] the first year's loss is [l0] $210,000. Her share is [l0b] $70,000. [l1] Compare that with her basis. [l2] In the partnership, [l2a] it's big enough for [l2b] all $70,000. [l2c] In an S corporation, she'd stop at [l2d] $40,000. [l3] And in a C corporation, she'd get [l3b] nothing, because the loss stays inside. [x] A partnership has [ti4] two more advantages. [x1] The owners can agree on uneven splits, [x1b] called special allocations. But a split has to have [x3] substantial economic effect, which means that it really changes the money that each one ends up with. [x2] And later, [x2b] property can come out to an owner, usually with no tax at that time.
 
-## Converting a partnership to a corporation (convertin)
+## Who deducts the state tax? (state)
 
 ```screen
-strip 4
-# Partnership or LLC to corp: __@ti1 usually tax-free__
-[left 40]
-image section-351-control 6:5 w=480
-[right]
-big @in Easy to walk into a corporation
-list plain
-- @i1 Transfers all assets for __@i1b 100% of the stock__
-- @i2 Meets __@i2b* Section 351__ 80% control automatically
-- @i3 Watch the one trap: __@i3b=yellow* liabilities exceeding basis__
---- @debttrap
-# Andean Partners: when __@ti2 debt exceeds basis__
-table Converting to Andean Inc. | Debt = $250,000 | Debt = $400,000
-- @a1 Fair market value of assets | $900,000 | $900,000
-- @a2 Adjusted basis of assets | 300,000 | ((@av2 300,000))
-- @a3 Business liabilities assumed | 250,000 | ((@av3 400,000))
-- (total) @a4 __@a4b=arrow Gain recognized__ | ((@av4=black $0)) | ((@av5 $100,000))
---- @bas
-# Tracing basis after the __@ti3 $100,000 gain__
-bridge h=310 max=420000 $
-- @br1 (start) Old asset basis | ((@bv1 300,000))
-- @br2 Liabilities assumed | ((@bv2 -400,000))
-- @br3 Gain recognized | ((@bv3 +100,000))
-- @br4 (total) Stock basis | ((@bv4 0))
-text @br5 Andean Inc.'s asset basis becomes __@br5b* $400,000__ ($300,000 + $100,000 gain)
---- @lock
-# Check-the-box elections carry a __@ti4 60-month lock__
+# The __@ti1 state income tax__ can change the answer
 [left 38]
-image calendar 1:1 w=440
+image entity-pays-state-tax 1:1 w=450
 [right]
-big @ck Electing on __@ckb Form 8832__
 list plain
-- @ck1 Effective up to __@ck1b 75 days__ back or 12 months forward
-- @ck2 Generally cannot change again for __@ck2b* 60 months__
-- @ck3 Initial election at __@ck3b formation__ does not count as a change
+- @s1 A C corporation deducts __@s1b all of it__
+- @s2 A person's deduction __@s2b=yellow has a limit__
+- @s3 Many states let the company pay it ;; It's called __@s3b* a pass-through entity tax__
 ```
 
-What if an owner wants to switch later? Easy to walk into a corporation, expensive to walk out. [in] Converting a partnership or LLC into a corporation is [ti1] usually tax-free. [i1] The partnership transfers its assets and debts for [i1b] all of the new stock and liquidates. [i2] Owning 100% satisfies [i2b] Section 351 automatically. [i3] Just watch one trap: [i3b] liabilities exceeding asset basis. [debttrap] Test Andean Partners: assets worth [a1] $900,000, [a2] basis $300,000. [a3] With $250,000 of business debt, [a4] [a4b] gain is [av4] zero. Raise debt to [av3] $400,000 against [av2] $300,000 of basis, and [ti2] debt exceeds basis by [av5] $100,000 of recognized gain. [bas] Trace basis after that [ti3] $100,000 gain: [br1] [bv1] $300,000 basis, [br2] minus [bv2] $400,000 debt, [br3] plus [bv3] $100,000 gain, [br4] leaves [bv4] zero stock basis. [br5] Andean Inc.'s asset basis steps up to [br5b] $400,000. [lock] If you switch via [ck] [ckb] Form 8832, [ck1] elections reach [ck1b] 75 days back or 12 months forward, [ck2] and trigger a [ti4] [ck2b] 60-month lock before changing again. [ck3] An initial [ck3b] formation election doesn't count.
+There's one more thing to check, and that's [ti1] the state's income tax. [s1] A C corporation deducts [s1b] all of it on its federal return. [s2] But when a pass-through's income lands on your own return, your deduction for state taxes [s2b] has a limit. [s3] So many states let an S corporation or a partnership pay the state tax itself. That's called [s3b] a pass-through entity tax, and then the company deducts all of it.
 
-## Converting a C corporation to a partnership (convertout)
+## Changing your mind: the way in (wayin)
 
 ```screen
-# C corp to partnership or LLC: __@ti1=yellow taxable liquidation__
+# Going into a corporation is __@ti1 usually tax-free__
 [left 38]
-image wall 1:1 w=440
+image llc-tax-hat-swap 1:1 w=450
 [right]
-big @out The most expensive switch in tax law
 list plain
-- @o1 Treated as a __@o1b* complete liquidation__ of the C corp
-- @o2 Followed by contribution to a __@o2b new partnership__
-- @o3 Triggers __@o3b=yellow* two levels of tax__ on all appreciation
---- @liq
-# Bear Co. switches to an LLC: __@ti2 $262,612__ in tax
-bridge h=300 max=300000 $
-- @l1 (start) Bear Co.: 21% × $600,000 gain | ((@lv1 126,000))
-- @l2 Owner: 23.8% × $574,000 gain | ((@lv2 +136,612))
-- @l3 (total) Total tax to switch | ((@lv3 262,612))
-small @l4 Real estate FMV $1,000,000 (basis $400,000); stock basis $300,000; __@l4b=yellow $0 buyer cash__
---- @smarter
-# Want pass-through from a C corp? __@ti3 Elect S status__
-[left 38]
-image keys 1:1 w=440
-[right]
-big @sm File __@smb Form 2553__ by March 15
-list plain
-- @sm1 __@sm1b* No liquidation tax__ at conversion
-- @sm2 Hold assets past the __@sm2b 5-year__ built-in gains period
-- @sm3 Immediate hit only for __@sm3b=yellow LIFO__ inventory (4 annual installments)
---- @score
-strip done 4 @sc4 Double tax
-# All four entity conversions __@ti4 side by side__
-table Conversion | Immediate tax cost
-- @sc1 Partnership to corp | __@sc1b Tax-free__ under Section 351 (unless debt > basis)
-- @sc2 C corp to S corp | __@sc2b None__ (watch 5-year BIG period and LIFO)
-- @sc3 S corp to C corp | __@sc3b None__ (5-year wait to re-elect)
-- @sc4 C corp to partnership | __@sc4b=yellow* Full liquidation: double tax__
+- @i1 A partnership gives its property // to __@i1b a new corporation__
+- @i2 It gets __@i2b all of the stock__ ;; Section 351 needs at least 80%
+- @i3 __@i3b* No tax now__
+--- @tr
+# The trap is __@ti2=yellow debt that's bigger than basis__
+table Andean Partners becomes a corporation | Small debt | Big debt
+- @a1 The debt | @a1a ((@a1b=black $150,000)) | @a1c ((@a1d=black $260,000))
+- @a2 Its basis in the property | @a2 200,000 | @a2 200,000
+- (total) @a3 Gain now | @a3a ((@a3b $0)) | @a3c ((@a3d=yellow* $60,000))
 ```
 
-Now reverse direction: moving a C corporation into a partnership or LLC. [out] This is the most expensive switch in tax law, treated as a [ti1] taxable liquidation. [o1] Even checking a box on Form 8832 triggers a [o1b] complete corporate liquidation, [o2] then a transfer to a [o2b] new partnership, [o3] hitting all appreciation with [o3b] two levels of tax. [liq] [l4] Suppose Bear Co. holds real estate worth $1,000,000 with a $400,000 basis, and its owner's stock basis is $300,000. [l1] Bear Co. pays 21% on $600,000, or [lv1] $126,000, leaving $874,000 net. [l2] The owner pays 23.8% on $574,000 ($874,000 minus $300,000), or [lv2] $136,612. [l3] Total tax to switch: [ti2] [lv3] $262,612, with [l4b] zero cash from a buyer. [smarter] Want pass-through treatment from a C corporation? Don't convert to a partnership: [ti3] elect S status instead. [sm] Filing [smb] Form 2553 by March 15 [sm1] avoids [sm1b] liquidation tax. [sm2] Wait out the [sm2b] five-year built-in gains period, and old corporate tax disappears. [sm3] Only a [sm3b] LIFO inventory reserve triggers immediate recapture, paid over four annual installments. [score] See all four conversions [ti4] side by side: [sc1] partnership to corporation is [sc1b] tax-free unless debt tops basis; [sc2] C to S and [sc3] S to C trigger [sc2b] [sc3b] no liquidation tax; [sc4] only C to partnership triggers [sc4b] full double tax.
+What if an owner picks one, and later wants another? [ti1] Going into a corporation is usually tax-free. [i1] A partnership can give all of its property to [i1b] a new corporation, [i2] and get [i2b] all of the stock. {Section 351|Section three fifty-one} asks for at least 80%, so that's easy to pass, [i3] and there's [i3b] no tax now. [tr] There's one trap, and it's [ti2] debt. Andean Partners has property with a basis of $200,000. [a1] If its debt is [a1a] [a1b] $150,000, [a2] that's less than the basis, [a3] [a3a] so there's [a3b] no gain. [a1c] But if the debt is [a1d] $260,000, the corporation takes over more than the basis, [a3c] and [a3d] the extra $60,000 is taxed right away.
 
-## Quick match: three owners, one test (match)
+## The way out (wayout)
 
 ```screen
-# Matching each owner's __@ti1 deciding factor__
-buckets h=170
-- @u1 ![shares] __@u1b C corporation__
-  - @u2 Maya: reinvest at 21%
-  - @u3 Preferred stock and __@u3b* Section 1202__
-- @u4 ![bank] __@u4b S corporation__
-  - @u5 Devon: active profits out
-  - @u6 FICA only on __@u6b* reasonable salary__
-- @u7 ![house] __@u7b LLC / partnership__
-  - @u8 Elena: entity __@u8b* debt basis__
-  - @u9 Any owner, special allocations
---- @deal
-# Always check the __@ti2=yellow deal-breakers__ first
-[left 38]
-image signing-no 1:1 w=440
+# Going from a C corporation to a partnership is __@ti1=yellow taxed twice__
+[left 36]
+image warehouse 1:1 w=440
+[right]
+table Bear Co. becomes an LLC | Amount
+- @c1 Its building is worth | ((@c1b=black $800,000))
+- @c2 The building's basis | ((@c2b=black 300,000))
+- @c3 The owner's basis in the stock | ((@c3b=black 200,000))
+text @c4 It counts as __@c4b closing the company__
+--- @n
+# What does it __@ti2 cost__?
+table Bear Co. becomes an LLC | Amount
+- @n1 The company's gain | ((@n1b=black $500,000))
+- @n1c Its tax, at 21% | ((@n1d=black $105,000))
+- @n5 What's left for the owner | ((@n5b=black $695,000))
+- @n2 The owner's gain, over $200,000 of basis | ((@n2b=black $495,000))
+- @n2c The owner's tax, at 20% | ((@n2d=black $99,000))
+- (total) @n3 Both taxes | ((@n3b* $204,000))
+text @n4 Nobody bought anything, so __@n4b=yellow there's no cash to pay it__
+--- @e
+# A better way: __@ti3 elect to be an S corporation__
+[left 36]
+image five-year-gate 1:1 w=440
 [right]
 list plain
-- @x1 Foreign, corporate, or >100 owners? __@x1b=yellow* No S corp__
-- @x2 Preferred stock or special splits? __@x2b=yellow* No S corp__
-- @x3 Early losses for Form 1040? __@x3b=yellow* No C corp__
-- @x4 Appreciating real estate? Keep out of a __@x4b=yellow C corp__
---- @ptet
-# One state-tax equalizer: the __@ti3 PTET election__
-[left 38]
-image tax-return 1:1 w=440
-[right]
-big @pt Pass-Through Entity Tax (PTET)
-list plain
-- @pt1 C corps deduct state income tax __@pt1b in full__
-- @pt2 Individuals hit the __@pt2b SALT cap__ (phases down to $10,000)
-- @pt3 A state __@pt3b* PTET__ lets a pass-through deduct it federally
+- @f1 File __@f1b Form 2553__ ;; The company doesn't close, so there's no tax now
+- @f2 Wait __@f2b* five years__ to sell ;; Or pay the built-in gains tax on the old gain
+- @f3 With __@f3b=yellow LIFO inventory__ ;; Some tax is due, in four yearly payments
+--- @four
+# So what does __@ti4 each switch__ cost?
+table The switch | Tax now
+- @g1 Partnership to corporation | @g1a __@g1b Usually none__
+- @g2 C to S corporation | @g2a __@g2b Usually none__
+- @g3 S to C corporation | @g3a __@g3b None__
+- @g4 C corporation to partnership | @g4a __@g4b=yellow* Two levels__
+text @g5 From S to C, it waits __@g5b 5 years__ to go back
 ```
 
-Line up each owner's [ti1] deciding factor. [u1] [u1b] C corporation fits [u2] Maya: 21% retained rate, [u3] preferred stock, and [u3b] Section 1202. [u4] [u4b] S corporation fits [u5] Devon: active profits paid out, [u6] FICA only on [u6b] reasonable salary. [u7] [u7b] Multi-member LLC fits [u8] Elena: [u8b] debt basis, [u9] any owner type, and special allocations. [deal] On exam day, check [ti2] deal-breakers first. [x1] Foreign, corporate, or over 100 owners? [x1b] No S corp. [x2] Preferred stock or special splits? [x2b] No S corp. [x3] Early losses for Form 1040? [x3b] No C corp. [x4] Appreciating real estate? Keep it out of a [x4b] C corp. [ptet] One state-tax note: [pt1] C corporations deduct state tax [pt1b] in full, [pt2] while individuals hit the [pt2b] SALT cap. [pt] Most states allow a [ti3] Pass-Through Entity Tax, or [pt3] [pt3b] PTET, letting pass-throughs deduct state tax federally too.
+Now go the other way, from a C corporation to a partnership. [ti1] That's taxed twice. Bear is a C corporation, and it wants to become an {LLC|L L C}. [c1] Its building is worth [c1b] $800,000, [c2] with a basis of [c2b] $300,000, [c3] and the owner's basis in the stock is [c3b] $200,000. [c4] The law treats this as if Bear [c4b] closed for good, and then a new company started. [n] So what does that [ti2] cost? [n1] Bear's gain is [n1b] $500,000, [n1c] and its tax is [n1d] $105,000. [n5] That leaves [n5b] $695,000 for the owner. [n2] Take off the $200,000 of basis, and the gain is [n2b] $495,000. At 20%, [n2c] that's [n2d] $99,000. [n3] Together, it's [n3b] $204,000. [n4] And nobody bought the building, so [n4b] there's no cash to pay with. [e] There's [ti3] a better way. Bear can elect to be an S corporation. [f1] It files [f1b] {Form 2553|Form twenty-five fifty-three}, and nothing is closed, so there's no tax on the building now. [f2] If it sells within [f2b] five years, it pays a built-in gains tax on the gain that it already had. [f3] And if it uses [f3b] {LIFO|lie-foe} inventory, some tax is due, spread over four years. [four] Here's [ti4] every switch in one place. [g1] From a partnership to a corporation, [g1a] there's [g1b] usually no tax, unless the debt is too big. [g2] From a C to an S corporation, [g2a] there's [g2b] usually none, because nothing closes. [g3] From an S to a C corporation, [g3a] [g3b] none, [g5] but then you usually wait [g5b] five years before you can go back. [g4] And from a C corporation to a partnership, [g4a] [g4b] it's two levels of tax.
 
-## Entity choice and conversions on one screen (recap)
+## Change one fact (facts)
 
 ```screen
-# Matching the owner, and watching the exit
+# Change __@ti1 one fact__, and the answer can change
+table What's new? | The answer now
+- @k1 Devon gets __@k1b a partner who lives abroad__ | @k2 __@k2b A partnership__
+- @k3 Maya expects __@k3b big losses first__ | @k4 __@k4b A pass-through__, then a corporation
+- @k5 Maya's company pays out __@k5b all of its profit__ | @k6 __@k6b* Not a C corporation__
+```
+
+On the exam, watch for [ti1] the one fact that decides it. [k1] What if Devon takes in [k1b] a partner who isn't a citizen, and lives abroad? [k2] Then it can't be an S corporation anymore, so it's [k2b] a partnership. [k3] What if Maya expects [k3b] big losses at first? [k4] She may want [k4b] a pass-through, so that she can use them, and a corporation later. But then only the gain after the switch can be tax-free. [k5] And what if her company pays out [k5b] all of its profit every year? [k6] Then [k6b] a C corporation is a bad idea, because that profit is taxed twice.
+
+## The whole thing (recap)
+
+```screen
+# Match __@ti1 the owner__, and check the way out
 recap
-- @r1 :shield: C corporation | @r1b 21% retained, preferred stock, __@z1* Section 1202 QSBS__
-- @r2 :briefcase: S corporation | @r2b Active profits; FICA on __@z2* reasonable salary__
-- @r3 :building-2: Partnership / LLC | @r3b __@z3* Debt basis__, any owner, special splits
-- @r4 :arrow-right-circle: Partnership to corp | @r4b __@z4* Tax-free__ (Section 351) unless debt > basis
-- @r5 :alert-triangle: C corp to partnership | @r5b __@z5=yellow* Taxable liquidation__, double tax
-- @r6 :key-round: C corp to S corp | @r6b No liquidation tax; __@z6* 5-year BIG__ and LIFO
+- @r1 :laptop: Maya | @r1b A C corporation: __@r1c* the profit stays in__
+- @r2 :hammer: Devon | @r2b An S corporation: __@r2c* he works there__
+- @r3 :building-2: Elena | @r3b A partnership: __@r3c* the loan gives her basis__
+- @r4 :door-open: The way out | @r4b From a C corporation to a partnership, __@r4c=yellow* it's taxed twice__
 ```
 
-Here is the whole playbook on one screen. [r1] Pick a C corporation [r1b] for retained profits at 21%, venture capital preferred stock, and [z1] Section 1202 QSBS. [r2] Pick an S corporation [r2b] for active service profits paid out each year, limiting FICA to a [z2] reasonable salary. [r3] Pick a partnership or multi-member LLC [r3b] for real estate, [z3] entity debt basis, mixed owners, and flexible allocations. [r4] Moving a partnership into a corporation [r4b] is [z4] tax-free under Section 351 unless liabilities exceed basis. [r5] Moving a C corporation into a partnership [r5b] triggers a [z5] taxable liquidation with two levels of tax. [r6] To switch a C corporation to pass-through instead, elect S status [r6b] and plan around the [z6] five-year built-in gains period and LIFO recapture.
+So start with [ti1] the owner. [r1] Maya [r1b] gets a C corporation, because [r1c] the profit stays in until she sells. [r2] Devon [r2b] gets an S corporation, because [r2c] he works there and takes the profit home. [r3] Elena [r3b] gets a partnership, because [r3c] the loan gives her basis. [r4] And before you choose, look at the way out. It's easy to go into a corporation, [r4b] but from a C corporation to a partnership, [r4c] it's taxed twice.
 
 ## Where to go next (outro)
 
-[links] That's how to match an owner to the right entity and price the cost to switch later. [next] Next up, we turn to tax planning for C corporations, starting with what a loss carryover is worth and when to use it. [date] We'll be here when you're ready.
+[links] So when you read about a business, look for what the owner wants to do with the money. [next] In the next video, a corporation has a loss from an earlier year, and we'll find out what that's worth, and when to use it. [date] We'll be here when you're ready.

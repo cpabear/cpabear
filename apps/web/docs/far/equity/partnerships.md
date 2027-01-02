@@ -785,6 +785,8 @@ Dr. Polar, Capital[e] 7,500
 
 If Grizzly instead accepted \$60,000, the \$10,000 difference would be a bonus to Bear and Polar (\$5,000 each).
 
+When the partners' shares are not equal, leave out the share of the partner who withdraws and keep the others in proportion. If Bear, Polar, and Grizzly shared profits and losses 50:30:20, Bear and Polar would pay the \$15,000 bonus 50 to 30, or 5 to 3: Bear would give up five eighths (\$9,375) and Polar three eighths (\$5,625).
+
 **Goodwill method.** The \$15,000 premium implies that the partnership has unrecorded goodwill. Because Grizzly's profit-and-loss share is one-third, the \$15,000 represents one-third of the total, so implied goodwill is \$45,000 (\$15,000 ÷ 1/3). The partnership records it in all three capital accounts:
 
 ```journal

@@ -26,12 +26,13 @@ logo peloton
 [left 34]
 image exercise-bike 1:1 w=440
 [right]
-columns h=430 max=1300 lines=1
+text @sl Sales in fiscal 2022: __@sl2=yellow* down 11%__
+columns h=270 max=1300 lines=1
 - (legend) green Inventory at June 30, in millions of dollars
 - @n1 2020 | 245
 - @n2 2021 | 937
 - @n3 2022 | ((@n3b 1105))
-small Rounded, from Peloton Interactive's // 10-Ks for fiscal 2021 and 2022
+small Peloton Interactive, 10-Ks for 2021 and 2022
 --- @res
 # So look first at __@ti3 the value of inventory__
 [left 36]
@@ -44,7 +45,7 @@ small @quo Peloton Interactive, 10-K for the year // ended June 30, 2022
 text @kno Know the business, and you know __@kno2* where to look__
 ```
 
-Before an auditor tests a single number, the auditor [ti1] learns the business. [c1] What does it [c1b] sell? [c2] Who [c2b] buys it? [c3] Who [c3b] lent it money? [c4] Because when you know the business, you know which numbers [c4b] could be wrong. [pel] Take Peloton. In the pandemic, everyone wanted one of its bikes. Then, in fiscal 2022, its sales fell by 11%, and [ti2] the bikes piled up. [n1] In two years, its inventory went from $245 million, [n2] to $937 million, [n3] to more than [n3b] $1.1 billion. [res] [r0] That year, it added about [r0b] $222 million to its reserves for, quote, [quo] "[q1] excess inventory we do not [q2] expect to sell above cost." [kno] So if you know that fewer people want the bikes, [kno2] you know where to look first: at [ti3] the value of inventory. [title] In this video, we'll look [inside] inside a business, at [sources] where the facts come from, and at [kinds] which risks matter to an auditor. We'll [follow] follow one fact to an account and an assertion, and then [page] read a whole page of them. And we'll look for [pressure] pressure, for [loan] a bank's limit, and for [exact] a result that's too exact.
+Before an auditor tests a single number, the auditor [ti1] learns the business. [c1] What does it [c1b] sell? [c2] Who [c2b] buys it? [c3] Who [c3b] lent it money? [c4] Because when you know the business, you know which numbers [c4b] could be wrong. [pel] Take Peloton. In the pandemic, everyone wanted one of its bikes. [sl] Then, in fiscal 2022, its sales [sl2] fell by 11%, and [ti2] the bikes piled up. [n1] In two years, its inventory went from $245 million, [n2] to $937 million, [n3] to more than [n3b] $1.1 billion. [res] [r0] That year, it added about [r0b] $222 million to its reserves for, quote, [quo] "[q1] excess inventory we do not [q2] expect to sell above cost." [kno] So if you know that fewer people want the bikes, [kno2] you know where to look first: at [ti3] the value of inventory. [title] In this video, we'll look [inside] inside a business, at [sources] where the facts come from, and at [kinds] which risks matter to an auditor. We'll [follow] follow one fact to an account and an assertion, and then [page] read a whole page of them. And we'll look for [pressure] pressure, for [loan] a bank's limit, and for [exact] a result that's too exact.
 
 ## Look inside the business (inside)
 
@@ -62,7 +63,7 @@ text @m3 What goes on inside it: // its __@m3b* internal factors__
 # __@ti2 What it does__, and what it wants
 cards h=230
 - @a1 ![bike-buyer] __@a1b* Operations__ ;; It sells to __@a1c a chain // of bike shops__
-- @a2 ![region] __@a2b* Objectives__ ;; It began to sell // __@a2c in Canada__
+- @a2 ![region] __@a2b* Objectives // and strategies__ ;; It began to sell // __@a2c in Canada__
 - @a3 ![servers] __@a3b* Technology__ ;; An __@a3c AI model__ // approves credit
 --- @run
 # And __@ti3 how it is run__
@@ -135,11 +136,11 @@ svg h=574
 # Which number, __@ti3 and when__?
 table The fact | Which number? | When?
 - @w1 The customer may not pay | __@w1b* Allowance for credit losses__ | __@w1c Now__
-- @w2 The customer closes, // and sales stay low | Can Panda Industries // __@w2b* stay in business__? | __@w2c Later__
+- @w2 The customer closes, // and sales stay low | Is Panda Industries still // __@w2b* a going concern__? | __@w2c Later__
 - @w3 The designer retires | __@w3b=yellow None__ | __@w3c=yellow Not this year__
 ```
 
-Now, which facts matter? Here are [ti1] two pieces of bad news. [d1] Panda's best designer is going to retire, [d2] [d2b] in three years. [d3] And its biggest customer [d4] is [d4b] losing money now. [d5] Which one could make this year's numbers [d5b] wrong? [circ] [br] A [br2] business risk is anything that could keep a company from its goals. A rival, a flood, a bad idea. Every company has many, and [ti2] we aren't responsible for finding them all. [rmm] We want the ones inside the small circle, which could also make the statements wrong. Those are [rmm2] risks of material misstatement. [cu] The customer is in there. [de] The designer isn't. [when] So for each fact, ask which number would be wrong, [ti3] and when. [w1] If the customer can't pay, [w1b] the allowance for credit losses may be too low, and that's [w1c] now. [w2] If it closes, and Panda's sales stay low, we may ask if Panda can [w2b] stay in business. That's [w2c] later. [w3] And the designer? [w3b] No number is wrong, at least [w3c] not this year.
+Now, which facts matter? Here are [ti1] two pieces of bad news. [d1] Panda's best designer is going to retire, [d2] [d2b] in three years. [d3] And its biggest customer [d4] is [d4b] losing money now. [d5] Which one could make this year's numbers [d5b] wrong? [circ] [br] A [br2] business risk is anything that could keep a company from its goals. A rival, a flood, a bad idea. Every company has many, and [ti2] we aren't responsible for finding them all. [rmm] We want the ones inside the small circle, which could also make the statements wrong. Those are [rmm2] risks of material misstatement. [cu] The customer is in there. [de] The designer isn't. [when] So for each fact, ask which number would be wrong, [ti3] and when. [w1] If the customer can't pay, [w1b] the allowance for credit losses may be too low, and that's [w1c] now. [w2] If it closes, and Panda's sales stay low, we may ask if Panda can stay in business, or is still [w2b] a going concern. That's [w2c] later. [w3] And the designer? [w3b] No number is wrong, at least [w3c] not this year.
 
 ## From a fact to an assertion (follow)
 
@@ -150,8 +151,14 @@ svg h=370
 <g data-at="t1"><icon name="megaphone" x="190" y="30" size="80" /><text x="190" y="236" text-anchor="middle" font-weight="500">The fact</text><text class="ax" x="190" y="296" text-anchor="middle">A new model</text><text class="ax" x="190" y="346" text-anchor="middle">in November</text></g>
 <g data-at="t2"><icon name="tag" x="610" y="30" size="80" /><text x="610" y="236" text-anchor="middle" font-weight="500">What follows</text><text class="ax" x="610" y="296" text-anchor="middle">The old one</text><text class="ax" x="610" y="346" text-anchor="middle">sells for less</text></g>
 <g data-at="t3"><icon name="warehouse" x="1020" y="30" size="80" /><text x="1020" y="236" text-anchor="middle" font-weight="500" hl="t3b">The account</text><text class="ax" x="1020" y="296" text-anchor="middle">Inventory,</text><text class="ax" x="1020" y="346" text-anchor="middle">too high</text></g>
-<g data-at="t4"><icon name="scale" x="1430" y="30" size="80" /><text x="1430" y="236" text-anchor="middle" font-weight="500" hl="t4b">The assertion</text><text class="ax" x="1430" y="296" text-anchor="middle">Valuation</text></g>
-note @val Valuation ;; Its full name: accuracy, valuation, and allocation
+<g data-at="t4"><icon name="scale" x="1430" y="30" size="80" /><text x="1430" y="236" text-anchor="middle" font-weight="500" hl="t4b">The assertion</text><text class="ax" x="1430" y="296" text-anchor="middle">Which one?</text></g>
+--- @ass
+# An assertion is __@ass2 what the statements claim__
+table What they claim about the old bikes | True?
+- @as1 They are there, and Panda Industries owns them | @as1b Yes
+- @as2 The amount is right | @as2b __@as2b+0.2=yellow* No__
+text @val So the assertion is __@val+0.5* valuation__
+small @val2 Its full name: accuracy, valuation, and allocation
 --- @old
 # There are __@ti2 900 of last year's bikes__
 [left 38]
@@ -162,7 +169,7 @@ table One old bike |
 - @u2 Net realizable value | __@u2b $1,300__
 - (total) @u3 Too high by | __@u3b $200__
 eq @u4 __@u4b 900__ | @u4+0.8 × $200 | @u5 = [g:**$180,000**]
---- @stop
+--- @half
 # "Inventory is risky" __@ti3=yellow is not enough__
 [left 40]
 image tagged-bikes 1:1 w=520
@@ -173,17 +180,17 @@ list
 text @k3 So say __@k3b* what could be wrong__ with it
 ```
 
-Here's how to follow a fact [ti1] until you reach an assertion. [t1] In November, Panda brought out a new model. Good news, right? Now ask what follows from it. [t2] The shops want the new bike, so the old one has to sell for less. [t3] [t3b] Which account is that? Inventory, and it's too high. [t4] And [t4b] which assertion? The old bikes are really there, and Panda really owns them. What's wrong is the amount. [val] So it's valuation. [old] Put numbers on it. Panda still has [ti2] 900 of the old ones. [u1] Each one cost [u1b] $1,500, [u2] and now it'll bring in only [u2b] $1,300, its net realizable value. [u3] So each is too high [u3b] by $200, [u4] and for [u4b] 900 bikes, [u5] that's $180,000. [stop] And don't stop halfway. If you only write down that inventory is risky, that's [ti3] not enough. [k1] Your team might count those bikes twice, and [k1b] they'd all be there. [k2] The problem shows only when you look at [k2b] what they sell for. [k3] So always say [k3b] what could be wrong.
+Here's how to follow a fact [ti1] until you reach an assertion. [t1] In November, Panda brought out a new model. Good news, right? Now ask what follows from it. [t2] The shops want the new bike, so the old one has to sell for less. [t3] [t3b] Which account is that? Inventory, and it's too high. [t4] And [t4b] which assertion? [ass] An assertion is [ass2] something that the statements claim about an account. [as1] They claim that the old bikes are there, and that Panda owns them. [as1b] That's true. [as2] They also claim that the amount is right. [as2b] That isn't. [val] So the assertion is valuation. [val2] You may also see its full name: accuracy, valuation, and allocation. [old] Put numbers on it. Panda still has [ti2] 900 of the old ones. [u1] Each one cost [u1b] $1,500, [u2] and now it'll bring in only [u2b] $1,300, its net realizable value. [u3] So each is too high [u3b] by $200, [u4] and for [u4b] 900 bikes, [u5] that's $180,000. [half] And don't stop halfway. If you only write down that inventory is risky, that's [ti3] not enough. [k1] Your team might count those bikes twice, and [k1b] they'd all be there. [k2] The problem shows only when you look at [k2b] what they sell for. [k3] So always say [k3b] what could be wrong.
 
 ## A page of facts (page)
 
 ```screen
 # Where does __@ti1 each fact__ lead?
-doc Notes on Panda Industries ;; From our first week
+doc Notes on Panda Industries
 - @p1 May | It __@p1b began to sell in Canada__
-- @p2 June | An __@p2b AI model__ began to decide who gets credit
-- @p3 July | It rented a warehouse from the __@p3b chief executive's brother__
-- @p4 October | A __@p4b rival__ will open a factory across the street next year
+- @p2 June | An __@p2b AI model__ decides who gets credit
+- @p3 July | It rents a warehouse from the __@p3b CEO's brother__
+- @p4 October | A __@p4b rival__ plans a factory across the street
 --- @can
 # One fact, __@ti2 three accounts__
 [left 34]
@@ -221,7 +228,7 @@ table The fact | The account | The assertion
 - @l4 A rival's new factory | __@l4b=yellow None yet__ | None yet
 ```
 
-Now read a whole page. [p1] In May, Panda [p1b] began to sell in Canada. [p2] In June, [p2b] an AI model began to decide who gets credit. [p3] In July, Panda rented a warehouse from the [p3b] chief executive's brother. [p4] And next year, [p4b] a rival will open a factory across the street. So where does [ti1] each one lead? [can] Canada leads to [ti2] three accounts. [x1] There are new taxes, and perhaps one that [x1b] nobody recorded. [x2] The shops there owe [x2b] Canadian dollars, so Panda has to use the exchange rate at year-end. [x3] And what it cost to start up is [x3b] an expense, not an asset. [ai] Next, [ti3] what if the AI model is wrong? [y1] Then Panda sells on credit to shops that [y1b] can't pay. [y2] That's receivables, and [y2b] valuation. [y3] So we ask about [y3a] its data, [y3b] its logic, and [y3c] who checks it. [bro] The warehouse is harder. The rent is recorded, so [ti4] what's missing? [z1] The brother is [z1b] a related party, [z2] and a note has to tell readers about that. [z3] If the note isn't there, that's [z3b] completeness. [z4] And the rival? It's a business risk, but [z4b] no number is wrong yet. [sum] So here's [ti5] the page, finished. [l1] A tax that's missing is [l1b] completeness. [l2] A shop that can't pay is [l2b] valuation. [l3] A note that isn't there is [l3b] completeness again. [l4] And one fact leads [l4b] nowhere, which is an answer, too.
+Now read a whole page of notes, from our first week at Panda. [p1] In May, it [p1b] began to sell in Canada. [p2] In June, [p2b] an AI model began to decide who gets credit. [p3] In July, Panda rented a warehouse, and the owner is the [p3b] CEO's brother. [p4] And in October, we heard that [p4b] a rival plans to open a factory across the street. So where does [ti1] each one lead? [can] Canada leads to [ti2] three accounts. [x1] There are new taxes, and perhaps one that [x1b] nobody recorded. [x2] The shops there owe [x2b] Canadian dollars, so Panda has to use the exchange rate at year-end. [x3] And what it cost to start up is [x3b] an expense, not an asset. [ai] Next, [ti3] what if the AI model is wrong? [y1] Then Panda sells on credit to shops that [y1b] can't pay. [y2] That's receivables, and [y2b] valuation. [y3] So we ask about [y3a] its data, [y3b] its logic, and [y3c] who checks it. [bro] The warehouse is harder. The rent is recorded, so [ti4] what's missing? [z1] The brother is [z1b] a related party, [z2] and a note has to tell readers about that. [z3] If the note isn't there, that's [z3b] completeness. [z4] And the rival? It's a business risk, but [z4b] no number is wrong yet. [sum] So here's [ti5] the page, finished. [l1] Canada leads to taxes payable. A tax that's missing is [l1b] completeness. [l2] The AI model leads to receivables. A shop that can't pay is [l2b] valuation. [l3] The warehouse leads to a note, and a note that isn't there is [l3b] completeness again. [l4] And the rival leads [l4b] nowhere yet, which is an answer, too.
 
 ## Who feels pressure? (pressure)
 
@@ -250,14 +257,14 @@ text @h3 Somebody has __@h3b=yellow* a reason__ to find one more sale
 timeline 26.4..36.4 pad=0
 - year gray 26.4..32 Year 1
 - year green 32..36.4 Year 2
-- @i1 28 w=300 December 28 ;; Sales are short
+- @i1 28 w=340 December 28 ;; An order for __@i1b $200,000__ // is not ready
 - @i2 31 w=320 __@i2b=yellow December 31__ ;; The sale is recorded
 - @i3 34 w=320 __@i3b January 3__ ;; The bikes leave
 text @i4 The account is sales, and the assertion is __@i4b* cutoff__
 text @i5 So the auditor tests __@i5b the last days of the quarter__
 ```
 
-Some facts are about people, because people [ti1] work toward the number they're judged by. [g1] [g1b] Inside the company, there are [g2] [g2b] budgets, [g3] reports on each segment, [g4] and [g4b] targets for bonuses. [g5] [g5b] Outside it, there are [g6] [g6b] lenders with their limits, [g7] [g7b] credit ratings, [g8] and analysts. We don't look at these to judge how good the managers are. We look for pressure. [bonus] Panda's sales manager gets a bonus at $5,000,000 of sales this quarter. [h1] It's December 28, and they're at [h1b] $4,800,000. [h2] That's [ti2] $200,000 short, with three days to go. [h3] So somebody has [h3b] a reason to find one more sale. [date] [i1] Say that there's an order for $200,000 that isn't ready. [i2] If it's recorded on [i2b] December 31, the manager gets the bonus. [i3] But the bikes leave on [i3b] January 3, [ti3] in the new year. [i4] So the account is sales, and the assertion is [i4b] cutoff. We're not saying that anybody did it. [i5] There's a reason to, so we test [i5b] the last days of the quarter.
+Some facts are about people, because people [ti1] work toward the number they're judged by. [g1] [g1b] Inside the company, there are [g2] [g2b] budgets, [g3] reports on each segment, [g4] and [g4b] targets for bonuses. [g5] [g5b] Outside it, there are [g6] [g6b] lenders with their limits, [g7] [g7b] credit ratings, [g8] and analysts. We don't look at these to judge how good the managers are. We look for pressure. [bonus] Panda's sales manager gets a bonus at $5,000,000 of sales this quarter. [h1] It's December 28, and they're at [h1b] $4,800,000. [h2] That's [ti2] $200,000 short, with three days to go. [h3] So somebody has [h3b] a reason to find one more sale. [date] [i1] Say that there's an order for [i1b] $200,000 that isn't ready. [i2] If it's recorded on [i2b] December 31, the manager gets the bonus. [i3] But the bikes leave on [i3b] January 3, [ti3] in the new year. [i4] So the account is sales, and the assertion is [i4b] cutoff. We're not saying that anybody did it. [i5] There's a reason to, so we test [i5b] the last days of the quarter.
 
 ## Close to the bank's limit (loan)
 
@@ -275,6 +282,7 @@ small @e4 EBITDA: earnings before interest, taxes, // depreciation, and amortiza
 image hidden-bill 1:1 w=440
 [right]
 table If the bill is | Left out | Recorded
+- @f0 Repair expense | - | __@f0b $100,000__
 - @f1 EBITDA | $2,000,000 | __@f1b $1,900,000__
 - @f2 Debt ÷ EBITDA | 2.9 | __@f2b=yellow* 3.05__
 text @f3 So look for __@f3b* missing expenses__: // accrued expenses, completeness
@@ -290,7 +298,7 @@ list plain
 text @j4 The assertion is __@j4b* classification__
 ```
 
-Pressure comes from outside, too. [e0] Panda's bank says that its debt has to stay [e0b] below 3 times its EBITDA. [e4] That's earnings before interest, taxes, depreciation, and amortization. [e1] Panda has [e1b] $5,800,000 of debt, [e2] and [e2b] $2,000,000 of EBITDA. [e3] So it's at 2.9. It's safe, but [ti1] very close to the limit. [bill] Now say that there's [ti2] a repair bill in somebody's drawer, for $100,000. [f1] Record it, and EBITDA is only [f1b] $1,900,000. [f2] The ratio goes up to [f2b] 3.05, and Panda has broken the bank's rule. [f3] So we look for [f3b] expenses that are missing. That's completeness. [cur] If the bank uses [ti3] another number, we look in another place. [j1] Take [j1b] current assets divided by current liabilities. [j2] It has to be at least 1.5, and it's [j2b] 1.52. [j3] So is any debt that's due soon [j3b] shown as long-term? [j4] That's [j4b] classification.
+Pressure comes from outside, too. [e0] Panda's bank says that its debt has to stay [e0b] below 3 times its EBITDA. [e4] That's earnings before interest, taxes, depreciation, and amortization. [e1] Panda has [e1b] $5,800,000 of debt, [e2] and [e2b] $2,000,000 of EBITDA. [e3] So it's at 2.9. It's safe, but [ti1] very close to the limit. [bill] Now say that there's [ti2] a repair bill in somebody's drawer, [f0] for [f0b] $100,000. [f1] Record it, and EBITDA is only [f1b] $1,900,000. [f2] The ratio goes up to [f2b] 3.05, and Panda has broken the bank's rule. [f3] So we look for [f3b] expenses that are missing. That's completeness. [cur] If the bank uses [ti3] another number, we look in another place. [j1] Take [j1b] current assets divided by current liabilities. [j2] It has to be at least 1.5, and it's [j2b] 1.52. [j3] So is any debt that's due soon [j3b] shown as long-term? [j4] That's [j4b] classification.
 
 ## Right on budget, every time (exact)
 
@@ -316,7 +324,7 @@ list plain
 text @q4 With no good answer, it points to // __@q4b=yellow* a risk of error, or of fraud__
 ```
 
-One more fact, and it looks like good news. Panda has a repair division. [v1] It met its budget in the first quarter, [v2] in the second, [v3] in the third, [v4] and again in the fourth. It's [ti1] exactly on budget, four times in a row. Nobody has complained, because nobody missed a target. [ask] But even a good result can [ti2] raise questions. [q1] Sales usually end a little [q1b] over or under a budget. [q2] So we ask who sets this one, [q3] and who [q3b] records the sales. [q5] And we ask if each sale is in [q5b] the right quarter. There may be a good answer. [q4] If there isn't, we may have found [q4b] a risk of error, or of fraud.
+One more fact, and it looks like good news. Panda has a repair division. [v1] For the first quarter, its budget was $600,000, and its sales were $600,000. [v2] The second quarter was the same story, [v3] and so was the third, [v4] and the fourth. It's [ti1] exactly on budget, four times in a row. Nobody has complained, because nobody missed a target. [ask] But even a good result can [ti2] raise questions. [q1] Sales usually end a little [q1b] over or under a budget. [q2] So we ask who sets this one, [q3] and who [q3b] records the sales. [q5] And we ask if each sale is in [q5b] the right quarter. There may be a good answer. [q4] If there isn't, we may have found [q4b] a risk of error, or of fraud.
 
 ## How to read a business (recap)
 

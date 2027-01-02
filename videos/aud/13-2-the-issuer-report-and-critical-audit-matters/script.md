@@ -17,7 +17,7 @@ image signs-report 1:1 w=480
 [right]
 big @cam __@cam+0.2* A critical audit matter__ (CAM)
 list plain
-- @part A part of the audit that took // __@part+1.0 hard decisions__ from the auditor
+- @part A part of the audit where the auditor // had to make __@part+1.6 hard decisions__
 - @pub A public company's report // __@pub+0.8 tells investors__ about it
 --- @tes
 # What will __@ti2 break, and when__?
@@ -41,7 +41,7 @@ buckets h=190
   - @wrg Nothing in it says that // the $8.6 billion __@wrg2=yellow is wrong__
 ```
 
-A [cam] critical audit matter is [part] a part of the audit that took hard decisions from the auditor. [pub] In most public companies' reports, the auditor has to tell investors [ti1] what those parts were. [tes] Here's one. [war] Tesla gives a warranty on its cars. [f1] At the end of 2025, it had [f2] $8.6 billion set aside for warranty repairs, mostly for cars. But nobody knows [ti2] what will break, and when, [un] or what it will really cost. So somebody [es] had to estimate it, and the auditor had to decide if that estimate was reasonable. [one] That made it a critical audit matter, [one2] one of two in that report. [cln] And the opinion is clean. [wrg] Nothing in the report says that the number [wrg2] is wrong. It was [ti3] hard to audit, that's all. [title] In this video, we'll [sides] put a public company's report next to the one that we already know. Then we'll see [tests] which matters go in it, [say] what the report says about each one, and [when] when there aren't any.
+A [cam] critical audit matter is [part] a part of the audit where the auditor had to make hard decisions. [pub] In most public companies' reports, the auditor has to tell investors [ti1] what those parts were. [tes] Here's one. [war] Tesla gives a warranty on its cars. [f1] At the end of 2025, it had [f2] $8.6 billion set aside for warranty repairs, mostly for cars. But nobody knows [ti2] what will break, and when, [un] or what it will really cost. So somebody [es] had to estimate it, and the auditor had to decide if that estimate was reasonable. [one] That made it a critical audit matter, [one2] one of two in that report. [cln] And the opinion is clean. [wrg] Nothing in the report says that the number [wrg2] is wrong. It was [ti3] hard to audit, that's all. [title] In this video, we'll [sides] put a public company's report next to the one that we already know. Then we'll see [tests] which matters go in it, [say] what the report says about each one, and [when] when there aren't any.
 
 ## The same report, for a public company (sides)
 
@@ -184,6 +184,7 @@ image three-gates 1:1 w=460
 list numbers
 - @t1 It is about an account or a // disclosure that is __@mat* material__
 - @t2 It took __@har* especially challenging, // subjective, or complex__ judgment
+text @pln That is, there was __@pln+0.5 no easy way to be sure__
 --- @four
 # Grizzly Inc.'s committee heard __@ti3 four things__
 cards h=230
@@ -217,6 +218,7 @@ list plain
 - @pd What a company paid for a business, // __@pd+1.4 over the value of what it got__
 - @im Every year, it tests if the // goodwill __@im2 has lost value__
 - @fo The test rests on __@fo+0.3* forecasts__
+- @ck So checking it // __@ck+0.6 takes a lot of judgment__
 --- @file
 # Our own files __@ti6 explain the choice__
 table What they heard | In the report | In our files
@@ -225,7 +227,7 @@ table What they heard | In the report | In our files
 - @d1 The patent and the plan | Nothing | @d1b Nothing
 ```
 
-So how does an auditor pick them? It starts with [ti1] the audit committee. [ov] Those are the people on the board who oversee the audit, [tel] and we have to talk with them. [told] A critical audit matter is something that we [tl2] told them about, or that we had to. [tw] Then it has to [ti2] pass two tests. [t1] It's about an account or a disclosure that's [mat] material. [t2] And it took [har] especially challenging, subjective, or complex judgment. Let's try it. [four] We told Grizzly's committee [ti3] four things. [m1] Our plan for the audit. [m2] A patent for $40,000, which took a complex model to value. [m3] The steel in its yard, $9 million of it, and every count agreed. [m4] And $30 million of revenue on a bridge that [m4b] it hasn't finished yet. That number depends on what the rest of it will cost. [run] So which ones [ti4] pass both? [r1] The plan [r1b] isn't about any account. [r2] The patent was hard, but for Grizzly, $40,000 [r2b] isn't material. [r3] The steel [r3a] is material, but it [r3b] wasn't hard. We counted, and it agreed. [r4] And the bridge? It's [r4a] material, and we had to judge [r4b] somebody's guess about the future. So that's the one that goes in the report. [fac] What makes a matter [ti5] hard like that? [f1] Often it's [f1b] a significant risk. [f2] Or management had to make [f2b] a big estimate. [f3] Or the transaction was [f3b] unusual. [f4] Or we needed [f4b] a specialist to help us. [gw] A common one is [ti8] goodwill. [pd] That's what a company paid for another business, over the value of what it got. [im] Every year, it has to test if that goodwill [im2] has lost value, [fo] and the test rests on forecasts. How do you check somebody's forecast? It takes a lot of judgment. [file] And here's a rule that's easy to miss. [ti6] Our own files have to explain the choice, for every matter that passed the first test. [d4] So we write down [d4b] why the bridge is one, [d3] and also [d3b] why the steel isn't. [d1] The other two [d1b] need nothing.
+So how does an auditor pick them? It starts with [ti1] the audit committee. [ov] Those are the people on the board who oversee the audit, [tel] and we have to talk with them. [told] A critical audit matter is something that we [tl2] told them about, or that we had to. [tw] Then it has to [ti2] pass two tests. [t1] It's about an account or a disclosure that's [mat] material. [t2] And it took [har] especially challenging, subjective, or complex judgment. [pln] In plain words, there was no easy way to be sure. Let's try it. [four] We told Grizzly's committee [ti3] four things. [m1] Our plan for the audit. [m2] A patent for $40,000, which took a complex model to value. [m3] The steel in its yard, $9 million of it, and every count agreed. [m4] And $30 million of revenue on a bridge that [m4b] it hasn't finished yet. That number depends on what the rest of it will cost. [run] So which ones [ti4] pass both? [r1] The plan [r1b] isn't about any account. [r2] The patent was hard, but for Grizzly, $40,000 [r2b] isn't material. [r3] The steel [r3a] is material, but it [r3b] wasn't hard. We counted, and it agreed. [r4] And the bridge? It's [r4a] material, and we had to judge [r4b] somebody's guess about the future. So that's the one that goes in the report. [fac] What makes a matter [ti5] hard like that? [f1] Often it's [f1b] a significant risk. [f2] Or management had to make [f2b] a big estimate. [f3] Or the transaction was [f3b] unusual. [f4] Or we needed [f4b] a specialist to help us. [gw] A common one is [ti8] goodwill. [pd] That's what a company paid for another business, over the value of what it got. [im] Every year, it has to test if that goodwill [im2] has lost value, [fo] and the test rests on forecasts. How do you check somebody's forecast? [ck] That takes a lot of judgment. [file] And here's a rule that's easy to miss. [ti6] Our own files have to explain the choice, for every matter that passed the first test. [d4] So we write down [d4b] why the bridge is one, [d3] and also [d3b] why the steel isn't. [d1] The other two [d1b] need nothing.
 
 ## What the report says about each one (say)
 
@@ -326,6 +328,7 @@ It's easy to read one of these as a warning, so look at the one in Apple's repor
 # Does every public company's report __@ti1 have them__?
 table The report | Critical audit matters
 - @y0 There were none | __@y0b* It has to say so__
+- @yp Last year's audit | __@ypb=yellow* Not required__
 - @y1 A qualified opinion | __@y1b* Still there__
 - @y2 An adverse opinion, or a disclaimer | __@y2b=yellow* Not required__
 --- @ex
@@ -344,7 +347,7 @@ table | Nonissuer (AICPA) | Issuer (PCAOB)
 - @k3 Required? | __@k3b=yellow* Only if we are hired to__, // or a law says so | Yes, for most
 ```
 
-So does every public company's report [ti1] have them? [y0] If there weren't any, the report [y0b] has to say so. [y1] With a qualified opinion, they're [y1b] still there. [y2] With an adverse opinion or a disclaimer, they're [y2b] not required. [ex] And four kinds of clients [ti2] are exempt. [e1] Emerging growth companies, so newer ones that aren't very big yet. [e2] Brokers and dealers. [e3] Most investment companies. [e4] And employee stock purchase and savings plans. [vol] For those, the auditor can still [vol2] choose to do it. [kam] What about a nonissuer, like Bear? There, they're called [ti3] key audit matters. [k1] That's the AICPA's name. [k2] They're the matters of [k2b] "most significance" in the audit. [k3] And they're only in the report if the client [k3b] hires us to include them, or a law requires it.
+So does every public company's report [ti1] have them? [y0] If there weren't any, the report [y0b] has to say so. [yp] It only has to cover this year's audit, [ypb] and not last year's. [y1] With a qualified opinion, they're [y1b] still there. [y2] With an adverse opinion or a disclaimer, they're [y2b] not required. [ex] And four kinds of clients [ti2] are exempt. [e1] Emerging growth companies, so newer ones that aren't very big yet. [e2] Brokers and dealers. [e3] Most investment companies. [e4] And employee stock purchase and savings plans. [vol] For those, the auditor can still [vol2] choose to do it. [kam] What about a nonissuer, like Bear? There, they're called [ti3] key audit matters. [k1] That's the AICPA's name. [k2] They're the matters of [k2b] "most significance" in the audit. [k3] And they're only in the report if the client [k3b] hires us to include them, or a law requires it.
 
 ## The two reports, side by side (recap)
 

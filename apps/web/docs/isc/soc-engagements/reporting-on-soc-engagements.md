@@ -250,6 +250,33 @@ The cause and its pervasiveness decide the modification. A scope limitation, an 
 
 </MultipleChoice>
 
+### One Company, Six Different Findings {/* #one-company-six-different-findings */}
+
+The quickest way to see which opinion a problem changes is to keep the company the same and change only what the service auditor finds. **Kodiak Corp.** processes claims for insurers, and its SOC 2® Type 2 report has three opinions: on the description, on the design, and on operating effectiveness. Each row below is a separate case.
+
+| What the service auditor finds | Description | Design | Operation |
+|---|---|---|---|
+| A stolen password exposed 300 claims in April. The description does not mention it, and management will not add it. | Qualified | Unmodified | Unmodified |
+| Logins of people who leave are removed once a quarter, always on time, which is too slow for the criterion. | Unmodified | Qualified | Qualified |
+| Managers must approve new logins. For 6 of the 25 tested, nobody did, and nothing else caught it. | Unmodified | Unmodified | Qualified |
+| The same 6 logins, but another control, a check by human resources, covered all of them, so the criterion is met. | Unmodified | Unmodified | Unmodified |
+| After a layoff in February, which the description discloses, nobody performed the controls over access, changes, or monitoring. | Unmodified | Unmodified | Adverse |
+| In the second week, management shut the service auditor out of the records and the staff. | Disclaimer | Disclaimer | Disclaimer |
+
+The second case is the one that surprises people. The control was performed every quarter without a miss, so it is tempting to leave the third opinion alone. But that opinion asks whether the controls met the criterion, and a control that cannot meet it by design does not meet it in practice either. In a Type 1 report, which has no opinion on operating effectiveness, the same problem would change only the opinion on design.
+
+```drawing
+id: FIG-ISC-00814
+# Done on time, and still too late
+text: A timeline from January to the end of March. Somebody quits early in January. Their login still works until March 31, when the quarterly removal takes place, on time. The gap in between is a flaw in the design.
+timeline 0..12
+- 1 w=320 January ;; Somebody quits
+- 12 w=360 March 31 ;; Logins come off, // right on time
+- span gray 1..12 The login __=yellow still works__
+```
+
+The fourth case shows why an unmodified opinion is not a clean record. The six logins are still listed in the results as an exception. They just did not leave the criterion unmet.
+
 ### Emphasis-of-Matter Paragraphs {/* #emphasis-of-matter-paragraphs */}
 
 <Picture name="newspaper" />
@@ -445,6 +472,35 @@ The service auditor inspected 30 days of Polar Inc.'s daily backup job reviews a
 When a test finds deviations, the results state the extent of the testing, including the number of items tested, and the number and nature of the deviations, even when the service auditor concludes that the criterion was met. When the service auditor extends a sample after finding a deviation, the extent covers every item tested: 30 days plus 20 days, or 50 days. The cause, a reviewer on leave with no backup assigned, may be added to help users, but conclusions about whether the deviation matters belong in the service auditor's evaluation and opinion, not in the results.
 
 </MultipleChoice>
+
+### Rewriting a Weak Result {/* #rewriting-a-weak-result */}
+
+A draft result can sound professional and still tell the reader nothing. **Illini Security** promises its customers that somebody opens every serious alarm within 15 minutes, day or night. The service auditor tested 25 of the year's 1,460 alarms. Two of them, on consecutive nights in April, were opened four and six hours late, and on both nights only one of the two scheduled analysts was on shift. Compare the draft of that row with the corrected one:
+
+| Column | Draft | Corrected |
+|---|---|---|
+| **Criterion** | Security | CC7.2 |
+| **Control** | Alarms are reviewed promptly | An analyst opens every serious alarm within 15 minutes, day or night |
+| **Test performed** | Discussed with the night manager | Inquired of the night manager and inspected the alarm log for a sample of 25 of the 1,460 alarms |
+| **Results** | Minor exception noted. It was isolated and not significant. Management has since corrected the issue. | Exception noted. For 2 of the 25 alarms sampled, the alarm was opened four hours and six hours after it sounded. On both nights, one analyst was on shift instead of two. |
+
+The draft names a whole category in place of one criterion, leaves out the 15 minutes that the results are measured against, and describes a test that is inquiry alone. If the description itself says only "promptly," the service auditor asks management to state the time there first, because the control is management's to describe. The corrected row also lets a reader do some arithmetic. Two of 25 is 8%, and 8% of 1,460 alarms is about 117. That is only a rough guide, so it does not go in the report, but a reader can work it out because the row says how many alarms were tested.
+
+Each sentence of the draft result fails for its own reason. "Minor" stands in for a number. "Not significant" is a conclusion. "Management has since corrected the issue" is something the service auditor was told and did not test. To place any sentence, ask whose words it is and whether it is a fact.
+
+```drawing
+id: FIG-ISC-00815
+# Every sentence has one right place
+text: Three places for a sentence. The results hold facts that the service auditor found: two of 25 alarms were opened late, and one analyst was on shift. The opinion holds the service auditor's conclusion, that the criterion was met. Other information holds management's own words: we hired another analyst.
+buckets
+- The results
+  - 2 of 25 alarms were opened late
+  - One analyst was on shift
+- The opinion
+  - The criterion was met
+- Other information
+  - "We hired another analyst"
+```
 
 ---
 
@@ -801,6 +857,44 @@ timeline 0..12
 
 </MultipleChoice>
 
+#### Checking a Draft Report {/* #checking-a-draft-report */}
+
+Every sentence in the service auditor's report is a claim that the firm has to be able to support, so a reviewer checks a draft against the firm's own files and not only against a template. Suppose that Honeycomb & Hollow LLP has finished a SOC 2® Type 2 examination of **Sun Bear Inc.**, which books appointments for dentists. Polar Inc. hosts the system and is carved out.
+
+The files show one problem. Sun Bear releases 60 software changes a month, or 720 in the year, and a second programmer must approve each one. In a sample of 40, five had no approval, all of them in May, when the approver was away and the approval step had been switched off. The firm then examined all 60 of May's changes. None had been approved, eight broke something, and nothing else caught the errors, so CC8.1 was not met.
+
+| The draft says | The files show | The corrected report |
+|---|---|---|
+| The description was examined "as of June 30, Year 2" | Controls were tested for the whole year | "throughout the period July 1, Year 1, to June 30, Year 2" |
+| Polar's controls were effective | Nobody tested them | Names Polar and says the examination did not extend to its controls |
+| Dentists tell Sun Bear when an employee leaves | Nobody checked | Says these controls are necessary and that the firm has not evaluated them |
+| The examination followed auditing standards | There were no financial statements to audit | AICPA attestation standards |
+| Controls may fail, and projecting to the future is risky | True | No change |
+| The controls were not suitably designed | The design worked for 11 months, and in May nobody followed it | The controls did not operate effectively to meet CC8.1, with the facts: no approval for all 60 changes released in May |
+| A second approver has been trained, and "we consider the matter closed" | Management said so, in July, after the period ended | Deleted; management may say it in Section V |
+| The controls operated effectively "in all material respects" | One criterion was not met | The same opinion, "except for the effects of the matter" in the paragraph before it |
+| Anyone may read the report | It is a SOC 2® report | Restricted to the specified parties |
+| Dated August 3 | Tests ended August 3, file review August 10, final description and signed assertion August 17 | Dated August 17 or later |
+
+Two of these corrections are easy to get wrong. The first is to cross Polar out. Carving it out removes its controls from the work, not its name from the report, because readers need to know that part of the system was not examined. The second is to let the July fix soften the opinion. The opinion covers the year that ended on June 30, and May is still in that year.
+
+```drawing
+id: FIG-ISC-00816
+# Left out of the work is not left out of the report
+text: What the firm tested and what its report says. Sun Bear's own controls were tested, and the report gives an opinion on them. Polar's controls were not tested, and the report names Polar and says so. The dentists' controls were not tested, and the report says they are necessary but not evaluated. The July fix was not tested, and it may appear only in Section V, in management's words.
+table | Tested? | In the report
+- Sun Bear's controls | Yes | An opinion
+- Polar's controls | No | __Named, and not examined__
+- The dentists' controls | No | __Necessary, and not evaluated__
+- The fix in July | No | Only in Section V
+[phone]
+table | Tested? | In the report
+- Sun Bear | Yes | An opinion
+- Polar | No | __"Not examined"__
+- The dentists | No | __"Not evaluated"__
+- The July fix | No | In Section V
+```
+
 ### SOC 1® and SOC 2® Compared {/* #soc-1-and-soc-2-compared */}
 
 | Dimension | SOC 1® | SOC 2® |
@@ -848,6 +942,31 @@ Polar Inc. engages Honeycomb & Hollow LLP to perform a SOC 2® Type 2 examinatio
 SOC 1® engagements are performed under the attestation standards for reporting on controls at a service organization and the SOC 1® guide. SOC 2® examinations, like SOC 3® and SOC for Cybersecurity examinations, are performed under the general attestation examination standards, with an AICPA guide for each. Polar's SOC 1® report on the same platform does not change the standards that govern its SOC 2® examination.
 
 </MultipleChoice>
+
+#### The Same Exception in Both Reports {/* #the-same-exception-in-both-reports */}
+
+Because the two reports measure controls against different things, one exception can modify the opinion in one of them and not in the other. An insurer receives a SOC 1® Type 2 report and a SOC 2® Type 2 report from **Kodiak Corp.**, its claims processor, both for January 1 through June 30. Both list the same exception: for 6 of the 25 new logins tested, no manager had approved the access. The SOC 2® opinion is qualified, and the SOC 1® opinion is unmodified.
+
+In the SOC 2® report, the question is whether CC6.2, on granting access, was met. Nothing else did the job of the missing approvals, so it was not. In the SOC 1® report, the question is whether Kodiak achieved its control objective that claim payments are authorized. Another control, a second person's approval of every payment, operated without exception, so the objective was achieved despite the six logins.
+
+```drawing
+id: FIG-ISC-00817
+# The same six logins count in only one report
+text: The same exception in two reports. In the SOC 1 report the goal is that claim payments are authorized, another control achieved it, and the opinion is unmodified. In the SOC 2 report the goal is that new access is approved, no other control met it, and the opinion is qualified.
+table | SOC 1 | SOC 2
+- The goal | Payments are authorized | New access is approved
+- Did another control do it? | Yes | No
+- The opinion | __Unmodified__ | __=yellow Qualified__
+[phone]
+table | SOC 1 | SOC 2
+- Goal | Authorized payments | Approved access
+- Backup | Yes | No
+- Opinion | __Unmodified__ | __=yellow Qualified__
+```
+
+That is why a customer reads Section IV even when the opinion is unmodified. For each exception, it asks how many there were and when, whether something else caught the problem, and whether its own data could be affected. The service auditor cannot answer the last question, because it does not know the customer's business.
+
+The insurer has one more gap to deal with. Its own year ends on December 31, and both reports stop on June 30. It can ask Kodiak for a **bridge letter**, in which management says whether anything important has changed since the period ended. No auditor has examined that letter, so for a gap as long as six months, the insurer should also get the next report.
 
 ---
 

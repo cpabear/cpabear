@@ -81,13 +81,14 @@ list plain
 --- @b2
 # Checks that __@ti4 nobody has cashed__
 [left 38]
-image postbox 1:1 w=500
+image january-payment 1:1 w=500
 [right]
 big @b2b $13,000 of checks, in the mail
 list plain
 - @d2 They are __@d2+0.2* outstanding checks__
 - @b2c The money will leave the account
 - @b2d So __@b2e* subtract them__
+- @hc1 Still in the drawer, not mailed? // __@hc2=yellow* Not outstanding__
 --- @b3
 # The bank can __@d3 make a mistake__, too
 [left 38]
@@ -108,7 +109,7 @@ bridge h=400 max=66000 $
 text @ne None of these is news to Panda Industries, so there is __@ne2=yellow* no entry__
 ```
 
-Start with the bank's side. What [ti1] hasn't the bank heard yet? On the evening of December 31, Panda dropped off [b1b] $9,000, [b1c] and the bank only added it [b1d] on January 2. That's [d1] a deposit in transit. The money's on its way, [b1e] so [b1f] add it. [b2] Panda also mailed checks for [b2b] $13,000 that [ti4] nobody has cashed. Those are [d2] outstanding checks. [b2c] That money will leave the account any day now, [b2d] so [b2e] subtract them. [b3] And the bank [d3] made a mistake of its own. It took out [b3b] $2,000 for a check that another customer wrote. [b3c] So [b3d] add that back, [b3e] and [b3f] ask the bank to fix it. [bb] Now put it together. [c0] $52,000, [c1] plus $9,000, [c2] less $13,000, [c3] plus $2,000, [c4] is [ti2] $50,000. [ne] Panda's books already had all of this right. So for the bank's side, there's [ne2] no entry.
+Start with the bank's side. What [ti1] hasn't the bank heard yet? On the evening of December 31, Panda dropped off [b1b] $9,000, [b1c] and the bank only added it [b1d] on January 2. That's [d1] a deposit in transit. The money's on its way, [b1e] so [b1f] add it. [b2] Panda also mailed checks for [b2b] $13,000 that [ti4] nobody has cashed. Those are [d2] outstanding checks. [b2c] That money will leave the account any day now, [b2d] so [b2e] subtract them. But look out for a check that was written and [hc1] never mailed. If it's still in Panda's own drawer, it's [hc2] not outstanding. Leave it off the list, and put the money back on the books. [b3] And the bank [d3] made a mistake of its own. It took out [b3b] $2,000 for a check that another customer wrote. [b3c] So [b3d] add that back, [b3e] and [b3f] ask the bank to fix it. [bb] Now put it together. [c0] $52,000, [c1] plus $9,000, [c2] less $13,000, [c3] plus $2,000, [c4] is [ti2] $50,000. [ne] Panda's books already had all of this right. So for the bank's side, there's [ne2] no entry.
 
 ## The company's side (book)
 
@@ -149,8 +150,8 @@ text @e5 The books show too much cash, so __@e6* subtract $180__
 --- @fl
 # Turn it around, and __@ti2 you add__
 table A check to a supplier | Paid | Recorded | The books need
-- @fl1 Recorded too low | $860 | $680 | __@fl1+0.4 Subtract $180__
-- @fl2 Recorded too high | $680 | $860 | @fl3 __@fl3+0.2 Add $180__
+- @fl1 Recorded too low | $860 | $680 | @fl1b __@fl1b+0.2 Subtract $180__
+- @fl2 Recorded too high | ((@fl2a=black $680)) | ((@fl2b=black $860)) | @fl3 __@fl3+0.2 Add $180__
 --- @nine
 # Two digits that __@nine1 traded places__
 [left 38]
@@ -172,12 +173,12 @@ bridge h=430 max=62000 $
 - @g6 (total) True // balance | ((@g6+0.3 50000))
 ```
 
-There's one more thing, and Panda did it to itself. [e1] It wrote a supplier a check for [e1b] $860, and that's what the bank paid. [e2] But Panda's bookkeeper typed [e2b] $680. Which way do you fix that? Ask what the books [ti1] should have said. [e3] They should've taken out [e4] $180 more. [e5] So the books show too much cash, and you [e6] subtract $180. [fl] What if it goes the other way? [fl1] Here, Panda recorded too little. [fl2] If the check was for $680 and Panda typed $860, then it took out too much, [fl3] and [ti2] you'd add it back. [nine] And here's a clue for finding a mistake like this. When two digits [nine1] trade places, [nine0] as they did here, the gap always [nine2] divides evenly by 9. [nine3] $180 divided by 9 is exactly 20. [bk] So here's the company's side. [g0] $48,630, [g1] plus the note, [g2] plus the interest, [g3] less the check that bounced, [g4] the fee, [g5] and the mistake. [g6] That's [ti3] $50,000, the same as the bank's side.
+There's one more thing, and Panda did it to itself. [e1] It wrote a supplier a check for [e1b] $860, and that's what the bank paid. [e2] But Panda's bookkeeper typed [e2b] $680. Which way do you fix that? Ask what the books [ti1] should have said. [e3] They should've taken out [e4] $180 more. [e5] So the books show too much cash, and you [e6] subtract $180. [fl] [fl1] Here, Panda recorded too little, [fl1b] so you subtract. What if it goes the other way? [fl2] Say the check was for [fl2a] $680, and Panda typed [fl2b] $860. Then it took out too much, [fl3] and [ti2] you add $180 back. [nine] And here's a clue for finding a mistake like this. When two digits [nine1] trade places, [nine0] as they did here, the gap always [nine2] divides evenly by 9. [nine3] $180 divided by 9 is exactly 20. [bk] So here's the company's side. [g0] $48,630, [g1] plus the note, [g2] plus the interest, [g3] less the check that bounced, [g4] the fee, [g5] and the mistake. [g6] That's [ti3] $50,000, the same as the bank's side.
 
 ## The entry (entry)
 
 ```screen
-# Both sides agree, so __@en1 what needs an entry__?
+# Both sides say __@en0 $50,000__, so __@en1 what needs an entry__?
 buckets h=230
 - @en2 ![bank] The bank's side
   - @en3 It clears __@en4 without any help__
@@ -206,7 +207,7 @@ text @ni Net income is up __@ni2 only $50__: // the interest, __@ni3 less the fe
 text @ni4 The rest __@ni5 just moved__
 ```
 
-Both sides say $50,000. So [en1] what needs an entry? [en2] The bank's items [en3] will clear [en4] without any help, [en5] so there's no entry for those. [en6] But Panda's own books [en7] [en8] still say $48,630. So [ti1] everything on the company's side has to be recorded. [j1] Debit cash for $1,370, which is the net of [j7] all five items. [j2] Debit accounts receivable for the $1,500 check. That customer still owes the money, so it isn't an expense. [j3] The $50 fee is. [j4] Debit accounts payable for $180, because Panda paid the supplier that much more than it recorded. [j5] Then credit notes receivable for the $3,000 that the bank collected, [j6] and credit interest income for $100. [af] So what changed? [af2] Cash was $48,630. [af3] The entry adds $1,370, [af4] and now it's [af1] $50,000, the number that goes on the balance sheet. [ni] But net income went up by [ni2] only $50. That's the interest, [ni3] less the fee. [ni4] The rest [ni5] just moved from one balance sheet account to another.
+Both sides say [en0] $50,000. So [en1] what needs an entry? [en2] The bank's items [en3] will clear [en4] without any help, [en5] so there's no entry for those. [en6] But Panda's own books [en7] [en8] still say $48,630. So [ti1] everything on the company's side has to be recorded. [j1] Debit cash for $1,370, which is the net of [j7] all five items. [j2] Debit accounts receivable for the $1,500 check. That customer still owes the money, so it isn't an expense. [j3] The $50 fee is. [j4] Debit accounts payable for $180, because Panda paid the supplier that much more than it recorded. [j5] Then credit notes receivable for the $3,000 that the bank collected, [j6] and credit interest income for $100. [af] So what changed? [af2] Cash was $48,630. [af3] The entry adds $1,370, [af4] and now it's [af1] $50,000, the number that goes on the balance sheet. [ni] But net income went up by [ni2] only $50. That's the interest, [ni3] less the fee. [ni4] The rest [ni5] just moved from one balance sheet account to another.
 
 ## When a number is missing (find)
 
@@ -283,7 +284,7 @@ timeline pad=0 0..8
 - @t1 year gray 3..8 Year 2
 text @t4 On December 31, __@t5 neither bank__ has moved it yet
 --- @ip
-# One transfer shows up in __@ip0 two reconciliations__
+# One $15,000 transfer is in __@ip0 two reconciliations__
 [left 38]
 image moves-cash 1:1 w=500
 [right]
