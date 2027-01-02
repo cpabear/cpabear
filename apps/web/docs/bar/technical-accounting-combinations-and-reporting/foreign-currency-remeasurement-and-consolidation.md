@@ -170,6 +170,8 @@ stack max=7500000 Pesos that Panda owes: 7,500,000
 - green 2500000 2,500,000 ;; A debt that // now costs less
 ```
 
+Compare what translation would say about the same books. If Panda stood on its own and its functional currency were the peso, every asset and liability would take the current rate, so its net assets would be (MXN 19,000,000 - MXN 7,500,000) × \$0.055 = \$632,500 rather than \$752,500. The direction of the result would flip too. Translation exposes all of Panda's net assets, MXN 11,500,000, so a weaker peso gives a **translation loss in OCI**. Remeasurement exposes only its monetary items, and there Panda owes more than it holds, so the same weaker peso gives a **remeasurement gain in net income**. That is why the functional currency comes first: with the wrong one, the amount, its direction, and its place in the statements can all be wrong.
+
 <MultipleChoice id="MCQ-BAR-00683">
 
 Sloth SARL, a French subsidiary of Bear Co., keeps its books in euros, but its functional currency is the U.S. dollar. At December 31, Year 2, Sloth reports the following assets, along with accounts payable of €120,000:
@@ -342,6 +344,8 @@ So ASC 830 overrides the indicators. The statements of a foreign entity in a **h
 <Picture name="signpost" />
 
 An economy's status can change, and the change is applied prospectively. When an economy becomes highly inflationary, the translated dollar amounts of nonmonetary assets and liabilities at the end of the prior period become their historical basis going forward, and the CTA already in AOCI stays there until a sale or liquidation; the change of method does not release it. When an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the current rate on the date of the change, and those amounts become the new local currency basis for translation.
+
+MercadoLibre, the online marketplace, went through the first of these changes in Argentina. In its [Form 10-Q for September 30, 2018](https://www.sec.gov/Archives/edgar/data/1099590/000156276218000323/meli-20180930x10q.htm), it said that indexes of Argentine inflation over three years had passed 100% at June 30, 2018. So from July 1, 2018, it treated its Argentine operations as highly inflationary and changed the functional currency of its subsidiaries there from the Argentine peso to the U.S. dollar. From that day on, the effect of remeasuring their pesos has gone to net income, as foreign currency gains and losses, instead of to OCI.
 
 ```drawing
 id: FIG-BAR-00148

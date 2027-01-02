@@ -4,168 +4,307 @@ title: The company you control // without owning it
 subtitle: Look past the votes, to the power and the losses
 bear: questions
 voice: Brendon
-links: Consolidated Financial Statements: the chapter, practice questions, and a simulation
+spoken: shine
+links: Consolidated Financial Statements: the chapter, its practice questions, and a simulation
 ---
 
 ## Off the books (hook)
 
 ```screen
-# Chewco paid $383 million, and nearly all of it was borrowed
-stack max=383 Where the money came from, in November 1997
-- @own gray 132 $132 million ;; Lent by JEDI, the partnership // that it was buying into
-- @bank green 240 $240 million ;; Borrowed, with Enron's guarantee
+# Control, __@ti1 without a majority__
+[left 40]
+image who-takes-control 1:1 w=470
+[right]
+big @h1 A __@h1b* variable interest entity__, or VIE
+list plain
+- @h2 The votes __@h2b=yellow do not tell you__ who controls it
+- @h3 If you do, __@h3b all of it__ goes into your // statements, debts included
+--- @enr
+# In 1997, Chewco paid __@en0 $383 million__
+stack max=383 Where the money came from
+- @own gray 132 __@ownb $132 million__ ;; Lent by JEDI, the partnership // that it was buying into
+- @bank green 240 __@bankb $240 million__ ;; Borrowed, with Enron's guarantee
 - @rest gray 11
-eq @debt Added to the debt that Enron had reported for 2000: | @debt2 **$628 million**
-small @src Enron, Form 8-K, November 8, 2001
+text @rest Only __@restb $11 million__ came from anywhere else
+text @nei Enron's balance sheet showed __@neib=yellow neither one's debt__
+small Enron, Form 8-K, November 8, 2001
+--- @fix
+# Four years later, Enron __@ti3 put them back__
+[left 38]
+image related-party-hidden-string 1:1 w=470
+[right]
+big @f2 Added to its debt for 2000: ((@f2b $628 million))
+list plain
+- @f1 Both belonged on __@f1b its own balance sheet__
+- @f3 __@f3b Today's VIE rules__ came later
+small Enron, Form 8-K, November 8, 2001
 ```
 
-In 1997, a partnership called Chewco paid $383 million for a share of another partnership, called {JEDI|Jedi}. [own] $132 million of that was a loan from {JEDI|Jedi} itself. [bank] And $240 million was borrowed, with Enron's guarantee. [rest] That leaves $11 million. Enron had invested in {JEDI|Jedi}, too, but it didn't put either one's debt on its own balance sheet. [debt] Four years later, it told the SEC that both of them should have been there all along, [debt2] and its debt for 2000 went up by $628 million. [src] The rules back then weren't the ones you'll be tested on. Those came later. [title] In this video, you'll learn today's rules, and how to tell when one company controls another that it hardly owns.
+Usually, you control another company by owning more than half of its votes. But you can also have control [ti1] without a majority. [h1] The rules have a name for a company that works like that: [h1b] a variable interest entity, or VIE. [h2] The votes [h2b] don't tell you who controls it. [h3] And if it turns out to be you, [h3b] all of it goes into your consolidated statements, debts included. [enr] Enron shows why that matters. In 1997, a partnership called Chewco paid [en0] $383 million for a share of another partnership, called {JEDI|Jedi}. [own] [ownb] $132 million of that was a loan from {JEDI|Jedi} itself. [bank] And [bankb] $240 million was borrowed, with Enron's guarantee. [rest] So only [restb] $11 million came from anywhere else. Enron had invested in {JEDI|Jedi}, too, [nei] but its own balance sheet showed [neib] neither one's debt. [fix] Four years later, it [ti3] put them back. [f1] It told the SEC that both of them belonged on [f1b] its own balance sheet all along. [f2] That added [f2b] $628 million to the debt that it had reported for 2000. [f3] The rules were different then. [f3b] The ones that you'll be tested on came later. [title] In this video, we'll look at [den] a company that somebody hardly owns, and [loss] see who pays when it loses money. Then we'll go through [order] the questions to ask, [vie risk] what makes a company a VIE, and [pb books] who puts it on the books. Last, [shared again] we'll change a few facts.
 
 ## Ten percent of the votes (den)
 
 ```screen
-# Polar owns only 10% of Den Trucks
-[left 70]
-stack max=10000000 Den's money: $10,000,000
-- @loan gray 9500000 $9,500,000 ;; A bank loan
-- @eq green 500000 $500,000 ;; Its owners
-table Den's owners | Put in | Votes
-- @inv Outside investors | $450,000 | 90%
-- @pol Polar Inc. | 50,000 | 10%
+# In FAR, control was __@ti1 about votes__
+[left 40]
+image shareholders 1:1 w=480
 [right]
-image bond 1:1 w=360
+big @v1 The __@v1b* voting interest model__
+text @v0 __@v0b More than 50%__ of the votes? // Consolidate the company
+--- @pol
+# Polar Inc. wants __@ti2 100 more trucks__
+[left 40]
+image three-trucks 1:1 w=470
+[right]
+list plain
+- @p1 It does not want to __@p1b=yellow show the debt__
+- @p2 So a new company is set up // to buy them: __@p2b Den Trucks LLC__
+--- @mon
+# Den Trucks __@ti3 borrows most of its money__
+stack max=10000000 Den Trucks needs __@m0 $10,000,000__
+- @loan gray 9500000 __@loanb $9,500,000__ ;; A bank loan
+- @eq green 500000 __@eqb $500,000__ ;; Its owners
+table Den Trucks' owners | Put in | Votes
+- @inv Outside investors | $450,000 | ((@invb=black 90%))
+- @pl Polar Inc. | 50,000 | ((@plb 10%))
 --- @fine
-# Then you read the two contracts
+# Then you read __@ti4 the two contracts__
 svg h=520
 <building x="0" y="20" width="440" height="340" green="gives" /><icon name="briefcase-business" x="220" y="184" size="120" />
-<building x="1240" y="20" width="440" height="340" /><icon name="truck" x="1334" y="138" size="76" /><icon name="truck" x="1460" y="138" size="76" /><icon name="truck" x="1586" y="138" size="76" /><icon name="truck" x="1334" y="238" size="76" /><icon name="truck" x="1460" y="238" size="76" /><icon name="truck" x="1586" y="238" size="76" />
-<text x="220" y="436" text-anchor="middle" font-weight="500">Polar Inc.</text><text x="1460" y="436" text-anchor="middle" font-weight="500">Den Trucks LLC</text>
-<g data-at="gives"><text x="840" y="82" text-anchor="middle" font-weight="500">Power</text></g><road y="126" from="500" to="1180" data-at="gives" />
-<g data-at="gives+0.4"><text x="840" y="186" text-anchor="middle" class="ax">Trucks, customers, and prices</text></g>
-<g data-at="takes"><text x="840" y="310" text-anchor="middle" font-weight="500">Losses</text></g><road y="354" from="1180" to="500" data-at="takes" />
-<g data-at="takes+0.4"><text x="840" y="414" text-anchor="middle" class="ax">Polar guarantees the bank loan</text></g>
+<building x="1140" y="20" width="440" height="340" /><icon name="truck" x="1234" y="138" size="76" /><icon name="truck" x="1360" y="138" size="76" /><icon name="truck" x="1486" y="138" size="76" /><icon name="truck" x="1234" y="238" size="76" /><icon name="truck" x="1360" y="238" size="76" /><icon name="truck" x="1486" y="238" size="76" />
+<text x="220" y="436" text-anchor="middle" font-weight="500">Polar Inc.</text><text x="1360" y="436" text-anchor="middle" font-weight="500">Den Trucks LLC</text>
+<g data-at="gives"><text x="790" y="82" text-anchor="middle" font-weight="500" hl="givesb*">Power</text></g><road y="126" from="500" to="1080" data-at="gives" />
+<g data-at="gives2"><text x="790" y="190" text-anchor="middle" class="ax">Trucks, customers, and prices</text></g>
+<g data-at="takes"><text x="790" y="310" text-anchor="middle" font-weight="500" hl="takesb*">Losses</text></g><road y="354" from="1080" to="500" data-at="takes" />
+<g data-at="takes2"><text x="790" y="418" text-anchor="middle" class="ax">It guarantees the bank loan</text></g>
 ```
 
-In FAR, control was about votes. Own more than half of them, and you consolidate. So try that here. Polar Inc. rents out trucks. It wants 100 more, but it doesn't want to show the debt. So a new company is set up, Den Trucks LLC. [loan] Den borrows $9.5 million from a bank, [eq] and its owners put in the other $500,000. [inv] Outside investors have 90% of the votes. [pol] Polar has 10%, so Den's debt stays off its books. Right? [fine] Now read the contracts. [gives] The first one says that Polar runs the place. It picks the trucks, the customers, and the prices, and the investors can't cancel it. [takes] In the second one, Polar guarantees the bank loan. If Den can't pay, Polar does.
+In FAR, control was [ti1] about votes. [v0] If you own [v0b] more than half of them, you consolidate the company. [v1] That's called [v1b] the voting interest model. So try it here. [pol] Polar Inc. rents out trucks, and it wants [ti2] 100 more of them. [p1] But it doesn't want to [p1b] show the debt. [p2] So a new company is set up to buy the trucks, called [p2b] Den Trucks. [mon] Den needs [m0] $10 million. [loan] It [ti3] borrows most of that, [loanb] $9.5 million, from a bank, [eq] and its owners put in the other [eqb] $500,000. [inv] Outside investors have [invb] 90% of the votes. [pl] Polar has only [plb] 10%, so Den's debt stays off Polar's books. Right? [fine] Well, read [ti4] the two contracts. [gives] The first one gives Polar [givesb] the power. [gives2] It picks the trucks, the customers, and the prices, and the investors can't cancel that contract. [takes] The second one gives Polar [takesb] the losses. [takes2] It guarantees the bank loan. So if Den can't pay, Polar does.
 
 ## Who pays for a bad year? (loss)
 
 ```screen
-# If the trucks lose $2,000,000, who pays?
-[left 66]
-stack max=2000000 By the votes, Polar pays 10%
-- @v1 gray 1800000 $1,800,000 ;; The other owners
-- @v2 green 200000 $200,000 ;; Polar
-stack max=2000000 By the contracts, Polar pays most of it
-- @r1 gray 450000 $450,000 ;; The other owners
-- @r2 green 1550000 $1,550,000 ;; Polar: its $50,000, and $1,500,000 for the guarantee
-[right]
-image globe 1:1 w=380
+# The trucks lose __@ti1 $2,000,000__ of their value
+stack max=2000000 Who pays, if you go by the votes?
+- @v1 gray 1800000 __@v1b $1,800,000__ ;; The outside investors, 90%
+- @v2 green 200000 __@v2b $200,000__ ;; Polar Inc., 10%
+--- @real
+# Polar Inc. pays for __@ti2* more than three quarters__
+stack max=2000000 Who pays, by the contracts?
+- @r1 gray 450000 __@r1b $450,000__ ;; The investors
+- @r2 green 1550000 __@r2b $1,550,000__ ;; Polar Inc.
+text @r3 Its own __@r3b $50,000__, and __@r3c $1,500,000__ for the guarantee
+--- @mod
+# So there is __@ti3 a second model__
+buckets h=230
+- @m1 ![shareholders] __@m1b* The voting interest model__
+  - @m1c Who has __@m1d the votes__?
+- @m2 ![control-panel] __@m2b* The VIE model__
+  - @m2c Who has __@m2d the power__?
+  - @m2e Who __@m2f wins or loses__?
 ```
 
-Say that the trucks turn out to be worth $2 million less than Den paid. Who loses the money? [v1] If you go by the votes, the other owners lose most of it, [v2] and Polar loses 10%. But that isn't what happens. [r1] The other owners lose the $450,000 that they put in, and that's all. [r2] Polar loses its $50,000. Then the bank calls about the guarantee, and that's another $1.5 million. So the company with 10% of the votes pays for more than three quarters of the loss. When a company is set up like this, votes don't tell you who's in charge, or who takes the risk. So there's a second model, and it doesn't ask about votes.
+Now, say that the trucks turn out to be worth [ti1] $2 million less than Den paid for them. Who loses that money? [v1] If you go by the votes, the outside investors lose [v1b] $1.8 million of it, [v2] and Polar loses only [v2b] $200,000. [real] But that isn't what happens. [r1] The investors lose the [r1b] $450,000 that they put in, and that's all. [r2] Polar pays for [r2b] the rest. [r3] It loses its own [r3b] $50,000. Then the bank calls about the guarantee, and that's another [r3c] $1.5 million. So the company with 10% of the votes pays for [ti2] more than three quarters of the loss. [mod] That's why there's [ti3] a second model. [m1] [m1b] The voting model asks one thing: [m1c] who has [m1d] the votes? [m2] [m2b] The VIE model looks past them. [m2c] It asks who has [m2d] the power, [m2e] and who [m2f] wins or loses.
 
-## Which question comes first (order)
+## Three questions, in order (order)
 
 ```screen
-# The votes come last
-flow
-- @f1 A variable interest in Den? | No > Go by the votes
-- @f2 Is Den a variable interest entity? | No > Go by the votes
-- @f3 Is Polar the primary beneficiary? | No > Do not consolidate
-- @f4 (end) Consolidate Den
+# First, what is __@ti1 a variable interest__?
+text @c0 Something that gains or loses value __@c0b* when the other company does__
+cards h=200
+- @c1 ![shares] __@c1b Shares__
+- @c2 ![loan] __@c2b A loan__
+- @c3 ![guarantee-from-outside] __@c3b A guarantee__
+--- @ques
+# Ask about the votes __@ti2* last__
+fork
+- @f1 Is there a variable interest? | No > Go by the votes
+- @f2 Is the company a VIE? | No > Go by the votes
+- @f3 Is this its primary beneficiary? | No > Do not consolidate
+- @f4 (end) Consolidate Den Trucks
 ```
 
-It goes in three questions. [f1] First, does Polar have a variable interest in Den? That's anything whose value goes up and down along with Den's. Shares are one. So is a loan to it, or a guarantee of its debt. Polar has two of those. [f2] Second, is Den a variable interest entity? People call it a VIE. If it isn't, you go back to the votes, the way you did in FAR. [f3] And third, is Polar the one that has to consolidate it? That's called the primary beneficiary. [f4] Three yeses, and Den goes on Polar's books. So when a question gives you a percentage of the shares, don't start there. The votes only matter if it isn't a VIE.
+The VIE model asks three questions, in order. The first one is about [ti1] a variable interest. [c0] That's something that gains or loses value [c0b] when the other company does. [c1] [c1b] Its shares are one. [c2] So is [c2b] a loan to it, [c3] or [c3b] a guarantee of its debt. Polar owns some of Den's shares, and it gave the guarantee. [ques] So here's the whole path. [f1] Does Polar have a variable interest in Den? Yes, it has two. [f2] Next, is Den a VIE? If it isn't, you go back to the votes. [f3] And third, is Polar the primary beneficiary? That's the name for the one that has to consolidate a VIE. [f4] Three yeses, and Den goes on Polar's books. Notice that you ask about the votes [ti2] last, and only if Den isn't a VIE.
 
 ## Four ways to be a VIE (vie)
 
 ```screen
-# Something is missing in the ownership
-[left 68]
-table A VIE is missing one of these | What goes wrong
-- (hl@den) @t1 Enough equity at risk | It cannot run without more support
-- @t2 Owners who are in charge | They cannot direct what matters most
-- @t3 Owners who win and lose | Their losses or gains go to others
-- @t4 Votes that match the money | It works for someone with few votes
-[right]
-image working-capital-pipes 1:1 w=360
+# The owners of a normal company __@ti1 do three things__
+cards h=240
+- @n1 ![own-money-on-the-table] __@n1b Pay in enough__
+- @n2 ![in-charge] __@n2b Take charge__
+- @n3 ![tilted-scale] __@n3b Win or lose__
+--- @four
+# If one part is missing, __@ti2 it is a VIE__
+table What a VIE does not have | What goes wrong
+- @t1 __@t1b* Enough equity at risk__ | @t1c It cannot run without more support
+- @t2 __@t2b* Owners with the power__ | @t2c They cannot direct what matters most
+- @t3 __@t3b* Owners who win and lose__ | @t3c Their losses or gains go to others
+- @t4 __@t4b* Votes that match the money__ | @t4c It works for someone with few votes
+text @dt Den Trucks is missing __@dtb more than one__ of them
 ```
 
-So what makes something a VIE? In a normal company, the owners put in real money, they're in charge, and they win or lose with the business. A VIE is missing part of that, and one missing part is enough. [t1] There might not be enough equity at risk, so it can't run without more support from somebody. [t2] Or the owners, as a group, can't direct the activities that matter most. [t3] Or they don't take the losses, or don't get the gains. If their return is capped, say, the gains go to someone else. [t4] Or the votes don't match the money, and nearly everything the company does is for an investor who has very few votes. [den] Den has trouble with more than one of these, but the first is the one that comes with a number, so let's measure it.
+So what makes something a VIE? Start with a normal company. Its owners [ti1] do three things. [n1] They [n1b] pay in enough money of their own. [n2] They [n2b] take charge. [n3] And they [n3b] win or lose with the business. [four] A VIE is missing part of that, and [ti2] one missing part is enough. [t1] First, maybe it doesn't have [t1b] enough equity at risk, [t1c] so it can't run without more support from somebody. [t2] Second, maybe its owners, as a group, don't have [t2b] the power [t2c] over the activities that matter most. [t3] Third, maybe its owners don't really [t3b] win and lose. [t3c] Somebody promises to cover their losses, or their gains have a limit, and the rest goes to others. [t4] And fourth, maybe [t4b] the votes don't match the money. [t4c] Nearly everything the company does is for an investor who has very few of the votes. [dt] Den is missing [dtb] more than one of these. But the first one comes with a number, so let's measure it.
 
-## Is it enough? (risk)
+## Is the equity enough? (risk)
 
 ```screen
-# Under 10% of total assets is presumed too little
-stack max=1200000 Den's equity: 5% of $10,000,000
-- @e1 green 500000 $500,000 ;; At risk
+# Is the equity enough? __@ti1 Look for 10%__
+stack max=1200000 Den Trucks has __@e0 $10,000,000__ of assets
+- @e1 green 500000 __@e1b $500,000__ ;; At risk: __@e1c 5%__
 - (mark) @line 1000000 10%
-stack max=1200000 What if the owners had put in $1,150,000?
-- @w1 green 900000 $900,000 ;; At risk: 9%
-- @w2 (hatch) gray 250000 $250,000 ;; Lent to an owner by Den
+text @pre Less than 10% is __@preb=yellow* presumed to be too little__
+--- @show
+# A company can try to show __@ti2 that it has enough__
+[left 38]
+image explains-books 1:1 w=470
+[right]
+list
+- @sh1 Companies like it __@sh1b run on as little__, // without extra help
+- @sh2 Its equity is __@sh2b more than the losses__ // that it expects
+text @sh3 Den Trucks __@sh3b=yellow needed a guarantee__, // so __@sh4* it is a VIE__
+--- @atr
+# Watch the words __@ti3 "at risk"__
+stack max=1200000 What if the owners had put in __@w0 $1,150,000__?
+- @w1 green 900000 __@w1b $900,000__ ;; At risk: __@w1c 9%__
+- @w2 (hatch) gray 250000 __@w2b $250,000__ ;; Lent to an owner // by Den Trucks
 - (mark) @w0 1000000 10%
-text @not Passing 10% **does not prove** that it is enough
+text @w3 The company's own money __@w3b=yellow* cannot absorb its losses__
+--- @cnt
+# What __@ti4 counts as equity at risk__?
+table | Does it count?
+- @k1 Shares with __@k1a no vote__, // if they share in results | @k1b __@k1c* Yes__
+- @k2 Money that it __@k2a lent // or paid__ the owner | @k2b __@k2c=yellow* No__
+text @not Passing 10% is __@notb=yellow not proof__
 ```
 
-Den has $500,000 of equity, and $10 million of total assets. [e1] That's 5%. [line] When equity at risk is under 10% of total assets, it's presumed to be too little. A company can try to show that it's enough, but Den needed a guarantee to borrow at all. So Den is a VIE. Now, watch the words "at risk." Say that the owners had put in $1,150,000. [w0] That looks like more than 10%. [w2] But one of them paid with $250,000 that was borrowed from Den itself. If Den's own money bought the equity, it can't absorb Den's losses, so take it out. [w1] That leaves $900,000, or 9%. What about shares with no vote? If they really share in the profits and losses, they count. [not] And passing 10% isn't proof. A company with risky assets may need more.
+Den has [e0] $10 million of assets, [e1] and the equity at risk is [e1b] $500,000. That's [e1c] 5%. [line] The number to look for is [ti1] 10% of the total assets. [pre] Below that, it's [preb] presumed to be too little. [show] Presumed means that the company can still try to show [ti2] that it has enough. [sh1] Maybe companies like it [sh1b] run on just as little, without extra help. [sh2] Or maybe its equity is [sh2b] more than the losses that it expects. [sh3] But Den [sh3b] needed a guarantee to borrow at all. So [sh4] it's a VIE. [atr] Now watch the words [ti3] "at risk." Say that Den's owners had put in [w0] $1,150,000. That looks like more than 10%. [w2] But one of them paid with [w2b] $250,000 that it had borrowed from Den itself. [w3] Den's own money [w3b] can't absorb Den's losses, so take it out. [w1] That leaves [w1b] $900,000, which is only [w1c] 9%. [cnt] So what [ti4] counts? [k1] Shares with [k1a] no vote do, [k1b] [k1c] if they really share in the profits and losses. [k2] Money that the company [k2a] lent or paid to the owner [k2b] [k2c] doesn't. [not] And passing 10% [notb] isn't proof, either. A company that holds risky things may need more.
 
-## Power, and money (pb)
+## Who has to consolidate it? (pb)
 
 ```screen
-# The primary beneficiary has both
-table Who has | Power over what matters | Losses or gains that matter
-- @p1 The outside investors | @p1b No | @p1c Yes
-- @p2 The bank | @p2b No | @p2c Polar covers it
-- (hl@so) @p3 Polar | @p3b Yes | @p3c Yes
-note @so Polar consolidates Den ;; With 10% of the votes
+# The __@ti1* primary beneficiary__ has both of these
+buckets h=240
+- @b1 ![control-panel] __@b1b* Power__
+  - @b1a Over the activities that // __@b1c matter most__ to its results
+- @b2 ![who-pays-if-it-fails] __@b2b* Losses or gains__
+  - @b2a That could be __@b2c significant__ // to the VIE
+--- @who
+# Who has __@ti2 both__?
+table Den Trucks | Power | Losses or gains
+- @p1 The outside investors | @p1b __@p1d=yellow No__ | @p1c Yes
+- @p2 The bank | @p2b __@p2d=yellow No__ | @p2c Polar Inc. covers its loan
+- @p3 Polar Inc. | @p3b __@p3d* Yes__ | @p3c __@p3e* Yes__
+text @so Polar Inc. consolidates Den Trucks __@sob with 10% of the votes__
 ```
 
-So who has to consolidate Den? You're looking for two things in the same hands. One is power over the activities that matter most to how Den does. The other is losses or gains that could be significant to Den. [p1] Take the investors. [p1c] They could lose their money, [p1b] but they don't decide anything. [p2] The bank? [p2b] It doesn't run the trucks, [p2c] and Polar covers its loan. [p3] Now Polar. [p3b] It makes every decision about the trucks, [p3c] and it pays if they go wrong. [so] It has both, so it's the primary beneficiary. And notice that the 10% never came up.
+So Den is a VIE. Who has to consolidate it? You're looking for [ti1] the primary beneficiary, and it has two things. [b1] One is [b1b] power, [b1a] over the activities that [b1c] matter most to how the VIE does. [b2] The other is [b2b] losses or gains, [b2a] big enough that they could be [b2c] significant to the VIE. [who] So who has [ti2] both? [p1] Take the outside investors. [p1c] They could lose their money, [p1b] but they [p1d] don't decide anything. [p2] The bank [p2b] [p2d] doesn't run the trucks, [p2c] and Polar covers its loan. [p3] Now Polar. [p3b] It [p3d] makes every decision about the trucks, [p3c] and it [p3e] pays if they go wrong. [so] So Polar consolidates Den, and it does it [sob] with 10% of the votes. And there's never more than one primary beneficiary.
 
 ## What it does to the balance sheet (books)
 
 ```screen
-# All of Den comes in, not 10% of it
-statement Polar Inc. ;; Balance sheet | By the votes | With Den
-- @a Trucks | $40,000,000 | @a2 $50,000,000
-- @a Investment in Den | 50,000 | @b2 0
-- (total) @a Total assets | $40,050,000 | @b2 $50,000,000
-- (hl@c3) @a Bank loans | $18,000,000 | @c2 $27,500,000
-- @a Noncontrolling interest | 0 | @d2 450,000
-- @a Polar's own equity | 22,050,000 | @e2 22,050,000
-- (total) @a Total liabilities and equity | $40,050,000 | @e2 $50,000,000
+# __@ti1 All of Den Trucks__ comes in, not 10% of it
+statement Polar Inc. ;; Balance sheet | By the votes | With Den Trucks
+- @a1 __@a1b Trucks__ | $40,000,000 | @a2 $50,000,000
+- @b1 __@b1b Investment in Den Trucks__ | 50,000 | @b2 0
+- (total) @c0 Total assets | $40,050,000 | @c0b $50,000,000
+- @d1 __@d1b* Bank loans__ | $18,000,000 | @d2 $27,500,000
+- @n1 __@n1b* Noncontrolling interest__ | 0 | @n2 450,000
+- @q1 __@q1b Polar Inc.'s own equity__ | 22,050,000 | @q2 22,050,000
+- (total) @q3 Total liabilities and equity | $40,050,000 | @q3b $50,000,000
+--- @day
+# The first time, use __@ti2 fair value__
+table Is the VIE a business? | Then any difference is
+- @y1 Yes | @y1b __@y1c* Goodwill__, usually
+- @y2 No | @y2b __@y2c* A gain or a loss__
+text @y3 Just some trucks and a loan? __@y3b=yellow There is no goodwill__
+--- @face
+# Two things __@ti3 get lines of their own__
+[left 40]
+image locked-fund 1:1 w=450
+[right]
+list
+- @z1 Assets that can __@z1b only pay // the VIE's own debts__
+- @z2 Debts that the parent // __@z2b does not have to pay__
+text @z3 Den Trucks' loan? Polar Inc. // __@z3b=yellow guaranteed it__, so it is not one of those
 ```
 
-Here's Polar's balance sheet. [a] On the left, it goes by the votes, and all you see of Den is a small investment. On the right, Polar is the primary beneficiary. [a2] All of the trucks come in, not 10% of them. [b2] The investment goes away, because now you can see what it bought. [c2] And all of the debt comes in. [c3] Polar's loans go from $18 million to $27.5 million. That's what it was trying not to show. [d2] The outside investors' $450,000 is a noncontrolling interest, in equity, like any other outside owners. [e2] And Polar's own equity doesn't change. It isn't any poorer. You can just see what it's responsible for.
+Here's Polar's balance sheet. On the left, it goes by the votes, [b1] and all you see of Den is [b1b] a small investment. On the right, [ti1] all of Den comes in. [a1] [a1b] The trucks go from $40 million [a2] to $50 million. [b2] The investment goes away, [c0] [c0b] because now you can see what it bought. [d1] All of [d1b] the debt comes in, too. Polar's loans go from $18 million [d2] to $27.5 million, and that's what it was trying not to show. [n1] The outside investors' part is [n1b] a noncontrolling interest, in equity. [n2] That's their $450,000. [q1] And [q1b] Polar's own equity doesn't change. [q2] It isn't any poorer. [q3] [q3b] You can just see what it's responsible for. [day] The first time that Polar consolidates Den, it uses [ti2] fair values. [y1] If the VIE is a business, [y1b] any difference is usually [y1c] goodwill, as in other acquisitions. [y2] If it isn't, [y2b] it's [y2c] a gain or a loss. [y3] Den is just some trucks and a loan, so [y3b] there's no goodwill. [face] And two things [ti3] get lines of their own on the balance sheet. [z1] One is the assets that can [z1b] only pay the VIE's own debts. [z2] The other is the debts that the parent [z2b] doesn't have to pay. [z3] Den's loan isn't one of those, because Polar [z3b] guaranteed it.
 
-## Change one fact (shared)
+## Change a few facts (shared)
 
 ```screen
-# What if there are two of them?
-[left 42]
-image keys 1:1 w=440
+# What if two companies __@ti1 must both say yes__?
+[left 40]
+image two-person-vault 1:1 w=470
 [right]
-table Polar and Kodiak | Primary beneficiary
-- @s1 Must agree on every decision | @s1b! Nobody
-- @s2 Each do a different job | @s2b! Who has the job // that matters most
-note @dis Not the primary beneficiary? ;; Disclose what you could lose
+text @k1 Kodiak Corp. guarantees __@k1b half of the loan__
+text @s1 It and Polar Inc. __@s1b* share the power__
+text @s2 The primary beneficiary? __@s2b=yellow* Nobody__
+text @s3 So __@s3b neither one__ consolidates Den Trucks
+--- @split
+# What if they __@ti2 split the work__?
+buckets h=220
+- @x1 ![three-trucks] Polar Inc.
+  - @x1b Picks the trucks and customers
+  - @x3 __@x3b* This matters most__
+- @x2 ![filing-pile] Kodiak Corp.
+  - @x2b Does the paperwork
+--- @dis
+# Not the primary beneficiary? __@ti3 Tell the readers__
+[left 40]
+image notes-check 1:1 w=470
+[right]
+cap In Kodiak Corp.'s notes
+list
+- @dis1 __@dis1b What its part is__ in Den Trucks
+- @dis2 __@dis2b* The most that it could lose__
 ```
 
-Now let's change one fact. Another company, Kodiak Corp., guarantees half of the loan. It isn't related to Polar. [s1] And every big decision needs a yes from both of them. So who's the primary beneficiary? [pause 1.5] [s1b] Nobody. Neither one has the power alone, so neither one consolidates Den. [s2] But what if they split the work? Polar picks the trucks and the customers, and Kodiak does the paperwork. That isn't shared power. [s2b] The trucks matter most, so it's Polar again. [dis] And if you have an interest in a VIE, but you aren't the primary beneficiary, you still have to disclose it, along with the most that you could lose.
+Now let's change a few facts. [k1] Kodiak Corp. isn't related to Polar, but it guarantees [k1b] half of the loan. And every big decision needs [ti1] a yes from both of them. [s1] That's called [s1b] shared power. [s2] So who's the primary beneficiary? [s2b] Nobody. Neither one has the power alone, [s3] so [s3b] neither one consolidates Den. [split] But what if they [ti2] split the work? [x1] [x1b] Polar picks the trucks and the customers, [x2] [x2b] and Kodiak does the paperwork. That isn't shared power. They have different jobs, so ask which one matters most. [x3] It's [x3b] the trucks, so Polar is the primary beneficiary again. [dis] Kodiak doesn't consolidate, but it still has to [ti3] tell its readers. [dis1] Its notes explain [dis1b] what its part in Den is, [dis2] and [dis2b] the most that it could lose.
+
+## When to ask again (again)
+
+```screen
+# How often do you __@ti1 ask again__?
+buckets h=220
+- @g1 ![calendar] __@g1b Who is the primary beneficiary__?
+  - @g1c __@g1d* All the time__
+- @g2 ![contract] __@g2b Is it a VIE__?
+  - @g2c __@g2d* Only when certain things change__
+--- @ev
+# Is it __@ti2 still a VIE__?
+table What happened | Ask again?
+- @e1 Its __@e1a contracts__ changed, // and there is less equity at risk | @e1b __@e1c* Yes__
+- @e2 The owners __@e2a got money back__ | @e2b __@e2c* Yes__
+- @e3 It took on __@e3a more risky business__ | @e3b __@e3c* Yes__
+- @e4 It __@e4a only lost money__ | @e4b __@e4c=yellow* No__
+--- @out
+# Some can __@ti3 leave these rules out__
+buckets h=200
+- @o1 ![charity-soup-table] __@o1b Always out__
+  - @o1a Not-for-profits
+  - @o1c Employee benefit plans
+- @o2 ![two-shops] __@o2b A private company's choice__
+  - @o2c If the same owner // __@o2d controls both companies__
+  - @o3 And it meets a few other conditions
+```
+
+Do you answer these questions once, or do you [ti1] ask again? [g1] You ask [g1b] who the primary beneficiary is [g1c] [g1d] all the time, because power and risk can move. [g2] But you decide [g2b] whether it's a VIE on the first day, [g2c] and then ask again [g2d] only when certain things change. [ev] So is it [ti2] still a VIE? [e1] If its [e1a] contracts change, and that leaves less equity at risk, [e1b] [e1c] ask again. [e2] If its owners [e2a] get some of their money back, [e2b] [e2c] ask again. [e3] If it takes on [e3a] more business, with more risk, [e3b] [e3c] ask again. [e4] But if it [e4a] only had a bad year, [e4b] that alone [e4c] isn't a reason, even if it lost some of its equity. [out] And some can [ti3] leave these rules out. [o1] [o1b] They never apply to [o1a] not-for-profits [o1c] or employee benefit plans. [o2] And [o2b] a private company can choose to skip them [o2c] when the same owner [o2d] controls both companies, [o3] if it meets a few other conditions.
 
 ## In the right order (recap)
 
 ```screen
-# Ask these before you look at the votes
+# Ask these __@ti1 before you look at the votes__
 recap
-- @r1 Do you win or lose with it? | @r1 Shares, a loan, a guarantee
-- @r2 Is its ownership normal? | @r2 If not, it is a VIE
-- @r3 Who has power, and losses or gains? | @r3 The one with both consolidates
-- @r4 How much comes in? | @r4 All of it
+- @r1 :link: A variable interest? | @r1b __@r1c* Shares, a loan, or a guarantee__
+- @r2 :puzzle: A VIE? | @r2b __@r2c* Something is missing__ in its ownership
+- @r3 :gauge: How much equity at risk? | @r3b Under 10% is __@r3c* presumed too little__
+- @r4 :key-round: The primary beneficiary? | @r4b __@r4c* Power, and losses or gains__
+- @r5 :layers: How much comes in? | @r5b __@r5c* All of it__
 ```
 
-So when you see very thin equity, and somebody else who runs the company or guarantees its debt, don't reach for the percentages. [r1] Ask who wins or loses with it. [r2] Ask if something's missing in the ownership. [r3] Then find the one who has both the power and the losses or gains. [r4] That company brings in all of it, even if it owns 10%.
+So when you see very little equity, and a guarantee, don't reach for the percentages. Ask these questions [ti1] before you look at the votes. [r1] Is there a variable interest? [r1b] Look for [r1c] shares, a loan, or a guarantee. [r2] Is it a VIE? [r2b] It is if [r2c] something's missing in its ownership. [r3] How much of its equity is at risk? [r3b] Less than 10% of its assets is [r3c] presumed to be too little. [r4] Who's the primary beneficiary? [r4b] Find the one with [r4c] the power, and the losses or gains. [r5] And how much comes in? [r5b] [r5c] All of it, even if that company owns 10%.
 
 ## Where to go next (outro)
 

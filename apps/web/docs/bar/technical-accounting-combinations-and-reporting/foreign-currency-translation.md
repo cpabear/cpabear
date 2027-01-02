@@ -820,6 +820,22 @@ Cr. AOCI (Translation Adjustment)[e] 81,000
 
 In Year 3 OCI, the release appears as a **reclassification adjustment** of \$81,000, a positive item that offsets the \$81,000 of translation losses now inside the loss on sale. Without it, the same exchange loss would be counted twice in comprehensive income: once in OCI in the years it arose and again in net income now. The sale's net effect on Year 3 comprehensive income is the \$53,000 loss in net income plus the \$81,000 reclassification, or \$28,000, the excess of the price over the carrying amount.
 
+```drawing
+id: FIG-BAR-01534
+# The old loss moves from OCI to net income
+text: A table of what the exchange rates and the sale did, without Grizzly's own earnings. Before Year 3, OCI had taken $81,000 of translation losses and net income had none. In Year 3, net income takes the $53,000 loss on the sale, and OCI takes back $81,000. In all, net income has the $53,000 loss, OCI is zero, and comprehensive income is a $53,000 loss.
+slide: bar/10.6/twice
+table The exchange rates and the sale | Before Year 3 | Year 3 | In all
+- Net income | $0 | ($53,000) | ($53,000)
+- OCI | (81,000) | __81,000__ | 0
+- (total) Comprehensive income | ($81,000) | $28,000 | ($53,000)
+[phone]
+table The rates and the sale | Before | Year 3
+- Net income | $0 | ($53,000)
+- OCI | (81,000) | __81,000__
+- (total) Together | ($81,000) | $28,000
+```
+
 The exam point is which events release the CTA:
 
 | Event | CTA released into net income |
@@ -834,7 +850,7 @@ The exam point is which events release the CTA:
 
 <Picture name="unequal-shares" />
 
-The rows on control follow the consolidation rules in [Changes in the Parent's Ownership Interest](./consolidated-financial-statements.md#changes-in-the-parents-ownership-interest). If Bear Co. sold only 20% of Grizzly and kept control, the sale would be an equity transaction with no gain or loss in net income, and none of the CTA would be released. Instead, 20% of the \$81,000 debit, or \$16,200, would be reattributed from Bear Co.'s AOCI to the NCI, with the offset in additional paid-in capital. If Bear Co. sold 60% and kept 40%, it would lose control and deconsolidate Grizzly, and the **entire** \$81,000 would be released into the gain or loss, even though Bear Co. keeps an equity method investment.
+The rows on control follow the consolidation rules in [Changes in the Parent's Ownership Interest](./consolidated-financial-statements.md#changes-in-the-parents-ownership-interest). If Bear Co. sold only 20% of Grizzly and kept control, the sale would be an equity transaction with no gain or loss in net income, and none of the CTA would be released. Instead, 20% of the \$81,000 debit, or \$16,200, would be reattributed from Bear Co.'s AOCI to the NCI, with the offset in additional paid-in capital. If Bear Co. sold 60% and kept 40%, it would lose control and deconsolidate Grizzly, and the **entire** \$81,000 would be released into the gain or loss, even though Bear Co. keeps an equity method investment. Suppose it received \$420,000 for the 60%, and the 40% it kept had a fair value of \$280,000. The result would be \$420,000 + \$280,000 - \$672,000 - \$81,000, the same \$53,000 loss as a sale of the whole company for \$700,000.
 
 ```drawing
 id: FIG-BAR-00144
