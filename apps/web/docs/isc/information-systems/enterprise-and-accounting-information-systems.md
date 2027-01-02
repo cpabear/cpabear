@@ -365,6 +365,8 @@ An ERP system rarely works alone. It receives orders from e-commerce sites, send
 
 Every one of these connections is an **interface**, and interfaces are control points. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way. Typical interface controls include record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.
 
+**Example:** One evening, Grizzly Inc.'s online store reports that it sent 52 orders, for \$9,300, to the accounting system. The accounting system reports 51 orders, for \$9,050. The record counts show that one order was lost on the way, and the control totals show that it was worth \$250. Without the comparison, each system looks right on its own.
+
 <MultipleChoice id="MCQ-ISC-00034">
 
 Bear Co.'s website sends orders to its ERP system through an encrypted interface. Orders that fail edit checks wait in an error queue for a clerk to correct and resubmit, but nobody has reviewed the queue for three weeks, and it holds 140 orders. Which of the following is the most likely effect?
@@ -616,6 +618,10 @@ Input validation deserves special attention because errors are cheapest to stop 
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
+**Example:** Four time cards show 160 hours in all, and their employee numbers add up to 4,688. The clerk types one number as 1178 instead of 1187. After entry, there are still 4 cards and still 160 hours, but the employee numbers add up to 4,679. Only the hash total shows that somebody's hours are about to go to the wrong employee.
+
+A record that fails a check still has to be dealt with. It goes on an error list, somebody corrects it, and the corrected record goes through the same checks as a new one, since a correction can have a mistake of its own. If nobody works through the list, the record was not fixed but lost.
+
 ```drawing
 id: FIG-ISC-00012
 # One invoice, stopped by three different checks
@@ -793,6 +799,78 @@ The processing integrity criteria follow the flow of data. PI1.1 comes first: th
 
 </MultipleChoice>
 
+#### Testing One Service, Step by Step {/* #testing-one-service-step-by-step */}
+
+<Picture name="water-company" />
+
+Sun Bear Co. works out the water bills for 30 towns. Each town sends its meter readings every month, and Sun Bear bills every house at 1 cent a gallon. The towns cannot see inside Sun Bear's system, so they ask for a SOC 2® report that covers processing integrity. A control at each step answers one criterion:
+
+- **PI1.1:** Sun Bear tells every town to report in gallons. A reading of 1,000 gallons is a \$10 bill, but 1,000 cubic feet is about 7,500 gallons, a \$75 bill. The rule checks nothing. It says what a number means.
+- **PI1.2:** The system counts the readings that arrive and stops any house over 50,000 gallons.
+- **PI1.3:** The billing run stops if the count of bills worked out differs from the count of readings.
+- **PI1.4:** Before the bills go out at noon, the billing manager compares them with the readings and signs.
+- **PI1.5:** Only a few people can reach the stored files, and a log records what they do.
+
+The service auditor tests a program and a person differently. The count check is a program, so it is tested **once for each condition**, such as a file with the right count, one with a reading missing, and one with a reading too many. That is enough if changes to the program were controlled all period. The billing manager's comparison is done by a person, so the auditor picks a sample from the whole period, 25 days in this case, and repeats the comparison for each one.
+
+Suppose the work turns up three findings:
+
+| Finding | What It Is | Why |
+|---|---|---|
+| Three towns send paper, and the readings that a clerk types never pass through the limit check | Design deficiency | Working perfectly, the check would still miss three towns |
+| On two sampled days, the bills left at noon and the manager signed at 3:00 p.m. | Operating deviations | Done on time, the comparison would be enough |
+| For one sampled day, there is no record of the comparison | Operating deviation | Nothing shows that it was done |
+
+```drawing
+id: FIG-ISC-00793
+# The check never sees three of the towns
+text: The readings of 27 towns arrive as files and pass through the limit check on their way into the program. The readings of 3 towns arrive on paper, and a clerk types them straight into the program, past the check.
+slide: isc/1.8/limit/2
+svg h=560
+<circle cx="20" cy="70" r="12" fill="var(--green)" />
+<circle cx="54" cy="70" r="12" fill="var(--green)" />
+<circle cx="88" cy="70" r="12" fill="var(--green)" />
+<circle cx="122" cy="70" r="12" fill="var(--green)" />
+<circle cx="156" cy="70" r="12" fill="var(--green)" />
+<circle cx="190" cy="70" r="12" fill="var(--green)" />
+<circle cx="224" cy="70" r="12" fill="var(--green)" />
+<circle cx="258" cy="70" r="12" fill="var(--green)" />
+<circle cx="292" cy="70" r="12" fill="var(--green)" />
+<circle cx="20" cy="110" r="12" fill="var(--green)" />
+<circle cx="54" cy="110" r="12" fill="var(--green)" />
+<circle cx="88" cy="110" r="12" fill="var(--green)" />
+<circle cx="122" cy="110" r="12" fill="var(--green)" />
+<circle cx="156" cy="110" r="12" fill="var(--green)" />
+<circle cx="190" cy="110" r="12" fill="var(--green)" />
+<circle cx="224" cy="110" r="12" fill="var(--green)" />
+<circle cx="258" cy="110" r="12" fill="var(--green)" />
+<circle cx="292" cy="110" r="12" fill="var(--green)" />
+<circle cx="20" cy="150" r="12" fill="var(--green)" />
+<circle cx="54" cy="150" r="12" fill="var(--green)" />
+<circle cx="88" cy="150" r="12" fill="var(--green)" />
+<circle cx="122" cy="150" r="12" fill="var(--green)" />
+<circle cx="156" cy="150" r="12" fill="var(--green)" />
+<circle cx="190" cy="150" r="12" fill="var(--green)" />
+<circle cx="224" cy="150" r="12" fill="var(--green)" />
+<circle cx="258" cy="150" r="12" fill="var(--green)" />
+<circle cx="292" cy="150" r="12" fill="var(--green)" />
+<text x="0" y="216">27 towns: a file</text>
+<road y="110" from="340" to="540" class="green" /><picture name="min-max-gate" x="660" y="190" width="200" height="190" /><text x="660" y="256" text-anchor="middle" font-weight="500">Limit check</text><road y="110" from="780" to="1080" class="green" />
+<circle cx="20" cy="430" r="12" fill="var(--text)" />
+<circle cx="54" cy="430" r="12" fill="var(--text)" />
+<circle cx="88" cy="430" r="12" fill="var(--text)" />
+<text x="0" y="500">3 towns: paper</text>
+<road y="430" from="340" to="540" /><picture name="invoice-keying-clerk" x="660" y="500" width="190" height="180" /><text x="660" y="552" text-anchor="middle" font-weight="500">Typed by hand</text><road y="430" from="780" to="1080" />
+<text x="930" y="390" text-anchor="middle" font-weight="500">No check</text>
+<rect x="1110" y="0" width="440" height="556" fill="var(--tint)" /><text x="1330" y="290" text-anchor="middle" font-weight="500">The program</text>
+[phone]
+table The towns | Before the program
+- 27 send a file | The limit check
+- 3 send paper | __Nothing__
+```
+
+It does not matter that every bill turned out to be right on those days. The question is whether the control would have stopped a wrong one. The cause does matter. If the two late signatures came while the manager was away and nobody stepped in, they stay operating deviations. If the report that the manager needs is never ready before 2:00 p.m. on the last day of a month, nobody could do the comparison in time, and the finding becomes a **design deficiency**.
+
 ### Run-to-Run Totals and Sequence Checks {/* #run-to-run-totals-and-sequence-checks */}
 
 <Picture name="baton-relay-count" />
@@ -814,6 +892,8 @@ doc Run-to-run comparison ;; Hours in one week of Bear Co.'s payroll
 - Pay calculation opens, 309 cards | 12,440
 - (hl) Lost between the runs, 1 card | 40
 ```
+
+Records can go missing at any step that moves a file. In October 2020, [Public Health England reported](https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases) that 15,841 positive COVID-19 cases from September 25 to October 2 had been left out of its daily figures. Some of the files of test results were larger than the process that loaded them could take. The people who were tested still received their results, so the cases were not wrong, only missing from the count. Comparing the number of records sent with the number loaded is the kind of control that brings a gap like this to light.
 
 <MultipleChoice id="MCQ-ISC-00043">
 

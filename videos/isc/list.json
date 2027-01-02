@@ -97,8 +97,8 @@
     "title": "Stop the bad record: edit checks and run-to-run totals",
     "folder": "1-6-edit-checks-and-run-to-run-totals",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Order screen with six bad fields, each stopped by a different check, then payroll hours carried through three runs until one card goes missing",
+    "minutes": 9,
+    "visual": "Order screen with six bad fields, each stopped by a different check, a batch whose hash total catches one mistyped number, then payroll hours carried through three runs until one card goes missing",
     "question": "MCQ-ISC-00045",
     "simulation": "TBS-ISC-00052",
     "chapter": "Enterprise and Accounting Information Systems",
@@ -115,7 +115,7 @@
     "folder": "1-7-servers-systems-and-devices",
     "type": "lesson",
     "minutes": 10,
-    "visual": "Four infrastructure layers under Kodiak Corp.'s general ledger: OS hardening doc, hypervisor-vs-container diagram, five-device network path, and offline laptop and BYOD container controls",
+    "visual": "One online order followed through the network and three servers, a new server hardened line by line, virtual machines drawn beside containers, and an employee's own phone split into two sides",
     "chapter": "IT Infrastructure",
     "sources": [
       "/textbook/isc/information-systems/it-infrastructure#operating-systems",
@@ -129,7 +129,7 @@
     "folder": "1-8-test-processing-controls",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Five-step PI1.1 to PI1.5 data trail for Kingfisher Industries, run-to-run bridge, hourly-rate limit doc, two-question design-vs-operation fork, and four SOC 2 Type 2 findings",
+    "visual": "Water bills followed through the five steps PI1.1 to PI1.5, a program tested once and a person tested on 25 days, and three findings sorted into design and operation",
     "chapter": "Enterprise and Accounting Information Systems",
     "sources": [
       "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement",

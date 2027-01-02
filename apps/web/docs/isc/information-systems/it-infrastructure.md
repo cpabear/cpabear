@@ -27,6 +27,10 @@ The operating system matters to an auditor because so many controls live there. 
 
 **Example:** **Bear Co.** runs its accounting software on a Windows server. In evaluating that environment, the auditor would ask whether the server is patched, whether user accounts follow least privilege, and whether audit logging is turned on.
 
+A new server usually arrives set up to be easy to use rather than to be safe, so it is **hardened** before it goes to work: whatever it does not need is removed or turned off, and whatever protects it is turned on. Many organizations work from a published list, such as the CIS Benchmarks of the Center for Internet Security, and the auditor compares the server with that list and asks about each difference. [System Hardening](../security/mitigation.md#system-hardening) has the details.
+
+**Example:** Kodiak Corp. buys a server for its order files. It comes with a guest account that anybody can use and a printing service that nobody needs, and its patches are four months behind. Before the server holds a single order, Kodiak removes the account, turns off the service, and installs the patches.
+
 <MultipleChoice id="MCQ-ISC-00001">
 
 Polar Inc.'s general ledger application requires 14-character passwords, limits each user's screens by job, and logs every journal entry posted. The Windows server it runs on still has the vendor's default administrator password, and operating system audit logging is off. Why does the server finding matter to the integrity of the general ledger?
@@ -190,6 +194,12 @@ svg h=864 w=780
 
 You will not be asked to configure any of these, but you should know what each one does for control purposes. A firewall, for example, is a key preventive control: if **Polar Inc.**'s firewall is misconfigured, outsiders may reach its financial systems directly.
 
+The trouble is usually in the settings rather than in the machine. An auditor therefore does not stop at asking whether there is a firewall, but reads its rules: what each one allows, who asked for it, and when somebody last reviewed the list.
+
+**Example:** In March, an administrator at Kodiak Corp. adds a firewall rule for an afternoon's test of a new tool. The rule lets anyone on the internet reach the folder that holds the payroll files, and nobody takes it out. In October, the firewall still does exactly what it was told. A review of the rules every quarter would have found this one by the end of June.
+
+Where a server sits matters too. Anyone in the world may visit the web server, but only the application needs the database. So the web server usually stands in a zone of its own, with a firewall between it and the internal network, and an intruder who gets into the website has not reached the ledger. [Segmentation and Isolation](../security/mitigation.md#segmentation-and-isolation) explains these zones.
+
 <MultipleChoice id="MCQ-ISC-00004">
 
 Bear Co.'s customer ordering portal runs on a single web server, which slows to a crawl every holiday season. Bear adds two identical web servers and wants incoming customer requests shared among all three, so that no one server is overwhelmed. Which of the following network components should Bear add?
@@ -210,6 +220,17 @@ Each piece of network infrastructure has one main job: routers move traffic betw
 ### End-User Devices {/* #end-user-devices */}
 
 **End-user devices** are the desktops, laptops, tablets, and phones that employees use to reach the organization's systems. They are a frequent **entry point** for attacks (a phishing email opened on a laptop) and a frequent **exit point** for data (a lost phone, files copied to a personal account). Typical controls include device encryption, mobile device management (MDM) software, endpoint detection and response (EDR) tools, automatic screen locking, remote wipe, and an acceptable use policy. The [Mitigation](../security/mitigation.md) chapter covers these controls in more depth.
+
+Each of these controls answers a different event, so no single one is enough:
+
+| What Happens | The Control That Helps |
+|---|---|
+| Someone walks away from an open laptop | The screen locks itself |
+| Someone opens an infected attachment | EDR notices the strange behavior and can cut the device off from the network |
+| A phone that is still on and connected is lost | MDM wipes it from a distance |
+| A device is stolen and never goes online again | Encryption of the whole drive, which needs no connection |
+
+When employees use phones of their own for work (**bring your own device**, or BYOD), the organization does not own the phone and cannot simply wipe it. MDM can set up a separate work area on it instead, and when the employee leaves, the organization erases that area alone. [BYOD and Mobile Devices](../security/mitigation.md#byod-and-mobile-devices) covers the choices.
 
 <MultipleChoice id="MCQ-ISC-00005">
 
