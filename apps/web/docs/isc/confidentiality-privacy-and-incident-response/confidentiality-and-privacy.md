@@ -112,6 +112,21 @@ cards h=190
 | **SHA-256** (part of SHA-2) | 256 bits | Current standard |
 | **SHA-3** | 224 to 512 bits | Newer standard, built on a different design |
 
+**Example:** Wren emails Moss a bid for a used ferry. The SHA-256 hash of the text `Wren bids $84,000` begins `9dc3d1a4498b`. Change one digit, to `Wren bids $34,000`, and the hash begins `0fbe2a33a823`. Nothing about the second hash hints that the two messages are nearly the same.
+
+Hashing also does part of the work in a **digital signature**. The sender's software hashes the message and signs the hash with the sender's private key, which takes far less work than signing a long file. The recipient's software checks the signature with the sender's public key, hashes the message that arrived, and compares the two hashes. If they match, the message came from the holder of the private key, and nobody changed it on the way. If one digit was altered, they differ, and the check fails. This is why a broken algorithm matters: an attacker who can make two files with the same hash can move a real signature from one to the other.
+
+```drawing
+id: FIG-ISC-00796
+# A signature also shows that nothing changed
+text: Wren's computer hashes the bid and signs the hash with Wren's private key. Moss's computer checks the signature with Wren's public key and hashes the bid that arrived. If the two hashes are the same, nobody changed the bid.
+slide: isc/10.1/hash/2
+cards h=230
+- ![laptop] Wren hashes the bid ;; And signs the hash
+- ![boat] Moss hashes what arrives ;; And checks the signature
+- ![puzzle-fit] The two hashes match ;; __Nobody changed it__
+```
+
 <MultipleChoice id="MCQ-ISC-00539">
 
 Polar Inc. stores each customer's bank account number so that it can send refunds to that account later. It wants the stored numbers to be unreadable to anyone who steals a copy of the customer database. Which method should Polar apply to the account numbers it stores?
@@ -489,6 +504,8 @@ DLP tools work in three steps. They **inspect content** for patterns such as car
 
 DLP is only as good as its rules. It can protect only the kinds of data it has been configured to recognize, so its rules must track the organization's data classification scheme and be updated as new kinds of sensitive data appear.
 
+A rule also needs a threshold, and either mistake in setting it has a cost. A limit that is too low stops honest work: if one Social Security number is enough to block an email, a reply to a customer about the customer's own policy is held. That is a **false positive**, and when there are too many of them, people ignore the alerts or find a way around the tool. A limit that is too high lets real leaks through without an alert, which is a **false negative**, and nobody learns of it. So a company sets each limit by how sensitive the data is and who is sending it, and adjusts it as it reviews what the tool has stopped and what it has missed.
+
 ```drawing
 id: FIG-ISC-00115
 # Three steps stop 500 numbers at the door
@@ -532,6 +549,8 @@ DLP inspects content, so it is blind to content it cannot read, and the largest 
 Organizations close these gaps in several ways. **TLS inspection** at a web proxy decrypts outbound traffic, lets the DLP tool inspect it, and re-encrypts it before sending it on; because it exposes employees' traffic, policies usually exempt sites such as banks and health care providers and tell employees about the monitoring. **Endpoint DLP** sees data on the device before it is encrypted for sending. And many organizations block, or hold for review, outbound files that DLP cannot open, such as encrypted or password-protected attachments. Content inside images, such as a photo of a document, can be read only if the tool applies optical character recognition first.
 
 **Example:** **Illini Security**'s network DLP blocks email containing Social Security numbers. An employee uploads a spreadsheet of customer Social Security numbers to a personal file-sharing site over HTTPS, and no alert fires, because the upload was encrypted. Turning on TLS inspection at the web proxy, with the usual exemptions, lets the DLP tool see such uploads.
+
+A report that says "3 blocked" therefore counts only what the tool saw. To evaluate DLP, compare the channels it watches with all the ways that data can leave (email, web uploads, USB drives, printers, cloud sharing links), and compare its rules with everything the company classifies as confidential. Then send a file of made-up numbers out through each channel to see whether the tool stops it, and find out who reads the alerts and how soon. An alert on a Friday afternoon about an employee who is leaving that day does little good if nobody opens it until Monday.
 
 <MultipleChoice id="MCQ-ISC-00550">
 
@@ -754,6 +773,14 @@ A **retention schedule** sets how long each class of data is kept: long enough t
 
 Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88, revised in 2025) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field; it does nothing to solid-state drives or flash memory, which store data electronically. Overwriting is also unreliable on solid-state drives, which spread data across spare memory blocks that ordinary overwriting cannot reach. Crypto-shredding is often the only practical method in the cloud, where the customer cannot reach the provider's drives and copies of its data may sit in replicas and backups; it works only if the data was encrypted from the start and the keys were kept apart from it. Whatever the method, the organization should document the destruction.
 
+**Example:** **Snow Cub Ski Rental** replaces a server and says that all of its old disks were shredded. Its list of the disks taken out, by serial number, has 12, and the shredding company's certificates of destruction cover 11. Comparing the two finds a disk that nobody can account for, which the question "Do you shred your old disks?" would not have found.
+
+<RealExample logos="morgan-stanley" title="Old hard drives on an auction site">
+
+In 2022, Morgan Stanley Smith Barney agreed to pay a \$35 million penalty to settle an SEC case about the personal information of about 15 million customers. The SEC's order, as its [press release](https://www.sec.gov/newsroom/press-releases/2022-168) describes it, found that the firm had hired a moving and storage company, with no experience or expertise in destroying data, to retire thousands of hard drives and servers. The mover sold devices to a third party, and some of them were resold on an internet auction site with customers' data still on them. The firm got some of the devices back, but not most of them. It consented to the order without admitting or denying the findings.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-ISC-00555">
 
 Polar Inc. must make a former client's data unrecoverable. Its cloud database encrypts everything it stores under keys that Polar alone controls. The provider's solid-state drives, which Polar cannot physically reach, also hold other customers' data, and the provider's backups hold copies. Which of the following methods should Polar use?
@@ -961,6 +988,33 @@ A walkthrough traces one request from start to finish and compares each step wit
 <Picture name="erase-one-customer" />
 
 **Example:** **Kingfisher Industries**, which is subject to the GDPR, receives an erasure request on March 3. The walkthrough shows the request logged that day, the requester's identity confirmed through her account, her data deleted from the customer database and the email platform, the catalog vendor told to delete her address, and a reply sent on March 24, within the one-month limit.
+
+The auditor then picks a second request. Jonas, another customer, asked to be deleted as well, and Kingfisher says that his request was "logged on March 10 and answered within a month." Each step is compared with the procedure:
+
+| Step | What the File Shows | Result |
+|---|---|---|
+| Log it the day it arrives | He emailed the help desk on March 5, and it was logged on March 10 | Not done: the month runs from March 5 |
+| Confirm who is asking | He gave his name and address | Not done: anyone who has seen his mail knows both |
+| Delete from every system | Deleted from both systems on March 18 | Done |
+| Tell the recipients | Nothing in the file | Not done: the catalog vendor still has his address |
+| Reply within one month | April 8 | Not done: the reply was due by April 5 |
+
+```drawing
+id: FIG-ISC-00797
+# The month starts when the email arrives
+text: A timeline of Jonas's request. His email reached the help desk on March 5, and Kingfisher logged it on March 10. The month runs from March 5, so the reply was due by April 5. It went out on April 8, three days late.
+slide: isc/10.5/jonas/2
+timeline 0..40 pad=150 h=440
+- 2 March 5 ;; It arrived
+- 7 ^ March 10 ;; It was logged
+- 33 April 5 ;; Reply due
+- 36 ^ April 8 ;; __=yellow 3 days late__
+- span green 2..33 One month
+```
+
+Kingfisher's procedure has the right steps, and its people did not follow them, so these are **operating deviations**, and training is part of the answer. If the procedure had never said to tell the vendor, everybody could follow it and the vendor would still never be told. That would be a **design deficiency**, and only a change to the procedure would fix it. The log itself needs a check too, since it holds only the requests that someone logged: trace a sample from the help desk's mailbox into the log to find any that were missed.
+
+The right to erasure also has limits. A controller may keep what it needs for a legal claim or to meet another law, such as the invoices that a tax law makes it keep. It may not keep the rest for that reason. If Kingfisher were suing a customer over an unpaid bill, it could keep the bill and the letters about it, and would still have to take her name off the catalog list. It would also reply within the month, saying what it kept and why, and that she may complain to a supervisory authority.
 
 <MultipleChoice id="MCQ-ISC-00561">
 
